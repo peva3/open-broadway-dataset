@@ -71,9 +71,21 @@ people:
       name: "David Lonn"
       person_id: "22004"
   crew:
+    - role: "press representative"
+      name: "Jean Dalrymple"
+      person_id: "53503"
     - role: "Stage Manager"
       name: "Wally Peterson"
       person_id: "108881"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "Virginia Snow"
+      person_id: "108031"
+    - role: "Press Representative"
+      name: "Jean Dalrymple"
+      person_id: "53503"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -252,18 +264,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Virginia Snow |
-| General Manager | C Edwin Knill |
-| Press Representative | Jean Dalrymple |
 | Producer | David Lonn, Ellen Brandt, Paul Elliott |
-| press representative | Jean Dalrymple |
 | producer | David Lonn |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Virginia Snow |
+| General Manager | C Edwin Knill |
+| Press Representative | Jean Dalrymple |
 | Stage Manager | Wally Peterson |
+| press representative | Jean Dalrymple |
 
 ## Orchestra
 

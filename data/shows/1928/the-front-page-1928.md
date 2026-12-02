@@ -229,7 +229,19 @@ people:
     - role: "Producer"
       name: "Jed Harris"
       person_id: "54127"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "general manager"
+      name: "Whitsker Ray"
+      person_id: "109809"
+    - role: "General Manager"
+      name: "Whitsker Ray"
+      person_id: "109809"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -272,7 +284,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -384,16 +395,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Whitsker Ray |
-| Press Representative | Richard Maney |
 | Producer | Jed Harris |
-| general manager | Whitsker Ray |
-| press representative | Richard Maney |
 | producer | Jed Harris |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Whitsker Ray |
+| Press Representative | Richard Maney |
+| general manager | Whitsker Ray |
+| press representative | Richard Maney |
 
 ## Orchestra
 
@@ -427,7 +439,6 @@ The play's single set is the dingy press room of Chicago's Criminal Courts Build
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

@@ -460,9 +460,21 @@ people:
     - role: "production stage manager"
       name: "David Kanter"
       person_id: "21898"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
     - role: "stage manager"
       name: "Raymond Thomas"
       person_id: "91809"
+    - role: "general press representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
     - role: "Production Stage Manager"
       name: "David Kanter"
       person_id: "21898"
@@ -472,6 +484,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Raymond Thomas"
       person_id: "91809"
+    - role: "General Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "General Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Stage Manager"
       name: "Raymond Thomas"
       person_id: "91809"
@@ -774,23 +801,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| General Manager | Michael Goldreyer |
-| General Press Representative | Samuel J Friedman |
-| Press Representative | Harvey B Sabinson |
 | Producer | Franklin Gilbert, William Eythe, William R Katzell |
-| advertising | Fred Golden |
-| general manager | Michael Goldreyer |
-| general press representative | Samuel J Friedman |
-| press representative | Harvey B Sabinson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Hal Hackett, Raymond Thomas |
+| General Manager | Michael Goldreyer |
+| General Press Representative | Samuel J Friedman |
+| Press Representative | Harvey B Sabinson |
 | Production Stage Manager | David Kanter |
 | Stage Manager | Peter Lawrence, Raymond Thomas |
+| advertising | Fred Golden |
+| general manager | Michael Goldreyer |
+| general press representative | Samuel J Friedman |
+| press representative | Harvey B Sabinson |
 | production stage manager | David Kanter |
 | stage manager | Raymond Thomas |
 

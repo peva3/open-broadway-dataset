@@ -513,6 +513,18 @@ people:
       name: "Epic"
       person_id: "pbp-epic"
   crew:
+    - role: "advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
+    - role: "press representative"
+      name: "Harry Nigro"
+      person_id: "44273"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "production manager"
       name: "Michael Thoma"
       person_id: "79226"
@@ -522,6 +534,9 @@ people:
     - role: "assistant stage manager"
       name: "Ralph Vucci"
       person_id: "91213"
+    - role: "company manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
     - role: "Production Manager"
       name: "Michael Thoma"
       person_id: "79226"
@@ -537,6 +552,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ralph Vucci"
       person_id: "91213"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Harry Nigro"
+      person_id: "44273"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -822,30 +858,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, The Blaine Thompson Agency |
 | Associate Producer | George Platt |
-| Company Manager | Sam Pagliaro |
-| General Manager | Joseph Harris |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
 | Original Producer | Epic |
-| Press Representative | Harry Nigro |
 | Producer | Hillard Elkins |
-| advertising | Blaine Thompson |
 | associate producer | George Platt |
-| company manager | Sam Pagliaro |
-| general manager | Joseph Harris |
-| general press representative | Lee Solters |
-| press representative | Harry Nigro |
 | producer | Hillard Elkins |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, The Blaine Thompson Agency |
 | Assistant Stage Manager | Bruce W Stark, Ralph Vucci, Vincent Lynne |
+| Company Manager | Sam Pagliaro |
+| General Manager | Joseph Harris |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Harry Nigro |
 | Production Manager | Michael Thoma |
 | Stage Manager | Ralph Linn |
+| advertising | Blaine Thompson |
 | assistant stage manager | Ralph Vucci |
+| company manager | Sam Pagliaro |
+| general manager | Joseph Harris |
+| general press representative | Lee Solters |
+| press representative | Harry Nigro |
 | production manager | Michael Thoma |
 | stage manager | Ralph Linn |
 

@@ -186,12 +186,30 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Cassidy J Briggs"
+      person_id: "15268"
+    - role: "casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "marketing"
+      name: "Eric Schnall"
+      person_id: "31247"
+    - role: "general manager"
+      name: "James Triner"
+      person_id: "52228"
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
     - role: "stage manager"
       name: "Martha Donaldson"
       person_id: "75062"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -201,6 +219,36 @@ people:
     - role: "Stage Manager"
       name: "Martha Donaldson"
       person_id: "75062"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "Company Manager"
+      name: "Cassidy J Briggs"
+      person_id: "15268"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "General Press Representative"
+      name: "Steven Padla"
+      person_id: "pbp-stevenpadla"
+    - role: "General Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Marketing"
+      name: "Eric Schnall"
+      person_id: "31247"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -521,30 +569,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Daniel Swee |
-| Company Manager | Cassidy J Briggs |
 | Executive Producer | John Barlow, Stuart Thompson |
-| General Manager | James Triner, Stuart Thompson Productions |
-| General Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Steven Padla |
-| Marketing | Eric Schnall |
 | Producer | Daryl Roth, Debra Black, Roger Berlind, Scott Rudin, The Shubert Organization |
-| advertising | Inc. Spotco |
-| casting | Daniel Swee |
-| company manager | Cassidy J Briggs |
 | executive producer | Stuart Thompson |
-| general manager | James Triner |
-| marketing | Eric Schnall |
-| press representative | Boneau  Bryan Brown |
 | producer | Scott Rudin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Daniel Swee |
+| Company Manager | Cassidy J Briggs |
+| General Manager | James Triner, Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Steven Padla |
+| Marketing | Eric Schnall |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Karen Armstrong |
 | Stage Manager | Martha Donaldson |
+| advertising | Inc. Spotco |
+| casting | Daniel Swee |
+| company manager | Cassidy J Briggs |
+| general manager | James Triner |
+| marketing | Eric Schnall |
+| press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Karen Armstrong |
 | stage manager | Martha Donaldson |

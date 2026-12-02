@@ -127,7 +127,10 @@ people:
     - role: "Producer"
       name: "Crosby Gaige"
       person_id: "20060"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Florie Seery"
+      person_id: "34349"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -170,7 +173,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -269,12 +271,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Crosby Gaige |
-| general manager | Florie Seery |
 | producer (crosby gaige, inc.) | Crosby Gaige |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| general manager | Florie Seery |
 
 ## Orchestra
 
@@ -308,7 +311,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

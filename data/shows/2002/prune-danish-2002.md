@@ -99,9 +99,33 @@ people:
     - role: "production stage manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "general press representative"
+      name: "Larry Weinberg"
+      person_id: "64822"
+    - role: "company manager"
+      name: "Laura Janik Cronin"
+      person_id: "64938"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Laura Janik Cronin"
+      person_id: "64938"
+    - role: "General Press Representative"
+      name: "Larry Weinberg"
+      person_id: "64822"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -271,23 +295,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Laura Janik Cronin |
 | Executive Producer | Jyll Rosenfeld |
-| General Manager | Joseph Harris |
-| General Press Representative | Larry Weinberg |
 | Producer | Jon Stoll |
-| advertising | Inc. Spotco |
-| company manager | Laura Janik Cronin |
-| general manager | Joseph Harris |
-| general press representative | Larry Weinberg |
 | producer | Jon Stoll |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Laura Janik Cronin |
+| General Manager | Joseph Harris |
+| General Press Representative | Larry Weinberg |
 | Production Stage Manager | Don Myers |
+| advertising | Inc. Spotco |
+| company manager | Laura Janik Cronin |
+| general manager | Joseph Harris |
+| general press representative | Larry Weinberg |
 | production stage manager | Don Myers |
 
 ## Orchestra

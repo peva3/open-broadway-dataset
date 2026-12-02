@@ -77,9 +77,18 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Amy Pell"
       person_id: "4416"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
@@ -89,6 +98,15 @@ people:
     - role: "Stage Manager"
       name: "Amy Pell"
       person_id: "4416"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -298,13 +316,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| General Manager | Max Allentuck |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | Robert Whitehead, Roger L Stevens, The Shubert Organization |
-| advertising | Lawrence Weiner And Associates |
-| general manager | Max Allentuck |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Robert Whitehead |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -312,8 +324,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| General Manager | Max Allentuck |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Amy Pell |
+| advertising | Lawrence Weiner And Associates |
+| general manager | Max Allentuck |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | William Dodds |
 | stage manager | Amy Pell |
 

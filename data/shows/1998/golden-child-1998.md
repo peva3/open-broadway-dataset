@@ -308,12 +308,69 @@ people:
     - role: "stage manager"
       name: "Brendan Smith"
       person_id: "12744"
+    - role: "press representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "company manager"
+      name: "Heather Hamilton"
+      person_id: "44861"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "nysf casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "general manager"
+      name: "Kathryn Frawley"
+      person_id: "62618"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "marketing"
+      name: "The Richards Group"
+      person_id: "103895"
     - role: "Production Stage Manager"
       name: "Allison Sommers"
       person_id: "3884"
     - role: "Stage Manager"
       name: "Brendan Smith"
       person_id: "12744"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "NYSF Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "NYSF Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "General Manager"
+      name: "Kathryn Frawley"
+      person_id: "62618"
+    - role: "Company Manager"
+      name: "Heather Hamilton"
+      person_id: "44861"
+    - role: "Company Manager"
+      name: "Mitchell Weiss"
+      person_id: "81215"
+    - role: "Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -627,24 +684,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Singapore Repertory Theatre |
-| Casting | Jay Binder |
-| Company Manager | Heather Hamilton, Mitchell Weiss |
-| General Manager | Kathryn Frawley |
-| Marketing | The Nancy Richards Group |
-| NYSF Casting | Heidi Griffiths, Jordan Thaler |
 | Original Producer | The Joseph Papp Public Theater / New York Shakespeare Festival |
-| Press Representative | Don Summa, Jim Byk, Richard Kornberg &amp; Associates, Rick Miramontez |
 | Producer | Benjamin Mordecai, Dori Berinstein, John Kao, Talia Shire, The John F. Kennedy Center for the Performing Arts |
-| advertising | Inc. Serino Coyne |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Jay Binder |
-| company manager | Heather Hamilton |
-| general manager | Kathryn Frawley |
-| marketing | The Richards Group |
-| nysf casting | Jordan Thaler |
-| press representative | Don Summa |
 | producer | Talia Shire |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -652,8 +695,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Jay Binder |
+| Company Manager | Heather Hamilton, Mitchell Weiss |
+| General Manager | Kathryn Frawley |
+| Marketing | The Nancy Richards Group |
+| NYSF Casting | Heidi Griffiths, Jordan Thaler |
+| Press Representative | Don Summa, Jim Byk, Richard Kornberg &amp; Associates, Rick Miramontez |
 | Production Stage Manager | Allison Sommers |
 | Stage Manager | Brendan Smith |
+| advertising | Inc. Serino Coyne |
+| casting | Jay Binder |
+| company manager | Heather Hamilton |
+| general manager | Kathryn Frawley |
+| marketing | The Richards Group |
+| nysf casting | Jordan Thaler |
+| press representative | Don Summa |
 | production stage manager | Allison Sommers |
 | stage manager | Brendan Smith |
 

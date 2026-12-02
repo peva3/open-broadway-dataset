@@ -316,6 +316,21 @@ people:
       name: "William K Ehrenfeld"
       person_id: "110973"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "general manager"
+      name: "Brent Peek Productions"
+      person_id: "12762"
+    - role: "company manager"
+      name: "Ellen Rusconi"
+      person_id: "29999"
     - role: "stage manager"
       name: "Lisa Iacucci"
       person_id: "67999"
@@ -328,6 +343,39 @@ people:
     - role: "Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "General Manager"
+      name: "Brent Peek Productions"
+      person_id: "12762"
+    - role: "Company Manager"
+      name: "Ellen Rusconi"
+      person_id: "29999"
+    - role: "General Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Press Representative"
+      name: "Miguel Tuason"
+      person_id: "pbp-migueltuason"
+    - role: "Promotions and Marketing"
+      name: "Pro-Marketing"
+      person_id: "pbp-promarketing"
+    - role: "Advertising"
+      name: "Berenter Greenhouse &amp; Webster"
+      person_id: "pbp-berentergreenhouseampwebster"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -570,23 +618,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Berenter Greenhouse &amp; Webster |
 | Associate Producer | William K Ehrenfeld |
-| Casting | Amy Schecter, Stuart Howard |
 | Co-Producer | Philip &amp; Patricia Barry Productions, Robert Dragotta |
-| Company Manager | Ellen Rusconi |
 | Executive Producer | Mark Schwartz |
-| General Manager | Brent Peek Productions |
-| General Press Representative | The Pete Sanders Group |
-| Press Representative | Bill Coyle, Glenna Freedman, Miguel Tuason, Pete Sanders |
 | Producer | Bob Cuillo, Brent Peek, Mark Schwartz, Matthew Farrell, Robert Barandes |
-| Promotions and Marketing | Pro-Marketing |
 | associate producer | William K Ehrenfeld |
-| casting | Amy Schecter |
-| company manager | Ellen Rusconi |
-| general manager | Brent Peek Productions |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Mark Schwartz |
 | producer (in association with) | Robert Dragotta |
 
@@ -594,8 +630,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Berenter Greenhouse &amp; Webster |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Ellen Rusconi |
+| General Manager | Brent Peek Productions |
+| General Press Representative | The Pete Sanders Group |
+| Press Representative | Bill Coyle, Glenna Freedman, Miguel Tuason, Pete Sanders |
 | Production Stage Manager | Rick Steiger |
+| Promotions and Marketing | Pro-Marketing |
 | Stage Manager | Lisa Iacucci |
+| casting | Amy Schecter |
+| company manager | Ellen Rusconi |
+| general manager | Brent Peek Productions |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Rick Steiger |
 | stage manager | Lisa Iacucci |
 

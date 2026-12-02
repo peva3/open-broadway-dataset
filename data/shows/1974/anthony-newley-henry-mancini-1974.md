@@ -83,7 +83,34 @@ people:
     - role: "Producer"
       name: "The Nederlander Organization"
       person_id: "103852"
-  crew: []
+  crew:
+    - role: "press assistant"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
+    - role: "general manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "press representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "General Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "Press Representative"
+      name: "Michael Alpert Public Relations"
+      person_id: "pbp-michaelalpertpublicrelations"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "Press Assistant"
+      name: "Warren Knowlton"
+      person_id: "109521"
+    - role: "Press Assistant"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -127,7 +154,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -209,18 +235,19 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Leonard A Mulhern |
-| Press Assistant | Anne Obert Weinberg, Warren Knowlton |
-| Press Representative | Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations |
 | Producer | The Nederlander Organization |
-| general manager | Leonard A Mulhern |
-| press assistant | Anne Obert Weinberg |
-| press representative | Marilynn LeVine |
 | producer | The Nederlander Organization |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Leonard A Mulhern |
+| Press Assistant | Anne Obert Weinberg, Warren Knowlton |
+| Press Representative | Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations |
+| general manager | Leonard A Mulhern |
+| press assistant | Anne Obert Weinberg |
+| press representative | Marilynn LeVine |
 
 ## Orchestra
 
@@ -262,7 +289,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

@@ -877,9 +877,21 @@ people:
     - role: "production stage manager"
       name: "Ben Kranz"
       person_id: "9237"
+    - role: "company manager"
+      name: "Clarence Taylor"
+      person_id: "18657"
     - role: "assistant stage manager"
       name: "Gene Perlowin"
       person_id: "38015"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "general manager"
+      name: "Paul Vroom"
+      person_id: "88067"
     - role: "stage manager"
       name: "Samuel Liff"
       person_id: "98381"
@@ -892,6 +904,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gene Perlowin"
       person_id: "38015"
+    - role: "General Manager"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "Company Manager"
+      name: "Clarence Taylor"
+      person_id: "18657"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1178,25 +1205,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
 | Associate Producer | Paul Vroom |
-| Company Manager | Clarence Taylor |
-| General Manager | Paul Vroom |
-| Press Representative | Harvey B Sabinson, Karl N Bernstein |
 | Producer | Robert L Joseph |
-| advertising | Lawrence Weiner |
-| company manager | Clarence Taylor |
-| general manager | Paul Vroom |
-| press representative | Harvey B Sabinson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Gene Perlowin |
+| Company Manager | Clarence Taylor |
+| General Manager | Paul Vroom |
+| Press Representative | Harvey B Sabinson, Karl N Bernstein |
 | Production Stage Manager | Ben Kranz |
 | Stage Manager | Samuel Liff |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Gene Perlowin |
+| company manager | Clarence Taylor |
+| general manager | Paul Vroom |
+| press representative | Harvey B Sabinson |
 | production stage manager | Ben Kranz |
 | stage manager | Samuel Liff |
 

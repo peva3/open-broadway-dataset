@@ -212,18 +212,42 @@ people:
       name: "The Phoenix Theatre"
       person_id: "103864"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Anthony Manionis"
       person_id: "6208"
     - role: "production stage manager"
       name: "Bob Beard"
       person_id: "11929"
+    - role: "assistant general manager"
+      name: "Gintare Sileika"
+      person_id: "40648"
+    - role: "general manager"
+      name: "Marilyn S Miller"
+      person_id: "73876"
+    - role: "press associate"
+      name: "Ruth D Smuckler"
+      person_id: "97115"
     - role: "Production Stage Manager"
       name: "Bob Beard"
       person_id: "11929"
     - role: "Assistant Stage Manager"
       name: "Anthony Manionis"
       person_id: "6208"
+    - role: "General Manager"
+      name: "Marilyn S Miller"
+      person_id: "73876"
+    - role: "Assistant General Manager"
+      name: "Gintare Sileika"
+      person_id: "40648"
+    - role: "Press Associate"
+      name: "Ruth D Smuckler"
+      person_id: "97115"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -488,24 +512,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Assistant General Manager | Gintare Sileika |
-| General Manager | Marilyn S Miller |
-| Press Associate | Ruth D Smuckler |
 | Producer | The Phoenix Theatre |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant general manager | Gintare Sileika |
-| general manager | Marilyn S Miller |
-| press associate | Ruth D Smuckler |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant General Manager | Gintare Sileika |
 | Assistant Stage Manager | Anthony Manionis |
+| General Manager | Marilyn S Miller |
+| Press Associate | Ruth D Smuckler |
 | Production Stage Manager | Bob Beard |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant general manager | Gintare Sileika |
 | assistant stage manager | Anthony Manionis |
+| general manager | Marilyn S Miller |
+| press associate | Ruth D Smuckler |
 | production stage manager | Bob Beard |
 
 ## Orchestra

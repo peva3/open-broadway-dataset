@@ -90,9 +90,18 @@ people:
       name: "Paul Gregory"
       person_id: "87649"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "stage manager"
       name: "Bill Ross"
       person_id: "11259"
+    - role: "company manager"
+      name: "Helen Hoerle"
+      person_id: "45288"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - role: "assistant stage manager"
       name: "Paul Ashley"
       person_id: "87433"
@@ -102,6 +111,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Paul Ashley"
       person_id: "87433"
+    - role: "Company Manager"
+      name: "Helen Hoerle"
+      person_id: "45288"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Press Representative"
+      name: "Robert E Feinberg"
+      person_id: "94021"
     - role: "Stage Manager"
       name: "Grant Gordon"
       person_id: "41811"
@@ -272,13 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Helen Hoerle |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Ben Kornzweig, Robert E Feinberg |
 | Producer | Paul Gregory |
-| company manager | Helen Hoerle |
-| general press representative | Karl Bernstein |
-| press representative | Ben Kornzweig |
 | producer | Paul Gregory |
 
 ## Stage Crew
@@ -286,8 +301,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Paul Ashley |
+| Company Manager | Helen Hoerle |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Ben Kornzweig, Robert E Feinberg |
 | Stage Manager | Bill Ross, Grant Gordon |
 | assistant stage manager | Paul Ashley |
+| company manager | Helen Hoerle |
+| general press representative | Karl Bernstein |
+| press representative | Ben Kornzweig |
 | stage manager | Bill Ross |
 
 ## Orchestra

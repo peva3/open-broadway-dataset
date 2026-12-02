@@ -158,15 +158,42 @@ people:
     - role: "production stage manager"
       name: "Anne Keefe"
       person_id: "5847"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "casting consultant"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
     - role: "stage manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Production Stage Manager"
       name: "Anne Keefe"
       person_id: "5847"
     - role: "Stage Manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "Casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
+    - role: "Casting Consultant"
+      name: "Feuer &amp; Ritzer"
+      person_id: "pbp-feuerampritzer"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -331,24 +358,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Lynn Kressel |
-| Casting Consultant | Feuer &amp; Ritzer |
-| Company Manager | William Conn |
-| Press Representative | Leo Stern |
 | Producer | Circle in the Square, The Long Wharf Theatre |
-| advertising | Ash  LeDonne |
-| casting consultant | Feuer  Ritzer |
-| company manager | William Conn |
-| press representative | Leo Stern |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Lynn Kressel |
+| Casting Consultant | Feuer &amp; Ritzer |
+| Company Manager | William Conn |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Anne Keefe |
 | Stage Manager | James Bernardi |
+| advertising | Ash  LeDonne |
+| casting consultant | Feuer  Ritzer |
+| company manager | William Conn |
+| press representative | Leo Stern |
 | production stage manager | Anne Keefe |
 | stage manager | James Bernardi |
 

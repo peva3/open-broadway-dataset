@@ -177,18 +177,63 @@ people:
       name: "Jenny Gersten"
       person_id: "54652"
   crew:
+    - role: "casting"
+      name: "Amy Christopher"
+      person_id: "4348"
+    - role: "press representative"
+      name: "Don Summa"
+      person_id: "24116"
     - role: "production stage manager"
       name: "Grayson Meritt"
       person_id: "41857"
     - role: "stage manager"
       name: "Kelley Kirkpatrick"
       person_id: "63048"
+    - role: "company manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "marketing"
+      name: "Scott Walton Communications"
+      person_id: "99079"
+    - role: "general manager"
+      name: "Steven Chaikelson"
+      person_id: "101637"
     - role: "Production Stage Manager"
       name: "Grayson Meritt"
       person_id: "41857"
     - role: "Stage Manager"
       name: "Kelley Kirkpatrick"
       person_id: "63048"
+    - role: "Casting"
+      name: "Amy Christopher"
+      person_id: "4348"
+    - role: "General Manager"
+      name: "Steven Chaikelson"
+      person_id: "101637"
+    - role: "General Manager"
+      name: "Robert Cole Productions, Inc."
+      person_id: "pbp-robertcoleproductionsinc"
+    - role: "Company Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "John Wimbs"
+      person_id: "58846"
+    - role: "Marketing"
+      name: "Scott Walton Communications"
+      person_id: "99079"
     - role: "Stage Manager"
       name: "Laura Brown MacKinnon"
       person_id: "64867"
@@ -510,29 +555,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Amy Christopher |
-| Company Manager | Lisa M Poyer |
 | Executive Producer | Robert Cole |
-| General Manager | Robert Cole Productions, Inc., Steven Chaikelson |
-| Marketing | Scott Walton Communications |
-| Press Representative | Don Summa, Jim Byk, John Wimbs, Richard Kornberg &amp; Associates, Tom D'Ambrosio |
 | Producer | David Richenthal |
 | Williamstown Theatre Festival Associate Producer | Jenny Gersten |
 | Williamstown Theatre Festival Producer | Michael Ritchie |
-| casting | Amy Christopher |
-| company manager | Lisa M Poyer |
 | executive producer | "i" Robert Cole |
-| general manager | Steven Chaikelson |
-| marketing | Scott Walton Communications |
-| press representative | Don Summa |
 | producer | David Richenthal |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Amy Christopher |
+| Company Manager | Lisa M Poyer |
+| General Manager | Robert Cole Productions, Inc., Steven Chaikelson |
+| Marketing | Scott Walton Communications |
+| Press Representative | Don Summa, Jim Byk, John Wimbs, Richard Kornberg &amp; Associates, Tom D'Ambrosio |
 | Production Stage Manager | Grayson Meritt |
 | Stage Manager | Kelley Kirkpatrick, Laura Brown MacKinnon |
+| casting | Amy Christopher |
+| company manager | Lisa M Poyer |
+| general manager | Steven Chaikelson |
+| marketing | Scott Walton Communications |
+| press representative | Don Summa |
 | production stage manager | Grayson Meritt |
 | stage manager | Kelley Kirkpatrick |
 

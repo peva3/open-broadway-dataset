@@ -191,6 +191,9 @@ people:
       name: "Creative Battery"
       person_id: "20024"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
     - role: "production stage manager"
       name: "James W Gibbs"
       person_id: "52258"
@@ -200,6 +203,12 @@ people:
     - role: "stage manager"
       name: "Ruth Saunders"
       person_id: "97401"
+    - role: "company manager"
+      name: "Scott Wilcox"
+      person_id: "99086"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -212,6 +221,24 @@ people:
     - role: "Stage Manager"
       name: "Ruth Saunders"
       person_id: "97401"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Scott Wilcox"
+      person_id: "99086"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -505,16 +532,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Scott Wilcox |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Bill Evans &amp; Associates |
-| Marketing | HHC Marketing |
-| Press Representative | Jim Randolph |
 | Producer | Creative Battery |
-| advertising | Inc. Serino Coyne |
-| company manager | Scott Wilcox |
-| general manager | Ltd. 101 Productions |
 | producer | Creative Battery |
 | producer (by arrangement with) | Harley Medcalf |
 
@@ -522,9 +540,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Scott Wilcox |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Bill Evans &amp; Associates |
+| Marketing | HHC Marketing |
+| Press Representative | Jim Randolph |
 | Production Manager | Peter Fulbright, Tech Production Services, Inc. |
 | Production Stage Manager | James W Gibbs |
 | Stage Manager | Ruth Saunders |
+| advertising | Inc. Serino Coyne |
+| company manager | Scott Wilcox |
+| general manager | Ltd. 101 Productions |
 | production manager | Peter Fulbright |
 | production stage manager | James W Gibbs |
 | stage manager | Ruth Saunders |

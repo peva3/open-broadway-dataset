@@ -552,18 +552,45 @@ people:
       name: "TV Asahi"
       person_id: "102914"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "assistant stage manager"
       name: "John F Sullivan"
       person_id: "57424"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "associate general manager"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+    - role: "assistant company manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "company manager"
+      name: "Marcia Goldberg"
+      person_id: "72150"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
     - role: "stage manager"
       name: "Michael Pule"
       person_id: "79082"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "press associate"
+      name: "Stephen Pitalo"
+      person_id: "101370"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -576,6 +603,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "John F Sullivan"
       person_id: "57424"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Associate General Manager"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+    - role: "Company Manager"
+      name: "Marcia Goldberg"
+      person_id: "72150"
+    - role: "Assistant Company Manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Jim Sapp"
+      person_id: "55552"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Stephen Pitalo"
+      person_id: "101370"
+    - role: "Press Representative"
+      name: "Stefanie Kastel"
+      person_id: "pbp-stefaniekastel"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "violin"
       performer: "Alexander Vselensky"
@@ -1586,37 +1655,37 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Kimberly Kelley |
-| Associate General Manager | Joshua Rosenblum |
 | Associate Producer | Marc Routh, Perseus Productions, TV Asahi |
-| Casting | Johnson Liff Associates |
-| Company Manager | Marcia Goldberg |
-| General Manager | David, Strong, Warner, Inc. |
-| Marketing Consultant | Margery Singer |
-| Press Representative | Amy Jacobs, Aperture Public Relations, Chris Boneau, Jackie Green, Jim Sapp, Stefanie Kastel, Stephen Pitalo |
 | Producer | David, Strong, Warner, Inc., Jujamcyn Theaters, Paramount Pictures Corporation, Roger Berlind, Scott Rudin, The RFBV Group |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Kimberly Kelley |
-| associate general manager | Joshua Rosenblum |
 | associate producer | Marc Routh |
-| casting | Johnson Liff Associates |
-| company manager | Marcia Goldberg |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing consultant | Margery Singer |
-| press associate | Stephen Pitalo |
-| press representative | Boneau  Bryan Brown |
 | producer | Scott Rudin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Kimberly Kelley |
 | Assistant Stage Manager | John F Sullivan |
+| Associate General Manager | Joshua Rosenblum |
+| Casting | Johnson Liff Associates |
+| Company Manager | Marcia Goldberg |
+| General Manager | David, Strong, Warner, Inc. |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Amy Jacobs, Aperture Public Relations, Chris Boneau, Jackie Green, Jim Sapp, Stefanie Kastel, Stephen Pitalo |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Michael Pule |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Kimberly Kelley |
 | assistant stage manager | John F Sullivan |
+| associate general manager | Joshua Rosenblum |
+| casting | Johnson Liff Associates |
+| company manager | Marcia Goldberg |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing consultant | Margery Singer |
+| press associate | Stephen Pitalo |
+| press representative | Boneau  Bryan Brown |
 | production manager | Peter Fulbright |
 | production stage manager | Arthur Gaffin |
 | stage manager | Michael Pule |

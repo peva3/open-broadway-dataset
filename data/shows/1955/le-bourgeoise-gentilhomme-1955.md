@@ -253,6 +253,12 @@ people:
     - role: "stage manager"
       name: "Charles Bellin"
       person_id: "15966"
+    - role: "company manager"
+      name: "George A Perper"
+      person_id: "38262"
+    - role: "press representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -401,8 +407,6 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| company manager | George A Perper |
-| press representative | Michael Sweeley |
 | producer | S Hurok |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -410,6 +414,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| company manager | George A Perper |
+| press representative | Michael Sweeley |
 | stage manager | Charles Bellin |
 
 ## Orchestra

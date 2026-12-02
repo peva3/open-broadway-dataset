@@ -98,6 +98,9 @@ people:
       name: "Josephine Forrestal"
       person_id: "pbp-josephineforrestal"
   crew:
+    - role: "press representative"
+      name: "Diane Judge"
+      person_id: "23385"
     - role: "stage manager"
       name: "Michael Foley"
       person_id: "78667"
@@ -110,6 +113,12 @@ people:
     - role: "Stage Manager"
       name: "Michael Foley"
       person_id: "78667"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Press"
+      name: "Diane Judge"
+      person_id: "23385"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -235,18 +244,18 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press | Diane Judge |
-| Press Representative | Betty Lee Hunt |
 | Producer | Josephine Forrestal |
-| press representative | Diane Judge |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press | Diane Judge |
+| Press Representative | Betty Lee Hunt |
 | Production Stage Manager | Robert Linden |
 | Stage Manager | Michael Foley |
+| press representative | Diane Judge |
 | production stage manager | Robert Linden |
 | stage manager | Michael Foley |
 

@@ -143,15 +143,33 @@ people:
     - role: "production stage manager"
       name: "Edward McHugh"
       person_id: "28128"
+    - role: "press representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "company manager"
+      name: "Joseph Cohne"
+      person_id: "59493"
     - role: "assistant stage manager"
       name: "Joseph L Graham"
       person_id: "59741"
+    - role: "general manager"
+      name: "Thomas Hammond"
+      person_id: "104516"
     - role: "Production Stage Manager"
       name: "Edward McHugh"
       person_id: "28128"
     - role: "Assistant Stage Manager"
       name: "Joseph L Graham"
       person_id: "59741"
+    - role: "General Manager"
+      name: "Thomas Hammond"
+      person_id: "104516"
+    - role: "Company Manager"
+      name: "Joseph Cohne"
+      person_id: "59493"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -286,13 +304,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Joseph Cohne |
-| General Manager | Thomas Hammond |
-| Press Representative | Frank Goodman |
 | Producer | Armand Deutsch |
-| company manager | Joseph Cohne |
-| general manager | Thomas Hammond |
-| press representative | Frank Goodman |
 | producer | Armand Deutsch |
 
 ## Stage Crew
@@ -300,8 +312,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Joseph L Graham |
+| Company Manager | Joseph Cohne |
+| General Manager | Thomas Hammond |
+| Press Representative | Frank Goodman |
 | Production Stage Manager | Edward McHugh |
 | assistant stage manager | Joseph L Graham |
+| company manager | Joseph Cohne |
+| general manager | Thomas Hammond |
+| press representative | Frank Goodman |
 | production stage manager | Edward McHugh |
 
 ## Orchestra

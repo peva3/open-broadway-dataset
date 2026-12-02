@@ -290,15 +290,24 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "press associate"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "stage manager"
       name: "Elaine Anderson"
       person_id: "28842"
     - role: "production manager"
       name: "John Haggott"
       person_id: "57634"
+    - role: "press representative"
+      name: "Joseph Heidt"
+      person_id: "59664"
     - role: "assistant stage manager"
       name: "Peggy Opdycke"
       person_id: "88649"
+    - role: "company manager"
+      name: "Sara Stamm"
+      person_id: "98668"
     - role: "Production Manager"
       name: "John Haggott"
       person_id: "57634"
@@ -308,6 +317,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Peggy Opdycke"
       person_id: "88649"
+    - role: "Company Manager"
+      name: "Sara Stamm"
+      person_id: "98668"
+    - role: "Press Representative"
+      name: "Joseph Heidt"
+      person_id: "90523"
+    - role: "Press Associate"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -472,13 +490,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Sara Stamm |
-| Press Associate | Ben Kornzweig |
-| Press Representative | Joseph Heidt |
 | Producer | The Theatre Guild |
-| company manager | Sara Stamm |
-| press associate | Ben Kornzweig |
-| press representative | Joseph Heidt |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -486,9 +498,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Peggy Opdycke |
+| Company Manager | Sara Stamm |
+| Press Associate | Ben Kornzweig |
+| Press Representative | Joseph Heidt |
 | Production Manager | John Haggott |
 | Stage Manager | Elaine Anderson |
 | assistant stage manager | Peggy Opdycke |
+| company manager | Sara Stamm |
+| press associate | Ben Kornzweig |
+| press representative | Joseph Heidt |
 | production manager | John Haggott |
 | stage manager | Elaine Anderson |
 

@@ -477,6 +477,18 @@ people:
       name: "John Johnson"
       person_id: "57844"
   crew:
+    - role: "company manager"
+      name: "Christopher Taggart"
+      person_id: "18160"
+    - role: "general manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "associate company manager"
+      name: "Kendall Booher"
+      person_id: "63254"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -486,6 +498,39 @@ people:
     - role: "Stage Manager"
       name: "Jason Hindelang"
       person_id: "53129"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Company Manager"
+      name: "Christopher Taggart"
+      person_id: "18160"
+    - role: "Associate Company Manager"
+      name: "Kendall Booher"
+      person_id: "63254"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Matthew Troillett"
+      person_id: "pbp-matthewtroillett"
+    - role: "Press Representative"
+      name: "Scott Braun"
+      person_id: "pbp-scottbraun"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Company Manager"
+      name: "Kendall Booher"
+      person_id: "63254"
+    - role: "Assistant Company Manager"
+      name: "Tyler Siems"
+      person_id: "pbp-tylersiems"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -926,29 +971,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Tyler Siems |
-| Associate Company Manager | Kendall Booher |
-| Casting | Caparelliotis Casting |
-| Company Manager | Christopher Taggart, Kendall Booher |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Manager | Joey+Parnes+Productions |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Andy Snyder, Matthew Troillett, Rick Miramontez, Scott Braun |
 | Producer | Al Nocciolino, Anita Waxman, Daryl Roth, Eli Bush, Eric Falkenstein, Heni Koenigsberg, Jamie deRoy, Jane Bergère, Jay Alix &amp; Una Jackman, John Gore Organization, Jon B Platt, Len Blavatnik, Meredith Lynsey Schade, Peter May, Ruth Hendel, Scott M. Delman, Scott Rudin, Seth A. Goldstein, Spring Sirkin, Stephanie P McClelland, The Araca Group, True Love Productions, TulchinBartner Productions, Wendy Federman |
-| associate company manager | Kendall Booher |
-| company manager | Christopher Taggart |
 | executive producer | Sue Wagner |
-| general manager | Joey+Parnes+Productions |
 | producer | Anita Waxman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Tyler Siems |
+| Associate Company Manager | Kendall Booher |
+| Casting | Caparelliotis Casting |
+| Company Manager | Christopher Taggart, Kendall Booher |
+| General Manager | Joey+Parnes+Productions |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Andy Snyder, Matthew Troillett, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Jason Hindelang |
+| associate company manager | Kendall Booher |
+| company manager | Christopher Taggart |
+| general manager | Joey+Parnes+Productions |
 
 ## Orchestra
 

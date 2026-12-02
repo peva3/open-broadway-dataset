@@ -63,12 +63,36 @@ people:
       name: "Arthur Shafman International, Ltd."
       person_id: "pbp-arthurshafmaninternationalltd"
   crew:
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
     - role: "production stage manager"
       name: "Nancy T Finn"
       person_id: "83599"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Advertising"
+      name: "Interart"
+      person_id: "pbp-interart"
     - role: "Stage Manager"
       name: "Nancy T Finn"
       person_id: "83599"
+    - role: "General Manager"
+      name: "Christopher Dunlop"
+      person_id: "18059"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -253,20 +277,20 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Interart, Michael DeLuise |
-| General Manager | Christopher Dunlop, Joseph Harris |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Arthur Shafman International, Ltd. |
-| advertising | Michael DeLuise |
-| general manager | Joseph Harris |
-| general press representative | Jeffrey Richards Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart, Michael DeLuise |
+| General Manager | Christopher Dunlop, Joseph Harris |
+| General Press Representative | Jeffrey Richards Associates |
 | Stage Manager | Nancy T Finn |
+| advertising | Michael DeLuise |
+| general manager | Joseph Harris |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Nancy T Finn |
 
 ## Orchestra

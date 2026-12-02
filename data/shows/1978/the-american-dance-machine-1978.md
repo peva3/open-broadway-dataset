@@ -402,12 +402,30 @@ people:
       name: "The American Dance Machine"
       person_id: "pbp-theamericandancemachine"
   crew:
+    - role: "general press representative"
+      name: "Alpert  LeVine"
+      person_id: "4025"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "production stage manager"
       name: "Bob Tucker"
       person_id: "12169"
+    - role: "general manager"
+      name: "James Walsh"
+      person_id: "52272"
     - role: "Production Stage Manager"
       name: "Robert Tucker"
       person_id: "94909"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "General Press Representative"
+      name: "Alpert  LeVine"
+      person_id: "4025"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "Production Stage Manager"
       name: "Murray Gitlin"
       person_id: "83035"
@@ -674,14 +692,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| General Manager | James Walsh |
-| General Press Representative | Alpert  LeVine |
 | Original Producer | The American Dance Machine |
 | Producer | Gloria Hope Sher, Lee Theodore, Louis K Sher |
-| advertising | Ash  LeDonne |
-| general manager | James Walsh |
-| general press representative | Alpert  LeVine |
 | producer | Lee Theodore |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -689,7 +701,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| General Manager | James Walsh |
+| General Press Representative | Alpert  LeVine |
 | Production Stage Manager | Murray Gitlin, Robert Tucker |
+| advertising | Ash  LeDonne |
+| general manager | James Walsh |
+| general press representative | Alpert  LeVine |
 | production stage manager | Bob Tucker |
 
 ## Orchestra

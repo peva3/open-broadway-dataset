@@ -310,18 +310,63 @@ people:
       name: "Jill Furman"
       person_id: "pbp-jillfurman"
   crew:
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "company manager"
+      name: "Chris Morey"
+      person_id: "17745"
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "general manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
     - role: "stage manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
     - role: "Stage Manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "Casting"
+      name: "Howard Meltzer"
+      person_id: "pbp-howardmeltzer"
+    - role: "General Manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "Company Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Advertising"
+      name: "Rave Advertising"
+      person_id: "pbp-raveadvertising"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -736,27 +781,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
 | Associate Producer | Jill Furman, Rita Gam |
-| Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
-| Company Manager | Chris Morey |
-| General Manager | Peter Bogyo |
-| General Press Representative | The Publicity Office |
-| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Producer | Aaron Levy, Ben Sprecher, Bob Boyett, James Fantaci, Julian Schlossberg, Peter May, Roy Furman, Ted Tulchin |
 | associate producer | Rita Gam |
-| casting | Amy Schecter |
-| company manager | Chris Morey |
-| general manager | Peter Bogyo |
-| press representative | The Publicity Office |
 | producer | Ted Tulchin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Rave Advertising |
+| Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
+| Company Manager | Chris Morey |
+| General Manager | Peter Bogyo |
+| General Press Representative | The Publicity Office |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Production Stage Manager | Jane Grey-Jones |
 | Stage Manager | Robert Kellogg |
+| casting | Amy Schecter |
+| company manager | Chris Morey |
+| general manager | Peter Bogyo |
+| press representative | The Publicity Office |
 | production stage manager | Jane Grey |
 | stage manager | Robert Kellogg |
 

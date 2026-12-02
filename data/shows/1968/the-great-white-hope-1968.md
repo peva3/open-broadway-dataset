@@ -1017,9 +1017,21 @@ people:
       name: "Herman Levin"
       person_id: "46811"
   crew:
+    - role: "company manager"
+      name: "Edward A Blatt"
+      person_id: "27635"
     - role: "assistant stage manager"
       name: "Jerry Laws"
       person_id: "54963"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "general manager"
+      name: "Philip Adler"
+      person_id: "89649"
     - role: "stage manager"
       name: "Tom Ellis"
       person_id: "105375"
@@ -1035,6 +1047,18 @@ people:
     - role: "Stage Manager"
       name: "Tom Ellis"
       person_id: "105375"
+    - role: "General Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Company Manager"
+      name: "Edward A Blatt"
+      person_id: "27635"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1525,25 +1549,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Company Manager | Edward A Blatt |
-| General Manager | Philip Adler |
-| Press Representative | Martin Shwartz |
 | Producer | Herman Levin |
-| advertising | Lawrence Weiner And Associates |
-| company manager | Edward A Blatt |
-| general manager | Philip Adler |
-| press representative | Martin Shwartz |
 | producer | Herman Levin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Jerry Laws |
+| Company Manager | Edward A Blatt |
+| General Manager | Philip Adler |
+| Press Representative | Martin Shwartz |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Tom Ellis |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Jerry Laws |
+| company manager | Edward A Blatt |
+| general manager | Philip Adler |
+| press representative | Martin Shwartz |
 | production stage manager | William Dodds |
 | stage manager | Tom Ellis |
 

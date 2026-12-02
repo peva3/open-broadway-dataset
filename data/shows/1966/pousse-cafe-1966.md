@@ -487,12 +487,27 @@ people:
     - role: "stage manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "press representative"
+      name: "Midori Tsuji"
+      person_id: "79523"
     - role: "Production Stage Manager"
       name: "Henri Caubisens"
       person_id: "45897"
     - role: "Stage Manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Midori Tsuji"
+      person_id: "79523"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Press Representative"
+      name: "Dick Spittel"
+      person_id: "pbp-dickspittel"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -680,18 +695,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Monty Shaff |
-| Press Representative | Bill Doll, Dick Spittel, Midori Tsuji, Robert Ganshaw |
 | Producer | Guy de la Passardiere |
 | associate producer | Monty Shaff |
-| press representative | Midori Tsuji |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll, Dick Spittel, Midori Tsuji, Robert Ganshaw |
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | Herman Magidson |
+| press representative | Midori Tsuji |
 | production stage manager | Henri Caubisens |
 | stage manager | Herman Magidson |
 

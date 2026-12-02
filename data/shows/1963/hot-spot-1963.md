@@ -534,6 +534,9 @@ people:
       name: "John Herman"
       person_id: "57709"
   crew:
+    - role: "press representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
     - role: "stage manager"
       name: "Paul Davis"
       person_id: "87542"
@@ -555,6 +558,15 @@ people:
     - role: "Stage Manager"
       name: "David Bean"
       person_id: "21529"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -751,19 +763,19 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Sam Pagliaro |
-| General Manager | Joseph Harris |
-| Press Representative | Betty Lee Hunt |
 | Producer | John Herman, Lawrence Carr, Robert Fryer |
-| press representative | Betty Lee Hunt |
 | producer | John Herman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Sam Pagliaro |
+| General Manager | Joseph Harris |
+| Press Representative | Betty Lee Hunt |
 | Production Stage Manager | Robert Linden |
 | Stage Manager | David Bean, James Cresson, Jonathan Anderson, Paul Davis |
+| press representative | Betty Lee Hunt |
 | production stage manager | Robert Linden |
 | stage manager | Paul Davis |
 

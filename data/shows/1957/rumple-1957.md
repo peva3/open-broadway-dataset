@@ -418,6 +418,9 @@ people:
     - role: "production stage manager"
       name: "Edward Padula"
       person_id: "28192"
+    - role: "press representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
     - role: "Production Stage Manager"
       name: "Edward Padula"
       person_id: "28192"
@@ -427,6 +430,21 @@ people:
     - role: "Stage Manager"
       name: "Clayton Coots"
       person_id: "18927"
+    - role: "General Manager"
+      name: "Robert Rapport"
+      person_id: "94706"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "Press Representative"
+      name: "Maurice Turet"
+      person_id: "77242"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -626,17 +644,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Robert Rapport |
-| Press Representative | Bill Doll, Maurice Turet, Samuel J Friedman, Shirley Herz |
 | Producer | Michael Sloane, Paula Stone |
-| press representative | Samuel J Friedman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Robert Rapport |
+| Press Representative | Bill Doll, Maurice Turet, Samuel J Friedman, Shirley Herz |
 | Production Stage Manager | Edward Padula |
 | Stage Manager | Chet O'Brien, Clayton Coots |
+| press representative | Samuel J Friedman |
 | production stage manager | Edward Padula |
 | stage manager | Chet O'Brien |
 

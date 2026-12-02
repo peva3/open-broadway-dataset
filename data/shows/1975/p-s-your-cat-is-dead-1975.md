@@ -172,18 +172,36 @@ people:
       name: "Neal Du Brock"
       person_id: "84008"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Duncan Hoxworth"
       person_id: "25929"
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "general manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
     - role: "Production Stage Manager"
       name: "Mark Wright"
       person_id: "74847"
     - role: "Assistant Stage Manager"
       name: "Duncan Hoxworth"
       person_id: "25929"
+    - role: "General Manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -358,15 +376,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
 | Associate Producer | Neal Du Brock |
-| General Manager | Michael Kasdan |
-| General Press Representative | Betty Lee Hunt Associates, Inc. |
 | Producer | Charles Woodward, Richard Barr, Terry Spiegel |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Neal Du Brock |
-| general manager | Michael Kasdan |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Charles Woodward |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -374,9 +386,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Duncan Hoxworth |
+| General Manager | Michael Kasdan |
+| General Press Representative | Betty Lee Hunt Associates, Inc. |
 | Production Stage Manager | Mark Wright |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Duncan Hoxworth |
+| general manager | Michael Kasdan |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mark Wright |
 
 ## Orchestra

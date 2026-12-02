@@ -313,9 +313,18 @@ people:
       name: "Myles Spector"
       person_id: "83107"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "general press representative"
+      name: "David Lipsky"
+      person_id: "21997"
     - role: "production stage manager"
       name: "Lee Murray"
       person_id: "65687"
+    - role: "company manager"
+      name: "Morry Efron"
+      person_id: "81900"
     - role: "assistant stage manager"
       name: "William Pomeroy"
       person_id: "111325"
@@ -328,6 +337,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Colson"
       person_id: "93901"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "Morry Efron"
+      person_id: "81900"
+    - role: "General Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -494,16 +515,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Michael DeLuise |
 | Associate Producer | Christopher Rote, Eleanor Fortus, May Grindrod, Myles Spector |
-| Company Manager | Morry Efron |
-| General Manager | C Edwin Knill |
-| General Press Representative | David Lipsky |
 | Producer | George R Nice, Golden Eagle Productions, Inc., Milton Justice |
 | associate producer | Myles Spector |
-| company manager | Morry Efron |
-| general manager | C Edwin Knill |
-| general press representative | David Lipsky |
 | producer | George R Nice |
 | producer (in association with) | Ruth Hercolani |
 
@@ -511,9 +525,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Michael DeLuise |
 | Assistant Stage Manager | Robert Colson, William Pomeroy |
+| Company Manager | Morry Efron |
+| General Manager | C Edwin Knill |
+| General Press Representative | David Lipsky |
 | Production Stage Manager | Lee Murray |
 | assistant stage manager | William Pomeroy |
+| company manager | Morry Efron |
+| general manager | C Edwin Knill |
+| general press representative | David Lipsky |
 | production stage manager | Lee Murray |
 
 ## Orchestra

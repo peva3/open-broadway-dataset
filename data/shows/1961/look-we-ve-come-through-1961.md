@@ -118,6 +118,9 @@ people:
       name: "Frank Prince"
       person_id: "35865"
   crew:
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "stage manager"
       name: "Ian Cadenhead"
       person_id: "47901"
@@ -130,6 +133,9 @@ people:
     - role: "Stage Manager"
       name: "Ian Cadenhead"
       person_id: "47901"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -276,9 +282,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson |
 | Producer | Arnold Saint Subber, Frank Prince |
-| press representative | Harvey B Sabinson |
 | producer | Frank Prince |
 | producer (in association with) | Arnold Saint Subber |
 
@@ -286,8 +290,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson |
 | Production Stage Manager | Joseph Olney |
 | Stage Manager | Ian Cadenhead |
+| press representative | Harvey B Sabinson |
 | production stage manager | Joseph Olney |
 | stage manager | Ian Cadenhead |
 

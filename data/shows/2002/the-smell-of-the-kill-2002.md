@@ -245,12 +245,27 @@ people:
       name: "Cleveland Play House"
       person_id: "pbp-clevelandplayhouse"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "David Hyslop"
       person_id: "21874"
     - role: "assistant stage manager"
       name: "James Mountcastle"
       person_id: "51947"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "general manager"
+      name: "Roy Gabay+Theatrical Management"
+      person_id: "96535"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "William Cannon"
+      person_id: "110355"
     - role: "Production Manager"
       name: "Larry Morley"
       person_id: "64758"
@@ -260,6 +275,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Mountcastle"
       person_id: "51947"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Company Manager"
+      name: "William Cannon"
+      person_id: "110355"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Martine Sainvil"
+      person_id: "75400"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -463,19 +502,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Johnson Liff Associates |
-| Company Manager | William Cannon |
-| General Manager | Roy Gabay |
-| General Press Representative | Aperture Public Relations |
 | Original Producer | Cleveland Play House |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Martine Sainvil |
 | Producer | Elizabeth I McCann, Milton Maltz, Nelle Nugent, Tamar Maltz, USA OSTAR Theatricals |
-| advertising | Inc. Spotco |
-| casting | Johnson Liff Associates |
-| company manager | William Cannon |
-| general manager | Roy Gabay+Theatrical Management |
-| general press representative | Boneau  Bryan Brown |
 | producer | USA OSTAR Theatricals |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -483,10 +511,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | James Mountcastle |
+| Casting | Johnson Liff Associates |
+| Company Manager | William Cannon |
+| General Manager | Roy Gabay |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Martine Sainvil |
 | Production Manager | Larry Morley |
 | Production Stage Manager | David Hyslop |
+| advertising | Inc. Spotco |
 | assistant stage manager | James Mountcastle |
+| casting | Johnson Liff Associates |
+| company manager | William Cannon |
+| general manager | Roy Gabay+Theatrical Management |
+| general press representative | Boneau  Bryan Brown |
 | production stage manager | David Hyslop |
 
 ## Orchestra

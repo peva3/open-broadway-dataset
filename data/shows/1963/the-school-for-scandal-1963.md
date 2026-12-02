@@ -244,6 +244,24 @@ people:
     - role: "assistant stage manager"
       name: "Christina Warburg"
       person_id: "17881"
+    - role: "general press representative"
+      name: "David Rothenberg"
+      person_id: "22220"
+    - role: "company manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "press assistant"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "business manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
     - role: "Production Stage Manager"
       name: "Anthony Chardet"
       person_id: "6144"
@@ -253,6 +271,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Christina Warburg"
       person_id: "17881"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Business Manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
+    - role: "Company Manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "General Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
+    - role: "Press Assistant"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -455,21 +491,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Business Manager | Seymour Herscher |
-| Company Manager | Harold Kusell |
-| General Manager | Roy A Somlyo |
-| General Press Representative | David P Rothenberg |
 | Original Producer | Tennent Productions Ltd |
-| Press Assistant | Michael Alpert |
 | Producer | Alexander H Cohen |
-| advertising | Ingram Ash |
 | associate producer | Gabriel Katzka |
-| business manager | Seymour Herscher |
-| company manager | Harold Kusell |
-| general manager | Roy A Somlyo |
-| general press representative | David Rothenberg |
-| press assistant | Michael Alpert |
 | producer | Alexander H Cohen |
 | producer (original producer) | Tennent Productions Ltd |
 
@@ -477,9 +501,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Christina Warburg, Stanley Lloyd |
+| Business Manager | Seymour Herscher |
+| Company Manager | Harold Kusell |
+| General Manager | Roy A Somlyo |
+| General Press Representative | David P Rothenberg |
+| Press Assistant | Michael Alpert |
 | Production Stage Manager | Anthony Chardet |
+| advertising | Ingram Ash |
 | assistant stage manager | Christina Warburg |
+| business manager | Seymour Herscher |
+| company manager | Harold Kusell |
+| general manager | Roy A Somlyo |
+| general press representative | David Rothenberg |
+| press assistant | Michael Alpert |
 | production stage manager | Anthony Chardet |
 
 ## Orchestra

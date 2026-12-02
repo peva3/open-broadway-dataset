@@ -138,15 +138,27 @@ people:
     - role: "assistant stage manager"
       name: "Marjorie Winfield"
       person_id: "74522"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Assistant Stage Manager"
       name: "Marjorie Winfield"
       person_id: "74522"
     - role: "Production Stage Manager"
       name: "Paul Foley"
       person_id: "87606"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -287,11 +299,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Press Representative | Nat N Dorfman |
 | Producer | Arthur Schwartz |
-| business manager | Victor Samrock |
-| press representative | Nat Dorfman |
 | producer | Arthur Schwartz |
 
 ## Stage Crew
@@ -299,8 +307,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Marjorie Winfield |
+| Business Manager | Victor Samrock |
+| Press Representative | Nat N Dorfman |
 | Production Stage Manager | Paul Foley |
 | assistant stage manager | Marjorie Winfield |
+| business manager | Victor Samrock |
+| press representative | Nat Dorfman |
 | production stage manager | Paul A Foley |
 
 ## Orchestra

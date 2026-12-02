@@ -181,9 +181,18 @@ people:
       name: "Donald Wolin"
       person_id: "24409"
   crew:
+    - role: "general manager"
+      name: "Forrest Haring"
+      person_id: "34440"
     - role: "assistant stage manager"
       name: "Geoffrey Barr"
       person_id: "38179"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "assistant press representative"
+      name: "Johanna Grant"
+      person_id: "56693"
     - role: "stage manager"
       name: "Philippa Hastings"
       person_id: "89883"
@@ -193,6 +202,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Geoffrey Barr"
       person_id: "38179"
+    - role: "General Manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Assistant Press Representative"
+      name: "Johanna Grant"
+      person_id: "56693"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -356,13 +377,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Johanna Grant |
-| General Manager | Forrest C Haring |
-| Press Representative | James D Proctor, Lewis Harmon |
 | Producer | Donald Wolin |
-| assistant press representative | Johanna Grant |
-| general manager | Forrest Haring |
-| press representative | James D Proctor |
 | producer | Donald Wolin |
 | producer (in association with) | Donald Flamm |
 
@@ -370,9 +385,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Johanna Grant |
 | Assistant Stage Manager | Geoffrey Barr |
+| General Manager | Forrest C Haring |
+| Press Representative | James D Proctor, Lewis Harmon |
 | Stage Manager | Philippa Hastings |
+| assistant press representative | Johanna Grant |
 | assistant stage manager | Geoffrey Barr |
+| general manager | Forrest Haring |
+| press representative | James D Proctor |
 | stage manager | Philippa Hastings |
 
 ## Orchestra

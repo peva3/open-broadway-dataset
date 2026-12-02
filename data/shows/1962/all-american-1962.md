@@ -705,12 +705,33 @@ people:
       name: "Edward Padula"
       person_id: "28192"
   crew:
+    - role: "press"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "company manager"
+      name: "David Lawlor"
+      person_id: "21963"
+    - role: "press representative"
+      name: "Dick Williams"
+      person_id: "23544"
     - role: "production manager"
       name: "Duane Camp"
       person_id: "25859"
+    - role: "assistant company manager"
+      name: "Frank Hopkins"
+      person_id: "35572"
     - role: "assistant stage manager"
       name: "Fred Kimbrough"
       person_id: "36498"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "press assistant"
+      name: "Midori Tsuji"
+      person_id: "79523"
     - role: "Production Manager"
       name: "Duane Camp"
       person_id: "25859"
@@ -723,6 +744,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Bakanic"
       person_id: "93732"
+    - role: "General Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "Company Manager"
+      name: "David Lawlor"
+      person_id: "21963"
+    - role: "Assistant Company Manager"
+      name: "Frank Hopkins"
+      person_id: "35572"
+    - role: "General Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Press Representative"
+      name: "Dick Williams"
+      person_id: "23544"
+    - role: "Press Assistant"
+      name: "Midori Tsuji"
+      person_id: "79523"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -984,21 +1029,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Assistant Company Manager | Frank Hopkins |
-| Company Manager | David Lawlor |
-| General Manager | Michael Goldreyer |
-| General Press Representative | Bill Doll |
-| Press Assistant | Midori Tsuji |
-| Press Representative | Dick Williams, Robert Ganshaw |
 | Producer | Edward Padula |
-| advertising | Ingram Ash |
-| assistant company manager | Frank Hopkins |
-| company manager | David Lawlor |
-| general manager | Michael Goldreyer |
-| press | Bill Doll |
-| press assistant | Midori Tsuji |
-| press representative | Dick Williams |
 | producer | Edward Padula |
 | producer (in association with) | L Slade Brown |
 
@@ -1006,10 +1037,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Assistant Company Manager | Frank Hopkins |
 | Assistant Stage Manager | Fred Kimbrough, Robert Bakanic |
+| Company Manager | David Lawlor |
+| General Manager | Michael Goldreyer |
+| General Press Representative | Bill Doll |
+| Press Assistant | Midori Tsuji |
+| Press Representative | Dick Williams, Robert Ganshaw |
 | Production Manager | Duane Camp |
 | Stage Manager | George Wagner |
+| advertising | Ingram Ash |
+| assistant company manager | Frank Hopkins |
 | assistant stage manager | Fred Kimbrough |
+| company manager | David Lawlor |
+| general manager | Michael Goldreyer |
+| press | Bill Doll |
+| press assistant | Midori Tsuji |
+| press representative | Dick Williams |
 | production manager | Duane Camp |
 
 ## Orchestra

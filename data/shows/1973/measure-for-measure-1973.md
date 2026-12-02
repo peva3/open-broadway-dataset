@@ -236,9 +236,18 @@ people:
     - role: "production stage manager"
       name: "Peter B Mumford"
       person_id: "89005"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Production Stage Manager"
       name: "Peter B Mumford"
       person_id: "89005"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -399,16 +408,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | City Center |
-| press representative | Sol Jacobson |
 | producer | John Houseman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Peter B Mumford |
+| press representative | Sol Jacobson |
 | production stage manager | Peter B Mumford |
 
 ## Orchestra

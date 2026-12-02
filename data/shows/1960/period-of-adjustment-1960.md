@@ -193,6 +193,18 @@ people:
     - role: "stage manager"
       name: "Arthur Marlowe"
       person_id: "7171"
+    - role: "company manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "general press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
     - role: "production stage manager"
       name: "William Chambers"
       person_id: "110378"
@@ -202,6 +214,24 @@ people:
     - role: "Stage Manager"
       name: "Arthur Marlowe"
       person_id: "7171"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -385,24 +415,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Arthur Waxman |
-| General Manager | Joseph Harris |
-| General Press Representative | Harvey B Sabinson |
-| Press Representative | David Powers, Lila Glaser King, Ted Goldsmith |
 | Producer | Cheryl Crawford |
 | assistant to the producer | Richard R Chandler |
-| company manager | Arthur Waxman |
-| general manager | Joseph Harris |
-| general press representative | Harvey B Sabinson |
-| press representative | David Powers |
 | producer | Cheryl Crawford |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Arthur Waxman |
+| General Manager | Joseph Harris |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | David Powers, Lila Glaser King, Ted Goldsmith |
 | Production Stage Manager | William Chambers |
 | Stage Manager | Arthur Marlowe |
+| company manager | Arthur Waxman |
+| general manager | Joseph Harris |
+| general press representative | Harvey B Sabinson |
+| press representative | David Powers |
 | production stage manager | William Chambers |
 | stage manager | Arthur Marlowe |
 

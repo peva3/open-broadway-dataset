@@ -125,6 +125,21 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "company manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
+    - role: "marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "stage manager"
       name: "Thomas Vowles"
       person_id: "104794"
@@ -134,6 +149,27 @@ people:
     - role: "Stage Manager"
       name: "Thomas Vowles"
       person_id: "104794"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra:
     - instrument: "piccolo"
       performer: "Andy Findon"
@@ -404,19 +440,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Company Manager | Brig Berney |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | Philip+Rinaldi+Publicity |
-| Marketing | Leanne Schanzer Promotions |
 | Original Producer | National Theatre |
-| Press Representative | Barbara Carroll, Philip Rinaldi |
 | Producer | Bill Kenwright, Thelma Holt |
-| advertising | Jon Bierman |
-| company manager | Brig Berney |
-| general manager richards / climan, inc. | Tamar Climan |
-| marketing | Leanne Schanzer Promotions |
-| press representative | Philip+Rinaldi+Publicity |
 | producer | Bill Kenwright |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original) | Britain |
@@ -425,7 +450,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Brig Berney |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Marketing | Leanne Schanzer Promotions |
+| Press Representative | Barbara Carroll, Philip Rinaldi |
 | Stage Manager | David Hyslop, Thomas Vowles |
+| advertising | Jon Bierman |
+| company manager | Brig Berney |
+| general manager richards / climan, inc. | Tamar Climan |
+| marketing | Leanne Schanzer Promotions |
+| press representative | Philip+Rinaldi+Publicity |
 | stage manager | Thomas Vowles |
 
 ## Orchestra

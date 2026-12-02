@@ -437,15 +437,51 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "company manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Milt Commons"
       person_id: "80041"
+    - role: "press representative"
+      name: "Owen Levy"
+      person_id: "86420"
     - role: "Production Stage Manager"
       name: "Milt Commons"
       person_id: "80041"
     - role: "Stage Manager"
       name: "Bethe Ward"
       person_id: "10365"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Company Manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Owen Levy"
+      person_id: "86420"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -663,19 +699,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Johnson Liff Associates |
-| Company Manager | Leo K Cohen |
-| General Manager | Max Allentuck |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Owen Levy |
 | Producer | Center Theatre Group, The Shubert Organization |
-| advertising | Ash  LeDonne |
-| casting | Johnson Liff Associates |
-| company manager | Leo K Cohen |
-| general manager | Max Allentuck |
-| general press representative | Merle Debuskey |
-| press representative | Owen Levy |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Lou Adler |
 
@@ -683,8 +707,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Johnson Liff Associates |
+| Company Manager | Leo K Cohen |
+| General Manager | Max Allentuck |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Owen Levy |
 | Production Stage Manager | Milt Commons |
 | Stage Manager | Bethe Ward |
+| advertising | Ash  LeDonne |
+| casting | Johnson Liff Associates |
+| company manager | Leo K Cohen |
+| general manager | Max Allentuck |
+| general press representative | Merle Debuskey |
+| press representative | Owen Levy |
 | production stage manager | Milt Commons |
 
 ## Orchestra

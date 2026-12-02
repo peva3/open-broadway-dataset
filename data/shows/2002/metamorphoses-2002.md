@@ -356,9 +356,15 @@ people:
     - role: "sub-assistant stage manager"
       name: "Brendan Smith"
       person_id: "12744"
+    - role: "company manager"
+      name: "Cheryl Dennis"
+      person_id: "17497"
     - role: "production stage manager"
       name: "Debra A Acquavella"
       person_id: "22721"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Debra A Acquavella"
       person_id: "22721"
@@ -368,6 +374,24 @@ people:
     - role: "Sub-Assistant Stage Manager"
       name: "Brendan Smith"
       person_id: "12744"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Company Manager"
+      name: "Cheryl Dennis"
+      person_id: "17497"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Charles M. Turner III"
       person_id: "16671"
@@ -982,15 +1006,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Cheryl Dennis |
-| General Manager | Roy Gabay |
-| General Press Representative | Richard Kornberg &amp; Associates |
 | Original Producer | Lookingglass Theatre Company |
-| Press Representative | Don Summa, Tom D'Ambrosio |
 | Producer | Allan S. Gordon, Dede Harris, Elan McAllister, Jane Bergère, Morton Swinsky, Randall L Wreghitt, Robyn Goodman, Roy Gabay, Ruth Hendel, Sharon Karmazin |
-| advertising | Inc. Serino Coyne |
-| company manager | Cheryl Dennis |
 | producer | Randall L Wreghitt |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Second Stage Theatre |
 | producer (original producer) | Lookingglass Theatre Company |
@@ -999,9 +1016,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Cheryl Dennis |
+| General Manager | Roy Gabay |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Press Representative | Don Summa, Tom D'Ambrosio |
 | Production Stage Manager | Charles M. Turner III, Debra A Acquavella |
 | Stage Manager | Anjali Bidani, Heather Fields |
 | Sub-Assistant Stage Manager | Brendan Smith |
+| advertising | Inc. Serino Coyne |
+| company manager | Cheryl Dennis |
 | production stage manager | Debra A Acquavella |
 | stage manager | Anjali Bidani |
 | sub-assistant stage manager | Brendan Smith |

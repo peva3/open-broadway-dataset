@@ -661,9 +661,24 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Amy Pell"
       person_id: "4416"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "company manager"
+      name: "Edwin Blacker"
+      person_id: "28436"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "assistant stage manager"
       name: "Sarah Whitham"
       person_id: "98824"
@@ -679,6 +694,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sarah Whitham"
       person_id: "98824"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Charlene Harrington"
+      person_id: "pbp-charleneharrington"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "Edwin Blacker"
+      person_id: "28436"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
     - role: "Assistant Stage Manager"
       name: "Donnis Honeycutt"
       person_id: "24501"
@@ -1178,19 +1217,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Don Josephson, Fred Golden |
-| Casting | Hughes / Moss Casting |
-| Company Manager | Edwin Blacker |
 | Coordinating Producer | Charlene Harrington |
-| General Manager | C Edwin Knill, Charlene Harrington |
-| General Press Representative | Jeffrey Richards Associates |
 | Original Producer | The American National Theatre and Academy, The John F. Kennedy Center for the Performing Arts |
 | Producer | Alfred De Liagre, Jr., André Pastoria, Donald R. Seawell, John Mauceri, Roger L Stevens |
-| advertising | Ash  LeDonne |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Edwin Blacker |
-| general manager | C Edwin Knill |
-| general press representative | Jeffrey Richards Associates |
 | producer | Roger L Stevens |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1198,10 +1227,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Don Josephson, Fred Golden |
 | Assistant Stage Manager | Donnis Honeycutt, Sarah Whitham |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Edwin Blacker |
+| General Manager | C Edwin Knill, Charlene Harrington |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Amy Pell |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Sarah Whitham |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Edwin Blacker |
+| general manager | C Edwin Knill |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | William Dodds |
 | stage manager | Amy Pell |
 

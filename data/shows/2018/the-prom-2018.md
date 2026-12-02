@@ -646,6 +646,18 @@ people:
       name: "Elizabeth Armstrong"
       person_id: "pbp-elizabetharmstrong"
   crew:
+    - role: "casting"
+      name: "Bethany Knox"
+      person_id: "10359"
+    - role: "general manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Bethany Knox"
+      person_id: "10359"
     - role: "Production Stage Manager"
       name: "Glynn David Turner"
       person_id: "41180"
@@ -655,6 +667,57 @@ people:
     - role: "Assistant Stage Manager"
       name: "Luke Anderson"
       person_id: "pbp-lukeanderson"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Manager"
+      name: "Lane Marsh"
+      person_id: "64572"
+    - role: "General Manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Associate General Manager"
+      name: "Nick Ginsberg"
+      person_id: "pbp-nickginsberg"
+    - role: "Company Manager"
+      name: "Marc Borsak"
+      person_id: "71983"
+    - role: "Assistant Company Manager"
+      name: "Alexandra Wolfe"
+      person_id: "pbp-alexandrawolfe"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Levi Jacobson"
+      person_id: "pbp-levijacobson"
+    - role: "Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing Direction"
+      name: "On the Rialto"
+      person_id: "86069"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Marketing Partnerships"
+      name: "Rose Polidoro"
+      person_id: "96210"
+    - role: "Company Manager"
+      name: "Ashley Berman"
+      person_id: "7467"
+    - role: "Press Representative"
+      name: "Lauren Duffy"
+      person_id: "pbp-laurenduffy"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -1492,8 +1555,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Originating Producer | Alliance Theatre |
+| Producer | Armstrong-Manocherian, Bill Damaschke, Cliff Hopkins, Don &amp; Nancy Ross, Dori Berinstein, Elizabeth Armstrong, Fahs Productions, Fakler-Silver, Fox Theatricals-Mosbacher-Lonow, InStone Productions/Arment-Tackel, Jack Lane, James &amp; Catherine Berges, Jane Dubin, Joe Grandy, John Gore Organization, Kimberlee Garris, Kuhlman-Ketner/Wallace-ATxRandomProductions, Larry &amp; Elizabeth Lenke/Elizabeth L. Green, Lisa Morris, Masie Productions, Mike Kriak, Nancy &amp; Ken Kranzberg/David Lyons, Natasha Davison, Nelda Yaw Buckman, Palitz-Stern-Smedes, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Rosalind Productions, Inc., Seth A. Goldstein, Stephen &amp; Heidi Disante, Terry Schnuck, The Shubert Organization, Three Belles &amp; a Bob, Vivek Shah |
+| producer | Nelda Sue Yaw |
+| producer (in association with) | Reagan Silber |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | AKA |
 | Assistant Company Manager | Alexandra Wolfe |
+| Assistant Stage Manager | Luke Anderson |
 | Associate General Manager | Nick Ginsberg |
 | Casting | Bethany Knox, Telsey + Company |
 | Company Manager | Ashley Berman, Marc Borsak |
@@ -1502,21 +1575,11 @@ No guest appearances recorded.
 | General Press Representative | Polk &amp; Co. |
 | Marketing Direction | On the Rialto |
 | Marketing Partnerships | Rose Polidoro |
-| Originating Producer | Alliance Theatre |
 | Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Levi Jacobson, Matt Polk |
-| Producer | Armstrong-Manocherian, Bill Damaschke, Cliff Hopkins, Don &amp; Nancy Ross, Dori Berinstein, Elizabeth Armstrong, Fahs Productions, Fakler-Silver, Fox Theatricals-Mosbacher-Lonow, InStone Productions/Arment-Tackel, Jack Lane, James &amp; Catherine Berges, Jane Dubin, Joe Grandy, John Gore Organization, Kimberlee Garris, Kuhlman-Ketner/Wallace-ATxRandomProductions, Larry &amp; Elizabeth Lenke/Elizabeth L. Green, Lisa Morris, Masie Productions, Mike Kriak, Nancy &amp; Ken Kranzberg/David Lyons, Natasha Davison, Nelda Yaw Buckman, Palitz-Stern-Smedes, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Rosalind Productions, Inc., Seth A. Goldstein, Stephen &amp; Heidi Disante, Terry Schnuck, The Shubert Organization, Three Belles &amp; a Bob, Vivek Shah |
-| casting | Bethany Knox |
-| general manager | Foresight Theatrical |
-| producer | Nelda Sue Yaw |
-| producer (in association with) | Reagan Silber |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Luke Anderson |
 | Production Stage Manager | Glynn David Turner |
 | Stage Manager | Peyton Taylor Becker |
+| casting | Bethany Knox |
+| general manager | Foresight Theatrical |
 
 ## Orchestra
 

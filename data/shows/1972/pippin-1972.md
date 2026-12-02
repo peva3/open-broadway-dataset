@@ -449,9 +449,27 @@ people:
       name: "Stuart Ostrow"
       person_id: "101861"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
     - role: "stage manager"
       name: "Lola Shumlin"
       person_id: "68439"
+    - role: "casting consultant"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "assistant to the general managers"
+      name: "Nancy Simmons"
+      person_id: "83590"
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -464,12 +482,42 @@ people:
     - role: "Stage Manager"
       name: "Paul Phillips"
       person_id: "87907"
+    - role: "Casting Consultant"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Assistant to the General Managers"
+      name: "Nancy Simmons"
+      person_id: "83590"
+    - role: "General Press Representative"
+      name: "Solters / Sabinson / Roskin Inc."
+      person_id: "pbp-solterssabinsonroskininc"
+    - role: "Press Representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Advertising"
+      name: "Jeffrey Ash"
+      person_id: "pbp-jeffreyash"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Production Stage Manager"
       name: "Edward Preston"
       person_id: "28222"
     - role: "Stage Manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
   orchestra:
     - instrument: "woodwinds"
       performer: "Daniel Trimboli"
@@ -1213,27 +1261,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, Jeffrey Ash, The Blaine Thompson Agency |
-| Assistant to the General Managers | Nancy Simmons |
-| Casting Consultant | Michael Shurtleff |
-| General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | Solters / Sabinson / Roskin Inc. |
-| Press Representative | Cheryl Sue Dolby, Milly Schoenbaum |
 | Producer | Stuart Ostrow |
-| advertising | Ingram Ash |
-| assistant to the general managers | Nancy Simmons |
-| casting consultant | Michael Shurtleff |
-| general manager | Joseph Harris |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Cheryl Sue Dolby |
 | producer | Stuart Ostrow |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, Jeffrey Ash, The Blaine Thompson Agency |
+| Assistant to the General Managers | Nancy Simmons |
+| Casting Consultant | Michael Shurtleff |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Solters / Sabinson / Roskin Inc. |
+| Press Representative | Cheryl Sue Dolby, Milly Schoenbaum |
 | Production Stage Manager | Edward Preston, Phil Friedman |
 | Stage Manager | Herman Magidson, Lola Shumlin, Paul Phillips |
+| advertising | Ingram Ash |
+| assistant to the general managers | Nancy Simmons |
+| casting consultant | Michael Shurtleff |
+| general manager | Joseph Harris |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Cheryl Sue Dolby |
 | production stage manager | Phil Friedman |
 | stage manager | Lola Shumlin |
 

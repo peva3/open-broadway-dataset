@@ -214,9 +214,24 @@ people:
     - role: "stage manager"
       name: "Clifford Cothren"
       person_id: "19065"
+    - role: "general press representative"
+      name: "Dick Weaver"
+      person_id: "23542"
+    - role: "casting consultant"
+      name: "Jane Broder"
+      person_id: "52490"
     - role: "production stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
+    - role: "press assistant"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "company manager"
+      name: "Richard Seader"
+      person_id: "93132"
     - role: "assistant stage manager"
       name: "William Hawley"
       person_id: "110828"
@@ -226,6 +241,15 @@ people:
     - role: "Stage Manager"
       name: "Clifford Cothren"
       person_id: "19065"
+    - role: "Casting Consultant"
+      name: "Jane Broder"
+      person_id: "52490"
+    - role: "Company Manager"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "General Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -500,24 +524,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting Consultant | Jane Broder |
-| Company Manager | Richard Seader |
-| General Press Representative | Arthur Cantor |
 | Producer | Kermit Bloomgarden |
-| casting consultant | Jane Broder |
-| company manager | Richard Seader |
-| general press representative | Dick Weaver |
-| press assistant | Mary Bryant |
-| press representative | Merle Debuskey |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting Consultant | Jane Broder |
+| Company Manager | Richard Seader |
+| General Press Representative | Arthur Cantor |
 | Production Stage Manager | Kermit Kegley |
 | Stage Manager | Clifford Cothren |
 | assistant stage manager | William Hawley |
+| casting consultant | Jane Broder |
+| company manager | Richard Seader |
+| general press representative | Dick Weaver |
+| press assistant | Mary Bryant |
+| press representative | Merle Debuskey |
 | production stage manager | Kermit Kegley |
 | stage manager | Clifford Cothren |
 

@@ -84,6 +84,15 @@ people:
     - role: "production stage manager"
       name: "Alan Coleridge"
       person_id: "1787"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "associate general manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
     - role: "stage manager"
       name: "Tom Urban"
       person_id: "105655"
@@ -93,6 +102,15 @@ people:
     - role: "Stage Manager"
       name: "Tom Urban"
       person_id: "105655"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Associate General Manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -214,14 +232,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate General Manager | Seymour Herscher |
-| General Manager | Roy A Somlyo |
-| Press Representative | David Powers |
 | Producer | Alexander H Cohen, Bernard Delfont |
 | assistant to the producer | Julie Hughes |
-| associate general manager | Seymour Herscher |
-| general manager | Roy A Somlyo |
-| press representative | David Powers |
 | producer | Bernard Delfont |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -229,8 +241,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate General Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| Press Representative | David Powers |
 | Production Stage Manager | Alan Coleridge |
 | Stage Manager | Tom Urban |
+| associate general manager | Seymour Herscher |
+| general manager | Roy A Somlyo |
+| press representative | David Powers |
 | production stage manager | Alan Coleridge |
 | stage manager | Tom Urban |
 

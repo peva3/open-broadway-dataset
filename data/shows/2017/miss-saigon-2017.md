@@ -802,6 +802,15 @@ people:
       name: "Thomas Schönberg"
       person_id: "pbp-thomasschonberg"
   crew:
+    - role: "casting"
+      name: "Merri Sugarman"
+      person_id: "78282"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Merri Sugarman"
+      person_id: "78282"
     - role: "Production Manager"
       name: "Kevin Broomell"
       person_id: "pbp-kevinbroomell"
@@ -817,6 +826,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Raynelle Wright"
       person_id: "pbp-raynellewright"
+    - role: "Associate General Manager"
+      name: "Matt Eastaugh"
+      person_id: "pbp-matteastaugh"
+    - role: "Company Manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
+    - role: "Assistant Company Manager"
+      name: "Ben Finn"
+      person_id: "pbp-benfinn"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Assistant Stage Manager"
       name: "Cate Agis"
       person_id: "pbp-cateagis"
@@ -1560,28 +1593,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Ben Finn |
-| Associate General Manager | Matt Eastaugh |
-| Casting | Merri Sugarman, The TRC Company |
-| Company Manager | Cathy Kwon |
-| Digital Marketing | Situation Interactive |
 | Executive Producer | Nicholas Allott, Seth Sklar Heyn, Thomas Schönberg |
-| General Press Representative | The Publicity Office |
-| Press Representative | Marc Thibodeau, Michael S Borowski |
 | Producer | Cameron Mackintosh |
-| casting | Merri Sugarman |
 | producer | Cameron Mackintosh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Ben Finn |
 | Assistant Production Manager | Andrea Torres |
 | Assistant Stage Manager | Cate Agis, Raynelle Wright |
+| Associate General Manager | Matt Eastaugh |
+| Casting | Merri Sugarman, The TRC Company |
+| Company Manager | Cathy Kwon |
+| Digital Marketing | Situation Interactive |
+| General Press Representative | The Publicity Office |
+| Press Representative | Marc Thibodeau, Michael S Borowski |
 | Production Manager | Kevin Broomell |
 | Production Stage Manager | Davin De Santis |
 | Stage Manager | Michelle Heller |
+| casting | Merri Sugarman |
 
 ## Orchestra
 

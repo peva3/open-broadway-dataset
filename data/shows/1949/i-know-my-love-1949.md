@@ -268,12 +268,21 @@ people:
       name: "John C Wilson"
       person_id: "57054"
   crew:
+    - role: "press representative"
+      name: "Carlton Miles"
+      person_id: "14568"
     - role: "stage manager"
       name: "Charva Chester"
       person_id: "17421"
+    - role: "company manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
     - role: "associate stage manager"
       name: "Roy Johnson"
       person_id: "96556"
+    - role: "casting"
+      name: "Sherlee Weingarten"
+      person_id: "99779"
     - role: "Stage Manager"
       name: "Charva Chester"
       person_id: "17421"
@@ -283,6 +292,18 @@ people:
     - role: "Associate Stage Manager"
       name: "Roy Johnson"
       person_id: "96556"
+    - role: "Casting"
+      name: "Sherlee Weingarten"
+      person_id: "99779"
+    - role: "General Manager for John C. Wilson"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
+    - role: "Press Representative"
+      name: "Carlton Miles"
+      person_id: "14568"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -513,14 +534,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Sherlee Weingarten |
-| Company Manager | Lawrence Farrell |
-| General Manager for John C. Wilson | C Edwin Knill |
-| Press Representative | Carlton Miles |
 | Producer | John C Wilson, The Theatre Guild |
-| casting | Sherlee Weingarten |
-| company manager | Lawrence Farrell |
-| press representative | Carlton Miles |
 | producer | John C Wilson |
 
 ## Stage Crew
@@ -528,8 +542,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Stage Manager | Charles Bowden, Roy Johnson |
+| Casting | Sherlee Weingarten |
+| Company Manager | Lawrence Farrell |
+| General Manager for John C. Wilson | C Edwin Knill |
+| Press Representative | Carlton Miles |
 | Stage Manager | Charva Chester |
 | associate stage manager | Roy Johnson |
+| casting | Sherlee Weingarten |
+| company manager | Lawrence Farrell |
+| press representative | Carlton Miles |
 | stage manager | Charva Chester |
 
 ## Orchestra

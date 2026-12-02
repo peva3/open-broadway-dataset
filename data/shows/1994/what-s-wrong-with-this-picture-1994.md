@@ -267,18 +267,60 @@ people:
       name: "Ruth Kalkstein"
       person_id: "97248"
   crew:
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
     - role: "stage manager"
       name: "Barnaby Harris"
       person_id: "8450"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Marc Routh"
+      person_id: "72048"
     - role: "production stage manager"
       name: "Michael Ritchie"
       person_id: "79112"
+    - role: "company manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Michael Ritchie"
       person_id: "79112"
     - role: "Stage Manager"
       name: "Barnaby Harris"
       person_id: "8450"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "General Manager"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "General Manager"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "Company Manager"
+      name: "Laura Green"
+      person_id: "64914"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -460,20 +502,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Ruth Kalkstein |
-| Casting | Amy Schecter, Stuart Howard |
-| Company Manager | Laura Green, Sammy Ledbetter |
-| General Manager | Marc Routh, Richard Frankel |
-| Marketing | Leanne Schanzer Promotions |
-| Press Representative | Aperture Public Relations |
 | Producer | Al Nocciolino, Betsy Dollinger, David Stone, The Booking Office, Inc |
-| advertising | Inc. Serino Coyne |
 | associate producer | Ruth Kalkstein |
-| casting | Amy Schecter |
-| company manager | Sammy Ledbetter |
-| general manager | Marc Routh |
-| press representative | Boneau  Bryan Brown |
 | producer | David Stone |
 | producer (in association with) | Ted Snowdon |
 
@@ -481,8 +512,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Laura Green, Sammy Ledbetter |
+| General Manager | Marc Routh, Richard Frankel |
+| Marketing | Leanne Schanzer Promotions |
+| Press Representative | Aperture Public Relations |
 | Production Stage Manager | Michael Ritchie |
 | Stage Manager | Barnaby Harris |
+| advertising | Inc. Serino Coyne |
+| casting | Amy Schecter |
+| company manager | Sammy Ledbetter |
+| general manager | Marc Routh |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Michael Ritchie |
 | stage manager | Barnaby Harris |
 

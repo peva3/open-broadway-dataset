@@ -686,9 +686,30 @@ people:
       name: "Lauren Mitchell"
       person_id: "65083"
   crew:
+    - role: "assistant company manager"
+      name: "Alissa Zulvergold"
+      person_id: "3618"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "assistant stage manager"
       name: "Brian Bogin"
       person_id: "12805"
+    - role: "marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "company manager"
+      name: "Doug Rodgers"
+      person_id: "25606"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general manager"
+      name: "Steven H David"
+      person_id: "101655"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
     - role: "Production Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
@@ -698,6 +719,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "Steven H David"
+      person_id: "101655"
+    - role: "Company Manager"
+      name: "Doug Rodgers"
+      person_id: "25606"
+    - role: "Assistant Company Manager"
+      name: "Tim Hurley"
+      person_id: "pbp-timhurley"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Sandra Carlson"
+      person_id: "98469"
+    - role: "Company Manager"
+      name: "Alissa Zulvergold"
+      person_id: "3618"
   orchestra:
     - instrument: "percussion"
       performer: "\"ii\" Bill Hayes"
@@ -1069,28 +1129,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Tim Hurley |
 | Associate Producer | Silverman Partners, William J. Kenney |
-| Casting | The TRC Company |
-| Company Manager | Alissa Zulvergold, Doug Rodgers, Sandra Carlson |
 | Consulting Producer | Lauren Mitchell |
 | Executive Producer | Dodger Management Group, Jennifer F Vaughan, Mimi Intagliata, Sally Campbell Morse, Staci Levine, Steven H David |
-| General Manager | Steven H David |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Dodger Marketing |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Heath Schwartz, Susanne Tighe |
 | Producer | Joop Van+Den+Ende, Michael Watt, NCJ Productions, Shamrock Partners, Sports and Entertainment Limited, Stage Holding, The Gordon/Frost Organization, The+Dodgers, TheatreDreams, Inc. |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Alissa Zulvergold |
 | associate producer | Silverman Partners |
-| casting | Tara Rubin Casting |
-| company manager | Doug Rodgers |
 | consulting producer | Lauren Mitchell |
 | executive producer | Sally Campbell Morse |
-| general manager | Steven H David |
-| marketing | Dodger Marketing |
-| press representative | Boneau  Bryan Brown |
 | producer | Michael Watt |
 | producer (in association with) | Shamrock Partners, Stage Holding |
 
@@ -1098,10 +1143,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Tim Hurley |
 | Assistant Stage Manager | Brian Bogin |
+| Casting | The TRC Company |
+| Company Manager | Alissa Zulvergold, Doug Rodgers, Sandra Carlson |
+| General Manager | Steven H David |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Heath Schwartz, Susanne Tighe |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Karen Moore |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Alissa Zulvergold |
 | assistant stage manager | Brian Bogin |
+| casting | Tara Rubin Casting |
+| company manager | Doug Rodgers |
+| general manager | Steven H David |
+| marketing | Dodger Marketing |
+| press representative | Boneau  Bryan Brown |
 
 ## Orchestra
 

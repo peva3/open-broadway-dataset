@@ -115,9 +115,21 @@ people:
       name: "John Roberdeau"
       person_id: "58441"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Buckley  Urbanski"
+      person_id: "13363"
+    - role: "general press representative"
+      name: "Cindy Valk"
+      person_id: "18271"
     - role: "stage manager"
       name: "Joanne Dalsass"
       person_id: "56119"
+    - role: "company manager"
+      name: "Susan Bell"
+      person_id: "102029"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -127,6 +139,27 @@ people:
     - role: "Stage Manager"
       name: "Joanne Dalsass"
       person_id: "56119"
+    - role: "General Manager"
+      name: "Buckley &amp; Urbanski"
+      person_id: "pbp-buckleyampurbanski"
+    - role: "Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "General Press Representative"
+      name: "Cindy Valk"
+      person_id: "18271"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -266,17 +299,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | John Roberdeau, Robert Michael Geisler |
-| Company Manager | Susan Bell |
-| General Manager | Buckley &amp; Urbanski |
-| General Press Representative | Cindy Valk, Joshua Ellis, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
 | Producer | Douglas Urbanski, James Hansen, Robert A Buckley |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | John Roberdeau |
-| company manager | Susan Bell |
-| general manager | Buckley  Urbanski |
-| general press representative | Cindy Valk |
 | producer | Douglas Urbanski |
 | producer (in association with) | Sandra Moss |
 
@@ -284,8 +309,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Susan Bell |
+| General Manager | Buckley &amp; Urbanski |
+| General Press Representative | Cindy Valk, Joshua Ellis, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Joanne Dalsass |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Susan Bell |
+| general manager | Buckley  Urbanski |
+| general press representative | Cindy Valk |
 | production stage manager | Warren Crane |
 | stage manager | Joanne Dalsass |
 

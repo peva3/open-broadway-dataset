@@ -296,6 +296,9 @@ people:
       name: "Audible"
       person_id: "pbp-audible"
   crew:
+    - role: "Casting"
+      name: "Kate Murray"
+      person_id: "pbp-katemurray"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -311,6 +314,42 @@ people:
     - role: "Production Props Supervisors"
       name: "Alexander Wylie"
       person_id: "pbp-alexanderwylie"
+    - role: "General Manager"
+      name: "Andy Jones"
+      person_id: "pbp-andyjones"
+    - role: "Associate General Manager"
+      name: "Dylan Pager"
+      person_id: "pbp-dylanpager"
+    - role: "Company Manager"
+      name: "Nzinga Williams"
+      person_id: "pbp-nzingawilliams"
+    - role: "Assistant Company Manager"
+      name: "Kristopher Thompson-Bolden"
+      person_id: "pbp-kristopherthompsonbolden"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Chaliece Dillon"
+      person_id: "pbp-chaliecedillon"
+    - role: "Marketing & Press Outreach"
+      name: "Linda J. Stewart"
+      person_id: "pbp-lindajstewart"
+    - role: "Marketing & Press Outreach"
+      name: "Get It Done Communications"
+      person_id: "pbp-getitdonecommunications"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -690,26 +729,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Kristopher Thompson-Bolden |
-| Associate General Manager | Dylan Pager |
 | Associate Producer | Leah Matthes, Maya Maniar |
-| Casting | Kate Murray |
 | Co-Producer | Adam Cohen, Audible, Bards on Broadway, Blake Devillier, Bob Boyett, Colman Domingo, Cynthia Erivo, Cynthia Stroum, David Miner, FireMused Productions/JamRock Productions, Ghostbuster Productions, Iconic Vizion Productions/Corey Brunish, James Ijames, John Gore Organization, Marc Platt, Midnight Theatricals, National Black Theatre, Play On Shakespeare, Robin Gorman Newman/PickleStar Theatricals, The Forstalls, The Wilma Theater, Tim Levy |
-| Company Manager | Nzinga Williams |
 | Executive Producer | Andy Jones, Dylan Pager |
-| General Manager | Andy Jones |
-| General Press Representative | Polk &amp; Co. |
-| Marketing & Press Outreach | Get It Done Communications, Linda J. Stewart |
 | Originating Producer | National Black Theatre, The Public Theater |
-| Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Matt Polk |
 | Producer | No Guarantees Productions, Public Theater Productions, Rashad V. Chambers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Kristopher Thompson-Bolden |
 | Assistant Stage Manager | Fatimah Amill |
+| Associate General Manager | Dylan Pager |
+| Casting | Kate Murray |
+| Company Manager | Nzinga Williams |
+| General Manager | Andy Jones |
+| General Press Representative | Polk &amp; Co. |
+| Marketing & Press Outreach | Get It Done Communications, Linda J. Stewart |
+| Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Props Supervisors | Alexander Wylie, Claire M. Kavanah |
 | Production Stage Manager | Kamra A. Jacobs |

@@ -860,15 +860,36 @@ people:
       name: "LW Entertainment"
       person_id: "pbp-lwentertainment"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "production stage manager"
       name: "Bonnie L Becker"
       person_id: "12426"
     - role: "second assistant stage manager"
       name: "Charles Underhill"
       person_id: "17069"
+    - role: "associate company manager"
+      name: "Ellen Szorady"
+      person_id: "30012"
+    - role: "marketing"
+      name: "Margery Singer Company"
+      person_id: "72796"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -881,6 +902,39 @@ people:
     - role: "Second Assistant Stage Manager"
       name: "Charles Underhill"
       person_id: "17069"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "Associate Company Manager"
+      name: "Ellen Szorady"
+      person_id: "30012"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Marketing"
+      name: "Margery Singer Company"
+      person_id: "72796"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Associate Company Manager"
+      name: "Adam J Miller"
+      person_id: "788"
   orchestra:
     - instrument: "flute"
       performer: "Anders Bostrom"
@@ -1685,28 +1739,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Adam J Miller, Ellen Szorady |
 | Associate Producer | Alexander Fraser, Ken Denison, Sudhir Vaishnav, The Entertainment Partnership |
-| Casting | The TRC Company |
-| Company Manager | Susan Bell |
 | Executive Producer | WaxWill Theatrical Division |
-| General Manager | The Charlotte Wilcox Company |
-| General Press Representative | Barlow Hartman |
-| Marketing | Margery Singer Company |
 | Original London Production Producer | LW Entertainment |
 | Original Producer | Andrew Lloyd+Webber |
-| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
 | Producer | TGA Entertainment, Waxman Williams Entertainment |
-| advertising | Inc. Spotco |
-| associate company manager | Ellen Szorady |
 | associate producer | Sudhir Vaishnav |
-| casting | Tara Rubin Casting |
-| company manager | Susan Bell |
 | executive producer | WaxWill Theatrical Division |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Margery Singer Company |
-| press representative | Barlow Hartman Public Relations |
 | producer | Ltd. Tga Entertainment |
 | producer (in association with) | Ralph Williams |
 | producer (original producer) | Andrew Lloyd+Webber |
@@ -1715,10 +1754,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Adam J Miller, Ellen Szorady |
+| Casting | The TRC Company |
+| Company Manager | Susan Bell |
 | First Assistant Stage Manager | J Philip Bassett |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Barlow Hartman |
+| Marketing | Margery Singer Company |
+| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Bonnie L Becker |
 | Second Assistant Stage Manager | Charles Underhill |
+| advertising | Inc. Spotco |
+| associate company manager | Ellen Szorady |
+| casting | Tara Rubin Casting |
+| company manager | Susan Bell |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Margery Singer Company |
+| press representative | Barlow Hartman Public Relations |
 | production manager | Peter Fulbright |
 | production stage manager | Bonnie L Becker |
 | second assistant stage manager | Charles Underhill |

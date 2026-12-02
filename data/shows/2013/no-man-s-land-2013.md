@@ -221,9 +221,27 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "Ilene Starger C.S.A."
+      person_id: "48134"
+    - role: "marketing"
+      name: "Julie Wechsler"
+      person_id: "61251"
     - role: "stage manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "general manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
+    - role: "company manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
@@ -233,6 +251,33 @@ people:
     - role: "Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "Casting"
+      name: "Ilene Starger"
+      person_id: "48133"
+    - role: "Casting"
+      name: "Zoe E Rotter"
+      person_id: "112615"
+    - role: "Company Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
@@ -442,29 +487,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Kevin Emrick |
-| Casting | Ilene Starger, Zoe E Rotter |
-| Company Manager | Megan Curren |
-| General Press Representative | Aperture Public Relations |
-| Marketing | SpotCo |
-| Press Representative | Adrian Bryan Brown, Christine Olver, Susanne Tighe |
 | Producer | Elizabeth Williams, Jack M. Dalgleish, Jon B Platt, NOMANGO Productions, Stuart Thompson |
-| advertising | Inc. Spotco |
 | associate producer | Kevin Emrick |
-| casting | Ilene Starger C.S.A. |
-| company manager | Megan Curren |
-| general manager | Marshall B Purdy |
-| marketing | Julie Wechsler |
-| press representative | Boneau  Bryan Brown |
 | producer | Elizabeth Williams |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Ilene Starger, Zoe E Rotter |
+| Company Manager | Megan Curren |
+| General Press Representative | Aperture Public Relations |
+| Marketing | SpotCo |
+| Press Representative | Adrian Bryan Brown, Christine Olver, Susanne Tighe |
 | Production Stage Manager | Laurie Goldfeder, William Joseph Barnes |
 | Stage Manager | Laurie Goldfeder, Michelle Heller |
+| advertising | Inc. Spotco |
+| casting | Ilene Starger C.S.A. |
+| company manager | Megan Curren |
+| general manager | Marshall B Purdy |
+| marketing | Julie Wechsler |
+| press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | William Joseph Barnes |
 | stage manager | Laurie Goldfeder |

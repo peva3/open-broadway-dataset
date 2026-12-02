@@ -183,6 +183,9 @@ people:
       name: "Jillian Robbins"
       person_id: "55428"
   crew:
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
     - role: "Production Stage Manager"
       name: "William Joseph Barnes"
       person_id: "110967"
@@ -192,6 +195,36 @@ people:
     - role: "Production Props Supervisor"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "General Manager"
+      name: "Wagner Johnson Productions"
+      person_id: "pbp-wagnerjohnsonproductions"
+    - role: "Company Manager"
+      name: "Kimberly Shaw"
+      person_id: "63863"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Gerilyn Shur"
+      person_id: "pbp-gerilynshur"
+    - role: "Press Representative"
+      name: "Amanda Meyer"
+      person_id: "pbp-amandameyer"
+    - role: "Press Representative"
+      name: "Caroline Weber"
+      person_id: "pbp-carolineweber"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -346,20 +379,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
-| Casting | Caparelliotis Casting |
-| Company Manager | Kimberly Shaw |
 | Executive Producer | Jillian Robbins, John Johnson, Sue Wagner |
-| General Manager | Wagner Johnson Productions |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Amanda Meyer, Caroline Weber, Gerilyn Shur, Marie Bshara, Rick Miramontez |
 | Producer | Adam Rodner, Barry Diller, David Geffen, Eli Bush, Scott Rudin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
 | Assistant Stage Manager | Lisa Buxbaum |
+| Casting | Caparelliotis Casting |
+| Company Manager | Kimberly Shaw |
+| General Manager | Wagner Johnson Productions |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Amanda Meyer, Caroline Weber, Gerilyn Shur, Marie Bshara, Rick Miramontez |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | William Joseph Barnes |
 

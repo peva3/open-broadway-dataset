@@ -187,12 +187,30 @@ people:
       name: "Sam H Harris"
       person_id: "98098"
   crew:
+    - role: "assistant press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "stage manager"
       name: "Harold Woolf"
       person_id: "43488"
+    - role: "general press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "company manager"
+      name: "William G Norton"
+      person_id: "110652"
     - role: "Stage Manager"
       name: "Harold Woolf"
       person_id: "43488"
+    - role: "Company Manager"
+      name: "William G Norton"
+      person_id: "110652"
+    - role: "General Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "Assistant Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -332,20 +350,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Ben Kornzweig |
-| Company Manager | William G Norton |
-| General Press Representative | John Peter Toohey |
 | Producer | George M Cohan, Sam H Harris |
-| assistant press representative | Ben Kornzweig |
-| company manager | William G Norton |
-| general press representative | John Peter Toohey |
 | producer | Sam H Harris |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Ben Kornzweig |
+| Company Manager | William G Norton |
+| General Press Representative | John Peter Toohey |
 | Stage Manager | Harold Woolf |
+| assistant press representative | Ben Kornzweig |
+| company manager | William G Norton |
+| general press representative | John Peter Toohey |
 | stage manager | Harold Woolf |
 
 ## Orchestra

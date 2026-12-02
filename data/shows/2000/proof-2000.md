@@ -285,6 +285,27 @@ people:
       name: "Stuart Thompson"
       person_id: "101874"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
+    - role: "marketing consultant"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "press associate"
+      name: "Martine Sainvil"
+      person_id: "75400"
+    - role: "assistant company manager"
+      name: "Shawn M Fertitta"
+      person_id: "99590"
+    - role: "general manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
     - role: "stage manager"
       name: "Thea Bradshaw Gillies"
       person_id: "103964"
@@ -297,9 +318,60 @@ people:
     - role: "Stage Manager"
       name: "Heather Cousens"
       person_id: "44851"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "MTC General Manager"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - role: "MTC Associate General Manager"
+      name: "Gilbert Medina"
+      person_id: "pbp-gilbertmedina"
+    - role: "Company Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Steven Padla"
+      person_id: "pbp-stevenpadla"
+    - role: "Press Representative"
+      name: "Rachel Applegate"
+      person_id: "pbp-rachelapplegate"
+    - role: "Marketing Consultant"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Marketing Consultant"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
     - role: "Stage Manager"
       name: "Thea Bradshaw Scott"
       person_id: "103965"
+    - role: "Assistant Company Manager"
+      name: "Shawn M Fertitta"
+      person_id: "99590"
+    - role: "Press Associate"
+      name: "Martine Sainvil"
+      person_id: "75400"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1316,6 +1388,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| MTC Executive Producer | Barry Grove |
+| Producer | Carole Shorenstein Hays, Daryl Roth, Jujamcyn Theaters, Manhattan+Theatre+Club, Ostar Productions, Roger Berlind, Stuart Thompson |
+| producer | Stuart Thompson |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Eliran Murphy Group, Jon Bierman |
 | Assistant Company Manager | Shawn M Fertitta |
 | Casting | David Caparelliotis, Nancy Piccione |
@@ -1323,12 +1403,13 @@ No music credits recorded.
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations |
 | MTC Associate General Manager | Gilbert Medina |
-| MTC Executive Producer | Barry Grove |
 | MTC General Manager | Harold Wolpert |
+| MTC Production Manager | Michael R Moody |
 | Marketing Consultant | Leanne Schanzer Promotions, TMG - The Marketing Group |
 | Press Associate | Jim Byk, Martine Sainvil |
 | Press Representative | Chris Boneau, Rachel Applegate, Steven Padla |
-| Producer | Carole Shorenstein Hays, Daryl Roth, Jujamcyn Theaters, Manhattan+Theatre+Club, Ostar Productions, Roger Berlind, Stuart Thompson |
+| Production Stage Manager | James Harker |
+| Stage Manager | Heather Cousens, Thea Bradshaw Scott |
 | advertising | Jon Bierman |
 | assistant company manager | Shawn M Fertitta |
 | company manager | James Triner |
@@ -1336,15 +1417,6 @@ No music credits recorded.
 | marketing consultant | Leanne Schanzer Promotions |
 | press associate | Martine Sainvil |
 | press representative | Boneau  Bryan Brown |
-| producer | Stuart Thompson |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| MTC Production Manager | Michael R Moody |
-| Production Stage Manager | James Harker |
-| Stage Manager | Heather Cousens, Thea Bradshaw Scott |
 | stage manager | Thea Bradshaw Gillies |
 
 ## Orchestra

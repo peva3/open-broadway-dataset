@@ -654,6 +654,18 @@ people:
       name: "Michael Todd"
       person_id: "79229"
   crew:
+    - role: "general press representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "press representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "company manager"
+      name: "Louis Epstein"
+      person_id: "69060"
     - role: "stage manager"
       name: "Murray Queen"
       person_id: "83056"
@@ -672,6 +684,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Torpey"
       person_id: "111612"
+    - role: "Company Manager"
+      name: "Louis Epstein"
+      person_id: "69060"
+    - role: "General Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1030,26 +1057,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Company Manager | Louis Epstein |
-| General Press Representative | Bill Doll |
-| Press Representative | Frank Goodman, Lewis Harmon |
 | Producer | Michael Todd |
-| advertising | Lawrence Weiner |
-| company manager | Louis Epstein |
-| general press representative | Bill Doll |
-| press representative | Lewis Harmon |
 | producer | Michael Todd |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | William Torpey |
+| Company Manager | Louis Epstein |
+| General Press Representative | Bill Doll |
 | General Stage Manager | Sammy Lambert |
+| Press Representative | Frank Goodman, Lewis Harmon |
 | Stage Manager | Murray Queen |
+| advertising | Lawrence Weiner |
 | assistant stage manager | William Torpey |
+| company manager | Louis Epstein |
+| general press representative | Bill Doll |
 | general stage manager | Sammy Lambert |
+| press representative | Lewis Harmon |
 | stage manager | Murray Queen |
 
 ## Orchestra

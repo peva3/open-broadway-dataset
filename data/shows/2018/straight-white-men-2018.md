@@ -241,6 +241,21 @@ people:
       name: "Christopher Burney"
       person_id: "18029"
   crew:
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Karyn Casl"
+      person_id: "pbp-karyncasl"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "Casting"
+      name: "Adam Caldwell"
+      person_id: "760"
     - role: "Production Manager"
       name: "Bethany Weinstein Stewert"
       person_id: "pbp-bethanyweinsteinstewert"
@@ -250,6 +265,30 @@ people:
     - role: "Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
+    - role: "General Manager"
+      name: "Sara Danielsen"
+      person_id: "pbp-saradanielsen"
+    - role: "Company Manager"
+      name: "Jonathan Whitton"
+      person_id: "pbp-jonathanwhitton"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Lauren Murphy"
+      person_id: "pbp-laurenmurphy"
+    - role: "Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -489,15 +528,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
 | Artistic Producer, Second Stage Theater | Christopher Burney |
-| Casting | Adam Caldwell, Karyn Casl, Telsey + Company, William Cantler |
-| Company Manager | Jonathan Whitton |
-| General Manager | Sara Danielsen |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Producer | Second Stage Theater |
-| casting | Telsey + Company |
 | producer | Second Stage Theater |
 | producer (artistic producer, second stage theater) | Christopher Burney |
 
@@ -505,9 +537,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Casting | Adam Caldwell, Karyn Casl, Telsey + Company, William Cantler |
+| Company Manager | Jonathan Whitton |
+| General Manager | Sara Danielsen |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Production Manager | Bethany Weinstein Stewert |
 | Production Stage Manager | Jane Grey-Jones |
 | Stage Manager | Brian Bogin |
+| casting | Telsey + Company |
 
 ## Orchestra
 

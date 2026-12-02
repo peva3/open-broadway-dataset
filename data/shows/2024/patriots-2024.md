@@ -318,6 +318,15 @@ people:
       name: "The Almeida Theatre"
       person_id: "pbp-thealmeidatheatre"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Liz Fraser"
+      person_id: "pbp-lizfraser"
+    - role: "UK Casting"
+      name: "Robert Sterne"
+      person_id: "pbp-robertsterne"
     - role: "Production Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
@@ -327,6 +336,48 @@ people:
     - role: "Props Supervisor"
       name: "Emiliano Pares"
       person_id: "pbp-emilianopares"
+    - role: "General Manager"
+      name: "Rebecca Habel"
+      person_id: "91870"
+    - role: "General Manager"
+      name: "David Turner"
+      person_id: "22366"
+    - role: "UK General Manager for Sonia Friedman Productions"
+      name: "David Adkin"
+      person_id: "pbp-davidadkin"
+    - role: "Associate General Manager"
+      name: "Jessie Douglas"
+      person_id: "pbp-jessiedouglas"
+    - role: "Assistant General Manager"
+      name: "Carrli C. Cooper"
+      person_id: "pbp-carrliccooper"
+    - role: "Company Manager"
+      name: "Carrie Jablansky"
+      person_id: "pbp-carriejablansky"
+    - role: "Assistant Company Manager"
+      name: "Westin Hicks"
+      person_id: "pbp-westinhicks"
+    - role: "General Press Representative"
+      name: "The Press Room"
+      person_id: "pbp-thepressroom"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Press Representative"
+      name: "Louisa Pancoast"
+      person_id: "pbp-louisapancoast"
+    - role: "Press Representative"
+      name: "Christian Heino"
+      person_id: "pbp-christianheino"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -704,30 +755,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Assistant Company Manager | Westin Hicks |
-| Assistant General Manager | Carrli C. Cooper |
-| Associate General Manager | Jessie Douglas |
-| Casting | Jim Carnahan, Liz Fraser |
 | Co-Producer | Jamie deRoy/Ken &amp; Rande Greiner, Nederlander Presentations Inc, Netflix, Richard D. Batchelder, Jr., Richard Winkler, Stephanie P McClelland, Ted Snowdon |
-| Company Manager | Carrie Jablansky |
-| Digital Marketing | SINE Digital |
 | Executive Producer | TT Partners |
-| General Manager | David Turner, Rebecca Habel |
-| General Press Representative | The Press Room |
 | Originating Producer | The Almeida Theatre |
-| Press Representative | Christian Heino, Jim Byk, Kelly Guiod, Louisa Pancoast |
 | Producer | Sonia Friedman Productions |
-| UK Casting | Robert Sterne |
-| UK General Manager for Sonia Friedman Productions | David Adkin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | Westin Hicks |
+| Assistant General Manager | Carrli C. Cooper |
 | Assistant Stage Manager | Veronica Lee |
+| Associate General Manager | Jessie Douglas |
+| Casting | Jim Carnahan, Liz Fraser |
+| Company Manager | Carrie Jablansky |
+| Digital Marketing | SINE Digital |
+| General Manager | David Turner, Rebecca Habel |
+| General Press Representative | The Press Room |
+| Press Representative | Christian Heino, Jim Byk, Kelly Guiod, Louisa Pancoast |
 | Production Stage Manager | Scott Taylor Rollison |
 | Props Supervisor | Emiliano Pares |
+| UK Casting | Robert Sterne |
+| UK General Manager for Sonia Friedman Productions | David Adkin |
 
 ## Orchestra
 

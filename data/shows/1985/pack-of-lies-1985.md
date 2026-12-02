@@ -186,18 +186,39 @@ people:
       name: "Bonnie Nelson Schwartz"
       person_id: "12439"
   crew:
+    - role: "press representative"
+      name: "Arthur Cantor Associates"
+      person_id: "6902"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
     - role: "production manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "Production Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "General Manager"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "Company Manager"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "Press Representative"
+      name: "Arthur Cantor Associates"
+      person_id: "6902"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -409,15 +430,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Golden Group |
 | Associate Producer | Harvey Elliott |
-| Company Manager | Harvey Elliott |
-| General Manager | Harvey Elliott |
-| Press Representative | Arthur Cantor Associates |
 | Producer | Arthur Cantor, Bonnie Nelson Schwartz |
-| advertising | The Golden Group |
 | associate producer | Harvey Elliott |
-| press representative | Arthur Cantor Associates |
 | producer | Bonnie Nelson Schwartz |
 | producer (by arrangement with) | Michael Redington |
 | producer (in association with) | Bernard Sandler |
@@ -426,8 +441,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Golden Group |
+| Company Manager | Harvey Elliott |
+| General Manager | Harvey Elliott |
+| Press Representative | Arthur Cantor Associates |
 | Production Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
+| advertising | The Golden Group |
+| press representative | Arthur Cantor Associates |
 | production manager | Mitchell Erickson |
 | stage manager | John Handy |
 

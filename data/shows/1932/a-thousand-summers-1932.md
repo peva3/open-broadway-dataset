@@ -137,9 +137,21 @@ people:
     - role: "stage manager"
       name: "Arthur Ebbets"
       person_id: "6967"
+    - role: "general manager"
+      name: "Boris Kaplan"
+      person_id: "12485"
+    - role: "company manager"
+      name: "Harry Essex"
+      person_id: "43945"
     - role: "Stage Manager"
       name: "Arthur Ebbets"
       person_id: "6967"
+    - role: "General Manager"
+      name: "Boris Kaplan"
+      person_id: "12485"
+    - role: "Company Manager"
+      name: "Harry Essex"
+      person_id: "43945"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -272,11 +284,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Shepard Traube |
-| Company Manager | Harry Essex |
-| General Manager | Boris Kaplan |
 | Producer | Arch Selwyn |
-| company manager | Harry Essex |
-| general manager | Boris Kaplan |
 | producer | Arch Selwyn |
 | producer (by arrangement with) | Shepard Traube |
 
@@ -284,7 +292,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Essex |
+| General Manager | Boris Kaplan |
 | Stage Manager | Arthur Ebbets |
+| company manager | Harry Essex |
+| general manager | Boris Kaplan |
 | stage manager | Arthur Ebbets |
 
 ## Orchestra

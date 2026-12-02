@@ -454,7 +454,34 @@ people:
     - role: "Co-Producer"
       name: "Dino Cuzzoni"
       person_id: "23608"
-  crew: []
+  crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Irving Siders"
+      person_id: "48805"
+    - role: "company manager"
+      name: "Kathryn Frawley"
+      person_id: "62618"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "General Manager"
+      name: "Irving Siders"
+      person_id: "48805"
+    - role: "Company Manager"
+      name: "Kathryn Frawley"
+      person_id: "62618"
+    - role: "General Press Representative"
+      name: "Mark Goldstaub"
+      person_id: "74639"
+    - role: "Advertising"
+      name: "Fisher / LeDonne / Wilner"
+      person_id: "pbp-fisherledonnewilner"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -531,7 +558,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -670,22 +696,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher / LeDonne / Wilner |
 | Co-Producer | Dino Cuzzoni |
-| Company Manager | Kathryn Frawley |
-| General Manager | Irving Siders, Marvin A Krauss |
-| General Press Representative | Mark Goldstaub |
 | Producer | Franco Fontana |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Kathryn Frawley |
-| general manager | Irving Siders |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Franco Fontana |
 | producer (co-producer) | Dino Cuzzoni |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Fisher / LeDonne / Wilner |
+| Company Manager | Kathryn Frawley |
+| General Manager | Irving Siders, Marvin A Krauss |
+| General Press Representative | Mark Goldstaub |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Kathryn Frawley |
+| general manager | Irving Siders |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -733,7 +760,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

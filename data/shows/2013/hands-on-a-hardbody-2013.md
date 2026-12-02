@@ -502,6 +502,9 @@ people:
       name: "Jennifer Costello"
       person_id: "54511"
   crew:
+    - role: "general manager"
+      name: "Allan Williams"
+      person_id: "3730"
     - role: "Production Stage Manager"
       name: "Linda Marvel"
       person_id: "67791"
@@ -511,6 +514,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Melissa M Spengler"
       person_id: "78105"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Rachel Hoffman"
+      person_id: "90846"
+    - role: "Company Manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
+    - role: "Associate Company Manager"
+      name: "Daniel Hoyos"
+      person_id: "20949"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Press Representative"
+      name: "Nicole Capatasto"
+      person_id: "pbp-nicolecapatasto"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "associate conductor/keyboard 2/organ"
       performer: "Matt Gallagher"
@@ -1087,30 +1120,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Daniel Hoyos |
 | Associate Producer | David Carpenter |
-| Casting | Rachel Hoffman, Telsey + Company |
-| Company Manager | Cathy Kwon |
 | Creator/Producer of Original Documentary | S.R. Bindler |
 | Executive Producer | Jennifer Costello |
-| General Press Representative | The Hartman Group |
-| Marketing | Type A Marketing |
-| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto |
 | Producer | Barbara Freitag, Barbara Whitman, Beth Williams, Broadway+Across+America, Bruce D. Long, Chase Mishkin, Dede Harris, Howard &amp; Janet Kagan, John &amp; Claire Caudwell, Joyce Schweickert, Latitude Link, Off the Aisle Productions, Paula Marie Black, Rough Edged Souls, Sharon Karmazin |
 | Producer of Original Documentary | Kevin Morris |
 | associate producer | David Carpenter |
 | executive producer | Jennifer Costello |
-| general manager | Allan Williams |
 | producer | Beth Williams |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Melissa M Spengler |
+| Associate Company Manager | Daniel Hoyos |
+| Casting | Rachel Hoffman, Telsey + Company |
+| Company Manager | Cathy Kwon |
+| General Press Representative | The Hartman Group |
+| Marketing | Type A Marketing |
+| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto |
 | Production Stage Manager | Linda Marvel |
 | Stage Manager | Matthew Aaron Stern |
+| general manager | Allan Williams |
 
 ## Orchestra
 

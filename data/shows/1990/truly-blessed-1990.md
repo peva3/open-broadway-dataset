@@ -195,12 +195,24 @@ people:
       name: "Ford's Theatre"
       person_id: "pbp-fordstheatre"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
     - role: "stage manager"
       name: "Janice C Lane"
       person_id: "52975"
+    - role: "casting"
+      name: "Jillian Childers Hewitt"
+      person_id: "55421"
     - role: "production stage manager"
       name: "Kenneth Hanson"
       person_id: "63352"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
     - role: "assistant stage manager"
       name: "Tina Fabrique"
       person_id: "105125"
@@ -213,6 +225,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tina Fabrique"
       person_id: "105125"
+    - role: "Casting"
+      name: "Jillian Childers Hewitt"
+      person_id: "55421"
+    - role: "General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "General Press Representative"
+      name: "The Joshua Ellis Office"
+      person_id: "pbp-thejoshuaellisoffice"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -388,17 +412,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Casting | Jillian Childers Hewitt |
 | Executive Producer | Howard Hurst, Philip Rose |
-| General Manager | Charlotte W Wilcox |
-| General Press Representative | The Joshua Ellis Office |
 | Original Producer | Ford's Theatre |
 | Producer | Howard Hurst, Philip Rose, Sophie Hurst |
-| advertising | Russek Advertising |
-| casting | Jillian Childers Hewitt |
-| general manager | Charlotte W Wilcox |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Philip Rose |
 | producer (in association with) | Frankie Hewitt |
 
@@ -406,10 +422,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
 | Assistant Stage Manager | Tina Fabrique |
+| Casting | Jillian Childers Hewitt |
+| General Manager | Charlotte W Wilcox |
+| General Press Representative | The Joshua Ellis Office |
 | Production Stage Manager | Kenneth Hanson |
 | Stage Manager | Janice C Lane |
+| advertising | Russek Advertising |
 | assistant stage manager | Tina Fabrique |
+| casting | Jillian Childers Hewitt |
+| general manager | Charlotte W Wilcox |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Kenneth Hanson |
 | stage manager | Janice C Lane |
 

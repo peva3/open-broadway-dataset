@@ -176,18 +176,39 @@ people:
       name: "The Hampstead Theatre"
       person_id: "pbp-thehampsteadtheatre"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
     - role: "production stage manager"
       name: "Donald Walters"
       person_id: "24397"
+    - role: "general manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "press associate"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Production Stage Manager"
       name: "Donald Walters"
       person_id: "24397"
     - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "General Manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Advertising"
+      name: "Ash / LeDonne / Fisher"
+      person_id: "pbp-ashledonnefisher"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -331,17 +352,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash / LeDonne / Fisher |
 | Associate Producer | Peter Jedlin |
-| General Manager | Michael Kasdan |
-| General Press Representative | Shirley Herz |
 | Original Producer | The Hampstead Theatre |
 | Producer | Charles Woodward, David Bixler, Richard Barr |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Peter Jedlin |
-| general manager | Michael Kasdan |
-| general press representative | Shirley+Herz+Associates |
-| press associate | Sam Rudy |
 | producer | Charles Woodward |
 | producer (original producer) | Hampstead Theatre |
 
@@ -349,8 +363,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash / LeDonne / Fisher |
+| General Manager | Michael Kasdan |
+| General Press Representative | Shirley Herz |
 | Production Stage Manager | Donald Walters |
 | Stage Manager | Charles Kindl |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Michael Kasdan |
+| general press representative | Shirley+Herz+Associates |
+| press associate | Sam Rudy |
 | production stage manager | Donald Walters |
 | stage manager | Charles Kindl |
 

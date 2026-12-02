@@ -573,6 +573,21 @@ people:
       name: "Adam Speers"
       person_id: "830"
   crew:
+    - role: "company manager"
+      name: "Holly Sutton"
+      person_id: "47160"
+    - role: "associate general manager"
+      name: "Rob Gubin"
+      person_id: "93599"
+    - role: "casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
     - role: "Stage Manager"
       name: "Stephen Milosevich"
       person_id: "101349"
@@ -582,6 +597,39 @@ people:
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Associate General Manager"
+      name: "Ron Gubin"
+      person_id: "95629"
+    - role: "Company Manager"
+      name: "Holly Sutton"
+      person_id: "47160"
+    - role: "Company Manager"
+      name: "Jolie Gabler"
+      person_id: "59002"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Chelsea Nachman"
+      person_id: "pbp-chelseanachman"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising/Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing/ATG"
+      name: "Damien Hewitt"
+      person_id: "pbp-damienhewitt"
   orchestra:
     - instrument: "executive producer (ambassador theatre group)"
       performer: "Adam Speers"
@@ -905,21 +953,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | AKA |
-| Associate General Manager | Ron Gubin |
-| Casting | Carrie Gardner, Stephen Kopel |
-| Company Manager | Holly Sutton, Jolie Gabler |
 | Executive Producer | Adam Speers |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | DKC/O&amp;M |
-| Marketing/ATG | Damien Hewitt |
 | Originating Producer | New York City Center |
-| Press Representative | Chelsea Nachman, Michael Jorgensen, Molly Barnett, Rick Miramontez |
 | Producer | ATG Entertainment, Benjamin Lowy &amp; Adrian Salpeter, Caiola Productions, Carole Shorenstein Hays, Claire-Bridget Kenwright, J/K/R/S, Jeanine Tesori, Jeffrey Finn, Jeremiah J. Harris &amp; Darren P. Deverna, LD Entertainment, Riva Marker, TulchinBartner Productions |
-| associate general manager | Rob Gubin |
 | associate producer | The Silver Foxes |
-| casting | Stephen Kopel |
-| company manager | Holly Sutton |
 | producer | Jeanine Tesori |
 | producer (president & ceo, new york city center) | Arlene Shuler |
 
@@ -927,9 +964,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
 | Assistant Stage Manager | Kate Croasdale |
+| Associate General Manager | Ron Gubin |
+| Casting | Carrie Gardner, Stephen Kopel |
+| Company Manager | Holly Sutton, Jolie Gabler |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | DKC/O&amp;M |
+| Marketing/ATG | Damien Hewitt |
+| Press Representative | Chelsea Nachman, Michael Jorgensen, Molly Barnett, Rick Miramontez |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Stephen Milosevich |
+| associate general manager | Rob Gubin |
+| casting | Stephen Kopel |
+| company manager | Holly Sutton |
 
 ## Orchestra
 

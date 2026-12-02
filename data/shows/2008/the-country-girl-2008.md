@@ -267,6 +267,9 @@ people:
       name: "Debra Black"
       person_id: "22723"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
     - role: "stage manager"
       name: "Alexis Shorter"
       person_id: "2820"
@@ -276,6 +279,15 @@ people:
     - role: "production stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Steven Lukens"
+      person_id: "101676"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -285,6 +297,33 @@ people:
     - role: "Stage Manager"
       name: "Alexis Shorter"
       person_id: "2820"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "Company Manager"
+      name: "Steven Lukens"
+      person_id: "101676"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -565,17 +604,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | The TRC Company |
-| Company Manager | Barbara Crompton, Steven Lukens |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Matt Ross |
 | Producer | Bill Rollnick, Bob Boyett, Daryl Roth, Debra Black, Eric Falkenstein, JAM Theatricals, Lawrence Horowitz, Nancy Ellison Rollnick, Ostar Productions, Roy Furman, Stephanie P McClelland, The Shubert Organization |
-| casting | Tara Rubin Casting |
-| company manager | Steven Lukens |
-| general manager | Ltd. 101 Productions |
-| press representative | Boneau  Bryan Brown |
 | producer | JAM Theatricals |
 | producer (in association with) | Max OnStage |
 
@@ -583,9 +612,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | The TRC Company |
+| Company Manager | Barbara Crompton, Steven Lukens |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Matt Ross |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Alexis Shorter |
+| casting | Tara Rubin Casting |
+| company manager | Steven Lukens |
+| general manager | Ltd. 101 Productions |
+| press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Barclay Stiff |
 | stage manager | Alexis Shorter |

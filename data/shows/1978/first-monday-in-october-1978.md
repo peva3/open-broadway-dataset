@@ -244,9 +244,27 @@ people:
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
+    - role: "general press representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "press representative"
+      name: "Louis Sica"
+      person_id: "69266"
     - role: "stage manager"
       name: "Robert Crawley"
       person_id: "93930"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
+    - role: "Press Representative"
+      name: "Suzanne Salter"
+      person_id: "pbp-suzannesalter"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -259,6 +277,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Eugene Stuckmann"
       person_id: "32454"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "General Press Representative"
+      name: "John Springer"
+      person_id: "58588"
+    - role: "Press Representative"
+      name: "Louis Sica"
+      person_id: "69266"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -430,27 +466,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
-| Casting | Terry Fay |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | John Springer |
-| Press Representative | Louis Sica, Suzanne Salter |
 | Producer | Plumstead Theatre Society, Inc., The John F. Kennedy Center for the Performing Arts |
-| advertising | Hy Jacobs |
-| casting | Terry Fay |
-| general manager | Inc. Theatre Now |
-| general press representative | John Springer Associates |
-| press representative | Louis Sica |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
 | Assistant Stage Manager | Eugene Stuckmann, John Stewart |
+| Casting | Terry Fay |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | John Springer |
+| Press Representative | Louis Sica, Suzanne Salter |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Robert Crawley |
+| advertising | Hy Jacobs |
 | assistant stage manager | Eugene Stuckmann |
+| casting | Terry Fay |
+| general manager | Inc. Theatre Now |
+| general press representative | John Springer Associates |
+| press representative | Louis Sica |
 | production stage manager | Frederic de Wilde |
 | stage manager | Robert Crawley |
 

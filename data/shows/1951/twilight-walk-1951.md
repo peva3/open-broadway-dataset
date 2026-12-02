@@ -236,15 +236,39 @@ people:
     - role: "stage manager"
       name: "Gene Perlowin"
       person_id: "38015"
+    - role: "company manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "production stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "general manager"
+      name: "Paul Vroom"
+      person_id: "88067"
     - role: "Production Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
     - role: "Stage Manager"
       name: "Gene Perlowin"
       person_id: "38015"
+    - role: "General Manager"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "Company Manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -408,21 +432,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harry Essex |
-| General Manager | Paul Vroom |
-| Press Representative | Harvey B Sabinson, Karl N Bernstein, Sol Jacobson |
 | Producer | Richard W Krakauer |
-| company manager | Harry Essex |
-| general manager | Paul Vroom |
-| press representative | Harvey B Sabinson |
 | producer | Richard W Krakauer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Essex |
+| General Manager | Paul Vroom |
+| Press Representative | Harvey B Sabinson, Karl N Bernstein, Sol Jacobson |
 | Production Stage Manager | Herman Shapiro |
 | Stage Manager | Gene Perlowin |
+| company manager | Harry Essex |
+| general manager | Paul Vroom |
+| press representative | Harvey B Sabinson |
 | production stage manager | Herman Shapiro |
 | stage manager | Gene Perlowin |
 

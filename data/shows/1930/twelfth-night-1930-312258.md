@@ -272,15 +272,33 @@ people:
     - role: "assistant stage manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "company manager"
+      name: "Howard Smith"
+      person_id: "47541"
     - role: "stage manager"
       name: "John E Sola"
       person_id: "57357"
+    - role: "general manager"
+      name: "Richard Aldrich"
+      person_id: "92464"
     - role: "Stage Manager"
       name: "John E Sola"
       person_id: "57357"
     - role: "Assistant Stage Manager"
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
+    - role: "General Manager"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Company Manager"
+      name: "Howard Smith"
+      person_id: "47541"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -442,13 +460,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Howard Smith |
-| General Manager | Richard Aldrich |
-| Press Representative | Bernard Simon |
 | Producer | Joseph Verner Reed, Kenneth MacGowan |
-| company manager | Howard Smith |
-| general manager | Richard Aldrich |
-| press representative | Bernard Simon |
 | producer | Joseph Verner Reed |
 
 ## Stage Crew
@@ -456,8 +468,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Alfred De Liagre, Jr. |
+| Company Manager | Howard Smith |
+| General Manager | Richard Aldrich |
+| Press Representative | Bernard Simon |
 | Stage Manager | John E Sola |
 | assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Howard Smith |
+| general manager | Richard Aldrich |
+| press representative | Bernard Simon |
 | stage manager | John E Sola |
 
 ## Orchestra

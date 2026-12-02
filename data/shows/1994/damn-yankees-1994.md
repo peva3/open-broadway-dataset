@@ -504,18 +504,57 @@ people:
       name: "The Old Globe Theatre"
       person_id: "pbp-theoldglobetheatre"
   crew:
+    - role: "national press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant press representative"
+      name: "Bill Klemm"
+      person_id: "11179"
+    - role: "general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
     - role: "production stage manager"
       name: "Douglas Pagliotti"
       person_id: "25724"
     - role: "assistant stage manager"
       name: "James Mountcastle"
       person_id: "51947"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "company manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "associate general manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
     - role: "Production Stage Manager"
       name: "Douglas Pagliotti"
       person_id: "25724"
     - role: "Assistant Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "Associate General Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Company Manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "National Press Representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Maureen F Gibson"
       person_id: "77067"
@@ -525,6 +564,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Mountcastle"
       person_id: "51947"
+    - role: "Company Manager"
+      name: "Bruce Kagel"
+      person_id: "13194"
   orchestra:
     - instrument: "french horn"
       performer: "Ann Yarbrough"
@@ -1484,23 +1526,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | Susan Sampliner |
 | Associate Producer | Andrea Pines, Jennifer Manocherian, Jonathan Pillot, Julian Schlossberg, Mark Balsam, Meyer Ackerman, TDI Inc, Thomas Hall, Workin' Man Films, Inc. |
-| Casting | Jay Binder |
-| Company Manager | Bruce Kagel, Robb Lady |
-| General Manager | Charlotte W Wilcox |
-| National Press Representative | Peter Cromarty |
 | Original Producer | The Old Globe Theatre |
 | Producer | Andrea Nasher, Dan Markley, Fred H. Krones, Julie Ross, Kevin McCollum, Mitchell Maxwell, Paula Heil Fisher, PolyGram Diversified Entertainment, The RFBV Group, Victoria Maxwell |
-| advertising | Inc. Serino Coyne |
-| assistant press representative | Bill Klemm |
-| associate general manager | Susan Sampliner |
 | associate producer | Julian Schlossberg |
-| casting | Jay Binder |
-| company manager | Robb Lady |
-| general manager | Charlotte W Wilcox |
-| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Alan J Schuster |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1508,10 +1537,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | James Mountcastle, Peter Hanson |
+| Associate General Manager | Susan Sampliner |
+| Casting | Jay Binder |
+| Company Manager | Bruce Kagel, Robb Lady |
+| General Manager | Charlotte W Wilcox |
+| National Press Representative | Peter Cromarty |
 | Production Stage Manager | Douglas Pagliotti, Maureen F Gibson |
 | Stage Manager | Peter Hanson |
+| advertising | Inc. Serino Coyne |
+| assistant press representative | Bill Klemm |
 | assistant stage manager | James Mountcastle |
+| associate general manager | Susan Sampliner |
+| casting | Jay Binder |
+| company manager | Robb Lady |
+| general manager | Charlotte W Wilcox |
+| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Douglas Pagliotti |
 
 ## Orchestra

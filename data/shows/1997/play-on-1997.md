@@ -497,6 +497,12 @@ people:
       name: "The Old Globe Theatre"
       person_id: "pbp-theoldglobetheatre"
   crew:
+    - role: "general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "press representative"
+      name: "Don Summa"
+      person_id: "24116"
     - role: "stage manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
@@ -506,6 +512,15 @@ people:
     - role: "production stage manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "company manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "casting"
+      name: "Tim Sutton"
+      person_id: "105003"
     - role: "Production Manager"
       name: "John H. Paull, III"
       person_id: "pbp-johnhpaulliii"
@@ -524,6 +539,30 @@ people:
     - role: "Stage Manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "Casting"
+      name: "Tim Sutton"
+      person_id: "105003"
+    - role: "General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "Company Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Assistant Company Manager"
+      name: "Lauren P Yates"
+      person_id: "65087"
+    - role: "Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra:
     - instrument: "Piano"
       performer: "George Caldwell"
@@ -896,22 +935,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Assistant Company Manager | Lauren P Yates |
 | Associate Producer | David Levy, Fred H. Krones, James L Simon, Leon Memoli, Louis F. Raizin, Nancy Eichorn |
-| Casting | Pat McCorkle, Tim Sutton |
-| Company Manager | Susan Sampliner |
-| General Manager | Charlotte W Wilcox |
 | Original Producer | The Old Globe Theatre |
-| Press Associate | Jim Byk |
-| Press Representative | Richard Kornberg &amp; Associates |
 | Producer | Alan Schuster, Bruce Lucker, Eric Nederlander, Hal Luftig, Kery Davis, Michael Skipper, Mitchell Maxwell, Thomas Hall, Victoria Maxwell |
-| advertising | Russek Advertising |
 | associate producer | James L Simon |
-| casting | Tim Sutton |
-| company manager | Susan Sampliner |
-| general manager | Charlotte W Wilcox |
-| press representative | Don Summa |
 | producer | Mike Skipper |
 | producer (in association with) | Alan J Schuster |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -920,9 +947,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant Company Manager | Lauren P Yates |
+| Casting | Pat McCorkle, Tim Sutton |
+| Company Manager | Susan Sampliner |
+| General Manager | Charlotte W Wilcox |
+| Press Associate | Jim Byk |
+| Press Representative | Richard Kornberg &amp; Associates |
 | Production Manager | John H. Paull, III, Rhys Williams |
 | Production Stage Manager | Robert Mark Kalfin |
 | Stage Manager | Jimmie Lee Smith, Lurie Horns Pfeffer, Matthew Aaron Stern |
+| advertising | Russek Advertising |
+| casting | Tim Sutton |
+| company manager | Susan Sampliner |
+| general manager | Charlotte W Wilcox |
+| press representative | Don Summa |
 | production manager | Rhys Williams |
 | production stage manager | Robert Mark Kalfin |
 | stage manager | Matthew Aaron Stern |

@@ -197,18 +197,48 @@ people:
       name: "Arthur Shafman"
       person_id: "7294"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Betty Valdes"
+      person_id: "10836"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
     - role: "production stage manager"
       name: "Kitzi Becker"
       person_id: "64061"
+    - role: "general manager"
+      name: "Sherman Gross"
+      person_id: "99789"
     - role: "Production Stage Manager"
       name: "Kitzi Becker"
       person_id: "64061"
     - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Casting"
+      name: "James Kramer and Associates"
+      person_id: "pbp-jameskramerandassociates"
+    - role: "General Manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
+    - role: "Advertising"
+      name: "Betty Valdes"
+      person_id: "10836"
+    - role: "Advertising"
+      name: "Interart"
+      person_id: "pbp-interart"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -376,15 +406,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Betty Valdes, Interart, Michael DeLuise |
-| Casting | James Kramer and Associates |
-| General Manager | Sherman Gross |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Arthur Shafman |
-| advertising | Betty Valdes |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Sherman Gross |
-| general press representative | Jeffrey Richards Associates |
 | producer | Arthur Shafman |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -392,8 +414,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Betty Valdes, Interart, Michael DeLuise |
+| Casting | James Kramer and Associates |
+| General Manager | Sherman Gross |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Kitzi Becker |
 | Stage Manager | John Handy |
+| advertising | Betty Valdes |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Sherman Gross |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Kitzi Becker |
 | stage manager | John Handy |
 

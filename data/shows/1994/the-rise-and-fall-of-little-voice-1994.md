@@ -266,15 +266,36 @@ people:
     - role: "stage manager"
       name: "Alden Vasquez"
       person_id: "2363"
+    - role: "company manager"
+      name: "Dana Sherman"
+      person_id: "20810"
     - role: "production stage manager"
       name: "Malcolm Ewen"
       person_id: "71758"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Production Stage Manager"
       name: "Malcolm Ewen"
       person_id: "71758"
     - role: "Stage Manager"
       name: "Alden Vasquez"
       person_id: "2363"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Company Manager"
+      name: "Dana Sherman"
+      person_id: "20810"
+    - role: "Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -467,17 +488,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Fox Theatricals, Libby Adler Mages, Michael Leavitt, Nick Scandalios |
-| Company Manager | Dana Sherman |
-| General Manager | Leonard Soloway |
 | Original Producer in London | Michael Codron |
-| Press Representative | Shirley+Herz+Associates |
 | Producer | Charlene Nederlander, Dennis Grimaldi, James L Nederlander, James M Nederlander, Jon B Platt, Kevin McCollum, Leonard Soloway, Michael Codron, PACE Theatrical Group, Inc., Peggy Hill |
-| advertising | Inc. Serino Coyne |
 | associate producer | Fox Theatricals |
-| company manager | Dana Sherman |
-| press representative | Shirley+Herz+Associates |
 | producer | Leonard Soloway |
 | producer (in association with) | Matt Garfield |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -486,8 +500,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Dana Sherman |
+| General Manager | Leonard Soloway |
+| Press Representative | Shirley+Herz+Associates |
 | Production Stage Manager | Malcolm Ewen |
 | Stage Manager | Alden Vasquez |
+| advertising | Inc. Serino Coyne |
+| company manager | Dana Sherman |
+| press representative | Shirley+Herz+Associates |
 | production stage manager | Malcolm Ewen |
 | stage manager | Alden Vasquez |
 

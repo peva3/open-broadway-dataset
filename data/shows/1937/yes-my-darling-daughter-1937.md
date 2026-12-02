@@ -111,9 +111,21 @@ people:
     - role: "stage manager"
       name: "Carter Blake"
       person_id: "15191"
+    - role: "press representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Stage Manager"
       name: "Carter Blake"
       person_id: "15191"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -244,17 +256,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Press Representative | Phyllis Perlman |
 | Producer | Alfred De Liagre, Jr. |
-| business manager | Victor Samrock |
-| press representative | Phyllis Perlman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Press Representative | Phyllis Perlman |
 | Stage Manager | Carter Blake |
+| business manager | Victor Samrock |
+| press representative | Phyllis Perlman |
 | stage manager | Carter Blake |
 
 ## Orchestra

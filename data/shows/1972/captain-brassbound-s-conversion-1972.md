@@ -291,12 +291,24 @@ people:
     - role: "stage manager"
       name: "David Taylor"
       person_id: "22335"
+    - role: "press representative"
+      name: "Ellen Levene"
+      person_id: "29959"
     - role: "Production Stage Manager"
       name: "Bert Wood"
       person_id: "9941"
     - role: "Stage Manager"
       name: "David Taylor"
       person_id: "22335"
+    - role: "Company Manager"
+      name: "Marshall Young"
+      person_id: "75011"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -458,10 +470,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Marshall Young |
-| Press Representative | Arthur Cantor, Ellen Levene |
 | Producer | Arthur Cantor, Roger L Stevens |
-| press representative | Ellen Levene |
 | producer | Roger L Stevens |
 | producer (by arrangement with) | Ltd. H.m. Tennent |
 
@@ -469,8 +478,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Marshall Young |
+| Press Representative | Arthur Cantor, Ellen Levene |
 | Production Stage Manager | Bert Wood |
 | Stage Manager | David Taylor |
+| press representative | Ellen Levene |
 | production stage manager | Bert Wood |
 | stage manager | David Taylor |
 

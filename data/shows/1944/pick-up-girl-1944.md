@@ -203,6 +203,12 @@ people:
       name: "Michael Todd's Staff"
       person_id: "79231"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "company manager"
+      name: "Sam C Brin"
+      person_id: "98049"
     - role: "assistant stage manager"
       name: "Sid Martoff"
       person_id: "100036"
@@ -215,6 +221,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sid Martoff"
       person_id: "100036"
+    - role: "Company Manager"
+      name: "Sam C Brin"
+      person_id: "98049"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -358,11 +370,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Sam C Brin |
-| Press Representative | Ben Kornzweig |
 | Producer | Michael Todd's Staff |
-| company manager | Sam C Brin |
-| press representative | Ben Kornzweig |
 | producer | Michael Todd's Staff |
 
 ## Stage Crew
@@ -370,8 +378,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Sid Martoff |
+| Company Manager | Sam C Brin |
+| Press Representative | Ben Kornzweig |
 | Stage Manager | William G Johnson |
 | assistant stage manager | Sid Martoff |
+| company manager | Sam C Brin |
+| press representative | Ben Kornzweig |
 | stage manager | William G Johnson |
 
 ## Orchestra

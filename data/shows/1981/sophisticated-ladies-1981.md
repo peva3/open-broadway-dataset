@@ -446,15 +446,33 @@ people:
       name: "Louise Westergaard"
       person_id: "69657"
   crew:
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
     - role: "stage manager"
       name: "Carlos Gorbea"
       person_id: "14511"
+    - role: "press representative"
+      name: "Eileen McMahon"
+      person_id: "28776"
+    - role: "general press representative"
+      name: "Fred Nathan"
+      person_id: "36567"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "general manager"
+      name: "Joseph P Harris"
+      person_id: "59899"
     - role: "assistant stage manager"
       name: "Kenneth Hanson"
       person_id: "63352"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "associate general manager"
+      name: "Steven E Goldstein"
+      person_id: "101640"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -464,6 +482,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kenneth Hanson"
       person_id: "63352"
+    - role: "Casting"
+      name: "TNI Casting"
+      person_id: "102898"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Associate General Manager"
+      name: "Steven E Goldstein"
+      person_id: "101640"
+    - role: "General Press Representative"
+      name: "Fred Nathan"
+      person_id: "36567"
+    - role: "Press Representative"
+      name: "Eileen McMahon"
+      person_id: "28776"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra:
     - instrument: "trumpet"
       performer: "John Longo"
@@ -956,19 +1007,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Fred Golden, Jon Wilner |
-| Associate General Manager | Steven E Goldstein |
-| Casting | Barry Moss, Julie Hughes, TNI Casting |
-| General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | Fred Nathan |
-| Press Representative | Eileen McMahon |
 | Producer | Burton L. Litwin, Louise Westergaard, Manny Fox, Roger Berlind, Sondra Gilman |
-| advertising | Jon Wilner |
-| associate general manager | Steven E Goldstein |
-| casting | Barry Moss |
-| general manager | Joseph P Harris |
-| general press representative | Fred Nathan |
-| press representative | Eileen McMahon |
 | producer | Louise Westergaard |
 | producer (in association with) | Inc Norzar Production |
 
@@ -976,10 +1015,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Fred Golden, Jon Wilner |
 | Assistant Stage Manager | Kenneth Hanson |
+| Associate General Manager | Steven E Goldstein |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Fred Nathan |
+| Press Representative | Eileen McMahon |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Carlos Gorbea |
+| advertising | Jon Wilner |
 | assistant stage manager | Kenneth Hanson |
+| associate general manager | Steven E Goldstein |
+| casting | Barry Moss |
+| general manager | Joseph P Harris |
+| general press representative | Fred Nathan |
+| press representative | Eileen McMahon |
 | production stage manager | Martin Gold |
 | stage manager | Carlos Gorbea |
 

@@ -791,15 +791,33 @@ people:
       name: "William R Katzell"
       person_id: "111355"
   crew:
+    - role: "general manager"
+      name: "Charles Harris"
+      person_id: "16448"
     - role: "assistant stage manager"
       name: "George Charles"
       person_id: "38511"
+    - role: "press assistant"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
     - role: "stage manager"
       name: "James Russo"
       person_id: "52109"
+    - role: "assistant general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "company manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "general press representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "press representative"
+      name: "Theodore Goldsmith"
+      person_id: "104138"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
@@ -809,6 +827,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "George Charles"
       person_id: "38511"
+    - role: "General Manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "Assistant General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "General Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Press Assistant"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1411,29 +1447,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant General Manager | Joseph Harris |
-| Company Manager | Michael Goldreyer |
-| General Manager | Charles Harris |
-| General Press Representative | Samuel J Friedman |
-| Press Assistant | Harvey B Sabinson |
-| Press Representative | Ted Goldsmith |
 | Producer | Lee Sabinson, William R Katzell |
-| assistant general manager | Joseph Harris |
-| company manager | Michael Goldreyer |
-| general manager | Charles Harris |
-| general press representative | Samuel J Friedman |
-| press assistant | Harvey B Sabinson |
-| press representative | Theodore Goldsmith |
 | producer | Lee Sabinson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant General Manager | Joseph Harris |
 | Assistant Stage Manager | George Charles |
+| Company Manager | Michael Goldreyer |
+| General Manager | Charles Harris |
+| General Press Representative | Samuel J Friedman |
+| Press Assistant | Harvey B Sabinson |
+| Press Representative | Ted Goldsmith |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | James Russo |
+| assistant general manager | Joseph Harris |
 | assistant stage manager | George Charles |
+| company manager | Michael Goldreyer |
+| general manager | Charles Harris |
+| general press representative | Samuel J Friedman |
+| press assistant | Harvey B Sabinson |
+| press representative | Theodore Goldsmith |
 | production stage manager | James Gelb |
 | stage manager | James Russo |
 

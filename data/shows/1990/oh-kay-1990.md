@@ -469,15 +469,30 @@ people:
       name: "Natalie Lloyd"
       person_id: "83827"
   crew:
+    - role: "marketing consultant"
+      name: "Delphine Lester"
+      person_id: "22902"
     - role: "production stage manager"
       name: "Harold Goldfaden"
       person_id: "43288"
     - role: "assistant stage manager"
       name: "Jim Semmelman"
       person_id: "55554"
+    - role: "general press representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
+    - role: "general manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
     - role: "stage manager"
       name: "Tracy Crum"
       person_id: "106066"
+    - role: "casting"
+      name: "Warren Pincus"
+      person_id: "109544"
     - role: "Production Stage Manager"
       name: "Harold Goldfaden"
       person_id: "43288"
@@ -487,6 +502,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Semmelman"
       person_id: "55554"
+    - role: "Casting"
+      name: "Warren Pincus"
+      person_id: "109544"
+    - role: "General Manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "Marketing Consultant"
+      name: "Delphine Lester"
+      person_id: "22902"
+    - role: "Advertising"
+      name: "LeDonne &amp; Wilner"
+      person_id: "pbp-ledonneampwilner"
   orchestra:
     - instrument: "violin iii"
       performer: "Andy Stein"
@@ -956,30 +986,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
 | Associate Producer | Leo K Cohen |
-| Casting | Warren Pincus |
 | Executive Producer | Natalie Lloyd |
-| General Manager | Leo K Cohen |
-| General Press Representative | Joshua Ellis |
-| Marketing Consultant | Delphine Lester |
 | Producer | David Merrick |
-| advertising | LeDonne  Wilner |
-| casting | Warren Pincus |
 | executive producer | Natalie Lloyd |
-| general manager | Leo K Cohen |
-| general press representative | Joshua Ellis |
-| marketing consultant | Delphine Lester |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
 | Assistant Stage Manager | Jim Semmelman |
+| Casting | Warren Pincus |
+| General Manager | Leo K Cohen |
+| General Press Representative | Joshua Ellis |
+| Marketing Consultant | Delphine Lester |
 | Production Stage Manager | Harold Goldfaden |
 | Stage Manager | Tracy Crum |
+| advertising | LeDonne  Wilner |
 | assistant stage manager | Jim Semmelman |
+| casting | Warren Pincus |
+| general manager | Leo K Cohen |
+| general press representative | Joshua Ellis |
+| marketing consultant | Delphine Lester |
 | production stage manager | Harold Goldfaden |
 | stage manager | Tracy Crum |
 

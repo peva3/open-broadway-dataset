@@ -284,18 +284,45 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "assistant press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
     - role: "stage manager"
       name: "Paul J Phillips"
       person_id: "87713"
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
     - role: "Stage Manager"
       name: "Paul Phillips"
       person_id: "87907"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Assistant Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -510,23 +537,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Assistant Press Representative | Mary Bryant |
-| General Manager | Carl Fisher |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Harold Prince |
-| advertising | Ingram Ash |
-| assistant press representative | Mary Bryant |
-| general manager | Carl Fisher |
-| press representative | Sol Jacobson |
 | producer | Harold S Prince |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Assistant Press Representative | Mary Bryant |
+| General Manager | Carl Fisher |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | Paul Phillips |
+| advertising | Ingram Ash |
+| assistant press representative | Mary Bryant |
+| general manager | Carl Fisher |
+| press representative | Sol Jacobson |
 | production stage manager | Ruth Mitchell |
 | stage manager | Paul J Phillips |
 

@@ -236,9 +236,15 @@ people:
       name: "Samuel Liff"
       person_id: "98381"
   crew:
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "stage manager"
       name: "Joseph Hill"
       person_id: "59672"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -248,6 +254,21 @@ people:
     - role: "Stage Manager"
       name: "Joseph Hill"
       person_id: "59672"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Jay Russell"
+      person_id: "53347"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -526,12 +547,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Associate Producer | Samuel Liff |
-| Press Representative | Harvey B Sabinson, Jay Russell, Lee Solters |
 | Producer | David Merrick Arts Foundation |
-| advertising | Fred Golden |
-| press representative | Lee Solters |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Michael White |
 
@@ -539,8 +556,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Press Representative | Harvey B Sabinson, Jay Russell, Lee Solters |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | Joseph Hill |
+| advertising | Fred Golden |
+| press representative | Lee Solters |
 | production stage manager | Mitchell Erickson |
 | stage manager | Joseph Hill |
 

@@ -562,9 +562,21 @@ people:
     - role: "stage manager"
       name: "Kate Riddle"
       person_id: "62116"
+    - role: "lct general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "company manager"
+      name: "Rheba Flegelman"
+      person_id: "92363"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -577,6 +589,21 @@ people:
     - role: "Second Assistant Stage Manager"
       name: "Christopher C Wigle"
       person_id: "18032"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Company Manager"
+      name: "Rheba Flegelman"
+      person_id: "92363"
+    - role: "LCT General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
   orchestra:
     - instrument: "music adaptation (duo piano)"
       performer: "Robert Page"
@@ -1113,18 +1140,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Company Manager | Bruce Klinger, Rheba Flegelman |
 | Goodspeed Opera House Executive Producer | Michael P Price |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Representative | Merle Debuskey |
 | Original Producer | The Goodspeed Opera House |
 | Producer | Center Theatre Group, Japan Satellite Broadcasting, Inc., Lincoln Center Theater, Stagevision, The Goodspeed Opera House, The Shubert Organization |
-| advertising | Russek Advertising |
-| company manager | Rheba Flegelman |
-| lct general manager | Steven C Callahan |
-| lct general press representative | Merle Debuskey |
 | producer | The Shubert Organization |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1132,10 +1151,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Bruce Klinger, Rheba Flegelman |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Michael Brunner |
 | Second Assistant Stage Manager | Christopher C Wigle |
 | Stage Manager | Kate Riddle |
+| advertising | Russek Advertising |
+| company manager | Rheba Flegelman |
+| lct general manager | Steven C Callahan |
+| lct general press representative | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Michael Brunner |
 | second assistant stage manager | Christopher C Wigle |

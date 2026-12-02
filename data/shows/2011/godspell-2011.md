@@ -446,12 +446,27 @@ people:
       name: "Cedric Yau"
       person_id: "15690"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Colleen Danaher"
       person_id: "19350"
     - role: "production stage manager"
       name: "David O'Brien"
       person_id: "22110"
+    - role: "company manager"
+      name: "Ryan Lympus"
+      person_id: "97543"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
@@ -461,12 +476,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Colleen Danaher"
       person_id: "19350"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "Ryan Lympus"
+      person_id: "97543"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Marketing"
+      name: "Davenport Theatrical Enterprises"
+      person_id: "21464"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
     - role: "Assistant Stage Manager"
       name: "Matt Schreiber"
       person_id: "76626"
+    - role: "Marketing"
+      name: "The Influence Group"
+      person_id: "pbp-theinfluencegroup"
   orchestra:
     - instrument: "guitar/keyboard"
       performer: "Matt Hinkley"
@@ -899,31 +947,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Cedric Yau, Chris Welch, Dennis Grimaldi, Pivot Entertainment Group, Todd Miller |
-| Casting | Craig Burns, Telsey + Company |
-| Company Manager | Ryan Lympus |
-| General Manager | The Charlotte Wilcox Company |
-| General Press Representative | The Publicity Office |
-| Marketing | Davenport Theatrical Enterprises, The Influence Group |
-| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski |
 | Producer | Broadway+Across+America, Caiola Productions, Edgar Lansbury, Guillermo Wiechers &amp; Juan Torres, Hunter Arnold, Ken Davenport, Mike McClernon, The People of Godspell, The Tolchin Family |
-| advertising | Inc. Serino Coyne |
 | associate producer | Cedric Yau |
-| casting | Telsey + Company |
-| company manager | Ryan Lympus |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | The Publicity Office |
 | producer | Michael McClernon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Colleen Danaher, Matt Schreiber |
+| Casting | Craig Burns, Telsey + Company |
+| Company Manager | Ryan Lympus |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | The Publicity Office |
+| Marketing | Davenport Theatrical Enterprises, The Influence Group |
+| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski |
 | Production Stage Manager | Beverly Jenkins, David O'Brien |
 | Stage Manager | Stephen R Gruse |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Colleen Danaher |
+| casting | Telsey + Company |
+| company manager | Ryan Lympus |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | The Publicity Office |
 | production stage manager | David O'Brien |
 
 ## Orchestra

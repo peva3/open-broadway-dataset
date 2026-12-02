@@ -221,6 +221,60 @@ people:
     - role: "Stage Manager"
       name: "Morgan R Holbrook"
       person_id: "81807"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Company Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Associate Company Manager"
+      name: "Holli Campbell"
+      person_id: "pbp-hollicampbell"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Press Representative"
+      name: "Christopher Pineda"
+      person_id: "pbp-christopherpineda"
+    - role: "Press Representative"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
+    - role: "Press Representative"
+      name: "Ashley Downey"
+      person_id: "pbp-ashleydowney"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Meghan Keating"
+      person_id: "pbp-meghankeating"
+    - role: "Press Representative"
+      name: "Maddy Ransom"
+      person_id: "pbp-maddyransom"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Scott Braun"
+      person_id: "pbp-scottbraun"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -559,13 +613,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Holli Campbell |
-| Casting | Caparelliotis Casting |
-| Company Manager | Megan Curren |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Press Representative | DKC/O&amp;M, Philip+Rinaldi+Publicity |
-| Press Representative | Amanda Kaus, Andy Snyder, Ashley Downey, Christopher Pineda, Jim Byk, Juliana Hannett, Maddy Ransom, Meghan Keating, Philip Rinaldi, Rick Miramontez, Scott Braun, Thomas Raynor |
 | Producer | Eli Bush, Heni Koenigsberg, Jay Alix &amp; Una Jackman, Jon B Platt, Len Blavatnik, Peter May, Roger Berlind, Scott M. Delman, Scott Rudin, Stacey Mindich, TulchinBartner Productions, Wendy Federman, William Berlind |
 | executive producer | Sue Wagner |
 | producer | Scott Rudin |
@@ -574,6 +622,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Holli Campbell |
+| Casting | Caparelliotis Casting |
+| Company Manager | Megan Curren |
+| General Press Representative | DKC/O&amp;M, Philip+Rinaldi+Publicity |
+| Press Representative | Amanda Kaus, Andy Snyder, Ashley Downey, Christopher Pineda, Jim Byk, Juliana Hannett, Maddy Ransom, Meghan Keating, Philip Rinaldi, Rick Miramontez, Scott Braun, Thomas Raynor |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |

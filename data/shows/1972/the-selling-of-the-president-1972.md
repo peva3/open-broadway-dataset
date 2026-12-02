@@ -350,12 +350,21 @@ people:
     - role: "production stage manager"
       name: "Martha Knight"
       person_id: "75109"
+    - role: "press representative"
+      name: "Violet Welles"
+      person_id: "107733"
     - role: "Production Stage Manager"
       name: "Martha Knight"
       person_id: "75109"
     - role: "Stage Manager"
       name: "Jason Travis"
       person_id: "53203"
+    - role: "Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -523,9 +532,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Gifford / Wallace, Inc., Violet Welles |
 | Producer | John Flaxman |
-| press representative | Violet Welles |
 | producer | John Flaxman |
 | producer (in association with) | Franklin Roberts |
 
@@ -533,8 +540,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Gifford / Wallace, Inc., Violet Welles |
 | Production Stage Manager | Martha Knight |
 | Stage Manager | Jason Travis |
+| press representative | Violet Welles |
 | production stage manager | Martha Knight |
 | stage manager | Jason Travis |
 

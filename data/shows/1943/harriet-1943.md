@@ -302,12 +302,21 @@ people:
       name: "Gilbert Miller"
       person_id: "40491"
   crew:
+    - role: "company manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "general manager"
+      name: "Harry Fleischman"
+      person_id: "43965"
     - role: "assistant stage manager"
       name: "Jacqueline Paige"
       person_id: "50978"
     - role: "stage manager"
       name: "John Fearnley"
       person_id: "57436"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
     - role: "Stage Manager"
       name: "John Fearnley"
       person_id: "57436"
@@ -317,6 +326,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Geoffrey Lumb"
       person_id: "38209"
+    - role: "General Manager"
+      name: "Harry Fleischman"
+      person_id: "43965"
+    - role: "Company Manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
     - role: "Stage Manager"
       name: "Jacqueline Paige"
       person_id: "50978"
@@ -481,13 +502,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harry Essex |
-| General Manager | Harry Fleischman |
-| Press Representative | John L Toohey, Richard Maney |
 | Producer | Gilbert Miller |
-| company manager | Harry Essex |
-| general manager | Harry Fleischman |
-| press representative | John L Toohey |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -495,8 +510,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Geoffrey Lumb, Guy Monypenny, Jacqueline Paige |
+| Company Manager | Harry Essex |
+| General Manager | Harry Fleischman |
+| Press Representative | John L Toohey, Richard Maney |
 | Stage Manager | Jacqueline Paige, John Fearnley |
 | assistant stage manager | Jacqueline Paige |
+| company manager | Harry Essex |
+| general manager | Harry Fleischman |
+| press representative | John L Toohey |
 | stage manager | John Fearnley |
 
 ## Orchestra

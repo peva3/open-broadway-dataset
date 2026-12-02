@@ -188,9 +188,39 @@ people:
       name: "Katharine Cornell"
       person_id: "62156"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "general manager"
+      name: "Gertrude Macy"
+      person_id: "40294"
+    - role: "associate press representative"
+      name: "Howard Newman"
+      person_id: "47494"
     - role: "assistant stage manager"
       name: "Patricia Cheyney"
       person_id: "86946"
+    - role: "press assistant"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "company manager"
+      name: "William G Tisdale"
+      person_id: "110655"
+    - role: "General Manager"
+      name: "Gertrude Macy"
+      person_id: "40294"
+    - role: "Company Manager"
+      name: "William G Tisdale"
+      person_id: "110655"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "Associate Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
+    - role: "Press Assistant"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -362,24 +392,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Howard Newman |
-| Company Manager | William G Tisdale |
-| General Manager | Gertrude Macy |
-| Press Assistant | Robert Ganshaw |
-| Press Representative | Bernard Simon |
 | Producer | Katharine Cornell |
-| associate press representative | Howard Newman |
-| company manager | William G Tisdale |
-| general manager | Gertrude Macy |
-| press assistant | Robert Ganshaw |
-| press representative | Bernard Simon |
 | producer | Katharine Cornell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Howard Newman |
+| Company Manager | William G Tisdale |
+| General Manager | Gertrude Macy |
+| Press Assistant | Robert Ganshaw |
+| Press Representative | Bernard Simon |
 | assistant stage manager | Patricia Cheyney |
+| associate press representative | Howard Newman |
+| company manager | William G Tisdale |
+| general manager | Gertrude Macy |
+| press assistant | Robert Ganshaw |
+| press representative | Bernard Simon |
 
 ## Orchestra
 

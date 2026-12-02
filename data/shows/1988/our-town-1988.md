@@ -328,6 +328,12 @@ people:
     - role: "Stage Manager"
       name: "Gary Natoli"
       person_id: "37752"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -759,7 +765,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | LCT Executive Producer | Bernard Gersten |
-| Press Representative | Merle Debuskey, William Schelble |
 | Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -767,6 +772,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Merle Debuskey, William Schelble |
 | Production Stage Manager | Michael Ritchie |
 | Stage Manager | Gary Natoli |
 | production stage manager | Michael F Ritchie |

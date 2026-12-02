@@ -273,6 +273,12 @@ people:
       name: "Adam Rodner"
       person_id: "pbp-adamrodner"
   crew:
+    - role: "general manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -285,6 +291,30 @@ people:
     - role: "Production Properties Supervisor"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "Assistant Company Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "General Press Representative"
+      name: "The Press Room"
+      person_id: "pbp-thepressroom"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Advertising"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
@@ -685,29 +715,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
-| Assistant Company Manager | Celina Lam |
 | Associate Producer | Adam Rodner, Jillian Robbins |
-| Casting | Caparelliotis Casting |
-| Company Manager | Lizbeth Cone |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Manager | Joey+Parnes+Productions |
-| General Press Representative | The Press Room |
-| Press Representative | Jim Byk, Kelly Guiod |
 | Producer | Al Nocciolino, Barbara Freitag, Benjamin Lowy, Bob Boyett, Columbia Live Stage, David Mirvish, Eli Bush, Eric Falkenstein, Heni Koenigsberg, James L Nederlander, Jason Blum, John Gore Organization, Len Blavatnik, Patty Baker, Peter May, Roxanne Seeman &amp; Jamie deRoy, Scott Rudin, Stephanie P McClelland, Suzanne Grant, The Shubert Organization, True Love Productions, TulchinBartner Productions, Universal Theatrical Group, Wendy Federman |
 | associate producer | Jillian Robbins |
 | executive producer | Sue Wagner |
-| general manager | Joey+Parnes+Productions |
 | producer | Columbia Live Stage |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Celina Lam |
+| Casting | Caparelliotis Casting |
+| Company Manager | Lizbeth Cone |
+| General Manager | Joey+Parnes+Productions |
+| General Press Representative | The Press Room |
+| Press Representative | Jim Byk, Kelly Guiod |
 | Production Manager | Aurora Productions |
 | Production Properties Supervisor | Ray Wetmore |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Brian Bogin, Lisa Buxbaum |
+| general manager | Joey+Parnes+Productions |
 
 ## Orchestra
 

@@ -245,6 +245,12 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "lct general manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "company manager"
+      name: "Brig Berney"
+      person_id: "12997"
     - role: "assistant stage manager"
       name: "Elizabeth Miller"
       person_id: "29680"
@@ -254,6 +260,12 @@ people:
     - role: "stage manager"
       name: "Michael McGoff"
       person_id: "78968"
+    - role: "general press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -263,6 +275,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Elizabeth Miller"
       person_id: "29680"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "LCT Press Associate"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -515,27 +542,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Brig Berney |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi |
-| LCT Press Associate | Barbara Carroll |
 | Producer | Lincoln Center Theater |
-| advertising | Inc. Serino Coyne |
-| company manager | Brig Berney |
-| general press representative | Philip Rinaldi |
-| lct general manager | Adam Siegel |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Elizabeth Miller |
+| Company Manager | Brig Berney |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Press Associate | Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Michael McGoff |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Elizabeth Miller |
+| company manager | Brig Berney |
+| general press representative | Philip Rinaldi |
+| lct general manager | Adam Siegel |
 | lct production manager | Jeff Hamlin |
 | stage manager | Michael McGoff |
 

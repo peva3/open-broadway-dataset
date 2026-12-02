@@ -148,6 +148,27 @@ people:
     - role: "Stage Manager"
       name: "Lauren Cavanaugh"
       person_id: "pbp-laurencavanaugh"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Company Manager"
+      name: "J Anthony Magner"
+      person_id: "49251"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Lana Picciano"
+      person_id: "pbp-lanapicciano"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -376,13 +397,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
 | Associate Producer | Joseph Birbiglia |
-| Company Manager | J Anthony Magner |
 | Executive Producer | Ira Glass |
-| General Manager | Bespoke Theatricals |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Lana Picciano |
 | Producer | Ashley DeSimone, Chris &amp; Crystal Sacca, Iris Smith, JAM Theatricals, Kevin McCollum, Lucas McMahon, Sing Out, Louise! Productions, Triptyk Studios |
 | associate producer | Joe Birbiglia |
 | executive producer | Ira Glass |
@@ -392,6 +408,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Company Manager | J Anthony Magner |
+| General Manager | Bespoke Theatricals |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Lana Picciano |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Lauren Cavanaugh |
 

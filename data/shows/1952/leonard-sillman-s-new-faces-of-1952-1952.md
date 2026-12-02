@@ -405,12 +405,18 @@ people:
       name: "Jacqueline Adams"
       person_id: "50921"
   crew:
+    - role: "national press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Arthur Barkow"
       person_id: "6840"
     - role: "assistant stage manager"
       name: "Clark Ranger"
       person_id: "18726"
+    - role: "general manager"
+      name: "Elias Goldin"
+      person_id: "29311"
     - role: "stage manager"
       name: "Morty Halpern"
       person_id: "81961"
@@ -423,6 +429,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Clark Ranger"
       person_id: "18726"
+    - role: "General Manager"
+      name: "Elias Goldin"
+      person_id: "29311"
+    - role: "National Press Representative"
+      name: "Bill Doll &amp; Company, Inc."
+      person_id: "pbp-billdollampcompanyinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -630,21 +642,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Producer | Jacqueline Adams |
-| General Manager | Elias Goldin |
-| National Press Representative | Bill Doll &amp; Company, Inc. |
 | Producer | Leonard Sillman |
 | assistant to the producer | J M Stern |
-| general manager | Elias Goldin |
-| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Clark Ranger |
+| General Manager | Elias Goldin |
+| National Press Representative | Bill Doll &amp; Company, Inc. |
 | Production Stage Manager | Arthur Barkow |
 | Stage Manager | Mortimer V Halpern |
 | assistant stage manager | Clark Ranger |
+| general manager | Elias Goldin |
+| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Arthur Barkow |
 | stage manager | Morty Halpern |
 

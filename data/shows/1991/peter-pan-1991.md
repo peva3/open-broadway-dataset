@@ -492,6 +492,12 @@ people:
       name: "Keith Stava"
       person_id: "63024"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "David Jannone"
+      person_id: "21884"
     - role: "stage manager"
       name: "Eric Insko"
       person_id: "31169"
@@ -501,6 +507,12 @@ people:
     - role: "assistant stage manager"
       name: "Jim Dawson"
       person_id: "55470"
+    - role: "national press representative"
+      name: "Ltd. Lonn Entertainment"
+      person_id: "68480"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -510,6 +522,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Dawson"
       person_id: "55470"
+    - role: "General Manager"
+      name: "Lonn Entertainment, Ltd."
+      person_id: "pbp-lonnentertainmentltd"
+    - role: "National Press Representative"
+      name: "Lonn Entertainment, Ltd."
+      person_id: "pbp-lonnentertainmentltd"
+    - role: "Company Manager"
+      name: "David Jannone"
+      person_id: "21884"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -793,16 +820,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Company Manager | David Jannone |
-| General Manager | Lonn Entertainment, Ltd. |
-| General Press Representative | Shirley Herz |
-| National Press Representative | Lonn Entertainment, Ltd. |
 | Producer | Keith Stava, McCoy Rigby Entertainment, Thomas P. McCoy |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | David Jannone |
-| general press representative | Shirley+Herz+Associates |
-| national press representative | Ltd. Lonn Entertainment |
 | producer | Keith Stava |
 | producer (in association with) | Jon B Platt, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -810,10 +828,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant Stage Manager | Jim Dawson |
+| Company Manager | David Jannone |
+| General Manager | Lonn Entertainment, Ltd. |
+| General Press Representative | Shirley Herz |
+| National Press Representative | Lonn Entertainment, Ltd. |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Eric Insko |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jim Dawson |
+| company manager | David Jannone |
+| general press representative | Shirley+Herz+Associates |
+| national press representative | Ltd. Lonn Entertainment |
 | production stage manager | Frank Hartenstein |
 | stage manager | Eric Insko |
 

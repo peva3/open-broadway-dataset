@@ -436,6 +436,9 @@ people:
       name: "The Moscow Sovremennik Theatre Company"
       person_id: "pbp-themoscowsovremenniktheatrecompany"
   crew:
+    - role: "general press representative"
+      name: "Denise Robert"
+      person_id: "22980"
     - role: "production stage manager"
       name: "Joe Valentino"
       person_id: "56529"
@@ -448,6 +451,18 @@ people:
     - role: "Production Stage Manager"
       name: "Joe Valentino"
       person_id: "56529"
+    - role: "General Manager"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "General Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "General Press Representative"
+      name: "Denise Robert"
+      person_id: "22980"
+    - role: "General Press Representative"
+      name: "Raisa Chernina"
+      person_id: "pbp-raisachernina"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -623,11 +638,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Arthur Cantor |
-| General Press Representative | Arthur Cantor, Denise Robert, Raisa Chernina |
 | Original Producer | The Moscow Sovremennik Theatre Company |
 | Producer | Marina Kovalyov, Rina Kovalyov |
-| general press representative | Denise Robert |
 | producer | Marina Kovalyov |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -635,8 +647,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Arthur Cantor |
+| General Press Representative | Arthur Cantor, Denise Robert, Raisa Chernina |
 | Production Stage Manager | Joe Valentino |
 | Stage Manager | Olga Sultanova |
+| general press representative | Denise Robert |
 | production stage manager | Joe Valentino |
 | stage manager | Olga Sultanova |
 

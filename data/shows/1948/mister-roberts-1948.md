@@ -321,12 +321,24 @@ people:
       name: "Leland Hayward"
       person_id: "65886"
   crew:
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "stage manager"
       name: "Elbert Gruver"
       person_id: "28950"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "assistant stage manager"
       name: "Len Smith Jr."
       person_id: "65934"
+    - role: "casting"
+      name: "Maynard Morris"
+      person_id: "77862"
     - role: "production stage manager"
       name: "William Hammerstein"
       person_id: "110796"
@@ -339,9 +351,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Len Smith Jr."
       person_id: "65934"
+    - role: "Casting"
+      name: "Maynard Morris"
+      person_id: "77862"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "June Greenwall"
+      person_id: "61430"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1041,25 +1074,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Casting | Maynard Morris |
-| General Manager | Herman Bernstein |
-| Press Representative | Abner D Klipstein, June Greenwall, Leo Freedman |
 | Producer | Leland Hayward |
-| advertising | Fred Golden |
-| casting | Maynard Morris |
-| general manager | Herman Bernstein |
-| press representative | Abner D Klipstein |
 | producer | Leland Hayward |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Len Smith Jr. |
+| Casting | Maynard Morris |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, June Greenwall, Leo Freedman |
 | Production Stage Manager | William Hammerstein |
 | Stage Manager | Elbert Gruver, Ruth Mitchell |
+| advertising | Fred Golden |
 | assistant stage manager | Len Smith Jr. |
+| casting | Maynard Morris |
+| general manager | Herman Bernstein |
+| press representative | Abner D Klipstein |
 | production stage manager | William Hammerstein |
 | stage manager | Elbert Gruver |
 

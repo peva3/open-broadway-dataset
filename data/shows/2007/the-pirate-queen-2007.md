@@ -684,9 +684,24 @@ people:
       name: "Edgar Dobie"
       person_id: "pbp-edgardobie"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "C Randall White"
       person_id: "13826"
+    - role: "web design/internet marketing"
+      name: "Chris Powers"
+      person_id: "17759"
+    - role: "assistant company manager"
+      name: "Elizabeth M Talmadge"
+      person_id: "29663"
+    - role: "company manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
     - role: "stage manager"
       name: "Kathleen E Purvis"
       person_id: "62470"
@@ -696,6 +711,15 @@ people:
     - role: "production manager"
       name: "Peter W Lamb"
       person_id: "89463"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "general manager"
+      name: "Production Group"
+      person_id: "103990"
     - role: "Production Manager"
       name: "Peter W Lamb"
       person_id: "89463"
@@ -714,6 +738,51 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Wilhoite"
       person_id: "79293"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "Theatre Production Group"
+      person_id: "pbp-theatreproductiongroup"
+    - role: "General Manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "Assistant to the General Manager"
+      name: "Tegan Meyer"
+      person_id: "103374"
+    - role: "Company Manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "Assistant Company Manager"
+      name: "Elizabeth M Talmadge"
+      person_id: "29663"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "General Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "General Press Representative"
+      name: "Steven Padla"
+      person_id: "pbp-stevenpadla"
+    - role: "General Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "General Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Web Design/Internet Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "keyboard 1"
       performer: "Brian Connor"
@@ -1189,43 +1258,43 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Elizabeth M Talmadge |
-| Assistant to the General Manager | Tegan Meyer |
 | Associate Producer | Dancap Productions, Inc. |
-| Casting | The TRC Company |
-| Company Manager | Jim Brandeberry |
 | Executive Producer | Edgar Dobie |
 | Executive Producer, Development | Ronan Smith |
-| General Manager | Frank Scardino, Theatre Production Group |
-| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk, Steven Padla |
-| Marketing | TMG - The Marketing Group |
 | Producer | Moya Doherty, Riverdream |
-| Web Design/Internet Marketing | Situation Interactive |
-| advertising | Inc. Spotco |
-| assistant company manager | Elizabeth M Talmadge |
 | associate producer | Inc. Dancap Productions |
-| casting | Tara Rubin Casting |
-| company manager | Jim Brandeberry |
 | executive producer | Ronan Smith |
-| general manager | Production Group |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Boneau  Bryan Brown |
 | producer | John McColgan |
-| web design/internet marketing | Chris Powers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Elizabeth M Talmadge |
 | Assistant Stage Manager | Charlene Speyerer, Michael Wilhoite, Sandra M. Franck |
+| Assistant to the General Manager | Tegan Meyer |
+| Casting | The TRC Company |
+| Company Manager | Jim Brandeberry |
+| General Manager | Frank Scardino, Theatre Production Group |
+| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk, Steven Padla |
+| Marketing | TMG - The Marketing Group |
 | Production Manager | Peter W Lamb |
 | Production Stage Manager | C Randall White |
 | Stage Manager | Kathleen E Purvis |
+| Web Design/Internet Marketing | Situation Interactive |
+| advertising | Inc. Spotco |
+| assistant company manager | Elizabeth M Talmadge |
 | assistant stage manager | Michael Wilhoite |
+| casting | Tara Rubin Casting |
+| company manager | Jim Brandeberry |
+| general manager | Production Group |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Boneau  Bryan Brown |
 | production manager | Peter W Lamb |
 | production stage manager | C Randall White |
 | stage manager | Kathleen E Purvis |
+| web design/internet marketing | Chris Powers |
 
 ## Orchestra
 

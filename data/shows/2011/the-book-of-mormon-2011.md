@@ -954,18 +954,36 @@ people:
       name: "Eli Bush"
       person_id: "pbp-elibush"
   crew:
+    - role: "company manager"
+      name: "Adam Miller"
+      person_id: "807"
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "general manager"
+      name: "\"ii\" David Turner"
+      person_id: "22367"
     - role: "production stage manager"
       name: "Karen Moore"
       person_id: "61815"
+    - role: "assistant company manager"
+      name: "Megan Curren"
+      person_id: "77954"
     - role: "assistant stage manager"
       name: "Michael P Zaleski"
       person_id: "79040"
     - role: "stage manager"
       name: "Rachel S McCutchen"
       person_id: "90873"
+    - role: "advertising"
+      name: "SpotcoDrew+Hodges"
+      person_id: "100709"
     - role: "Production Stage Manager"
       name: "Karen Moore"
       person_id: "61815"
@@ -975,6 +993,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael P Zaleski"
       person_id: "79040"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "Company Manager"
+      name: "Adam J Miller"
+      person_id: "788"
+    - role: "Assistant Company Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Marketing, Web Interactive"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "David Turner"
+      person_id: "22366"
     - role: "Production Stage Manager"
       name: "Glynn David Turner"
       person_id: "41180"
@@ -1011,6 +1062,93 @@ people:
     - role: "Assistant Stage Manager"
       name: "Derric Nolte"
       person_id: "23152"
+    - role: "Associate General Manager"
+      name: "Adam J Miller"
+      person_id: "788"
+    - role: "Company Manager"
+      name: "Shaun Moorman"
+      person_id: "pbp-shaunmoorman"
+    - role: "Company Manager"
+      name: "Justin Gleiberman"
+      person_id: "pbp-justingleiberman"
+    - role: "Company Manager"
+      name: "Spencer Smith"
+      person_id: "pbp-spencersmith"
+    - role: "Associate Company Manager"
+      name: "Jasmin Jakobsen"
+      person_id: "pbp-jasminjakobsen"
+    - role: "Assistant Company Manager"
+      name: "Jasmin Jakobsen"
+      person_id: "pbp-jasminjakobsen"
+    - role: "Associate Company Manager"
+      name: "James Ogden II"
+      person_id: "pbp-jamesogdenii"
+    - role: "Associate Company Manager"
+      name: "Brittany Weber"
+      person_id: "pbp-brittanyweber"
+    - role: "Associate Company Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Assistant Company Manager"
+      name: "Alexa Bishop"
+      person_id: "pbp-alexabishop"
+    - role: "Assistant Company Manager"
+      name: "Brad Broman"
+      person_id: "pbp-bradbroman"
+    - role: "Assistant Company Manager"
+      name: "Christopher Taggart"
+      person_id: "18160"
+    - role: "Press Representative"
+      name: "The Press Room"
+      person_id: "pbp-thepressroom"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Louisa Pancoast"
+      person_id: "pbp-louisapancoast"
+    - role: "Press Representative"
+      name: "Diane Vadnal"
+      person_id: "pbp-dianevadnal"
+    - role: "Press Representative"
+      name: "Christian Heino"
+      person_id: "pbp-christianheino"
+    - role: "Press Representative"
+      name: "Gerilyn Shur"
+      person_id: "pbp-gerilynshur"
+    - role: "Press Representative"
+      name: "Maddie Greenberg"
+      person_id: "pbp-maddiegreenberg"
+    - role: "Press Representative"
+      name: "Nathan Souza"
+      person_id: "pbp-nathansouza"
+    - role: "Marketing Consultant"
+      name: "Laura Matalon"
+      person_id: "pbp-lauramatalon"
+    - role: "Marketing Consultant"
+      name: "Crispin Ollington"
+      person_id: "pbp-crispinollington"
+    - role: "Digital Advertising"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
+    - role: "Press Representative"
+      name: "Nina Ward"
+      person_id: "pbp-ninaward"
+    - role: "Company Manager"
+      name: "Caitlyn Thomson"
+      person_id: "pbp-caitlynthomson"
+    - role: "Associate Company Manager"
+      name: "Kristopher Thompson-Bolden"
+      person_id: "pbp-kristopherthompsonbolden"
+    - role: "Company Manager"
+      name: "James Lawson"
+      person_id: "51792"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
   orchestra:
     - instrument: "keyboard"
       performer: "Adam Ben David"
@@ -6432,38 +6570,38 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Alexa Bishop, Brad Broman, Christopher Taggart, Jasmin Jakobsen, Megan Curren |
-| Associate Company Manager | Brittany Weber, James Ogden II, Jasmin Jakobsen, Kristopher Thompson-Bolden, Megan Curren |
-| Associate General Manager | Adam J Miller |
 | Associate Producer | Eli Bush |
-| Casting | Carrie Gardner |
-| Company Manager | Adam J Miller, Caitlyn Thomson, James Lawson, Justin Gleiberman, Shaun Moorman, Spencer Smith |
-| Digital Advertising | SINE Digital |
 | Executive Producer | Stuart Thompson |
-| General Manager | David Turner |
-| Marketing | Serino Coyne |
-| Marketing Consultant | Crispin Ollington, Laura Matalon |
-| Marketing, Web Interactive | AKA |
-| Press Representative | Aperture Public Relations, Chris Boneau, Christian Heino, Christine Olver, Diane Vadnal, Gerilyn Shur, Jim Byk, Kelly Guiod, Louisa Pancoast, Maddie Greenberg, Michelle Farabaugh, Nathan Souza, Nina Ward, Shane Marshall Brown, The Press Room |
 | Producer | Anne Garefino, Important Musicals, Jean Doumanian, Jon B Platt, Kevin Morris, Roger Berlind, Roy Furman, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland |
-| advertising | SpotcoDrew+Hodges |
-| assistant company manager | Megan Curren |
-| casting | Carrie Gardner |
-| company manager | Adam Miller |
 | executive producer | Stuart Thompson |
-| general manager | "ii" David Turner |
-| general press representative | Boneau  Bryan Brown |
 | producer | Scott Rudin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Alexa Bishop, Brad Broman, Christopher Taggart, Jasmin Jakobsen, Megan Curren |
 | Assistant Stage Manager | Alex Eberle, Derric Nolte, Joyce Davidson, Mandisa Reed, Michael P Zaleski, Rachel Zack, Robbie Young, Sara Cox Bradley |
+| Associate Company Manager | Brittany Weber, James Ogden II, Jasmin Jakobsen, Kristopher Thompson-Bolden, Megan Curren |
+| Associate General Manager | Adam J Miller |
+| Casting | Carrie Gardner |
+| Company Manager | Adam J Miller, Caitlyn Thomson, James Lawson, Justin Gleiberman, Shaun Moorman, Spencer Smith |
+| Digital Advertising | SINE Digital |
+| General Manager | David Turner |
+| Marketing | Serino Coyne |
+| Marketing Consultant | Crispin Ollington, Laura Matalon |
+| Marketing, Web Interactive | AKA |
+| Press Representative | Aperture Public Relations, Chris Boneau, Christian Heino, Christine Olver, Diane Vadnal, Gerilyn Shur, Jim Byk, Kelly Guiod, Louisa Pancoast, Maddie Greenberg, Michelle Farabaugh, Nathan Souza, Nina Ward, Shane Marshall Brown, The Press Room |
 | Production Stage Manager | Glynn David Turner, Karen Moore, Martha Donaldson, Michael P Zaleski |
 | Stage Manager | Michael P Zaleski, Rachel S McCutchen, Sara Cox Bradley |
+| advertising | SpotcoDrew+Hodges |
+| assistant company manager | Megan Curren |
 | assistant stage manager | Michael P Zaleski |
+| casting | Carrie Gardner |
+| company manager | Adam Miller |
+| general manager | "ii" David Turner |
+| general press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Karen Moore |
 | stage manager | Rachel S McCutchen |

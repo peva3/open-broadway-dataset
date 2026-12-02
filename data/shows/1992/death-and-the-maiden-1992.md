@@ -182,18 +182,45 @@ people:
       name: "Susan MacNair"
       person_id: "102138"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Anne Keefe"
       person_id: "5847"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "company manager"
+      name: "Ron Gubin"
+      person_id: "95629"
     - role: "stage manager"
       name: "Steven Shaw"
       person_id: "101708"
+    - role: "press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
     - role: "Production Stage Manager"
       name: "Anne Keefe"
       person_id: "5847"
     - role: "Stage Manager"
       name: "Steven Shaw"
       person_id: "101708"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Company Manager"
+      name: "Ron Gubin"
+      person_id: "95629"
+    - role: "Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -511,17 +538,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Associate Producer | Hal Luftig, Peter Lawrence, Ron Kastner, Susan MacNair |
-| Company Manager | Ron Gubin |
-| General Manager | Leonard Soloway |
-| Press Representative | Bill Evans, Susan L Schulman |
 | Producer | Frederick Zollo, Gladys Nederlander, Roger Berlind |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Susan MacNair |
-| company manager | Ron Gubin |
-| general manager | Leonard Soloway |
-| press representative | Susan L Schulman |
 | producer | Frederick Zollo |
 | producer (in association with) | Bonnie Timmermann |
 
@@ -529,8 +548,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Ron Gubin |
+| General Manager | Leonard Soloway |
+| Press Representative | Bill Evans, Susan L Schulman |
 | Production Stage Manager | Anne Keefe |
 | Stage Manager | Steven Shaw |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Ron Gubin |
+| general manager | Leonard Soloway |
+| press representative | Susan L Schulman |
 | production stage manager | Anne Keefe |
 | stage manager | Steven Shaw |
 

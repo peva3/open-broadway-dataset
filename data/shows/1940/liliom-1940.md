@@ -436,9 +436,21 @@ people:
     - role: "stage manager"
       name: "Henry Ephron"
       person_id: "46109"
+    - role: "general press representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "business manager"
+      name: "Ralph Kravette"
+      person_id: "91102"
     - role: "Stage Manager"
       name: "Henry Ephron"
       person_id: "46109"
+    - role: "Business Manager"
+      name: "Ralph Kravette"
+      person_id: "91102"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -625,18 +637,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Ralph Kravette |
-| General Press Representative | Karl N Bernstein |
 | Producer | Vinton Freedley |
-| business manager | Ralph Kravette |
-| general press representative | Karl N Bernstein |
 | producer | Vinton Freedley |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Ralph Kravette |
+| General Press Representative | Karl N Bernstein |
 | Stage Manager | Henry Ephron |
+| business manager | Ralph Kravette |
+| general press representative | Karl N Bernstein |
 | stage manager | Henry Ephron |
 
 ## Orchestra

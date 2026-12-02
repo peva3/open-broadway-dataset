@@ -139,15 +139,30 @@ people:
       name: "Joel Schenker"
       person_id: "56611"
   crew:
+    - role: "general manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
     - role: "stage manager"
       name: "Irving Buchman"
       person_id: "48726"
+    - role: "press representative"
+      name: "Tony Geiss"
+      person_id: "105893"
     - role: "Stage Manager"
       name: "Irving Buchman"
       person_id: "48726"
     - role: "Stage Manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "General Manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Tony Geiss"
+      person_id: "105893"
   orchestra:
     - instrument: "trombone, baritone horn"
       performer: "Frank Vaccaro"
@@ -318,18 +333,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Arthur Waxman |
-| Press Representative | Arthur Cantor, Tony Geiss |
 | Producer | Cheryl Crawford, Joel Schenker |
-| general manager | Arthur Waxman |
-| press representative | Tony Geiss |
 | producer | Joel W Schenker |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Arthur Waxman |
+| Press Representative | Arthur Cantor, Tony Geiss |
 | Stage Manager | Irving Buchman, Richard Blofson |
+| general manager | Arthur Waxman |
+| press representative | Tony Geiss |
 | stage manager | Irving Buchman |
 
 ## Orchestra

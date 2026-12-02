@@ -533,15 +533,33 @@ people:
       name: "Alecia Parker"
       person_id: "2406"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "James Lockhart"
       person_id: "51822"
+    - role: "casting"
+      name: "Jeremy Ritzer"
+      person_id: "54749"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "assistant company manager"
+      name: "Kathryn Frawley"
+      person_id: "62618"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "company manager"
+      name: "Robert H Wallner"
+      person_id: "94194"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -551,6 +569,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Lockhart"
       person_id: "51822"
+    - role: "Casting"
+      name: "Howard Feuer"
+      person_id: "47405"
+    - role: "Casting"
+      name: "Jeremy Ritzer"
+      person_id: "54749"
+    - role: "General Manager"
+      name: "National Artists Management Company"
+      person_id: "pbp-nationalartistsmanagementcompany"
+    - role: "Company Manager"
+      name: "Rob Wallner"
+      person_id: "93631"
+    - role: "Assistant Company Manager"
+      name: "Kathryn Frawley"
+      person_id: "62618"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -824,31 +863,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Assistant Company Manager | Kathryn Frawley |
 | Associate Producer | Alecia Parker |
-| Casting | Howard Feuer, Jeremy Ritzer |
-| Company Manager | Rob Wallner |
-| General Manager | National Artists Management Company |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | Barry &amp; Fran Weissler, Kenneth John Productions |
-| advertising | Lawrence Weiner And Associates |
-| assistant company manager | Kathryn Frawley |
 | associate producer | Alecia Parker |
-| casting | Jeremy Ritzer |
-| company manager | Robert H Wallner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Fran Weissler |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Assistant Company Manager | Kathryn Frawley |
 | Assistant Stage Manager | James Lockhart |
+| Casting | Howard Feuer, Jeremy Ritzer |
+| Company Manager | Rob Wallner |
+| General Manager | National Artists Management Company |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |
+| advertising | Lawrence Weiner And Associates |
+| assistant company manager | Kathryn Frawley |
 | assistant stage manager | James Lockhart |
+| casting | Jeremy Ritzer |
+| company manager | Robert H Wallner |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
 

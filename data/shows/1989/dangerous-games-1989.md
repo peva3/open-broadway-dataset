@@ -412,18 +412,54 @@ people:
       name: "LaJolla Playhouse"
       person_id: "64469"
   crew:
+    - role: "company manager"
+      name: "Beth Fremgen"
+      person_id: "10300"
+    - role: "general manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "casting"
+      name: "Julie Mossberg"
+      person_id: "61221"
+    - role: "advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
     - role: "stage manager"
       name: "Paula Gray"
       person_id: "88132"
     - role: "production stage manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Production Stage Manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
     - role: "Stage Manager"
       name: "Paula Gray"
       person_id: "88132"
+    - role: "Casting"
+      name: "Brian Chavanne"
+      person_id: "pbp-brianchavanne"
+    - role: "Casting"
+      name: "Julie Mossberg"
+      person_id: "61221"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "General Manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Company Manager"
+      name: "Beth Williams"
+      person_id: "10352"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Advertising"
+      name: "LeDonne &amp; Wilner"
+      person_id: "pbp-ledonneampwilner"
   orchestra:
     - instrument: "violin"
       performer: "Jon Kass"
@@ -699,18 +735,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
-| Casting | Brian Chavanne, Julie Mossberg |
-| Company Manager | Beth Williams |
-| General Manager | Joey Parnes, Marvin A Krauss |
-| General Press Representative | Shirley+Herz+Associates |
 | Original Producer | American Music Theater Festival, LaJolla Playhouse, Spoleto Festival USA |
 | Producer | Arthur Rubin, James M Nederlander, Jules Fisher |
-| advertising | LeDonne  Wilner |
-| casting | Julie Mossberg |
-| company manager | Beth Fremgen |
-| general manager | Joey Parnes |
-| general press representative | Shirley+Herz+Associates |
 | producer | Arthur Rubin |
 | producer (in association with) | Mary Kantor |
 | producer (original producer) | Spoleto Festival USA |
@@ -719,8 +745,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| Casting | Brian Chavanne, Julie Mossberg |
+| Company Manager | Beth Williams |
+| General Manager | Joey Parnes, Marvin A Krauss |
+| General Press Representative | Shirley+Herz+Associates |
 | Production Stage Manager | Robert Mark Kalfin |
 | Stage Manager | Paula Gray |
+| advertising | LeDonne  Wilner |
+| casting | Julie Mossberg |
+| company manager | Beth Fremgen |
+| general manager | Joey Parnes |
+| general press representative | Shirley+Herz+Associates |
 | production stage manager | Robert Mark Kalfin |
 | stage manager | Paula Gray |
 

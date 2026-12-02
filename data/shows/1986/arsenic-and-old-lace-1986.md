@@ -277,9 +277,21 @@ people:
       name: "Burton C. Kaiser"
       person_id: "pbp-burtonckaiser"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Elliott Woodruff"
       person_id: "30093"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "company manager"
+      name: "Mitchell Brower"
+      person_id: "81187"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
     - role: "stage manager"
       name: "Wally Peterson"
       person_id: "108881"
@@ -289,6 +301,21 @@ people:
     - role: "Stage Manager"
       name: "Wally Peterson"
       person_id: "108881"
+    - role: "Casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Company Manager"
+      name: "Mitchell Brower"
+      person_id: "81187"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -596,25 +623,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Marjorie Martin |
-| Company Manager | Mitchell Brower |
-| General Manager | Ralph Roseman |
-| General Press Representative | Jeffrey Richards |
 | Producer | Act III Productions, Burton C. Kaiser, Elliot Martin, James M Nederlander |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Marjorie Martin |
-| company manager | Mitchell Brower |
-| general manager | Ralph Roseman |
-| general press representative | Jeffrey Richards Associates |
 | producer | James M Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Marjorie Martin |
+| Company Manager | Mitchell Brower |
+| General Manager | Ralph Roseman |
+| General Press Representative | Jeffrey Richards |
 | Production Stage Manager | Elliott Woodruff |
 | Stage Manager | Wally Peterson |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Mitchell Brower |
+| general manager | Ralph Roseman |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Elliott Woodruff |
 | stage manager | Wally Peterson |
 

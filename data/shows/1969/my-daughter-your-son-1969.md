@@ -156,9 +156,21 @@ people:
       name: "Chandler Warren"
       person_id: "15800"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "D W Koehler"
       person_id: "20376"
+    - role: "general manager"
+      name: "Elias Goldin"
+      person_id: "29311"
+    - role: "associate press representative"
+      name: "Marcia Katz"
+      person_id: "72164"
+    - role: "general press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "stage manager"
       name: "William C Poore"
       person_id: "110335"
@@ -168,6 +180,15 @@ people:
     - role: "Stage Manager"
       name: "William C Poore"
       person_id: "110335"
+    - role: "General Manager"
+      name: "Elias Goldin"
+      person_id: "29311"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Advertising"
+      name: "Streisand Zuch &amp; Freedman, Inc."
+      person_id: "pbp-streisandzuchampfreedmaninc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -304,22 +325,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Streisand Zuch &amp; Freedman, Inc. |
-| General Manager | Elias Goldin |
-| General Press Representative | Nat N Dorfman |
 | Producer | Chandler Warren, David Hocker |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| associate press representative | Marcia Katz |
-| general manager | Elias Goldin |
-| general press representative | Nat Dorfman |
 | producer | Chandler Warren |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Streisand Zuch &amp; Freedman, Inc. |
+| General Manager | Elias Goldin |
+| General Press Representative | Nat N Dorfman |
 | Production Stage Manager | D W Koehler |
 | Stage Manager | William C Poore |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| associate press representative | Marcia Katz |
+| general manager | Elias Goldin |
+| general press representative | Nat Dorfman |
 | production stage manager | D W Koehler |
 | stage manager | William C Poore |
 

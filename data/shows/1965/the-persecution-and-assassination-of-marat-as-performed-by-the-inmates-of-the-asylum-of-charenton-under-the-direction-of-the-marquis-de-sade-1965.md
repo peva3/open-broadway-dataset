@@ -326,6 +326,21 @@ people:
     - role: "production stage manager"
       name: "Christine Staley"
       person_id: "17977"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "company manager"
+      name: "Hal Rogers"
+      person_id: "42931"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "assistant stage manager"
       name: "Lynne Holmes"
       person_id: "70501"
@@ -506,11 +521,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Fred Golden |
-| company manager | Hal Rogers |
-| general manager | Jack Schlissel |
-| general press representative | Lee Solters |
-| press representative | David Powers |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -518,7 +528,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| advertising | Fred Golden |
 | assistant stage manager | Lynne Holmes |
+| company manager | Hal Rogers |
+| general manager | Jack Schlissel |
+| general press representative | Lee Solters |
+| press representative | David Powers |
 | production stage manager | Christine Staley |
 
 ## Orchestra

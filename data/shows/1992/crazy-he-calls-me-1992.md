@@ -125,18 +125,48 @@ people:
       name: "Roger Alan Gindi"
       person_id: "95340"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Dan Hild"
       person_id: "20662"
+    - role: "general manager"
+      name: "Gindi Theatrical Management"
+      person_id: "40609"
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "company manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Production Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
     - role: "Stage Manager"
       name: "Dan Hild"
       person_id: "20662"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Manager"
+      name: "Gindi Theatrical Management"
+      person_id: "40609"
+    - role: "Company Manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -284,25 +314,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Casting | Pat McCorkle |
-| Company Manager | Peter Bogyo |
-| General Manager | Gindi Theatrical Management |
-| General Press Representative | Shirley Herz |
 | Producer | Roger Alan Gindi, Weissman Productions, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Pat McCorkle |
-| company manager | Peter Bogyo |
-| general manager | Gindi Theatrical Management |
-| general press representative | Shirley+Herz+Associates |
 | producer | Inc. Weissman Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Pat McCorkle |
+| Company Manager | Peter Bogyo |
+| General Manager | Gindi Theatrical Management |
+| General Press Representative | Shirley Herz |
 | Production Stage Manager | Karen Armstrong |
 | Stage Manager | Dan Hild |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Pat McCorkle |
+| company manager | Peter Bogyo |
+| general manager | Gindi Theatrical Management |
+| general press representative | Shirley+Herz+Associates |
 | production stage manager | Karen Armstrong |
 | stage manager | Dan Hild |
 

@@ -97,7 +97,25 @@ people:
     - role: "Associate Producer"
       name: "Barbara Carr"
       person_id: "8164"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Benjamin Travis"
+      person_id: "9453"
+    - role: "General Manager"
+      name: "Benjamin Travis"
+      person_id: "9453"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Publicity/Media Relations"
+      name: "Shore Fire Media"
+      person_id: "pbp-shorefiremedia"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -398,7 +416,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -496,18 +513,19 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Barbara Carr |
-| General Manager | Benjamin Travis |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Marie Bshara, Rick Miramontez |
 | Producer | George Travis, Jon Landau |
-| Publicity/Media Relations | Shore Fire Media |
 | associate producer | Barbara Carr |
-| general manager | Benjamin Travis |
 | producer | George Travis |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Benjamin Travis |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Marie Bshara, Rick Miramontez |
+| Publicity/Media Relations | Shore Fire Media |
+| general manager | Benjamin Travis |
 
 ## Orchestra
 
@@ -560,7 +578,6 @@ Springsteen on Broadway is a solo acoustic performance written and performed by 
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.

@@ -689,12 +689,27 @@ people:
     - role: "general stage manager"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "assistant stage manager"
       name: "Bob McClure"
       person_id: "12090"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "press assistant"
+      name: "Jeanne Gilbert"
+      person_id: "53976"
     - role: "stage manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "company manager"
+      name: "Vince McKnight"
+      person_id: "107382"
     - role: "General Stage Manager"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -704,6 +719,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert McClure"
       person_id: "94517"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Vince McKnight"
+      person_id: "107382"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1091,29 +1121,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Associate Producer | Jones Harris |
-| Company Manager | Vince McKnight |
-| General Manager | Jack Schlissel |
-| Press Representative | Bill Doll |
 | Producer | David Merrick |
-| advertising | Fred Golden |
 | associate producer | Jones Harris |
-| company manager | Vince McKnight |
-| general manager | Jack Schlissel |
-| press assistant | Jeanne Gilbert |
-| press representative | Bill Doll |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Robert McClure |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
 | General Stage Manager | Bernard Gersten |
+| Press Representative | Bill Doll |
 | Stage Manager | May Muth |
+| advertising | Fred Golden |
 | assistant stage manager | Bob McClure |
+| company manager | Vince McKnight |
+| general manager | Jack Schlissel |
 | general stage manager | Bernard Gersten |
+| press assistant | Jeanne Gilbert |
+| press representative | Bill Doll |
 | stage manager | May Muth |
 
 ## Orchestra

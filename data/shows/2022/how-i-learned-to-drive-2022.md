@@ -209,6 +209,15 @@ people:
       name: "Cody Lassen"
       person_id: "pbp-codylassen"
   crew:
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Casting"
+      name: "Kelly Gillespie"
+      person_id: "pbp-kellygillespie"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
     - role: "Production Manager"
       name: "Celeste Lagrotteria"
       person_id: "pbp-celestelagrotteria"
@@ -221,6 +230,33 @@ people:
     - role: "Properties Supervisor"
       name: "Jessica Zivny"
       person_id: "pbp-jessicazivny"
+    - role: "General Manager"
+      name: "Lindsay Sag"
+      person_id: "pbp-lindsaysag"
+    - role: "Associate General Manager"
+      name: "Robert Carroll"
+      person_id: "93858"
+    - role: "Company Manager"
+      name: "James Ogden II"
+      person_id: "pbp-jamesogdenii"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Kenya Williams"
+      person_id: "pbp-kenyawilliams"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -580,21 +616,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Artistic Producer, Manhattan Theatre Club | Nicki Hunter |
-| Associate General Manager | Robert Carroll |
-| Casting | Caparelliotis Casting, Kelly Gillespie, Nancy Piccione |
-| Company Manager | James Ogden II |
 | Executive Producer, Manhattan Theatre Club | Barry Grove |
-| General Manager | Lindsay Sag |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Amy Kass, Chris Boneau, Kenya Williams, Michelle Farabaugh |
 | Producer | Cody Lassen, Daryl Roth, Manhattan+Theatre+Club |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Robert Carroll |
+| Casting | Caparelliotis Casting, Kelly Gillespie, Nancy Piccione |
+| Company Manager | James Ogden II |
+| General Manager | Lindsay Sag |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Amy Kass, Chris Boneau, Kenya Williams, Michelle Farabaugh |
 | Production Manager | Celeste Lagrotteria |
 | Production Stage Manager | James FitzSimmons |
 | Properties Supervisor | Jessica Zivny |

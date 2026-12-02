@@ -351,15 +351,33 @@ people:
       name: "Hal Goldberg"
       person_id: "42891"
   crew:
+    - role: "company manager"
+      name: "G Eric Muratalla"
+      person_id: "37297"
+    - role: "business development"
+      name: "Gary Kaplan"
+      person_id: "37722"
     - role: "production manager"
       name: "Gene O'Donovan"
       person_id: "38003"
+    - role: "casting"
+      name: "James Calleri"
+      person_id: "51304"
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
     - role: "stage manager"
       name: "Narda Alcorn"
       person_id: "83699"
+    - role: "general manager"
+      name: "Robert Cole Productions"
+      person_id: "93897"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Manager"
       name: "Gene O'Donovan"
       person_id: "38003"
@@ -372,6 +390,33 @@ people:
     - role: "Stage Manager"
       name: "Narda Alcorn"
       person_id: "83699"
+    - role: "Casting"
+      name: "James Calleri"
+      person_id: "51304"
+    - role: "General Manager"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "General Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "Company Manager"
+      name: "Eric Muratalla"
+      person_id: "31212"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -838,30 +883,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Brian Savelson, Eric Schnall, Hal Goldberg |
-| Casting | James Calleri |
-| Company Manager | Eric Muratalla |
-| General Manager | Lisa M Poyer, Robert Cole |
-| General Press Representative | The Publicity Office |
-| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski |
 | Producer | Arielle Tepper, Barbara Whitman, Carl Rumbaugh, Cynthia Stroum, David Binder, Dede Harris, Jayne Baron Sherman, Ruth Hendel, Susan Batson, Vivek J. Tiwary |
-| advertising | Inc. Spotco |
 | associate producer | Eric Schnall |
-| business development | Gary Kaplan |
-| casting | James Calleri |
-| company manager | G Eric Muratalla |
-| general manager | Robert Cole Productions |
-| press representative | The Publicity Office |
 | producer | Barbara Whitman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | James Calleri |
+| Company Manager | Eric Muratalla |
+| General Manager | Lisa M Poyer, Robert Cole |
+| General Press Representative | The Publicity Office |
+| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski |
 | Production Manager | Aurora Productions, Gene O'Donovan |
 | Production Stage Manager | Michael Brunner |
 | Stage Manager | Narda Alcorn |
+| advertising | Inc. Spotco |
+| business development | Gary Kaplan |
+| casting | James Calleri |
+| company manager | G Eric Muratalla |
+| general manager | Robert Cole Productions |
+| press representative | The Publicity Office |
 | production manager | Gene O'Donovan |
 | production stage manager | Michael Brunner |
 | stage manager | Narda Alcorn |

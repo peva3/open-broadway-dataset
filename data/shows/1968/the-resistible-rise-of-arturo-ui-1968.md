@@ -244,6 +244,9 @@ people:
     - role: "stage manager"
       name: "Gordon Smith"
       person_id: "41351"
+    - role: "press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -401,13 +404,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| press representative | Susan L Schulman |
 | producer | Tyrone Guthrie |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| press representative | Susan L Schulman |
 | stage manager | Gordon Smith |
 
 ## Orchestra

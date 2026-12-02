@@ -202,6 +202,12 @@ people:
     - role: "Production Stage Manager"
       name: "D W Koehler"
       person_id: "20376"
+    - role: "General Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "General Press Representative"
+      name: "Lisa Lipsky"
+      person_id: "68017"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -346,7 +352,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Henry R Stern |
-| General Press Representative | David Lipsky, Lisa Lipsky |
 | Producer | David G Meyers, Ken Gaston, Leonard J Goldberg |
 | producer | David G Meyers |
 
@@ -354,6 +359,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | David Lipsky, Lisa Lipsky |
 | Production Stage Manager | D W Koehler |
 
 ## Orchestra

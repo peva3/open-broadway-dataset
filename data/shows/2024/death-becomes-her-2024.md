@@ -406,6 +406,12 @@ people:
       name: "Marcia Goldberg"
       person_id: "72150"
   crew:
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Kevin Metzger-Timson"
+      person_id: "pbp-kevinmetzgertimson"
     - role: "Production Stage Manager"
       name: "Rachel Sterner"
       person_id: "pbp-rachelsterner"
@@ -421,6 +427,39 @@ people:
     - role: "Production Props Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Company Manager"
+      name: "Roseanna Sharrow"
+      person_id: "pbp-roseannasharrow"
+    - role: "Company Manager"
+      name: "Spencer Smith"
+      person_id: "pbp-spencersmith"
+    - role: "Assistant Company Manager"
+      name: "Logan Craig McDonald"
+      person_id: "pbp-logancraigmcdonald"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Alex Seeley"
+      person_id: "pbp-alexseeley"
+    - role: "Press Representative"
+      name: "Nicolette Carcaldi"
+      person_id: "pbp-nicolettecarcaldi"
+    - role: "Advertising/Social"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Marketing Supervision"
+      name: "Brand Nexus"
+      person_id: "pbp-brandnexus"
+    - role: "Marketing Supervision"
+      name: "Michele Groner"
+      person_id: "pbp-michelegroner"
     - role: "Stage Manager"
       name: "Luke Anderson"
       person_id: "pbp-lukeanderson"
@@ -433,6 +472,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Derric Nolte"
       person_id: "23152"
+    - role: "Associate Company Manager"
+      name: "Logan Craig McDonald"
+      person_id: "pbp-logancraigmcdonald"
+    - role: "Assistant Company Manager"
+      name: "Allen Porterie"
+      person_id: "pbp-allenporterie"
+    - role: "Press Representative"
+      name: "Meredith Foster"
+      person_id: "pbp-meredithfoster"
+    - role: "Press Representative"
+      name: "Colleen Dunn"
+      person_id: "19354"
   orchestra:
     - instrument: "Keyboard"
       performer: "Ben Cohn"
@@ -1767,23 +1818,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Social | RPM |
-| Assistant Company Manager | Allen Porterie, Logan Craig McDonald |
-| Associate Company Manager | Logan Craig McDonald |
-| Casting | Kevin Metzger-Timson, The TRC Company |
-| Company Manager | Roseanna Sharrow, Spencer Smith |
 | Creative Producer | Lowe Cunningham |
 | Executive Producer | Marcia Goldberg |
-| General Press Representative | Polk &amp; Co. |
-| Marketing Supervision | Brand Nexus, Michele Groner |
-| Press Representative | Alex Seeley, Colleen Dunn, Matt Polk, Meredith Foster, Nicolette Carcaldi, Wayne Wolfe |
 | Producer | Debra Martin Chase, James L Nederlander, Jason Blum &amp; James Wan, John Gore Organization, Kate Capshaw &amp; Steven Spielberg, Marc Platt, Universal Theatrical Group |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising/Social | RPM |
+| Assistant Company Manager | Allen Porterie, Logan Craig McDonald |
 | Assistant Stage Manager | Alex Eberle, Derric Nolte, Lee Micklin, Luke Anderson, Michelle Bosch |
+| Associate Company Manager | Logan Craig McDonald |
+| Casting | Kevin Metzger-Timson, The TRC Company |
+| Company Manager | Roseanna Sharrow, Spencer Smith |
+| General Press Representative | Polk &amp; Co. |
+| Marketing Supervision | Brand Nexus, Michele Groner |
+| Press Representative | Alex Seeley, Colleen Dunn, Matt Polk, Meredith Foster, Nicolette Carcaldi, Wayne Wolfe |
 | Production Props Supervisor | Buist Bickley |
 | Production Stage Manager | Rachel Sterner |
 | Stage Manager | Luke Anderson, McKenzie Murphy |

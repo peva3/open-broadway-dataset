@@ -382,9 +382,21 @@ people:
     - role: "assistant stage manager"
       name: "Alan Mann"
       person_id: "1874"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "company manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
     - role: "production stage manager"
       name: "Nina Seely"
       person_id: "84976"
+    - role: "general press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "general manager"
+      name: "Soloway  Francis"
+      person_id: "100504"
     - role: "stage manager"
       name: "Zane Weiner"
       person_id: "112519"
@@ -397,6 +409,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alan Mann"
       person_id: "1874"
+    - role: "General Manager"
+      name: "Soloway  Francis"
+      person_id: "100504"
+    - role: "Company Manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "General Press Representative"
+      name: "Jan Greenberg"
+      person_id: "pbp-jangreenberg"
+    - role: "Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra:
     - instrument: "Drums"
       performer: "Ted Sommer"
@@ -634,18 +664,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Dorothy Cherry |
-| Company Manager | Michael Kasdan |
-| General Manager | Soloway  Francis |
-| General Press Representative | Jan Greenberg, Shirley Herz |
-| Press Representative | Sam Rudy |
 | Producer | Allan Francis, Hale Matthews, Leonard Soloway |
-| advertising | Ash  LeDonne |
 | associate producer | Dorothy Cherry |
-| company manager | Michael Kasdan |
-| general manager | Soloway  Francis |
-| general press representative | Shirley Herz |
 | producer | Leonard Soloway |
 | producer (in association with) | Marble Arch Productions |
 
@@ -653,10 +674,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Alan Mann |
+| Company Manager | Michael Kasdan |
+| General Manager | Soloway  Francis |
+| General Press Representative | Jan Greenberg, Shirley Herz |
+| Press Representative | Sam Rudy |
 | Production Stage Manager | Nina Seely |
 | Stage Manager | Zane Weiner |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Alan Mann |
+| company manager | Michael Kasdan |
+| general manager | Soloway  Francis |
+| general press representative | Shirley Herz |
 | production stage manager | Nina Seely |
 | stage manager | Zane Weiner |
 

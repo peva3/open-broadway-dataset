@@ -311,15 +311,33 @@ people:
       name: "John Johnson"
       person_id: "57844"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting (uk)"
+      name: "Anne McNulty"
+      person_id: "5872"
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "creative advertising design & website"
+      name: "Inc. Blt Communications"
+      person_id: "8016"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting (us)"
+      name: "Cindy Tolan"
+      person_id: "18270"
     - role: "production stage manager"
       name: "Jill Cordle"
       person_id: "55376"
     - role: "stage manager"
       name: "Kathryn L McKee"
       person_id: "62646"
+    - role: "company manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
     - role: "Production Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
@@ -329,6 +347,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kathryn L McKee"
       person_id: "62646"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Creative Advertising Design & Website"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -566,29 +605,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Penelope Daulton |
-| Creative Advertising Design & Website | BLT Communications |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
 | Producer | Barry Diller, Daryl Roth, Eli Bush, Heni Koenigsberg, John Gore, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, The Araca Group, TulchinBartner Productions |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting (uk) | Anne McNulty |
-| casting (us) | Cindy Tolan |
-| company manager | Penelope Daulton |
-| creative advertising design & website | Inc. Blt Communications |
 | executive producer | SD Wagner |
-| press representative | Boneau  Bryan Brown |
 | producer | Scott Rudin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Kathryn L McKee |
+| Company Manager | Penelope Daulton |
+| Creative Advertising Design & Website | BLT Communications |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting (uk) | Anne McNulty |
+| casting (us) | Cindy Tolan |
+| company manager | Penelope Daulton |
+| creative advertising design & website | Inc. Blt Communications |
+| press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Jill Cordle |
 | stage manager | Kathryn L McKee |

@@ -386,15 +386,36 @@ people:
       name: "The Royal Shakespeare Company"
       person_id: "pbp-theroyalshakespearecompany"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press assistant"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
     - role: "stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
+    - role: "advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
     - role: "production stage manager"
       name: "George Rondo"
       person_id: "39327"
+    - role: "casting"
+      name: "John Handy"
+      person_id: "57653"
+    - role: "press representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "general manager"
+      name: "Nelle Nugent"
+      person_id: "84247"
     - role: "assistant stage manager"
       name: "Townsend"
       person_id: "95241"
+    - role: "company manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
     - role: "Production Stage Manager"
       name: "George Rondo"
       person_id: "39327"
@@ -404,6 +425,27 @@ people:
     - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Casting"
+      name: "John Handy"
+      person_id: "57653"
+    - role: "General Manager"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Company Manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "General Press Representative"
+      name: "Michael Alpert Public Relations"
+      person_id: "pbp-michaelalpertpublicrelations"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
     - role: "Production Stage Manager"
       name: "Frank Bayer"
       person_id: "35210"
@@ -416,6 +458,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rock Townsend"
       person_id: "pbp-rocktownsend"
+    - role: "Company Manager"
+      name: "James Turner"
+      person_id: "52235"
+    - role: "Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "Press"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
+    - role: "Press Assistant"
+      name: "Warren Knowlton"
+      person_id: "109521"
   orchestra:
     - instrument: "violin"
       performer: "Christopher Tarle"
@@ -875,23 +929,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones |
-| Casting | John Handy |
-| Company Manager | James Turner, Susan Gustafson |
-| General Manager | Nelle Nugent |
-| General Press Representative | Michael Alpert Public Relations |
 | Original Producer | The Royal Shakespeare Company |
-| Press | Anne Obert Weinberg |
-| Press Assistant | Warren Knowlton |
-| Press Representative | Ellen Levene, Joshua Ellis, Marilynn LeVine |
 | Producer | Adela Holzer, Eddie Kulukundis, James M Nederlander, The John F. Kennedy Center for the Performing Arts, The Shubert Organization, Victor Lurie |
-| advertising | Blaine Thompson |
-| casting | John Handy |
-| company manager | Susan Gustafson |
-| general manager | Nelle Nugent |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press assistant | Anne Obert Weinberg |
-| press representative | Marilynn LeVine |
 | producer | James M Nederlander |
 | producer (by arrangement with rst governors) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -900,10 +939,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones |
 | Assistant Stage Manager | Jeffrey Hillock, Joe Muzikar, Rock Townsend |
+| Casting | John Handy |
+| Company Manager | James Turner, Susan Gustafson |
+| General Manager | Nelle Nugent |
+| General Press Representative | Michael Alpert Public Relations |
+| Press | Anne Obert Weinberg |
+| Press Assistant | Warren Knowlton |
+| Press Representative | Ellen Levene, Joshua Ellis, Marilynn LeVine |
 | Production Stage Manager | Frank Bayer, George Rondo |
 | Stage Manager | Barbara Mae Phillips, John Handy |
+| advertising | Blaine Thompson |
 | assistant stage manager | Townsend |
+| casting | John Handy |
+| company manager | Susan Gustafson |
+| general manager | Nelle Nugent |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press assistant | Anne Obert Weinberg |
+| press representative | Marilynn LeVine |
 | production stage manager | George Rondo |
 | stage manager | Barbara Mae Phillips |
 

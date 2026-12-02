@@ -430,6 +430,9 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "Casting"
+      name: "ARC"
+      person_id: "pbp-arc"
     - role: "Production Stage Manager"
       name: "Narda Alcorn"
       person_id: "83699"
@@ -442,6 +445,33 @@ people:
     - role: "Production Props"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Company Manager"
+      name: "Eduardo Castro"
+      person_id: "27618"
+    - role: "Associate Company Manager"
+      name: "Bria Woodyard"
+      person_id: "pbp-briawoodyard"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Press Representative"
+      name: "Shea McGovern"
+      person_id: "pbp-sheamcgovern"
+    - role: "Advertising and Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Press Representative"
+      name: "Morgan Zysman"
+      person_id: "pbp-morganzysman"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -728,20 +758,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising and Marketing | AKA |
-| Associate Company Manager | Bria Woodyard |
-| Casting | ARC |
 | Co-Producer | 42nd.Club, Adam Zotovich, An 11:11 Experience, Branden Grimmett, Brian DeVito, Carl Moellenberg, Chimney Town/Timothy Laczynski, Christen James, Cody Lassen/Matthew D’Arrigo, Cohen Willman Productions, Craig Balsam, Cynthia Stroum, Dan Stone, Daryl Roth/Tom Tuft, Devale &amp; Khadeen Ellis, Dominick LaRuffa, Jr., Goehring Turchin Alperson, John Gore Organization, Ken Davenport, Kierstead Laurence Smigel Rutter, Lamar Richardson, Lloyd Tichio Productions, Lu-Shawn Thompson, Marguerite Steed Hoffman, Renard McGill Productions, Ricardo Marques/Lana Williams Woods, Richard D. Batchelder, Jr., Score 3 Partners, Scott H. Mauro, Slater Bernon Butterfield, Stephanie P McClelland, The Araca Group, The Shubert Organization, Willette &amp; Manny Klausner |
-| Company Manager | Eduardo Castro |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Briana Sanchez, Morgan Zysman, Rick Miramontez, Shea McGovern |
 | Producer | Brian Anthony Moreland, Kandi Burruss &amp; Todd Tucker |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | AKA |
 | Assistant Stage Manager | Abbie Betts |
+| Associate Company Manager | Bria Woodyard |
+| Casting | ARC |
+| Company Manager | Eduardo Castro |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Briana Sanchez, Morgan Zysman, Rick Miramontez, Shea McGovern |
 | Production Props | Buist Bickley |
 | Production Stage Manager | Narda Alcorn |
 | Stage Manager | Benjamin E.C. Pfister |

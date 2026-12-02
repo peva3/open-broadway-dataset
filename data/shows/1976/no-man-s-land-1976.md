@@ -144,15 +144,30 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
     - role: "stage manager"
       name: "M B Miller"
       person_id: "70565"
+    - role: "company manager"
+      name: "Marshall Young"
+      person_id: "75011"
     - role: "production manager"
       name: "Martin McCallum"
       person_id: "75315"
+    - role: "general manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Paul Foley"
       person_id: "87606"
@@ -162,9 +177,27 @@ people:
     - role: "Stage Manager"
       name: "M B Miller"
       person_id: "70565"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
     - role: "Production Manager"
       name: "Martin McCallum"
       person_id: "75315"
+    - role: "Company Manager"
+      name: "Marshall Young"
+      person_id: "75011"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "Advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -472,18 +505,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs, Lawrence Weiner |
-| Casting | Terry Fay |
-| Company Manager | Marshall Young |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Seymour Krawitz |
 | Original Producer | National Theatre |
 | Producer | Robert Whitehead, Roger L Stevens |
-| advertising | Hy Jacobs |
-| casting | Terry Fay |
-| company manager | Marshall Young |
-| general manager | Oscar E Olesen |
-| general press representative | Seymour Krawitz |
 | producer | Robert Whitehead |
 | producer (in association with) | Frank Milton |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -492,9 +515,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner |
+| Casting | Terry Fay |
+| Company Manager | Marshall Young |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
 | Production Manager | Martin McCallum |
 | Production Stage Manager | Paul Foley |
 | Stage Manager | John Caulfield, M B Miller |
+| advertising | Hy Jacobs |
+| casting | Terry Fay |
+| company manager | Marshall Young |
+| general manager | Oscar E Olesen |
+| general press representative | Seymour Krawitz |
 | production manager | Martin McCallum |
 | production stage manager | Paul A Foley |
 | stage manager | M B Miller |

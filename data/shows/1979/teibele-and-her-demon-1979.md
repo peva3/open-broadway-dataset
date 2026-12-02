@@ -194,12 +194,48 @@ people:
       name: "Dorothy Dicker"
       person_id: "pbp-dorothydicker"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "associate general manager"
+      name: "Gary Gunas"
+      person_id: "37708"
     - role: "assistant stage manager"
       name: "Mimi Turque"
       person_id: "80197"
+    - role: "casting"
+      name: "Peter Cereghetti"
+      person_id: "89063"
+    - role: "press assistant"
+      name: "Scott Mauro"
+      person_id: "99021"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Assistant Stage Manager"
       name: "Mimi Turque"
       person_id: "80197"
+    - role: "Casting"
+      name: "Peter Cereghetti"
+      person_id: "89063"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Assistant General Manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "General Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -417,20 +453,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Assistant General Manager | Gary Gunas |
 | Associate Producer | Charlotte Dicker, Dorothy Dicker |
-| Casting | Peter Cereghetti |
-| General Manager | Marvin A. Krauss Associates |
-| General Press Representative | Patricia Krawitz, Seymour Krawitz |
 | Producer | Joseph Kipness, Jule Styne, Marvin A Krauss |
-| advertising | Ash  LeDonne |
-| associate general manager | Gary Gunas |
 | associate producer | Charlotte Dicker |
-| casting | Peter Cereghetti |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Seymour Krawitz |
-| press assistant | Scott Mauro |
 | producer | Jule Styne |
 | producer (original producer) | Tyrone Guthrie Theatre |
 
@@ -438,8 +463,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant General Manager | Gary Gunas |
 | Assistant Stage Manager | Mimi Turque |
+| Casting | Peter Cereghetti |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Patricia Krawitz, Seymour Krawitz |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Mimi Turque |
+| associate general manager | Gary Gunas |
+| casting | Peter Cereghetti |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Seymour Krawitz |
+| press assistant | Scott Mauro |
 
 ## Orchestra
 

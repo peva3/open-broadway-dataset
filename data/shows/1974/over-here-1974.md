@@ -417,6 +417,21 @@ people:
       name: "Lou Kramer"
       person_id: "68900"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "press representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "company manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
+    - role: "casting"
+      name: "Otto  Windsor"
+      person_id: "86337"
     - role: "assistant stage manager"
       name: "Richard Maxon"
       person_id: "92968"
@@ -441,6 +456,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Maxon"
       person_id: "92968"
+    - role: "Casting"
+      name: "Otto &amp; Windsor"
+      person_id: "pbp-ottoampwindsor"
+    - role: "General Manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "Company Manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Press Representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
     - role: "Assistant Stage Manager"
       name: "John Scoullar"
       person_id: "58524"
@@ -950,19 +980,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lou Kramer |
-| Casting | Otto &amp; Windsor |
-| Company Manager | Leo K Cohen |
-| General Manager | Edward H Davis |
-| General Press Representative | Betty Lee Hunt Associates, Inc. |
-| Press Representative | Harriett Trachtenberg |
 | Producer | Kenneth Waissman, Maxine Fox |
 | assistant to the producer | Linda Scoullar |
 | associate producer | Lou Kramer |
-| casting | Otto  Windsor |
-| company manager | Leo K Cohen |
-| general manager | Edward H Davis |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Harriett Trachtenberg |
 | producer | Kenneth Waissman |
 
 ## Stage Crew
@@ -970,9 +990,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Fennessy, John Scoullar, Richard Maxon |
+| Casting | Otto &amp; Windsor |
+| Company Manager | Leo K Cohen |
+| General Manager | Edward H Davis |
+| General Press Representative | Betty Lee Hunt Associates, Inc. |
+| Press Representative | Harriett Trachtenberg |
 | Production Stage Manager | T Schuyler Smith |
 | Stage Manager | Martha Knight, Stacy McAdams |
 | assistant stage manager | Richard Maxon |
+| casting | Otto  Windsor |
+| company manager | Leo K Cohen |
+| general manager | Edward H Davis |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Harriett Trachtenberg |
 | production stage manager | T Schuyler Smith |
 | stage manager | Stacy McAdams |
 

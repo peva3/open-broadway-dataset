@@ -510,12 +510,21 @@ people:
     - role: "production stage manager"
       name: "Archie Thomson"
       person_id: "6488"
+    - role: "press representative"
+      name: "David Tebet"
+      person_id: "22337"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "assistant stage manager"
       name: "John Barry Ryan"
       person_id: "56855"
     - role: "stage manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "company manager"
+      name: "Paul Groll"
+      person_id: "87651"
     - role: "Production Stage Manager"
       name: "Archie Thomson"
       person_id: "6488"
@@ -531,6 +540,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Barry Ryan"
       person_id: "56855"
+    - role: "Company Manager"
+      name: "Paul Groll"
+      person_id: "87651"
+    - role: "Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - role: "Press Representative"
+      name: "David Tebet"
+      person_id: "22337"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -767,22 +788,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | Paul Groll |
-| Press Representative | David Tebet, Willard Keefe |
 | Producer | Alexander H Cohen, Harry Rigby, Jule Styne |
-| advertising | Ingram Ash |
-| company manager | Paul Groll |
-| press representative | David Tebet |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | John Barry Ryan, Larry Baker |
+| Company Manager | Paul Groll |
+| Press Representative | David Tebet, Willard Keefe |
 | Production Stage Manager | Archie Thompson, Archie Thomson |
 | Stage Manager | Neil C Hartley |
+| advertising | Ingram Ash |
 | assistant stage manager | John Barry Ryan |
+| company manager | Paul Groll |
+| press representative | David Tebet |
 | production stage manager | Archie Thomson |
 | stage manager | Neil Hartley |
 

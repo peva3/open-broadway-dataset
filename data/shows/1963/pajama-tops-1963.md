@@ -160,6 +160,15 @@ people:
     - role: "Stage Manager"
       name: "Don Whitney"
       person_id: "pbp-donwhitney"
+    - role: "Company Manager"
+      name: "Lee Hewitt"
+      person_id: "pbp-leehewitt"
+    - role: "General Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "General Press Representative"
+      name: "Maxine Keith"
+      person_id: "77487"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -295,8 +304,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Lee Hewitt |
-| General Press Representative | Maxine Keith, Samuel J Friedman |
 | Producer | Stan Seiden, Zev Buffman |
 | producer | Stan Seiden |
 
@@ -304,6 +311,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lee Hewitt |
+| General Press Representative | Maxine Keith, Samuel J Friedman |
 | Stage Manager | Don Whitney |
 
 ## Orchestra

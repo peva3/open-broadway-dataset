@@ -242,18 +242,54 @@ people:
       name: "Kenneth-Mark Productions"
       person_id: "pbp-kennethmarkproductions"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "general press representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
     - role: "production stage manager"
       name: "Kate Pollock"
       person_id: "62110"
     - role: "stage manager"
       name: "Paul Schneeberger"
       person_id: "87973"
+    - role: "company manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Kate Pollock"
       person_id: "62110"
     - role: "Stage Manager"
       name: "Paul Schneeberger"
       person_id: "87973"
+    - role: "Casting"
+      name: "Simon &amp; Kumin Casting, Inc."
+      person_id: "pbp-simonampkumincastinginc"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Associate General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "Company Manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "General Press Representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -403,20 +439,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Associate General Manager | Charlotte W Wilcox |
-| Casting | Simon &amp; Kumin Casting, Inc. |
-| Company Manager | Robb Lady |
 | Executive Producer | Richard Vos |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Jacksina and Freedman |
 | Producer | Charlene Nederlander, James M Nederlander, Kenneth-Mark Productions, Richard Vos, Stewart F Lane |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| associate general manager | Charlotte W Wilcox |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Robb Lady |
-| general manager | Inc. Theatre Now |
-| general press representative | Jacksina and Freedman |
 | producer | Richard Vos |
 | producer (by arrangement with) | Namara Ltd |
 
@@ -424,8 +448,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate General Manager | Charlotte W Wilcox |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | Robb Lady |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Jacksina and Freedman |
 | Production Stage Manager | Kate Pollock |
 | Stage Manager | Paul Schneeberger |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| associate general manager | Charlotte W Wilcox |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Robb Lady |
+| general manager | Inc. Theatre Now |
+| general press representative | Jacksina and Freedman |
 | production stage manager | Kate Pollock |
 | stage manager | Paul Schneeberger |
 

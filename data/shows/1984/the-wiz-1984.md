@@ -570,12 +570,24 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Daryl T Dodson"
+      person_id: "21370"
     - role: "production stage manager"
       name: "Jack Welles"
       person_id: "50740"
     - role: "stage manager"
       name: "Luis Montero"
       person_id: "70135"
+    - role: "press representative"
+      name: "Maria Somma"
+      person_id: "73151"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "assistant stage manager"
       name: "Nate Barnett"
       person_id: "83883"
@@ -588,6 +600,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nate Barnett"
       person_id: "83883"
+    - role: "General Manager"
+      name: "American Theatre Productions, Inc."
+      person_id: "pbp-americantheatreproductionsinc"
+    - role: "Company Manager"
+      name: "Daryl T Dodson"
+      person_id: "21370"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "Press Representative"
+      name: "Maria Somma"
+      person_id: "73151"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -799,15 +826,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Daryl T Dodson |
-| General Manager | American Theatre Productions, Inc. |
-| General Press Representative | Max Eisen |
-| Press Representative | Barbara Glenn, Maria Somma |
 | Producer | James Janek, The Shubert Organization, Tom Mallow |
-| company manager | Daryl T Dodson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Max Eisen |
-| press representative | Maria Somma |
 | producer | The Shubert Organization |
 
 ## Stage Crew
@@ -815,9 +834,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Nate Barnett |
+| Company Manager | Daryl T Dodson |
+| General Manager | American Theatre Productions, Inc. |
+| General Press Representative | Max Eisen |
+| Press Representative | Barbara Glenn, Maria Somma |
 | Production Stage Manager | Jack Welles |
 | Stage Manager | Luis Montero |
 | assistant stage manager | Nate Barnett |
+| company manager | Daryl T Dodson |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Max Eisen |
+| press representative | Maria Somma |
 | production stage manager | Jack Welles |
 | stage manager | Luis Montero |
 

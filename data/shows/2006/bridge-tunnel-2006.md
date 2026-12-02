@@ -135,12 +135,48 @@ people:
       name: "The Culture Project"
       person_id: "103726"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Beverly Jenkins"
       person_id: "10941"
+    - role: "marketing"
+      name: "Nancy Richards"
+      person_id: "83579"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "Company Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Marketing"
+      name: "Nancy Richards"
+      person_id: "83579"
+    - role: "Marketing"
+      name: "Marcia Pendelton"
+      person_id: "72182"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
@@ -426,18 +462,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Elvera Roussel, Jayson Jackson, Judith Aidoo, Tom Wirtshafter |
-| Company Manager | Chris Morey |
-| Marketing | Marcia Pendelton, Nancy Richards |
 | Originating Producer | The Culture Project |
-| Press Representative | Glenna Freedman, Pete Sanders, Shane Marshall Brown, The Pete Sanders Group |
 | Producer | Bob Boyett, Eric Falkenstein, Michael Alden, Ostar Productions |
-| advertising | Inc. Serino Coyne |
 | associate producer | Tom Wirtshafter |
-| general manager richards / climan, inc. | Tamar Climan |
-| marketing | Nancy Richards |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Boyett Ostar Productions |
 | producer (original producer) | The Culture Project |
 
@@ -445,7 +473,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Chris Morey |
+| Marketing | Marcia Pendelton, Nancy Richards |
+| Press Representative | Glenna Freedman, Pete Sanders, Shane Marshall Brown, The Pete Sanders Group |
 | Production Stage Manager | Beverly Jenkins, Laurie Goldfeder |
+| advertising | Inc. Serino Coyne |
+| general manager richards / climan, inc. | Tamar Climan |
+| marketing | Nancy Richards |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Beverly Jenkins |
 
 ## Orchestra

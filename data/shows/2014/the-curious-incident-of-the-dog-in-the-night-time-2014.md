@@ -439,6 +439,12 @@ people:
       name: "Kevin Emrick"
       person_id: "63635"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -448,9 +454,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Emily Hayes"
       person_id: "pbp-emilyhayes"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "Casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Assistant Stage Manager"
       name: "Luke Anderson"
       person_id: "pbp-lukeanderson"
+    - role: "Company Manager"
+      name: "Lisa Jaeger"
+      person_id: "pbp-lisajaeger"
+    - role: "Company Manager"
+      name: "Elizabeth M Talmadge"
+      person_id: "29663"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -1555,18 +1597,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
 | Associate Producer | Franki De La Vega, Kevin Emrick |
-| Casting | Cindy Tolan, Daniel Swee |
-| Company Manager | Elizabeth M Talmadge, Lisa Jaeger, Lizbeth Cone |
-| General Manager | Bespoke Theatricals |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Christine Olver, Kelly Guiod, Susanne Tighe |
 | Producer | Bob Boyett, Chris Harper, Glass Half Full Productions, Jon B Platt, Just+For+Laughs+Theatricals, NT Productions, Nick Starr, Prime Number Group, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Stuart Thompson, The Shubert Organization, Tim Levy, Triple Play Broadway, Warner Brothers Theatre Ventures |
 | Producer (2) | Prime Number Group |
 | associate producer | Franki De La Vega |
-| casting | Cindy Tolan |
-| general manager | Bespoke Theatricals |
 | producer | Stuart Thompson |
 | producer (nt productions) | Stephen Rebbeck |
 
@@ -1574,9 +1608,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
 | Assistant Stage Manager | Emily Hayes, Luke Anderson |
+| Casting | Cindy Tolan, Daniel Swee |
+| Company Manager | Elizabeth M Talmadge, Lisa Jaeger, Lizbeth Cone |
+| General Manager | Bespoke Theatricals |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Christine Olver, Kelly Guiod, Susanne Tighe |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Glynn David Turner |
+| casting | Cindy Tolan |
+| general manager | Bespoke Theatricals |
 
 ## Orchestra
 

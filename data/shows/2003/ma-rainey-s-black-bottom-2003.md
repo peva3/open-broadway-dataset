@@ -368,12 +368,33 @@ people:
       name: "Nancy Myers"
       person_id: "83547"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant company manager"
+      name: "Adam Miller"
+      person_id: "807"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "company manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
     - role: "stage manager"
       name: "Cynthia Kocher"
       person_id: "20211"
     - role: "production stage manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "casting"
+      name: "Janet Foster"
+      person_id: "52858"
+    - role: "general manager"
+      name: "Roger Alan Gindi"
+      person_id: "95340"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Tech Production Services, Inc."
       person_id: "pbp-techproductionservicesinc"
@@ -383,6 +404,39 @@ people:
     - role: "Stage Manager"
       name: "Cynthia Kocher"
       person_id: "20211"
+    - role: "Casting"
+      name: "Janet Foster"
+      person_id: "52858"
+    - role: "General Manager"
+      name: "Roger Alan Gindi"
+      person_id: "95340"
+    - role: "Company Manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
+    - role: "Assistant Company Manager"
+      name: "Adam J Miller"
+      person_id: "788"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Internet Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -647,26 +701,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Adam J Miller |
 | Associate Producer | Alice Chebba Walsh, Brian Brolly, Debbie Bisno, James D Stern, Martha Buchanan, Michael Fuchs, Morton Swinsky, Nancy Myers, Peg McFeeley Golden, Susan Dietz, Willa Shalit |
-| Casting | Janet Foster |
-| Company Manager | Bobby Driggers |
-| General Manager | Roger Alan Gindi |
-| General Press Representative | Barlow Hartman |
-| Internet Marketing | Situation Interactive |
-| Marketing | TMG - The Marketing Group |
 | Original Producer | Frederick Zollo, Robert Cole |
-| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
 | Producer | Benjamin Mordecai, Harriet Newman Leve, Jennifer Manocherian, Kim Poster, Robert G Bartner, Sageworks, Theatre Royal Haymarket Productions, Whoopi Goldberg |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Adam Miller |
 | associate producer | Alice Chebba Walsh |
-| casting | Janet Foster |
-| company manager | Bobby Driggers |
-| general manager | Roger Alan Gindi |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Barlow Hartman Public Relations |
 | producer | Kim Poster |
 | producer (by special arrangement with) | Frederick Zollo |
 | producer (in association with) | Morton Swinsky |
@@ -675,9 +713,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Adam J Miller |
+| Casting | Janet Foster |
+| Company Manager | Bobby Driggers |
+| General Manager | Roger Alan Gindi |
+| General Press Representative | Barlow Hartman |
+| Internet Marketing | Situation Interactive |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Manager | Tech Production Services, Inc. |
 | Production Stage Manager | Diane DiVita |
 | Stage Manager | Cynthia Kocher |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Adam Miller |
+| casting | Janet Foster |
+| company manager | Bobby Driggers |
+| general manager | Roger Alan Gindi |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Diane DiVita |
 | stage manager | Cynthia Kocher |
 

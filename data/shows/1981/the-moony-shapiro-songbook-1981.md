@@ -339,9 +339,24 @@ people:
       name: "Stuart Ostrow"
       person_id: "101861"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "general press representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
     - role: "stage manager"
       name: "Perry Cline"
       person_id: "88933"
+    - role: "associate general manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -357,6 +372,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Philip Hoffman"
       person_id: "89746"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Associate General Manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "General Press Representative"
+      name: "John Springer"
+      person_id: "58588"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -543,17 +576,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Associate General Manager | Peter T Kulok |
-| Casting | Johnson Liff Associates |
-| General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | John Springer |
 | Producer | Stuart Ostrow |
-| advertising | Ash  LeDonne |
-| associate general manager | Peter T Kulok |
-| casting | Johnson Liff Associates |
-| general manager | Joseph Harris |
-| general press representative | John Springer Associates |
 | producer | Stuart Ostrow |
 | producer (in association with) | TAT Communications Company |
 
@@ -561,10 +584,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Philip Hoffman |
+| Associate General Manager | Peter T Kulok |
+| Casting | Johnson Liff Associates |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | John Springer |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Perry Cline |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Philip Hoffman |
+| associate general manager | Peter T Kulok |
+| casting | Johnson Liff Associates |
+| general manager | Joseph Harris |
+| general press representative | John Springer Associates |
 | production stage manager | Phil Friedman |
 | stage manager | Perry Cline |
 

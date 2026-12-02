@@ -261,6 +261,9 @@ people:
       name: "The Goodman Theatre"
       person_id: "pbp-thegoodmantheatre"
   crew:
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
     - role: "Production Stage Manager"
       name: "David Lurie-Perret"
       person_id: "pbp-davidlurieperret"
@@ -270,6 +273,30 @@ people:
     - role: "Production Props Supervisor"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Faith Maciolek"
+      person_id: "pbp-faithmaciolek"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Assistant Company Manager"
+      name: "Nia Arrington-Seward"
+      person_id: "pbp-niaarringtonseward"
   orchestra:
     - instrument: "Trumpet"
       performer: "Marques Carrol"
@@ -690,21 +717,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Nia Arrington-Seward |
-| Casting | Stephen Kopel |
 | Co-Producer | Barbara Freitag, Creative Partners Productions, David Barnett, David Shapiro &amp; Mark Losher, James L Nederlander, Jamie deRoy, John Gore Organization, John H. Tyson, Kate Capshaw &amp; Steven Spielberg, Leah Dagen &amp; Jimmy Wilson, Mary Lu Roffe, Patty Baker, Rodney Rigby, Sharon Karmazin, The Forstalls, Universal Theatrical Group |
-| Company Manager | Penelope Daulton |
-| General Press Representative | Aperture Public Relations |
-| Marketing | AKA |
 | Originating Producer | The Goodman Theatre |
-| Press Representative | Adrian Bryan Brown, Faith Maciolek, Jackie Green |
 | Producer | Barbara Whitman, Frank Marshall, Grove Entertainment, Hazy Mills Productions, Rich Entertainment Group &amp; Jeremiah J. Harris, Yonge Street Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Nia Arrington-Seward |
+| Casting | Stephen Kopel |
+| Company Manager | Penelope Daulton |
+| General Press Representative | Aperture Public Relations |
+| Marketing | AKA |
+| Press Representative | Adrian Bryan Brown, Faith Maciolek, Jackie Green |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | David Lurie-Perret |
 | Stage Manager | Jillian M Oliver |

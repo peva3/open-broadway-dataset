@@ -297,12 +297,21 @@ people:
     - role: "production stage manager"
       name: "Bill Ross"
       person_id: "11259"
+    - role: "press representative"
+      name: "George Ross"
+      person_id: "39330"
     - role: "stage manager"
       name: "Howard Fischer"
       person_id: "47406"
     - role: "assistant stage manager"
       name: "Martin Fried"
       person_id: "75252"
+    - role: "company manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
@@ -312,9 +321,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Martin Fried"
       person_id: "75252"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "Company Manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "Stage Manager"
       name: "Tom Gorman"
       person_id: "105410"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -614,14 +638,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lyn Austin |
-| Casting | Terry Fay |
-| Company Manager | Morton Gottlieb |
-| Press Representative | Abner D Klipstein, George Ross, Seymour Krawitz |
 | Producer | The Playwrights' Company |
 | associate producer | Lyn Austin |
-| casting | Terry Fay |
-| company manager | Morton Gottlieb |
-| press representative | George Ross |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -629,9 +647,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Martin Fried |
+| Casting | Terry Fay |
+| Company Manager | Morton Gottlieb |
+| Press Representative | Abner D Klipstein, George Ross, Seymour Krawitz |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Howard Fischer, Tom Gorman |
 | assistant stage manager | Martin Fried |
+| casting | Terry Fay |
+| company manager | Morton Gottlieb |
+| press representative | George Ross |
 | production stage manager | Bill Ross |
 | stage manager | Howard Fischer |
 

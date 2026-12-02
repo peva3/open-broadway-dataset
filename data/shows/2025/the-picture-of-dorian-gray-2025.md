@@ -208,6 +208,33 @@ people:
     - role: "Production Props Supervisor"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "U.K. General Manager"
+      name: "Amanda Murray"
+      person_id: "pbp-amandamurray"
+    - role: "Assistant General Manager"
+      name: "Jose Rodriguez Marmol"
+      person_id: "pbp-joserodriguezmarmol"
+    - role: "Company Manager"
+      name: "Justin Gleiberman"
+      person_id: "pbp-justingleiberman"
+    - role: "Assistant Company Manager"
+      name: "Abri Berg"
+      person_id: "pbp-abriberg"
+    - role: "Publicity"
+      name: "The Press Room"
+      person_id: "pbp-thepressroom"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Christian Heino"
+      person_id: "pbp-christianheino"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -685,28 +712,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Abri Berg |
-| Assistant General Manager | Jose Rodriguez Marmol |
 | Associate Producer | Liam Mangan |
 | Co-Producer | Bob Boyett, Caiola Productions, Grove Entertainment, Ken Schur, Lizzie Tisch, No Guarantees Productions, Ronald Frankel |
-| Company Manager | Justin Gleiberman |
 | Executive Producer | Aaron Lustbader |
 | Originating Producer | Sydney Theatre Company |
-| Press Representative | Christian Heino, Jim Byk, Shane Marshall Brown |
 | Producer | Adam Kenwright, Amanda Lipitz and Henry Tisch, Daryl Roth, Len Blavatnik and Danny Cohen, Michael Cassel, Tom Werner |
-| Publicity | The Press Room |
-| U.K. General Manager | Amanda Murray |
 | Worldwide Executive Producer | Michael Cassel Group |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Abri Berg |
+| Assistant General Manager | Jose Rodriguez Marmol |
+| Company Manager | Justin Gleiberman |
+| Press Representative | Christian Heino, Jim Byk, Shane Marshall Brown |
 | Production Manager | Juniper Street Productions |
 | Production Props Supervisor | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Lisa Iacucci |
+| Publicity | The Press Room |
 | Stage Manager | Raynelle Wright |
+| U.K. General Manager | Amanda Murray |
 
 ## Orchestra
 

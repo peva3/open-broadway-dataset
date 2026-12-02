@@ -117,6 +117,9 @@ people:
       name: "E A Gilbert"
       person_id: "26016"
   crew:
+    - role: "press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
@@ -126,6 +129,12 @@ people:
     - role: "Production Stage Manager"
       name: "Duane Camp"
       person_id: "25859"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Press Representative"
+      name: "Richard O'Brien"
+      person_id: "93015"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -277,9 +286,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Dorothy Ross, Richard O'Brien |
 | Producer | E A Gilbert, L Slade Brown, Tanya Chasman |
-| press representative | Dorothy Ross |
 | producer | E A Gilbert |
 | producer (in association with) | Michael Codron |
 
@@ -287,7 +294,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Dorothy Ross, Richard O'Brien |
 | Production Stage Manager | Duane Camp, Mark Wright |
+| press representative | Dorothy Ross |
 | production stage manager | Mark Wright |
 
 ## Orchestra

@@ -302,6 +302,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andrea Saraffian"
       person_id: "4600"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "LCT General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Associate"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Press Associate"
+      name: "Ryan Hallett"
+      person_id: "pbp-ryanhallett"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing Promotion"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Drums/Percussion"
       performer: "Bruce Doctor"
@@ -844,14 +868,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Daniel Swee |
-| Company Manager | Matthew Markoff |
-| General Press Agent | Philip Rinaldi |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Jessica Niebanck |
-| Marketing Promotion | Serino Coyne |
-| Press Associate | Amanda Kaus, Ryan Hallett |
 | Producer | Lincoln Center Theater |
 | producer (executive producer, lincoln center theater) | Bernard Gersten |
 
@@ -859,8 +876,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Andrea Saraffian |
+| Casting | Daniel Swee |
+| Company Manager | Matthew Markoff |
+| General Press Agent | Philip Rinaldi |
+| LCT General Manager | Jessica Niebanck |
 | LCT Production Manager | Jeff Hamlin |
+| Marketing Promotion | Serino Coyne |
+| Press Associate | Amanda Kaus, Ryan Hallett |
 | Stage Manager | Rolt Smith |
 
 ## Orchestra

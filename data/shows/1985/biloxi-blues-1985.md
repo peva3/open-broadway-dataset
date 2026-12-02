@@ -320,12 +320,27 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "stage manager"
       name: "Henry Velez"
       person_id: "46426"
     - role: "assistant stage manager"
       name: "Joyce O'Brien"
       person_id: "60543"
+    - role: "company manager"
+      name: "Leslie Butler"
+      person_id: "66662"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
     - role: "Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
@@ -335,6 +350,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joyce O'Brien"
       person_id: "60543"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Leslie Butler"
+      person_id: "66662"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
     - role: "Production Stage Manager"
       name: "Henry Velez"
       person_id: "46426"
@@ -344,6 +377,9 @@ people:
     - role: "Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
+    - role: "Company Manager"
+      name: "Bruce Birkenhead"
+      person_id: "13127"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1004,17 +1040,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Fran Kumin, Meg Simon |
-| Company Manager | Bruce Birkenhead, Leslie Butler |
-| General Manager | Robert Kamlot |
-| General Press Representative | Bill Evans &amp; Associates |
 | Producer | Emanuel Azenberg |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Meg Simon |
-| company manager | Leslie Butler |
-| general manager | Robert Kamlot |
-| general press representative | Bill Evans +Associates |
 | producer | Emanuel Azenberg |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1022,10 +1048,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Joyce O'Brien |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Bruce Birkenhead, Leslie Butler |
+| General Manager | Robert Kamlot |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Henry Velez |
 | Stage Manager | Charles Blackwell, Henry Velez, Jane E Cooper, Martin Herzer |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Joyce O'Brien |
+| casting | Meg Simon |
+| company manager | Leslie Butler |
+| general manager | Robert Kamlot |
+| general press representative | Bill Evans +Associates |
 | stage manager | Henry Velez |
 
 ## Orchestra

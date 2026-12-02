@@ -408,6 +408,12 @@ people:
       name: "Rudy Durand"
       person_id: "96818"
   crew:
+    - role: "company manager"
+      name: "Alexandra Gushin"
+      person_id: "2748"
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -417,6 +423,12 @@ people:
     - role: "assistant stage manager"
       name: "Frances W Falcone"
       person_id: "34862"
+    - role: "press representative"
+      name: "Joe Trentacosta"
+      person_id: "56527"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
   orchestra:
     - instrument: "electric bass/bass synthesizer"
       performer: "Artie C. Reynolds III"
@@ -701,10 +713,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| casting | Amy Schecter |
-| company manager | Alexandra Gushin |
-| general manager | Leonard Soloway |
-| press representative | Joe Trentacosta |
 | producer | Rudy Durand |
 | producer (in association with) | Godley Morris Group, Inc. Kalimba Entertainment |
 
@@ -713,6 +721,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | assistant stage manager | Frances W Falcone |
+| casting | Amy Schecter |
+| company manager | Alexandra Gushin |
+| general manager | Leonard Soloway |
+| press representative | Joe Trentacosta |
 | production manager | Arthur Siccardi |
 | stage manager | Dan Shaheen |
 

@@ -240,18 +240,42 @@ people:
       name: "David J Cogan"
       person_id: "21877"
   crew:
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "production stage manager"
       name: "Leonard Auerbach"
       person_id: "66337"
     - role: "stage manager"
       name: "Mervyn Williams"
       person_id: "78321"
+    - role: "general manager"
+      name: "Walter Fried"
+      person_id: "109066"
     - role: "Production Stage Manager"
       name: "Leonard Auerbach"
       person_id: "66337"
     - role: "Stage Manager"
       name: "Mervyn Williams"
       person_id: "78321"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -523,22 +547,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| General Manager | Walter Fried |
-| Press Representative | James D Proctor, Merle Debuskey |
 | Producer | David J Cogan, Philip Rose |
-| advertising | Fred Golden |
 | assistant to the producer | Kenneth Schwartz |
-| general manager | Walter Fried |
-| press representative | James D Proctor |
 | producer | Philip Rose |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| General Manager | Walter Fried |
+| Press Representative | James D Proctor, Merle Debuskey |
 | Production Stage Manager | Leonard Auerbach, Peter Lawrence |
 | Stage Manager | Mervyn Williams |
+| advertising | Fred Golden |
+| general manager | Walter Fried |
+| press representative | James D Proctor |
 | production stage manager | Leonard Auerbach |
 | stage manager | Mervyn Williams |
 

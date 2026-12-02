@@ -273,9 +273,24 @@ people:
     - role: "assistant stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "business manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "press representative"
+      name: "James Proctor"
+      person_id: "52038"
+    - role: "casting"
+      name: "Jane Broder"
+      person_id: "52490"
     - role: "stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "general manager"
+      name: "Louis A Lotito"
+      person_id: "68977"
+    - role: "company manager"
+      name: "SM Handelsman"
+      person_id: "97709"
     - role: "Production Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
@@ -285,9 +300,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Donald Marye"
       person_id: "24321"
+    - role: "Casting"
+      name: "Jane Broder"
+      person_id: "52490"
+    - role: "General Manager"
+      name: "Louis A Lotito"
+      person_id: "68977"
+    - role: "Business Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Sam Handelsman"
+      person_id: "98100"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "Assistant Stage Manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "Company Manager"
+      name: "Tom Powers"
+      person_id: "105570"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -556,17 +592,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Jack Schlissel |
-| Casting | Jane Broder |
-| Company Manager | Sam Handelsman, Tom Powers |
-| General Manager | Louis A Lotito |
-| Press Representative | James D Proctor, Merle Debuskey |
 | Producer | Kermit Bloomgarden |
-| business manager | Jack Schlissel |
-| casting | Jane Broder |
-| company manager | SM Handelsman |
-| general manager | Louis A Lotito |
-| press representative | James Proctor |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
@@ -574,9 +600,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Donald Marye, Harry Young |
+| Business Manager | Jack Schlissel |
+| Casting | Jane Broder |
+| Company Manager | Sam Handelsman, Tom Powers |
+| General Manager | Louis A Lotito |
+| Press Representative | James D Proctor, Merle Debuskey |
 | Production Stage Manager | Del Hughes |
 | Stage Manager | Leonard Patrick |
 | assistant stage manager | Harry Young |
+| business manager | Jack Schlissel |
+| casting | Jane Broder |
+| company manager | SM Handelsman |
+| general manager | Louis A Lotito |
+| press representative | James Proctor |
 | production stage manager | Del Hughes |
 | stage manager | Leonard Patrick |
 

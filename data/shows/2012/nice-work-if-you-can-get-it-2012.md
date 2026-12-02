@@ -689,6 +689,9 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -701,6 +704,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Scott Rowen"
       person_id: "99050"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "Company Manager"
+      name: "Thom Clay"
+      person_id: "104303"
+    - role: "Associate Company Manager"
+      name: "Kevin Beebee"
+      person_id: "63589"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Michael Strassheim"
+      person_id: "pbp-michaelstrassheim"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Katrina Elliott"
+      person_id: "pbp-katrinaelliott"
+    - role: "Associate Company Manager"
+      name: "Katrina Elliott"
+      person_id: "pbp-katrinaelliott"
+    - role: "Associate Company Manager"
+      name: "Michelle Tamagawa"
+      person_id: "pbp-michelletamagawa"
+    - role: "Assistant Company Manager"
+      name: "Jim Brady"
+      person_id: "pbp-jimbrady"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -1917,25 +1959,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
-| Assistant Company Manager | Jim Brady |
-| Associate Company Manager | Katrina Elliott, Kevin Beebee, Michelle Tamagawa |
-| Casting | Jack Bowdan, Jay Binder |
-| Company Manager | Katrina Elliott, Thom Clay |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Heath Schwartz, Michael Strassheim |
 | Producer | Barbara &amp; Buddy Freitag, Candy Spelling, Carole L. Haber, Ed Burke, Emanuel Azenberg, Freddy De Mann, Hal Newman, Jim Herbert, Jon B Platt, Raise the Roof 8, Roger Berlind, Ronald Frankel, Roy Furman, Sanford Robertson, Scott Landis, Sonia Friedman Productions, Standing CO Vation, Susan Carusi, Takonkiet Viravan, The Shubert Organization, Under the Wire, William Berlind |
-| general manager | Ltd. 101 Productions |
 | producer | Under the Wire |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Assistant Company Manager | Jim Brady |
 | Assistant Stage Manager | Scott Rowen |
+| Associate Company Manager | Katrina Elliott, Kevin Beebee, Michelle Tamagawa |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Katrina Elliott, Thom Clay |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Heath Schwartz, Michael Strassheim |
 | Production Stage Manager | Bonnie L Becker |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Charles Underhill |
+| general manager | Ltd. 101 Productions |
 
 ## Orchestra
 

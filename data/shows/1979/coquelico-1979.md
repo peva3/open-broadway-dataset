@@ -78,7 +78,16 @@ people:
     - role: "Original Producer"
       name: "National Theatre of Prague"
       person_id: "pbp-nationaltheatreofprague"
-  crew: []
+  crew:
+    - role: "general press representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "General Press Representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -124,7 +133,6 @@ gaps:
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -204,17 +212,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Cheryl Sue Dolby, The Merlin Group, Ltd. |
 | Original Producer | National Theatre of Prague |
 | Producer | Olivier Coquelin |
-| general press representative | Cheryl Sue Dolby |
 | producer | Olivier Coquelin |
 | producer (in association with) | Alan Jay Lerner |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Press Representative | Cheryl Sue Dolby, The Merlin Group, Ltd. |
+| general press representative | Cheryl Sue Dolby |
 
 ## Orchestra
 
@@ -254,7 +263,6 @@ No plot summary recorded.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

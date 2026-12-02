@@ -276,15 +276,30 @@ people:
       name: "Anita Waxman"
       person_id: "5162"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
+    - role: "casting"
+      name: "Howard Feuer"
+      person_id: "47405"
     - role: "stage manager"
       name: "Joseph Cappelli"
       person_id: "59468"
+    - role: "company manager"
+      name: "Thomas P Santopietro"
+      person_id: "104692"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -294,6 +309,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
+    - role: "Casting"
+      name: "Howard Feuer"
+      person_id: "47405"
+    - role: "General Manager"
+      name: "Joseph P. Harris Associates"
+      person_id: "pbp-josephpharrisassociates"
+    - role: "Company Manager"
+      name: "Tom Santopietro"
+      person_id: "105598"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -563,17 +593,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Howard Feuer |
-| Company Manager | Tom Santopietro |
-| General Manager | Joseph P. Harris Associates |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | Albert Waxman, Anita Waxman, Douglas Urbanski, Duncan C Weldon, Jerome Minskoff, Jujamcyn Theaters, Karl Allison, Robert Fryer |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Howard Feuer |
-| company manager | Thomas P Santopietro |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Duncan C Weldon |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -581,10 +601,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Arthur Gaffin |
+| Casting | Howard Feuer |
+| Company Manager | Tom Santopietro |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Joseph Cappelli |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Arthur Gaffin |
+| casting | Howard Feuer |
+| company manager | Thomas P Santopietro |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Bob Borod |
 | stage manager | Joseph Cappelli |
 

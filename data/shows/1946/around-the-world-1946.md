@@ -750,9 +750,18 @@ people:
       name: "The Mercury Theatre"
       person_id: "103840"
   crew:
+    - role: "press representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "general stage manager"
       name: "Henri Caubisens"
       person_id: "45897"
+    - role: "general manager"
+      name: "Hugo Schaaf"
+      person_id: "47779"
     - role: "assistant stage manager"
       name: "James Wicker"
       person_id: "52299"
@@ -768,6 +777,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Philip King"
       person_id: "89760"
+    - role: "General Manager"
+      name: "Hugo Schaaf"
+      person_id: "47779"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1000,24 +1018,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| General Manager | Hugo Schaaf |
 | Original Producer | The Mercury Theatre |
-| Press Representative | Frank Goodman |
 | Producer | Orson Welles |
-| advertising | Fred Golden |
-| general manager | Hugo Schaaf |
-| press representative | Frank Goodman |
 | producer (original producer) | The Mercury Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | James Wicker, Philip King, Spencer James |
+| General Manager | Hugo Schaaf |
+| Press Representative | Frank Goodman |
 | Stage Manager | Henri Caubisens |
+| advertising | Fred Golden |
 | assistant stage manager | James Wicker |
+| general manager | Hugo Schaaf |
 | general stage manager | Henri Caubisens |
+| press representative | Frank Goodman |
 
 ## Orchestra
 

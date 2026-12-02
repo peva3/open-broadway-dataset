@@ -554,12 +554,27 @@ people:
       name: "Rodgers &amp; Hammerstein"
       person_id: "pbp-rodgersamphammerstein"
   crew:
+    - role: "casting"
+      name: "Edward Blum"
+      person_id: "27709"
     - role: "stage manager"
       name: "Fred Hearn"
       person_id: "36440"
     - role: "general stage manager"
       name: "James Hammerstein"
       person_id: "51616"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "company manager"
+      name: "Maurice Winters"
+      person_id: "77252"
+    - role: "press representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
     - role: "General Stage Manager"
       name: "James Hammerstein"
       person_id: "51616"
@@ -569,6 +584,27 @@ people:
     - role: "Stage Manager"
       name: "Fred Hearn"
       person_id: "36440"
+    - role: "Casting"
+      name: "Edward Blum"
+      person_id: "27709"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Company Manager"
+      name: "Maurice Winters"
+      person_id: "77252"
+    - role: "Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -913,17 +949,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Casting | Edward Blum |
-| Company Manager | Maurice Winters |
-| General Manager | Morris Jacobs |
-| Press Representative | Lewis Harmon, Michel Mok, Sol Jacobson |
 | Producer | Rodgers &amp; Hammerstein |
-| advertising | Lawrence Weiner |
-| casting | Edward Blum |
-| company manager | Maurice Winters |
-| general manager | Morris Jacobs |
-| press representative | Michel Mok |
 | producer | Rodgers  Hammerstein |
 | producer (in association with) | Joseph Fields |
 
@@ -931,9 +957,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Casting | Edward Blum |
+| Company Manager | Maurice Winters |
+| General Manager | Morris Jacobs |
 | General Stage Manager | James Hammerstein |
+| Press Representative | Lewis Harmon, Michel Mok, Sol Jacobson |
 | Stage Manager | Fred Hearn, Ted Hammerstein |
+| advertising | Lawrence Weiner |
+| casting | Edward Blum |
+| company manager | Maurice Winters |
+| general manager | Morris Jacobs |
 | general stage manager | James Hammerstein |
+| press representative | Michel Mok |
 | stage manager | Fred Hearn |
 
 ## Orchestra

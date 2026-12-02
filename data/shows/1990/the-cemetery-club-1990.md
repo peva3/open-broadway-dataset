@@ -191,18 +191,42 @@ people:
       name: "Yale Repertory Theatre"
       person_id: "112215"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "company manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
     - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "Company Manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "Press Representative"
+      name: "The Joshua Ellis Office"
+      person_id: "pbp-thejoshuaellisoffice"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -364,26 +388,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Robb Lady |
 | Executive Producer | Howard Hurst, Philip Rose |
-| General Manager | Charlotte W Wilcox |
 | Original Producer | Yale Repertory Theatre |
-| Press Representative | The Joshua Ellis Office |
 | Producer | David Brown, Howard Hurst, Philip Rose, Sophie Hurst |
-| advertising | Inc. Serino Coyne |
-| company manager | Robb Lady |
 | executive producer | Philip Rose |
-| general manager | Charlotte W Wilcox |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Yale Repertory Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Robb Lady |
+| General Manager | Charlotte W Wilcox |
+| Press Representative | The Joshua Ellis Office |
 | Production Stage Manager | Barbara Mae Phillips |
 | Stage Manager | Charles Kindl |
+| advertising | Inc. Serino Coyne |
+| company manager | Robb Lady |
+| general manager | Charlotte W Wilcox |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Barbara Mae Phillips |
 | stage manager | Charles Kindl |
 

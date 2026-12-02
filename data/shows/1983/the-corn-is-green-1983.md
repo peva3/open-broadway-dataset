@@ -361,12 +361,30 @@ people:
       name: "M Bufman"
       person_id: "70583"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Alexander Morr"
+      person_id: "2675"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "production stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
+    - role: "national press representative"
+      name: "Charles Cinnamon"
+      person_id: "16085"
     - role: "assistant stage manager"
       name: "Connie Roderick"
       person_id: "19468"
+    - role: "company manager"
+      name: "G Warren McClane"
+      person_id: "37392"
     - role: "stage manager"
       name: "Henry Velez"
       person_id: "46426"
@@ -379,6 +397,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Connie Roderick"
       person_id: "19468"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Alexander Morr"
+      person_id: "2675"
+    - role: "Company Manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "National Press Representative"
+      name: "Charles Cinnamon"
+      person_id: "16085"
+    - role: "Press Representative for Elizabeth Theatre Group"
+      name: "Chen Sam &amp; Associates"
+      person_id: "pbp-chensamampassociates"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -555,32 +594,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Hughes / Moss Casting |
-| Company Manager | G Warren McClane |
 | Executive Producer | M Bufman |
-| General Manager | Alexander Morr |
-| National Press Representative | Charles Cinnamon |
-| Press Representative | Fred Nathan &amp; Associates |
-| Press Representative for Elizabeth Theatre Group | Chen Sam &amp; Associates |
 | Producer | Elizabeth Theatre Group |
-| advertising | Ash  LeDonne |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | G Warren McClane |
 | executive producer | M Bufman |
-| general manager | Alexander Morr |
-| national press representative | Charles Cinnamon |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Connie Roderick |
+| Casting | Hughes / Moss Casting |
+| Company Manager | G Warren McClane |
+| General Manager | Alexander Morr |
+| National Press Representative | Charles Cinnamon |
+| Press Representative | Fred Nathan &amp; Associates |
+| Press Representative for Elizabeth Theatre Group | Chen Sam &amp; Associates |
 | Production Stage Manager | Charles Blackwell |
 | Stage Manager | Henry Velez |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Connie Roderick |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | G Warren McClane |
+| general manager | Alexander Morr |
+| national press representative | Charles Cinnamon |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Charles Blackwell |
 | stage manager | Henry Velez |
 

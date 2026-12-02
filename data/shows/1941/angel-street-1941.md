@@ -131,12 +131,36 @@ people:
     - role: "stage manager"
       name: "Arthur Ebbets"
       person_id: "6967"
+    - role: "company manager"
+      name: "George Zorn"
+      person_id: "39640"
+    - role: "press representative"
+      name: "J D Proctor"
+      person_id: "49351"
+    - role: "general manager"
+      name: "Leonard Field"
+      person_id: "66369"
     - role: "Stage Manager"
       name: "Arthur Ebbets"
       person_id: "6967"
+    - role: "General Manager"
+      name: "Leonard Field"
+      person_id: "66369"
+    - role: "Company Manager"
+      name: "George Zorn"
+      person_id: "39640"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
     - role: "Assistant Stage Manager"
       name: "Lester Austin"
       person_id: "pbp-lesteraustin"
+    - role: "General Manager"
+      name: "Mack Hilliard"
+      person_id: "71190"
+    - role: "Press Representative"
+      name: "Arthur J Levy"
+      person_id: "7089"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -281,13 +305,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Alexander H Cohen |
-| Company Manager | George Zorn |
-| General Manager | Leonard Field, Mack Hilliard |
-| Press Representative | Arthur J Levy, Peggy Phillips |
 | Producer | Shepard Traube |
-| company manager | George Zorn |
-| general manager | Leonard Field |
-| press representative | J D Proctor |
 | producer (in association with) | Alexander H Cohen |
 
 ## Stage Crew
@@ -295,8 +313,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Lester Austin |
+| Company Manager | George Zorn |
+| General Manager | Leonard Field, Mack Hilliard |
+| Press Representative | Arthur J Levy, Peggy Phillips |
 | Stage Manager | Arthur Ebbets |
 | assistant stage manager | Allan Frank |
+| company manager | George Zorn |
+| general manager | Leonard Field |
+| press representative | J D Proctor |
 | stage manager | Arthur Ebbets |
 
 ## Orchestra

@@ -281,9 +281,18 @@ people:
     - role: "assistant stage manager"
       name: "Abe Newborn"
       person_id: "568"
+    - role: "advertising representative"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "company manager"
+      name: "Harold Kusell"
+      person_id: "43339"
     - role: "stage manager"
       name: "Harry Davis"
       person_id: "43893"
+    - role: "general manager"
+      name: "Theron Bamberger"
+      person_id: "104292"
     - role: "Assistant Stage Manager"
       name: "Abe Newborn"
       person_id: "568"
@@ -293,6 +302,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sally Dwight"
       person_id: "pbp-sallydwight"
+    - role: "General Manager"
+      name: "Theron Bamberger"
+      person_id: "104292"
+    - role: "Company Manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "Company Press Agent"
+      name: "Dick Williams"
+      person_id: "23544"
+    - role: "General Press Agent"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -454,24 +478,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| Company Manager | Harold Kusell |
-| Company Press Agent | Dick Williams |
-| General Manager | Theron Bamberger |
-| General Press Agent | Bill Doll |
 | Producer | Blevins Davis, The Experimental Theatre, Inc. |
-| advertising representative | Fred Golden |
-| company manager | Harold Kusell |
-| general manager | Theron Bamberger |
 | producer | Blevins Davis |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Abe Newborn, Sally Dwight |
+| Company Manager | Harold Kusell |
+| Company Press Agent | Dick Williams |
+| General Manager | Theron Bamberger |
+| General Press Agent | Bill Doll |
 | Stage Manager | Harry Davis |
+| advertising representative | Fred Golden |
 | assistant stage manager | Abe Newborn |
+| company manager | Harold Kusell |
+| general manager | Theron Bamberger |
 | stage manager | Harry Davis |
 
 ## Orchestra

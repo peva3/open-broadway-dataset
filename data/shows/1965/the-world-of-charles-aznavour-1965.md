@@ -79,12 +79,42 @@ people:
       name: "Sid Bernstein"
       person_id: "pbp-sidbernstein"
   crew:
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "press representative"
+      name: "Jeannie Gibson Merrick"
+      person_id: "54106"
     - role: "stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "general manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "company manager"
+      name: "Virginia Snow"
+      person_id: "108031"
     - role: "Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "General Manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "Company Manager"
+      name: "Virginia Snow"
+      person_id: "108031"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Jeannie Gibson Merrick"
+      person_id: "54106"
+    - role: "Press Representative"
+      name: "Carl Samrock"
+      person_id: "14373"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -209,15 +239,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | Virginia Snow |
-| General Manager | Sherman Gross |
-| Press Representative | Carl Samrock, Jeannie Gibson Merrick, Max Eisen |
 | Producer | Norman Twain, Sid Bernstein |
-| advertising | Ingram Ash |
-| company manager | Virginia Snow |
-| general manager | Sherman Gross |
-| press representative | Jeannie Gibson Merrick |
 | producer | Norman Twain |
 | producer (in association with) | Henri Goldgran |
 
@@ -225,7 +247,15 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Virginia Snow |
+| General Manager | Sherman Gross |
+| Press Representative | Carl Samrock, Jeannie Gibson Merrick, Max Eisen |
 | Stage Manager | Martin Gold |
+| advertising | Ingram Ash |
+| company manager | Virginia Snow |
+| general manager | Sherman Gross |
+| press representative | Jeannie Gibson Merrick |
 | stage manager | Martin Gold |
 
 ## Orchestra

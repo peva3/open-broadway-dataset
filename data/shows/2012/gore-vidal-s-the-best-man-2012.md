@@ -519,15 +519,51 @@ people:
       name: "Michael Crea"
       person_id: "78554"
   crew:
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
     - role: "Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Ryan Hallett"
+      person_id: "pbp-ryanhallett"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Website Design/Online Marketing Strategy"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "Press Representative"
+      name: "Christopher Pineda"
+      person_id: "pbp-christopherpineda"
+    - role: "Press Representative"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -861,25 +897,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Assistant Producer | Michael Crea |
 | Associate Producer | Stephanie Rosenberg |
-| Casting | Telsey + Company, William Cantler |
-| Company Manager | Brig Berney |
-| General Press Representative | Jeffrey Richards Associates |
-| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Ryan Hallett, Thomas Raynor |
 | Producer | Andy Sandberg, Barbara Manocherian, Bennu Productions, Carl Moellenberg, Cricket Hooper Jiranek, Fifty Church Street Productions, Harold Thau, INFINITY Stages, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Ken Mahoney, Larry Hirschhorn, Mark S. Golub &amp; David S. Golub, Martian Entertainment, Michael Palitz, Patty Baker, Paul Boskind, Rick Costello, Stewart F. Lane/Bonnie Comley, The Broadway Consortium, Universal Theatrical Group, Wendy Federman, Will Trice |
-| Website Design/Online Marketing Strategy | Serino Coyne |
 | associate producer | Stephanie Rosenberg |
-| general manager richards / climan, inc. | Tamar Climan |
 | producer | Will Trice |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Brig Berney |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Ryan Hallett, Thomas Raynor |
 | Production Stage Manager | Matthew Farrell |
 | Stage Manager | Jason Brouillard, Kenneth J McGee |
+| Website Design/Online Marketing Strategy | Serino Coyne |
+| general manager richards / climan, inc. | Tamar Climan |
 
 ## Orchestra
 

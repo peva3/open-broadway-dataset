@@ -83,12 +83,33 @@ people:
       name: "The Citadel Theatre"
       person_id: "pbp-thecitadeltheatre"
   crew:
+    - role: "press representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "advertising"
+      name: "JWT Entertainment"
+      person_id: "50029"
     - role: "production stage manager"
       name: "John Wilbur"
       person_id: "58831"
+    - role: "company manager"
+      name: "Louise M Bayer"
+      person_id: "69534"
     - role: "Production Stage Manager"
       name: "John Wilbur"
       person_id: "58831"
+    - role: "Company Manager"
+      name: "Louise M Bayer"
+      person_id: "69534"
+    - role: "Press Representative"
+      name: "Arlene Goodman"
+      person_id: "pbp-arlenegoodman"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Advertising"
+      name: "JWT Entertainment"
+      person_id: "50029"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -213,20 +234,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | JWT Entertainment |
-| Company Manager | Louise M Bayer |
-| Press Representative | Arlene Goodman, Frank Goodman |
 | Producer | David Susskind, Isobel Robins, The Citadel Theatre |
-| advertising | JWT Entertainment |
-| company manager | Louise M Bayer |
-| press representative | Frank Goodman |
 | producer | David Susskind |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | JWT Entertainment |
+| Company Manager | Louise M Bayer |
+| Press Representative | Arlene Goodman, Frank Goodman |
 | Production Stage Manager | John Wilbur |
+| advertising | JWT Entertainment |
+| company manager | Louise M Bayer |
+| press representative | Frank Goodman |
 | production stage manager | John Wilbur |
 
 ## Orchestra

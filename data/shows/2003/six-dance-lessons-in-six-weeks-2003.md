@@ -199,18 +199,69 @@ people:
       name: "The Coconut Grove Playhouse"
       person_id: "pbp-thecoconutgroveplayhouse"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting (additional casting)"
+      name: "Cindi Rush Casting"
+      person_id: "18260"
     - role: "production stage manager"
       name: "Jim Semmelman"
       person_id: "55554"
+    - role: "company manager"
+      name: "Laura Janik Cronin"
+      person_id: "64938"
+    - role: "marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
     - role: "stage manager"
       name: "Marci Glotzer"
       person_id: "72140"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Jim Semmelman"
       person_id: "55554"
     - role: "Stage Manager"
       name: "Marci Glotzer"
       person_id: "72140"
+    - role: "Casting"
+      name: "Cindi Rush Casting"
+      person_id: "18260"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Laura Janik Cronin"
+      person_id: "64938"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -393,32 +444,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Etelvina Hutchins, Joseph M. Eastwood, Marilyn Gilbert, Nathan Rundlett, Scottie Held |
-| Casting | Cindi Rush Casting |
-| Company Manager | Laura Janik Cronin |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Leanne Schanzer Promotions |
 | Original Producer | Geffen Playhouse, The Coconut Grove Playhouse |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Juliana Hannett, Susanne Tighe |
 | Producer | Brantley M. Dunaway, Carolyn S. Chambers, Entpro Plays, Inc., Judy Arnold, Marcia Seligson, Patricia Greenwald, Rodger Hess, Sight, Sound, And Action, Ltd. |
-| advertising | Inc. Spotco |
 | associate producer | Nathan Rundlett |
-| casting (additional casting) | Cindi Rush Casting |
-| company manager | Laura Janik Cronin |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| marketing | Leanne Schanzer Promotions |
-| press representative | Boneau  Bryan Brown |
 | producer | Marcia Seligson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Cindi Rush Casting |
+| Company Manager | Laura Janik Cronin |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Leanne Schanzer Promotions |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Juliana Hannett, Susanne Tighe |
 | Production Stage Manager | Jim Semmelman |
 | Stage Manager | Marci Glotzer |
+| advertising | Inc. Spotco |
+| casting (additional casting) | Cindi Rush Casting |
+| company manager | Laura Janik Cronin |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| marketing | Leanne Schanzer Promotions |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Jim Semmelman |
 | stage manager | Marci Glotzer |
 

@@ -96,7 +96,10 @@ people:
     - role: "producer"
       name: "Leon H Gildin"
       person_id: "66217"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "David Lipsky"
+      person_id: "21997"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -140,7 +143,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -226,12 +228,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| press representative | David Lipsky |
 | producer | Leon H Gildin |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| press representative | David Lipsky |
 
 ## Orchestra
 
@@ -262,7 +265,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

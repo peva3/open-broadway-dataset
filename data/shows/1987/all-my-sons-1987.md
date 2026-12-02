@@ -211,6 +211,24 @@ people:
       name: "Severn Sandt"
       person_id: "99361"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Darwall Associates"
+      person_id: "21355"
+    - role: "casting"
+      name: "Deborah Brown Casting"
+      person_id: "22666"
+    - role: "company manager"
+      name: "Michael Gill"
+      person_id: "78698"
+    - role: "press associate"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "assistant stage manager"
       name: "Stacey Fleischer"
       person_id: "100739"
@@ -223,6 +241,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stacey Fleischer"
       person_id: "100739"
+    - role: "Casting"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "General Manager"
+      name: "Darwall Associates"
+      person_id: "21355"
+    - role: "Company Manager"
+      name: "Michael Gill"
+      person_id: "78698"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Advertising"
+      name: "Fisher / LeDonne / Wilner"
+      person_id: "pbp-fisherledonnewilner"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -462,20 +495,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher / LeDonne / Wilner |
 | Associate Producer | Severn Sandt |
-| Casting | Deborah Brown |
-| Company Manager | Michael Gill |
-| General Manager | Darwall Associates |
 | Original Producer | The Long Wharf Theatre |
-| Press Representative | Shirley Herz |
 | Producer | Jay H Fuchs, Steven Warnick |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Deborah Brown Casting |
-| company manager | Michael Gill |
-| general manager | Darwall Associates |
-| press associate | Pete Sanders |
-| press representative | Shirley+Herz+Associates |
 | producer | Steven Warnick |
 | producer (in association with) | Charles Patsos |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -484,9 +506,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / LeDonne / Wilner |
 | Assistant Stage Manager | Stacey Fleischer |
+| Casting | Deborah Brown |
+| Company Manager | Michael Gill |
+| General Manager | Darwall Associates |
+| Press Representative | Shirley Herz |
 | Production Stage Manager | Zoya Kachadurian |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Stacey Fleischer |
+| casting | Deborah Brown Casting |
+| company manager | Michael Gill |
+| general manager | Darwall Associates |
+| press associate | Pete Sanders |
+| press representative | Shirley+Herz+Associates |
 | production stage manager | Zoya Wyeth |
 
 ## Orchestra

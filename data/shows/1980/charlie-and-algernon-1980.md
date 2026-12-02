@@ -254,15 +254,30 @@ people:
       name: "Folger Theatre Group"
       person_id: "pbp-folgertheatregroup"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Alpert  LeVine"
+      person_id: "4025"
     - role: "production stage manager"
       name: "Martha Knight"
       person_id: "75109"
+    - role: "company manager"
+      name: "Michael Lonergan"
+      person_id: "78910"
     - role: "assistant stage manager"
       name: "P'nenah Goldstein"
       person_id: "86439"
     - role: "stage manager"
       name: "Peter Dowling"
       person_id: "89118"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Martha Knight"
       person_id: "75109"
@@ -272,6 +287,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "P'nenah Goldstein"
       person_id: "86439"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Michael Lonergan"
+      person_id: "78910"
+    - role: "General Press Representative"
+      name: "Alpert  LeVine"
+      person_id: "4025"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -452,27 +482,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Terry Fay |
-| Company Manager | Michael Lonergan |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Alpert  LeVine |
 | Producer | Folger Theatre Group, Isobel Robins, The Fisher Theatre Foundation, The John F. Kennedy Center for the Performing Arts |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Terry Fay |
-| company manager | Michael Lonergan |
-| general manager | Inc. Theatre Now |
-| general press representative | Alpert  LeVine |
 | producer | Isobel Robins Konecky |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | P'nenah Goldstein |
+| Casting | Terry Fay |
+| Company Manager | Michael Lonergan |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Alpert  LeVine |
 | Production Stage Manager | Martha Knight |
 | Stage Manager | Peter Dowling |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | P'nenah Goldstein |
+| casting | Terry Fay |
+| company manager | Michael Lonergan |
+| general manager | Inc. Theatre Now |
+| general press representative | Alpert  LeVine |
 | production stage manager | Martha Knight |
 | stage manager | Peter Dowling |
 

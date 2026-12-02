@@ -315,9 +315,15 @@ people:
     - role: "assistant stage manager"
       name: "Alan Blair"
       person_id: "1767"
+    - role: "advertising"
+      name: "Artists Associates"
+      person_id: "7429"
     - role: "production stage manager"
       name: "Chuck Linker"
       person_id: "18220"
+    - role: "company manager"
+      name: "Manuel L Levine"
+      person_id: "71918"
     - role: "stage manager"
       name: "Rick Ralston"
       person_id: "93351"
@@ -327,6 +333,12 @@ people:
     - role: "Stage Manager"
       name: "Rick Ralston"
       person_id: "93351"
+    - role: "Company Manager"
+      name: "Manuel L Levine"
+      person_id: "71918"
+    - role: "Advertising"
+      name: "Artists Associates"
+      person_id: "7429"
     - role: "Assistant Stage Manager"
       name: "Alan Blair"
       person_id: "1767"
@@ -499,21 +511,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Artists Associates |
-| Company Manager | Manuel L Levine |
 | Producer | Hal Zeiger |
-| advertising | Artists Associates |
-| company manager | Manuel L Levine |
 | producer | Hal Zeiger |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Artists Associates |
 | Assistant Stage Manager | Alan Blair |
+| Company Manager | Manuel L Levine |
 | Production Stage Manager | Chuck Linker |
 | Stage Manager | Rick Ralston |
+| advertising | Artists Associates |
 | assistant stage manager | Alan Blair |
+| company manager | Manuel L Levine |
 | production stage manager | Chuck Linker |
 | stage manager | Rick Ralston |
 

@@ -255,6 +255,15 @@ people:
     - role: "assistant stage manager"
       name: "Cathy Lynn Sonneborn"
       person_id: "15522"
+    - role: "advertising"
+      name: "Great Scott Advertising"
+      person_id: "41864"
+    - role: "press representative"
+      name: "Lenny Traube"
+      person_id: "65982"
+    - role: "general manager"
+      name: "Michael P Iannucci"
+      person_id: "79037"
     - role: "production stage manager"
       name: "Peter H Russell"
       person_id: "89199"
@@ -264,6 +273,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cathy Lynn Sonneborn"
       person_id: "15522"
+    - role: "General Manager"
+      name: "Michael P Iannucci"
+      person_id: "79037"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Lenny Traube"
+      person_id: "65982"
+    - role: "Advertising"
+      name: "Great Scott Advertising"
+      person_id: "41864"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -415,26 +436,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Great Scott Advertising |
 | Associate Producer | Glenn Myles |
 | Co-Producer | Jeff Satkin, Inc. |
-| General Manager | Michael P Iannucci |
-| Press Representative | Lenny Traube, Max Eisen |
 | Producer | MPI Productions, Ltd. |
-| advertising | Great Scott Advertising |
 | associate producer | Glenn Myles |
 | co-producer | Inc. Jeff Satkin |
-| general manager | Michael P Iannucci |
-| press representative | Lenny Traube |
 | producer | Ltd. Mpi Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Great Scott Advertising |
 | Assistant Stage Manager | Cathy Lynn Sonneborn |
+| General Manager | Michael P Iannucci |
+| Press Representative | Lenny Traube, Max Eisen |
 | Production Stage Manager | Peter H Russell |
+| advertising | Great Scott Advertising |
 | assistant stage manager | Cathy Lynn Sonneborn |
+| general manager | Michael P Iannucci |
+| press representative | Lenny Traube |
 | production stage manager | Peter H Russell |
 
 ## Orchestra

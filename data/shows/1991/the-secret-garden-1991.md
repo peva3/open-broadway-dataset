@@ -666,6 +666,18 @@ people:
       name: "Virginia Stage Company"
       person_id: "pbp-virginiastagecompany"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
     - role: "stage manager"
       name: "Maximo Torres"
       person_id: "77462"
@@ -675,6 +687,12 @@ people:
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "company manager"
+      name: "Sandy Carlson"
+      person_id: "98534"
+    - role: "casting"
+      name: "Wendy Ettinger"
+      person_id: "109691"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -687,6 +705,27 @@ people:
     - role: "Stage Manager"
       name: "Maximo Torres"
       person_id: "77462"
+    - role: "Casting"
+      name: "Wendy Ettinger"
+      person_id: "109691"
+    - role: "General Manager"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Company Manager"
+      name: "Sandra Carlson"
+      person_id: "98469"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
+    - role: "Advertising Art and Graphics"
+      name: "Doug Johnson"
+      person_id: "25588"
     - role: "Stage Manager"
       name: "Elisabeth Farwell"
       person_id: "pbp-elisabethfarwell"
@@ -1985,33 +2024,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Advertising Art and Graphics | Doug Johnson |
 | Associate Producer | 126 Second Avenue Corporation, Dorothy Cherry, Margo Lion, Playhouse Square Center, Rhoda Mayerson, Wendell Cherry |
-| Casting | Wendy Ettinger |
-| Company Manager | Sandra Carlson |
-| General Manager | David, Strong, Warner, Inc. |
-| Marketing Consultant | Margery Singer |
 | Original Producer | Virginia Stage Company |
-| Press Representative | Adrian Bryan Brown |
 | Producer | Elizabeth Williams, Frederic H Mayerson, Heidi Ettinger, Jujamcyn Theaters, Rick Steiner, TV Asahi, The+Dodgers |
 | Senior Associate Producer | Greg C. Mosher |
-| advertising | Grey Entertainment & Media |
 | associate producer | Rhoda Mayerson |
-| casting | Wendy Ettinger |
-| company manager | Sandy Carlson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing consultant | Margery Singer |
-| press representative | Adrian Bryan Brown |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Advertising Art and Graphics | Doug Johnson |
+| Casting | Wendy Ettinger |
+| Company Manager | Sandra Carlson |
+| General Manager | David, Strong, Warner, Inc. |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Adrian Bryan Brown |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Perry Cline |
 | Stage Manager | Elisabeth Farwell, Frank Lombardi, Maximo Torres |
+| advertising | Grey Entertainment & Media |
+| casting | Wendy Ettinger |
+| company manager | Sandy Carlson |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing consultant | Margery Singer |
+| press representative | Adrian Bryan Brown |
 | production manager | Peter Fulbright |
 | production stage manager | Perry Cline |
 | stage manager | Maximo Torres |

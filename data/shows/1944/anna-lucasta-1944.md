@@ -244,12 +244,27 @@ people:
     - role: "assistant stage manager"
       name: "Charles Swain"
       person_id: "17027"
+    - role: "company manager"
+      name: "Clarence Jacobson"
+      person_id: "18624"
+    - role: "press representative"
+      name: "Jean Dalrymple"
+      person_id: "53503"
     - role: "Stage Manager"
       name: "Walter Thompson Ash"
       person_id: "109331"
     - role: "Assistant Stage Manager"
       name: "Charles Swain"
       person_id: "17027"
+    - role: "Company Manager"
+      name: "Clarence Jacobson"
+      person_id: "18624"
+    - role: "Press Representative"
+      name: "Jean Dalrymple"
+      person_id: "53503"
+    - role: "Press Representative"
+      name: "Anthony Buttitta"
+      person_id: "6139"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -405,12 +420,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Clarence Jacobson |
 | Original Producer | American Negro Theatre |
-| Press Representative | Anthony Buttitta, Jean Dalrymple |
 | Producer | John J Wildberg |
-| company manager | Clarence Jacobson |
-| press representative | Jean Dalrymple |
 | producer | John Wildberg |
 | producer (original producer) | American Negro Theatre |
 
@@ -419,8 +430,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Charles Swain |
+| Company Manager | Clarence Jacobson |
+| Press Representative | Anthony Buttitta, Jean Dalrymple |
 | Stage Manager | Walter Thompson Ash |
 | assistant stage manager | Charles Swain |
+| company manager | Clarence Jacobson |
+| press representative | Jean Dalrymple |
 
 ## Orchestra
 

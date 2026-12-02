@@ -681,6 +681,9 @@ people:
       name: "Warren and Jålé Trepp"
       person_id: "pbp-warrenandjaletrepp"
   crew:
+    - role: "general manager"
+      name: "Joe Christopher"
+      person_id: "56272"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -690,6 +693,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Athens"
       person_id: "pbp-jimathens"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Company Manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "Associate Company Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Marketing Services"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Marketing Services"
+      name: "Anne Rippey"
+      person_id: "5904"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Website & Online Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Company Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "Assistant Company Manager"
+      name: "Lee Poulin"
+      person_id: "65707"
   orchestra:
     - instrument: "Keyboards"
       performer: "William Waldrop"
@@ -1563,17 +1605,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Lee Poulin |
-| Associate Company Manager | Kate Egan |
-| Casting | Telsey + Company |
-| Company Manager | Kate Egan, Nathan Gehan |
-| General Press Representative | The Hartman Group |
-| Marketing Services | Anne Rippey, Type A Marketing |
-| Press Representative | Leslie Papa, Michael Hartman, Whitney Holden Gore |
 | Producer | Adam Blanshay, Adam S. Gordon, Adam Zotovich, Allan S. Gordon, Antonio Marion, Barbara Manocherian, Brian Smith, Carl Moellenberg, Carol R Fineman, Carole L. Haber, Cathy Chernoff, Hal Luftig, James Fuld Jr., James L Nederlander, Jay and Cindy Gutterman, Michael A. Alden, Pittsburgh CLO, Ricardo Hornos, Robert Ahrens, Roy Furman, Scott Sanders, Stephanie P McClelland, Terry Allen Kramer, The Broadway Consortium, Thousand Stars Productions, Warren and Jålé Trepp, Wendy Federman, Yasuhiro Kawana |
-| Website & Online Marketing | SpotCo |
-| general manager | Joe Christopher |
 | producer | Adam Zotovich |
 | producer (thousand stars production) | Tony Marion |
 
@@ -1581,9 +1613,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Lee Poulin |
 | Assistant Stage Manager | Jim Athens |
+| Associate Company Manager | Kate Egan |
+| Casting | Telsey + Company |
+| Company Manager | Kate Egan, Nathan Gehan |
+| General Press Representative | The Hartman Group |
+| Marketing Services | Anne Rippey, Type A Marketing |
+| Press Representative | Leslie Papa, Michael Hartman, Whitney Holden Gore |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
+| Website & Online Marketing | SpotCo |
+| general manager | Joe Christopher |
 
 ## Orchestra
 

@@ -147,18 +147,42 @@ people:
       name: "Richard Seader"
       person_id: "93132"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Andrew Burgreen"
       person_id: "4662"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "casting"
+      name: "Myers  Teschner"
+      person_id: "83096"
+    - role: "general manager"
+      name: "Sylrich Management"
+      person_id: "102590"
     - role: "Production Stage Manager"
       name: "Andrew Burgreen"
       person_id: "4662"
     - role: "Stage Manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Casting"
+      name: "Myers  Teschner"
+      person_id: "83096"
+    - role: "General Manager"
+      name: "Sylrich Management"
+      person_id: "102590"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra:
     - instrument: "Bass"
       performer: "Raymond Kilday"
@@ -384,25 +408,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Myers  Teschner |
 | Executive Producer | Richard Seader |
-| General Manager | Sylrich Management |
-| General Press Representative | Jeffrey Richards |
 | Producer | Raymond J Greenwald |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Myers  Teschner |
 | executive producer | Richard Seader |
-| general manager | Sylrich Management |
-| general press representative | Jeffrey Richards Associates |
 | producer | Raymond J Greenwald |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Myers  Teschner |
+| General Manager | Sylrich Management |
+| General Press Representative | Jeffrey Richards |
 | Production Stage Manager | Andrew Burgreen |
 | Stage Manager | Jim Woolley |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Myers  Teschner |
+| general manager | Sylrich Management |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Andrew Burgreen |
 | stage manager | Jim Woolley |
 

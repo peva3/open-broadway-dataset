@@ -1543,18 +1543,57 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant general manager"
+      name: "Abby Evans"
+      person_id: "534"
     - role: "production stage manager"
       name: "Beverley Randolph"
       person_id: "10917"
+    - role: "company manager"
+      name: "Brian Dunbar"
+      person_id: "12843"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Beverley Randolph"
       person_id: "10917"
     - role: "Stage Manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Assistant General Manager"
+      name: "Abby Evans"
+      person_id: "534"
+    - role: "Company Manager"
+      name: "Brian Dunbar"
+      person_id: "12843"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Press Representative"
+      name: "Bert Fink"
+      person_id: "9850"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Clayton Phillips"
       person_id: "18938"
@@ -2812,20 +2851,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant General Manager | Abby Evans |
-| Casting | Jay Binder |
-| Company Manager | Brian Dunbar |
-| General Manager | Leonard Soloway |
-| General Press Representative | Fred Nathan &amp; Associates |
-| Press Representative | Bert Fink |
 | Producer | Byron Goldman, Emanuel Azenberg, Roger Berlind, Suntory International Corporation, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| assistant general manager | Abby Evans |
-| casting | Jay Binder |
-| company manager | Brian Dunbar |
-| general manager | Leonard Soloway |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Byron Goldman |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -2833,9 +2859,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant General Manager | Abby Evans |
 | Assistant Stage Manager | Joe Konicki |
+| Casting | Jay Binder |
+| Company Manager | Brian Dunbar |
+| General Manager | Leonard Soloway |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Press Representative | Bert Fink |
 | Production Stage Manager | Beverley Randolph, Clayton Phillips |
 | Stage Manager | Dale Kaufman, Jim Woolley, Pamela Singer |
+| advertising | Inc. Serino Coyne |
+| assistant general manager | Abby Evans |
+| casting | Jay Binder |
+| company manager | Brian Dunbar |
+| general manager | Leonard Soloway |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Beverley Randolph |
 | stage manager | Jim Woolley |
 

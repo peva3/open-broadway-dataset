@@ -720,12 +720,30 @@ people:
       name: "Matt Olin"
       person_id: "pbp-mattolin"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "assistant stage manager"
       name: "Kari Thompson"
       person_id: "61860"
     - role: "stage manager"
       name: "Kim Vernace"
       person_id: "63829"
+    - role: "company manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "assistant company manager"
+      name: "Robert Pullen"
+      person_id: "94685"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -738,9 +756,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kari Thompson"
       person_id: "61860"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Company Manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "Assistant Company Manager"
+      name: "Allison Rabenau"
+      person_id: "pbp-allisonrabenau"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Kim Vernace"
       person_id: "63829"
+    - role: "Assistant Company Manager"
+      name: "Robert Pullen"
+      person_id: "94685"
+    - role: "Assistant Company Manager"
+      name: "Matthew Aibel"
+      person_id: "76653"
   orchestra:
     - instrument: "trumpet"
       performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -2015,34 +2069,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Allison Rabenau, Matthew Aibel, Robert Pullen |
 | Associate Producer | Chase Mishkin, Jack Cullen |
-| Casting | Jay Binder |
-| Company Manager | Kimberly Kelley |
 | Executive Producer | Dodger Management Group, Matt Olin |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Dodger Marketing |
-| Marketing Consultant | Margery Singer |
-| Press Representative | Adrian Bryan Brown, Matt Polk, Susanne Tighe |
 | Producer | Anita Waxman, Dede Harris, Elizabeth Williams, Jeslo Productions, Kardana Productions, Lorie Cowen Levy, The John F. Kennedy Center for the Performing Arts |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Robert Pullen |
 | associate producer | Jack Cullen |
-| casting | Jay Binder |
-| company manager | Kimberly Kelley |
 | executive producer | Dodger Management Group |
-| marketing consultant | Margery Singer |
-| press representative | Boneau  Bryan Brown |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Allison Rabenau, Matthew Aibel, Robert Pullen |
 | Assistant Stage Manager | Kari Thompson |
+| Casting | Jay Binder |
+| Company Manager | Kimberly Kelley |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Adrian Bryan Brown, Matt Polk, Susanne Tighe |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Kim Vernace, Rolt Smith |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Robert Pullen |
 | assistant stage manager | Kari Thompson |
+| casting | Jay Binder |
+| company manager | Kimberly Kelley |
+| marketing consultant | Margery Singer |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Kim Vernace |
 

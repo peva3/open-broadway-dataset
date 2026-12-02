@@ -596,15 +596,39 @@ people:
     - role: "stage manager"
       name: "Eddie Dimond"
       person_id: "26721"
+    - role: "company manager"
+      name: "Harry Benson"
+      person_id: "43760"
     - role: "assistant stage manager"
       name: "John Scott"
       person_id: "58522"
+    - role: "casting"
+      name: "Maynard Morris"
+      person_id: "77862"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Stage Manager"
       name: "Edward P Dimond"
       person_id: "28188"
     - role: "Assistant Stage Manager"
       name: "John Scott"
       person_id: "58522"
+    - role: "Casting"
+      name: "Maynard Morris"
+      person_id: "77862"
+    - role: "Casting"
+      name: "Maurice Lapue"
+      person_id: "77176"
+    - role: "Company Manager"
+      name: "Harry Benson"
+      person_id: "43760"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -829,13 +853,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Maurice Lapue, Maynard Morris |
-| Company Manager | Harry Benson |
-| Press Representative | Frank Goodman, Richard Maney |
 | Producer | Henry Duffy, W.L. Richardson |
-| casting | Maynard Morris |
-| company manager | Harry Benson |
-| press representative | Richard Maney |
 | producer | Henry Duffy |
 
 ## Stage Crew
@@ -843,8 +861,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Scott |
+| Casting | Maurice Lapue, Maynard Morris |
+| Company Manager | Harry Benson |
+| Press Representative | Frank Goodman, Richard Maney |
 | Stage Manager | Edward P Dimond |
 | assistant stage manager | John Scott |
+| casting | Maynard Morris |
+| company manager | Harry Benson |
+| press representative | Richard Maney |
 | stage manager | Eddie Dimond |
 
 ## Orchestra

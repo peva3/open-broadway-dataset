@@ -195,6 +195,21 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "general manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "casting (us)"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Shawn M Fertitta"
+      person_id: "99590"
     - role: "stage manager"
       name: "Sid King"
       person_id: "100029"
@@ -204,6 +219,30 @@ people:
     - role: "Stage Manager"
       name: "Sid King"
       person_id: "100029"
+    - role: "U.S. Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Company Manager"
+      name: "Shawn M Fertitta"
+      person_id: "99590"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -562,27 +601,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Lauren Doll |
-| Company Manager | Shawn M Fertitta |
-| General Press Representative | Barlow Hartman |
-| Press Representative | Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
 | Producer | Michael Colgan, Robert G Bartner, Roger Berlind, Scott Rudin, Sonia Friedman Productions, Spring Sirkin, The Shubert Organization |
-| U.S. Casting | Jim Carnahan |
-| advertising | Inc. Spotco |
 | associate producer | Lauren Doll |
-| casting (us) | Jim Carnahan |
-| company manager | Shawn M Fertitta |
-| general manager | James Triner |
-| press representative | Barlow Hartman Public Relations |
 | producer | Dublin Gate Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Shawn M Fertitta |
+| General Press Representative | Barlow Hartman |
+| Press Representative | Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
 | Production Stage Manager | Jane Grey-Jones |
 | Stage Manager | Sid King |
+| U.S. Casting | Jim Carnahan |
+| advertising | Inc. Spotco |
+| casting (us) | Jim Carnahan |
+| company manager | Shawn M Fertitta |
+| general manager | James Triner |
+| press representative | Barlow Hartman Public Relations |
 | production manager | Aurora Productions |
 | stage manager | Sid King |
 

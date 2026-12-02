@@ -187,6 +187,18 @@ people:
     - role: "assistant stage manager"
       name: "Howard Austen"
       person_id: "47353"
+    - role: "company manager"
+      name: "Jesse Long"
+      person_id: "55119"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "business manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
     - role: "stage manager"
       name: "Michael Wettach"
       person_id: "79287"
@@ -202,6 +214,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Howard Austen"
       person_id: "47353"
+    - role: "Business Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "Company Manager"
+      name: "Jesse Long"
+      person_id: "55119"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "Press Representative"
+      name: "Max Gendel"
+      person_id: "77334"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -373,27 +400,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
 | Associate Producer | Sylvia Herscher |
-| Business Manager | Michael Goldreyer |
-| Company Manager | Jesse Long |
-| Press Representative | John L Toohey, Max Gendel |
 | Producer | Jule Styne |
-| advertising | Lawrence Weiner |
 | associate producer | Sylvia Herscher |
-| business manager | Michael Goldreyer |
-| company manager | Jesse Long |
-| press representative | John L Toohey |
 | producer | Jule Styne |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Howard Austen |
+| Business Manager | Michael Goldreyer |
+| Company Manager | Jesse Long |
+| Press Representative | John L Toohey, Max Gendel |
 | Production Stage Manager | David Kanter |
 | Stage Manager | Michael Wettach, Pat Chandler |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Howard Austen |
+| business manager | Michael Goldreyer |
+| company manager | Jesse Long |
+| press representative | John L Toohey |
 | production stage manager | David Kanter |
 | stage manager | Michael Wettach |
 

@@ -64,9 +64,27 @@ people:
       name: "Jyll Rosenfeld"
       person_id: "61634"
   crew:
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
     - role: "Stage Manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Veronica Claypool"
+      person_id: "107032"
+    - role: "General Press Representative"
+      name: "Rubenstein Public Relations Company, Inc."
+      person_id: "pbp-rubensteinpublicrelationscompanyinc"
+    - role: "Press Representative"
+      name: "Mitchell Zamarin"
+      person_id: "pbp-mitchellzamarin"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -392,21 +410,21 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Veronica Claypool |
 | Executive Producer | Jyll Rosenfeld |
-| General Manager | Joseph Harris |
-| General Press Representative | Rubenstein Public Relations Company, Inc. |
-| Press Representative | Mitchell Zamarin |
 | Producer | Abe Hirschfeld |
-| general manager | Joseph Harris |
 | producer | Jyll Rosenfeld |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Veronica Claypool |
+| General Manager | Joseph Harris |
+| General Press Representative | Rubenstein Public Relations Company, Inc. |
+| Press Representative | Mitchell Zamarin |
 | Stage Manager | Don Myers |
+| general manager | Joseph Harris |
 
 ## Orchestra
 

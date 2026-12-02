@@ -566,6 +566,12 @@ people:
       name: "Sydney Beers"
       person_id: "102516"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
     - role: "Production Stage Manager"
       name: "Jeffrey Rodriguez"
       person_id: "pbp-jeffreyrodriguez"
@@ -575,6 +581,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Pamela Remler"
       person_id: "86677"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Maral Chouljian"
+      person_id: "pbp-maralchouljian"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "General Manager, Roundabout Theatre Company"
+      name: "Sydney Beers"
+      person_id: "102516"
   orchestra:
     - instrument: "Keyboard"
       performer: "Mark Mitchell"
@@ -1256,12 +1283,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Jim Carnahan, Stephen Kopel |
-| Company Manager | Penelope Daulton |
 | Executive Producer | Sydney Beers |
-| General Manager, Roundabout Theatre Company | Sydney Beers |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
 | Producer | Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 | producer (chief administrative officer, roundabout theatre company) | Steve Dow |
@@ -1272,6 +1294,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Pamela Remler |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | Penelope Daulton |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
 | Production Stage Manager | Jeffrey Rodriguez |
 | Stage Manager | Larry Smiglewski |
 

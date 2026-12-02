@@ -195,12 +195,18 @@ people:
       name: "Donald Albery"
       person_id: "pbp-donaldalbery"
   crew:
+    - role: "press representative"
+      name: "Jay Russell"
+      person_id: "53347"
     - role: "stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
     - role: "Stage Manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "Press Representative"
+      name: "Jay Russell"
+      person_id: "53347"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -341,16 +347,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Jay Russell |
 | Producer | David Merrick, Donald Albery |
-| press representative | Jay Russell |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Jay Russell |
 | Stage Manager | Marnel Sumner |
+| press representative | Jay Russell |
 | stage manager | Marnel Sumner |
 
 ## Orchestra

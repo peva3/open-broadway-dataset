@@ -188,12 +188,18 @@ people:
     - role: "production stage manager"
       name: "Burry Fredrik"
       person_id: "13535"
+    - role: "press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
     - role: "Production Stage Manager"
       name: "Burry Fredrik"
       person_id: "13535"
     - role: "Stage Manager"
       name: "Richard Merrell"
       person_id: "pbp-richardmerrell"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -334,17 +340,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Dorothy Ross |
 | Producer | Martin H Poll, Selma Tamber |
-| press representative | Dorothy Ross |
 | producer | Selma Tamber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Dorothy Ross |
 | Production Stage Manager | Burry Fredrik |
 | Stage Manager | Richard Merrell |
+| press representative | Dorothy Ross |
 | production stage manager | Burry Fredrik |
 
 ## Orchestra

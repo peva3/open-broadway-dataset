@@ -288,18 +288,42 @@ people:
       name: "Stanley A Glickman"
       person_id: "100831"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Bruce Lumpkin"
       person_id: "13209"
     - role: "stage manager"
       name: "David Wolfe"
       person_id: "22432"
+    - role: "general manager"
+      name: "Next Wave Management"
+      person_id: "84507"
+    - role: "general press representative"
+      name: "The Jacksina Company"
+      person_id: "103802"
     - role: "Production Stage Manager"
       name: "Bruce Lumpkin"
       person_id: "13209"
     - role: "Stage Manager"
       name: "David Wolfe"
       person_id: "22432"
+    - role: "Casting"
+      name: "Lyons/ Isaacson"
+      person_id: "pbp-lyonsisaacson"
+    - role: "General Manager"
+      name: "Next Wave Management"
+      person_id: "84507"
+    - role: "General Press Representative"
+      name: "The Jacksina Company, Inc."
+      person_id: "pbp-thejacksinacompanyinc"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -561,25 +585,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Stanley A Glickman |
-| Casting | Lyons/ Isaacson |
-| General Manager | Next Wave Management |
-| General Press Representative | The Jacksina Company, Inc. |
 | Producer | Bill Kenwright, Elizabeth I McCann, James M Nederlander, Jerome Minskoff, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Stanley A Glickman |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Next Wave Management |
-| general press representative | The Jacksina Company |
 | producer | James M Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Lyons/ Isaacson |
+| General Manager | Next Wave Management |
+| General Press Representative | The Jacksina Company, Inc. |
 | Production Stage Manager | Bruce Lumpkin |
 | Stage Manager | David Wolfe |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Next Wave Management |
+| general press representative | The Jacksina Company |
 | production stage manager | Bruce Lumpkin |
 | stage manager | David Wolfe |
 

@@ -249,6 +249,9 @@ people:
       name: "Samuel Bronstein"
       person_id: "98308"
   crew:
+    - role: "press representative"
+      name: "Michael Alpert"
+      person_id: "78411"
     - role: "production stage manager"
       name: "Roger Johnson Jr."
       person_id: "95402"
@@ -258,6 +261,9 @@ people:
     - role: "Stage Manager"
       name: "Joel Walker"
       person_id: "pbp-joelwalker"
+    - role: "Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -409,17 +415,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Samuel Bronstein |
-| Press Representative | Michael Alpert |
 | Producer | Ivor David Balding &amp; Associates, Ltd. |
-| press representative | Michael Alpert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Michael Alpert |
 | Production Stage Manager | Roger Johnson Jr. |
 | Stage Manager | Joel Walker |
+| press representative | Michael Alpert |
 | production stage manager | Roger Johnson Jr. |
 
 ## Orchestra

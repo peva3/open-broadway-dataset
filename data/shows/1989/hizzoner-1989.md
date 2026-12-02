@@ -106,18 +106,45 @@ people:
       name: "Patricia B. Snyder"
       person_id: "pbp-patriciabsnyder"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Alan R Markinson"
+      person_id: "1911"
     - role: "assistant stage manager"
       name: "Betsy Nicholson"
       person_id: "10400"
     - role: "production stage manager"
       name: "Michael A Bartuccio"
       person_id: "78400"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Michael A Bartuccio"
       person_id: "78400"
     - role: "Assistant Stage Manager"
       name: "Betsy Nicholson"
       person_id: "10400"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Company Manager"
+      name: "Alan R Markinson"
+      person_id: "1911"
+    - role: "General Press Representative"
+      name: "The Joshua Ellis Office"
+      person_id: "pbp-thejoshuaellisoffice"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -268,18 +295,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Alan R Markinson |
 | Executive Producer | Patricia B. Snyder |
-| General Manager | Ralph Roseman |
-| General Press Representative | The Joshua Ellis Office |
-| Press Representative | Chris Boneau |
 | Producer | Unicorn Entertainment, Inc. |
-| advertising | Inc. Serino Coyne |
-| company manager | Alan R Markinson |
 | executive producer | Patricia Di Benedetto |
-| general manager | Ralph Roseman |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Inc. Unicorn Entertainment |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -287,9 +305,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Betsy Nicholson |
+| Company Manager | Alan R Markinson |
+| General Manager | Ralph Roseman |
+| General Press Representative | The Joshua Ellis Office |
+| Press Representative | Chris Boneau |
 | Production Stage Manager | Michael A Bartuccio |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Betsy Nicholson |
+| company manager | Alan R Markinson |
+| general manager | Ralph Roseman |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Michael A Bartuccio |
 
 ## Orchestra

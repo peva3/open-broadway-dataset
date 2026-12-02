@@ -386,9 +386,18 @@ people:
     - role: "assistant stage manager"
       name: "Joe Bernard"
       person_id: "56232"
+    - role: "press representative"
+      name: "Martin Schwartz"
+      person_id: "75354"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "stage manager"
       name: "Perry Bruskin"
       person_id: "88929"
+    - role: "company manager"
+      name: "Richard Skinner"
+      person_id: "93155"
     - role: "Production Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
@@ -398,6 +407,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joseph Bernard"
       person_id: "59422"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Company Manager"
+      name: "Richard Skinner"
+      person_id: "93155"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
+    - role: "Press Representative"
+      name: "Martin Schwartz"
+      person_id: "75354"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -665,13 +689,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Richard Skinner |
-| General Manager | Max Allentuck |
-| Press Representative | Martin Schwartz, Peggy Phillips, Richard Maney |
 | Producer | Kermit Bloomgarden |
-| company manager | Richard Skinner |
-| general manager | Max Allentuck |
-| press representative | Martin Schwartz |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
@@ -679,9 +697,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Joseph Bernard |
+| Company Manager | Richard Skinner |
+| General Manager | Max Allentuck |
+| Press Representative | Martin Schwartz, Peggy Phillips, Richard Maney |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Perry Bruskin |
 | assistant stage manager | Joe Bernard |
+| company manager | Richard Skinner |
+| general manager | Max Allentuck |
+| press representative | Martin Schwartz |
 | production stage manager | Bill Ross |
 | stage manager | Perry Bruskin |
 

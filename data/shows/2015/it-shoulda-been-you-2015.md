@@ -387,6 +387,9 @@ people:
       name: "Sara Beth Zivitz/Passero Productions"
       person_id: "pbp-sarabethzivitzpasseroproductions"
   crew:
+    - role: "general manager"
+      name: "Allan Williams"
+      person_id: "3730"
     - role: "Production Stage Manager"
       name: "Bess Marie Glorioso"
       person_id: "10148"
@@ -402,6 +405,42 @@ people:
     - role: "Head Properties Supervisor"
       name: "Scott Monroe"
       person_id: "pbp-scottmonroe"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Merri Sugarman"
+      person_id: "78282"
+    - role: "Company Manager"
+      name: "Thom Clay"
+      person_id: "104303"
+    - role: "Assistant Company Manager"
+      name: "Jenny Peek"
+      person_id: "pbp-jennypeek"
+    - role: "National Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Press Representative"
+      name: "Chelsea Nachman"
+      person_id: "pbp-chelseanachman"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
     - role: "Stage Manager"
       name: "Katherine Shea"
       person_id: "62381"
@@ -933,27 +972,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Jenny Peek |
-| Casting | Jay Binder, Merri Sugarman, The TRC Company |
 | Co-Producer | Patty Baker |
-| Company Manager | Thom Clay |
-| Marketing | Type A Marketing |
-| National Press Representative | DKC/O&amp;M |
-| Press Representative | Chelsea Nachman, Molly Barnett, Rick Miramontez, Ryan Ratelle |
 | Producer | Broadway+Across+America, Clear Channel Spectacolor, Daryl Roth, Gloken, James L Nederlander, Jane Bergère, Jayne Baron Sherman, John O'Boyle, Judith Ann Abrams/Jacki Barlia Florin, Old Campus Productions/Ready to Play, Sara Beth Zivitz/Passero Productions, Scott Landis |
-| general manager | Allan Williams |
 | producer | Sara Beth Zivitz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jenny Peek |
 | Assistant Stage Manager | Katherine Shea, Melanie T Morgan |
+| Casting | Jay Binder, Merri Sugarman, The TRC Company |
+| Company Manager | Thom Clay |
 | Head Properties Supervisor | Scott Monroe |
+| Marketing | Type A Marketing |
+| National Press Representative | DKC/O&amp;M |
+| Press Representative | Chelsea Nachman, Molly Barnett, Rick Miramontez, Ryan Ratelle |
 | Production Properties Supervisor | Christopher M. Pantuso |
 | Production Stage Manager | Bess Marie Glorioso |
 | Stage Manager | Ana M Garcia, Katherine Shea |
+| general manager | Allan Williams |
 
 ## Orchestra
 

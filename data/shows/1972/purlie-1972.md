@@ -455,9 +455,18 @@ people:
     - role: "stage manager"
       name: "Lou Rodgers"
       person_id: "68930"
+    - role: "press representative"
+      name: "Maurice Turet"
+      person_id: "77242"
     - role: "Stage Manager"
       name: "Lou Rodgers"
       person_id: "68930"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Maurice Turet"
+      person_id: "77242"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -649,15 +658,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Maurice Turet, Merle Debuskey |
 | Producer | Philip Rose |
-| press representative | Maurice Turet |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Maurice Turet, Merle Debuskey |
 | Stage Manager | Lou Rodgers |
+| press representative | Maurice Turet |
 | stage manager | Lou Rodgers |
 
 ## Orchestra

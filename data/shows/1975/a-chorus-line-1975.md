@@ -561,12 +561,30 @@ people:
       name: "Jason Steven Cohen"
       person_id: "53192"
   crew:
+    - role: "press representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "press assistant"
+      name: "\"i\" Bruce Cohen"
+      person_id: "13144"
+    - role: "advertising"
+      name: "Don Josephson"
+      person_id: "24001"
     - role: "assistant stage manager"
       name: "Fraser Ellis"
       person_id: "36267"
+    - role: "press associate"
+      name: "Richard Kornberg"
+      person_id: "92887"
     - role: "stage manager"
       name: "Ronald Stafford"
       person_id: "95815"
+    - role: "assistant to the general manager"
+      name: "Sally Campbell"
+      person_id: "97899"
+    - role: "associate general manager for nysf"
+      name: "Susan Sampliner"
+      person_id: "102179"
     - role: "production stage manager"
       name: "Tom Porter"
       person_id: "105566"
@@ -582,6 +600,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Scott Allen"
       person_id: "98925"
+    - role: "General Manager for NYSF"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Patricia Carney"
+      person_id: "86942"
+    - role: "General Press Representative for NYSF"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Press Assistant"
+      name: "Norman L Berman"
+      person_id: "85429"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Production Stage Manager"
       name: "Tom Porter"
       person_id: "105566"
@@ -594,6 +633,39 @@ people:
     - role: "Stage Manager"
       name: "Christopher Gregory"
       person_id: "18083"
+    - role: "General Manager for NYSF"
+      name: "Bob MacDonald"
+      person_id: "12076"
+    - role: "Company Manager"
+      name: "Bob MacDonald"
+      person_id: "12076"
+    - role: "Associate General Manager for NYSF"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Company Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Company Manager"
+      name: "Bob Reilly"
+      person_id: "12125"
+    - role: "Company Manager"
+      name: "Mitchell Weiss"
+      person_id: "81215"
+    - role: "Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
+    - role: "Press Associate"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Assistant"
+      name: "Bruce Cohen"
+      person_id: "pbp-brucecohen"
+    - role: "Press Representative"
+      name: "Bruce Campbell"
+      person_id: "pbp-brucecampbell"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "percussion"
       performer: "Benjamin Herman"
@@ -3674,26 +3746,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, Serino Coyne, The Blaine Thompson Agency |
-| Associate General Manager for NYSF | Susan Sampliner |
 | Associate Producer | Bernard Gersten |
-| Company Manager | Bob MacDonald, Bob Reilly, Mitchell Weiss, Patricia Carney, Susan Sampliner |
 | Executive Producer of NYSF | Jason Steven Cohen |
-| General Manager for NYSF | Bob MacDonald, Robert Kamlot |
-| General Press Representative for NYSF | Merle Debuskey |
 | Original Producer | New York Shakespeare Festival |
-| Press Assistant | Bruce Cohen, Norman L Berman |
-| Press Associate | Richard Kornberg |
-| Press Representative | Bob Ullman, Bruce Campbell, William Schelble |
 | Producer | Joseph Papp |
-| advertising | Don Josephson |
-| assistant to the general manager | Sally Campbell |
-| associate general manager for nysf | Susan Sampliner |
 | associate producer | Bernard Gersten |
 | executive producer of nysf | Jason Steven Cohen |
-| press assistant | "i" Bruce Cohen |
-| press associate | Richard Kornberg |
-| press representative | Bob Ullman |
 | producer | Joseph Papp |
 | producer (in association with) | Inc. Plum Productions |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -3702,11 +3760,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, Serino Coyne, The Blaine Thompson Agency |
 | Assistant Stage Manager | Scott Allen |
+| Associate General Manager for NYSF | Susan Sampliner |
+| Company Manager | Bob MacDonald, Bob Reilly, Mitchell Weiss, Patricia Carney, Susan Sampliner |
+| General Manager for NYSF | Bob MacDonald, Robert Kamlot |
+| General Press Representative for NYSF | Merle Debuskey |
+| Press Assistant | Bruce Cohen, Norman L Berman |
+| Press Associate | Richard Kornberg |
+| Press Representative | Bob Ullman, Bruce Campbell, William Schelble |
 | Production Manager for NYSF | Andrew Mihok |
 | Production Stage Manager | Jeff Hamlin, Tom Porter |
 | Stage Manager | Christopher Gregory, Frank Hartenstein, Ronald Stafford, Wendy Mansfield |
+| advertising | Don Josephson |
 | assistant stage manager | Fraser Ellis |
+| assistant to the general manager | Sally Campbell |
+| associate general manager for nysf | Susan Sampliner |
+| press assistant | "i" Bruce Cohen |
+| press associate | Richard Kornberg |
+| press representative | Bob Ullman |
 | production stage manager | Tom Porter |
 | stage manager | Ronald Stafford |
 

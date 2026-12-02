@@ -185,15 +185,45 @@ people:
     - role: "production stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "casting consultant (for elliot martin productions)"
+      name: "Marjorie Martin"
+      person_id: "74444"
     - role: "stage manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "general manager"
+      name: "Soloway  Levy"
+      person_id: "100505"
     - role: "Production Stage Manager"
       name: "Dianne Trulock"
       person_id: "23429"
     - role: "Stage Manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "Casting Consultant for Elliot Martin Productions"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Carrie Friedman"
+      person_id: "pbp-carriefriedman"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -360,15 +390,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Pat McCorkle |
-| Casting Consultant for Elliot Martin Productions | Marjorie Martin |
-| General Press Representative | Richard Kornberg &amp; Associates |
 | Original Producer | The Old Globe Theatre |
-| Press Representative | Carrie Friedman, Don Summa, Rick Miramontez, Tom D'Ambrosio |
 | Producer | Elliot Martin, Everett King, Jane Bergère, Morton Swinsky, Ruth Hendel |
-| casting | Pat McCorkle |
-| casting consultant (for elliot martin productions) | Marjorie Martin |
-| general manager | Soloway  Levy |
 | producer | Morton Swinsky |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original) | Old Globe Theatre |
@@ -377,8 +400,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Pat McCorkle |
+| Casting Consultant for Elliot Martin Productions | Marjorie Martin |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Press Representative | Carrie Friedman, Don Summa, Rick Miramontez, Tom D'Ambrosio |
 | Production Stage Manager | Dianne Trulock |
 | Stage Manager | Matthew Aaron Stern |
+| casting | Pat McCorkle |
+| casting consultant (for elliot martin productions) | Marjorie Martin |
+| general manager | Soloway  Levy |
 | production stage manager | Dianne Trulock |
 | stage manager | Matthew Aaron Stern |
 

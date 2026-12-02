@@ -225,6 +225,15 @@ people:
     - role: "production stage manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "Casting"
+      name: "TBD Casting"
+      person_id: "pbp-tbdcasting"
+    - role: "Casting"
+      name: "Stephanie Yankwitt"
+      person_id: "101181"
+    - role: "Casting"
+      name: "Margaret Dunn"
+      person_id: "72389"
     - role: "Production Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
@@ -234,6 +243,30 @@ people:
     - role: "Props Supervisor"
       name: "Jon Knust"
       person_id: "pbp-jonknust"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Steven Lukens"
+      person_id: "101676"
+    - role: "Assistant Company Manager"
+      name: "Emily Cates"
+      person_id: "pbp-emilycates"
+    - role: "General Press"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Alex Seeley"
+      person_id: "pbp-alexseeley"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -512,6 +545,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Barbara H. Freitag/Ken Davenport, Barry &amp; Kimberly Gowdy/Mabee Family Office, Broadway Strategic Return Fund, Caiola Productions, Cliff Bleszinski/GetterLazarDaly, Debbie Bisno, Elizabeth Dewberry &amp; Ali Ahmet Kocabiyik, FedermanGold Productions, Hunter Arnold, Invisible Wall Productions, Jamie deRoy/Gary DiMauro, John Gore Organization, John Joseph/Broadway Factor, Kayla Greenspan/Jamie Joeyen-Waldorf, Kilimanjaro Theatricals, Mike Karns, Peter May, Seriff Productions LLC, Silva Theatrical Group, Suzi Dietz &amp; Lenny Beer/Sally Cade Holmes, The Shubert Organization, Tilted Windmills/John Paterakis, Tom Kirdahy, Tyler Mount |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | AKA |
 | Assistant Company Manager | Emily Cates |
 | Casting | Margaret Dunn, Stephanie Yankwitt, TBD Casting |
@@ -519,12 +558,6 @@ No music credits recorded.
 | General Manager | 101 Productions, Ltd. |
 | General Press | Polk &amp; Co. |
 | Press Representative | Alex Seeley, Jeffrey Fauver, Matt Polk |
-| Producer | Barbara H. Freitag/Ken Davenport, Barry &amp; Kimberly Gowdy/Mabee Family Office, Broadway Strategic Return Fund, Caiola Productions, Cliff Bleszinski/GetterLazarDaly, Debbie Bisno, Elizabeth Dewberry &amp; Ali Ahmet Kocabiyik, FedermanGold Productions, Hunter Arnold, Invisible Wall Productions, Jamie deRoy/Gary DiMauro, John Gore Organization, John Joseph/Broadway Factor, Kayla Greenspan/Jamie Joeyen-Waldorf, Kilimanjaro Theatricals, Mike Karns, Peter May, Seriff Productions LLC, Silva Theatrical Group, Suzi Dietz &amp; Lenny Beer/Sally Cade Holmes, The Shubert Organization, Tilted Windmills/John Paterakis, Tom Kirdahy, Tyler Mount |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
 | Production Stage Manager | Laurie Goldfeder |
 | Props Supervisor | Jon Knust |
 | Stage Manager | Brian Bogin |

@@ -125,7 +125,31 @@ people:
     - role: "Producer"
       name: "Norman Twain"
       person_id: "85512"
-  crew: []
+  crew:
+    - role: "press assistant"
+      name: "Carl Samrock"
+      person_id: "14373"
+    - role: "press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "general manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "company manager"
+      name: "Virginia Snow"
+      person_id: "108031"
+    - role: "General Manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "Company Manager"
+      name: "Virginia Snow"
+      person_id: "108031"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Assistant"
+      name: "Carl Samrock"
+      person_id: "14373"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -169,7 +193,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -255,20 +278,21 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Virginia Snow |
-| General Manager | Sherman Gross |
-| Press Assistant | Carl Samrock |
-| Press Representative | Max Eisen |
 | Producer | Carroll Masterson, Harris Masterson, Norman Twain |
-| company manager | Virginia Snow |
-| general manager | Sherman Gross |
-| press assistant | Carl Samrock |
-| press representative | Max Eisen |
 | producer | Norman Twain |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Virginia Snow |
+| General Manager | Sherman Gross |
+| Press Assistant | Carl Samrock |
+| Press Representative | Max Eisen |
+| company manager | Virginia Snow |
+| general manager | Sherman Gross |
+| press assistant | Carl Samrock |
+| press representative | Max Eisen |
 
 ## Orchestra
 
@@ -306,7 +330,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

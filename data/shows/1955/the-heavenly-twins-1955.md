@@ -138,7 +138,16 @@ people:
     - role: "Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -199,7 +208,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -294,14 +302,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | The Theatre Guild |
-| press representative | Irvin Dorfman |
 | producer | Guild |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| press representative | Irvin Dorfman |
 
 ## Orchestra
 
@@ -341,7 +350,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

@@ -568,9 +568,21 @@ people:
     - role: "assistant stage manager"
       name: "Charles Millang"
       person_id: "16751"
+    - role: "associate press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "stage manager"
       name: "Len Bedsow"
       person_id: "65918"
+    - role: "press"
+      name: "Phyllis Perlman"
+      person_id: "90091"
     - role: "production stage manager"
       name: "Samuel Liff"
       person_id: "98381"
@@ -583,6 +595,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Charles Millang"
       person_id: "16751"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Press Representative"
+      name: "Marian Byram"
+      person_id: "pbp-marianbyram"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
+    - role: "Associate Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -885,25 +912,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| Associate Press Representative | David Powers |
-| General Manager | Jack Schlissel |
-| Press Representative | Marian Byram, Phyllis Perlman |
 | Producer | Lawrence Carr, Robert Fryer |
-| advertising | Fred Golden |
-| associate press representative | David Powers |
-| general manager | Jack Schlissel |
-| press | Phyllis Perlman |
 | producer | Robert Fryer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Charles Millang |
+| Associate Press Representative | David Powers |
+| General Manager | Jack Schlissel |
+| Press Representative | Marian Byram, Phyllis Perlman |
 | Production Stage Manager | Samuel Liff |
 | Stage Manager | Len Bedsow |
+| advertising | Fred Golden |
 | assistant stage manager | Charles Millang |
+| associate press representative | David Powers |
+| general manager | Jack Schlissel |
+| press | Phyllis Perlman |
 | production stage manager | Samuel Liff |
 | stage manager | Len Bedsow |
 

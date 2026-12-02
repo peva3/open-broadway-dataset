@@ -140,12 +140,36 @@ people:
     - role: "stage manager"
       name: "Daniel S Broun"
       person_id: "21054"
+    - role: "business manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "press representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "company manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
+    - role: "press associate"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
     - role: "Stage Manager"
       name: "Daniel Broun"
       person_id: "20871"
     - role: "Assistant Stage Manager"
       name: "Bruce Savan"
       person_id: "13244"
+    - role: "Business Manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Company Manager"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Press Associate"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,15 +335,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Edward Choate |
-| Company Manager | John H. Del Bondio |
-| Press Associate | Madelin Blitzstein |
-| Press Representative | George Ross |
 | Producer | Gordon W Pollock, Shepard Traube |
-| business manager | Edward Choate |
-| company manager | JH Del Bondio |
-| press associate | Madelin Blitzstein |
-| press representative | George Ross |
 | producer | Shepard Traube |
 | producer (in association with) | Don Hershey |
 
@@ -328,8 +344,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bruce Savan |
+| Business Manager | Edward Choate |
+| Company Manager | John H. Del Bondio |
+| Press Associate | Madelin Blitzstein |
+| Press Representative | George Ross |
 | Stage Manager | Daniel Broun |
 | assistant stage manager | Bruce Savan |
+| business manager | Edward Choate |
+| company manager | JH Del Bondio |
+| press associate | Madelin Blitzstein |
+| press representative | George Ross |
 | stage manager | Daniel S Broun |
 
 ## Orchestra

@@ -252,6 +252,9 @@ people:
     - role: "production stage manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "press representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
     - role: "Production Stage Manager"
       name: "Michael Thoma"
       person_id: "79226"
@@ -261,6 +264,15 @@ people:
     - role: "Stage Manager"
       name: "Evelyn Mando"
       person_id: "32943"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Thomas Kilpatrick"
+      person_id: "104588"
+    - role: "Press Representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -411,18 +423,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Thomas Kilpatrick |
-| General Manager | Herman Bernstein |
-| Press Representative | Reuben Rabinovitch |
 | Producer | Herman Shumlin |
-| press representative | Reuben Rabinovitch |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Thomas Kilpatrick |
+| General Manager | Herman Bernstein |
+| Press Representative | Reuben Rabinovitch |
 | Production Stage Manager | Michael Thoma |
 | Stage Manager | Edmund Williams, Evelyn Mando |
+| press representative | Reuben Rabinovitch |
 | production stage manager | Michael Thoma |
 | stage manager | Edmund Williams |
 

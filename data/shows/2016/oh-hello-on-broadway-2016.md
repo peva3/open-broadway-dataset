@@ -171,6 +171,9 @@ people:
       name: "Tom Casserly"
       person_id: "105326"
   crew:
+    - role: "general manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -180,9 +183,36 @@ people:
     - role: "Production Properties Supervisor"
       name: "Mike Pilipski"
       person_id: "pbp-mikepilipski"
+    - role: "Associate General Manager"
+      name: "Danielle Karliner Naish"
+      person_id: "pbp-daniellekarlinernaish"
+    - role: "Company Manager"
+      name: "Tracy Geltman"
+      person_id: "106071"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "The Pekoe Group"
+      person_id: "103860"
     - role: "Stage Manager"
       name: "Ashley Rodbro"
       person_id: "pbp-ashleyrodbro"
+    - role: "Assistant Company Manager"
+      name: "Mattea Cogliano-Benedict"
+      person_id: "pbp-matteacoglianobenedict"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -408,26 +438,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Mattea Cogliano-Benedict |
-| Associate General Manager | Danielle Karliner Naish |
 | Associate Producer | Tom Casserly |
-| Company Manager | Tracy Geltman |
-| General Press Representative | Aperture Public Relations |
-| Marketing | The Pekoe Group |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Juliana Hannett |
 | Producer | Barbara Whitman, Bellanca Smigel Rutter, Benjamin Simpson &amp; Joseph Longthorne/Shira Friedman, Comedy Central, James G. Kernochan, Marc Platt, Marcia Goldberg, Mike Lavoie, Nathan Vernon, Patrick Catullo, Pierce Cravens, Triptyk Studios |
 | associate producer | Tom Casserly |
-| general manager | 321 Theatrical Management |
 | producer | Barbara Whitman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Mattea Cogliano-Benedict |
+| Associate General Manager | Danielle Karliner Naish |
+| Company Manager | Tracy Geltman |
+| General Press Representative | Aperture Public Relations |
+| Marketing | The Pekoe Group |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Juliana Hannett |
 | Production Properties Supervisor | Mike Pilipski |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Ashley Rodbro, Lee Micklin |
+| general manager | 321 Theatrical Management |
 
 ## Orchestra
 

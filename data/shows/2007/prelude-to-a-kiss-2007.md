@@ -341,12 +341,27 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Jonathan Donahue"
       person_id: "59121"
     - role: "production stage manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "casting"
+      name: "Mele Nagler"
+      person_id: "78071"
+    - role: "company manager"
+      name: "Nichole Jennino"
+      person_id: "84632"
+    - role: "roundabout general manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -356,6 +371,36 @@ people:
     - role: "Stage Manager"
       name: "Jonathan Donahue"
       person_id: "59121"
+    - role: "Casting"
+      name: "Mele Nagler"
+      person_id: "78071"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Associate General Manager"
+      name: "Greg Backstrom"
+      person_id: "41875"
+    - role: "Company Manager"
+      name: "Nichole Jennino"
+      person_id: "84632"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "General Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "General Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "General Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -607,28 +652,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Associate General Manager | Greg Backstrom |
-| Casting | Mele Nagler |
-| Company Manager | Nichole Jennino |
-| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Mele Nagler |
-| company manager | Nichole Jennino |
-| general press representative | Boneau  Bryan Brown |
 | producer | Roundabout Theatre Company |
-| roundabout general manager | Sydney Beers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate General Manager | Greg Backstrom |
+| Casting | Mele Nagler |
+| Company Manager | Nichole Jennino |
+| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Leslie C Lyter |
 | Properties Coordinator | Kathy FabianPropstar |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Jonathan Donahue |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Mele Nagler |
+| company manager | Nichole Jennino |
+| general press representative | Boneau  Bryan Brown |
 | production stage manager | Leslie C Lyter |
+| roundabout general manager | Sydney Beers |
 | stage manager | Jonathan Donahue |
 
 ## Orchestra

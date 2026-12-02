@@ -846,6 +846,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
+    - role: "Casting Assistant"
+      name: "Benton Whitley"
+      person_id: "9517"
+    - role: "General Manager"
+      name: "John S Corker"
+      person_id: "58481"
+    - role: "General Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "Company Manager"
+      name: "Roeya Banuazizi"
+      person_id: "95333"
+    - role: "Assistant Company Manager"
+      name: "Michael Bolgar"
+      person_id: "78479"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Press Representative"
+      name: "Michael Strassheim"
+      person_id: "pbp-michaelstrassheim"
+    - role: "Website/Internet Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "woodwinds"
       performer: "Jonathan Levine"
@@ -1539,16 +1575,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Michael Bolgar |
-| Casting | Laura Stanczyk |
-| Casting Assistant | Benton Whitley |
-| Company Manager | Roeya Banuazizi |
-| General Manager | John S Corker, Lizbeth Cone |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Joe Perrotta, Michael Strassheim |
 | Producer | Devlin Elliott, Emanuel Azenberg, Eric Falkenstein, HRH Foundation, Held-Haffner Productions, Independent Presenters Network, Jana Robbins, Jeffrey A. Sine, Kevin McCollum, LAMS Productions, Inc., Max Cooper, Morris Berchard, RialtoGals Productions, Roger Berlind, Roy Furman, Roy Miller, Scott M. Delman, Sharon Karmazin, Stephanie P McClelland, Tom Kirdahy |
-| Website/Internet Marketing | SpotCo |
 | producer | Lauren Stevens |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1556,8 +1583,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Michael Bolgar |
 | Assistant Stage Manager | Jim Woolley |
+| Casting | Laura Stanczyk |
+| Casting Assistant | Benton Whitley |
+| Company Manager | Roeya Banuazizi |
+| General Manager | John S Corker, Lizbeth Cone |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Joe Perrotta, Michael Strassheim |
 | Stage Manager | Karen Moore |
+| Website/Internet Marketing | SpotCo |
 
 ## Orchestra
 

@@ -706,15 +706,30 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "assistant stage manager"
       name: "Jack Leigh"
       person_id: "50413"
     - role: "stage manager"
       name: "John Allen"
       person_id: "56762"
+    - role: "casting"
+      name: "Judith Abbott"
+      person_id: "60666"
+    - role: "assistant press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -724,6 +739,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jack Leigh"
       person_id: "50413"
+    - role: "Casting"
+      name: "Judith Abbott"
+      person_id: "60666"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Assistant Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "Assistant Stage Manager"
       name: "Jack Warren Konzal"
       person_id: "pbp-jackwarrenkonzal"
@@ -1061,27 +1094,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Assistant Press Representative | Mary Bryant |
-| Casting | Judith Abbott |
-| General Manager | Carl Fisher |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Harold Prince, Robert E Griffith |
-| advertising | Ingram Ash |
-| assistant press representative | Mary Bryant |
-| casting | Judith Abbott |
-| general manager | Carl Fisher |
-| press representative | Sol Jacobson |
 | producer | Harold S Prince |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Assistant Press Representative | Mary Bryant |
 | Assistant Stage Manager | Jack Leigh, Jack Warren Konzal |
+| Casting | Judith Abbott |
+| General Manager | Carl Fisher |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | John Allen |
+| advertising | Ingram Ash |
+| assistant press representative | Mary Bryant |
 | assistant stage manager | Jack Leigh |
+| casting | Judith Abbott |
+| general manager | Carl Fisher |
+| press representative | Sol Jacobson |
 | production stage manager | Ruth Mitchell |
 | stage manager | John Allen |
 

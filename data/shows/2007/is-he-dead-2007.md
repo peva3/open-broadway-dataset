@@ -356,15 +356,57 @@ people:
       name: "Robert G Bartner"
       person_id: "94129"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
     - role: "stage manager"
       name: "Alexander Libby"
       person_id: "2655"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Gregg Arst"
+      person_id: "41927"
+    - role: "casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
     - role: "Stage Manager"
       name: "Alexander Libby"
       person_id: "2655"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "Company Manager"
+      name: "Gregg Arst"
+      person_id: "41927"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Steven Padla"
+      person_id: "pbp-stevenpadla"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -664,29 +706,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Jacki Barlia Florin, Robert G Bartner |
-| Casting | Jack Bowdan, Jay Binder |
-| Company Manager | Gregg Arst |
 | Executive Producer | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
-| Marketing | HHC Marketing |
-| Press Representative | Adrian Bryan Brown, Heath Schwartz, Steven Padla |
 | Producer | ATG Entertainment, Bob Boyett, Daryl Roth, Elisabeth Morten, Jane Bergère, Jody &amp; Peter Robbins, John O'Boyle, Ricky Stevens, Roger Berlind, Roy Miller, Sonia Friedman Productions, Tim Levy |
-| advertising | Inc. Spotco |
 | associate producer | Jacki Barlia Florin |
-| casting | Jack Bowdan |
-| company manager | Gregg Arst |
-| general manager | Ltd. 101 Productions |
-| press representative | Boneau  Bryan Brown |
 | producer | Daryl Roth |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Gregg Arst |
+| General Press Representative | Aperture Public Relations |
+| Marketing | HHC Marketing |
+| Press Representative | Adrian Bryan Brown, Heath Schwartz, Steven Padla |
 | Production Manager | Aurora Productions |
 | Stage Manager | Alexander Libby |
+| advertising | Inc. Spotco |
+| casting | Jack Bowdan |
+| company manager | Gregg Arst |
+| general manager | Ltd. 101 Productions |
+| press representative | Boneau  Bryan Brown |
 | stage manager | Alexander Libby |
 
 ## Orchestra

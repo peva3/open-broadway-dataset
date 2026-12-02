@@ -941,18 +941,39 @@ people:
       name: "Amuse Inc"
       person_id: "4329"
   crew:
+    - role: "associate company manager"
+      name: "Ashley Berman"
+      person_id: "7467"
+    - role: "general manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
     - role: "assistant stage manager"
       name: "Johnny Milani"
       person_id: "58959"
+    - role: "casting"
+      name: "Justin Huff"
+      person_id: "61572"
     - role: "properties supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "company manager"
+      name: "Marc Borsak"
+      person_id: "71983"
+    - role: "press representative"
+      name: "OM Co"
+      person_id: "85590"
     - role: "stage manager"
       name: "Rachel A Wolff"
       person_id: "90822"
     - role: "production stage manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "marketing"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "website & interactive marketing"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -965,6 +986,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Justin Huff"
+      person_id: "61572"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Company Manager"
+      name: "Marc Borsak"
+      person_id: "71983"
+    - role: "Associate Company Manager"
+      name: "Ashley Berman"
+      person_id: "7467"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Press Representative"
+      name: "Chelsea Nachman"
+      person_id: "pbp-chelseanachman"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Website & Interactive Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -1010,6 +1070,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cody Renard Richard"
       person_id: "19253"
+    - role: "Company Manager"
+      name: "Ashley Berman"
+      person_id: "7467"
+    - role: "Company Manager"
+      name: "Susan Cody"
+      person_id: "pbp-susancody"
+    - role: "Associate Company Manager"
+      name: "Susan Cody"
+      person_id: "pbp-susancody"
+    - role: "Company Manager"
+      name: "Jason Haft"
+      person_id: "pbp-jasonhaft"
+    - role: "Associate Company Manager"
+      name: "Brent McCreary"
+      person_id: "12759"
+    - role: "Press Representative"
+      name: "Sammy Wolfin"
+      person_id: "pbp-sammywolfin"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Perry Jones"
+      person_id: "pbp-perryjones"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
   orchestra:
     - instrument: "cello"
       performer: "Allison Seidner"
@@ -3755,39 +3842,39 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Ashley Berman, Brent McCreary, Susan Cody |
 | Associate Producer | Amuse Inc |
+| Producer | Adam S. Gordon, Allan S. Gordon, BB Promotion, Brian Smith, Bryan Bantry, CJ ENM, Christina Papagjika, Daryl Roth, Dorsey Regal, Gregory Rae, Hal Luftig, Hunter Arnold, Independent Presenters Network, James L Nederlander, Jane Bergère, Jayne Baron Sherman, Jim Kierstead, Judith Ann Abrams, Jujamcyn Theaters, Just+For+Laughs+Theatricals, Ken Davenport, Lucy and Phil Suarez, Michael Desantis, Patrick Baugh, Ron Fierstein, Terry Allen Kramer, Tom and Connie Walsh, Warren Trepp, Yasuhiro Kawana |
+| associate producer | Amuse Inc |
+| producer | Warren Trepp |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
+| Advertising | SpotCo |
+| Assistant Stage Manager | Cody Renard Richard, Dawn Fenton, Derek Michael DiGregorio, Johnny Milani, Kenneth J McGee, Luke Anderson, Rachel Wolff |
+| Associate Company Manager | Ashley Berman, Brent McCreary, Susan Cody |
 | Casting | Justin Huff, Telsey + Company |
 | Company Manager | Ashley Berman, Jason Haft, Marc Borsak, Susan Cody |
 | General Manager | Aaron Lustbader, Foresight Theatrical |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Type A Marketing |
 | Press Representative | Alana Karpoff, Chelsea Nachman, Molly Barnett, Perry Jones, Rick Miramontez, Ryan Ratelle, Sammy Wolfin |
-| Producer | Adam S. Gordon, Allan S. Gordon, BB Promotion, Brian Smith, Bryan Bantry, CJ ENM, Christina Papagjika, Daryl Roth, Dorsey Regal, Gregory Rae, Hal Luftig, Hunter Arnold, Independent Presenters Network, James L Nederlander, Jane Bergère, Jayne Baron Sherman, Jim Kierstead, Judith Ann Abrams, Jujamcyn Theaters, Just+For+Laughs+Theatricals, Ken Davenport, Lucy and Phil Suarez, Michael Desantis, Patrick Baugh, Ron Fierstein, Terry Allen Kramer, Tom and Connie Walsh, Warren Trepp, Yasuhiro Kawana |
+| Production Stage Manager | Glynn David Turner, Kristen Harris, Lois Griffing, Rolt Smith |
+| Properties Coordinator | Kathy FabianPropstar |
+| Stage Manager | Dawn Fenton, Derek Michael DiGregorio, Glynn David Turner, Johnny Milani, Mary McLeod, Rachel Wolff, Thomas Recktenwald |
 | Website & Interactive Marketing | SpotCo |
+| assistant stage manager | Johnny Milani |
 | associate company manager | Ashley Berman |
-| associate producer | Amuse Inc |
 | casting | Justin Huff |
 | company manager | Marc Borsak |
 | general manager | Foresight Theatrical |
 | marketing | Inc. Spotco |
 | press representative | OM Co |
-| producer | Warren Trepp |
-| website & interactive marketing | Inc. Spotco |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Cody Renard Richard, Dawn Fenton, Derek Michael DiGregorio, Johnny Milani, Kenneth J McGee, Luke Anderson, Rachel Wolff |
-| Production Stage Manager | Glynn David Turner, Kristen Harris, Lois Griffing, Rolt Smith |
-| Properties Coordinator | Kathy FabianPropstar |
-| Stage Manager | Dawn Fenton, Derek Michael DiGregorio, Glynn David Turner, Johnny Milani, Mary McLeod, Rachel Wolff, Thomas Recktenwald |
-| assistant stage manager | Johnny Milani |
 | production stage manager | Rolt Smith |
 | properties supervisor | Kathy FabianPropstar |
 | stage manager | Rachel A Wolff |
+| website & interactive marketing | Inc. Spotco |
 
 ## Orchestra
 

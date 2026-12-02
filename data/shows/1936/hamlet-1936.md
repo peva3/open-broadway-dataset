@@ -391,6 +391,12 @@ people:
     - role: "assistant stage manager"
       name: "Kurt Steinbart"
       person_id: "64237"
+    - role: "general manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
+    - role: "company manager"
+      name: "William G Tisdale"
+      person_id: "110655"
     - role: "stage manager"
       name: "William Richardson"
       person_id: "111392"
@@ -406,6 +412,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Donaldson Murphy"
       person_id: "24414"
+    - role: "General Manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
+    - role: "Company Manager"
+      name: "William G Tisdale"
+      person_id: "110655"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -605,19 +617,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William G Tisdale |
-| General Manager | Stanley Gilkey |
 | Producer | Guthrie McClintic |
-| company manager | William G Tisdale |
-| general manager | Stanley Gilkey |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Donaldson Murphy, John Cornell, Kurt Steinbart |
+| Company Manager | William G Tisdale |
+| General Manager | Stanley Gilkey |
 | Stage Manager | William Richardson |
 | assistant stage manager | Kurt Steinbart |
+| company manager | William G Tisdale |
+| general manager | Stanley Gilkey |
 | stage manager | William Richardson |
 
 ## Orchestra

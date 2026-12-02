@@ -280,6 +280,12 @@ people:
     - role: "general stage manager"
       name: "Bob Margulies"
       person_id: "12079"
+    - role: "press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "general manager"
+      name: "Paul Groll"
+      person_id: "87651"
     - role: "assistant stage manager"
       name: "William Armitage"
       person_id: "110188"
@@ -289,6 +295,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Armitage"
       person_id: "110188"
+    - role: "General Manager"
+      name: "Paul Groll"
+      person_id: "87651"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -574,11 +589,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Paul Groll |
-| Press Representative | Dorothy Ross, George Ross |
 | Producer | Anthony B Farrell, Chandler Cowles |
-| general manager | Paul Groll |
-| press representative | Dorothy Ross |
 | producer | Anthony B Farrell |
 
 ## Stage Crew
@@ -586,9 +597,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Armitage |
+| General Manager | Paul Groll |
 | General Stage Manager | Bob Margulies |
+| Press Representative | Dorothy Ross, George Ross |
 | assistant stage manager | William Armitage |
+| general manager | Paul Groll |
 | general stage manager | Bob Margulies |
+| press representative | Dorothy Ross |
 
 ## Orchestra
 

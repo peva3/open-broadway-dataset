@@ -259,12 +259,27 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Bryce McDonald"
       person_id: "13334"
+    - role: "company manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
+    - role: "general manager"
+      name: "Rebecca Habel"
+      person_id: "91870"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
     - role: "Production Properties"
       name: "Denise J. Grillo"
       person_id: "pbp-denisejgrillo"
@@ -274,6 +289,36 @@ people:
     - role: "Stage Manager"
       name: "Bryce McDonald"
       person_id: "13334"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "General Manager"
+      name: "Rebecca Habel"
+      person_id: "91870"
+    - role: "Company Manager"
+      name: "Carly DiFulvio Allen"
+      person_id: "pbp-carlydifulvioallen"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -507,27 +552,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Stephen Kopel |
-| Company Manager | Carly DiFulvio Allen |
-| General Manager | Rebecca Habel |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| advertising | Inc. Spotco |
-| casting | Stephen Kopel |
-| company manager | Carly DiFulvio |
-| general manager | Rebecca Habel |
-| press representative | Boneau  Bryan Brown |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Stephen Kopel |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Rebecca Habel |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
 | Production Properties | Denise J. Grillo |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Bryce McDonald |
+| advertising | Inc. Spotco |
+| casting | Stephen Kopel |
+| company manager | Carly DiFulvio |
+| general manager | Rebecca Habel |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | James FitzSimmons |
 | stage manager | Bryce McDonald |
 

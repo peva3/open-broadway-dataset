@@ -121,6 +121,12 @@ people:
       name: "John C Wilson"
       person_id: "57054"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
     - role: "assistant stage manager"
       name: "Henry Beckman"
       person_id: "46008"
@@ -133,6 +139,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Henry Beckman"
       person_id: "46008"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -322,11 +334,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | C Edwin Knill |
-| Press Representative | Ben Washer |
 | Producer | Alfred De Liagre, Jr., John C Wilson |
-| general manager | C Edwin Knill |
-| press representative | Ben Washer |
 | producer | John C Wilson |
 
 ## Stage Crew
@@ -334,8 +342,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Henry Beckman |
+| General Manager | C Edwin Knill |
+| Press Representative | Ben Washer |
 | Stage Manager | William Chambers |
 | assistant stage manager | Henry Beckman |
+| general manager | C Edwin Knill |
+| press representative | Ben Washer |
 | stage manager | William Chambers |
 
 ## Orchestra

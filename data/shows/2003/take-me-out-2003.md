@@ -337,12 +337,33 @@ people:
       name: "The Public Theater"
       person_id: "103884"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "CA Clark"
       person_id: "13882"
     - role: "production manager"
       name: "Gene O'Donovan"
       person_id: "38003"
+    - role: "general manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "company manager"
+      name: "Shawn M Fertitta"
+      person_id: "99590"
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
@@ -352,6 +373,39 @@ people:
     - role: "Stage Manager"
       name: "CA Clark"
       person_id: "13882"
+    - role: "Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "Company Manager"
+      name: "Shawn M Fertitta"
+      person_id: "99590"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1090,24 +1144,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Heidi Griffiths, Jordan Thaler |
-| Company Manager | Shawn M Fertitta |
 | Executive Producer | Greg Holland, Pilar De Mann |
-| General Manager | James Triner, Stuart Thompson Productions |
-| General Press Representative | Aperture Public Relations |
-| Marketing | TMG - The Marketing Group |
 | Original Producer | The Donmar Warehouse, The Public Theater |
-| Press Representative | Amy Jacobs, Chris Boneau, Juliana Hannett |
 | Producer | Carole Shorenstein Hays, Freddy De Mann |
-| advertising | Inc. Serino Coyne |
-| casting | Jordan Thaler |
-| company manager | Shawn M Fertitta |
 | executive producer | Pilar De Mann |
-| general manager | James Triner |
-| general press representative | Boneau  Bryan Brown |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press associate | Amy Jacobs |
 | producer | Frederick De Mann |
 | producer (original producer) | The Donmar Warehouse |
 
@@ -1115,8 +1155,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Shawn M Fertitta |
+| General Manager | James Triner, Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Amy Jacobs, Chris Boneau, Juliana Hannett |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | CA Clark |
+| advertising | Inc. Serino Coyne |
+| casting | Jordan Thaler |
+| company manager | Shawn M Fertitta |
+| general manager | James Triner |
+| general press representative | Boneau  Bryan Brown |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press associate | Amy Jacobs |
 | production manager | Gene O'Donovan |
 | production stage manager | William Joseph Barnes |
 | stage manager | CA Clark |

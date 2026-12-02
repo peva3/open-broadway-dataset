@@ -209,15 +209,27 @@ people:
       name: "Roy Gabay"
       person_id: "96533"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alise Elliott Smith"
       person_id: "3578"
+    - role: "company manager"
+      name: "Cheryl Dennis"
+      person_id: "17497"
     - role: "stage manager"
       name: "Darcy Stephens"
       person_id: "21258"
+    - role: "general manager"
+      name: "Roy Gabay+Theatrical Management"
+      person_id: "96535"
     - role: "production manager"
       name: "Inc. Theatersmith"
       person_id: "103979"
+    - role: "marketing"
+      name: "Tracey Mendelsohn"
+      person_id: "106049"
     - role: "Production Manager"
       name: "Full Stage Productions, LLC"
       person_id: "pbp-fullstageproductionsllc"
@@ -227,6 +239,33 @@ people:
     - role: "Stage Manager"
       name: "Steven Lukens"
       person_id: "101676"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Company Manager"
+      name: "Cheryl Dennis"
+      person_id: "17497"
+    - role: "General Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Press Representative"
+      name: "Terence Womble"
+      person_id: "pbp-terencewomble"
+    - role: "Marketing & Promotions"
+      name: "Tracey Mendelsohn"
+      person_id: "106049"
+    - role: "Marketing & Promotions"
+      name: "Monique Martin"
+      person_id: "81677"
+    - role: "Advertising"
+      name: "Rave Advertising"
+      person_id: "pbp-raveadvertising"
     - role: "Stage Manager"
       name: "Darcy Stephens"
       person_id: "21258"
@@ -528,20 +567,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
-| Company Manager | Cheryl Dennis |
 | Executive Producer | Roy Gabay |
-| General Manager | Roy Gabay |
-| General Press Representative | The Pete Sanders Group |
-| Marketing & Promotions | Monique Martin, Tracey Mendelsohn |
-| Press Representative | Glenna Freedman, Pete Sanders, Terence Womble |
 | Producer | Russell Simmons, Stan Lathan |
 | assistant to the producer | Simone Reyes |
-| company manager | Cheryl Dennis |
 | executive producer | Roy Gabay |
-| general manager | Roy Gabay+Theatrical Management |
-| marketing | Tracey Mendelsohn |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Russell Simmons |
 | producer (in association with) | Kimora Lee Simmons |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -550,9 +579,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Rave Advertising |
+| Company Manager | Cheryl Dennis |
+| General Manager | Roy Gabay |
+| General Press Representative | The Pete Sanders Group |
+| Marketing & Promotions | Monique Martin, Tracey Mendelsohn |
+| Press Representative | Glenna Freedman, Pete Sanders, Terence Womble |
 | Production Manager | Full Stage Productions, LLC |
 | Production Stage Manager | Alice Elliott Smith |
 | Stage Manager | Darcy Stephens, Steven Lukens |
+| company manager | Cheryl Dennis |
+| general manager | Roy Gabay+Theatrical Management |
+| marketing | Tracey Mendelsohn |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Inc. Theatersmith |
 | production stage manager | Alise Elliott Smith |
 | stage manager | Darcy Stephens |

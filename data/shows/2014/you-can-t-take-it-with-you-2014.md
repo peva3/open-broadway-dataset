@@ -469,12 +469,57 @@ people:
       name: "Steven Strauss"
       person_id: "101716"
   crew:
+    - role: "general manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Jennifer Rae Moore"
       person_id: "54587"
     - role: "Stage Manager"
       name: "Martha Donaldson"
       person_id: "75062"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Assistant Company Manager"
+      name: "Katie Titley"
+      person_id: "pbp-katietitley"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Marketing and Promotions"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Christopher Pineda"
+      person_id: "pbp-christopherpineda"
+    - role: "Press Representative"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Interactive Marketing"
+      name: "Broadway's+Best+Shows"
+      person_id: "13043"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Production Stage Manager"
       name: "Lori M Doyle"
       person_id: "68648"
@@ -995,21 +1040,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Katie Titley |
 | Associate Producer | Michael Crea, Steven Strauss |
-| Casting | Jim Carnahan |
-| Company Manager | Bruce Klinger |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | Jeffrey Richards Associates |
-| Interactive Marketing | Broadway's+Best+Shows |
-| Marketing and Promotions | Jeffrey Richards Associates |
-| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Producer | Caiola Productions, Daryl Roth, Dominick LaRuffa, Jr., Dominion Pictures, Gabrielle Palitz, JAM Theatricals, Jane Bergère, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Jessica Genick, Jim Kierstead, Larry Magid, Louis G. Spisto, Rebecca Gold, Richard Winkler, Rob Hinderliter, SunnySpot Productions, Terry Schnuck, VenuWorks Theatricals, Will Trice |
-| Roundabout General Manager | Sydney Beers |
 | associate producer | Steven Strauss |
-| general manager | RichardsCliman Inc |
-| general manager richards / climan, inc. | Tamar Climan |
 | producer | Richard Winkler |
 | producer (by special arrangement) | Roundabout Theatre Company |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
@@ -1018,8 +1051,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Katie Titley |
+| Casting | Jim Carnahan |
+| Company Manager | Bruce Klinger |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing | Broadway's+Best+Shows |
+| Marketing and Promotions | Jeffrey Richards Associates |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Production Stage Manager | Jennifer Rae Moore, Lori M Doyle |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Martha Donaldson |
+| general manager | RichardsCliman Inc |
+| general manager richards / climan, inc. | Tamar Climan |
 
 ## Orchestra
 

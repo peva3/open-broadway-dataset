@@ -202,6 +202,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rocky Noel"
       person_id: "pbp-rockynoel"
+    - role: "Company Manager"
+      name: "Petrina Moritz"
+      person_id: "pbp-petrinamoritz"
+    - role: "Press Representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Press Representative"
+      name: "Alice Cromarty"
+      person_id: "pbp-alicecromarty"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
   orchestra:
     - instrument: "Drums"
       performer: "Michael Berkowitz"
@@ -472,11 +484,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Petrina Moritz |
 | Executive Producer | Gary Labriola |
-| Marketing | HHC Marketing |
 | Musical Producer | Phil Ramone |
-| Press Representative | Alice Cromarty, Peter Cromarty |
 | Producer | John Scher, Jubilee Time Productions, Metropolitan Talent Presents |
 | executive producer | Gary Labriola |
 | producer | "i" John Scher |
@@ -486,6 +495,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Rocky Noel |
+| Company Manager | Petrina Moritz |
+| Marketing | HHC Marketing |
+| Press Representative | Alice Cromarty, Peter Cromarty |
 | Production Stage Manager | Matt Berman |
 
 ## Orchestra

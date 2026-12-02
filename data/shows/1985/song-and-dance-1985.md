@@ -404,12 +404,27 @@ people:
       name: "F. W. M. Producing Group"
       person_id: "pbp-fwmproducinggroup"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
     - role: "assistant stage manager"
       name: "Mitchell Lemsky"
       person_id: "81201"
     - role: "stage manager"
       name: "Richard Jay Alexander"
       person_id: "92855"
+    - role: "company manager"
+      name: "Roger Gindi"
+      person_id: "95384"
     - role: "production stage manager"
       name: "Sam Stickler"
       person_id: "98209"
@@ -419,6 +434,21 @@ people:
     - role: "Stage Manager"
       name: "Richard Jay Alexander"
       person_id: "92855"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "Roger Alan Gindi"
+      person_id: "95340"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
     - role: "Assistant Stage Manager"
       name: "Mitchell Lemsky"
       person_id: "81201"
@@ -979,19 +1009,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Johnson Liff Associates |
-| Company Manager | Roger Alan Gindi |
 | Executive Producer | Peter Neufeld, R. Tyler Gatchell, Jr. |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | Cameron Mackintosh, F. W. M. Producing Group, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Johnson Liff Associates |
-| company manager | Roger Gindi |
 | executive producer | Peter Neufeld |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | The Shubert Organization |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Ltd. Really Useful Company |
 
@@ -999,10 +1019,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Mitchell Lemsky |
+| Casting | Johnson Liff Associates |
+| Company Manager | Roger Alan Gindi |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Sam Stickler |
 | Stage Manager | Richard Jay Alexander |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Mitchell Lemsky |
+| casting | Johnson Liff Associates |
+| company manager | Roger Gindi |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Sam Stickler |
 | stage manager | Richard Jay Alexander |
 

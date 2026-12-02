@@ -197,9 +197,18 @@ people:
     - role: "general stage manager"
       name: "Franklin Heller"
       person_id: "36174"
+    - role: "press representative"
+      name: "Gerald Goode"
+      person_id: "39879"
+    - role: "company manager"
+      name: "Leo Rose"
+      person_id: "66135"
     - role: "assistant stage manager"
       name: "Phillip Pine"
       person_id: "89929"
+    - role: "general manager"
+      name: "Walter Fried"
+      person_id: "109066"
     - role: "General Stage Manager"
       name: "Franklin Heller"
       person_id: "36174"
@@ -209,6 +218,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Phillip Pine"
       person_id: "89929"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Company Manager"
+      name: "Leo Rose"
+      person_id: "66135"
+    - role: "Press Representative"
+      name: "Gerald Goode"
+      person_id: "39879"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -349,13 +367,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Leo Rose |
-| General Manager | Walter Fried |
-| Press Representative | Gerald Goode |
 | Producer | Lee Sabinson |
-| company manager | Leo Rose |
-| general manager | Walter Fried |
-| press representative | Gerald Goode |
 | producer | Lee Sabinson |
 
 ## Stage Crew
@@ -363,10 +375,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Phillip Pine |
+| Company Manager | Leo Rose |
+| General Manager | Walter Fried |
 | General Stage Manager | Franklin Heller |
+| Press Representative | Gerald Goode |
 | Stage Manager | Barbara Adams |
 | assistant stage manager | Phillip Pine |
+| company manager | Leo Rose |
+| general manager | Walter Fried |
 | general stage manager | Franklin Heller |
+| press representative | Gerald Goode |
 | stage manager | Barbara Adams |
 
 ## Orchestra

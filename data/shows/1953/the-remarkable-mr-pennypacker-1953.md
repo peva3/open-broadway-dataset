@@ -225,12 +225,33 @@ people:
     - role: "assistant stage manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "company manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
     - role: "Assistant Stage Manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "Company Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -399,13 +420,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Terry Fay |
-| Company Manager | Oscar E Olesen |
-| Press Representative | Barry Hyams, Martin Shwartz |
 | Producer | Robert Whitehead, Roger L Stevens |
-| casting | Terry Fay |
-| company manager | Oscar E Olesen |
-| press representative | Martin Shwartz |
 | producer | Robert Whitehead |
 
 ## Stage Crew
@@ -413,8 +428,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Howard Fischer |
+| Casting | Terry Fay |
+| Company Manager | Oscar E Olesen |
+| Press Representative | Barry Hyams, Martin Shwartz |
 | Stage Manager | Frederic de Wilde |
 | assistant stage manager | Howard Fischer |
+| casting | Terry Fay |
+| company manager | Oscar E Olesen |
+| press representative | Martin Shwartz |
 | stage manager | Frederic de Wilde |
 
 ## Orchestra

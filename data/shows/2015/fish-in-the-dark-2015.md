@@ -461,6 +461,33 @@ people:
     - role: "Stage Manager"
       name: "Julia P Jones"
       person_id: "61008"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "Assistant Company Manager"
+      name: "Mike McLinden"
+      person_id: "pbp-mikemclinden"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Press Representative"
+      name: "Alex Hawkins"
+      person_id: "pbp-alexhawkins"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Julia P Jones"
       person_id: "61008"
@@ -809,14 +836,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Mike McLinden |
 | Associate Producer | Jason Sack |
-| Casting | Caparelliotis Casting |
-| Company Manager | Penelope Daulton |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Press Representative | Philip+Rinaldi+Publicity |
-| Press Representative | Alex Hawkins, Amanda Kaus, Juliana Hannett, Philip Rinaldi |
 | Producer | Catherine &amp; Fred Adler, Daryl Roth, Eli Bush, Heni Koenigsberg, Jay Alix &amp; Una Jackman, Jean Doumanian, Jon B Platt, Lloyd Braun, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, The Shubert Organization, True Love Productions, TulchinBartner Productions, William Berlind |
 | associate producer | Jason Sack |
 | executive producer | Sue Wagner |
@@ -826,7 +847,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Mike McLinden |
 | Assistant Stage Manager | Joe Bowerman |
+| Casting | Caparelliotis Casting |
+| Company Manager | Penelope Daulton |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Press Representative | Alex Hawkins, Amanda Kaus, Juliana Hannett, Philip Rinaldi |
 | Production Stage Manager | Julia P Jones, Rolt Smith |
 | Stage Manager | Julia P Jones |
 

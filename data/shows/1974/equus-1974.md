@@ -404,6 +404,18 @@ people:
     - role: "production stage manager"
       name: "Brent Peek"
       person_id: "12761"
+    - role: "press representative"
+      name: "Louis Sica"
+      person_id: "69266"
+    - role: "general press representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "assistant stage manager"
       name: "Michael Wieben"
       person_id: "79290"
@@ -419,6 +431,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Wieben"
       person_id: "79290"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "General Press Representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "Press"
+      name: "Louis Sica"
+      person_id: "69266"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
     - role: "Production Stage Manager"
       name: "Brent Peek"
       person_id: "12761"
@@ -428,6 +455,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "David M. Everard"
       person_id: "pbp-davidmeverard"
+    - role: "General Press Representative"
+      name: "Michael Alpert Public Relations"
+      person_id: "pbp-michaelalpertpublicrelations"
+    - role: "General Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1030,15 +1063,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
-| General Manager | Max Allentuck |
-| General Press Representative | John Springer Associates, Marilynn LeVine, Michael Alpert Public Relations |
-| Press | Louis Sica |
 | Producer | Doris Cole Abrahams, Kermit Bloomgarden |
-| advertising | Matthew Serino |
-| general manager | Max Allentuck |
-| general press representative | Marilynn LeVine |
-| press representative | Louis Sica |
 | producer | Kermit Bloomgarden |
 | producer (in association with) | Frank Milton |
 
@@ -1046,10 +1071,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | David M. Everard, Michael Wieben |
+| General Manager | Max Allentuck |
+| General Press Representative | John Springer Associates, Marilynn LeVine, Michael Alpert Public Relations |
+| Press | Louis Sica |
 | Production Stage Manager | Brent Peek, Robert L Borod |
 | Stage Manager | Moose Peting, Nicholas Russiyan |
+| advertising | Matthew Serino |
 | assistant stage manager | Michael Wieben |
+| general manager | Max Allentuck |
+| general press representative | Marilynn LeVine |
+| press representative | Louis Sica |
 | production stage manager | Brent Peek |
 | stage manager | Nicholas Russiyan |
 

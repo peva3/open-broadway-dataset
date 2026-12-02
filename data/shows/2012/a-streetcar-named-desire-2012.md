@@ -391,9 +391,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Hilary Austin"
       person_id: "pbp-hilaryaustin"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
     - role: "House Props"
       name: "Laura Koch"
       person_id: "64949"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Company Manager"
+      name: "Bruce Kagel"
+      person_id: "13194"
+    - role: "General Press Representative"
+      name: "Springer Associates PR"
+      person_id: "pbp-springerassociatespr"
+    - role: "Press Representative"
+      name: "Gary Springer"
+      person_id: "pbp-garyspringer"
+    - role: "Press Representative"
+      name: "Joe Trentacosta"
+      person_id: "56527"
+    - role: "Advertising and Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Group Sales and Marketing"
+      name: "Walker International Communications Group"
+      person_id: "pbp-walkerinternationalcommunicationsgroup"
+    - role: "Group Sales and Marketing"
+      name: "Donna Walker-Kuhne"
+      person_id: "pbp-donnawalkerkuhne"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -700,14 +730,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising and Marketing | AKA |
 | Associate Producer | Antony Detre, Consortium Ventures, Daryl Roth, Ellen Krass, George Williams, Jacquie Lee, Jessica Isaacs, Keisha &amp; Troy Dixon, Linden Rhoads, Paulette Martin-Carter, Randolph Sturrup, Renee Hunter, Socrates Marquez, Stephen G. Johnson, Stephen Valentine, Walter White, William Nettles |
-| Casting | Telsey + Company, William Cantler |
-| Company Manager | Bruce Kagel |
-| General Manager | Roy Gabay |
-| General Press Representative | Springer Associates PR |
-| Group Sales and Marketing | Donna Walker-Kuhne, Walker International Communications Group |
-| Press Representative | Gary Springer, Joe Trentacosta |
 | Producer | Alia Jones-Harvey, Anthony Lacavera, BET Networks, Bonnie Comley, Dancap Productions, Inc., Henry G. Jarecki, Linda Davila, Patricia &amp; Thomas Bransford, Simon Says Entertainment, Stephen C. Byrd, Stewart F Lane |
 | associate producer | George Williams |
 | producer | BET Networks |
@@ -716,8 +739,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | AKA |
 | Assistant Stage Manager | Hilary Austin |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Bruce Kagel |
+| General Manager | Roy Gabay |
+| General Press Representative | Springer Associates PR |
+| Group Sales and Marketing | Donna Walker-Kuhne, Walker International Communications Group |
 | House Props | Laura Koch |
+| Press Representative | Gary Springer, Joe Trentacosta |
 | Production Stage Manager | Lloyd Davis, Jr. |
 
 ## Orchestra

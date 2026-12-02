@@ -178,9 +178,21 @@ people:
     - role: "stage manager"
       name: "John E Sola"
       person_id: "57357"
+    - role: "press representative"
+      name: "Tom Weatherly"
+      person_id: "105669"
+    - role: "Business Manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
     - role: "Stage Manager"
       name: "John E Sola"
       person_id: "57357"
+    - role: "Business Manager"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
+    - role: "Press Representative"
+      name: "Tom Weatherly"
+      person_id: "105669"
     - role: "Stage Manager"
       name: "Tony Albert"
       person_id: "105831"
@@ -479,11 +491,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Forrest C Haring, John H. Del Bondio |
 | Original Producer | Clifford Odets, Lee Strasberg |
-| Press Representative | Tom Weatherly |
 | Producer | Dwight Deere Wiman |
-| press representative | Tom Weatherly |
 | producer | Dwight Deere Wiman |
 | producer (original producer) | Lee Strasberg |
 
@@ -491,7 +500,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Forrest C Haring, John H. Del Bondio |
+| Press Representative | Tom Weatherly |
 | Stage Manager | John E Sola, Tony Albert |
+| press representative | Tom Weatherly |
 | stage manager | John E Sola |
 
 ## Orchestra

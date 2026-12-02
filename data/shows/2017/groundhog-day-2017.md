@@ -589,12 +589,18 @@ people:
     - role: "production stage manager"
       name: "David Lober"
       person_id: "22000"
+    - role: "casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - role: "assistant stage manager"
       name: "Melissa M Spengler"
       person_id: "78105"
     - role: "stage manager"
       name: "Michael Krug"
       person_id: "78865"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - role: "Production Stage Manager"
       name: "David Lober"
       person_id: "22000"
@@ -604,9 +610,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Melissa M Spengler"
       person_id: "78105"
+    - role: "Company Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "Assistant Company Manager"
+      name: "Susan Cody"
+      person_id: "pbp-susancody"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising/Marketing/Digital"
+      name: "AKA"
+      person_id: "pbp-aka"
     - role: "Assistant Stage Manager"
       name: "Emily Hayes"
       person_id: "pbp-emilyhayes"
+    - role: "Associate Company Manager"
+      name: "Susan Cody"
+      person_id: "pbp-susancody"
   orchestra:
     - instrument: "Keyboard"
       performer: "David Holcenberg"
@@ -1274,25 +1304,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing/Digital | AKA |
-| Assistant Company Manager | Susan Cody |
-| Associate Company Manager | Susan Cody |
-| Casting | Jim Carnahan |
-| Company Manager | Kate Egan |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
 | Producer | Burnt Umber Productions, Columbia Live Stage, Daryl Roth, David Harris, David Walsh, Greenleaf Productions, Independent Presenters Network, John Gore Organization, Jujamcyn Theaters, Just For Laughs Theatricals/Glass Half Full Productions, Ken Davenport, Len Blavatnik, Marion Alden Badway, Marriner Group, Michael Coppel, Michael Watt, Nederlander Presentations Inc, Sonia Friedman Productions, Stephanie P McClelland, Stephen Found, The Araca Group, The+Dodgers, Theater Mogul, Tommy Mottola, Tony &amp; Maureen Wheeler, TulchinBartner Productions, Whistle Pig |
-| casting | Jim Carnahan |
 | producer | Tony Wheeler |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing/Digital | AKA |
+| Assistant Company Manager | Susan Cody |
 | Assistant Stage Manager | Emily Hayes, Melissa M Spengler |
+| Associate Company Manager | Susan Cody |
+| Casting | Jim Carnahan |
+| Company Manager | Kate Egan |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
 | Production Stage Manager | David Lober |
 | Stage Manager | Michael Krug |
 | assistant stage manager | Melissa M Spengler |
+| casting | Jim Carnahan |
 | production stage manager | David Lober |
 | stage manager | Michael Krug |
 

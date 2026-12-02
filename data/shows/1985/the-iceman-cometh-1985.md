@@ -316,18 +316,57 @@ people:
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "general manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
     - role: "Production Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Joseph P. Harris Associates"
+      person_id: "pbp-josephpharrisassociates"
+    - role: "General Manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "General Manager"
+      name: "Steven E Goldstein"
+      person_id: "101640"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -629,18 +668,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Fran Kumin, Meg Simon |
-| General Manager | Joseph P. Harris Associates, Peter T Kulok, Steven E Goldstein |
-| General Press Representative | David Powers |
 | Original Producer | The American National Theatre and Academy |
-| Press Representative | Leo Stern |
 | Producer | Ben Edwards, James M Nederlander, Lewis Allen, Stephen Graham |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Meg Simon |
-| general manager | Peter T Kulok |
-| general press representative | David Powers |
-| press representative | Leo Stern |
 | producer | James M Nederlander |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -648,8 +677,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Fran Kumin, Meg Simon |
+| General Manager | Joseph P. Harris Associates, Peter T Kulok, Steven E Goldstein |
+| General Press Representative | David Powers |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Meg Simon |
+| general manager | Peter T Kulok |
+| general press representative | David Powers |
+| press representative | Leo Stern |
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
 

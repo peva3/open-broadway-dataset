@@ -111,12 +111,30 @@ people:
       name: "L Armstead Edwards"
       person_id: "64300"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production manager"
       name: "Marc Silag"
       person_id: "72058"
+    - role: "company manager"
+      name: "Peter H Russell"
+      person_id: "89199"
+    - role: "advertising"
+      name: "Tract Advertising"
+      person_id: "106059"
     - role: "Production Manager"
       name: "Marc Silag"
       person_id: "72058"
+    - role: "Company Manager"
+      name: "Peter H Russell"
+      person_id: "89199"
+    - role: "General Press Representative"
+      name: "Mark Goldstaub Public Relations"
+      person_id: "pbp-markgoldstaubpublicrelations"
+    - role: "Advertising"
+      name: "Tract Advertising"
+      person_id: "106059"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -245,22 +263,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Tract Advertising |
-| Company Manager | Peter H Russell |
 | Executive Producer | L Armstead Edwards |
-| General Press Representative | Mark Goldstaub Public Relations |
 | Producer | Guber / Gross Productions, The Nederlander Organization |
-| advertising | Tract Advertising |
-| company manager | Peter H Russell |
 | executive producer | L Armstead Edwards |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | The Nederlander Organization |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Tract Advertising |
+| Company Manager | Peter H Russell |
+| General Press Representative | Mark Goldstaub Public Relations |
 | Production Manager | Marc Silag |
+| advertising | Tract Advertising |
+| company manager | Peter H Russell |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Marc Silag |
 
 ## Orchestra

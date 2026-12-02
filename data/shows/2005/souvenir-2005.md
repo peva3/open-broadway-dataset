@@ -175,12 +175,24 @@ people:
       name: "Janice Montana"
       person_id: "pbp-janicemontana"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "\"ii\" Alex Finch"
       person_id: "2482"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
     - role: "production stage manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "general manager"
+      name: "Roy Gabay"
+      person_id: "96533"
     - role: "production manager"
       name: "Showman Fabricators"
       person_id: "100000"
@@ -193,6 +205,33 @@ people:
     - role: "Stage Manager"
       name: "Alex Finch"
       person_id: "pbp-alexfinch"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "Casting"
+      name: "Bob Kale"
+      person_id: "pbp-bobkale"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Laura Kaplow-Goldman"
+      person_id: "pbp-laurakaplowgoldman"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -434,19 +473,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
 | Associate Producer | Janice Montana |
-| Casting | Barry Moss, Bob Kale |
-| Company Manager | Bruce Klinger |
-| General Manager | Roy Gabay |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Marketing | HHC Marketing |
-| Press Representative | Laura Kaplow-Goldman, Tom D'Ambrosio |
 | Producer | Ted Snowdon |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Barry Moss |
-| company manager | Bruce Klinger |
-| general manager | Roy Gabay |
 | producer | Ted Snowdon |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | York Theatre Company |
@@ -455,9 +483,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Barry Moss, Bob Kale |
+| Company Manager | Bruce Klinger |
+| General Manager | Roy Gabay |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | HHC Marketing |
+| Press Representative | Laura Kaplow-Goldman, Tom D'Ambrosio |
 | Production Manager | Showman Fabricators |
 | Production Stage Manager | Jack Gianino |
 | Stage Manager | Alex Finch |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Barry Moss |
+| company manager | Bruce Klinger |
+| general manager | Roy Gabay |
 | production manager | Showman Fabricators |
 | production stage manager | Jack Gianino |
 | stage manager | "ii" Alex Finch |

@@ -482,12 +482,21 @@ people:
       name: "John C Wilson"
       person_id: "57054"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
     - role: "assistant stage manager"
       name: "Clarence Geiger"
       person_id: "18614"
+    - role: "press representative"
+      name: "David Tebet"
+      person_id: "22337"
     - role: "stage manager"
       name: "John Sola"
       person_id: "58574"
+    - role: "casting"
+      name: "Richard La Marr"
+      person_id: "92897"
     - role: "general stage manager"
       name: "Ward Bishop"
       person_id: "109429"
@@ -500,6 +509,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Clarence Geiger"
       person_id: "18614"
+    - role: "Casting"
+      name: "Richard La Marr"
+      person_id: "92897"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Press Representative"
+      name: "William Keefe"
+      person_id: "pbp-williamkeefe"
+    - role: "Press Representative"
+      name: "David Tebet"
+      person_id: "22337"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -713,23 +734,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Richard La Marr |
-| General Manager | C Edwin Knill |
-| Press Representative | David Tebet, William Keefe |
 | Producer | John C Wilson |
-| casting | Richard La Marr |
-| general manager | C Edwin Knill |
-| press representative | David Tebet |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Clarence Geiger |
+| Casting | Richard La Marr |
+| General Manager | C Edwin Knill |
 | General Stage Manager | Ward Bishop |
+| Press Representative | David Tebet, William Keefe |
 | Stage Manager | John E Sola |
 | assistant stage manager | Clarence Geiger |
+| casting | Richard La Marr |
+| general manager | C Edwin Knill |
 | general stage manager | Ward Bishop |
+| press representative | David Tebet |
 | stage manager | John Sola |
 
 ## Orchestra

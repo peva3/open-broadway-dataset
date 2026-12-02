@@ -145,6 +145,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Roger Hamilton"
       person_id: "95392"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "General Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -310,8 +319,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Al Goldin |
-| General Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | Eddie Rich |
 | producer | Eddie Rich |
 
@@ -320,6 +327,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Roger Hamilton |
+| General Manager | Al Goldin |
+| General Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Production Stage Manager | Joseph Olney |
 | assistant stage manager | Roger Hamilton |
 | production stage manager | Joseph Olney |

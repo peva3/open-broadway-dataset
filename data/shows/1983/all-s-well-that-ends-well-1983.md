@@ -451,9 +451,21 @@ people:
       name: "The Royal Shakespeare Company"
       person_id: "pbp-theroyalshakespearecompany"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Jane Tamlyn"
+      person_id: "52773"
     - role: "production stage manager"
       name: "Janet Beroza"
       person_id: "52833"
+    - role: "general press representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
     - role: "assistant stage manager"
       name: "Simon Dodson"
       person_id: "100278"
@@ -463,12 +475,33 @@ people:
     - role: "Stage Manager"
       name: "Jane Tamlyn"
       person_id: "52773"
+    - role: "Company Manager"
+      name: "Jane Tamlyn"
+      person_id: "52773"
     - role: "Deputy Stage Manager"
       name: "Vikki Heywood"
       person_id: "107356"
     - role: "Assistant Stage Manager"
       name: "Simon Dodson"
       person_id: "100278"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Company Manager"
+      name: "Steven Suskin"
+      person_id: "101717"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "Marketing Assistant"
+      name: "James C. Ezzes"
+      person_id: "pbp-jamescezzes"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -824,17 +857,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Company Manager | Jane Tamlyn, Steven Suskin |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| General Press Representative | Joshua Ellis, Solters / Roskin / Friedman, Inc. |
-| Marketing Assistant | James C. Ezzes |
 | Original Producer | The Royal Shakespeare Company |
 | Producer | ABC Video Enterprises, Inc., Elizabeth I McCann, Jujamcyn Theaters, MGM/United Artists Home Entertainment Group, Inc., Nelle Nugent, Rhoda R. Herrick, Roger Berlind, The Mutual Benefit Companies, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Jane Tamlyn |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Joshua Ellis |
 | producer | Nelle Nugent |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -843,11 +867,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Simon Dodson |
+| Company Manager | Jane Tamlyn, Steven Suskin |
 | Deputy Stage Manager | Vikki Heywood |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Joshua Ellis, Solters / Roskin / Friedman, Inc. |
+| Marketing Assistant | James C. Ezzes |
 | Production Stage Manager | Janet Beroza |
 | Stage Manager | Jane Tamlyn |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Simon Dodson |
+| company manager | Jane Tamlyn |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Joshua Ellis |
 | production stage manager | Janet Beroza |
 
 ## Orchestra

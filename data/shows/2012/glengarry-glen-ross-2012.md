@@ -248,12 +248,51 @@ people:
       name: "PJ Miller"
       person_id: "86525"
   crew:
+    - role: "general manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Stephen M Kaus"
       person_id: "101330"
     - role: "Stage Manager"
       name: "Alex Lyu Volckhausen"
       person_id: "2514"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "Company Manager"
+      name: "Alexandra Agosta"
+      person_id: "pbp-alexandraagosta"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
+    - role: "Press Representative"
+      name: "Christopher Pineda"
+      person_id: "pbp-christopherpineda"
+    - role: "Press Representative"
+      name: "Laura Kaplow-Goldman"
+      person_id: "pbp-laurakaplowgoldman"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Interactive Marketing Service"
+      name: "Broadway's+Best+Shows"
+      person_id: "13043"
     - role: "Assistant Stage Manager"
       name: "Deanna Weiner"
       person_id: "pbp-deannaweiner"
@@ -476,18 +515,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
 | Assistant Producer | Michael Crea, PJ Miller |
 | Associate Producer | RPMedia Company |
-| Casting | Telsey + Company, William Cantler |
-| Company Manager | Alexandra Agosta |
-| General Press Representative | Jeffrey Richards Associates |
-| Interactive Marketing Service | Broadway's+Best+Shows |
-| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Laura Kaplow-Goldman, Thomas Raynor |
 | Producer | Amy &amp; Phil Mickelson, Caiola Productions, Cathy Chernoff, GFOUR Productions, Harvey Weinstein, JAM Theatricals, James Fuld Jr., Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Ken Greiner, Kirmser Ponturo Group, Kit Seidel, Mark S. Golub &amp; David S. Golub, Meg Herman, Myla Lerner, Patty Baker, Stephanie P McClelland, Universal Theatrical Group, Will Trice |
 | assistant producer | PJ Miller |
-| general manager | RichardsCliman Inc |
-| general manager richards / climan, inc. | Tamar Climan |
 | producer | Harvey Weinstein |
 | producer (in association with) | RPMedia Company |
 
@@ -495,9 +526,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
 | Assistant Stage Manager | Deanna Weiner |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Alexandra Agosta |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing Service | Broadway's+Best+Shows |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Laura Kaplow-Goldman, Thomas Raynor |
 | Production Stage Manager | Stephen M Kaus |
 | Stage Manager | Alex Lyu Volckhausen |
+| general manager | RichardsCliman Inc |
+| general manager richards / climan, inc. | Tamar Climan |
 
 ## Orchestra
 

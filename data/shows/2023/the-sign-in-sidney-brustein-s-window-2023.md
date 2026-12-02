@@ -304,6 +304,9 @@ people:
       name: "MCM Studios"
       person_id: "pbp-mcmstudios"
   crew:
+    - role: "Casting"
+      name: "Taylor Williams"
+      person_id: "103146"
     - role: "Production Stage Manager"
       name: "Ralph Stan Lee"
       person_id: "pbp-ralphstanlee"
@@ -316,6 +319,36 @@ people:
     - role: "Properties Design"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "General Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Assistant General Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "Company Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "Assistant Company Manager"
+      name: "Chandler Jez"
+      person_id: "pbp-chandlerjez"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Kendall Edwards"
+      person_id: "pbp-kendalledwards"
+    - role: "Press Representative"
+      name: "Bailey Everett"
+      person_id: "pbp-baileyeverett"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -615,16 +648,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
-| Assistant Company Manager | Chandler Jez |
-| Assistant General Manager | Celina Lam |
 | Associate Producer | Zachary Baer |
-| Casting | Taylor Williams |
 | Co-Producer | 42nd.Club, Audible, BAMM Productions, Be Forward Productions, CarterMackTaylorWillman, Catherine Schreiber, Concord Theatricals, Creative Partners Productions, David Binder, Dennis Trunfio, Douglas Denoff, HB2M Productions, HK-Undivided Productions, HarrisDonnelly, Ido Gal, Invisible Wall Productions, Jillian Robbins, Kati Meister and John Sorkin, Kevin Ryan, LAMF Protozoa, Larry Hirschhorn &amp; Ricardo Hornos, MAJIKK Theatricals, MCM Studios, Mad Gene Media, Marco Santarelli, Meredith Lynsey Schade, OHenry Productions, Phil Kenny, Plate Spinner Productions, Runyonland Productions, Sally Cade Holmes, Salman and Moudhy Al-Rashid, Scrap Paper Pictures, Shields Smedes Stern Ltd., Sony Music Masterworks, Stella La Rue, Tanker Kollev Productions, The Shubert Organization, TodayTix Group, Willette &amp; Manny Klausner |
-| Company Manager | Celina Lam |
-| General Manager | Megan Curren |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Producer | Brooklyn Academy of Music, Jeremy O Harris, John Johnson, Joi Gresham, Seaview, Sue Wagner |
 | Producer, Brooklyn Academy of Music | Elizabeth Moreau |
 
@@ -632,7 +657,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Assistant Company Manager | Chandler Jez |
+| Assistant General Manager | Celina Lam |
 | Assistant Stage Manager | Sarah Azizo |
+| Casting | Taylor Williams |
+| Company Manager | Celina Lam |
+| General Manager | Megan Curren |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Production Stage Manager | Ralph Stan Lee |
 | Properties Design | Andrew Diaz |
 | Stage Manager | Sarah Azizo |

@@ -140,6 +140,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bryan Bauer"
       person_id: "pbp-bryanbauer"
+    - role: "Company Manager"
+      name: "Rebecca F. Sherman"
+      person_id: "pbp-rebeccafsherman"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Macy Sullivan"
+      person_id: "pbp-macysullivan"
+    - role: "Digital Advertising"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
+    - role: "Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -329,11 +350,6 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Miranda Gohh |
 | Co-Producer | Alex Levy, Be Forward Productions, Cathy Dantchik, Chutzpah Productions, Creative Partners Productions, DSD Productions, David S. Stone, Eastern Standard Time, Eternal Optimist Productions, LD Entertainment, Lizzie &amp; Jonathan Tisch, Nicole Eisenberg, P3 Productions, Rebecca Gold Productions/Reboot Studios, Tailor-Made Theatrics, The Cohn Sisters |
-| Company Manager | Rebecca F. Sherman |
-| Digital Advertising | SINE Digital |
-| General Press Representative | Vivacity Media Group |
-| Marketing | SpotCo |
-| Press Representative | Leslie Papa, Macy Sullivan, Whitney Holden Gore |
 | Producer | Jenny Gersten, Mike Birbiglia, Rachel Sussman, Seaview |
 
 ## Stage Crew
@@ -341,6 +357,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bryan Bauer |
+| Company Manager | Rebecca F. Sherman |
+| Digital Advertising | SINE Digital |
+| General Press Representative | Vivacity Media Group |
+| Marketing | SpotCo |
+| Press Representative | Leslie Papa, Macy Sullivan, Whitney Holden Gore |
 | Production Stage Manager | Rachel Bauder |
 
 ## Orchestra

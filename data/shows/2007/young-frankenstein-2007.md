@@ -697,9 +697,27 @@ people:
       name: "Carl Pasbjerg"
       person_id: "14356"
   crew:
+    - role: "associate company manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
+    - role: "marketing"
+      name: "Broadway Print And+Mail"
+      person_id: "13042"
     - role: "stage manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "company manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "general manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
     - role: "assistant stage manager"
       name: "Àra Marx"
       person_id: "112673"
@@ -712,9 +730,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Àra Marx"
       person_id: "112673"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
     - role: "Production Properties Supervisor"
       name: "Laura Koch"
       person_id: "64949"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "General Manager"
+      name: "Laura Green"
+      person_id: "64914"
+    - role: "Company Manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "Associate Company Manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Press Representative"
+      name: "Michelle Bergmann"
+      person_id: "pbp-michellebergmann"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Promotions/Marketing"
+      name: "Broadway Print And+Mail"
+      person_id: "13042"
     - role: "Production Stage Manager"
       name: "Ira Mont"
       person_id: "48368"
@@ -724,6 +778,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Julia P Jones"
       person_id: "61008"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
   orchestra:
     - instrument: "string bass"
       performer: "Bob Renino"
@@ -1812,23 +1869,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Bobby Driggers |
 | Associate Producer | Carl Pasbjerg, One Viking Productions |
-| Casting | The TRC Company |
-| Company Manager | Kathy Lowe |
-| General Manager | Laura Green, Richard Frankel Productions |
-| General Press Representative | Barlow Hartman |
-| Press Representative | Dennis Crowley, John Barlow, Leslie Papa, Michael Hartman, Michelle Bergmann |
 | Producer | Mel Brooks, Robert F.X. Sillerman |
-| Promotions/Marketing | Broadway Print And+Mail |
-| advertising | Inc. Spotco |
-| associate company manager | Bobby Driggers |
 | associate producer | Inc. One Viking Productions |
-| casting | Tara Rubin Casting |
-| company manager | Kathy Lowe |
-| general manager | Richard Frankel Productions |
-| marketing | Broadway Print And+Mail |
 | producer | Tom Viertel |
 | producer (in association with) | The RFBV Group |
 
@@ -1836,11 +1879,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Julia P Jones, Àra Marx |
+| Associate Company Manager | Bobby Driggers |
+| Casting | The TRC Company |
+| Company Manager | Kathy Lowe |
+| General Manager | Laura Green, Richard Frankel Productions |
+| General Press Representative | Barlow Hartman |
+| Press Representative | Dennis Crowley, John Barlow, Leslie Papa, Michael Hartman, Michelle Bergmann |
 | Production Properties Supervisor | Laura Koch |
 | Production Stage Manager | Ira Mont, Steven Zweigbaum |
+| Promotions/Marketing | Broadway Print And+Mail |
 | Stage Manager | Ira Mont, Àra Marx |
+| advertising | Inc. Spotco |
 | assistant stage manager | Àra Marx |
+| associate company manager | Bobby Driggers |
+| casting | Tara Rubin Casting |
+| company manager | Kathy Lowe |
+| general manager | Richard Frankel Productions |
+| marketing | Broadway Print And+Mail |
 | stage manager | Ira Mont |
 
 ## Orchestra

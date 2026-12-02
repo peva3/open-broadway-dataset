@@ -220,18 +220,57 @@ people:
       name: "Elliot Martin"
       person_id: "30057"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "general manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "press representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "company manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
+    - role: "casting consultant"
+      name: "Marjorie Martin"
+      person_id: "74444"
     - role: "production stage manager"
       name: "Mitch Erickson"
       person_id: "81165"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Casting Consultant"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "General Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "Company Manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Advertising"
+      name: "Matthew Serino &amp; Associates"
+      person_id: "pbp-matthewserinoampassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -418,20 +457,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino &amp; Associates |
-| Casting Consultant | Marjorie Martin |
-| Company Manager | Malcolm Allen |
-| General Manager | Leonard A Mulhern |
-| General Press Representative | Seymour Krawitz |
-| Press | Louise Weiner Ment |
-| Press Representative | Patricia Krawitz |
 | Producer | Elliot Martin |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting consultant | Marjorie Martin |
-| company manager | Malcolm Allen |
-| general manager | Leonard A Mulhern |
-| general press representative | Seymour Krawitz |
-| press representative | Louise Weiner Ment |
 | producer | Elliot Martin |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -439,8 +465,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino &amp; Associates |
+| Casting Consultant | Marjorie Martin |
+| Company Manager | Malcolm Allen |
+| General Manager | Leonard A Mulhern |
+| General Press Representative | Seymour Krawitz |
+| Press | Louise Weiner Ment |
+| Press Representative | Patricia Krawitz |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting consultant | Marjorie Martin |
+| company manager | Malcolm Allen |
+| general manager | Leonard A Mulhern |
+| general press representative | Seymour Krawitz |
+| press representative | Louise Weiner Ment |
 | production stage manager | Mitch Erickson |
 | stage manager | John Handy |
 

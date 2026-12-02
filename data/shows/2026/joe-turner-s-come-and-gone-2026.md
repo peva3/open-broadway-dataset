@@ -332,6 +332,15 @@ people:
       name: "Cody Lassen"
       person_id: "pbp-codylassen"
   crew:
+    - role: "Casting"
+      name: "ARC"
+      person_id: "pbp-arc"
+    - role: "Casting"
+      name: "Duncan Stewart"
+      person_id: "25939"
+    - role: "Casting"
+      name: "Jarrett Reiche"
+      person_id: "pbp-jarrettreiche"
     - role: "Production Stage Manager"
       name: "Johnny Milani"
       person_id: "58959"
@@ -341,6 +350,42 @@ people:
     - role: "Production Props"
       name: "Faye Armon-Troncoso"
       person_id: "pbp-fayearmontroncoso"
+    - role: "General Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "Associate General Manager"
+      name: "Kathy Kim"
+      person_id: "pbp-kathykim"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "Assistant Company Manager"
+      name: "Danielle Kaigler"
+      person_id: "pbp-daniellekaigler"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Press Representative"
+      name: "Morgan Zysman"
+      person_id: "pbp-morganzysman"
+    - role: "Press Representative"
+      name: "Maddy Regrut"
+      person_id: "pbp-maddyregrut"
+    - role: "Advertising/Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing Direction"
+      name: "Bond Theatrical Group"
+      person_id: "pbp-bondtheatricalgroup"
+    - role: "Marketing Direction"
+      name: "Linda J. Stewart"
+      person_id: "pbp-lindajstewart"
     - role: "Stage Manager"
       name: "Katie Cherven"
       person_id: "pbp-katiecherven"
@@ -702,22 +747,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | AKA |
-| Assistant Company Manager | Danielle Kaigler |
-| Associate General Manager | Kathy Kim |
-| Casting | ARC, Duncan Stewart, Jarrett Reiche |
 | Co-Producer | Charles D. Urstadt, Christopher A. Reid/Shannon Nash, Cody Lassen, Constanza Romero, Creative Partners Productions, David Kobrin, Dr. Yolanda Ragland, Draper Moore Productions, Gabriel Szajnert, Gayle Jennings-O'Byrne/Wocstar Media, Jackson Chery/Chandler Young, Je’Caryous Johnson, John Gore Organization, Kandi Burruss, Lloyd Tichio Productions/Javon Ford, Lu-Shawn Thompson, Melonie Carnegie/Theatre Nerd Productions, Michael &amp; Jacqueline Lopez, Michael E. Katz, Mona Scott-Young/Dr. Jatali Bellanton, Phyllis Newhouse/Michelle Falconer, Prof. Pat Parks/James L. Walker, Jr., RR Fund 2, Score 3 Partners, Sean Nyberg/Jacquelyn Bell Kearney, Shamea Morton Mwangi, Syrinda Page, Tameka "Tiny" Harris, The Apollo, The Shubert Organization, Timothy J. Adams &amp; Sheila R. Tillerson Adams, Tressa Azarel Smallwood, Tyler Perry, Ubuntu, Valencia Yearwood/Suzan Johnson Cook, Willette Murphy Klausner |
-| Company Manager | Edward J Nelson |
-| General Manager | Chris Morey |
-| General Press Representative | DKC/O&amp;M |
-| Marketing Direction | Bond Theatrical Group, Linda J. Stewart |
-| Press Representative | Briana Sanchez, Maddy Regrut, Morgan Zysman, Rick Miramontez |
 | Producer | Brian Anthony Moreland |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
+| Assistant Company Manager | Danielle Kaigler |
+| Associate General Manager | Kathy Kim |
+| Casting | ARC, Duncan Stewart, Jarrett Reiche |
+| Company Manager | Edward J Nelson |
+| General Manager | Chris Morey |
+| General Press Representative | DKC/O&amp;M |
+| Marketing Direction | Bond Theatrical Group, Linda J. Stewart |
+| Press Representative | Briana Sanchez, Maddy Regrut, Morgan Zysman, Rick Miramontez |
 | Production Props | Faye Armon-Troncoso |
 | Production Stage Manager | Johnny Milani |
 | Stage Manager | Brandon Allmon-Jackson, Katie Cherven |

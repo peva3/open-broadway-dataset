@@ -456,21 +456,72 @@ people:
       name: "Peter May"
       person_id: "pbp-petermay"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
     - role: "stage manager"
       name: "Andrew Neal"
       person_id: "4769"
+    - role: "company manager"
+      name: "Chris Morey"
+      person_id: "17745"
     - role: "production stage manager"
       name: "Marybeth Abel"
       person_id: "76381"
+    - role: "general manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Stage Manager"
       name: "Marybeth Abel"
       person_id: "76381"
     - role: "Stage Manager"
       name: "Bryan Landrine"
       person_id: "13303"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "General Manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "Company Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Andrew Neal"
       person_id: "4769"
+    - role: "Company Manager"
+      name: "Laura Heller"
+      person_id: "64926"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -818,22 +869,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Aaron Levy, Debra Black, Jill Furman, Peter May |
-| Casting | Amy Schecter, Stuart Howard |
-| Company Manager | Chris Morey, Laura Heller |
-| General Manager | Peter Bogyo |
-| General Press Representative | The Publicity Office |
-| Marketing | TMG - The Marketing Group |
-| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski |
 | Producer | Ben Sprecher, Cheryl Lachowicz, Christine Duncan, James Fantaci, Julian Schlossberg, Michael Gardner, Nelle Nugent, Roy Furman |
-| advertising | Inc. Serino Coyne |
 | associate producer | Peter Mayer |
-| casting | Amy Schecter |
-| company manager | Chris Morey |
-| general manager | Peter Bogyo |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | The Publicity Office |
 | producer | Ben Sprecher |
 | producer (by arrangement with) | Andrew Braunsberg |
 
@@ -841,8 +879,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Chris Morey, Laura Heller |
+| General Manager | Peter Bogyo |
+| General Press Representative | The Publicity Office |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski |
 | Production Stage Manager | Marybeth Abel |
 | Stage Manager | Andrew Neal, Bryan Landrine |
+| advertising | Inc. Serino Coyne |
+| casting | Amy Schecter |
+| company manager | Chris Morey |
+| general manager | Peter Bogyo |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | The Publicity Office |
 | production stage manager | Marybeth Abel |
 | stage manager | Andrew Neal |
 

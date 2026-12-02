@@ -371,15 +371,69 @@ people:
       name: "PACE Theatrical Group, Inc."
       person_id: "pbp-pacetheatricalgroupinc"
   crew:
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "press representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "company manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "general manager"
+      name: "\"i\" Robert Cole"
+      person_id: "93896"
     - role: "stage manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "chicago casting"
+      name: "Tara Lonzo"
+      person_id: "103085"
     - role: "Production Stage Manager"
       name: "Joseph Drummond"
       person_id: "59553"
     - role: "Stage Manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "Chicago Casting"
+      name: "Tara Lonzo"
+      person_id: "103085"
+    - role: "General Manager"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "General Manager"
+      name: "Steven Chaikelson"
+      person_id: "101637"
+    - role: "Company Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Marketing"
+      name: "Scott Walton Communications"
+      person_id: "99079"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
@@ -1078,23 +1132,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Jerry Frankel, PACE Theatrical Group, Inc., Roundabout Theatre Company, The Goodman Theatre |
-| Casting | Bernard Telsey |
-| Chicago Casting | Tara Lonzo |
-| Company Manager | Lisa M Poyer |
-| General Manager | Robert Cole, Steven Chaikelson |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Marketing | Scott Walton Communications |
-| Press Representative | Don Summa, Jim Byk, Richard Kornberg, Rick Miramontez |
 | Producer | Allan S. Gordon, David Richenthal, Fox Theatricals, Jujamcyn Theaters |
-| advertising | Inc. Serino Coyne |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Inc. Bernard Telsey Casting |
-| chicago casting | Tara Lonzo |
-| company manager | Lisa M Poyer |
-| general manager | "i" Robert Cole |
-| press representative | Don Summa |
 | producer | Fox Theatricals |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Roundabout Theatre Company |
 | producer (in association with) | Jerry Frankel |
@@ -1104,8 +1144,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Bernard Telsey |
+| Chicago Casting | Tara Lonzo |
+| Company Manager | Lisa M Poyer |
+| General Manager | Robert Cole, Steven Chaikelson |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | Scott Walton Communications |
+| Press Representative | Don Summa, Jim Byk, Richard Kornberg, Rick Miramontez |
 | Production Stage Manager | Jane Grey-Jones, Joseph Drummond |
 | Stage Manager | Philip Cusack, Robert Kellogg |
+| advertising | Inc. Serino Coyne |
+| casting | Inc. Bernard Telsey Casting |
+| chicago casting | Tara Lonzo |
+| company manager | Lisa M Poyer |
+| general manager | "i" Robert Cole |
+| press representative | Don Summa |
 | stage manager | Robert Kellogg |
 
 ## Orchestra

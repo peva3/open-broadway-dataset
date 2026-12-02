@@ -146,12 +146,30 @@ people:
     - role: "stage manager"
       name: "John Barry Ryan"
       person_id: "56855"
+    - role: "press representative"
+      name: "Michel Mok"
+      person_id: "79358"
     - role: "Stage Manager"
       name: "John Barry Ryan"
       person_id: "56855"
     - role: "Stage Manager"
       name: "Alan Shayne"
       person_id: "1930"
+    - role: "General Manager"
+      name: "Max Siegel"
+      person_id: "77412"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -286,17 +304,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Max Siegel |
-| Press Representative | Lila Glaser King, Martin Shwartz, Michel Mok, Richard Maney |
 | Producer | Henry M Margolis, Martin Gabel |
-| press representative | Michel Mok |
 | producer | Henry M Margolis |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Max Siegel |
+| Press Representative | Lila Glaser King, Martin Shwartz, Michel Mok, Richard Maney |
 | Stage Manager | Alan Shayne, John Barry Ryan |
+| press representative | Michel Mok |
 | stage manager | John Barry Ryan |
 
 ## Orchestra

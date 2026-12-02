@@ -521,15 +521,27 @@ people:
       name: "Feuer &amp; Martin"
       person_id: "pbp-feuerampmartin"
   crew:
+    - role: "business manager"
+      name: "Donald Loze"
+      person_id: "24304"
     - role: "stage manager"
       name: "Jack Leigh"
       person_id: "50413"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "assistant stage manager"
       name: "Merritt Thompson"
       person_id: "78300"
+    - role: "company manager"
+      name: "Milton M Pollack"
+      person_id: "80107"
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "press representative"
+      name: "Violet Welles"
+      person_id: "107733"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -542,6 +554,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Merritt Thompson"
       person_id: "78300"
+    - role: "Business Manager"
+      name: "Donald Loze"
+      person_id: "24304"
+    - role: "Company Manager"
+      name: "Milton Pollack"
+      person_id: "80119"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
+    - role: "Press Representative"
+      name: "Lawrence Belling"
+      person_id: "pbp-lawrencebelling"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -835,15 +862,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Donald Loze |
-| Company Manager | Milton Pollack |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Lawrence Belling, Violet Welles |
 | Producer | Feuer &amp; Martin |
-| business manager | Donald Loze |
-| company manager | Milton M Pollack |
-| general press representative | Merle Debuskey |
-| press representative | Violet Welles |
 | producer | Ernest H Martin |
 
 ## Stage Crew
@@ -851,9 +870,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Gene Gavin, Merritt Thompson |
+| Business Manager | Donald Loze |
+| Company Manager | Milton Pollack |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Lawrence Belling, Violet Welles |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Jack Leigh |
 | assistant stage manager | Merritt Thompson |
+| business manager | Donald Loze |
+| company manager | Milton M Pollack |
+| general press representative | Merle Debuskey |
+| press representative | Violet Welles |
 | production stage manager | Phil Friedman |
 | stage manager | Jack Leigh |
 

@@ -580,12 +580,30 @@ people:
       name: "Barry &amp; Fran Weissler"
       person_id: "pbp-barryampfranweissler"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "company manager"
+      name: "Heidi Neven"
+      person_id: "44931"
     - role: "stage manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "assistant company manager"
+      name: "Michael Bolgar"
+      person_id: "78479"
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general press representative"
+      name: "The Hartman Group"
+      person_id: "103794"
     - role: "Production Stage Manager"
       name: "Rick Steiger"
       person_id: "93363"
@@ -598,6 +616,45 @@ people:
     - role: "Assistant Production Manager"
       name: "Rose Palombo"
       person_id: "96204"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "Casting"
+      name: "Paul Hardt"
+      person_id: "pbp-paulhardt"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "Heidi Neven"
+      person_id: "44931"
+    - role: "Assistant Company Manager"
+      name: "Michael Bolgar"
+      person_id: "78479"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Michelle Bergmann"
+      person_id: "pbp-michellebergmann"
+    - role: "General Press Representative"
+      name: "Ellen Jacobs"
+      person_id: "pbp-ellenjacobs"
+    - role: "Marketing"
+      name: "Scott A Moore"
+      person_id: "98924"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
@@ -1239,21 +1296,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Michael Bolgar |
-| Casting | Amy Schecter, Paul Hardt, Stuart Howard |
-| Company Manager | Heidi Neven |
-| General Manager | The Charlotte Wilcox Company |
-| General Press Representative | Ellen Jacobs, The Hartman Group |
-| Marketing | Scott A Moore |
-| Press Representative | Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Producer | Allan S. Gordon, Barry &amp; Fran Weissler, Bonnie Comley, Daryl Roth, Elan McAllister, GSFD, Hal Luftig, JAM Theatricals, James L Nederlander, Jerry Frankel, Jon B Platt, Marc Frankel, Margo Lion, Nicholas Howey, Patrick Catullo, Pittsburgh CLO, Ronald Frankel, Roy Furman, Spark Productions, Stewart F Lane, Terry Allen Kramer, W.A.T., Ltd., Weinstein Live Entertainment, Yasuhiro Kawana |
-| advertising | Inc. Spotco |
-| assistant company manager | Michael Bolgar |
-| casting | Amy Schecter |
-| company manager | Heidi Neven |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | The Hartman Group |
 | producer | JAM Theatricals |
 | producer (by special arrangement with) | Frank Sinatra Enterprises |
 | producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1262,10 +1305,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Michael Bolgar |
 | Assistant Production Manager | Rose Palombo |
 | Assistant Stage Manager | Kevin Bertolacci |
+| Casting | Amy Schecter, Paul Hardt, Stuart Howard |
+| Company Manager | Heidi Neven |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Ellen Jacobs, The Hartman Group |
+| Marketing | Scott A Moore |
+| Press Representative | Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Kevin Bertolacci, Lisa Dawn Cave |
+| advertising | Inc. Spotco |
+| assistant company manager | Michael Bolgar |
+| casting | Amy Schecter |
+| company manager | Heidi Neven |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | The Hartman Group |
 | production stage manager | Rick Steiger |
 | stage manager | Lisa Dawn Cave |
 

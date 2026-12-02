@@ -262,6 +262,9 @@ people:
     - role: "Production Stage Manager"
       name: "Iris O'Connor"
       person_id: "48629"
+    - role: "General Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -413,7 +416,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Bill Doll |
 | Producer | Albert J Schiff, Roy N. Nevans |
 | producer | Albert J Schiff |
 
@@ -421,6 +423,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Bill Doll |
 | Production Stage Manager | Iris O'Connor |
 
 ## Orchestra

@@ -362,6 +362,24 @@ people:
       name: "Steven M. Goldman/Arlene L. Goldman"
       person_id: "pbp-stevenmgoldmanarlenelgoldman"
   crew:
+    - role: "general manager"
+      name: "Alchemy Production Group"
+      person_id: "2346"
+    - role: "company manager"
+      name: "Daniel Hoyos"
+      person_id: "20949"
+    - role: "casting (binder casting)"
+      name: "Mark Brandon"
+      person_id: "74591"
+    - role: "Casting"
+      name: "Binder Casting"
+      person_id: "pbp-bindercasting"
+    - role: "Casting"
+      name: "Mark Brandon"
+      person_id: "74591"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "Production Stage Manager"
       name: "Kim Vernace"
       person_id: "63829"
@@ -371,6 +389,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Samantha Preiss"
       person_id: "pbp-samanthapreiss"
+    - role: "Company Manager"
+      name: "Daniel Hoyos"
+      person_id: "20949"
+    - role: "Assistant Company Manager"
+      name: "Amy Gahm"
+      person_id: "pbp-amygahm"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Molly Wyatt"
+      person_id: "pbp-mollywyatt"
+    - role: "Press Representative"
+      name: "Adriana Douzos"
+      person_id: "pbp-adrianadouzos"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising and Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
     - role: "Production Stage Manager"
       name: "Megan Schneid"
       person_id: "77973"
@@ -380,6 +422,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jeffrey Rodriguez"
       person_id: "pbp-jeffreyrodriguez"
+    - role: "Company Manager"
+      name: "Jim Brady"
+      person_id: "pbp-jimbrady"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -686,25 +731,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising and Marketing | AKA |
-| Assistant Company Manager | Amy Gahm |
-| Casting | Binder Casting, Jay Binder, Mark Brandon |
-| Company Manager | Daniel Hoyos, Jim Brady |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Adriana Douzos, Colgan McNeil, Matt Polk, Molly Wyatt |
 | Producer | Deke Sharon, Ed Rendell/Kenneth Jarin, Edgar Bronfman, Jr./Benjamin Bronfman, Hello Entertainment, Janet B. Rosen, Jeffrey B. Hecktman, Karen Mehiel, Manny Medina, Mark B. Davis/Yoly Davis, Marvin S. Rosen, Michael S. Falk/Annie Falk, Robert F Smith, Robert Sher/Sharon Azrieli, Sleep Tite Productions, Steven M. Goldman/Arlene L. Goldman, The RFBV Group |
-| casting (binder casting) | Mark Brandon |
-| company manager | Daniel Hoyos |
-| general manager | Alchemy Production Group |
 | producer | Robert F Smith |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | AKA |
+| Assistant Company Manager | Amy Gahm |
 | Assistant Stage Manager | Jeffrey Rodriguez, Samantha Preiss |
+| Casting | Binder Casting, Jay Binder, Mark Brandon |
+| Company Manager | Daniel Hoyos, Jim Brady |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Adriana Douzos, Colgan McNeil, Matt Polk, Molly Wyatt |
 | Production Stage Manager | Kim Vernace, Megan Schneid |
 | Stage Manager | Megan Schneid, Samantha Preiss |
+| casting (binder casting) | Mark Brandon |
+| company manager | Daniel Hoyos |
+| general manager | Alchemy Production Group |
 
 ## Orchestra
 

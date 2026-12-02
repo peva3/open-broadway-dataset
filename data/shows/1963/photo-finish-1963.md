@@ -192,6 +192,15 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "stage manager"
       name: "Ronald Colby"
       person_id: "95735"
@@ -201,6 +210,18 @@ people:
     - role: "Stage Manager"
       name: "Ronald Colby"
       person_id: "95735"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -377,21 +398,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| General Manager | C Edwin Knill |
-| Press Representative | Ben Washer, Frank Goodman |
 | Producer | Alfred De Liagre, Jr., Joseph E Levine |
-| advertising | Fred Golden |
-| general manager | C Edwin Knill |
-| press representative | Ben Washer |
 | producer | Joseph E Levine |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| General Manager | C Edwin Knill |
+| Press Representative | Ben Washer, Frank Goodman |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Ronald Colby |
+| advertising | Fred Golden |
+| general manager | C Edwin Knill |
+| press representative | Ben Washer |
 | production stage manager | Ben Janney |
 | stage manager | Ronald Colby |
 

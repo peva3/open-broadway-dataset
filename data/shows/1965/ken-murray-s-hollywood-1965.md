@@ -69,7 +69,19 @@ people:
     - role: "Original Producer"
       name: "Nine O'Clock Theatre"
       person_id: "84997"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -113,7 +125,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -191,19 +202,20 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Roy A Somlyo |
 | Original Producer | Nine O'Clock Theatre |
-| Press Representative | Bill Doll |
 | Producer | Alexander H Cohen |
-| general manager | Roy A Somlyo |
-| press representative | Bill Doll |
 | producer | Alexander H Cohen |
 | producer (in association with) | Arthur Whitelaw |
 | producer (original producer) | Nine O'Clock Theatre |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Roy A Somlyo |
+| Press Representative | Bill Doll |
+| general manager | Roy A Somlyo |
+| press representative | Bill Doll |
 
 ## Orchestra
 
@@ -236,7 +248,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

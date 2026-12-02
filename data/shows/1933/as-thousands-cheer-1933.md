@@ -696,12 +696,24 @@ people:
     - role: "assistant stage manager"
       name: "J Victor Whyte"
       person_id: "49798"
+    - role: "press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "company manager"
+      name: "William G Norton"
+      person_id: "110652"
     - role: "Stage Manager"
       name: "E John Kennedy"
       person_id: "26140"
     - role: "Assistant Stage Manager"
       name: "J Victor Whyte"
       person_id: "49798"
+    - role: "Company Manager"
+      name: "William G Norton"
+      person_id: "110652"
+    - role: "Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -922,11 +934,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William G Norton |
-| Press Representative | John Peter Toohey |
 | Producer | Sam H Harris |
-| company manager | William G Norton |
-| press representative | John Peter Toohey |
 | producer | Sam H Harris |
 
 ## Stage Crew
@@ -934,8 +942,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | J Victor Whyte |
+| Company Manager | William G Norton |
+| Press Representative | John Peter Toohey |
 | Stage Manager | E John Kennedy |
 | assistant stage manager | J Victor Whyte |
+| company manager | William G Norton |
+| press representative | John Peter Toohey |
 | stage manager | E John Kennedy |
 
 ## Orchestra

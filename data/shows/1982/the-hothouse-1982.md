@@ -124,9 +124,18 @@ people:
       name: "Dorothy Cullman"
       person_id: "24974"
   crew:
+    - role: "general press representative"
+      name: "Arthur Cantor Associates"
+      person_id: "6902"
+    - role: "company manager"
+      name: "Harvey Elliott"
+      person_id: "44561"
     - role: "assistant stage manager"
       name: "Ken Bryant"
       person_id: "63143"
+    - role: "advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
     - role: "production stage manager"
       name: "Robert Crawley"
       person_id: "93930"
@@ -136,6 +145,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ken Bryant"
       person_id: "63143"
+    - role: "General Manager"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "Company Manager"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "General Press Representative"
+      name: "Arthur Cantor Associates"
+      person_id: "6902"
+    - role: "Advertising"
+      name: "Interart"
+      person_id: "pbp-interart"
+    - role: "Advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -322,15 +346,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Interart, Michael DeLuise |
 | Associate Producer | Harvey Elliott |
-| Company Manager | Harvey Elliott |
-| General Manager | Harvey Elliott |
-| General Press Representative | Arthur Cantor Associates |
 | Producer | Arthur Cantor, Dorothy Cullman |
-| advertising | Michael DeLuise |
-| company manager | Harvey Elliott |
-| general press representative | Arthur Cantor Associates |
 | producer | Dorothy Cullman |
 | producer (in association with) | Adrian Hall |
 
@@ -338,9 +355,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart, Michael DeLuise |
 | Assistant Stage Manager | Ken Bryant |
+| Company Manager | Harvey Elliott |
+| General Manager | Harvey Elliott |
+| General Press Representative | Arthur Cantor Associates |
 | Production Stage Manager | Robert Crawley |
+| advertising | Michael DeLuise |
 | assistant stage manager | Ken Bryant |
+| company manager | Harvey Elliott |
+| general press representative | Arthur Cantor Associates |
 | production stage manager | Robert Crawley |
 
 ## Orchestra

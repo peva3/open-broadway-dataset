@@ -331,18 +331,63 @@ people:
       name: "Matt Olin"
       person_id: "pbp-mattolin"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Heather Cousens"
       person_id: "44851"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "company manager"
+      name: "Mary Miller"
+      person_id: "76119"
+    - role: "general manager"
+      name: "Robert C Strickstein"
+      person_id: "93838"
+    - role: "press associate"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
     - role: "Stage Manager"
       name: "Heather Cousens"
       person_id: "44851"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Robert C Strickstein"
+      person_id: "93838"
+    - role: "Company Manager"
+      name: "Mary Miller"
+      person_id: "76119"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -552,30 +597,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Jay Binder |
-| Company Manager | Mary Miller |
 | Executive Producer | Dodger Management Group, Matt Olin |
-| General Manager | Robert C Strickstein |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Dodger Marketing |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Susanne Tighe |
 | Producer | American Conservatory Theatre, Lauren Mitchell, The John F. Kennedy Center for the Performing Arts, The+Dodgers |
-| casting | Jay Binder |
-| company manager | Mary Miller |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Robert C Strickstein |
-| marketing | The Karpel Group |
-| press associate | Susanne Tighe |
-| press representative | Boneau  Bryan Brown |
 | producer | Lauren Mitchell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Jay Binder |
+| Company Manager | Mary Miller |
+| General Manager | Robert C Strickstein |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Susanne Tighe |
 | Production Stage Manager | James Harker |
 | Stage Manager | Heather Cousens |
+| casting | Jay Binder |
+| company manager | Mary Miller |
+| general manager | Robert C Strickstein |
+| marketing | The Karpel Group |
+| press associate | Susanne Tighe |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | James Harker |
 | stage manager | Heather Cousens |
 

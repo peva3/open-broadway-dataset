@@ -334,6 +334,33 @@ people:
     - role: "Stage Manager"
       name: "Carlos Maisonet"
       person_id: "14519"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "MTC Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Company Manager"
+      name: "Erin Moeller"
+      person_id: "31384"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -562,15 +589,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Erin Moeller |
-| General Press Representative | Aperture Public Relations |
 | MTC Artistic Line Producer | Lisa McNulty |
 | MTC Artistic Producer | Mandy Greenfield |
-| MTC Associate General Manager | Lindsey Sag |
 | MTC Executive Producer | Barry Grove |
-| MTC General Manager | Florie Seery |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
 | Producer | Manhattan+Theatre+Club |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -578,8 +599,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Erin Moeller |
+| General Press Representative | Aperture Public Relations |
+| MTC Associate General Manager | Lindsey Sag |
 | MTC Associate Production Manager | Bethany Weinstein Stewert |
+| MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
 | Production Stage Manager | Winnie Y Lok |
 | Stage Manager | Carlos Maisonet |
 | production stage manager | Winnie Y Lok |

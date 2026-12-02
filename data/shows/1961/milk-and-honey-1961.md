@@ -677,9 +677,24 @@ people:
       name: "Gerald Oestreicher"
       person_id: "39923"
   crew:
+    - role: "advertising"
+      name: "Brownstone Associates"
+      person_id: "13110"
+    - role: "press"
+      name: "Dick Weaver"
+      person_id: "23542"
+    - role: "casting"
+      name: "Louis Criss"
+      person_id: "69028"
     - role: "stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "general manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "company manager"
+      name: "SM Handelsman"
+      person_id: "97709"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
@@ -689,9 +704,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "Casting"
+      name: "Louis Criss"
+      person_id: "69028"
+    - role: "General Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Company Manager"
+      name: "Sam Handelsman"
+      person_id: "98100"
+    - role: "General Press Representative"
+      name: "Dick Weaver"
+      person_id: "23542"
+    - role: "Advertising"
+      name: "Brownstone Associates"
+      person_id: "13110"
     - role: "Assistant Stage Manager"
       name: "John Ford"
       person_id: "90518"
+    - role: "General Press Representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1114,26 +1147,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Brownstone Associates |
-| Casting | Louis Criss |
-| Company Manager | Sam Handelsman |
-| General Manager | Philip Adler |
-| General Press Representative | Dick Weaver, Reuben Rabinovitch |
 | Producer | Gerald Oestreicher |
-| advertising | Brownstone Associates |
-| casting | Louis Criss |
-| company manager | SM Handelsman |
-| general manager | Philip Adler |
-| press | Dick Weaver |
 | producer | Gerard Oestreicher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Brownstone Associates |
 | Assistant Stage Manager | John Ford, Marnel Sumner |
+| Casting | Louis Criss |
+| Company Manager | Sam Handelsman |
+| General Manager | Philip Adler |
+| General Press Representative | Dick Weaver, Reuben Rabinovitch |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Burry Fredrik |
+| advertising | Brownstone Associates |
+| casting | Louis Criss |
+| company manager | SM Handelsman |
+| general manager | Philip Adler |
+| press | Dick Weaver |
 | stage manager | Marnel Sumner |
 
 ## Orchestra

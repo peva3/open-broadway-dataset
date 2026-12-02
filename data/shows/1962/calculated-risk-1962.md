@@ -219,18 +219,54 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
+    - role: "general manager"
+      name: "Clayre Ribner"
+      person_id: "18920"
+    - role: "company manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "associate press representative"
+      name: "Lila Glaser"
+      person_id: "67196"
     - role: "stage manager"
       name: "Martin Ashe"
       person_id: "75211"
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Paul Foley"
       person_id: "87606"
     - role: "Stage Manager"
       name: "Martin Ashe"
       person_id: "75211"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Clayre Ribner"
+      person_id: "18920"
+    - role: "Company Manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Associate Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -374,20 +410,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| Associate Press Representative | Lila Glaser King |
-| Casting | Terry Fay |
-| Company Manager | Edward H Davis |
-| General Manager | Clayre Ribner |
-| Press Representative | Harvey B Sabinson |
 | Producer | Howard Erskine, Joseph Hayes, Roger L Stevens |
-| advertising | Fred Golden |
-| associate press representative | Lila Glaser |
 | associate producer | Lyn Austin |
-| casting | Terry Fay |
-| company manager | Edward H Davis |
-| general manager | Clayre Ribner |
-| press representative | Harvey B Sabinson |
 | producer | Roger L Stevens |
 | producer (by arrangement with) | Peter Bridge |
 
@@ -395,8 +419,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Associate Press Representative | Lila Glaser King |
+| Casting | Terry Fay |
+| Company Manager | Edward H Davis |
+| General Manager | Clayre Ribner |
+| Press Representative | Harvey B Sabinson |
 | Production Stage Manager | Paul Foley |
 | Stage Manager | Martin Ashe |
+| advertising | Fred Golden |
+| associate press representative | Lila Glaser |
+| casting | Terry Fay |
+| company manager | Edward H Davis |
+| general manager | Clayre Ribner |
+| press representative | Harvey B Sabinson |
 | production stage manager | Paul A Foley |
 | stage manager | Martin Ashe |
 

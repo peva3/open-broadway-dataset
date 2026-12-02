@@ -232,9 +232,24 @@ people:
     - role: "production stage manager"
       name: "Garland Lee Thompson"
       person_id: "37613"
+    - role: "press representative"
+      name: "Howard Atlee"
+      person_id: "47351"
     - role: "Production Stage Manager"
       name: "Garland Lee Thompson"
       person_id: "37613"
+    - role: "Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Press Representative"
+      name: "Clarence Alsopp"
+      person_id: "pbp-clarencealsopp"
+    - role: "Press Representative"
+      name: "Charles E. House"
+      person_id: "pbp-charlesehouse"
+    - role: "Press Representative"
+      name: "Chuck Artesona"
+      person_id: "pbp-chuckartesona"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -457,15 +472,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Charles E. House, Chuck Artesona, Clarence Alsopp, Howard Atlee |
-| press representative | Howard Atlee |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Charles E. House, Chuck Artesona, Clarence Alsopp, Howard Atlee |
 | Production Stage Manager | Garland Lee Thompson |
+| press representative | Howard Atlee |
 | production stage manager | Garland Lee Thompson |
 
 ## Orchestra

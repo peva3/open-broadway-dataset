@@ -132,12 +132,27 @@ people:
       name: "Paul Czinner"
       person_id: "87531"
   crew:
+    - role: "press representative"
+      name: "David Tibet"
+      person_id: "22347"
     - role: "stage manager"
       name: "John Sola"
       person_id: "58574"
+    - role: "business manager"
+      name: "SM Handelsman"
+      person_id: "97709"
     - role: "Stage Manager"
       name: "John E Sola"
       person_id: "57357"
+    - role: "Business Manager"
+      name: "Sam Handelsman"
+      person_id: "98100"
+    - role: "Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - role: "Press Representative"
+      name: "David Tibet"
+      person_id: "22347"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -277,18 +292,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Sam Handelsman |
-| Press Representative | David Tibet, Willard Keefe |
 | Producer | Paul Czinner, Robert Reud |
-| business manager | SM Handelsman |
-| press representative | David Tibet |
 | producer | Robert Reud |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Sam Handelsman |
+| Press Representative | David Tibet, Willard Keefe |
 | Stage Manager | John E Sola |
+| business manager | SM Handelsman |
+| press representative | David Tibet |
 | stage manager | John Sola |
 
 ## Orchestra

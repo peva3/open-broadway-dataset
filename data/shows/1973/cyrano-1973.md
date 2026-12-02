@@ -521,6 +521,9 @@ people:
     - role: "production stage manager"
       name: "Robert D Currie"
       person_id: "93951"
+    - role: "press representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
     - role: "Production Stage Manager"
       name: "Robert D Currie"
       person_id: "93951"
@@ -530,6 +533,12 @@ people:
     - role: "Stage Manager"
       name: "Lani Ball"
       person_id: "64594"
+    - role: "Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
+    - role: "Press Representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -782,17 +791,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Gifford / Wallace, Inc., Tom Trenkle |
 | Producer | Richard Gregson |
-| press representative | Tom Trenkle |
 | producer | Richard Gregson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Gifford / Wallace, Inc., Tom Trenkle |
 | Production Stage Manager | Robert D Currie |
 | Stage Manager | Lani Ball, Thomas A Kelly |
+| press representative | Tom Trenkle |
 | production stage manager | Robert D Currie |
 | stage manager | Christopher Kelly |
 

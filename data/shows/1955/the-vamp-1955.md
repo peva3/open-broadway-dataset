@@ -577,6 +577,12 @@ people:
     - role: "stage manager"
       name: "Charles Millang"
       person_id: "16751"
+    - role: "company manager"
+      name: "Emmett Callahan"
+      person_id: "30956"
+    - role: "press representative"
+      name: "Frank Goodman"
+      person_id: "35496"
     - role: "production manager"
       name: "Neil Hartley"
       person_id: "84128"
@@ -589,6 +595,9 @@ people:
     - role: "Stage Manager"
       name: "Clarke Gordon"
       person_id: "18737"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -849,18 +858,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Manuel D Herbert |
-| Press Representative | Frank Goodman |
 | Producer | Alexander Carson, Martin Cohen, Oscar S Lerman |
 | associate producer | Manuel D Herbert |
-| company manager | Emmett Callahan |
-| press representative | Frank Goodman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Frank Goodman |
 | Production Manager | Neil C Hartley |
 | Stage Manager | Charles Millang, Clarke Gordon |
+| company manager | Emmett Callahan |
+| press representative | Frank Goodman |
 | production manager | Neil Hartley |
 | stage manager | Charles Millang |
 

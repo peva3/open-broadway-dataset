@@ -354,6 +354,12 @@ people:
       name: "LaJolla Playhouse"
       person_id: "64469"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Patrick Goodwin"
+      person_id: "87184"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -372,6 +378,39 @@ people:
     - role: "Production Props Supervisor"
       name: "Claire M. Kavanah"
       person_id: "pbp-clairemkavanah"
+    - role: "General Manager"
+      name: "MEP"
+      person_id: "pbp-mep"
+    - role: "General Manager"
+      name: "Carl Flanigan"
+      person_id: "pbp-carlflanigan"
+    - role: "Associate General Manager"
+      name: "Brent McCreary"
+      person_id: "12759"
+    - role: "Company Manager"
+      name: "Dave Ehle"
+      person_id: "21401"
+    - role: "Assistant Company Manager"
+      name: "LaShonda Dixon"
+      person_id: "pbp-lashondadixon"
+    - role: "General Press Representative"
+      name: "grapevine pr"
+      person_id: "pbp-grapevinepr"
+    - role: "Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Press Representative"
+      name: "Chelsea Nachman"
+      person_id: "pbp-chelseanachman"
+    - role: "Press Representative"
+      name: "Amanda Marie Miller"
+      person_id: "pbp-amandamariemiller"
+    - role: "Advertising & Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "General Manager"
+      name: "Alchemy Production Group LLC"
+      person_id: "pbp-alchemyproductiongroupllc"
   orchestra:
     - instrument: "Keyboard"
       performer: "Julie McBride"
@@ -718,22 +757,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Situation Interactive |
-| Assistant Company Manager | LaShonda Dixon |
-| Associate General Manager | Brent McCreary |
-| Casting | Patrick Goodwin, The Telsey Office |
 | Co-Producer | Act Paper Scissors, Andrew &amp; Heather Zuckerman, Andrew Byrnes, BSL Partners, Chandra Jessee, Changed for Good LLC, Cindy Citrone, Colleen Cook, Dave Matthews, David Harari, Eilene Davidson Productions, Fit Via Vi/Eric Gural, Frank Marshall, Howard Tenenbaum/Marc Lippitt, Independent Presenters Network/Sonia Friedman Productions, Jack Lane/Harriet Newman Leve, James L Nederlander, Jayne Baron Sherman, Jeff Chang/Rodrigo Fantini, Jeff Selikoff, Jeremiah J Harris, Jimmy Wilson/Will Carlyon, Kim &amp; Alan Hartman, LaJolla Playhouse, Larry &amp; Jennifer Goichman, Mara Burros Sandler/Tracy Chutorian Semler, Markus Riegler, Michael Cassel Group, Nicole Eisenberg, Nothing Ventured Productions/Rebelle Media, Ori Eisen, Red Yes Studio, Sara Bareilles, Sarah Harmon/Silly Bears Productions, Sharpton Swindal Productions/Anna Gerb, Stacie and Steven Weisbrot, Stephanie March &amp; Dan Benton, Susan Kidd, The Broadway Investor's Club, Tom Tuft, Wendy Gillespie &amp; Karen Tanz |
-| Company Manager | Dave Ehle |
-| General Manager | Alchemy Production Group LLC, Carl Flanigan, MEP |
-| General Press Representative | grapevine pr |
-| Press Representative | Amanda Marie Miller, Chelsea Nachman, Molly Barnett |
 | Producer | Caroline Kaplan, Eva Price, Loudmouth Media, MEP |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Situation Interactive |
+| Assistant Company Manager | LaShonda Dixon |
 | Assistant Stage Manager | Angela Dogani |
+| Associate General Manager | Brent McCreary |
+| Casting | Patrick Goodwin, The Telsey Office |
+| Company Manager | Dave Ehle |
+| General Manager | Alchemy Production Group LLC, Carl Flanigan, MEP |
+| General Press Representative | grapevine pr |
+| Press Representative | Amanda Marie Miller, Chelsea Nachman, Molly Barnett |
 | Production Manager | Aurora Productions, Liza Luxenberg |
 | Production Props Supervisor | Claire M. Kavanah |
 | Production Stage Manager | Julia P Jones |

@@ -644,6 +644,15 @@ people:
       name: "Sammy Lopez"
       person_id: "pbp-sammylopez"
   crew:
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Lindsay Levine"
+      person_id: "pbp-lindsaylevine"
     - role: "Production Stage Manager"
       name: "Mark Dobrow"
       person_id: "74617"
@@ -653,6 +662,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Colyn W. Fiendel"
       person_id: "pbp-colynwfiendel"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "Katie Pope"
+      person_id: "62773"
+    - role: "Assistant Company Manager"
+      name: "Zak Jacobs"
+      person_id: "pbp-zakjacobs"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Melissa Cohen"
+      person_id: "pbp-melissacohen"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
   orchestra:
     - instrument: "Keyboards"
       performer: "Fred Lassen"
@@ -1410,26 +1446,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Zak Jacobs |
 | Associate Producer | Sammy Lopez |
-| Casting | Lindsay Levine, The TRC Company |
-| Company Manager | Katie Pope, Lizbeth Cone |
-| General Manager | The Charlotte Wilcox Company |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Joe Perrotta, Melissa Cohen |
 | Producer | David Lyons, Deep End Productions, Diane &amp; John Kalishman/Alison &amp; John Ferring, Gabrielle Palitz, Independent Presenters Network/Charles &amp; Lisa Siegel, James &amp; Catherine Berges, James L Nederlander, Jane Dubin, Jeff &amp; Ellen Adler, Jeremiah J. Harris &amp; Darren P. Deverna, Michael Palitz, Nancy &amp; Randy Best, Patty Baker, Peter Stern, Roger Horchow, Rosie Gunther McCooe/J. Scott &amp; Sylvia G. Bechtel, Roy Putrino/Heather Shields, Sarah Perot, Terry D. Loftis/Scott D. Huffman, Terry Schnuck, The Shubert Organization, Tom Kirdahy, Tom Smedes |
 | associate producer | Paper Mill Playhouse |
-| casting | Tara Rubin Casting |
 | producer | Tom Smedes |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Zak Jacobs |
 | Assistant Stage Manager | Colyn W. Fiendel |
+| Casting | Lindsay Levine, The TRC Company |
+| Company Manager | Katie Pope, Lizbeth Cone |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Joe Perrotta, Melissa Cohen |
 | Production Stage Manager | Mark Dobrow |
 | Stage Manager | Julia P Jones |
+| casting | Tara Rubin Casting |
 
 ## Orchestra
 

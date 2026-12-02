@@ -291,18 +291,60 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "David Hyslop"
       person_id: "21874"
     - role: "stage manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "press associate"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Shawn M Fertitta"
+      person_id: "99590"
     - role: "Production Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
     - role: "Stage Manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Shawn M Fertitta"
+      person_id: "99590"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -641,19 +683,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Jim Carnahan |
-| Company Manager | Shawn M Fertitta |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
-| Marketing | HHC Marketing |
-| Press Representative | Adrian Bryan Brown, Jim Byk, Juliana Hannett |
 | Producer | Amy Nederlander, Arielle Tepper, Bob Boyett, Eric Falkenstein, Jean Doumanian, National Theatre, Nederlander Presentations Inc, Ostar Productions, Roy Furman, Stephanie P McClelland |
-| advertising | Inc. Spotco |
-| company manager | Shawn M Fertitta |
-| general manager | Ltd. 101 Productions |
-| press associate | Juliana Hannett |
-| press representative | Boneau  Bryan Brown |
 | producer | Boyett Ostar Productions |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -661,8 +691,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jim Carnahan |
+| Company Manager | Shawn M Fertitta |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing | HHC Marketing |
+| Press Representative | Adrian Bryan Brown, Jim Byk, Juliana Hannett |
 | Production Stage Manager | David Hyslop |
 | Stage Manager | Deirdre McCrane |
+| advertising | Inc. Spotco |
+| company manager | Shawn M Fertitta |
+| general manager | Ltd. 101 Productions |
+| press associate | Juliana Hannett |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | David Hyslop |
 | stage manager | Deirdre McCrane |
 

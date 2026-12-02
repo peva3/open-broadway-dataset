@@ -185,12 +185,30 @@ people:
       name: "Katharine Cornell"
       person_id: "62156"
   crew:
+    - role: "press representative"
+      name: "Francis Robinson"
+      person_id: "35075"
+    - role: "general manager"
+      name: "Gertrude Macy"
+      person_id: "40294"
     - role: "stage manager"
       name: "James Neilson"
       person_id: "51964"
+    - role: "company manager"
+      name: "William Tisdale"
+      person_id: "111605"
     - role: "Stage Manager"
       name: "James Neilson"
       person_id: "51964"
+    - role: "General Manager"
+      name: "Gertrude Macy"
+      person_id: "40294"
+    - role: "Company Manager"
+      name: "William G Tisdale"
+      person_id: "110655"
+    - role: "Press Representative"
+      name: "Francis Robinson"
+      person_id: "35075"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -331,13 +349,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William G Tisdale |
-| General Manager | Gertrude Macy |
-| Press Representative | Francis Robinson |
 | Producer | Katharine Cornell |
-| company manager | William Tisdale |
-| general manager | Gertrude Macy |
-| press representative | Francis Robinson |
 | producer | Katharine Cornell |
 | producer (in association with) | Gilbert Miller |
 
@@ -345,7 +357,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William G Tisdale |
+| General Manager | Gertrude Macy |
+| Press Representative | Francis Robinson |
 | Stage Manager | James Neilson |
+| company manager | William Tisdale |
+| general manager | Gertrude Macy |
+| press representative | Francis Robinson |
 | stage manager | James Neilson |
 
 ## Orchestra

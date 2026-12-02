@@ -315,6 +315,21 @@ people:
     - role: "stage manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "company manager"
+      name: "G Eric Muratalla"
+      person_id: "37297"
+    - role: "advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "general manager"
+      name: "Robert Cole Productions"
+      person_id: "93897"
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
@@ -327,6 +342,36 @@ people:
     - role: "Stage Manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "Casting"
+      name: "Bonnie Grisan"
+      person_id: "12420"
+    - role: "General Manager"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "General Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "Company Manager"
+      name: "Eric Muratalla"
+      person_id: "31212"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -706,19 +751,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Casting | Bonnie Grisan, Pat McCorkle |
-| Company Manager | Eric Muratalla |
-| General Manager | Lisa M Poyer, Robert Cole |
-| General Press Representative | Philip+Rinaldi+Publicity |
-| Marketing | HHC Marketing |
-| Press Representative | Barbara Carroll, Philip Rinaldi |
 | Producer | Bill Kenwright |
-| advertising | Jon Bierman |
-| casting | Pat McCorkle |
-| company manager | G Eric Muratalla |
-| general manager | Robert Cole Productions |
-| press representative | Philip+Rinaldi+Publicity |
 | producer | Bill Kenwright |
 | producer (by special arrangement) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -726,9 +759,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Bonnie Grisan, Pat McCorkle |
+| Company Manager | Eric Muratalla |
+| General Manager | Lisa M Poyer, Robert Cole |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Marketing | HHC Marketing |
+| Press Representative | Barbara Carroll, Philip Rinaldi |
 | Production Manager | David Stothard |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Allison Sommers |
+| advertising | Jon Bierman |
+| casting | Pat McCorkle |
+| company manager | G Eric Muratalla |
+| general manager | Robert Cole Productions |
+| press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Susie Cordon |
 | stage manager | Allison Sommers |
 

@@ -204,6 +204,12 @@ people:
     - role: "Stage Manager"
       name: "R Derek Swire"
       person_id: "90648"
+    - role: "General Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "General Press Representative"
+      name: "Chester Fox"
+      person_id: "pbp-chesterfox"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -344,7 +350,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Chester Fox, David Lipsky |
 | Producer | Pygmalion Productions |
 | producer | Pygmalion Productions |
 
@@ -352,6 +357,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Chester Fox, David Lipsky |
 | Production Stage Manager | Joseph Olney |
 | Stage Manager | R Derek Swire |
 | production stage manager | Joseph Olney |

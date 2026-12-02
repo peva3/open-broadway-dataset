@@ -304,6 +304,42 @@ people:
     - role: "Stage Manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "Chicago Casting"
+      name: "Tara Lonzo"
+      person_id: "103085"
+    - role: "General Manager"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "General Manager"
+      name: "Steven Chaikelson"
+      person_id: "101637"
+    - role: "Company Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Marketing"
+      name: "Scott Walton Communications"
+      person_id: "99079"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
@@ -1021,8 +1057,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Jerry Frankel, PACE Theatrical Group, Inc., Roundabout Theatre Company, The Goodman Theatre |
+| Producer | Allan S. Gordon, David Richenthal, Fox Theatricals, Jujamcyn Theaters |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
+| Advertising | Serino Coyne |
 | Casting | Bernard Telsey |
 | Chicago Casting | Tara Lonzo |
 | Company Manager | Lisa M Poyer |
@@ -1030,12 +1072,6 @@ No guest appearances recorded.
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | Scott Walton Communications |
 | Press Representative | Don Summa, Jim Byk, Richard Kornberg, Rick Miramontez |
-| Producer | Allan S. Gordon, David Richenthal, Fox Theatricals, Jujamcyn Theaters |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
 | Production Stage Manager | Jane Grey-Jones, Joseph Drummond |
 | Stage Manager | Philip Cusack, Robert Kellogg |
 

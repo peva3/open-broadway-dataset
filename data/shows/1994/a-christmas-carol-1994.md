@@ -73,7 +73,31 @@ people:
     - role: "Executive Producer"
       name: "Kate Elliott"
       person_id: "62027"
-  crew: []
+  crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Childs Management Corporation"
+      person_id: "17617"
+    - role: "company manager"
+      name: "Mitzi Harder"
+      person_id: "81233"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "General Manager"
+      name: "Childs Management Corporation"
+      person_id: "17617"
+    - role: "Company Manager"
+      name: "Mitzi C Harder"
+      person_id: "81224"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -190,7 +214,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -273,22 +296,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Mitzi C Harder |
 | Executive Producer | Kate Elliott |
-| General Manager | Childs Management Corporation |
-| General Press Representative | Aperture Public Relations |
 | Producer | Terri B. Childs, Timothy Childs |
-| advertising | Inc. Serino Coyne |
-| company manager | Mitzi Harder |
 | executive producer | Kate Elliott |
-| general manager | Childs Management Corporation |
-| general press representative | Boneau  Bryan Brown |
 | producer | Terri+and+Timothy Childs |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Mitzi C Harder |
+| General Manager | Childs Management Corporation |
+| General Press Representative | Aperture Public Relations |
+| advertising | Inc. Serino Coyne |
+| company manager | Mitzi Harder |
+| general manager | Childs Management Corporation |
+| general press representative | Boneau  Bryan Brown |
 
 ## Orchestra
 
@@ -347,7 +371,6 @@ Austinâ€™s hottest holiday tradition returns with new music and surprises! ZACHâ
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 

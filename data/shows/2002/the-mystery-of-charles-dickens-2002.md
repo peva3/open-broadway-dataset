@@ -78,12 +78,51 @@ people:
       name: "Pre-Eminence Ltd."
       person_id: "pbp-preeminenceltd"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "company manager"
+      name: "Mark D Shacket"
+      person_id: "74606"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "General Manager"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "Company Manager"
+      name: "Mark Shacket"
+      person_id: "pbp-markshacket"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Karalee Dawn"
+      person_id: "pbp-karaleedawn"
+    - role: "Marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -259,25 +298,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Mark Shacket |
-| General Manager | Dodger Management Group |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Dodger Marketing |
-| Press Representative | Adrian Bryan Brown, Karalee Dawn, Susanne Tighe |
 | Producer | ACT Productions, ATG Entertainment, Pre-Eminence Ltd. |
-| advertising | Inc. Serino Coyne |
-| company manager | Mark D Shacket |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Dodger Marketing |
-| press representative | Boneau  Bryan Brown |
 | producer | ACT Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Mark Shacket |
+| General Manager | Dodger Management Group |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Press Representative | Adrian Bryan Brown, Karalee Dawn, Susanne Tighe |
 | Production Stage Manager | Frank Hartenstein |
+| advertising | Inc. Serino Coyne |
+| company manager | Mark D Shacket |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Dodger Marketing |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Frank Hartenstein |
 
 ## Orchestra

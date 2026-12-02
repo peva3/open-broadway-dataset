@@ -254,9 +254,24 @@ people:
       name: "Michael Codron"
       person_id: "78543"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Arlene Grayson"
       person_id: "6573"
+    - role: "general press representative"
+      name: "Becky Flora"
+      person_id: "8977"
+    - role: "company manager"
+      name: "Carolyne A Jones"
+      person_id: "15073"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
     - role: "production stage manager"
       name: "Steve Beckler"
       person_id: "101480"
@@ -266,6 +281,27 @@ people:
     - role: "Stage Manager"
       name: "Arlene Grayson"
       person_id: "6573"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Company Manager"
+      name: "Carolyne A Jones"
+      person_id: "15073"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "Becky Flora"
+      person_id: "8977"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -505,25 +541,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Johnson Liff Associates |
-| Company Manager | Carolyne A Jones |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| General Press Representative | Becky Flora, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Producer | Elizabeth I McCann, James M Nederlander, Michael Codron, Nelle Nugent, Warner Theatre Productions, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Johnson Liff Associates |
-| company manager | Carolyne A Jones |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Becky Flora |
 | producer | Nelle Nugent |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| Company Manager | Carolyne A Jones |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Becky Flora, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Arlene Grayson |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Johnson Liff Associates |
+| company manager | Carolyne A Jones |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Becky Flora |
 | production stage manager | Steve Beckler |
 | stage manager | Arlene Grayson |
 

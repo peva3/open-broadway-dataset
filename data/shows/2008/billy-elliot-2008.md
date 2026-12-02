@@ -819,15 +819,60 @@ people:
       name: "Sally Greene"
       person_id: "pbp-sallygreene"
   crew:
+    - role: "marketing"
+      name: "Allied Live"
+      person_id: "3854"
+    - role: "assistant company manager"
+      name: "Ashley Berman"
+      person_id: "7467"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "production stage manager"
       name: "Bonnie L Becker"
       person_id: "12426"
+    - role: "associate company manager"
+      name: "Carol Oune"
+      person_id: "14794"
     - role: "assistant stage manager"
       name: "Charlene Speyerer"
       person_id: "15846"
     - role: "stage manager"
       name: "Charles Underhill"
       person_id: "17069"
+    - role: "general manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "company manager"
+      name: "Gregg Arst"
+      person_id: "41927"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "\"Expressing Yourself\" Dancer"
+      name: "Kevin Bernard"
+      person_id: "63592"
+    - role: "\"Expressing Yourself\" Dancer"
+      name: "Grady McLeod Bowman"
+      person_id: "41753"
+    - role: "\"Expressing Yourself\" Dancer"
+      name: "Jeff Kready"
+      person_id: "54191"
+    - role: "\"Expressing Yourself\" Dancer"
+      name: "Stephanie Kurtzuba"
+      person_id: "101149"
+    - role: "\"Expressing Yourself\" Dancer"
+      name: "David Larsen"
+      person_id: "21961"
+    - role: "\"Expressing Yourself\" Dancer"
+      name: "Darrell Grand Moultrie"
+      person_id: "21314"
+    - role: "\"Expressing Yourself\" Dancer"
+      name: "Jamie Torcellini"
+      person_id: "52365"
+    - role: "\"Expressing Yourself\" Dancer"
+      name: "Grant Turner"
+      person_id: "41833"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
@@ -840,6 +885,51 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mary Kathryn Flynt"
       person_id: "75948"
+    - role: "UK Children's Casting/International Consultant"
+      name: "Jessica Ronane"
+      person_id: "pbp-jessicaronane"
+    - role: "UK Casting/Haydn Gwynne"
+      name: "Pippa Ailion"
+      person_id: "pbp-pippaailion"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "General Manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "Company Manager"
+      name: "Gregg Arst"
+      person_id: "41927"
+    - role: "Associate Company Manager"
+      name: "Carol M. Oune"
+      person_id: "pbp-carolmoune"
+    - role: "Assistant Company Manager"
+      name: "Ashley Berman"
+      person_id: "7467"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Michelle Bergmann"
+      person_id: "pbp-michellebergmann"
+    - role: "Marketing"
+      name: "Allied Live"
+      person_id: "3854"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Stage Manager"
       name: "Scott Rowen"
       person_id: "99050"
@@ -849,6 +939,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andrew C. Gottlieb"
       person_id: "pbp-andrewcgottlieb"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Emily McGill"
+      person_id: "pbp-emilymcgill"
+    - role: "Advertising/Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "trumpet 3/flugelhorn/cornet"
       performer: "Alex Holton"
@@ -2343,29 +2445,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| "Expressing Yourself" Dancer | Darrell Grand Moultrie, David Larsen, Grady McLeod Bowman, Grant Turner, Jamie Torcellini, Jeff Kready, Kevin Bernard, Stephanie Kurtzuba |
-| Advertising | SpotCo |
-| Advertising/Marketing | AKA |
-| Assistant Company Manager | Ashley Berman |
-| Associate Company Manager | Carol M. Oune |
-| Company Manager | Gregg Arst |
 | Executive Producer | Angela Morrison, David Furnish |
-| General Manager | Bespoke Theatricals, Devin Keudell, Nina Lannan Associates |
-| General Press Representative | Barlow Hartman, The Hartman Group |
-| Interactive Marketing | Situation Interactive |
-| Marketing | Allied Live |
-| Press Representative | Emily McGill, John Barlow, Juliana Hannett, Michael Hartman, Michelle Bergmann |
 | Producer | Eric Fellner, Jon Finn, Sally Greene, The Old Vic Theatre, Tim Bevan, Universal Theatrical Group, Working Title Films |
-| UK Casting/Haydn Gwynne | Pippa Ailion |
-| UK Children's Casting/International Consultant | Jessica Ronane |
-| advertising | Inc. Spotco |
-| assistant company manager | Ashley Berman |
-| associate company manager | Carol Oune |
-| company manager | Gregg Arst |
 | executive producer | Angela Morrison |
-| general manager | Devin Keudell |
-| marketing | Allied Live |
-| press representative | Barlow Hartman Public Relations |
 | producer | Old Vic |
 | producer (in association with) | The Weinstein Company |
 
@@ -2373,10 +2455,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| "Expressing Yourself" Dancer | Darrell Grand Moultrie, David Larsen, Grady McLeod Bowman, Grant Turner, Jamie Torcellini, Jeff Kready, Kevin Bernard, Stephanie Kurtzuba |
+| Advertising | SpotCo |
+| Advertising/Marketing | AKA |
+| Assistant Company Manager | Ashley Berman |
 | Assistant Stage Manager | Andrew C. Gottlieb, Charlene Speyerer, Mary Kathryn Flynt, Scott Rowen |
+| Associate Company Manager | Carol M. Oune |
+| Company Manager | Gregg Arst |
+| General Manager | Bespoke Theatricals, Devin Keudell, Nina Lannan Associates |
+| General Press Representative | Barlow Hartman, The Hartman Group |
+| Interactive Marketing | Situation Interactive |
+| Marketing | Allied Live |
+| Press Representative | Emily McGill, John Barlow, Juliana Hannett, Michael Hartman, Michelle Bergmann |
 | Production Stage Manager | Bonnie L Becker |
 | Stage Manager | Charles Underhill, Scott Rowen |
+| UK Casting/Haydn Gwynne | Pippa Ailion |
+| UK Children's Casting/International Consultant | Jessica Ronane |
+| advertising | Inc. Spotco |
+| assistant company manager | Ashley Berman |
 | assistant stage manager | Charlene Speyerer |
+| associate company manager | Carol Oune |
+| company manager | Gregg Arst |
+| general manager | Devin Keudell |
+| marketing | Allied Live |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Bonnie L Becker |
 | stage manager | Charles Underhill |
 

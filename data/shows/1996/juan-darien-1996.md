@@ -408,15 +408,30 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "company manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "stage manager"
       name: "Jeff Lee"
       person_id: "54195"
+    - role: "lct press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
     - role: "assistant stage manager"
       name: "\"Doc\" Steve Zorthian"
       person_id: "101463"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -429,6 +444,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Steve \"Doc\" Zorthian"
       person_id: "pbp-stevedoczorthian"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Assistant General Manager"
+      name: "Andrew Flatt"
+      person_id: "4698"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "LCT Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
     - role: "Stage Manager"
       name: "Theresa Bailey"
       person_id: "104230"
@@ -905,29 +938,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Assistant General Manager | Andrew Flatt |
-| Casting | Jay Binder |
-| Company Manager | Edward J Nelson |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT Press Representative | Philip Rinaldi |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| casting | Jay Binder |
-| company manager | Edward J Nelson |
-| lct general manager | Steven C Callahan |
-| lct press representative | Philip Rinaldi |
 | producer (in association with) | Music Theatre Group |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant General Manager | Andrew Flatt |
 | Assistant Stage Manager | Elizabeth Burgess, Steve "Doc" Zorthian |
+| Casting | Jay Binder |
+| Company Manager | Edward J Nelson |
+| LCT General Manager | Steven C Callahan |
+| LCT Press Representative | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Jeff Lee, Theresa Bailey |
+| advertising | Russek Advertising |
 | assistant stage manager | "Doc" Steve Zorthian |
+| casting | Jay Binder |
+| company manager | Edward J Nelson |
+| lct general manager | Steven C Callahan |
+| lct press representative | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
 | stage manager | Jeff Lee |
 

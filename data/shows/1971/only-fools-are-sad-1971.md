@@ -161,6 +161,9 @@ people:
     - role: "stage manager"
       name: "Boaz Ben Zion"
       person_id: "11913"
+    - role: "press representative"
+      name: "David Lipsky"
+      person_id: "21997"
     - role: "production stage manager"
       name: "Marko Bechar"
       person_id: "74861"
@@ -176,6 +179,9 @@ people:
     - role: "Stage Manager"
       name: "Boaz Ben Zion"
       person_id: "11913"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -313,18 +319,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Lipsky |
 | Producer | Yaacov Agmon |
-| press representative | David Lipsky |
 | producer | Yaacov Agmon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Lipsky |
 | Production Manager | Naomi Schilo |
 | Production Stage Manager | Marko Bechar |
 | Stage Manager | Boaz Ben Zion |
+| press representative | David Lipsky |
 | production manager | Naomi Schilo |
 | production stage manager | Marko Bechar |
 | stage manager | Boaz Ben Zion |

@@ -152,12 +152,30 @@ people:
       name: "Jacob Jacobs"
       person_id: "50878"
   crew:
+    - role: "general manager"
+      name: "Joseph R Burstin"
+      person_id: "59935"
     - role: "stage manager"
       name: "Mordecai Yachson"
       person_id: "81781"
+    - role: "company manager"
+      name: "Rose Goldstein"
+      person_id: "96117"
+    - role: "press representative"
+      name: "William Mercur"
+      person_id: "111172"
     - role: "Stage Manager"
       name: "Mordecai Yachson"
       person_id: "81781"
+    - role: "General Manager"
+      name: "Joseph R Burstin"
+      person_id: "59935"
+    - role: "Company Manager"
+      name: "Rose Goldstein"
+      person_id: "96117"
+    - role: "Press Representative"
+      name: "William Mercur"
+      person_id: "111172"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -295,19 +313,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Rose Goldstein |
-| General Manager | Joseph R Burstin |
-| Press Representative | William Mercur |
 | Producer | Jacob Jacobs |
-| company manager | Rose Goldstein |
-| general manager | Joseph R Burstin |
-| press representative | William Mercur |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Rose Goldstein |
+| General Manager | Joseph R Burstin |
+| Press Representative | William Mercur |
 | Stage Manager | Mordecai Yachson |
+| company manager | Rose Goldstein |
+| general manager | Joseph R Burstin |
+| press representative | William Mercur |
 | stage manager | Mordecai Yachson |
 
 ## Orchestra

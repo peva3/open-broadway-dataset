@@ -590,18 +590,30 @@ people:
       name: "Vinton Freedley"
       person_id: "107518"
   crew:
+    - role: "general manager"
+      name: "Harry Bryant"
+      person_id: "43798"
     - role: "stage manager"
       name: "Harry Howell"
       person_id: "44065"
     - role: "assistant stage manager"
       name: "Jack Raymond"
       person_id: "50589"
+    - role: "press representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
     - role: "Stage Manager"
       name: "Harry Howell"
       person_id: "44065"
     - role: "Assistant Stage Manager"
       name: "Jack Raymond"
       person_id: "50589"
+    - role: "General Manager"
+      name: "Harry Bryant"
+      person_id: "43798"
+    - role: "Press"
+      name: "Karl N Bernstein"
+      person_id: "61920"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -815,11 +827,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Harry Bryant |
-| Press | Karl N Bernstein |
 | Producer | Alex A Aarons, Vinton Freedley |
-| general manager | Harry Bryant |
-| press representative | Karl N Bernstein |
 | producer | Vinton Freedley |
 
 ## Stage Crew
@@ -827,8 +835,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jack Raymond |
+| General Manager | Harry Bryant |
+| Press | Karl N Bernstein |
 | Stage Manager | Harry Howell |
 | assistant stage manager | Jack Raymond |
+| general manager | Harry Bryant |
+| press representative | Karl N Bernstein |
 | stage manager | Harry Howell |
 
 ## Orchestra

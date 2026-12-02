@@ -643,18 +643,36 @@ people:
       name: "The Pelican Group"
       person_id: "pbp-thepelicangroup"
   crew:
+    - role: "general manager"
+      name: "Allan Williams"
+      person_id: "3730"
     - role: "stage manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "associate company manager"
+      name: "Christopher D'Angelo"
+      person_id: "18053"
+    - role: "general press representative"
+      name: "Don Summa"
+      person_id: "24116"
     - role: "assistant stage manager"
       name: "Jenny Slattery"
       person_id: "54674"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "company manager"
+      name: "Laura Kirspel"
+      person_id: "64947"
     - role: "production stage manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -667,6 +685,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jennifer Slattery"
       person_id: "pbp-jenniferslattery"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Company Manager"
+      name: "Laura Kirspel"
+      person_id: "64947"
+    - role: "Associate Company Manager"
+      name: "Christopher D'Angelo"
+      person_id: "18053"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Alyssa Hart"
+      person_id: "pbp-alyssahart"
+    - role: "Press Representative"
+      name: "Billy Zavelson"
+      person_id: "11641"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "trumpet/flugelhorn"
       performer: "Brian O'Flaherty"
@@ -1267,22 +1321,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Christopher D'Angelo |
-| Casting | Telsey + Company |
-| Company Manager | Laura Kirspel |
-| General Manager | Alan Wasser, Allan Williams |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Marketing | HHC Marketing |
 | Music Producer | Steven M Gold |
-| Press Representative | Alyssa Hart, Billy Zavelson, Don Summa, Richard Kornberg |
 | Producer | Adam Epstein, Adam S. Gordon, Allan S. Gordon, Anne Caruso, Brian Grazer, Elan McAllister, James P. MacGilvray, Latitude Link, The Pelican Group, Universal Theatrical Group |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Christopher D'Angelo |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Laura Kirspel |
-| general manager | Allan Williams |
-| general press representative | Don Summa |
 | music producer | Steven M Gold |
 | producer | Universal Pictures |
 | producer (in association with) | Philip Morgaman |
@@ -1291,11 +1331,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Jennifer Slattery |
+| Associate Company Manager | Christopher D'Angelo |
+| Casting | Telsey + Company |
+| Company Manager | Laura Kirspel |
+| General Manager | Alan Wasser, Allan Williams |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | HHC Marketing |
+| Press Representative | Alyssa Hart, Billy Zavelson, Don Summa, Richard Kornberg |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Rolt Smith |
 | Stage Manager | Andrea Saraffian |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Jenny Slattery |
+| associate company manager | Christopher D'Angelo |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Laura Kirspel |
+| general manager | Allan Williams |
+| general press representative | Don Summa |
 | production manager | Juniper Street Productions |
 | production stage manager | Rolt Smith |
 | stage manager | Andrea O Saraffian |

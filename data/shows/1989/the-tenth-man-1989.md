@@ -279,9 +279,15 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "company manager"
+      name: "Lynn Landis"
+      person_id: "70447"
     - role: "production stage manager"
       name: "Maureen F Gibson"
       person_id: "77067"
+    - role: "lct general press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -294,6 +300,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Pittu"
       person_id: "22143"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Company Manager"
+      name: "Lynn Landis"
+      person_id: "70447"
+    - role: "LCT General Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -514,13 +529,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Lynn Landis |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Merle Debuskey |
 | Producer | Lincoln Center Theater |
-| company manager | Lynn Landis |
-| lct general press agent | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -528,10 +538,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Pittu |
+| Company Manager | Lynn Landis |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Maureen F Gibson |
 | Stage Manager | Fredric H Orner |
 | assistant stage manager | David Pittu |
+| company manager | Lynn Landis |
+| lct general press agent | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Maureen F Gibson |
 | stage manager | Fredric H Orner |

@@ -624,6 +624,12 @@ people:
     - role: "assistant production manager"
       name: "Al Eben"
       person_id: "1566"
+    - role: "press representative"
+      name: "Lee Mason"
+      person_id: "65667"
+    - role: "Press Representative"
+      name: "Lee Mason"
+      person_id: "65667"
     - role: "General Production Manager"
       name: "S Syrjala"
       person_id: "97679"
@@ -844,9 +850,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lee Mason |
 | Producer | Labor Stage Inc |
-| press representative | Lee Mason |
 
 ## Stage Crew
 
@@ -854,7 +858,9 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Production Manager | Al Eben |
 | General Production Manager | S Syrjala |
+| Press Representative | Lee Mason |
 | assistant production manager | Al Eben |
+| press representative | Lee Mason |
 
 ## Orchestra
 

@@ -301,9 +301,24 @@ people:
       name: "Louis S. Goldman"
       person_id: "pbp-louissgoldman"
   crew:
+    - role: "general press representative"
+      name: "Abby Hirsch"
+      person_id: "535"
+    - role: "general manager"
+      name: "Diana Shumlin"
+      person_id: "23320"
+    - role: "press representative"
+      name: "Ellen Rosenberg"
+      person_id: "29997"
     - role: "assistant stage manager"
       name: "Louis Pulvino"
       person_id: "69231"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "company manager"
+      name: "Paul Groll"
+      person_id: "87651"
     - role: "production stage manager"
       name: "Richard Thayer"
       person_id: "93193"
@@ -313,6 +328,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Louis Pulvino"
       person_id: "69231"
+    - role: "General Manager"
+      name: "Diana Shumlin"
+      person_id: "23320"
+    - role: "Company Manager"
+      name: "Paul Groll"
+      person_id: "87651"
+    - role: "General Press Representative"
+      name: "Abby Quinn Hirsch"
+      person_id: "542"
+    - role: "Press Representative"
+      name: "Ellen Rosenberg"
+      person_id: "29997"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -475,17 +505,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones |
-| Company Manager | Paul Groll |
-| General Manager | Diana Shumlin |
-| General Press Representative | Abby Quinn Hirsch |
-| Press Representative | Ellen Rosenberg |
 | Producer | Louis S. Goldman, Seymour Vall |
-| advertising | Mike Mones |
-| company manager | Paul Groll |
-| general manager | Diana Shumlin |
-| general press representative | Abby Hirsch |
-| press representative | Ellen Rosenberg |
 | producer | Seymour Vall |
 | producer (in association with) | Bjorn I Swanstrom |
 
@@ -493,9 +513,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones |
 | Assistant Stage Manager | Louis Pulvino |
+| Company Manager | Paul Groll |
+| General Manager | Diana Shumlin |
+| General Press Representative | Abby Quinn Hirsch |
+| Press Representative | Ellen Rosenberg |
 | Production Stage Manager | Richard Thayer |
+| advertising | Mike Mones |
 | assistant stage manager | Louis Pulvino |
+| company manager | Paul Groll |
+| general manager | Diana Shumlin |
+| general press representative | Abby Hirsch |
+| press representative | Ellen Rosenberg |
 | production stage manager | Richard Thayer |
 
 ## Orchestra

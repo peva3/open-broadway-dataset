@@ -132,9 +132,15 @@ people:
     - role: "production stage manager"
       name: "Jake Hamilton"
       person_id: "51093"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "Production Stage Manager"
       name: "Jake Hamilton"
       person_id: "51093"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -274,17 +280,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Sidney Lanier |
-| General Manager | Roy A Somlyo |
 | Producer | Alexander H Cohen |
 | associate producer | Sidney Lanier |
-| general manager | Roy A Somlyo |
 | producer | Alexander H Cohen |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Roy A Somlyo |
 | Production Stage Manager | Jake Hamilton |
+| general manager | Roy A Somlyo |
 | production stage manager | Jake Hamilton |
 
 ## Orchestra

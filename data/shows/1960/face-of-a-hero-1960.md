@@ -199,6 +199,9 @@ people:
     - role: "production stage manager"
       name: "Harry L Young"
       person_id: "44149"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "stage manager"
       name: "Louis Criss"
       person_id: "69028"
@@ -208,6 +211,9 @@ people:
     - role: "Stage Manager"
       name: "Louis Criss"
       person_id: "69028"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -349,17 +355,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson |
 | Producer | Lester Osterman Jr. |
-| press representative | Harvey B Sabinson |
 | producer | Lester Osterman Jr. |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson |
 | Production Stage Manager | Harry Young |
 | Stage Manager | Louis Criss |
+| press representative | Harvey B Sabinson |
 | production stage manager | Harry L Young |
 | stage manager | Louis Criss |
 

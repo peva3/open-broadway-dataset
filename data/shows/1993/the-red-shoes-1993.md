@@ -670,6 +670,15 @@ people:
       name: "The Broadway Fund"
       person_id: "103701"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
     - role: "stage manager"
       name: "Frank Lombardi"
       person_id: "35687"
@@ -679,6 +688,12 @@ people:
     - role: "assistant stage manager"
       name: "Richard Hester"
       person_id: "92816"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -688,6 +703,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Hester"
       person_id: "92816"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Press Representative"
+      name: "Frimark &amp; Thibodeau Associates"
+      person_id: "pbp-frimarkampthibodeauassociates"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "cello"
       performer: "Beverly Lauridsen"
@@ -1149,19 +1179,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Jujamcyn Theaters, The Broadway Fund |
-| Casting | Hughes / Moss Casting |
-| Company Manager | Bruce Klinger |
-| General Manager | Robert Kamlot |
-| Press Representative | Frimark &amp; Thibodeau Associates |
 | Producer | Martin Starger |
-| advertising | Inc. Serino Coyne |
 | associate producer | The Broadway Fund |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Bruce Klinger |
-| general manager | Robert Kamlot |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Martin Starger |
 | producer (in association with) | James M Nederlander |
 
@@ -1169,10 +1189,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Richard Hester |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Bruce Klinger |
+| General Manager | Robert Kamlot |
+| Press Representative | Frimark &amp; Thibodeau Associates |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Frank Lombardi |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Richard Hester |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Bruce Klinger |
+| general manager | Robert Kamlot |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Martin Gold |
 | stage manager | Frank Lombardi |
 

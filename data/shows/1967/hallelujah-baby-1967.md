@@ -369,15 +369,39 @@ people:
     - role: "stage manager"
       name: "Ernest Austin"
       person_id: "31444"
+    - role: "company manager"
+      name: "James Awe"
+      person_id: "51166"
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "press representative"
+      name: "Violet Welles"
+      person_id: "107733"
+    - role: "general manager"
+      name: "Walter Fried"
+      person_id: "109066"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
     - role: "Stage Manager"
       name: "Ernest Austin"
       person_id: "31444"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Company Manager"
+      name: "James Awe"
+      person_id: "51166"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -827,21 +851,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | James Awe |
-| General Manager | Walter Fried |
-| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
 | Producer | Albert Selden, Hal James, Harry Rigby, Jane C Nussbaum |
-| company manager | James Awe |
-| general manager | Walter Fried |
-| press representative | Violet Welles |
 | producer | Albert W Selden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | James Awe |
+| General Manager | Walter Fried |
+| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Ernest Austin |
+| company manager | James Awe |
+| general manager | Walter Fried |
+| press representative | Violet Welles |
 | production stage manager | James Gelb |
 | stage manager | Ernest Austin |
 

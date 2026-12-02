@@ -189,9 +189,21 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "company manager"
+      name: "G Warren McClane"
+      person_id: "37392"
     - role: "stage manager"
       name: "Marc Schlackman"
       person_id: "72054"
+    - role: "general manager"
+      name: "Martha Mason"
+      person_id: "75126"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -201,6 +213,21 @@ people:
     - role: "Stage Manager"
       name: "Marc Schlackman"
       person_id: "72054"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Martha Mason"
+      person_id: "75126"
+    - role: "Company Manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -365,16 +392,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Fran Kumin, Meg Simon |
 | Co - Producer | Bernard Gersten |
-| Company Manager | G Warren McClane |
-| General Manager | Martha Mason |
-| General Press Representative | Merle Debuskey |
 | Producer | Alexander H Cohen, Hildy Parks |
-| casting | Meg Simon |
-| company manager | G Warren McClane |
-| general manager | Martha Mason |
-| general press representative | Merle Debuskey |
 | producer | Hildy Parks |
 | producer (co-producer) | Bernard Gersten |
 
@@ -382,8 +401,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | G Warren McClane |
+| General Manager | Martha Mason |
+| General Press Representative | Merle Debuskey |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Marc Schlackman |
+| casting | Meg Simon |
+| company manager | G Warren McClane |
+| general manager | Martha Mason |
+| general press representative | Merle Debuskey |
 | production stage manager | Robert L Borod |
 | stage manager | Marc Schlackman |
 

@@ -626,6 +626,12 @@ people:
       name: "Cynthia J. Tong"
       person_id: "pbp-cynthiajtong"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Jason Thinger"
+      person_id: "pbp-jasonthinger"
     - role: "Production Stage Manager"
       name: "Johnny Milani"
       person_id: "58959"
@@ -638,6 +644,54 @@ people:
     - role: "Assistant Stage Manager"
       name: "Veronica Lee"
       person_id: "pbp-veronicalee"
+    - role: "Company Manager"
+      name: "Marc Borsak"
+      person_id: "71983"
+    - role: "Associate Company Manager"
+      name: "Eric Armstrong"
+      person_id: "pbp-ericarmstrong"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Alex Seeley"
+      person_id: "pbp-alexseeley"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Nicolette Carcaldi"
+      person_id: "pbp-nicolettecarcaldi"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing Direction"
+      name: "Brand Nexus"
+      person_id: "pbp-brandnexus"
+    - role: "Marketing Direction"
+      name: "Michele Groner"
+      person_id: "pbp-michelegroner"
+    - role: "Assistant General Manager"
+      name: "Jose Rodriguez Marmol"
+      person_id: "pbp-joserodriguezmarmol"
+    - role: "Assistant General Manager"
+      name: "Connor Norton"
+      person_id: "pbp-connornorton"
+    - role: "Assistant General Manager"
+      name: "Sam Levine"
+      person_id: "pbp-samlevine"
+    - role: "Assistant General Manager"
+      name: "Laura Kay"
+      person_id: "pbp-laurakay"
   orchestra:
     - instrument: "Keyboard"
       performer: "Caleb Hoyer"
@@ -1662,17 +1716,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant General Manager | Connor Norton, Jose Rodriguez Marmol, Laura Kay, Sam Levine |
-| Associate Company Manager | Eric Armstrong |
-| Casting | Jason Thinger, Jim Carnahan |
 | Co-Producer | 42nd.club/Beards on Broadway, AGL Productions/Brad Blume, ATG Entertainment, Branden Grimmett/DMQR Productions, Christen James/Gregory Carroll, Colin Callender, Concord Theatricals, Craig Balsam, Creative Partners Productions, Crossroads Live, Cue to Cue Productions/Roy Putrino, Dale Franzen/Henry R. Muñoz III, Deborah Green/Christina Mattsson, Edgewood/Silva Theatrical Group, Elliott Cornelious/SunnySpot Productions, Eric Passmore, Gilbert and DeeDee Garcia/Sue Vaccaro, Hunter Arnold/Red Mountain Theatre, James L Nederlander, Jamie deRoy/Janet and Marvin Rosen, Jay Alix &amp; Una Jackman, Jessica R Jenen, John Gore Organization, Linda Bernstein Rubin, MGM On Stage, Marguerite Steed Hoffman, Networks Presentations/Lamar Richardson, Peter May, Playing Field, Richard D. Batchelder, Jr., RileyFan, Ron Simons/Adam Zell, Santino DeAngelo/Cynthia J. Tong, Seriff Productions LLC, ShivHans Pictures, SilverHopkins+/Hunter Johnson, Stephanie P McClelland, Thomas Swayne, Waiting in the Wings Productions, Wendy Federman &amp; Heni Koenigsberg |
-| Company Manager | Marc Borsak |
 | Executive Producer | Chartoff-Winkler Productions |
-| General Press Representative | Polk &amp; Co. |
-| Marketing | AKA |
-| Marketing Direction | Brand Nexus, Michele Groner |
-| Press Representative | Alex Seeley, Colgan McNeil, Matt Polk, Nicolette Carcaldi, Wayne Wolfe |
 | Producer | Sonia Friedman Productions, Tom Kirdahy |
 | Senior Associate Producer for Sonia Friedman Productions | Thomas Swayne |
 | Senior Associate Producer for Tom Kirdahy Productions | Cynthia J. Tong |
@@ -1681,7 +1726,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant General Manager | Connor Norton, Jose Rodriguez Marmol, Laura Kay, Sam Levine |
 | Assistant Stage Manager | Jereme Kyle Lewis, Veronica Lee |
+| Associate Company Manager | Eric Armstrong |
+| Casting | Jason Thinger, Jim Carnahan |
+| Company Manager | Marc Borsak |
+| General Press Representative | Polk &amp; Co. |
+| Marketing | AKA |
+| Marketing Direction | Brand Nexus, Michele Groner |
+| Press Representative | Alex Seeley, Colgan McNeil, Matt Polk, Nicolette Carcaldi, Wayne Wolfe |
 | Production Stage Manager | Johnny Milani |
 | Stage Manager | Libby Unsworth |
 

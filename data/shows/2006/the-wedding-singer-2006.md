@@ -621,6 +621,15 @@ people:
       name: "Mark Kaufman"
       person_id: "74684"
   crew:
+    - role: "associate company manager"
+      name: "Beverly Edwards"
+      person_id: "10930"
+    - role: "press representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "company manager"
+      name: "Edward Nelson"
+      person_id: "28171"
     - role: "assistant stage manager"
       name: "Janet Takami"
       person_id: "52955"
@@ -633,6 +642,12 @@ people:
     - role: "production stage manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general manager"
+      name: "The Charlotte Wilcox"
+      person_id: "103713"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -645,6 +660,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Janet Takami"
       person_id: "52955"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "Associate Company Manager"
+      name: "Beverly Edwards"
+      person_id: "10930"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Carrie Friedman"
+      person_id: "pbp-carriefriedman"
+    - role: "Marketing"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "reeds"
       performer: "Clifford Lyons"
@@ -1439,22 +1484,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Beverly Edwards |
-| Casting | Bernard Telsey |
-| Company Manager | Edward J Nelson |
 | Executive Producer | Mark Kaufman |
-| General Manager | The Charlotte Wilcox Company |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Marketing | The Araca Group |
-| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg |
 | Producer | Douglas L. Meyer, JAM Theatricals, James D Stern, Margo Lion, New Line Cinema, Rick Steiner, Roy Furman, The Araca Group, The Osher, Staton, Bell Mayerson Group |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Beverly Edwards |
-| company manager | Edward Nelson |
 | executive producer | Mark Kaufman |
-| general manager | The Charlotte Wilcox |
-| press representative | Don Summa |
 | producer | JAM Theatricals |
 | producer (in association with) | Gary Winnick |
 
@@ -1462,11 +1494,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Janet Takami |
+| Associate Company Manager | Beverly Edwards |
+| Casting | Bernard Telsey |
+| Company Manager | Edward J Nelson |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | The Araca Group |
+| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Rolt Smith |
 | Stage Manager | Julie Baldauff |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Janet Takami |
+| associate company manager | Beverly Edwards |
+| company manager | Edward Nelson |
+| general manager | The Charlotte Wilcox |
+| press representative | Don Summa |
 | production manager | Juniper Street Productions |
 | production stage manager | Rolt Smith |
 | stage manager | Julie Baldauff |

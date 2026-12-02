@@ -269,18 +269,42 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "stage manager"
       name: "Claudia Wilkens"
       person_id: "18868"
+    - role: "company manager"
+      name: "Gino Giglio"
+      person_id: "40644"
+    - role: "general manager"
+      name: "Helen L Nickerson"
+      person_id: "45340"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "Stage Manager"
       name: "Claudia Wilkens"
       person_id: "18868"
+    - role: "General Manager"
+      name: "Helen L Nickerson"
+      person_id: "45340"
+    - role: "Company Manager"
+      name: "Gino Giglio"
+      person_id: "40644"
+    - role: "General Press Representative"
+      name: "Solters &amp; Roskin, Inc."
+      person_id: "pbp-soltersamproskininc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -522,15 +546,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Company Manager | Gino Giglio |
-| General Manager | Helen L Nickerson |
-| General Press Representative | Solters &amp; Roskin, Inc. |
 | Producer | David Merrick, The John F. Kennedy Center for the Performing Arts |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Gino Giglio |
-| general manager | Helen L Nickerson |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | David Merrick |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -538,8 +554,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Gino Giglio |
+| General Manager | Helen L Nickerson |
+| General Press Representative | Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Claudia Wilkens |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Gino Giglio |
+| general manager | Helen L Nickerson |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Alan Hall |
 | stage manager | Claudia Wilkens |
 

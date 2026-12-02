@@ -514,9 +514,27 @@ people:
       name: "Stewart F Lane"
       person_id: "101750"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "production stage manager"
       name: "David Taylor"
       person_id: "22335"
+    - role: "company manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "general press representative"
+      name: "Merle Debuskey Associates"
+      person_id: "78262"
     - role: "stage manager"
       name: "Robert LoBianco"
       person_id: "94434"
@@ -529,6 +547,27 @@ people:
     - role: "Stage Manager"
       name: "TL Boston"
       person_id: "102893"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Company Manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "General Press Representative"
+      name: "Merle Debuskey Associates"
+      person_id: "78262"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Press Representative"
+      name: "Diane Judge"
+      person_id: "23385"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "Production Stage Manager"
       name: "Robert V Straus"
       person_id: "94920"
@@ -954,28 +993,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Hughes / Moss Casting |
-| Company Manager | G Warren McClane |
-| General Manager | Marvin A. Krauss Associates |
-| General Press Representative | Merle Debuskey Associates |
-| Press Representative | Diane Judge, Leo Stern |
 | Producer | Carole Shorenstein Hays, Claire Nichtern, David Landay, James M Nederlander, Lawrence Kasha, Stewart F Lane, Warner Theatre Productions, Inc. |
-| advertising | Ash  LeDonne |
 | assistant to the producer | Donald Martocchio |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | G Warren McClane |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Merle Debuskey Associates |
-| press representative | Leo Stern |
 | producer | Carole J Shorenstein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Hughes / Moss Casting |
+| Company Manager | G Warren McClane |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Merle Debuskey Associates |
+| Press Representative | Diane Judge, Leo Stern |
 | Production Stage Manager | David Taylor, Robert V Straus |
 | Stage Manager | Robert LoBianco, TL Boston |
+| advertising | Ash  LeDonne |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | G Warren McClane |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Merle Debuskey Associates |
+| press representative | Leo Stern |
 | production stage manager | David Taylor |
 | stage manager | Robert LoBianco |
 

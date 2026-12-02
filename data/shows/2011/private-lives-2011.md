@@ -224,6 +224,24 @@ people:
     - role: "Stage Manager"
       name: "Olivia Roberts"
       person_id: "pbp-oliviaroberts"
+    - role: "Company Manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -441,10 +459,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Company Manager | Cathy Kwon |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod |
 | Producer | David Mirvish, Duncan C Weldon, Paul Elliott, Sonia Friedman Productions, Terri B. Childs, Theatre Royal Bath, Timothy Childs, William O.S. Ballard |
 | producer | Duncan C Weldon |
 
@@ -452,6 +466,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Company Manager | Cathy Kwon |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod |
 | Production Manager | Patrick Molony |
 | Production Stage Manager | Howard Jepson |
 | Stage Manager | Olivia Roberts |

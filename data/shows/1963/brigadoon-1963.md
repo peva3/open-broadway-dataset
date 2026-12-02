@@ -592,12 +592,18 @@ people:
     - role: "production stage manager"
       name: "Chet O'Brien"
       person_id: "17575"
+    - role: "press representative"
+      name: "Diane Judge"
+      person_id: "23385"
     - role: "Production Stage Manager"
       name: "Chet O'Brien"
       person_id: "17575"
     - role: "Stage Manager"
       name: "Bill Field"
       person_id: "11125"
+    - role: "Press Representative"
+      name: "Diane Judge"
+      person_id: "23385"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -855,17 +861,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Diane Judge |
 | Producer | New York City Center Light Opera Company |
-| press representative | Diane Judge |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Diane Judge |
 | Production Stage Manager | Chet O'Brien |
 | Stage Manager | Bill Field |
+| press representative | Diane Judge |
 | production stage manager | Chet O'Brien |
 | stage manager | Bill Field |
 

@@ -139,15 +139,30 @@ people:
       name: "Jason Steven Cohen"
       person_id: "53192"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "nysf production manager"
       name: "Andrew Mihok"
       person_id: "4766"
     - role: "stage manager"
       name: "J P Elins"
       person_id: "49666"
+    - role: "general manager"
+      name: "Laurel Ann Wilson"
+      person_id: "65048"
+    - role: "press representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "nysf casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
     - role: "production stage manager"
       name: "Ruth Kreshka"
       person_id: "97260"
+    - role: "company manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -281,19 +296,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Jason Steven Cohen |
-| company manager | Susan Sampliner |
-| general manager | Laurel Ann Wilson |
-| nysf casting | Rosemarie Tichler |
-| press representative | Richard Kornberg |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Susan Sampliner |
+| general manager | Laurel Ann Wilson |
+| nysf casting | Rosemarie Tichler |
 | nysf production manager | Andrew Mihok |
+| press representative | Richard Kornberg |
 | production stage manager | Ruth Kreshka |
 | stage manager | J P Elins |
 

@@ -326,12 +326,36 @@ people:
       name: "Mischief Worldwide Ltd."
       person_id: "pbp-mischiefworldwideltd"
   crew:
+    - role: "U.S. Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
     - role: "Production Stage Manager"
       name: "Matt DiCarlo"
       person_id: "pbp-mattdicarlo"
     - role: "Stage Manager"
       name: "Sharika Niles"
       person_id: "99509"
+    - role: "Company Manager"
+      name: "Michelle Tamagawa"
+      person_id: "pbp-michelletamagawa"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Imani Punch"
+      person_id: "pbp-imanipunch"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Sharika Niles"
       person_id: "99509"
@@ -344,6 +368,12 @@ people:
     - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "Company Manager"
+      name: "Jim Brady"
+      person_id: "pbp-jimbrady"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1097,21 +1127,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Company Manager | Jim Brady, Michelle Tamagawa |
-| General Press Representative | Aperture Public Relations |
 | Originating Producer | Mischief Worldwide Ltd. |
-| Press Representative | Adrian Bryan Brown, Imani Punch, Jackie Green, Joe Perrotta, Michelle Farabaugh |
 | Producer | Catherine Schreiber, Damian Arnold / TC Beech, Double Gemini Productions / deRoy-Brunish, Greenleaf Productions / Bard-Roth, J.J. Abrams, Ken Davenport, Kenny Wax, Kevin McCollum, Lucas McMahon, Martian Entertainment / Jack Lane / John Yonover, Stage Presence Ltd. |
-| U.S. Casting | Stephen Kopel |
 | producer | John Yonover |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Company Manager | Jim Brady, Michelle Tamagawa |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Imani Punch, Jackie Green, Joe Perrotta, Michelle Farabaugh |
 | Production Stage Manager | Matt DiCarlo, Sharika Niles |
 | Stage Manager | Alfredo Macias, David Sugarman, Rachel Bauder, Sharika Niles |
+| U.S. Casting | Stephen Kopel |
 
 ## Orchestra
 

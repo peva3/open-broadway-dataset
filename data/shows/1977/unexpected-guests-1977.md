@@ -180,6 +180,9 @@ people:
       name: "Charles Grodin"
       person_id: "16375"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "house manager"
       name: "Ashton Springer"
       person_id: "7500"
@@ -189,12 +192,30 @@ people:
     - role: "production stage manager"
       name: "John Brigleb"
       person_id: "56967"
+    - role: "company manager"
+      name: "John Corkill"
+      person_id: "57167"
+    - role: "general press representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
     - role: "Production Stage Manager"
       name: "John Brigleb"
       person_id: "56967"
     - role: "Stage Manager"
       name: "Ellsworth Wright"
       person_id: "30119"
+    - role: "Company Manager"
+      name: "John Corkill"
+      person_id: "57167"
+    - role: "General Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "General Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -334,20 +355,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Company Manager | John Corkill |
-| General Press Representative | Marilynn LeVine, Michael Alpert |
 | Producer | Charles Grodin |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | John Corkill |
-| general press representative | Marilynn LeVine |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | John Corkill |
+| General Press Representative | Marilynn LeVine, Michael Alpert |
 | Production Stage Manager | John Brigleb |
 | Stage Manager | Ellsworth Wright |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | John Corkill |
+| general press representative | Marilynn LeVine |
 | house manager | Ashton Springer |
 | production stage manager | John Brigleb |
 | stage manager | Ellsworth Wright |

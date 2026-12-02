@@ -265,6 +265,15 @@ people:
       name: "The Menier Chocolate Factory"
       person_id: "pbp-themenierchocolatefactory"
   crew:
+    - role: "general manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Jillian Cimini"
+      person_id: "55422"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -280,6 +289,36 @@ people:
     - role: "US Production Properties Supervisor"
       name: "Kate Lundell"
       person_id: "62075"
+    - role: "General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Lee Poulin"
+      person_id: "65707"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Maral Chouljian"
+      person_id: "pbp-maralchouljian"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "General Manager, Roundabout Theatre Company"
+      name: "Sydney Beers"
+      person_id: "102516"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -688,17 +727,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Jillian Cimini, Jim Carnahan |
-| Company Manager | Lee Poulin |
-| General Manager | Denise Cooper |
-| General Manager, Roundabout Theatre Company | Sydney Beers |
-| General Press Representative | Polk &amp; Co. |
-| Interactive Marketing | Situation Interactive |
 | Originating Producer | The Menier Chocolate Factory |
-| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| general manager | Denise Cooper |
 | producer | Roundabout Theatre Company |
 | producer (chief administrative officer, roundabout theatre company) | Steve Dow |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
@@ -709,11 +739,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Katherine Shea |
+| Casting | Jillian Cimini, Jim Carnahan |
+| Company Manager | Lee Poulin |
+| General Manager | Denise Cooper |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Bess Marie Glorioso |
 | UK Production Manager | Simon Sturgess |
 | US Production Properties Supervisor | Kate Lundell |
+| general manager | Denise Cooper |
 
 ## Orchestra
 

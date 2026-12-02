@@ -225,18 +225,36 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "circle in the square press representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
     - role: "stage manager"
       name: "Rick Ralston"
       person_id: "93351"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Production Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
     - role: "Stage Manager"
       name: "Rick Ralston"
       person_id: "93351"
+    - role: "Casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -394,21 +412,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Lynn Kressel |
-| Company Manager | William Conn |
-| Press Representative | David Roggensack |
 | Producer | Circle in the Square |
-| casting | Lynn Kressel |
-| circle in the square press representative | David Roggensack |
-| company manager | William Conn |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | Rick Ralston |
+| casting | Lynn Kressel |
+| circle in the square press representative | David Roggensack |
+| company manager | William Conn |
 | production stage manager | Randall Brooks |
 | stage manager | Rick Ralston |
 

@@ -298,15 +298,36 @@ people:
     - role: "stage manager"
       name: "Bradford Hatton"
       person_id: "12599"
+    - role: "company manager"
+      name: "Clarence Taylor"
+      person_id: "18657"
+    - role: "associate press representative"
+      name: "Earl S Peed"
+      person_id: "26433"
     - role: "assistant stage manager"
       name: "Helen Randall"
       person_id: "45535"
+    - role: "press representative"
+      name: "Thomas Kilpatrick"
+      person_id: "104588"
     - role: "Stage Manager"
       name: "Bradford Hatton"
       person_id: "12599"
     - role: "Assistant Stage Manager"
       name: "Robert Gist"
       person_id: "94156"
+    - role: "General Manager"
+      name: "Thomas Kilpatrick"
+      person_id: "104588"
+    - role: "Press Representative"
+      name: "Thomas Kilpatrick"
+      person_id: "104588"
+    - role: "Company Manager"
+      name: "Clarence Taylor"
+      person_id: "18657"
+    - role: "Associate Press Representative"
+      name: "Earl S Peed"
+      person_id: "26433"
     - role: "Stage Manager"
       name: "Ruth Storm"
       person_id: "97431"
@@ -700,14 +721,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Earl S Peed |
-| Company Manager | Clarence Taylor |
-| General Manager | Thomas Kilpatrick |
-| Press Representative | Thomas Kilpatrick |
 | Producer | Brock Pemberton |
-| associate press representative | Earl S Peed |
-| company manager | Clarence Taylor |
-| press representative | Thomas Kilpatrick |
 | producer | Brock Pemberton |
 
 ## Stage Crew
@@ -715,8 +729,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Helen Randall, Robert Gist |
+| Associate Press Representative | Earl S Peed |
+| Company Manager | Clarence Taylor |
+| General Manager | Thomas Kilpatrick |
+| Press Representative | Thomas Kilpatrick |
 | Stage Manager | Bradford Hatton, Paul Foley, Ruth Storm |
 | assistant stage manager | Helen Randall |
+| associate press representative | Earl S Peed |
+| company manager | Clarence Taylor |
+| press representative | Thomas Kilpatrick |
 | stage manager | Bradford Hatton |
 
 ## Orchestra

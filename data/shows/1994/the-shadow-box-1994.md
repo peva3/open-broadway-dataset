@@ -302,12 +302,36 @@ people:
       name: "Center Theatre Group"
       person_id: "pbp-centertheatregroup"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Barbara Hipkiss"
+      person_id: "8253"
+    - role: "company manager"
+      name: "Gordon G Forbes"
+      person_id: "41279"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "William Hare"
       person_id: "110807"
     - role: "Stage Manager"
       name: "Wm. Hare"
       person_id: "pbp-wmhare"
+    - role: "Casting"
+      name: "Barbara Hipkiss"
+      person_id: "8253"
+    - role: "Company Manager"
+      name: "Gordon G Forbes"
+      person_id: "41279"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -538,17 +562,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Casting | Barbara Hipkiss |
-| Company Manager | Gordon G Forbes |
 | Consulting Producer | Paul Libin |
-| General Press Representative | Jeffrey Richards Associates |
 | Original Producer | Center Theatre Group |
 | Producer | Circle in the Square |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Barbara Hipkiss |
-| company manager | Gordon G Forbes |
-| general press representative | Jeffrey Richards Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -556,7 +572,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Barbara Hipkiss |
+| Company Manager | Gordon G Forbes |
+| General Press Representative | Jeffrey Richards Associates |
 | Stage Manager | Wm. Hare |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Barbara Hipkiss |
+| company manager | Gordon G Forbes |
+| general press representative | Jeffrey Richards Associates |
 | stage manager | William Hare |
 
 ## Orchestra

@@ -308,18 +308,57 @@ people:
       name: "The Royal Court Theatre"
       person_id: "pbp-theroyalcourttheatre"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Bob MacDonald"
+      person_id: "12076"
     - role: "production stage manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "associate company manager"
+      name: "Mary C Miller"
+      person_id: "75641"
     - role: "stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "general press representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "company manager"
+      name: "Steven H David"
+      person_id: "101655"
     - role: "Production Stage Manager"
       name: "James Bernardi"
       person_id: "51218"
     - role: "Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "Casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "Casting"
+      name: "James Mulkin"
+      person_id: "pbp-jamesmulkin"
+    - role: "General Manager"
+      name: "Bob MacDonald"
+      person_id: "12076"
+    - role: "Company Manager"
+      name: "Steven H David"
+      person_id: "101655"
+    - role: "Associate Company Manager"
+      name: "Mary Miller"
+      person_id: "76119"
+    - role: "General Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -528,22 +567,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Associate Company Manager | Mary Miller |
 | Associate Producer | Jason Steven Cohen |
-| Casting | James Mulkin, Rosemarie Tichler |
-| Company Manager | Steven H David |
-| General Manager | Bob MacDonald |
-| General Press Representative | Richard Kornberg |
 | Original Producer | New York Shakespeare Festival, The Royal Court Theatre |
 | Producer | Joseph Papp |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| associate company manager | Mary C Miller |
 | associate producer | Jason Steven Cohen |
-| casting | Rosemarie Tichler |
-| company manager | Steven H David |
-| general manager | Bob MacDonald |
-| general press representative | Richard Kornberg |
 | producer | Joseph Papp |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -552,8 +579,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Company Manager | Mary Miller |
+| Casting | James Mulkin, Rosemarie Tichler |
+| Company Manager | Steven H David |
+| General Manager | Bob MacDonald |
+| General Press Representative | Richard Kornberg |
 | Production Stage Manager | James Bernardi |
 | Stage Manager | Pat Sosnow |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| associate company manager | Mary C Miller |
+| casting | Rosemarie Tichler |
+| company manager | Steven H David |
+| general manager | Bob MacDonald |
+| general press representative | Richard Kornberg |
 | production stage manager | James Bernardi |
 | stage manager | Pat Sosnow |
 

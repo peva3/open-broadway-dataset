@@ -170,9 +170,18 @@ people:
       name: "Gilbert Miller"
       person_id: "40491"
   crew:
+    - role: "company manager"
+      name: "Alan Attwater"
+      person_id: "1752"
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
     - role: "stage manager"
       name: "Elbert Gruver"
       person_id: "28950"
+    - role: "general manager"
+      name: "Harry Fleischman"
+      person_id: "43965"
     - role: "assistant stage manager"
       name: "John Fearnley"
       person_id: "57436"
@@ -182,6 +191,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Fearnley"
       person_id: "57436"
+    - role: "General Manager"
+      name: "Harry Fleischman"
+      person_id: "43965"
+    - role: "Company Manager"
+      name: "Alan Attwater"
+      person_id: "1752"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -319,13 +337,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Alan Attwater |
-| General Manager | Harry Fleischman |
-| Press Representative | Bernard Simon |
 | Producer | Gilbert Miller |
-| company manager | Alan Attwater |
-| general manager | Harry Fleischman |
-| press representative | Bernard Simon |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -333,8 +345,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Fearnley |
+| Company Manager | Alan Attwater |
+| General Manager | Harry Fleischman |
+| Press Representative | Bernard Simon |
 | Stage Manager | Elbert Gruver |
 | assistant stage manager | John Fearnley |
+| company manager | Alan Attwater |
+| general manager | Harry Fleischman |
+| press representative | Bernard Simon |
 | stage manager | Elbert Gruver |
 
 ## Orchestra

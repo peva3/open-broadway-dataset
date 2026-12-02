@@ -537,15 +537,30 @@ people:
       name: "Alexander H Cohen"
       person_id: "2633"
   crew:
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "stage manager"
       name: "Jake Hamilton"
       person_id: "51093"
+    - role: "general press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "assistant stage manager"
       name: "Nicholas Rinaldi"
       person_id: "84606"
+    - role: "assistant to general manager"
+      name: "Robin Rudd"
+      person_id: "95174"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "company manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
     - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -558,6 +573,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jack Dabdoub"
       person_id: "50175"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Company Manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
+    - role: "General Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -949,16 +976,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | Seymour Herscher |
-| General Manager | Roy A Somlyo |
-| General Press Representative | James D Proctor |
 | Producer | Alexander H Cohen |
-| advertising | Ingram Ash |
-| assistant to general manager | Robin Rudd |
-| company manager | Seymour Herscher |
-| general manager | Roy A Somlyo |
-| general press representative | James D Proctor |
 | producer | Alexander H Cohen |
 | producer (in association with) | Gabriel Katzka |
 
@@ -966,10 +984,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Jack Dabdoub, Nicholas Rinaldi |
+| Company Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| General Press Representative | James D Proctor |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | Jake Hamilton |
+| advertising | Ingram Ash |
 | assistant stage manager | Nicholas Rinaldi |
+| assistant to general manager | Robin Rudd |
+| company manager | Seymour Herscher |
+| general manager | Roy A Somlyo |
+| general press representative | James D Proctor |
 | production stage manager | Ruth Mitchell |
 | stage manager | Jake Hamilton |
 

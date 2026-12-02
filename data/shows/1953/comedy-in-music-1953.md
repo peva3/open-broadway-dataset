@@ -56,12 +56,30 @@ people:
       name: "Harry D Squires"
       person_id: "43886"
   crew:
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general manager"
+      name: "Irving Squires"
+      person_id: "48807"
     - role: "stage manager"
       name: "Lester Hamilton"
       person_id: "66833"
     - role: "Stage Manager"
       name: "Lester Hamilton"
       person_id: "66833"
+    - role: "General Manager"
+      name: "Irving Squires"
+      person_id: "48807"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative on tour"
+      name: "Alan Edelson"
+      person_id: "pbp-alanedelson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -187,19 +205,19 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Irving Squires |
-| Press Representative | Harvey B Sabinson, Karl N Bernstein |
-| Press Representative on tour | Alan Edelson |
 | Producer | Harry D Squires |
-| general manager | Irving Squires |
-| press representative | Harvey B Sabinson |
 | producer | Harry D Squires |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Irving Squires |
+| Press Representative | Harvey B Sabinson, Karl N Bernstein |
+| Press Representative on tour | Alan Edelson |
 | Stage Manager | Lester Hamilton |
+| general manager | Irving Squires |
+| press representative | Harvey B Sabinson |
 | stage manager | Lester Hamilton |
 
 ## Orchestra

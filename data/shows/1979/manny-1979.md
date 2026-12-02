@@ -184,9 +184,18 @@ people:
       name: "Howard P. Effron"
       person_id: "pbp-howardpeffron"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "production stage manager"
       name: "Gary Stein"
       person_id: "37772"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "assistant stage manager"
       name: "Paul Guskin"
       person_id: "87657"
@@ -196,6 +205,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Paul Guskin"
       person_id: "87657"
+    - role: "General Manager"
+      name: "Theatreworks"
+      person_id: "pbp-theatreworks"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -334,24 +352,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Howard P. Effron, Michael Bash |
-| General Manager | Theatreworks |
-| General Press Representative | Max Eisen |
 | Producer | Manny Taustine, Robert R Blume, Tony Conforti |
-| advertising | Ash  LeDonne |
 | associate producer | Howard Effron |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Max Eisen |
 | producer | Manny Taustine |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Paul Guskin |
+| General Manager | Theatreworks |
+| General Press Representative | Max Eisen |
 | Production Stage Manager | Gary Stein |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Paul Guskin |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Max Eisen |
 | production stage manager | Gary Stein |
 
 ## Orchestra

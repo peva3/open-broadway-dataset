@@ -834,9 +834,27 @@ people:
       name: "Joshua Rosenblum"
       person_id: "60370"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "company manager"
+      name: "Charles Underhill"
+      person_id: "17069"
+    - role: "marketing"
+      name: "Inc. Fourfront"
+      person_id: "34472"
     - role: "stage manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
+    - role: "casting"
+      name: "Mark Simon"
+      person_id: "74804"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -852,6 +870,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marcos Dinnerstein"
       person_id: "72213"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Ron Gubin"
+      person_id: "95629"
+    - role: "Associate Company Manager"
+      name: "Charles Underhill"
+      person_id: "17069"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Stephen Pitalo"
+      person_id: "101370"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Andy Shearer"
+      person_id: "4905"
+    - role: "Marketing"
+      name: "FourFront, Inc."
+      person_id: "pbp-fourfrontinc"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
@@ -861,6 +918,18 @@ people:
     - role: "Stage Manager"
       name: "Kenneth J Davis"
       person_id: "63363"
+    - role: "Casting"
+      name: "Mark Simon"
+      person_id: "74804"
+    - role: "Company Manager"
+      name: "Charles Underhill"
+      person_id: "17069"
+    - role: "Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
   orchestra:
     - instrument: "woodwind"
       performer: "Andrew Sterman"
@@ -1824,33 +1893,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Associate Company Manager | Charles Underhill |
 | Associate Producer | Joshua Rosenblum |
-| Casting | Barry Moss, Julie Hughes, Mark Simon |
-| Company Manager | Charles Underhill, Ron Gubin |
 | Executive Producer | Tim Hawkins |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
-| Marketing | FourFront, Inc. |
-| Press Representative | Adrian Bryan Brown, Andy Shearer, Barlow Hartman, Jackie Green, Michael Hartman, Stephen Pitalo, Wayne Wolfe |
 | Producer | Bill Haber, Hallmark Entertainment, Kathleen Raitt, Pierre Cossette, Radio City Music Hall Productions, Ted Forstmann |
-| advertising | Jon Bierman |
-| casting | Mark Simon |
-| company manager | Charles Underhill |
 | executive producer | Tim Hawkins |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Inc. Fourfront |
-| press representative | Barlow Hartman Public Relations |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
 | Assistant Stage Manager | Bonnie L Becker, Marcos Dinnerstein |
+| Associate Company Manager | Charles Underhill |
+| Casting | Barry Moss, Julie Hughes, Mark Simon |
+| Company Manager | Charles Underhill, Ron Gubin |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing | FourFront, Inc. |
+| Press Representative | Adrian Bryan Brown, Andy Shearer, Barlow Hartman, Jackie Green, Michael Hartman, Stephen Pitalo, Wayne Wolfe |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Bonnie L Becker, Steven Beckler |
 | Stage Manager | Jack Gianino, Kenneth J Davis |
+| advertising | Jon Bierman |
+| casting | Mark Simon |
+| company manager | Charles Underhill |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Inc. Fourfront |
+| press representative | Barlow Hartman Public Relations |
 | production manager | Peter Fulbright |
 | stage manager | Jack Gianino |
 

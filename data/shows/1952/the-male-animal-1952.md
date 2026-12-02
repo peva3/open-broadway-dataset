@@ -187,6 +187,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Peter Harris"
       person_id: "89211"
+    - role: "Company Manager"
+      name: "Richard E French"
+      person_id: "92682"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -510,8 +516,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Richard E French |
-| Press Representative | Sol Jacobson |
 | Producer | John Golden |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -520,6 +524,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Peter Harris |
+| Company Manager | Richard E French |
+| Press Representative | Sol Jacobson |
 | Production Stage Manager | Billy Matthews |
 | Stage Manager | Tom Hughes Sand |
 | production stage manager | Billy Matthews |

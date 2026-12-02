@@ -300,9 +300,21 @@ people:
     - role: "production stage manager"
       name: "Bill Ross"
       person_id: "11259"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "general press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "general manager"
+      name: "Walter Fried"
+      person_id: "109066"
     - role: "assistant stage manager"
       name: "William Putch"
       person_id: "111342"
@@ -315,6 +327,24 @@ people:
     - role: "Stage Manager"
       name: "Joseph Bernard"
       person_id: "59422"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
+    - role: "Advertising Representative"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "Stage Manager"
       name: "Kenneth Paine"
       person_id: "63415"
@@ -330,6 +360,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Myers"
       person_id: "111219"
+    - role: "General Manager"
+      name: "Al Golden"
+      person_id: "pbp-algolden"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -584,16 +620,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising Representative | Lawrence Weiner |
-| General Manager | Al Golden, Walter Fried |
-| General Press Representative | Harvey B Sabinson |
-| Press Representative | Barry Hyams, David Powers, Lila Glaser King, Ted Goldsmith |
 | Producer | Leo Kerz |
-| advertising | Lawrence Weiner |
 | assistant to the producer | Louise Manning |
-| general manager | Walter Fried |
-| general press representative | Harvey B Sabinson |
-| press representative | David Powers |
 | producer | Leo Kerz |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -601,10 +629,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Lawrence Weiner |
 | Assistant Stage Manager | C K Alexander, William Myers, William Putch |
+| General Manager | Al Golden, Walter Fried |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Barry Hyams, David Powers, Lila Glaser King, Ted Goldsmith |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Ben Ross Berenberg, Joseph Bernard, Kenneth Paine, Mortimer V Halpern |
+| advertising | Lawrence Weiner |
 | assistant stage manager | William Putch |
+| general manager | Walter Fried |
+| general press representative | Harvey B Sabinson |
+| press representative | David Powers |
 | production stage manager | Bill Ross |
 | stage manager | Mortimer Halpern |
 

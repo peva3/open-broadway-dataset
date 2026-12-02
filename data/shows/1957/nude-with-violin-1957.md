@@ -177,15 +177,48 @@ people:
     - role: "assistant stage manager"
       name: "John Dutra"
       person_id: "57333"
+    - role: "press associate"
+      name: "John L Toohey"
+      person_id: "57932"
     - role: "production stage manager"
       name: "Keene Curtis"
       person_id: "62943"
+    - role: "press assistant"
+      name: "Mae Lyons"
+      person_id: "71551"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Keene Curtis"
       person_id: "62943"
     - role: "Assistant Stage Manager"
       name: "John Dutra"
       person_id: "57333"
+    - role: "General Manager for The Playwrights\\' Company"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "General Manager for Lance Hamilton and Charles Russell"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager for Lance Hamilton and Charles Russell"
+      name: "Richard Skinner"
+      person_id: "93155"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Associate"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Associate"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Associate"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "Press Assistant"
+      name: "Mae Lyons"
+      person_id: "71551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -359,16 +392,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager for Lance Hamilton and Charles Russell | Richard Skinner |
-| General Manager for Lance Hamilton and Charles Russell | C Edwin Knill |
-| General Manager for The Playwrights\' Company | Victor Samrock |
-| Press Assistant | Mae Lyons |
-| Press Associate | John L Toohey, Reginald Denenholz, Walter Alford |
-| Press Representative | William Fields |
 | Producer | Charles Russell, Lance Hamilton, The Playwrights' Company |
-| press assistant | Mae Lyons |
-| press associate | John L Toohey |
-| press representative | William Fields |
 | producer | Charles Russell |
 
 ## Stage Crew
@@ -376,8 +400,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Dutra |
+| Company Manager for Lance Hamilton and Charles Russell | Richard Skinner |
+| General Manager for Lance Hamilton and Charles Russell | C Edwin Knill |
+| General Manager for The Playwrights\' Company | Victor Samrock |
+| Press Assistant | Mae Lyons |
+| Press Associate | John L Toohey, Reginald Denenholz, Walter Alford |
+| Press Representative | William Fields |
 | Production Stage Manager | Keene Curtis |
 | assistant stage manager | John Dutra |
+| press assistant | Mae Lyons |
+| press associate | John L Toohey |
+| press representative | William Fields |
 | production stage manager | Keene Curtis |
 
 ## Orchestra

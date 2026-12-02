@@ -513,6 +513,12 @@ people:
       name: "Riza Takahashi"
       person_id: "93572"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Jason Thinger"
+      person_id: "pbp-jasonthinger"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -534,6 +540,39 @@ people:
     - role: "Props Supervisor"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "General Manager"
+      name: "Live Wire Theatrical"
+      person_id: "pbp-livewiretheatrical"
+    - role: "General Manager"
+      name: "Chris Aniello"
+      person_id: "17670"
+    - role: "Associate General Manager"
+      name: "Andrew Fick"
+      person_id: "pbp-andrewfick"
+    - role: "Company Manager"
+      name: "Jenny Peek"
+      person_id: "pbp-jennypeek"
+    - role: "Assistant Company Manager"
+      name: "Aidan Butler McDermott"
+      person_id: "pbp-aidanbutlermcdermott"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Nina Chae-Gordon"
+      person_id: "pbp-ninachaegordon"
+    - role: "Press Representative"
+      name: "Hannah Wallace"
+      person_id: "pbp-hannahwallace"
+    - role: "Advertising and Digital Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "David Lurie-Perret"
       person_id: "pbp-davidlurieperret"
@@ -543,6 +582,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jonah Yoder"
       person_id: "pbp-jonahyoder"
+    - role: "Associate Company Manager"
+      name: "Aidan Butler McDermott"
+      person_id: "pbp-aidanbutlermcdermott"
+    - role: "Associate Company Manager"
+      name: "Katherine Bolyn"
+      person_id: "pbp-katherinebolyn"
   orchestra:
     - instrument: "Keyboard"
       performer: "Andrew Resnick"
@@ -1664,24 +1709,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising and Digital Marketing | SpotCo |
-| Assistant Company Manager | Aidan Butler McDermott |
-| Associate Company Manager | Aidan Butler McDermott, Katherine Bolyn |
-| Associate General Manager | Andrew Fick |
 | Associate Producer | Evan Schild, Riza Takahashi |
-| Casting | Jason Thinger, Jim Carnahan |
 | Co-Producer | 2 On the Aisle, Agrawal Turchin, Alchemation, Aleri Entertainment, Amy Abrams, Brian Schwartz, Craig Balsam, Creative Partners Productions, Crossroads Live, Cynthia J. Tong, Drew &amp; Dane Productions, Eric and Julie Fisher, Evamere Entertainment, Frankly Spoken Productions, Good Soup Entertainment, Ira Pittelman, James L Nederlander, Janet and Marvin Rosen, John Gore Organization, Kades Windsor, Lang Entertainment Group, Marguerite Steed Hoffman, Mary Maggio, Matthew C. Blank, Merrie L. Davis, Mickey Liddell &amp; Pete Shilaimon, Moellenberg Norman, Murray Entertainment, Inc., No Guarantees Productions, Olivia C. Middleton, Peter May, Power Arts, Richard D. Batchelder, Jr., Shake &amp; Stir, Signature Theatre, Silva Theatrical Group, Sirens BB, Susan Dietz &amp; Lenny Beer, Ted Chapin, The Shubert Organization, Thomas M. Neff, Tom Tuft, Wild Oak Media, Willette &amp; Manny Klausner |
-| Company Manager | Jenny Peek |
-| General Manager | Chris Aniello, Live Wire Theatrical |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Hannah Wallace, Matt Polk, Nina Chae-Gordon, Wayne Wolfe |
 | Producer | John Frost, Robert Ahrens, Tom Kirdahy |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising and Digital Marketing | SpotCo |
+| Assistant Company Manager | Aidan Butler McDermott |
 | Assistant Stage Manager | Alexander Allen, Janet Takami, Jonah Yoder |
+| Associate Company Manager | Aidan Butler McDermott, Katherine Bolyn |
+| Associate General Manager | Andrew Fick |
+| Casting | Jason Thinger, Jim Carnahan |
+| Company Manager | Jenny Peek |
+| General Manager | Chris Aniello, Live Wire Theatrical |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Hannah Wallace, Matt Polk, Nina Chae-Gordon, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | David Lurie-Perret, Scott Rowen |
 | Props Supervisor | JR Goodman, Ray Wetmore |

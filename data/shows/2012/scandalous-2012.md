@@ -516,6 +516,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Libby Unsworth"
       person_id: "pbp-libbyunsworth"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Company Manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
+    - role: "Associate Company Manager"
+      name: "Daniel Hoyos"
+      person_id: "20949"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Marketing"
+      name: "Anne Rippey"
+      person_id: "5904"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Alvin Hough Jr."
@@ -859,13 +889,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Daniel Hoyos |
-| Casting | The TRC Company |
-| Company Manager | Cathy Kwon |
 | Executive Producer | Jeffrey Finn |
-| Marketing | Anne Rippey, Type A Marketing |
-| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Producer | Betsy &amp; Dick DeVos, Cantinas Ranch Foundation, Foursquare Foundation, The Stand Up Group |
 | executive producer | Jeffrey Finn |
 | producer | The Stand Up Group |
@@ -875,7 +899,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Libby Unsworth |
+| Associate Company Manager | Daniel Hoyos |
+| Casting | The TRC Company |
+| Company Manager | Cathy Kwon |
+| Marketing | Anne Rippey, Type A Marketing |
+| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Amber White |
 | Stage Manager | Kevin Bertolacci |
 

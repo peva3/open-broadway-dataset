@@ -502,9 +502,27 @@ people:
       name: "James D Stern"
       person_id: "51385"
   crew:
+    - role: "company manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "stage manager"
       name: "Jay McLeod"
       person_id: "53322"
+    - role: "general manager"
+      name: "John S Corker"
+      person_id: "58481"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "marketing"
+      name: "Scott Moore"
+      person_id: "99028"
     - role: "Production Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
@@ -514,6 +532,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Athens"
       person_id: "pbp-jimathens"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Nikole Vallins"
+      person_id: "84877"
+    - role: "General Manager"
+      name: "John S Corker"
+      person_id: "58481"
+    - role: "General Manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "Company Manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "Associate Company Manager"
+      name: "Andy Jones"
+      person_id: "pbp-andyjones"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Marketing"
+      name: "Scott A Moore"
+      person_id: "98924"
+    - role: "Website/Internet Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Keyboards"
       performer: "Matthew Antonio Perri"
@@ -953,22 +1010,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Andy Jones |
 | Associate Producer | Dan Markley, Douglas L. Meyer, James D Stern, Richard A Smith, Sonny Everett |
-| Casting | Jay Binder, Nikole Vallins |
-| Company Manager | Barbara Crompton |
-| General Manager | Barbara Crompton, John S Corker |
-| Marketing | Scott A Moore |
-| Press Representative | Aperture Public Relations, Chris Boneau, Joe Perrotta, Kelly Guiod |
 | Producer | Broadway+Across+America, John Gore, Kevin McCollum, Paul Blake, The Producing Office, Thomas B. McGrath |
-| Website/Internet Marketing | SpotCo |
-| advertising | Inc. Spotco |
-| casting | Jay Binder |
-| company manager | Barbara Crompton |
-| general manager | John S Corker |
-| general press representative | Boneau  Bryan Brown |
-| marketing | Scott Moore |
 | producer | The Producing Office |
 | producer (in association with) | Paramount Pictures Corporation |
 
@@ -976,9 +1019,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Jim Athens |
+| Associate Company Manager | Andy Jones |
+| Casting | Jay Binder, Nikole Vallins |
+| Company Manager | Barbara Crompton |
+| General Manager | Barbara Crompton, John S Corker |
+| Marketing | Scott A Moore |
+| Press Representative | Aperture Public Relations, Chris Boneau, Joe Perrotta, Kelly Guiod |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Jack McLeod |
+| Website/Internet Marketing | SpotCo |
+| advertising | Inc. Spotco |
+| casting | Jay Binder |
+| company manager | Barbara Crompton |
+| general manager | John S Corker |
+| general press representative | Boneau  Bryan Brown |
+| marketing | Scott Moore |
 | stage manager | Jay McLeod |
 
 ## Orchestra

@@ -499,6 +499,12 @@ people:
       name: "Marc Platt"
       person_id: "72040"
   crew:
+    - role: "general manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "general press representative"
+      name: "The Hartman Group"
+      person_id: "103794"
     - role: "Production Stage Manager"
       name: "Judith Schoenfeld"
       person_id: "60736"
@@ -508,6 +514,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Monica Cuoco"
       person_id: "pbp-monicacuoco"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
+    - role: "Associate General Manager"
+      name: "Ken Silverman"
+      person_id: "63232"
+    - role: "Company Manager"
+      name: "Tracy Geltman"
+      person_id: "106071"
+    - role: "Assistant Company Manager"
+      name: "Brent McCreary"
+      person_id: "12759"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Frances White"
+      person_id: "34874"
+    - role: "Press Representative"
+      name: "Sasha Pensanti"
+      person_id: "pbp-sashapensanti"
+    - role: "Marketing Services"
+      name: "bdb+marketing"
+      person_id: "112664"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Stage Manager"
       name: "Timothy Eaker"
       person_id: "105049"
@@ -520,6 +565,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Melissa M Spengler"
       person_id: "78105"
+    - role: "Assistant Company Manager"
+      name: "Mattea Cogliano-Benedict"
+      person_id: "pbp-matteacoglianobenedict"
   orchestra:
     - instrument: "Keyboards"
       performer: "Marco Paguia"
@@ -1176,8 +1224,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Barbara Whitman, David Stone, Fox Theatricals, James L Nederlander, Marc Platt, Nancy Nagel Gibbs, Patrick Catullo |
+| producer | Barbara Whitman |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Brent McCreary, Mattea Cogliano-Benedict |
+| Assistant Stage Manager | McKenzie Murphy, Melissa M Spengler, Monica Cuoco |
 | Associate General Manager | Ken Silverman |
 | Casting | Craig Burns, Telsey + Company |
 | Company Manager | Tracy Geltman |
@@ -1185,18 +1241,10 @@ No guest appearances recorded.
 | General Press Representative | Polk &amp; Co. |
 | Marketing Services | bdb+marketing |
 | Press Representative | Frances White, Matt Polk, Sasha Pensanti, Tom D'Ambrosio |
-| Producer | Barbara Whitman, David Stone, Fox Theatricals, James L Nederlander, Marc Platt, Nancy Nagel Gibbs, Patrick Catullo |
-| general manager | 321 Theatrical Management |
-| general press representative | The Hartman Group |
-| producer | Barbara Whitman |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | McKenzie Murphy, Melissa M Spengler, Monica Cuoco |
 | Production Stage Manager | Judith Schoenfeld |
 | Stage Manager | Matthew Leiner, Paul J Smith, Timothy Eaker |
+| general manager | 321 Theatrical Management |
+| general press representative | The Hartman Group |
 
 ## Orchestra
 

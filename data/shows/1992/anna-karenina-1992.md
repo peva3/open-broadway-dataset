@@ -429,6 +429,18 @@ people:
     - role: "stage manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "casting"
+      name: "Judy Henderson"
+      person_id: "60791"
+    - role: "circle in the square press agent"
+      name: "Maria Somma"
+      person_id: "73151"
+    - role: "company manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "circle in the square advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
@@ -438,6 +450,21 @@ people:
     - role: "Stage Manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "Casting"
+      name: "Judy Henderson"
+      person_id: "60791"
+    - role: "Casting"
+      name: "Alycia Aumuller"
+      person_id: "pbp-alyciaaumuller"
+    - role: "Company Manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "Circle in the Square Press Agent"
+      name: "Maria Somma"
+      person_id: "73151"
+    - role: "Circle in the Square Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -752,22 +779,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Alycia Aumuller, Judy Henderson |
-| Circle in the Square Advertising | The Golden Group |
-| Circle in the Square Press Agent | Maria Somma |
-| Company Manager | Susan Elrod |
 | Producer | Circle in the Square |
-| casting | Judy Henderson |
-| circle in the square advertising | The Golden Group |
-| circle in the square press agent | Maria Somma |
-| company manager | Susan Elrod |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Alycia Aumuller, Judy Henderson |
+| Circle in the Square Advertising | The Golden Group |
+| Circle in the Square Press Agent | Maria Somma |
+| Company Manager | Susan Elrod |
 | Production Stage Manager | Wm. Hare |
 | Stage Manager | Jack Gianino |
+| casting | Judy Henderson |
+| circle in the square advertising | The Golden Group |
+| circle in the square press agent | Maria Somma |
+| company manager | Susan Elrod |
 | production stage manager | Hare |
 | stage manager | Jack Gianino |
 

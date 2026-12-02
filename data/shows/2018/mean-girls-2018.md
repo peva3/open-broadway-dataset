@@ -718,9 +718,21 @@ people:
       name: "Caroline Maroney"
       person_id: "14932"
   crew:
+    - role: "casting"
+      name: "Bethany Knox C.S.A."
+      person_id: "10360"
     - role: "production stage manager"
       name: "Holly Coombs"
       person_id: "47140"
+    - role: "general manager"
+      name: "Thompson Turner Productions"
+      person_id: "104838"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Bethany Knox"
+      person_id: "10359"
     - role: "Production Stage Manager"
       name: "Holly R. Coombs"
       person_id: "pbp-hollyrcoombs"
@@ -730,12 +742,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lauren Juengel"
       person_id: "pbp-laurenjuengel"
+    - role: "Company Manager"
+      name: "Adam Jackson"
+      person_id: "789"
+    - role: "Associate Company Manager"
+      name: "Brittany Weber"
+      person_id: "pbp-brittanyweber"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Stage Manager"
       name: "Lauren Juengel"
       person_id: "pbp-laurenjuengel"
     - role: "Assistant Stage Manager"
       name: "Samantha Preiss"
       person_id: "pbp-samanthapreiss"
+    - role: "Company Manager"
+      name: "Daniel Hoyos"
+      person_id: "20949"
+    - role: "Company Manager"
+      name: "Brittany Weber"
+      person_id: "pbp-brittanyweber"
+    - role: "Associate Company Manager"
+      name: "Alexa Bishop"
+      person_id: "pbp-alexabishop"
   orchestra:
     - instrument: "Trumpet"
       performer: "Matt Owens"
@@ -2290,29 +2335,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Associate Company Manager | Alexa Bishop, Brittany Weber |
 | Associate Producer | Caroline Maroney, Micah Frank |
-| Casting | Bethany Knox, Telsey + Company |
-| Company Manager | Adam Jackson, Brittany Weber, Daniel Hoyos |
-| Digital Marketing | Situation Interactive |
 | Executive Producer | David Turner |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Heath Schwartz, Michelle Farabaugh |
 | Producer | Ars Nova, Benjamin Lowy &amp; Adrian Salpeter, Berlind Productions, Christine Schwarzman, JAM Theatricals, James L Nederlander, John Gore Organization, Lorne Michaels, Marisa Sechrest, Paramount Pictures Corporation, Robert Greenblatt, Roy Furman, Ruth Hendel, Scott M. Delman, Sonia Friedman, Steve Burke, Stuart Thompson, Universal Theatrical Group |
 | associate producer | Caroline Maroney |
-| casting | Bethany Knox C.S.A. |
 | executive producer | David Turner |
-| general manager | Thompson Turner Productions |
 | producer | Stuart Thompson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
 | Assistant Stage Manager | Lauren Juengel, Samantha Preiss |
+| Associate Company Manager | Alexa Bishop, Brittany Weber |
+| Casting | Bethany Knox, Telsey + Company |
+| Company Manager | Adam Jackson, Brittany Weber, Daniel Hoyos |
+| Digital Marketing | Situation Interactive |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Heath Schwartz, Michelle Farabaugh |
 | Production Stage Manager | Holly R. Coombs |
 | Stage Manager | Lauren Juengel, McKenzie Murphy |
+| casting | Bethany Knox C.S.A. |
+| general manager | Thompson Turner Productions |
 | production stage manager | Holly Coombs |
 
 ## Orchestra

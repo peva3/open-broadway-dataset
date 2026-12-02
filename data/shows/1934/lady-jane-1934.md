@@ -133,7 +133,19 @@ people:
     - role: "Producer"
       name: "Harold B. Franklin"
       person_id: "pbp-haroldbfranklin"
-  crew: []
+  crew:
+    - role: "company manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "press representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Company Manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -177,7 +189,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -266,17 +277,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harry Essex |
-| Press Representative | Nat N Dorfman |
 | Producer | Arch Selwyn, Harold B. Franklin |
-| company manager | Harry Essex |
-| press representative | Nat N Dorfman |
 | producer | Arch Selwyn |
 | producer (in association with) | Arthur Hopkins |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Harry Essex |
+| Press Representative | Nat N Dorfman |
+| company manager | Harry Essex |
+| press representative | Nat N Dorfman |
 
 ## Orchestra
 
@@ -312,7 +324,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

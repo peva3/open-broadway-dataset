@@ -220,6 +220,12 @@ people:
       name: "Sherman S Krellberg"
       person_id: "99798"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "business manager"
+      name: "Jesse Long"
+      person_id: "55119"
     - role: "assistant stage manager"
       name: "John Cassavetes"
       person_id: "57099"
@@ -232,6 +238,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Cassavetes"
       person_id: "57099"
+    - role: "Business Manager"
+      name: "Jesse Long"
+      person_id: "55119"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -428,12 +440,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Sherman S Krellberg |
-| Business Manager | Jesse Long |
-| Press Representative | Bernard Simon |
 | Producer | George Kondolf |
 | associate producer | Sherman S Krellberg |
-| business manager | Jesse Long |
-| press representative | Bernard Simon |
 | producer | George Kondolf |
 
 ## Stage Crew
@@ -441,8 +449,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Cassavetes |
+| Business Manager | Jesse Long |
+| Press Representative | Bernard Simon |
 | Stage Manager | Nicholas Saunders |
 | assistant stage manager | John Cassavetes |
+| business manager | Jesse Long |
+| press representative | Bernard Simon |
 | stage manager | Nicholas Saunders |
 
 ## Orchestra

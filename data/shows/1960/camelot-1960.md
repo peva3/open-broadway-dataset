@@ -920,9 +920,21 @@ people:
       name: "Moss Hart"
       person_id: "81986"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "assistant general manager"
+      name: "Charles Gnys"
+      person_id: "16356"
     - role: "stage manager"
       name: "Edward Preston"
       person_id: "28222"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
@@ -938,9 +950,27 @@ people:
     - role: "Stage Manager"
       name: "Jonathan Anderson"
       person_id: "59090"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Assistant General Manager"
+      name: "Charles Gnys"
+      person_id: "16356"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "Production Stage Manager"
       name: "Edmund Baylies"
       person_id: "27278"
+    - role: "Company Manager"
+      name: "Charles Gnys"
+      person_id: "16356"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1579,25 +1609,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Assistant General Manager | Charles Gnys |
-| Company Manager | Charles Gnys |
-| General Manager | C Edwin Knill |
-| Press Representative | Martin Shwartz, Richard Maney |
 | Producer | Alan Jay Lerner, Frederick Loewe, Moss Hart |
-| advertising | Lawrence Weiner |
-| assistant general manager | Charles Gnys |
 | assistant to the producer | Stone Widney |
-| general manager | C Edwin Knill |
-| press representative | Martin Shwartz |
 | producer | Frederick Loewe |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Assistant General Manager | Charles Gnys |
+| Company Manager | Charles Gnys |
+| General Manager | C Edwin Knill |
+| Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Edmund Baylies, Robert Downing |
 | Stage Manager | Bernard Hart, Edward Preston, Jonathan Anderson |
+| advertising | Lawrence Weiner |
+| assistant general manager | Charles Gnys |
+| general manager | C Edwin Knill |
+| press representative | Martin Shwartz |
 | production stage manager | Robert Downing |
 | stage manager | Edward Preston |
 

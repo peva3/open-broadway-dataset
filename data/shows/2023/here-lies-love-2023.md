@@ -542,6 +542,18 @@ people:
       name: "Craig Balsam/Joseph Longthorne"
       person_id: "pbp-craigbalsamjosephlongthorne"
   crew:
+    - role: "Casting"
+      name: "Tara Rubin"
+      person_id: "103088"
+    - role: "Casting"
+      name: "Xavier Rubiano"
+      person_id: "pbp-xavierrubiano"
+    - role: "Casting"
+      name: "Gail Quintos"
+      person_id: "pbp-gailquintos"
+    - role: "Casting Consultant/Philippines"
+      name: "Bobby Garcia"
+      person_id: "pbp-bobbygarcia"
     - role: "Production Stage Manager"
       name: "Gregory T. Livoti"
       person_id: "pbp-gregorytlivoti"
@@ -554,6 +566,36 @@ people:
     - role: "Production Props"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "General Manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Associate General Manager"
+      name: "Alexandra Wolfe"
+      person_id: "pbp-alexandrawolfe"
+    - role: "Company Manager"
+      name: "Steve Greer"
+      person_id: "101522"
+    - role: "Associate Company Manager"
+      name: "Ariana Z. Garcia"
+      person_id: "pbp-arianazgarcia"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Angela Yamarone"
+      person_id: "pbp-angelayamarone"
+    - role: "Philippine-Based Press Representative"
+      name: "Girlie Rodis"
+      person_id: "pbp-girlierodis"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
   orchestra:
     - instrument: "Director of Percussion"
       performer: "Jacquelene Acevedo"
@@ -1075,27 +1117,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
-| Associate Company Manager | Ariana Z. Garcia |
-| Associate General Manager | Alexandra Wolfe |
 | Associate Producer | Adam Hyndman, Celia Kaleialoha Kenney, Eli Cohen |
-| Casting | Gail Quintos, Tara Rubin, Xavier Rubiano |
-| Casting Consultant/Philippines | Bobby Garcia |
 | Co-Producer | Adam Hyndman, Andrew Diamond/Patrick Trettenero, Apl.de.Ap/Tala Creative Live, Buzzy Geduld/Gilad Rogowsky, Cathy Dantchik, Celia Kaleialoha Kenney/Jeremiah Abraham, Craig Balsam/David Brendel, Craig Balsam/Joseph Longthorne, Creative Partners Productions, DJCherishTheLuv/Garcia at Rodis, Don Michael H. Mendoza/Lora Nicolas Olaes, Eastern Standard Time, Elise K. Haas, Elizabeth Armstrong, Eva LaBadie, Georgina Pazcoguin, Giselle “G” Töngi, Global Creatures, H.E.R., Hunter Arnold, Iris Smith, James L. Nederlander/Independent Presenters Network, Jo Koy, John Gore Organization, Katler-Solomon/Charlotte Cohn, LaChanze, Laura Ivey/Janet Brenner, Lea Salonga, Len Blavatnik, Linden Delaney/SmigelRutter FitViaVi, Marco Santarelli/Das Ellman &amp; Howe, Marikit Ventures/Miranda Gohh, Michael Robin Productions/Anastasia Muravyeva, No Guarantees Productions, Rob Laqui, Seecharan Melvin, Shira Friedman, Sok Sabai Productions/Ride or Die Productions, The Public Theater, The Shubert Organization, Triptyk Studios, Warner Music Entertainment, Wendy Federman/Suzanne Niedland, Yasuhiro Kawana |
-| Company Manager | Steve Greer |
 | Executive Producer | Aaron Lustbader |
-| General Manager | Aaron Lustbader |
-| General Press Representative | Aperture Public Relations |
 | Music Producer | Justin Levine, Matt Stine |
-| Philippine-Based Press Representative | Girlie Rodis |
-| Press Representative | Adrian Bryan Brown, Angela Yamarone, Michelle Farabaugh |
 | Producer | Clint Ramos, Diana DiMenna &amp; Plate Spinner Productions, Hal Luftig/Kevin Connor, Jose Antonio Vargas, Patrick Catullo |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
 | Assistant Stage Manager | Ryan Gohsman, Sheryl Polancos |
+| Associate Company Manager | Ariana Z. Garcia |
+| Associate General Manager | Alexandra Wolfe |
+| Casting | Gail Quintos, Tara Rubin, Xavier Rubiano |
+| Casting Consultant/Philippines | Bobby Garcia |
+| Company Manager | Steve Greer |
+| General Manager | Aaron Lustbader |
+| General Press Representative | Aperture Public Relations |
+| Philippine-Based Press Representative | Girlie Rodis |
+| Press Representative | Adrian Bryan Brown, Angela Yamarone, Michelle Farabaugh |
 | Production Props | Ray Wetmore |
 | Production Stage Manager | Gregory T. Livoti |
 

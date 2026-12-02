@@ -572,12 +572,33 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Brian Bogin"
       person_id: "12805"
+    - role: "company manager"
+      name: "Karl Baudendistel"
+      person_id: "61878"
+    - role: "assistant company manager"
+      name: "Laura Stuart"
+      person_id: "65023"
     - role: "production stage manager"
       name: "Peter Wolf"
       person_id: "89484"
+    - role: "general manager"
+      name: "Rebecca Habel"
+      person_id: "91870"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
     - role: "Production Properties Supervisor"
       name: "Peter Sarafin"
       person_id: "pbp-petersarafin"
@@ -587,6 +608,51 @@ people:
     - role: "Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "General Manager"
+      name: "Rebecca Habel"
+      person_id: "91870"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Karl Baudendistel"
+      person_id: "61878"
+    - role: "Assistant Company Manager"
+      name: "Laura Wilson"
+      person_id: "65036"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Seena Hodges"
+      person_id: "pbp-seenahodges"
+    - role: "Press Representative"
+      name: "Amanda De Souza"
+      person_id: "pbp-amandadesouza"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "cello"
       performer: "Deborah Assael"
@@ -1074,25 +1140,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Laura Wilson |
-| Casting | Stephen Kopel |
-| Company Manager | Karl Baudendistel |
 | Executive Producer | Sydney Beers |
-| General Manager | Rebecca Habel |
-| General Press Representative | Aperture Public Relations |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amanda De Souza, Amy Kass, Jessica Johnson, Matt Polk, Seena Hodges, Susanne Tighe |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| advertising | Inc. Spotco |
-| assistant company manager | Laura Stuart |
-| casting | Stephen Kopel |
-| company manager | Karl Baudendistel |
 | executive producer | Sydney Beers |
-| general manager | Rebecca Habel |
-| marketing | Situation Interactive |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Al Parinello |
 
@@ -1100,9 +1150,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Laura Wilson |
+| Casting | Stephen Kopel |
+| Company Manager | Karl Baudendistel |
+| General Manager | Rebecca Habel |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amanda De Souza, Amy Kass, Jessica Johnson, Matt Polk, Seena Hodges, Susanne Tighe |
 | Production Properties Supervisor | Peter Sarafin |
 | Production Stage Manager | Peter Wolf |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Brian Bogin |
+| advertising | Inc. Spotco |
+| assistant company manager | Laura Stuart |
+| casting | Stephen Kopel |
+| company manager | Karl Baudendistel |
+| general manager | Rebecca Habel |
+| marketing | Situation Interactive |
+| press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Peter Wolf |
 | stage manager | Brian Bogin |

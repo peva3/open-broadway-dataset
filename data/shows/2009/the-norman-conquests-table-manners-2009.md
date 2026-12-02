@@ -286,12 +286,36 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager (uk)"
+      name: "Diane Benjamin"
+      person_id: "23342"
+    - role: "general manager (us)"
+      name: "Frankel Green Theatrical Management"
+      person_id: "36121"
+    - role: "casting (original)"
+      name: "Gabrielle Dawes"
+      person_id: "37460"
     - role: "production stage manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "casting (new york)"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
     - role: "stage manager"
       name: "Julia P Jones"
       person_id: "61008"
+    - role: "company manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "associate company manager"
+      name: "Townsend Teague"
+      person_id: "106038"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -301,6 +325,39 @@ people:
     - role: "Stage Manager"
       name: "Julia P Jones"
       person_id: "61008"
+    - role: "Original Casting"
+      name: "Gabrielle Dawes"
+      person_id: "37460"
+    - role: "New York Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Company Manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "Associate Company Manager"
+      name: "Townsend Teague"
+      person_id: "106038"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Rachel Stange"
+      person_id: "pbp-rachelstange"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Promotions/Marketing"
+      name: "Broadway Print And+Mail"
+      person_id: "13042"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -455,24 +512,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Townsend Teague |
-| Company Manager | Kathy Lowe |
-| General Press Representative | Aperture Public Relations |
-| New York Casting | Jim Carnahan |
-| Original Casting | Gabrielle Dawes |
 | Original Producer | The Old Vic Theatre |
-| Press Representative | Aaron Meier, Adrian Bryan Brown, Jim Byk, Rachel Stange |
 | Producer | Dede Harris, Douglas Smith, Eric Falkenstein, Harriet Newman Leve, Jamie deRoy, Jennifer Manocherian, Marc Routh, Michael Filerman, Probo Productions, Richard Frankel, Richard Winkler, Sonia Friedman Productions, Steven Baruch, Tom Viertel, Tulchin/Bartner/Lauren Doll |
-| Promotions/Marketing | Broadway Print And+Mail |
-| advertising | Inc. Spotco |
-| associate company manager | Townsend Teague |
-| casting (new york) | Jim Carnahan C.S.A. |
-| casting (original) | Gabrielle Dawes |
-| company manager | Kathy Lowe |
-| general manager (uk) | Diane Benjamin |
-| general manager (us) | Frankel Green Theatrical Management |
-| general press representative | Boneau  Bryan Brown |
 | producer | Richard Winkler |
 | producer (in association with) | Barbara ManocherianJennifer Isaacson |
 | producer (original) | Old Vic |
@@ -481,9 +522,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Townsend Teague |
+| Company Manager | Kathy Lowe |
+| General Press Representative | Aperture Public Relations |
+| New York Casting | Jim Carnahan |
+| Original Casting | Gabrielle Dawes |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Jim Byk, Rachel Stange |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Ira Mont |
+| Promotions/Marketing | Broadway Print And+Mail |
 | Stage Manager | Julia P Jones |
+| advertising | Inc. Spotco |
+| associate company manager | Townsend Teague |
+| casting (new york) | Jim Carnahan C.S.A. |
+| casting (original) | Gabrielle Dawes |
+| company manager | Kathy Lowe |
+| general manager (uk) | Diane Benjamin |
+| general manager (us) | Frankel Green Theatrical Management |
+| general press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Ira Mont |
 | stage manager | Julia P Jones |

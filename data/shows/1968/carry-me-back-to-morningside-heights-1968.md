@@ -133,12 +133,24 @@ people:
       name: "Arnold Saint Subber"
       person_id: "6740"
   crew:
+    - role: "press representative"
+      name: "Robert Ullman"
+      person_id: "94916"
     - role: "production stage manager"
       name: "Victor Straus"
       person_id: "107248"
     - role: "Production Stage Manager"
       name: "Victor Straus"
       person_id: "107248"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -276,9 +288,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bob Ullman, Harvey B Sabinson, Lee Solters |
 | Producer | Arnold Saint Subber |
-| press representative | Robert Ullman |
 | producer | Arnold Saint Subber |
 | producer (in association with) | Harold Loeb |
 
@@ -286,7 +296,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bob Ullman, Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Victor Straus |
+| press representative | Robert Ullman |
 | production stage manager | Victor Straus |
 
 ## Orchestra

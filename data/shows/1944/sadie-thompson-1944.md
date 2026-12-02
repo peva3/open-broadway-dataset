@@ -471,12 +471,27 @@ people:
     - role: "stage manager"
       name: "Don Darcy"
       person_id: "23939"
+    - role: "company manager"
+      name: "John H Potter"
+      person_id: "57625"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Stage Manager"
       name: "Don Darcy"
       person_id: "23939"
     - role: "Assistant Stage Manager"
       name: "Alan Noel"
       person_id: "1898"
+    - role: "Company Manager"
+      name: "John H Potter"
+      person_id: "57625"
+    - role: "Press"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press"
+      name: "Regina Crewe"
+      person_id: "pbp-reginacrewe"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -681,11 +696,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John H Potter |
-| Press | Regina Crewe, William Fields |
 | Producer | A P Waxman |
-| company manager | John H Potter |
-| press representative | William Fields |
 | producer | A P Waxman |
 
 ## Stage Crew
@@ -693,7 +704,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Alan Noel |
+| Company Manager | John H Potter |
+| Press | Regina Crewe, William Fields |
 | Stage Manager | Don Darcy |
+| company manager | John H Potter |
+| press representative | William Fields |
 | stage manager | Don Darcy |
 
 ## Orchestra

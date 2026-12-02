@@ -718,15 +718,36 @@ people:
       name: "Nicole Kastrinos"
       person_id: "84782"
   crew:
+    - role: "general press representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "general manager"
+      name: "Frankel Green Theatrical Management"
+      person_id: "36121"
     - role: "stage manager"
       name: "Jason Hindelang"
       person_id: "53129"
+    - role: "company manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "associate company manager"
+      name: "Maia Sutton"
+      person_id: "71681"
+    - role: "casting"
+      name: "Nikole Vallins"
+      person_id: "84877"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "assistant stage manager"
       name: "Thomas J Gates"
       person_id: "104552"
     - role: "production stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
     - role: "Production Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -736,6 +757,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Thomas J Gates"
       person_id: "104552"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Nikole Vallins"
+      person_id: "84877"
+    - role: "Company Manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "Associate Company Manager"
+      name: "Maia Sutton"
+      person_id: "71681"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Billy Zavelson"
+      person_id: "11641"
+    - role: "Press Representative"
+      name: "Tommy Wesely"
+      person_id: "pbp-tommywesely"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Internet Marketing & Web Design"
+      name: "Art Meets Commerce"
+      person_id: "6792"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "harp"
       performer: "Anna Reinersman"
@@ -1436,26 +1493,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Maia Sutton |
 | Associate Producer | Andrew Hartman, Gail Lawrence |
-| Casting | Jay Binder, Nikole Vallins |
-| Company Manager | Kathy Lowe |
 | Executive Producer | Nicole Kastrinos |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Internet Marketing & Web Design | Art Meets Commerce |
-| Marketing | Type A Marketing |
-| Press Representative | Billy Zavelson, Don Summa, Richard Kornberg, Tommy Wesely |
 | Producer | Alan D. Marks, Bernard Abrams, David M. Milch, David Richenthal, Debbie Bisno, Jack Viertel, Jujamcyn Theaters, Michael Speyer, Myla Lerner, Stephen Moore |
-| advertising | Inc. Spotco |
-| associate company manager | Maia Sutton |
 | associate producer | Gail Lawrence |
-| casting | Nikole Vallins |
-| company manager | Kathy Lowe |
 | executive producer | Nicole Kastrinos |
-| general manager | Frankel Green Theatrical Management |
-| general press representative | Don Summa |
-| marketing | Type A Marketing |
 | producer | Jack Viertel |
 | producer (2009 production) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Kevin Spirtas |
@@ -1464,10 +1506,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Thomas J Gates |
+| Associate Company Manager | Maia Sutton |
+| Casting | Jay Binder, Nikole Vallins |
+| Company Manager | Kathy Lowe |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Internet Marketing & Web Design | Art Meets Commerce |
+| Marketing | Type A Marketing |
+| Press Representative | Billy Zavelson, Don Summa, Richard Kornberg, Tommy Wesely |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Jason Hindelang |
+| advertising | Inc. Spotco |
 | assistant stage manager | Thomas J Gates |
+| associate company manager | Maia Sutton |
+| casting | Nikole Vallins |
+| company manager | Kathy Lowe |
+| general manager | Frankel Green Theatrical Management |
+| general press representative | Don Summa |
+| marketing | Type A Marketing |
 | production stage manager | Tripp Phillips |
 | stage manager | Jason Hindelang |
 

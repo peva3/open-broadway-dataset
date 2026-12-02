@@ -477,12 +477,24 @@ people:
       name: "Joseph Kipness"
       person_id: "59728"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Bethe Ward"
       person_id: "10365"
     - role: "production stage manager"
       name: "David Taylor"
       person_id: "22335"
+    - role: "casting"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
     - role: "assistant stage manager"
       name: "Tony Manzi"
       person_id: "105924"
@@ -495,6 +507,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tony Manzi"
       person_id: "105924"
+    - role: "Casting"
+      name: "Feuer &amp; Ritzer"
+      person_id: "pbp-feuerampritzer"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -692,15 +719,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
-| Casting | Feuer &amp; Ritzer |
-| General Manager | Leonard Soloway |
-| General Press Representative | Betty Lee Hunt |
 | Producer | Joseph Kipness, Lester Osterman Productions |
-| advertising | Matthew Serino |
-| casting | Feuer  Ritzer |
-| general manager | Leonard Soloway |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Lester Osterman Productions |
 | producer (by arrangement with) | Ltd. Champlain Productions |
 | producer (in association with) | Marilyn Strauss |
@@ -709,10 +728,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Tony Manzi |
+| Casting | Feuer &amp; Ritzer |
+| General Manager | Leonard Soloway |
+| General Press Representative | Betty Lee Hunt |
 | Production Stage Manager | David Taylor |
 | Stage Manager | Bethe Ward |
+| advertising | Matthew Serino |
 | assistant stage manager | Tony Manzi |
+| casting | Feuer  Ritzer |
+| general manager | Leonard Soloway |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | David Taylor |
 | stage manager | Bethe Ward |
 

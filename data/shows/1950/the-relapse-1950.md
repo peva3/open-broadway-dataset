@@ -273,12 +273,27 @@ people:
     - role: "production stage manager"
       name: "Miles Morgan"
       person_id: "79941"
+    - role: "company manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Production Stage Manager"
       name: "Miles Morgan"
       person_id: "79941"
     - role: "General Stage Manager"
       name: "Burry Fredrik"
       person_id: "13535"
+    - role: "Company Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -455,12 +470,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Peter Davis |
 | Original Producer | The Brattle Theatre Company |
-| Press Representative | Frank Goodman, Richard Maney |
 | Producer | The Theatre Guild |
-| company manager | Peter Davis |
-| press representative | Richard Maney |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -468,9 +479,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Peter Davis |
 | General Stage Manager | Burry Fredrik |
+| Press Representative | Frank Goodman, Richard Maney |
 | Production Stage Manager | Miles Morgan |
+| company manager | Peter Davis |
 | general stage manager | Burry Frederick |
+| press representative | Richard Maney |
 | production stage manager | Miles Morgan |
 
 ## Orchestra

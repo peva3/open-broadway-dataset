@@ -432,15 +432,48 @@ people:
     - role: "assistant stage manager"
       name: "Harold Woolf"
       person_id: "43488"
+    - role: "press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "casting"
+      name: "Myra Hampton Streger"
+      person_id: "83130"
     - role: "stage manager"
       name: "William McFadden"
       person_id: "111148"
+    - role: "company manager"
+      name: "William Norton"
+      person_id: "111248"
     - role: "Stage Manager"
       name: "William McFadden"
       person_id: "111148"
     - role: "Assistant Stage Manager"
       name: "Harold Woolf"
       person_id: "43488"
+    - role: "Casting"
+      name: "Myra Hampton Streger"
+      person_id: "83130"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Company Manager"
+      name: "William Norton"
+      person_id: "111248"
+    - role: "Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -622,26 +655,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Casting | Myra Hampton Streger |
-| Company Manager | William Norton |
-| General Manager | Morris Jacobs |
-| Press Representative | Ben Kornzweig, John Peter Toohey |
 | Producer | Sam H Harris |
-| advertising | Lawrence Weiner |
-| casting | Myra Hampton Streger |
-| company manager | William Norton |
-| general manager | Morris Jacobs |
-| press representative | John Peter Toohey |
 | producer | Sam H Harris |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Harold Woolf |
+| Casting | Myra Hampton Streger |
+| Company Manager | William Norton |
+| General Manager | Morris Jacobs |
+| Press Representative | Ben Kornzweig, John Peter Toohey |
 | Stage Manager | William McFadden |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Harold Woolf |
+| casting | Myra Hampton Streger |
+| company manager | William Norton |
+| general manager | Morris Jacobs |
+| press representative | John Peter Toohey |
 | stage manager | William McFadden |
 
 ## Orchestra

@@ -391,12 +391,42 @@ people:
       name: "Jon B Platt"
       person_id: "59009"
   crew:
+    - role: "company manager"
+      name: "Edward Nelson"
+      person_id: "28171"
+    - role: "general manager"
+      name: "Thompson Turner Productions"
+      person_id: "104838"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - role: "Production Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
     - role: "Stage Manager"
       name: "Morgan R Holbrook"
       person_id: "81807"
+    - role: "General Manager"
+      name: "David Turner"
+      person_id: "22366"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "General Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "General Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -727,16 +757,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Kevin Emrick |
-| Casting | Daniel Swee |
-| Company Manager | Edward J Nelson |
-| General Manager | David Turner |
-| General Press Representative | Aperture Public Relations, Chris Boneau, Kelly Guiod, Susanne Tighe |
 | Producer | Benjamin Lowy &amp; Adrian Salpeter, Franki De La Vega, Gregory Holt, Jane Bergère, John Breglio, John Gore, Jon B Platt, LaRuffa Hysell Group, Louise L. Gund, Scott M. Delman, Stuart Thompson, Tim Levy, TulchinBartner Productions |
 | associate producer | Kevin Emrick |
-| company manager | Edward Nelson |
-| general manager | Thompson Turner Productions |
 | producer | Stuart Thompson |
 | producer (executive producer, lincoln center theater) | Bernard Gersten |
 
@@ -744,8 +767,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Daniel Swee |
+| Company Manager | Edward J Nelson |
+| General Manager | David Turner |
+| General Press Representative | Aperture Public Relations, Chris Boneau, Kelly Guiod, Susanne Tighe |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |
+| company manager | Edward Nelson |
+| general manager | Thompson Turner Productions |
 
 ## Orchestra
 

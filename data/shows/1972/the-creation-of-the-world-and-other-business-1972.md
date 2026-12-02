@@ -197,6 +197,9 @@ people:
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -206,6 +209,9 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -357,17 +363,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | James D Proctor |
 | Producer | Robert Whitehead |
-| press representative | James D Proctor |
 | producer | Robert Whitehead |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | James D Proctor |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Wayne Carson |
+| press representative | James D Proctor |
 | production stage manager | Frederic de Wilde |
 | stage manager | Wayne Carson |
 

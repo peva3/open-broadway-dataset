@@ -244,6 +244,12 @@ people:
       name: "George Abbott"
       person_id: "38274"
   crew:
+    - role: "business manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "press representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
     - role: "assistant stage manager"
       name: "Tom Gray"
       person_id: "105415"
@@ -256,6 +262,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tom Gray"
       person_id: "105415"
+    - role: "Business Manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -412,19 +424,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Charles Harris |
-| Press Representative | Phyllis Perlman |
 | Producer | George Abbott |
-| business manager | Charles Harris |
-| press representative | Phyllis Perlman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Tom Gray |
+| Business Manager | Charles Harris |
+| Press Representative | Phyllis Perlman |
 | Stage Manager | Walter Davis |
 | assistant stage manager | Tom Gray |
+| business manager | Charles Harris |
+| press representative | Phyllis Perlman |
 | stage manager | Walter Davis |
 
 ## Orchestra

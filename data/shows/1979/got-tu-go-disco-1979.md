@@ -473,12 +473,24 @@ people:
     - role: "stage manager"
       name: "Arlene Grayson"
       person_id: "6573"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
     - role: "assistant stage manager"
       name: "Les Magerman"
       person_id: "66604"
+    - role: "press representative"
+      name: "LevyWarnerDe Nave"
+      person_id: "66917"
     - role: "production stage manager"
       name: "Michael Turque"
       person_id: "79245"
+    - role: "company manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Michael Turque"
       person_id: "79245"
@@ -494,6 +506,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Les Magerman"
       person_id: "66604"
+    - role: "Casting"
+      name: "TNI Casting"
+      person_id: "102898"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "Press Representative"
+      name: "LevyWarnerDe Nave"
+      person_id: "66917"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -688,15 +718,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Barry Moss, Julie Hughes, TNI Casting |
-| Company Manager | Robb Lady |
-| General Manager | Theatre Now, Inc. |
-| Press Representative | LevyWarnerDe Nave |
 | Producer | Jerry Brandt |
-| casting | Barry Moss |
-| company manager | Robb Lady |
-| general manager | Inc. Theatre Now |
-| press representative | LevyWarnerDe Nave |
 | producer | Jerry Brandt |
 | producer (in association with) | Bill Spitalsky |
 
@@ -705,9 +727,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Fennessy, Les Magerman |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| Company Manager | Robb Lady |
+| General Manager | Theatre Now, Inc. |
+| Press Representative | LevyWarnerDe Nave |
 | Production Stage Manager | David Piel, Michael Turque |
 | Stage Manager | Arlene Grayson |
 | assistant stage manager | Les Magerman |
+| casting | Barry Moss |
+| company manager | Robb Lady |
+| general manager | Inc. Theatre Now |
+| press representative | LevyWarnerDe Nave |
 | production stage manager | Michael Turque |
 | stage manager | Arlene Grayson |
 

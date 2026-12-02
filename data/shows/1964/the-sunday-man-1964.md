@@ -132,12 +132,24 @@ people:
     - role: "production stage manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "press representative"
+      name: "Lawrence Witchel"
+      person_id: "65410"
     - role: "Production Stage Manager"
       name: "Joseph Olney"
       person_id: "59894"
     - role: "Stage Manager"
       name: "John Garner"
       person_id: "57528"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Lawrence Witchel"
+      person_id: "65410"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -267,17 +279,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Lipsky, Lawrence Witchel, Ted Goldsmith |
 | Producer | Cornelius Productions |
-| press representative | Lawrence Witchel |
 | producer | Cornelius Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Lipsky, Lawrence Witchel, Ted Goldsmith |
 | Production Stage Manager | Joseph Olney |
 | Stage Manager | John Garner |
+| press representative | Lawrence Witchel |
 | production stage manager | Joseph Olney |
 | stage manager | John Garner |
 

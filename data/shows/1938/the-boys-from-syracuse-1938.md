@@ -673,6 +673,12 @@ people:
       name: "George Abbott"
       person_id: "38274"
   crew:
+    - role: "press representative"
+      name: "Barclay McCarty"
+      person_id: "8439"
+    - role: "business manager"
+      name: "Charles Harris"
+      person_id: "16448"
     - role: "assistant stage manager"
       name: "Edison Rice"
       person_id: "26983"
@@ -688,6 +694,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert E Griffith"
       person_id: "94023"
+    - role: "Business Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Business Manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "Press Representative"
+      name: "Barclay McCarty"
+      person_id: "8439"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -911,19 +929,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Carl Fisher, Charles Harris |
-| Press Representative | Barclay McCarty, Ted Goldsmith |
 | Producer | George Abbott |
-| business manager | Charles Harris |
-| press representative | Barclay McCarty |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edison Rice, Robert E Griffith |
+| Business Manager | Carl Fisher, Charles Harris |
+| Press Representative | Barclay McCarty, Ted Goldsmith |
 | Stage Manager | Jerome Whyte |
 | assistant stage manager | Edison Rice |
+| business manager | Charles Harris |
+| press representative | Barclay McCarty |
 | stage manager | Jerome Whyte |
 
 ## Orchestra

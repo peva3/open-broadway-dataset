@@ -359,12 +359,48 @@ people:
     - role: "stage manager"
       name: "Jorge González"
       person_id: "59284"
+    - role: "general manager"
+      name: "Mary Evelyn Card"
+      person_id: "75751"
+    - role: "company manager"
+      name: "Oscar Leguizamón"
+      person_id: "86239"
+    - role: "marketing"
+      name: "Renee Miller Mutchnik"
+      person_id: "92212"
+    - role: "press representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
     - role: "Production Manager"
       name: "Carlos Diaz"
       person_id: "14503"
     - role: "Stage Manager"
       name: "Jorge González"
       person_id: "59284"
+    - role: "General Manager"
+      name: "Mary Evelyn Card"
+      person_id: "75751"
+    - role: "Company Manager"
+      name: "Oscar Leguizamón"
+      person_id: "86239"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Carrie Friedman"
+      person_id: "pbp-carriefriedman"
+    - role: "Marketing"
+      name: "Renee Miller Mutchnik"
+      person_id: "92212"
   orchestra:
     - instrument: "viola"
       performer: "Alexander Sechkin"
@@ -650,24 +686,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Oscar Leguizamón |
-| General Manager | Mary Evelyn Card |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Marketing | Renee Miller Mutchnik |
-| Press Representative | Carrie Friedman, Don Summa, Rick Miramontez, Tom D'Ambrosio |
 | Producer | BACI Worldwide, LLC, Jack Utsick Presents |
-| company manager | Oscar Leguizamón |
-| general manager | Mary Evelyn Card |
-| marketing | Renee Miller Mutchnik |
-| press representative | Rick Miramontez |
 | producer | Jack Utsick Presents |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Oscar Leguizamón |
+| General Manager | Mary Evelyn Card |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | Renee Miller Mutchnik |
+| Press Representative | Carrie Friedman, Don Summa, Rick Miramontez, Tom D'Ambrosio |
 | Production Manager | Carlos Diaz |
 | Stage Manager | Jorge González |
+| company manager | Oscar Leguizamón |
+| general manager | Mary Evelyn Card |
+| marketing | Renee Miller Mutchnik |
+| press representative | Rick Miramontez |
 | production manager | Carlos Diaz |
 | stage manager | Jorge González |
 

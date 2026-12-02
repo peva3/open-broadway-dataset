@@ -94,9 +94,24 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "casting"
+      name: "Alixe Gordin"
+      person_id: "3632"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "stage manager"
       name: "Peter Von Mayrhauser"
       person_id: "89459"
+    - role: "advertising"
+      name: "The Entertainment Group"
+      person_id: "103752"
     - role: "production stage manager"
       name: "Zane Weiner"
       person_id: "112519"
@@ -106,6 +121,21 @@ people:
     - role: "Stage Manager"
       name: "Peter von+Mayrhauser"
       person_id: "89497"
+    - role: "Casting"
+      name: "Alixe Gordin"
+      person_id: "3632"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "The Entertainment Group"
+      person_id: "103752"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -257,25 +287,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group |
-| Casting | Alixe Gordin |
-| General Manager | Max Allentuck |
-| General Press Representative | Merle Debuskey |
-| Press | Leo Stern |
 | Producer | Bernard Gersten, John Wulp |
-| advertising | The Entertainment Group |
-| casting | Alixe Gordin |
-| general manager | Max Allentuck |
-| general press representative | Merle Debuskey |
-| press representative | Leo Stern |
 | producer | John Wulp |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group |
+| Casting | Alixe Gordin |
+| General Manager | Max Allentuck |
+| General Press Representative | Merle Debuskey |
+| Press | Leo Stern |
 | Production Stage Manager | Zane Weiner |
 | Stage Manager | Peter von+Mayrhauser |
+| advertising | The Entertainment Group |
+| casting | Alixe Gordin |
+| general manager | Max Allentuck |
+| general press representative | Merle Debuskey |
+| press representative | Leo Stern |
 | production stage manager | Zane Weiner |
 | stage manager | Peter Von Mayrhauser |
 

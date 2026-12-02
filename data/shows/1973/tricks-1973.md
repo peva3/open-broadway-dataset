@@ -316,12 +316,24 @@ people:
       name: "Samuel Liff"
       person_id: "98381"
   crew:
+    - role: "press representative"
+      name: "Arlene Wolf"
+      person_id: "6589"
     - role: "stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Arlene Wolf"
+      person_id: "6589"
+    - role: "Press Representative"
+      name: "Margaret Wade"
+      person_id: "pbp-margaretwade"
   orchestra:
     - instrument: "bass"
       performer: "Art Koenig"
@@ -559,17 +571,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Samuel Liff |
-| Press Representative | Arlene Wolf, Frank Goodman, Margaret Wade |
 | Producer | Herman Levin |
 | associate producer | Samuel Liff |
-| press representative | Arlene Wolf |
 | producer | Herman Levin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Arlene Wolf, Frank Goodman, Margaret Wade |
 | Stage Manager | Mitchell Erickson |
+| press representative | Arlene Wolf |
 | stage manager | Mitchell Erickson |
 
 ## Orchestra

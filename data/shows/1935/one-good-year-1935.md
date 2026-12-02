@@ -157,9 +157,21 @@ people:
     - role: "stage manager"
       name: "Anthony Jochim"
       person_id: "6191"
+    - role: "press representative"
+      name: "Bernard Sobel"
+      person_id: "9689"
+    - role: "general manager"
+      name: "Herschel Stuart"
+      person_id: "46895"
     - role: "Stage Manager"
       name: "Anthony Jochim"
       person_id: "6191"
+    - role: "General Manager"
+      name: "Herschel Stuart"
+      person_id: "46895"
+    - role: "Press Representative"
+      name: "Bernard Sobel"
+      person_id: "9689"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -296,18 +308,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Herschel Stuart |
-| Press Representative | Bernard Sobel |
 | Producer | Al Rosen |
-| general manager | Herschel Stuart |
-| press representative | Bernard Sobel |
 | producer | Al Rosen |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Herschel Stuart |
+| Press Representative | Bernard Sobel |
 | Stage Manager | Anthony Jochim |
+| general manager | Herschel Stuart |
+| press representative | Bernard Sobel |
 | stage manager | Anthony Jochim |
 
 ## Orchestra

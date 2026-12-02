@@ -200,6 +200,15 @@ people:
       name: "Sydney Beers"
       person_id: "102516"
   crew:
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - role: "Production Stage Manager"
       name: "Larry Smiglewski"
       person_id: "pbp-larrysmiglewski"
@@ -209,6 +218,33 @@ people:
     - role: "Production Properties Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Michael Sheehan"
+      person_id: "79169"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Chaliece Dillon"
+      person_id: "pbp-chaliecedillon"
+    - role: "Press Representative"
+      name: "Molly Higgins"
+      person_id: "pbp-mollyhiggins"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -610,20 +646,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Carrie Gardner, Jim Carnahan, Stephen Kopel |
-| Company Manager | Michael Sheehan |
 | Executive Producer, Roundabout Theatre Company | Sydney Beers |
-| General Manager | Denise Cooper |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alana Karpoff, Chaliece Dillon, Jessica Johnson, Matt Polk, Molly Higgins |
 | Producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Dora Jane Trenbeath |
+| Casting | Carrie Gardner, Jim Carnahan, Stephen Kopel |
+| Company Manager | Michael Sheehan |
+| General Manager | Denise Cooper |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alana Karpoff, Chaliece Dillon, Jessica Johnson, Matt Polk, Molly Higgins |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Larry Smiglewski |
 

@@ -289,12 +289,24 @@ people:
     - role: "production stage manager"
       name: "Burry Frederick"
       person_id: "13534"
+    - role: "press representative"
+      name: "Violet Welles"
+      person_id: "107733"
     - role: "Production Stage Manager"
       name: "Burry Fredrik"
       person_id: "13535"
     - role: "Stage Manager"
       name: "Schorling Schneider"
       person_id: "pbp-schorlingschneider"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -449,17 +461,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
 | Producer | Gerald Oestreicher, Howard Leventhal, Joseph Kipness |
-| press representative | Violet Welles |
 | producer | Gerald Oestreicher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
 | Production Stage Manager | Burry Fredrik |
 | Stage Manager | Schorling Schneider |
+| press representative | Violet Welles |
 | production stage manager | Burry Frederick |
 
 ## Orchestra

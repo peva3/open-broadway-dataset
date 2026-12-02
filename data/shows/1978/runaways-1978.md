@@ -418,12 +418,24 @@ people:
     - role: "nysf production manager"
       name: "Andrew Mihok"
       person_id: "4766"
+    - role: "company manager"
+      name: "Bob MacDonald"
+      person_id: "12076"
     - role: "production stage manager"
       name: "Gregory Meeh"
       person_id: "41991"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "stage manager"
       name: "Patricia Morinelli"
       person_id: "87061"
+    - role: "press representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "nysf general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -436,6 +448,21 @@ people:
     - role: "Stage Manager"
       name: "Patricia Morinelli"
       person_id: "87061"
+    - role: "NYSF General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Bob MacDonald"
+      person_id: "12076"
+    - role: "Company Manager"
+      name: "Roger Alan Gindi"
+      person_id: "95340"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
   orchestra:
     - instrument: "string bass"
       performer: "John Schimmel"
@@ -794,17 +821,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard Gersten |
-| Company Manager | Bob MacDonald, Roger Alan Gindi |
-| General Press Representative | Merle Debuskey |
-| NYSF General Manager | Robert Kamlot |
 | Original Producer | New York Shakespeare Festival |
-| Press Representative | Richard Kornberg |
 | Producer | Joseph Papp |
 | associate producer | Bernard Gersten |
-| company manager | Bob MacDonald |
-| general press representative | Merle Debuskey |
-| nysf general manager | Robert Kamlot |
-| press representative | Richard Kornberg |
 | producer | Joseph Papp |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -812,10 +831,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Bob MacDonald, Roger Alan Gindi |
+| General Press Representative | Merle Debuskey |
+| NYSF General Manager | Robert Kamlot |
 | NYSF Production Manager | Andrew Mihok |
+| Press Representative | Richard Kornberg |
 | Production Stage Manager | Gregory Meeh |
 | Stage Manager | Patricia Morinelli, Peter Glazer |
+| company manager | Bob MacDonald |
+| general press representative | Merle Debuskey |
+| nysf general manager | Robert Kamlot |
 | nysf production manager | Andrew Mihok |
+| press representative | Richard Kornberg |
 | production stage manager | Gregory Meeh |
 | stage manager | Patricia Morinelli |
 

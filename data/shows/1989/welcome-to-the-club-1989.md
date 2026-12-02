@@ -283,12 +283,27 @@ people:
       name: "The Coconut Grove Playhouse"
       person_id: "pbp-thecoconutgroveplayhouse"
   crew:
+    - role: "casting"
+      name: "Don Pemrick"
+      person_id: "24061"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "John C McNamara"
       person_id: "57037"
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "company manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "general manager"
+      name: "Richard Seader"
+      person_id: "93132"
     - role: "assistant stage manager"
       name: "Victor Lukas"
       person_id: "107201"
@@ -301,6 +316,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Victor Lukas"
       person_id: "107201"
+    - role: "Casting"
+      name: "Deborah Aquila"
+      person_id: "pbp-deborahaquila"
+    - role: "Casting"
+      name: "Don Pemrick"
+      person_id: "24061"
+    - role: "General Manager"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "General Manager"
+      name: "Sylrich Management"
+      person_id: "102590"
+    - role: "Company Manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra:
     - instrument: "Keyboards"
       performer: "David Pogue"
@@ -575,20 +611,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
 | Associate Producer | Robert R Larsen |
-| Casting | Deborah Aquila, Don Pemrick |
-| Company Manager | Paul B Berkowsky |
-| General Manager | Richard Seader, Sylrich Management |
-| General Press Representative | Jeffrey Richards Associates |
 | Original Producer | The Coconut Grove Playhouse |
 | Producer | AE Hotchner, Cy Coleman, Michael M Weatherly, William H. Kessler, Jr. |
-| advertising | Grey Entertainment & Media |
 | associate producer | Robert R Larsen |
-| casting | Don Pemrick |
-| company manager | Paul B Berkowsky |
-| general manager | Richard Seader |
-| general press representative | Jeffrey Richards Associates |
 | producer | Michael M Weatherly |
 | producer (in association with) | Raymond J Greenwald |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -597,10 +623,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
 | Assistant Stage Manager | Victor Lukas |
+| Casting | Deborah Aquila, Don Pemrick |
+| Company Manager | Paul B Berkowsky |
+| General Manager | Richard Seader, Sylrich Management |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | John C McNamara |
+| advertising | Grey Entertainment & Media |
 | assistant stage manager | Victor Lukas |
+| casting | Don Pemrick |
+| company manager | Paul B Berkowsky |
+| general manager | Richard Seader |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Mary Porter Hall |
 | stage manager | John C McNamara |
 

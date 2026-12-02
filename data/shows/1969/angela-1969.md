@@ -156,18 +156,45 @@ people:
       name: "Michael Ellis"
       person_id: "78632"
   crew:
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "press associate"
+      name: "David Rothenberg"
+      person_id: "22220"
     - role: "production stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "company manager"
+      name: "Helen Richards"
+      person_id: "45551"
     - role: "stage manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
     - role: "Production Stage Manager"
       name: "Harry Young"
       person_id: "44530"
     - role: "Stage Manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Company Manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -303,25 +330,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | Helen Richards |
-| General Manager | Al Goldin |
-| Press Representative | Mary Bryant |
 | Producer | Elliot Martin Productions, Michael Ellis |
-| advertising | Ingram Ash |
 | associate producer | Samuel Bronstein |
-| company manager | Helen Richards |
-| general manager | Al Goldin |
-| press associate | David Rothenberg |
-| press representative | Mary Bryant |
 | producer | Elliot Martin Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Helen Richards |
+| General Manager | Al Goldin |
+| Press Representative | Mary Bryant |
 | Production Stage Manager | Harry Young |
 | Stage Manager | Howard Fischer |
+| advertising | Ingram Ash |
+| company manager | Helen Richards |
+| general manager | Al Goldin |
+| press associate | David Rothenberg |
+| press representative | Mary Bryant |
 | production stage manager | Harry Young |
 | stage manager | Howard Fischer |
 

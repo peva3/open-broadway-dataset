@@ -146,6 +146,18 @@ people:
     - role: "assistant stage manager"
       name: "Annabel Barton"
       person_id: "5743"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "company manager"
+      name: "Jack Potter"
+      person_id: "50568"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "general manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -158,6 +170,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Annabel Barton"
       person_id: "5743"
+    - role: "General Manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Company Manager"
+      name: "Jack Potter"
+      person_id: "50568"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -306,16 +333,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | Jack Potter |
-| General Manager | Morton Gottlieb |
 | Original Producer | The Royal Shakespeare Company |
-| Press Representative | Martin Shwartz, Richard Maney |
 | Producer | Bonard Productions |
-| advertising | Ingram Ash |
-| company manager | Jack Potter |
-| general manager | Morton Gottlieb |
-| press representative | Martin Shwartz |
 | producer | Bonard Productions |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -324,10 +343,18 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Annabel Barton |
+| Company Manager | Jack Potter |
+| General Manager | Morton Gottlieb |
+| Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Warren Crane |
 | RSC Repertory Stage Manager | Peter Dalby |
+| advertising | Ingram Ash |
 | assistant stage manager | Annabel Barton |
+| company manager | Jack Potter |
+| general manager | Morton Gottlieb |
+| press representative | Martin Shwartz |
 | production stage manager | Warren Crane |
 
 ## Orchestra

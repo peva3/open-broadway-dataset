@@ -761,12 +761,27 @@ people:
       name: "Robert E Griffith"
       person_id: "94023"
   crew:
+    - role: "casting"
+      name: "Betty Wharton"
+      person_id: "10857"
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "company manager"
+      name: "Clarence Jacobson"
+      person_id: "18624"
     - role: "assistant stage manager"
       name: "George Lake"
       person_id: "38999"
     - role: "stage manager"
       name: "Harry Howell"
       person_id: "44065"
+    - role: "press representative"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -776,6 +791,30 @@ people:
     - role: "Stage Manager"
       name: "Harry Howell"
       person_id: "44065"
+    - role: "Casting"
+      name: "Judith Abbott"
+      person_id: "60666"
+    - role: "Casting"
+      name: "Betty Wharton"
+      person_id: "10857"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Company Manager"
+      name: "Clarence Jacobson"
+      person_id: "18624"
+    - role: "Press Representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
+    - role: "Press Representative"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "Production Stage Manager"
       name: "George Eckert"
       person_id: "38664"
@@ -1441,17 +1480,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Casting | Betty Wharton, Judith Abbott |
-| Company Manager | Clarence Jacobson |
-| General Manager | Carl Fisher |
-| Press Representative | Helen Richards, Howard Newman, Reuben Rabinovitch |
 | Producer | Harold Prince, Robert E Griffith |
-| advertising | Ingram Ash |
-| casting | Betty Wharton |
-| company manager | Clarence Jacobson |
-| general manager | Carl Fisher |
-| press representative | Helen Richards |
 | producer | Harold S Prince |
 | producer (by arrangement with) | Roger L Stevens |
 
@@ -1459,9 +1488,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Betty Wharton, Judith Abbott |
+| Company Manager | Clarence Jacobson |
+| General Manager | Carl Fisher |
+| Press Representative | Helen Richards, Howard Newman, Reuben Rabinovitch |
 | Production Stage Manager | George Eckert, Ruth Mitchell |
 | Stage Manager | Harry Howell, Joe Hill, Lo Hardin |
+| advertising | Ingram Ash |
 | assistant stage manager | George Lake |
+| casting | Betty Wharton |
+| company manager | Clarence Jacobson |
+| general manager | Carl Fisher |
+| press representative | Helen Richards |
 | production stage manager | Ruth Mitchell |
 | stage manager | Harry Howell |
 

@@ -283,9 +283,21 @@ people:
       name: "Robin Ullman"
       person_id: "95185"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Anna Jo Gender"
       person_id: "5580"
+    - role: "company manager"
+      name: "Dana Sherman"
+      person_id: "20810"
+    - role: "general manager"
+      name: "Inc. Fremont Associates"
+      person_id: "37144"
+    - role: "advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
     - role: "assistant stage manager"
       name: "Mitchell Hamilton"
       person_id: "81195"
@@ -301,6 +313,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mitchell Hamilton"
       person_id: "81195"
+    - role: "General Manager"
+      name: "Fremont Associates"
+      person_id: "pbp-fremontassociates"
+    - role: "Company Manager"
+      name: "Dana Sherman"
+      person_id: "20810"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Advertising"
+      name: "LeDonne &amp; Wilner"
+      person_id: "pbp-ledonneampwilner"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -679,28 +706,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
-| Company Manager | Dana Sherman |
 | Executive Producer | Robin Ullman |
-| General Manager | Fremont Associates |
-| General Press Representative | Fred Nathan &amp; Associates |
-| Press Representative | Marc Thibodeau |
 | Producer | Disney Theatrical Productions, James B Freydberg, Jerry L. Cohen, Kenneth Feld, Max Weitzenhoffer, The John F. Kennedy Center for the Performing Arts |
-| advertising | LeDonne  Wilner |
-| company manager | Dana Sherman |
 | executive producer | Robin Ullman |
-| general manager | Inc. Fremont Associates |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Max Weitzenhoffer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
 | Assistant Stage Manager | Mitchell Hamilton |
+| Company Manager | Dana Sherman |
+| General Manager | Fremont Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Press Representative | Marc Thibodeau |
 | Production Stage Manager | Nancy Harrington |
 | Stage Manager | Anna Jo Gender |
+| advertising | LeDonne  Wilner |
 | assistant stage manager | Mitchell Hamilton |
+| company manager | Dana Sherman |
+| general manager | Inc. Fremont Associates |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Nancy Harrington |
 | stage manager | Anna Jo Gender |
 

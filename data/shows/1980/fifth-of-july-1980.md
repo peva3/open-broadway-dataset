@@ -245,18 +245,51 @@ people:
       name: "Warner Theatre Productions, Inc."
       person_id: "pbp-warnertheatreproductionsinc"
   crew:
+    - role: "general press representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "general manager"
+      name: "Belbrook Management"
+      person_id: "9021"
     - role: "production stage manager"
       name: "Fred Reinglas"
       person_id: "36607"
+    - role: "advertising"
+      name: "Great Scott Advertising"
+      person_id: "41864"
     - role: "assistant stage manager"
       name: "Jody Boese"
       person_id: "56201"
+    - role: "press associate"
+      name: "Lenny Traube"
+      person_id: "65982"
+    - role: "company manager"
+      name: "Thomas Shovestull"
+      person_id: "104754"
     - role: "Production Stage Manager"
       name: "Fred Reinglas"
       person_id: "36607"
     - role: "Assistant Stage Manager"
       name: "Jody Boese"
       person_id: "56201"
+    - role: "General Manager"
+      name: "Belbrook Management"
+      person_id: "9021"
+    - role: "Company Manager"
+      name: "Thomas Shovestull"
+      person_id: "104754"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "General Press Representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "Press Associate"
+      name: "Lenny Traube"
+      person_id: "65982"
+    - role: "Advertising"
+      name: "Great Scott Advertising"
+      person_id: "41864"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -634,26 +667,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Great Scott Advertising |
-| Company Manager | Thomas Shovestull |
-| General Manager | Belbrook Management |
-| General Press Representative | Barbara Glenn, Max Eisen |
-| Press Associate | Lenny Traube |
 | Producer | Jerry Arrow, Robert Lussier, Warner Theatre Productions, Inc. |
-| advertising | Great Scott Advertising |
-| company manager | Thomas Shovestull |
-| general manager | Belbrook Management |
-| general press representative | Barbara Glenn |
-| press associate | Lenny Traube |
 | producer | Robert Lussier |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Great Scott Advertising |
 | Assistant Stage Manager | Jody Boese |
+| Company Manager | Thomas Shovestull |
+| General Manager | Belbrook Management |
+| General Press Representative | Barbara Glenn, Max Eisen |
+| Press Associate | Lenny Traube |
 | Production Stage Manager | Fred Reinglas |
+| advertising | Great Scott Advertising |
 | assistant stage manager | Jody Boese |
+| company manager | Thomas Shovestull |
+| general manager | Belbrook Management |
+| general press representative | Barbara Glenn |
+| press associate | Lenny Traube |
 | production stage manager | Fred Reinglas |
 
 ## Orchestra

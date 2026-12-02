@@ -317,6 +317,12 @@ people:
     - role: "stage manager"
       name: "Elmer Brown"
       person_id: "30147"
+    - role: "business manager"
+      name: "Francis X Hope"
+      person_id: "35104"
+    - role: "general press representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
     - role: "assistant stage manager"
       name: "Victor Wolfson"
       person_id: "107265"
@@ -326,6 +332,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Victor Wolfson"
       person_id: "107265"
+    - role: "Business Manager"
+      name: "Francis X Hope"
+      person_id: "35104"
+    - role: "General Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -497,19 +509,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Francis X Hope |
-| General Press Representative | Phyllis Perlman |
 | Producer | Elmer Rice |
-| business manager | Francis X Hope |
-| general press representative | Phyllis Perlman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Victor Wolfson |
+| Business Manager | Francis X Hope |
+| General Press Representative | Phyllis Perlman |
 | Stage Manager | Elmer Brown |
 | assistant stage manager | Victor Wolfson |
+| business manager | Francis X Hope |
+| general press representative | Phyllis Perlman |
 | stage manager | Elmer Brown |
 
 ## Orchestra

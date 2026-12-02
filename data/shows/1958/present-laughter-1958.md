@@ -159,12 +159,30 @@ people:
     - role: "production stage manager"
       name: "Keene Curtis"
       person_id: "62943"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Keene Curtis"
       person_id: "62943"
     - role: "Stage Manager"
       name: "John Dutra"
       person_id: "57333"
+    - role: "Company Manager"
+      name: "Richard Skinner"
+      person_id: "93155"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Representative"
+      name: "Mae Lyons"
+      person_id: "71551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -309,18 +327,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Richard Skinner |
-| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
 | Producer | Charles Russell, Lance Hamilton, The Playwrights' Company |
-| press representative | William Fields |
 | producer | Charles Russell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Skinner |
+| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
 | Production Stage Manager | Keene Curtis |
 | Stage Manager | John Dutra |
+| press representative | William Fields |
 | production stage manager | Keene Curtis |
 | stage manager | John Dutra |
 

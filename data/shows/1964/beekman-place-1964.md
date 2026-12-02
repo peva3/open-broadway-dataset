@@ -223,9 +223,18 @@ people:
       name: "Victor Samrock"
       person_id: "107230"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "Production Stage Manager"
       name: "Charles Forsythe"
       person_id: "16294"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -370,16 +379,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lyn Austin, Victor Samrock |
-| Press Representative | Ben Kornzweig, Frank Goodman |
 | Producer | Bonfils-Seawell Enterprises, Samuel Taylor, Stevens Productions, Inc. |
-| press representative | Ben Kornzweig |
 | producer | Samuel Taylor |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Kornzweig, Frank Goodman |
 | Production Stage Manager | Charles Forsythe |
+| press representative | Ben Kornzweig |
 
 ## Orchestra
 

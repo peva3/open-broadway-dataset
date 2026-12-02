@@ -357,9 +357,24 @@ people:
     - role: "stage manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
     - role: "assistant stage manager"
       name: "Brian Rardin"
       person_id: "12934"
+    - role: "general manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "company manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "general press representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
@@ -372,6 +387,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Brian Rardin"
       person_id: "12934"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Company Manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "General Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Press Representative"
+      name: "Dale R. Heller"
+      person_id: "pbp-dalerheller"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Press Representative"
+      name: "Robert Lasko"
+      person_id: "pbp-robertlasko"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -770,29 +815,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Bernard Telsey, Telsey + Company |
-| Company Manager | Kim Sellon |
-| General Manager | Joey Parnes |
-| General Press Representative | Sam Rudy |
 | Original Producer in London | Dafydd Rogers, David Pugh |
-| Press Representative | Dale R. Heller, Jim Randolph, Robert Lasko, Sam Rudy |
 | Producer | Arielle Tepper, Bill Kenwright, Chase Mishkin, Elizabeth I McCann, Emily Landau, Hirschfeld Productions, John Gore, Peter May, Roger Berlind, Spring Sirkin, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Kim Sellon |
-| general manager | Joey Parnes |
-| general press representative | Sam+Rudy+Media+Relations |
 | producer | Spring Sirkin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Brian Rardin |
+| Casting | Bernard Telsey, Telsey + Company |
+| Company Manager | Kim Sellon |
+| General Manager | Joey Parnes |
+| General Press Representative | Sam Rudy |
+| Press Representative | Dale R. Heller, Jim Randolph, Robert Lasko, Sam Rudy |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Allison Sommers |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Brian Rardin |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Kim Sellon |
+| general manager | Joey Parnes |
+| general press representative | Sam+Rudy+Media+Relations |
 | production stage manager | Susie Cordon |
 | stage manager | Allison Sommers |
 

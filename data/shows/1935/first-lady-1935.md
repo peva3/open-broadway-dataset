@@ -313,6 +313,15 @@ people:
     - role: "assistant stage manager"
       name: "Armand Cortes"
       person_id: "6636"
+    - role: "assistant press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "company manager"
+      name: "William G Norton"
+      person_id: "110652"
     - role: "stage manager"
       name: "William McFadden"
       person_id: "111148"
@@ -322,6 +331,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Armand Cortes"
       person_id: "6636"
+    - role: "Company Manager"
+      name: "William G Norton"
+      person_id: "110652"
+    - role: "Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "Assistant Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -487,22 +505,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Ben Kornzweig |
-| Company Manager | William G Norton |
-| Press Representative | John Peter Toohey |
 | Producer | Sam H Harris |
-| assistant press representative | Ben Kornzweig |
-| company manager | William G Norton |
-| press representative | John Peter Toohey |
 | producer | Sam H Harris |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Ben Kornzweig |
 | Assistant Stage Manager | Armand Cortes |
+| Company Manager | William G Norton |
+| Press Representative | John Peter Toohey |
 | Stage Manager | William McFadden |
+| assistant press representative | Ben Kornzweig |
 | assistant stage manager | Armand Cortes |
+| company manager | William G Norton |
+| press representative | John Peter Toohey |
 | stage manager | William McFadden |
 
 ## Orchestra

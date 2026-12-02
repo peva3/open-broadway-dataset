@@ -107,6 +107,18 @@ people:
       name: "Morton Gottlieb"
       person_id: "81933"
   crew:
+    - role: "general press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "press assistant"
+      name: "Richard O'Brien"
+      person_id: "93015"
+    - role: "general manager"
+      name: "Richard Seader"
+      person_id: "93132"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -241,16 +253,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Ingram Ash |
-| general manager | Richard Seader |
-| general press representative | Dorothy Ross |
-| press assistant | Richard O'Brien |
 | producer | Morton Gottlieb |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| advertising | Ingram Ash |
+| general manager | Richard Seader |
+| general press representative | Dorothy Ross |
+| press assistant | Richard O'Brien |
 | production stage manager | Warren Crane |
 | stage manager | Warren Lyons |
 

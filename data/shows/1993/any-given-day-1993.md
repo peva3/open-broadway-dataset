@@ -204,18 +204,54 @@ people:
       name: "David Young"
       person_id: "22448"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Brian Kaufman"
       person_id: "12885"
+    - role: "associate company manager"
+      name: "Elizabeth M Blitzer"
+      person_id: "29662"
+    - role: "press representative"
+      name: "Keith Sherman +Associates"
+      person_id: "63022"
+    - role: "press associate"
+      name: "Kevin P McAnarney"
+      person_id: "63696"
     - role: "production stage manager"
       name: "Pamela Singer"
       person_id: "86685"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
     - role: "Production Stage Manager"
       name: "Pamela Singer"
       person_id: "86685"
     - role: "Stage Manager"
       name: "Brian A Kaufman"
       person_id: "12792"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Associate Company Manager"
+      name: "Elizabeth M Blitzer"
+      person_id: "29662"
+    - role: "Press Representative"
+      name: "Keith Sherman &amp; Associates"
+      person_id: "pbp-keithshermanampassociates"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Advertising"
+      name: "Nappi / Eliran Advertising, Ltd."
+      person_id: "pbp-nappieliranadvertisingltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -387,29 +423,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran Advertising, Ltd. |
-| Associate Company Manager | Elizabeth M Blitzer |
 | Associate Producer | David Young, Matt Garfield |
-| Casting | Pat McCorkle |
-| General Manager | Marvin A. Krauss Associates |
-| Press Associate | Jim Byk |
-| Press Representative | Keith Sherman &amp; Associates |
 | Producer | Dennis Grimaldi, Edgar Lansbury, Everett King |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| associate company manager | Elizabeth M Blitzer |
 | associate producer | David Young |
-| casting | Pat McCorkle |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press associate | Kevin P McAnarney |
-| press representative | Keith Sherman +Associates |
 | producer | Edgar Lansbury |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Associate Company Manager | Elizabeth M Blitzer |
+| Casting | Pat McCorkle |
+| General Manager | Marvin A. Krauss Associates |
+| Press Associate | Jim Byk |
+| Press Representative | Keith Sherman &amp; Associates |
 | Production Stage Manager | Pamela Singer |
 | Stage Manager | Brian A Kaufman |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| associate company manager | Elizabeth M Blitzer |
+| casting | Pat McCorkle |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press associate | Kevin P McAnarney |
+| press representative | Keith Sherman +Associates |
 | production stage manager | Pamela Singer |
 | stage manager | Brian Kaufman |
 

@@ -222,6 +222,12 @@ people:
       name: "Milton Shubert"
       person_id: "80139"
   crew:
+    - role: "company manager"
+      name: "Carl Hunt"
+      person_id: "14301"
+    - role: "general manager"
+      name: "Edward Choate"
+      person_id: "27764"
     - role: "assistant stage manager"
       name: "William Packer"
       person_id: "111285"
@@ -231,6 +237,12 @@ people:
     - role: "Stage Manager"
       name: "William Stone"
       person_id: "111543"
+    - role: "General Manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Company Manager"
+      name: "Carl Hunt"
+      person_id: "14301"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -385,11 +397,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Carl Hunt |
-| General Manager | Edward Choate |
 | Producer | Milton Shubert |
-| company manager | Carl Hunt |
-| general manager | Edward Choate |
 | producer | Milton Shubert |
 | producer (in association with) | Ruth Selwyn |
 
@@ -397,8 +405,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Carl Hunt |
+| General Manager | Edward Choate |
 | Stage Manager | William Stone |
 | assistant stage manager | William Packer |
+| company manager | Carl Hunt |
+| general manager | Edward Choate |
 | stage manager | William Stone |
 
 ## Orchestra

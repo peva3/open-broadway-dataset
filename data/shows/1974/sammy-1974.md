@@ -74,7 +74,28 @@ people:
     - role: "Producer"
       name: "The Nederlander Organization"
       person_id: "103852"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
+    - role: "Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "General Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "General Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "Press Representative"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
+    - role: "General Press Representative"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -118,7 +139,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -199,15 +219,16 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Anne Obert Weinberg, Ellen Levene, Michael Alpert |
-| Press Representative | Anne Obert Weinberg, Ellen Levene, Michael Alpert |
 | Producer | The Nederlander Organization |
-| press representative | Anne Obert Weinberg |
 | producer | The Nederlander Organization |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Press Representative | Anne Obert Weinberg, Ellen Levene, Michael Alpert |
+| Press Representative | Anne Obert Weinberg, Ellen Levene, Michael Alpert |
+| press representative | Anne Obert Weinberg |
 
 ## Orchestra
 
@@ -240,7 +261,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

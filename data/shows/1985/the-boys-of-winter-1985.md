@@ -237,18 +237,45 @@ people:
       name: "Bernie Sofronski"
       person_id: "9797"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Herb Vogler"
       person_id: "46505"
     - role: "stage manager"
       name: "Jay B Jacobson"
       person_id: "53237"
+    - role: "casting"
+      name: "Marsha Kleinman"
+      person_id: "74948"
+    - role: "general press representative"
+      name: "The Jacksina Company"
+      person_id: "103802"
     - role: "Production Stage Manager"
       name: "Herb Vogler"
       person_id: "46505"
     - role: "Stage Manager"
       name: "Jay B Jacobson"
       person_id: "53237"
+    - role: "Casting"
+      name: "Howard Feuer"
+      person_id: "47405"
+    - role: "Casting"
+      name: "Marsha Kleinman"
+      person_id: "74948"
+    - role: "General Manager"
+      name: "Kingwill &amp; Goossen, Inc."
+      person_id: "pbp-kingwillampgoosseninc"
+    - role: "General Press Representative"
+      name: "The Jacksina Company, Inc."
+      person_id: "pbp-thejacksinacompanyinc"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -422,15 +449,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Howard Feuer, Marsha Kleinman |
-| General Manager | Kingwill &amp; Goossen, Inc. |
-| General Press Representative | The Jacksina Company, Inc. |
 | Producer | Alan Levin, Bernie Sofronski, Ivan Bloch |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Marsha Kleinman |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | The Jacksina Company |
 | producer | Bernie Sofronski |
 | producer (in association with) | Elle Shushan |
 
@@ -438,8 +457,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Howard Feuer, Marsha Kleinman |
+| General Manager | Kingwill &amp; Goossen, Inc. |
+| General Press Representative | The Jacksina Company, Inc. |
 | Production Stage Manager | Herb Vogler |
 | Stage Manager | Jay B Jacobson |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Marsha Kleinman |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | The Jacksina Company |
 | production stage manager | Herb Vogler |
 | stage manager | Jay B Jacobson |
 

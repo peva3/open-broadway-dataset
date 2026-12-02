@@ -199,18 +199,57 @@ people:
       name: "Cynthia Wood"
       person_id: "20244"
   crew:
+    - role: "company manager"
+      name: "Charles Willard"
+      person_id: "17160"
     - role: "stage manager"
       name: "Christopher A Cohen"
       person_id: "17997"
+    - role: "press representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "assistant company manager"
+      name: "Jodi Moss"
+      person_id: "56193"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
     - role: "production stage manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "advertising"
+      name: "Scott Mauro"
+      person_id: "99021"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
     - role: "Stage Manager"
       name: "Christopher Cohen"
       person_id: "18041"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Company Manager"
+      name: "Charles Willard"
+      person_id: "82672"
+    - role: "Assistant Company Manager"
+      name: "Jodi Moss"
+      person_id: "56193"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Scott H. Mauro"
+      person_id: "pbp-scotthmauro"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -360,19 +399,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Scott H. Mauro |
-| Assistant Company Manager | Jodi Moss |
-| Casting | Fran Kumin, Meg Simon |
 | Co-Producer | Roy A Somlyo |
-| Company Manager | Charles Willard |
-| General Manager | Roy A Somlyo |
-| Press Representative | David Roggensack |
 | Producer | Alexander H Cohen, Cynthia Wood, Hildy Parks |
-| advertising | Scott Mauro |
-| assistant company manager | Jodi Moss |
-| casting | Meg Simon |
-| company manager | Charles Willard |
-| press representative | David Roggensack |
 | producer | Cynthia Wood |
 | producer (co-producer) | Roy A Somlyo |
 
@@ -380,8 +408,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Scott H. Mauro |
+| Assistant Company Manager | Jodi Moss |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Charles Willard |
+| General Manager | Roy A Somlyo |
+| Press Representative | David Roggensack |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Christopher Cohen |
+| advertising | Scott Mauro |
+| assistant company manager | Jodi Moss |
+| casting | Meg Simon |
+| company manager | Charles Willard |
+| press representative | David Roggensack |
 | production stage manager | Robert L Borod |
 | stage manager | Christopher A Cohen |
 

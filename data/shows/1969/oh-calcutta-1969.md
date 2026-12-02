@@ -348,12 +348,18 @@ people:
       name: "Gordon Crowe"
       person_id: "41262"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Greg Taylor"
       person_id: "41917"
     - role: "assistant stage manager"
       name: "Janet Beroza"
       person_id: "52833"
+    - role: "press associate"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
     - role: "Stage Manager"
       name: "John Actman"
       person_id: "56735"
@@ -366,6 +372,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Janet Beroza"
       person_id: "52833"
+    - role: "General Manager"
+      name: "Edmonstone F. Thompson, Jr."
+      person_id: "pbp-edmonstonefthompsonjr"
+    - role: "Press Associate"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "General Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "Press Associate"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Press Associate"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "Stage Manager"
       name: "Janet Beroza"
       person_id: "52833"
@@ -556,14 +580,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Gordon Crowe |
-| General Manager | Edmonstone F. Thompson, Jr. |
-| General Press Representative | Samuel J Friedman |
-| Press Associate | Louise Weiner Ment, Samuel J Friedman, Shirley Herz |
-| Press Representative | Shirley Herz |
 | Producer | Hillard Elkins |
 | assistant to the producer | William Roden |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press associate | Louise Weiner Ment |
 | producer | Hillard Elkins |
 | producer (in association with) | Michael White |
 
@@ -572,8 +590,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Janet Beroza |
+| General Manager | Edmonstone F. Thompson, Jr. |
+| General Press Representative | Samuel J Friedman |
+| Press Associate | Louise Weiner Ment, Samuel J Friedman, Shirley Herz |
+| Press Representative | Shirley Herz |
 | Stage Manager | Greg Taylor, Harry Chittenden, Janet Beroza, John Actman |
 | assistant stage manager | Janet Beroza |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press associate | Louise Weiner Ment |
 | stage manager | Greg Taylor |
 
 ## Orchestra

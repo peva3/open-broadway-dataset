@@ -240,12 +240,27 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
+    - role: "assistant company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "general manager"
+      name: "David Hedges"
+      person_id: "21831"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "assistant stage manager"
       name: "Patricia Fay"
       person_id: "86976"
+    - role: "general press representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "production stage manager"
       name: "Thomas A Kelly"
       person_id: "104325"
@@ -258,6 +273,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Patricia Fay"
       person_id: "86976"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "David Hedges"
+      person_id: "21831"
+    - role: "Assistant Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "Stage Manager"
       name: "Patricia Fay"
       person_id: "86976"
@@ -528,27 +558,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Assistant Company Manager | Bruce Klinger |
-| Casting | Terry Fay |
-| General Manager | David Hedges |
-| General Press Representative | Patricia Krawitz |
 | Producer | Robert Whitehead, Roger L Stevens |
-| advertising | Lawrence Weiner And Associates |
-| assistant company manager | Bruce Klinger |
-| casting | Terry Fay |
-| general manager | David Hedges |
-| general press representative | Patricia Krawitz |
 | producer | Robert Whitehead |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Assistant Company Manager | Bruce Klinger |
 | Assistant Stage Manager | Patricia Fay |
+| Casting | Terry Fay |
+| General Manager | David Hedges |
+| General Press Representative | Patricia Krawitz |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Charles Kindl, Patricia Fay |
+| advertising | Lawrence Weiner And Associates |
+| assistant company manager | Bruce Klinger |
 | assistant stage manager | Patricia Fay |
+| casting | Terry Fay |
+| general manager | David Hedges |
+| general press representative | Patricia Krawitz |
 | production stage manager | Thomas A Kelly |
 | stage manager | Charles Kindl |
 

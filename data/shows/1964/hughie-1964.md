@@ -110,12 +110,21 @@ people:
       name: "Joseph E Levine"
       person_id: "59560"
   crew:
+    - role: "press representative"
+      name: "Bob Perilla"
+      person_id: "12115"
     - role: "production stage manager"
       name: "Richard Blofson"
       person_id: "92533"
     - role: "Production Stage Manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "Press Representative"
+      name: "Marc Olden"
+      person_id: "72036"
+    - role: "Press Representative"
+      name: "Bob Perilla"
+      person_id: "12115"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -269,9 +278,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bob Perilla, Marc Olden |
 | Producer | Joseph E Levine, Theodore Mann |
-| press representative | Bob Perilla |
 | producer | Theodore Mann |
 | producer (in association with) | Katzka Berne Productions |
 
@@ -279,7 +286,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bob Perilla, Marc Olden |
 | Production Stage Manager | Richard Blofson |
+| press representative | Bob Perilla |
 | production stage manager | Richard Blofson |
 
 ## Orchestra

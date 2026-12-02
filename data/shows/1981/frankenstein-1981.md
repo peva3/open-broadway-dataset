@@ -311,9 +311,24 @@ people:
       name: "Marvin A Krauss"
       person_id: "75455"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "general manager"
+      name: "Gary Gunas"
+      person_id: "37708"
     - role: "stage manager"
       name: "John Fennessy"
       person_id: "57440"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Michael Martorella"
       person_id: "78941"
@@ -329,6 +344,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stephen Van Benschoten"
       person_id: "101424"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "General Manager"
+      name: "Eric M. Angelson"
+      person_id: "pbp-ericmangelson"
+    - role: "General Manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -536,19 +575,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Marvin A Krauss |
-| Casting | Johnson Liff Associates |
-| General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Leo Stern |
 | Producer | James M Nederlander, Joseph Kipness, Stewart F Lane, Terry Allen Kramer |
-| advertising | Ash  LeDonne |
 | associate producer | Marvin A Krauss |
-| casting | Johnson Liff Associates |
-| general manager | Gary Gunas |
-| general press representative | Merle Debuskey |
-| press representative | Leo Stern |
 | producer | James M Nederlander |
 | producer (in association with) | 20th Century Fox |
 
@@ -556,10 +585,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Stephen Van Benschoten |
+| Casting | Johnson Liff Associates |
+| General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Michael Martorella |
 | Stage Manager | John Fennessy |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Stephen Van Benschoten |
+| casting | Johnson Liff Associates |
+| general manager | Gary Gunas |
+| general press representative | Merle Debuskey |
+| press representative | Leo Stern |
 | production stage manager | Michael Martorella |
 | stage manager | John Fennessy |
 

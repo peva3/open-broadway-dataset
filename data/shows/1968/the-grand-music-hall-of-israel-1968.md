@@ -87,6 +87,9 @@ people:
     - role: "production stage manager"
       name: "John Actman"
       person_id: "56735"
+    - role: "press representative"
+      name: "Saul Richman"
+      person_id: "98874"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -231,13 +234,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| press representative | Saul Richman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| press representative | Saul Richman |
 | production stage manager | John Actman |
 
 ## Orchestra

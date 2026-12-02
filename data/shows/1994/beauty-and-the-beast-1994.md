@@ -1543,12 +1543,39 @@ people:
       name: "Ken Silverman"
       person_id: "63232"
   crew:
+    - role: "general manager"
+      name: "Alan Levey"
+      person_id: "1865"
+    - role: "press associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "company manager"
+      name: "Kim Sellon"
+      person_id: "63820"
     - role: "stage manager"
       name: "Kim Vernace"
       person_id: "63829"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "assistant company manager"
+      name: "Mark Rozzano"
+      person_id: "74778"
+    - role: "associate general manager"
+      name: "Robert C Strickstein"
+      person_id: "93838"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
@@ -1561,6 +1588,27 @@ people:
     - role: "Stage Manager"
       name: "Kim Vernace"
       person_id: "63829"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Associate General Manager"
+      name: "Robert C Strickstein"
+      person_id: "93838"
+    - role: "Company Manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "Assistant Company Manager"
+      name: "Mark Rozzano"
+      person_id: "74778"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
     - role: "Production Stage Manager"
       name: "John Brigleb"
       person_id: "56967"
@@ -1570,6 +1618,27 @@ people:
     - role: "Stage Manager"
       name: "Jill Larmett"
       person_id: "pbp-jilllarmett"
+    - role: "General Manager"
+      name: "Alan Levey"
+      person_id: "1865"
+    - role: "Company Manager"
+      name: "Mark Rozzano"
+      person_id: "74778"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Associate"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "clarinet/flute"
       performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -6406,28 +6475,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Mark Rozzano |
-| Associate General Manager | Robert C Strickstein |
 | Associate Producer | Donald B. Frantz, Ken Silverman, Pam Young, Tony McLean |
-| Casting | Jay Binder |
-| Company Manager | Kim Sellon, Mark Rozzano |
-| General Manager | Alan Levey, David, Strong, Warner, Inc. |
-| Marketing Consultant | Margery Singer |
-| Press Associate | Amy Jacobs, Jim Byk, Juliana Hannett, Matt Ross |
-| Press Representative | Aperture Public Relations |
 | Producer | Disney Theatrical Productions |
 | Vice President and Producer, Walt Disney Theatrical Productions | Robert McTyre |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Mark Rozzano |
-| associate general manager | Robert C Strickstein |
 | associate producer | Donald Frantz |
-| casting | Jay Binder |
-| company manager | Kim Sellon |
-| general manager | Alan Levey |
-| marketing consultant | Margery Singer |
-| press associate | Amy Jacobs |
-| press representative | Boneau  Bryan Brown |
 | producer | Walt Disney Productions |
 | producer and president, disney theatrical group | Thomas Schumacher |
 
@@ -6435,8 +6486,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Mark Rozzano |
+| Associate General Manager | Robert C Strickstein |
+| Casting | Jay Binder |
+| Company Manager | Kim Sellon, Mark Rozzano |
+| General Manager | Alan Levey, David, Strong, Warner, Inc. |
+| Marketing Consultant | Margery Singer |
+| Press Associate | Amy Jacobs, Jim Byk, Juliana Hannett, Matt Ross |
+| Press Representative | Aperture Public Relations |
 | Production Stage Manager | James Harker, John Brigleb |
 | Stage Manager | Jill Larmett, John M Atherlay, Kim Vernace, M A Howard, Pat Sosnow |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Mark Rozzano |
+| associate general manager | Robert C Strickstein |
+| casting | Jay Binder |
+| company manager | Kim Sellon |
+| general manager | Alan Levey |
+| marketing consultant | Margery Singer |
+| press associate | Amy Jacobs |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | James Harker |
 | stage manager | Kim Vernace |
 

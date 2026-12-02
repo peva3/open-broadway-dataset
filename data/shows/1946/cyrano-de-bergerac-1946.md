@@ -518,9 +518,18 @@ people:
       name: "José Ferrer"
       person_id: "60417"
   crew:
+    - role: "press representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "general manager"
+      name: "Jules J Leventhal"
+      person_id: "60868"
     - role: "assistant stage manager"
       name: "Robinson Stone"
       person_id: "95208"
+    - role: "company manager"
+      name: "Vince McKnight"
+      person_id: "107382"
     - role: "Stage Manager"
       name: "Jess Kimmel"
       person_id: "55080"
@@ -530,6 +539,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robinson Stone"
       person_id: "95208"
+    - role: "General Manager"
+      name: "Jules J Leventhal"
+      person_id: "60868"
+    - role: "Company Manager"
+      name: "Vince McKnight"
+      person_id: "107382"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Company Manager"
+      name: "Charles Mulligan"
+      person_id: "16769"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -781,13 +802,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Charles Mulligan, Vince McKnight |
-| General Manager | Jules J Leventhal |
-| Press Representative | David Lipsky |
 | Producer | José Ferrer |
-| company manager | Vince McKnight |
-| general manager | Jules J Leventhal |
-| press representative | David Lipsky |
 | producer | José Ferrer |
 
 ## Stage Crew
@@ -795,8 +810,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ralph Meeker, Robinson Stone |
+| Company Manager | Charles Mulligan, Vince McKnight |
+| General Manager | Jules J Leventhal |
+| Press Representative | David Lipsky |
 | Stage Manager | Jess Kimmel |
 | assistant stage manager | Robinson Stone |
+| company manager | Vince McKnight |
+| general manager | Jules J Leventhal |
+| press representative | David Lipsky |
 
 ## Orchestra
 

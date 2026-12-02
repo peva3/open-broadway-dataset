@@ -234,12 +234,21 @@ people:
       name: "The Playwrights' Company"
       person_id: "103876"
   crew:
+    - role: "press representative"
+      name: "Howard Newman"
+      person_id: "47494"
     - role: "assistant stage manager"
       name: "Jake Sitters"
       person_id: "51105"
     - role: "stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "company manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Production Stage Manager"
       name: "Jose Véga"
       person_id: "59334"
@@ -249,6 +258,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jake Sitters"
       person_id: "51105"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
+    - role: "Press Representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -404,13 +428,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Morton Gottlieb |
-| General Manager | Victor Samrock |
-| Press Representative | Arthur Cantor, Gertrude Kirschner, Howard Newman |
 | Producer | David Susskind, The Playwrights' Company |
-| company manager | Morton Gottlieb |
-| general manager | Victor Samrock |
-| press representative | Howard Newman |
 | producer | David Susskind |
 
 ## Stage Crew
@@ -418,9 +436,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jake Sitters |
+| Company Manager | Morton Gottlieb |
+| General Manager | Victor Samrock |
+| Press Representative | Arthur Cantor, Gertrude Kirschner, Howard Newman |
 | Production Stage Manager | Jose Véga |
 | Stage Manager | Charles Forsythe |
 | assistant stage manager | Jake Sitters |
+| company manager | Morton Gottlieb |
+| general manager | Victor Samrock |
+| press representative | Howard Newman |
 | stage manager | Jose Véga |
 
 ## Orchestra

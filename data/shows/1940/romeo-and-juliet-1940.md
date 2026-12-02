@@ -441,6 +441,12 @@ people:
     - role: "stage manager"
       name: "Albert Ward"
       person_id: "2277"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "general manager"
+      name: "Lewis J Deak"
+      person_id: "67032"
     - role: "1st assistant stage manager"
       name: "Ralph Simone"
       person_id: "91179"
@@ -459,6 +465,15 @@ people:
     - role: "3rd Assistant Stage Manager"
       name: "Robert Busch"
       person_id: "93828"
+    - role: "General Manager"
+      name: "Lewis J Deak"
+      person_id: "67032"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -647,11 +662,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Lewis J Deak |
-| Press Representative | John L Toohey, Richard Maney |
 | Producer | Laurence Olivier |
-| general manager | Lewis J Deak |
-| press representative | John L Toohey |
 | producer | Laurence Olivier |
 
 ## Stage Crew
@@ -663,7 +674,11 @@ No guest appearances recorded.
 | 2nd Assistant Stage Manager | Ted Huish |
 | 2nd assistant stage manager | Ted Huish |
 | 3rd Assistant Stage Manager | Robert Busch |
+| General Manager | Lewis J Deak |
+| Press Representative | John L Toohey, Richard Maney |
 | Stage Manager | Albert Ward |
+| general manager | Lewis J Deak |
+| press representative | John L Toohey |
 | stage manager | Albert Ward |
 
 ## Orchestra

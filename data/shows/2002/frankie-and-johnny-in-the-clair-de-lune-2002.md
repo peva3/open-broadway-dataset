@@ -211,9 +211,18 @@ people:
     - role: "stage manager"
       name: "Bess Marie Glorioso"
       person_id: "10148"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Edward Nelson"
+      person_id: "28171"
     - role: "production manager"
       name: "Kai Brothers"
       person_id: "61690"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Manager"
       name: "Kai Brothers"
       person_id: "61690"
@@ -226,6 +235,33 @@ people:
     - role: "Stage Manager"
       name: "Bess Marie Glorioso"
       person_id: "10148"
+    - role: "General Manager"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Marketing"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Martine Sainvil"
+      person_id: "75400"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -585,18 +621,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Aaron Harnick, Clint Bond Jr., Eric Falkenstein |
-| Company Manager | Edward J Nelson |
-| General Manager | The Araca Group |
-| General Press Representative | Aperture Public Relations |
-| Marketing | The Araca Group |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Jackie Green, Martine Sainvil |
 | Producer | Jean Doumanian, The Araca Group, USA OSTAR Theatricals |
-| advertising | Inc. Spotco |
 | associate producer | Clint Bond Jr. |
-| company manager | Edward Nelson |
-| press representative | Boneau  Bryan Brown |
 | producer | USA OSTAR Theatricals |
 | producer (in association with) | JAM Theatricals |
 
@@ -604,10 +631,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Associate Production Manager | Bridget Markov |
+| Company Manager | Edward J Nelson |
+| General Manager | The Araca Group |
+| General Press Representative | Aperture Public Relations |
+| Marketing | The Araca Group |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Jackie Green, Martine Sainvil |
 | Production Manager | Kai Brothers |
 | Production Stage Manager | Andrea J Testani |
 | Stage Manager | Bess Marie Glorioso |
+| advertising | Inc. Spotco |
+| company manager | Edward Nelson |
+| press representative | Boneau  Bryan Brown |
 | production manager | Kai Brothers |
 | production stage manager | Andrea J Testani |
 | stage manager | Bess Marie Glorioso |

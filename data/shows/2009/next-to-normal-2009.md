@@ -357,15 +357,30 @@ people:
       name: "Ellen Richard"
       person_id: "29995"
   crew:
+    - role: "general manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "production stage manager"
       name: "Judith Schoenfeld"
       person_id: "60736"
+    - role: "company manager"
+      name: "Lisa Koch Rao"
+      person_id: "68008"
     - role: "stage manager"
       name: "Martha Donaldson"
       person_id: "75062"
     - role: "assistant stage manager"
       name: "Sally Sibson"
       person_id: "97986"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "Judith Schoenfeld"
       person_id: "60736"
@@ -375,9 +390,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sally Sibson"
       person_id: "97986"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Company Manager"
+      name: "Marc Borsak"
+      person_id: "71983"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "General Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "General Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "General Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "General Press Representative"
+      name: "Michelle Bergmann"
+      person_id: "pbp-michellebergmann"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Shawn Pennington"
       person_id: "99593"
+    - role: "Company Manager"
+      name: "Eric Cornell"
+      person_id: "31134"
+    - role: "Company Manager"
+      name: "Lisa Koch Rao"
+      person_id: "68008"
   orchestra:
     - instrument: "cello"
       performer: "Ben Kalb"
@@ -1358,18 +1406,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Telsey + Company |
-| Company Manager | Eric Cornell, Lisa Koch Rao, Marc Borsak |
-| General Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
-| Interactive Marketing | Situation Interactive |
 | Producer | Barbara Whitman, Carole Rothman, David Stone, Ellen Richard, James L Nederlander, Patrick Catullo, Second Stage Theater |
 | World Premiere Producer | Second Stage Theater |
-| advertising | Inc. Serino Coyne |
-| casting | Telsey + Company |
-| company manager | Lisa Koch Rao |
-| general manager | 321 Theatrical Management |
-| press representative | Barlow Hartman Public Relations |
 | producer | Barbara Whitman |
 | producer (subsequent presenter) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1378,10 +1416,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Sally Sibson |
+| Casting | Telsey + Company |
+| Company Manager | Eric Cornell, Lisa Koch Rao, Marc Borsak |
+| General Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
+| Interactive Marketing | Situation Interactive |
 | Production Stage Manager | Judith Schoenfeld |
 | Stage Manager | Martha Donaldson, Shawn Pennington |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Sally Sibson |
+| casting | Telsey + Company |
+| company manager | Lisa Koch Rao |
+| general manager | 321 Theatrical Management |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Judith Schoenfeld |
 | stage manager | Martha Donaldson |
 

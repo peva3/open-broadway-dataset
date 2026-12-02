@@ -308,18 +308,45 @@ people:
       name: "American Repertory Theater"
       person_id: "pbp-americanrepertorytheater"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Cathy B Blaser"
       person_id: "15512"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "general manager"
+      name: "Steven Suskin"
+      person_id: "101717"
     - role: "Production Stage Manager"
       name: "Cathy B Blaser"
       person_id: "15512"
     - role: "Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Steven Suskin"
+      person_id: "101717"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "A. C. &amp; R. Advertising"
+      person_id: "pbp-acampradvertising"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -578,17 +605,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | A. C. &amp; R. Advertising |
-| Casting | Fran Kumin, Meg Simon |
-| General Manager | Steven Suskin |
-| General Press Representative | Merle Debuskey |
 | Original Producer | American Repertory Theater |
 | Producer | Eugene V Wolsk |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Dorsie Hecht |
-| casting | Meg Simon |
-| general manager | Steven Suskin |
-| general press representative | Merle Debuskey |
 | producer | Gene Wolsk |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -596,8 +615,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | A. C. &amp; R. Advertising |
+| Casting | Fran Kumin, Meg Simon |
+| General Manager | Steven Suskin |
+| General Press Representative | Merle Debuskey |
 | Production Stage Manager | Cathy B Blaser |
 | Stage Manager | Pat Sosnow |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Meg Simon |
+| general manager | Steven Suskin |
+| general press representative | Merle Debuskey |
 | production stage manager | Cathy B Blaser |
 | stage manager | Pat Sosnow |
 

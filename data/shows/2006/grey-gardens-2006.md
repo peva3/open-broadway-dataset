@@ -427,15 +427,36 @@ people:
       name: "Beth Williams"
       person_id: "10352"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
     - role: "assistant stage manager"
       name: "Bryan Landrine"
       person_id: "13303"
+    - role: "assistant company manager"
+      name: "Carrie Sherriff"
+      person_id: "15139"
     - role: "production stage manager"
       name: "Judith Schoenfeld"
       person_id: "60736"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "company manager"
+      name: "Mark D Shacket"
+      person_id: "74606"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -448,6 +469,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stephen R Gruse"
       person_id: "101378"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Company Manager"
+      name: "Mark Shacket"
+      person_id: "pbp-markshacket"
+    - role: "Assistant Company Manager"
+      name: "Carrie Sherriff"
+      person_id: "15139"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "General Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "General Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "General Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "General Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Bryan Landrine"
       person_id: "13303"
@@ -1111,23 +1171,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Carrie Sherriff |
-| Casting | Telsey + Company |
-| Company Manager | Mark Shacket |
 | Executive Producer | Beth Williams |
-| General Manager | Alan Wasser, Alan Wasser Associates, Allan Williams |
-| General Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
-| Marketing | TMG - The Marketing Group |
 | Producer | East of Doheny, Edwin W Schloss, Michael Alden, Morton Swinsky, Randall L Wreghitt, Staunch Entertainment |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Carrie Sherriff |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Mark D Shacket |
 | executive producer | Beth Williams |
-| general manager | Allan Williams |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | The Publicity Office |
 | producer | Randall L Wreghitt |
 | producer (in association with) | Playwrights Horizons |
 
@@ -1135,11 +1181,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Carrie Sherriff |
 | Assistant Stage Manager | Colleen Danaher, Stephen R Gruse |
+| Casting | Telsey + Company |
+| Company Manager | Mark Shacket |
+| General Manager | Alan Wasser, Alan Wasser Associates, Allan Williams |
+| General Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
+| Marketing | TMG - The Marketing Group |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Judith Schoenfeld |
 | Stage Manager | Bryan Landrine, J Philip Bassett, Stephen R Gruse |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Carrie Sherriff |
 | assistant stage manager | Bryan Landrine |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Mark D Shacket |
+| general manager | Allan Williams |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | The Publicity Office |
 | production manager | Juniper Street Productions |
 | production stage manager | Judith Schoenfeld |
 

@@ -289,6 +289,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stephen Ravet"
       person_id: "101380"
+    - role: "UK Casting"
+      name: "Joyce Nettles"
+      person_id: "pbp-joycenettles"
+    - role: "U.S. Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Company Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Jaron Caldwell"
+      person_id: "pbp-jaroncaldwell"
+    - role: "Press Representative"
+      name: "Shelly Massachi"
+      person_id: "pbp-shellymassachi"
+    - role: "Press Representative"
+      name: "Lily Robinson"
+      person_id: "pbp-lilyrobinson"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Sarah Babin"
+      person_id: "pbp-sarahbabin"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -731,14 +764,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | 1001 Nights Productions, Kevin Emrick, Rupert Gavin |
-| Company Manager | Megan Curren |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Jaron Caldwell, Lily Robinson, Michael Jorgensen, Rick Miramontez, Sarah Babin, Shelly Massachi |
 | Producer | Sonia Friedman Productions, Stuart Thompson |
-| U.S. Casting | Jim Carnahan |
-| UK Casting | Joyce Nettles |
 | associate producer | Rupert Gavin |
 | producer | Richard Winkler |
 
@@ -746,8 +773,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Stephen Ravet |
+| Company Manager | Megan Curren |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Jaron Caldwell, Lily Robinson, Michael Jorgensen, Rick Miramontez, Sarah Babin, Shelly Massachi |
 | Production Stage Manager | Barclay Stiff |
+| U.S. Casting | Jim Carnahan |
+| UK Casting | Joyce Nettles |
 
 ## Orchestra
 

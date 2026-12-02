@@ -470,6 +470,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Todd Lester"
       person_id: "105241"
+    - role: "Casting"
+      name: "Slater-Wilson"
+      person_id: "pbp-slaterwilson"
+    - role: "General Manager"
+      name: "Joseph P. Harris Associates"
+      person_id: "pbp-josephpharrisassociates"
+    - role: "Company Manager"
+      name: "Steven H David"
+      person_id: "101655"
+    - role: "General Press Representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -677,10 +689,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Slater-Wilson |
-| Company Manager | Steven H David |
-| General Manager | Joseph P. Harris Associates |
-| General Press Representative | Jacksina and Freedman |
 | Producer | Ina Lea Meibach, Irvin Feld, Jerome Minskoff, Kenneth Feld |
 
 ## Stage Crew
@@ -688,6 +696,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Amy Pell, Todd Lester |
+| Casting | Slater-Wilson |
+| Company Manager | Steven H David |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Jacksina and Freedman |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
 

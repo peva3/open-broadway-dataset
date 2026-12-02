@@ -207,6 +207,18 @@ people:
       name: "Harry H Oshrin"
       person_id: "44017"
   crew:
+    - role: "press representative"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "company manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Company Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Press Representative"
+      name: "Michael Goldreyer"
+      person_id: "78708"
     - role: "Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
@@ -358,18 +370,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Philip Adler |
-| Press Representative | Michael Goldreyer |
 | Producer | Anthony Brown, Harry H Oshrin, Jack Kirkland |
-| company manager | Philip Adler |
-| press representative | Michael Goldreyer |
 | producer | Harry H Oshrin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Philip Adler |
+| Press Representative | Michael Goldreyer |
 | Stage Manager | Del Hughes |
+| company manager | Philip Adler |
+| press representative | Michael Goldreyer |
 
 ## Orchestra
 

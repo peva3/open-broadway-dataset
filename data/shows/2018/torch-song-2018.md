@@ -322,6 +322,15 @@ people:
       name: "Keith Hallworth"
       person_id: "62982"
   crew:
+    - role: "general manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Adam Caldwell"
+      person_id: "760"
     - role: "Production Manager"
       name: "Bethany Weinstein Stewert"
       person_id: "pbp-bethanyweinsteinstewert"
@@ -334,6 +343,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ben Freedman"
       person_id: "pbp-benfreedman"
+    - role: "General Manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "Company Manager"
+      name: "Catharine Guiher"
+      person_id: "15303"
+    - role: "Assistant Company Manager"
+      name: "Andrew Hartman"
+      person_id: "pbp-andrewhartman"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -608,19 +641,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
-| Assistant Company Manager | Andrew Hartman |
 | Associate Producer | Keith Hallworth |
-| Casting | Adam Caldwell, Telsey + Company |
-| Company Manager | Catharine Guiher |
 | Executive Producer | Nicole Kastrinos, Red Awning |
-| General Manager | RCI Theatricals |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Marie Bshara, Rick Miramontez |
 | Producer | Burnt Umber/True Love Productions, CJC &amp; Priest/Judith Ann Abrams, Caiola Productions/Torchbearers, David Mirvish, Eric Kuhn &amp; Justin Mikita, Jujamcyn Theaters, Ken Fakler, Lassen Blume/Karmen Boyz Productions, Richie Jackson, Second Stage Theater, Stephanie P McClelland |
 | associate producer | Keith Hallworth |
 | executive producer | Nicole Kastrinos |
-| general manager | RCI Theatricals |
 | producer | Second Stage Theater |
 | producer (artistic producer, second stage theater) | Christopher Burney |
 | producer (executive vice president emeritus, jujamcyn theaters) | Paul Libin |
@@ -632,10 +657,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Assistant Company Manager | Andrew Hartman |
 | Assistant Production Manager | Tor Rametta |
 | Assistant Stage Manager | Ben Freedman |
+| Casting | Adam Caldwell, Telsey + Company |
+| Company Manager | Catharine Guiher |
+| General Manager | RCI Theatricals |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Marie Bshara, Rick Miramontez |
 | Production Manager | Bethany Weinstein Stewert |
 | Production Stage Manager | Frank Lombardi |
+| general manager | RCI Theatricals |
 
 ## Orchestra
 

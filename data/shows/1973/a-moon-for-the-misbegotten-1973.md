@@ -173,12 +173,30 @@ people:
     - role: "assistant stage manager"
       name: "Ken Marsolais"
       person_id: "63194"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "associate press representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Jane E Neufeld"
       person_id: "52548"
     - role: "Assistant Stage Manager"
       name: "Ken Marsolais"
       person_id: "63194"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Associate Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -477,13 +495,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Patricia Krawitz |
-| General Manager | Leonard Soloway |
-| General Press Representative | Seymour Krawitz |
 | Producer | Elliot Martin, Lester Osterman Productions |
-| associate press representative | Patricia McLean Krawitz |
-| general manager | Leonard Soloway |
-| general press representative | Seymour Krawitz |
 | producer | Elliot Martin |
 
 ## Stage Crew
@@ -491,8 +503,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ken Marsolais |
+| Associate Press Representative | Patricia Krawitz |
+| General Manager | Leonard Soloway |
+| General Press Representative | Seymour Krawitz |
 | Production Stage Manager | Jane E Neufeld |
 | assistant stage manager | Ken Marsolais |
+| associate press representative | Patricia McLean Krawitz |
+| general manager | Leonard Soloway |
+| general press representative | Seymour Krawitz |
 | production stage manager | Jane E Neufeld |
 
 ## Orchestra

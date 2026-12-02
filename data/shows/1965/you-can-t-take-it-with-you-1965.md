@@ -322,9 +322,18 @@ people:
       name: "APA"
       person_id: "pbp-apa"
   crew:
+    - role: "press representative"
+      name: "Anne Woll"
+      person_id: "5946"
     - role: "stage manager"
       name: "Bruce A Hoover"
       person_id: "13111"
+    - role: "assistant general manager"
+      name: "Marilyn S Miller"
+      person_id: "73876"
+    - role: "general manager"
+      name: "Norman Kean"
+      person_id: "85425"
     - role: "production stage manager"
       name: "Robert Moss"
       person_id: "94574"
@@ -337,6 +346,18 @@ people:
     - role: "Stage Manager"
       name: "Bruce A Hoover"
       person_id: "13111"
+    - role: "General Manager"
+      name: "Norman Kean"
+      person_id: "85425"
+    - role: "Assistant General Manager"
+      name: "Marilyn S Miller"
+      person_id: "73876"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Representative"
+      name: "Anne Woll"
+      person_id: "5946"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -538,14 +559,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant General Manager | Marilyn S Miller |
-| General Manager | Norman Kean |
 | Original Producer | APA |
-| Press Representative | Anne Woll, Reginald Denenholz |
 | Producer | The Phoenix Theatre |
-| assistant general manager | Marilyn S Miller |
-| general manager | Norman Kean |
-| press representative | Anne Woll |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -553,8 +568,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant General Manager | Marilyn S Miller |
+| General Manager | Norman Kean |
+| Press Representative | Anne Woll, Reginald Denenholz |
 | Production Stage Manager | Robert Moss |
 | Stage Manager | Bruce A Hoover, Sean Gillespie |
+| assistant general manager | Marilyn S Miller |
+| general manager | Norman Kean |
+| press representative | Anne Woll |
 | production stage manager | Robert Moss |
 | stage manager | Bruce A Hoover |
 

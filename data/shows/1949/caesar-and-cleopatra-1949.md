@@ -427,12 +427,18 @@ people:
       name: "Richard Meyers"
       person_id: "92984"
   crew:
+    - role: "company manager"
+      name: "Harold L Wise"
+      person_id: "43343"
     - role: "stage manager"
       name: "John Effrat"
       person_id: "57372"
     - role: "assistant stage manager"
       name: "\"ii\" Morgan James"
       person_id: "81798"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Stage Manager"
       name: "John Effrat"
       person_id: "57372"
@@ -442,6 +448,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Clem Egolf"
       person_id: "18954"
+    - role: "Company Manager"
+      name: "Harold L Wise"
+      person_id: "43343"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
   orchestra:
     - instrument: "woodwinds"
       performer: "Edgar Sarason"
@@ -737,11 +755,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harold L Wise |
-| Press Representative | Arthur Cantor, Walter Alford, William Fields |
 | Producer | Richard Aldrich, Richard Meyers |
-| company manager | Harold L Wise |
-| press representative | William Fields |
 | producer | Richard Meyers |
 | producer (in association with) | Julius Fleischmann |
 
@@ -750,8 +764,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Clem Egolf, Morgan James |
+| Company Manager | Harold L Wise |
+| Press Representative | Arthur Cantor, Walter Alford, William Fields |
 | Stage Manager | John Effrat |
 | assistant stage manager | "ii" Morgan James |
+| company manager | Harold L Wise |
+| press representative | William Fields |
 | stage manager | John Effrat |
 
 ## Orchestra

@@ -142,15 +142,39 @@ people:
     - role: "production stage manager"
       name: "Ben Kranz"
       person_id: "9237"
+    - role: "national press representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "business manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "company manager"
+      name: "George Banyai"
+      person_id: "38339"
     - role: "assistant stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "press representative"
+      name: "Robert Ullman"
+      person_id: "94916"
     - role: "Production Stage Manager"
       name: "Ben Kranz"
       person_id: "9237"
     - role: "Assistant Stage Manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "Business Manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Company Manager"
+      name: "George Banyai"
+      person_id: "38339"
+    - role: "National Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -294,15 +318,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Edward Choate |
-| Company Manager | George Banyai |
-| National Press Representative | Bill Doll |
-| Press Representative | Bob Ullman |
 | Producer | Elaine Perry |
-| business manager | Edward Choate |
-| company manager | George Banyai |
-| national press representative | Bill Doll |
-| press representative | Robert Ullman |
 | producer | Elaine Perry |
 
 ## Stage Crew
@@ -310,8 +326,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Drew Devereaux |
+| Business Manager | Edward Choate |
+| Company Manager | George Banyai |
+| National Press Representative | Bill Doll |
+| Press Representative | Bob Ullman |
 | Production Stage Manager | Ben Kranz |
 | assistant stage manager | John Drew Devereaux |
+| business manager | Edward Choate |
+| company manager | George Banyai |
+| national press representative | Bill Doll |
+| press representative | Robert Ullman |
 | production stage manager | Ben Kranz |
 
 ## Orchestra

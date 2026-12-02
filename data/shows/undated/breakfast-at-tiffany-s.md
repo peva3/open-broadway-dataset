@@ -365,6 +365,9 @@ people:
     - role: "assistant stage manager"
       name: "James Burrows"
       person_id: "51269"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -553,7 +556,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | associate producer | Samuel Liff |
-| press representative | Lee Solters |
 | producer | David Merrick |
 
 ## Stage Crew
@@ -561,6 +563,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | assistant stage manager | James Burrows |
+| press representative | Lee Solters |
 | stage manager | "i" Harry Clark |
 
 ## Orchestra

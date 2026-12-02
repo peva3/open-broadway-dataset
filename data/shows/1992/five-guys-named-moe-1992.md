@@ -279,12 +279,30 @@ people:
       name: "The Theatre Royal, Stratford East"
       person_id: "pbp-thetheatreroyalstratfordeast"
   crew:
+    - role: "general manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "associate general manager"
+      name: "Allan Williams"
+      person_id: "3730"
     - role: "production stage manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
+    - role: "casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "company manager"
+      name: "Michael Sanfilippo"
+      person_id: "79146"
     - role: "stage manager"
       name: "Roumel Reaux"
       person_id: "96435"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Technical Production Manager"
       name: "Jake Bell"
       person_id: "51083"
@@ -300,6 +318,24 @@ people:
     - role: "Stage Manager"
       name: "Roumel Reaux"
       person_id: "96435"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "Associate General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Company Manager"
+      name: "Michael Sanfilippo"
+      person_id: "79146"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
@@ -779,21 +815,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | Allan Williams |
-| Casting | Johnson Liff Associates |
-| Company Manager | Michael Sanfilippo |
 | Executive Producer | Richard Jay Alexander |
-| General Manager | Alan Wasser |
-| General Press Representative | The Publicity Office |
 | Original Producer | The Theatre Royal, Stratford East |
 | Producer | Cameron Mackintosh |
-| advertising | Inc. Serino Coyne |
-| associate general manager | Allan Williams |
-| casting | Johnson Liff  Zerman |
-| company manager | Michael Sanfilippo |
-| general manager | Alan Wasser |
-| general press representative | The Publicity Office |
 | producer | Cameron Mackintosh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -801,9 +825,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Allan Williams |
+| Casting | Johnson Liff Associates |
+| Company Manager | Michael Sanfilippo |
+| General Manager | Alan Wasser |
+| General Press Representative | The Publicity Office |
 | Production Stage Manager | Gwendolyn M Gilliam, Marybeth Abel |
 | Stage Manager | Beverly Jenkins, Gwendolyn M Gilliam, Roumel Reaux |
 | Technical Production Manager | Jake Bell, John H. Paull, III |
+| advertising | Inc. Serino Coyne |
+| associate general manager | Allan Williams |
+| casting | Johnson Liff  Zerman |
+| company manager | Michael Sanfilippo |
+| general manager | Alan Wasser |
+| general press representative | The Publicity Office |
 | production stage manager | Gwendolyn M Gilliam |
 | stage manager | Roumel Reaux |
 

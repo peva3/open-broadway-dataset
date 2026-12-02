@@ -287,12 +287,48 @@ people:
       name: "Berkshire Theatre Festival"
       person_id: "pbp-berkshiretheatrefestival"
   crew:
+    - role: "general manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "Cambra Overend"
       person_id: "14031"
     - role: "Stage Manager"
       name: "Kamra A. Jacobs"
       person_id: "pbp-kamraajacobs"
+    - role: "General Manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Assistant Company Manager"
+      name: "Kimberly Jack"
+      person_id: "pbp-kimberlyjack"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Haley DeLuca"
+      person_id: "pbp-haleydeluca"
+    - role: "Press Representative"
+      name: "Collin Yarusso"
+      person_id: "pbp-collinyarusso"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -648,21 +684,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Kimberly Jack |
 | Associate Producer | Sandy Block |
-| Casting | Telsey + Company |
-| Company Manager | Bruce Klinger |
 | Executive Producer | Roundabout Theatre Company, Tamar Climan |
-| General Manager | RCI Theatricals |
-| General Press Representative | DKC/O&amp;M |
 | Originating Producer | Berkshire Theatre Festival |
-| Press Representative | Aaron Meier, Collin Yarusso, Haley DeLuca, Rick Miramontez |
 | Producer | Blue Frog Productions, Haffner-Wright Theatricals, Hal Luftig, Independent Presenters Network/Albert Nocciolino, James L Nederlander, Jhett Tolentino, LHC Theatrical Development, Nyle DiMarco, Rodney Rigby, Steve &amp; Paula Reynolds, Suzanne L. Niedland, The Shubert Organization, Yasuhiro Kawana |
 | associate producer | Sandy Block |
-| casting | Telsey + Company |
 | executive producer | Tamar Climan |
-| general manager | RCI Theatricals |
 | producer | Sherry Wright |
 | producer (chief administrative officer, roundabout theatre company) | Steve Dow |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
@@ -671,8 +698,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Kimberly Jack |
+| Casting | Telsey + Company |
+| Company Manager | Bruce Klinger |
+| General Manager | RCI Theatricals |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Collin Yarusso, Haley DeLuca, Rick Miramontez |
 | Production Stage Manager | Cambra Overend |
 | Stage Manager | Kamra A. Jacobs |
+| casting | Telsey + Company |
+| general manager | RCI Theatricals |
 
 ## Orchestra
 

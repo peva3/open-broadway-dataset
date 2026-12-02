@@ -721,6 +721,9 @@ people:
       name: "Shellback"
       person_id: "pbp-shellback"
   crew:
+    - role: "Casting"
+      name: "C12 Casting"
+      person_id: "pbp-c12casting"
     - role: "Production Stage Manager"
       name: "David Lober"
       person_id: "22000"
@@ -736,6 +739,30 @@ people:
     - role: "UK Originating Props"
       name: "Chris Marcus"
       person_id: "pbp-chrismarcus"
+    - role: "General Manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "Company Manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "Assistant Company Manager"
+      name: "Annie Schroeder"
+      person_id: "pbp-annieschroeder"
+    - role: "General Press Representative"
+      name: "grapevine pr"
+      person_id: "pbp-grapevinepr"
+    - role: "Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Press Representative"
+      name: "Chelsea Nachman"
+      person_id: "pbp-chelseanachman"
+    - role: "Press Representative"
+      name: "Sammy Wolfin"
+      person_id: "pbp-sammywolfin"
+    - role: "Advertising, Marketing & Website"
+      name: "AKA"
+      person_id: "pbp-aka"
     - role: "UK Production Manager"
       name: "Simon Marlow"
       person_id: "pbp-simonmarlow"
@@ -760,6 +787,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lou Reed Williams"
       person_id: "pbp-loureedwilliams"
+    - role: "Associate General Manager"
+      name: "Kyle Christopher"
+      person_id: "pbp-kylechristopher"
+    - role: "Assistant General Manager"
+      name: "Bradley Baumhover"
+      person_id: "pbp-bradleybaumhover"
+    - role: "Company Manager"
+      name: "Steven Lukens"
+      person_id: "101676"
+    - role: "Associate Company Manager"
+      name: "Kevin Gallagher"
+      person_id: "pbp-kevingallagher"
+    - role: "Assistant Company Manager"
+      name: "Kevin Gallagher"
+      person_id: "pbp-kevingallagher"
+    - role: "Press Representative"
+      name: "Amanda Marie Miller"
+      person_id: "pbp-amandamariemiller"
   orchestra:
     - instrument: "Keyboard"
       performer: "Dominic Fallacaro"
@@ -2640,25 +2685,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising, Marketing & Website | AKA |
-| Assistant Company Manager | Annie Schroeder, Kevin Gallagher |
-| Assistant General Manager | Bradley Baumhover |
-| Associate Company Manager | Kevin Gallagher |
-| Associate General Manager | Kyle Christopher |
-| Casting | C12 Casting |
-| Company Manager | Kimberly Kelley, Steven Lukens |
 | Executive Producer | Eva Price |
-| General Manager | RCI Theatricals |
-| General Press Representative | grapevine pr |
-| Press Representative | Amanda Marie Miller, Chelsea Nachman, Molly Barnett, Sammy Wolfin |
 | Producer | 42nd.Club, Barry Weiss, Eva Price, Independent Presenters Network, Jack Lane, Jenny Petersson, John Gore Organization, Kim Szarzynski, Ley Line Entertainment, Library Company, Lukasz Gottwald, Martin Dodd, Max Martin, Shellback, ShivHans Pictures, Sing Out, Louise! Productions, Taylor/Riegler, Tenenbaum/Keyes, Theresa Steele Page, Timothy Headington |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising, Marketing & Website | AKA |
+| Assistant Company Manager | Annie Schroeder, Kevin Gallagher |
+| Assistant General Manager | Bradley Baumhover |
 | Assistant Stage Manager | Lou Reed Williams, Noam Lautman, Suzi Bonnot |
+| Associate Company Manager | Kevin Gallagher |
+| Associate General Manager | Kyle Christopher |
 | Broadway Production Props Supervisor | Buist Bickley |
+| Casting | C12 Casting |
+| Company Manager | Kimberly Kelley, Steven Lukens |
+| General Manager | RCI Theatricals |
+| General Press Representative | grapevine pr |
+| Press Representative | Amanda Marie Miller, Chelsea Nachman, Molly Barnett, Sammy Wolfin |
 | Production Stage Manager | Adam John Hunter, Christine D'Amore, David Lober, Rachel Bauder |
 | Stage Manager | Christine D'Amore, Danielle Ranno, Suzi Bonnot |
 | UK Originating Props | Chris Marcus |

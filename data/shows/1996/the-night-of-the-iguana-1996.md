@@ -358,18 +358,66 @@ people:
       name: "The Goodman Theatre"
       person_id: "pbp-thegoodmantheatre"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "general manager"
+      name: "Ellen Richard"
+      person_id: "29995"
     - role: "production stage manager"
       name: "Janet Beroza"
       person_id: "52833"
     - role: "stage manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
     - role: "Production Stage Manager"
       name: "Janet Beroza"
       person_id: "52833"
     - role: "Stage Manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "Roundabout General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "Assistant General Manager"
+      name: "Kelly Welch"
+      person_id: "pbp-kellywelch"
+    - role: "Roundabout Business Manager"
+      name: "Amy McPherson"
+      person_id: "pbp-amymcpherson"
+    - role: "Assistant Business Manager"
+      name: "Bill Sheldon"
+      person_id: "pbp-billsheldon"
+    - role: "Company Manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Andy Shearer"
+      person_id: "4905"
+    - role: "Press Representative"
+      name: "Patty Onagan"
+      person_id: "pbp-pattyonagan"
+    - role: "Advertising"
+      name: "Nappi / Eliran / Murphy, Ltd."
+      person_id: "pbp-nappieliranmurphyltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -605,30 +653,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran / Murphy, Ltd. |
-| Assistant Business Manager | Bill Sheldon |
-| Assistant General Manager | Kelly Welch |
-| Casting | Pat McCorkle |
-| Company Manager | Denys Baker |
-| General Press Representative | Aperture Public Relations |
 | Original Producer | The Goodman Theatre |
-| Press Representative | Adrian Bryan Brown, Andy Shearer, Patty Onagan |
 | Producer | Roundabout Theatre Company |
-| Roundabout Business Manager | Amy McPherson |
-| Roundabout General Manager | Ellen Richard |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Pat McCorkle |
-| company manager | Denys Baker |
-| general manager | Ellen Richard |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Assistant Business Manager | Bill Sheldon |
+| Assistant General Manager | Kelly Welch |
+| Casting | Pat McCorkle |
+| Company Manager | Denys Baker |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Andy Shearer, Patty Onagan |
 | Production Stage Manager | Janet Beroza |
+| Roundabout Business Manager | Amy McPherson |
+| Roundabout General Manager | Ellen Richard |
 | Stage Manager | Matthew T Mundinger |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Pat McCorkle |
+| company manager | Denys Baker |
+| general manager | Ellen Richard |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Janet Beroza |
 | stage manager | Matthew T Mundinger |
 

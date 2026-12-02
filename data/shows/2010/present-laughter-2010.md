@@ -326,12 +326,30 @@ people:
       name: "Huntington Theatre Company"
       person_id: "pbp-huntingtontheatrecompany"
   crew:
+    - role: "casting (original)"
+      name: "Alaine Alldaffer"
+      person_id: "1738"
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
     - role: "stage manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "casting (additional)"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "general manager"
+      name: "Rebecca Habel"
+      person_id: "91870"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "production stage manager"
       name: "Stephen M Kaus"
       person_id: "101330"
@@ -341,6 +359,42 @@ people:
     - role: "Stage Manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "Original Casting"
+      name: "Alaine Alldaffer"
+      person_id: "1738"
+    - role: "Additional Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Additional Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "General Manager"
+      name: "Rebecca Habel"
+      person_id: "91870"
+    - role: "Company Manager"
+      name: "Carly DiFulvio Allen"
+      person_id: "pbp-carlydifulvioallen"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -616,22 +670,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | Carrie Gardner, Jim Carnahan |
-| Advertising | SpotCo |
-| Company Manager | Carly DiFulvio Allen |
-| General Manager | Rebecca Habel |
-| General Press Representative | Aperture Public Relations |
-| Interactive Marketing | Situation Interactive |
-| Original Casting | Alaine Alldaffer |
 | Original Producer | Huntington Theatre Company |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| advertising | Inc. Spotco |
-| casting (additional) | Jim Carnahan C.S.A. |
-| casting (original) | Alaine Alldaffer |
-| company manager | Carly DiFulvio |
-| general manager | Rebecca Habel |
-| general press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (may, 2007 production) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -639,8 +679,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Carrie Gardner, Jim Carnahan |
+| Advertising | SpotCo |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Rebecca Habel |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Original Casting | Alaine Alldaffer |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Stephen M Kaus |
 | Stage Manager | Jamie Greathouse |
+| advertising | Inc. Spotco |
+| casting (additional) | Jim Carnahan C.S.A. |
+| casting (original) | Alaine Alldaffer |
+| company manager | Carly DiFulvio |
+| general manager | Rebecca Habel |
+| general press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Stephen M Kaus |
 | stage manager | Jamie Greathouse |

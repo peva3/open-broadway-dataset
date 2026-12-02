@@ -439,6 +439,12 @@ people:
       name: "Mortimer Caplin"
       person_id: "pbp-mortimercaplin"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Allan Francis"
+      person_id: "3667"
     - role: "assistant stage manager"
       name: "Elise Warner"
       person_id: "29447"
@@ -448,6 +454,12 @@ people:
     - role: "stage manager"
       name: "Fredric Hanson"
       person_id: "37121"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "Production Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
@@ -457,6 +469,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Elise Warner"
       person_id: "29447"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Allan Francis"
+      person_id: "3667"
+    - role: "General Press Representative"
+      name: "Hunt / Pucci Associates"
+      person_id: "pbp-huntpucciassociates"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -722,15 +746,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Golden Group |
-| Casting | Johnson Liff Associates |
-| General Manager | Allan Francis |
-| General Press Representative | Hunt / Pucci Associates |
 | Producer | Lester Osterman Jr., Marjorie Osterman, Mortimer Caplin |
-| advertising | The Golden Group |
-| casting | Johnson Liff Associates |
-| general manager | Allan Francis |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Marjorie Osterman |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -738,10 +754,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
 | Assistant Stage Manager | Elise Warner |
+| Casting | Johnson Liff Associates |
+| General Manager | Allan Francis |
+| General Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Fred Hanson |
+| advertising | The Golden Group |
 | assistant stage manager | Elise Warner |
+| casting | Johnson Liff Associates |
+| general manager | Allan Francis |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Frank Marino |
 | stage manager | Fredric Hanson |
 

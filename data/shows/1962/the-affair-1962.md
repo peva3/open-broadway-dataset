@@ -235,6 +235,15 @@ people:
     - role: "Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "General Manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Company Manager"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "General Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -387,9 +396,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Richard Seader |
-| General Manager | Morton Gottlieb |
-| General Press Representative | Dorothy Ross |
 | Producer | Bonard Productions, Henry Sherek |
 | producer | Henry Sherek |
 
@@ -397,6 +403,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Seader |
+| General Manager | Morton Gottlieb |
+| General Press Representative | Dorothy Ross |
 | Production Stage Manager | Martin Fried |
 | Stage Manager | Mitchell Erickson, Warren Crane |
 | stage manager | Mitchell Erickson |

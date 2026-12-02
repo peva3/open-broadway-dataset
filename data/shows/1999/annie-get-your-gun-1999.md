@@ -882,12 +882,24 @@ people:
       name: "Judith Ann Abrams"
       person_id: "pbp-judithannabrams"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "company manager"
+      name: "Michael Gill"
+      person_id: "78698"
+    - role: "general manager"
+      name: "Nina Lannan"
+      person_id: "84947"
     - role: "production stage manager"
       name: "Richard Hester"
       person_id: "92816"
@@ -900,6 +912,39 @@ people:
     - role: "Stage Manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Casting"
+      name: "Betsy Dollinger"
+      person_id: "pbp-betsydollinger"
+    - role: "Casting"
+      name: "Howie Cherpakov"
+      person_id: "47579"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "Company Manager"
+      name: "Michael Gill"
+      person_id: "78698"
+    - role: "Associate Company Manager"
+      name: "Henry Kolenko"
+      person_id: "pbp-henrykolenko"
+    - role: "National Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Miguel Tuason"
+      person_id: "pbp-migueltuason"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -915,6 +960,24 @@ people:
     - role: "Stage Manager"
       name: "Lora K. Powell"
       person_id: "pbp-lorakpowell"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "Casting"
+      name: "Howard Meltzer"
+      person_id: "pbp-howardmeltzer"
+    - role: "Company Manager"
+      name: "J Anthony Magner"
+      person_id: "49251"
+    - role: "Company Manager"
+      name: "Richard Biederman"
+      person_id: "92525"
+    - role: "Assistant Company Manager"
+      name: "Maggie Edelman"
+      person_id: "71623"
   orchestra:
     - instrument: "percussion"
       performer: "Beth Ravin"
@@ -2342,22 +2405,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Maggie Edelman |
-| Associate Company Manager | Henry Kolenko |
 | Associate Producer | Alecia Parker, Judith Ann Abrams |
-| Casting | Amy Schecter, Betsy Dollinger, Howard Meltzer, Howie Cherpakov, Stuart Howard |
-| Company Manager | J Anthony Magner, Michael Gill, Richard Biederman |
-| General Manager | Nina Lannan Associates |
-| National Press Representative | The Pete Sanders Group |
-| Press Representative | Bill Coyle, Glenna Freedman, Miguel Tuason, Pete Sanders |
 | Producer | Barry &amp; Fran Weissler, Hal Luftig, Irving Welzer, Kardana Productions, Michael Watt |
 | Producer, Kardana Productions | John N. Hart Jr. |
 | associate producer | Alecia Parker |
-| casting | Amy Schecter |
-| company manager | Michael Gill |
-| general manager | Nina Lannan |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Fran Weissler |
 | producer (in association with) | Irving Welzer, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -2365,9 +2416,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Maggie Edelman |
+| Associate Company Manager | Henry Kolenko |
+| Casting | Amy Schecter, Betsy Dollinger, Howard Meltzer, Howie Cherpakov, Stuart Howard |
+| Company Manager | J Anthony Magner, Michael Gill, Richard Biederman |
+| General Manager | Nina Lannan Associates |
+| National Press Representative | The Pete Sanders Group |
+| Press Representative | Bill Coyle, Glenna Freedman, Miguel Tuason, Pete Sanders |
 | Production Manager | Arthur P Siccardi |
 | Production Stage Manager | Kristen Harris, Richard Hester |
 | Stage Manager | Jim Woolley, Lora K. Powell, Michelle Bosch, Richard Hester, Rick Steiger |
+| casting | Amy Schecter |
+| company manager | Michael Gill |
+| general manager | Nina Lannan |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Arthur Siccardi |
 | production stage manager | Richard Hester |
 | stage manager | Jim Woolley |

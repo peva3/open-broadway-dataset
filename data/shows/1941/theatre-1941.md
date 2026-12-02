@@ -138,6 +138,15 @@ people:
       name: "John Golden"
       person_id: "57569"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "company manager"
+      name: "Edward G Cooke"
+      person_id: "27899"
+    - role: "general manager"
+      name: "Richard E French"
+      person_id: "92682"
     - role: "general stage manager"
       name: "Robert Burton"
       person_id: "93826"
@@ -147,6 +156,18 @@ people:
     - role: "Stage Manager"
       name: "George Spelvin"
       person_id: "39424"
+    - role: "General Manager"
+      name: "Richard E French"
+      person_id: "92682"
+    - role: "Company Manager"
+      name: "Edward G Cooke"
+      person_id: "27899"
+    - role: "Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -279,22 +300,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward G Cooke |
-| General Manager | Richard E French |
-| Press Representative | Bernard Simon, Howard Newman |
 | Producer | John Golden |
-| company manager | Edward G Cooke |
-| general manager | Richard E French |
-| press representative | Bernard Simon |
 | producer | John Golden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward G Cooke |
+| General Manager | Richard E French |
 | General Stage Manager | Robert Burton |
+| Press Representative | Bernard Simon, Howard Newman |
 | Stage Manager | George Spelvin |
+| company manager | Edward G Cooke |
+| general manager | Richard E French |
 | general stage manager | Robert Burton |
+| press representative | Bernard Simon |
 
 ## Orchestra
 

@@ -185,9 +185,15 @@ people:
       name: "Lawrence E. Sokol"
       person_id: "pbp-lawrenceesokol"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Bob Burland"
       person_id: "11950"
+    - role: "general manager"
+      name: "James Walsh"
+      person_id: "52272"
     - role: "production stage manager"
       name: "May Muth"
       person_id: "77741"
@@ -197,6 +203,15 @@ people:
     - role: "Stage Manager"
       name: "Bob Burland"
       person_id: "11950"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Press Representative"
+      name: "Solters / Sabinson / Roskin Inc."
+      person_id: "pbp-solterssabinsonroskininc"
+    - role: "Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -351,19 +366,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | James Walsh |
-| Press Representative | Milly Schoenbaum, Solters / Sabinson / Roskin Inc. |
 | Producer | Balemar Prods, Lawrence E. Sokol |
-| general manager | James Walsh |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Lawrence S Sokol |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | James Walsh |
+| Press Representative | Milly Schoenbaum, Solters / Sabinson / Roskin Inc. |
 | Production Stage Manager | May Muth |
 | Stage Manager | Bob Burland |
+| general manager | James Walsh |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | May Muth |
 | stage manager | Bob Burland |
 

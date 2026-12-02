@@ -230,18 +230,57 @@ people:
       name: "Michael Codron"
       person_id: "78543"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
     - role: "production stage manager"
       name: "Frank Bayer"
       person_id: "35210"
+    - role: "company manager"
+      name: "James Turner"
+      person_id: "52235"
+    - role: "press representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
     - role: "stage manager"
       name: "Louis Pulvino"
       person_id: "69231"
+    - role: "general press representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "general manager"
+      name: "Nelle Nugent"
+      person_id: "84247"
     - role: "Production Stage Manager"
       name: "Frank Bayer"
       person_id: "35210"
     - role: "Stage Manager"
       name: "Louis Pulvino"
       person_id: "69231"
+    - role: "Casting"
+      name: "Feuer &amp; Ritzer"
+      person_id: "pbp-feuerampritzer"
+    - role: "General Manager"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Company Manager"
+      name: "James Turner"
+      person_id: "52235"
+    - role: "General Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "General Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -452,27 +491,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Casting | Feuer &amp; Ritzer |
-| Company Manager | James Turner |
-| General Manager | Nelle Nugent |
-| General Press Representative | Marilynn LeVine, Michael Alpert |
-| Press Representative | Joshua Ellis |
 | Producer | James M Nederlander, Michael Codron, Victor Lurie |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Feuer  Ritzer |
-| company manager | James Turner |
-| general manager | Nelle Nugent |
-| general press representative | Marilynn LeVine |
-| press representative | Joshua Ellis |
 | producer | James M Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Casting | Feuer &amp; Ritzer |
+| Company Manager | James Turner |
+| General Manager | Nelle Nugent |
+| General Press Representative | Marilynn LeVine, Michael Alpert |
+| Press Representative | Joshua Ellis |
 | Production Stage Manager | Frank Bayer |
 | Stage Manager | Louis Pulvino |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Feuer  Ritzer |
+| company manager | James Turner |
+| general manager | Nelle Nugent |
+| general press representative | Marilynn LeVine |
+| press representative | Joshua Ellis |
 | production stage manager | Frank Bayer |
 | stage manager | Louis Pulvino |
 

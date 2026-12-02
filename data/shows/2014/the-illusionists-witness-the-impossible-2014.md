@@ -294,6 +294,33 @@ people:
     - role: "Production Stage Manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
+    - role: "Casting (Magician's Assistants)"
+      name: "Stuart Howard Associates Ltd."
+      person_id: "pbp-stuarthowardassociatesltd"
+    - role: "General Manager"
+      name: "Dave Stinson"
+      person_id: "pbp-davestinson"
+    - role: "Company Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "National Publicity"
+      name: "DKC"
+      person_id: "pbp-dkc"
+    - role: "Advertising/Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Additional Guitars"
       performer: "Luis Almau"
@@ -488,16 +515,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | AKA |
 | Associate Producer | Hollie Sanford |
-| Casting (Magician's Assistants) | Stuart Howard Associates Ltd. |
-| Company Manager | Kate Egan |
 | Creative Producer | Simon Painter |
 | Executive Producer | Tim Lawson |
-| General Manager | Dave Stinson |
-| General Press Representative | Aperture Public Relations |
-| National Publicity | DKC |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
 | Producer | Asia Live Network, Jonathan Sanford, MagicSpace Entertainment, Road Show Theatrical, Simon Painter, The Production Office, Tim Lawson |
 | associate producer | Hollie Sanford |
 | executive producer | Tim Lawson |
@@ -507,6 +527,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
+| Casting (Magician's Assistants) | Stuart Howard Associates Ltd. |
+| Company Manager | Kate Egan |
+| General Manager | Dave Stinson |
+| General Press Representative | Aperture Public Relations |
+| National Publicity | DKC |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
 | Production Manager | David Simpson, Mike Martin |
 | Production Stage Manager | Arturo E Porazzi |
 

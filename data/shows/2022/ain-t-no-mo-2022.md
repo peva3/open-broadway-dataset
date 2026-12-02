@@ -287,6 +287,15 @@ people:
       name: "The Public Theater"
       person_id: "103884"
   crew:
+    - role: "Casting"
+      name: "Kate Murray"
+      person_id: "pbp-katemurray"
+    - role: "Additional Casting"
+      name: "Billy Hopkins"
+      person_id: "11537"
+    - role: "Additional Casting"
+      name: "Ashley Ingram"
+      person_id: "pbp-ashleyingram"
     - role: "Production Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
@@ -299,6 +308,39 @@ people:
     - role: "Production Props"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "General Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Company Manager"
+      name: "Lee Poulin"
+      person_id: "65707"
+    - role: "Assistant Company Manager"
+      name: "Adrian Bumpas"
+      person_id: "pbp-adrianbumpas"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Gerilyn Shur"
+      person_id: "pbp-gerilynshur"
+    - role: "Press Representative"
+      name: "Amanda Meyer"
+      person_id: "pbp-amandameyer"
+    - role: "Press Representative"
+      name: "Kianga Moore"
+      person_id: "pbp-kiangamoore"
+    - role: "Press Representative"
+      name: "Morgan Zysman"
+      person_id: "pbp-morganzysman"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -624,23 +666,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | Ashley Ingram, Billy Hopkins |
-| Advertising | AKA |
-| Assistant Company Manager | Adrian Bumpas |
-| Casting | Kate Murray |
 | Co-Producer | 59th &amp; Prairie Entertainment, Ann Cox, Aryeh B. Bourkoff, BET: Black Entertainment Television, Bob Yari, CJ Uzomah, Colleen Camp, Gina Purlia, I'll Have Another Productions, Jeremy Green, Jeremy O Harris, Len Blavatnik, Lena Waithe, Marvet Britto, Marvin Peart, Ron Burkle, RuPaul, Tucker Tooley Entertainment |
-| Company Manager | Lee Poulin |
-| General Manager | Megan Curren |
-| General Press Representative | DKC/O&amp;M |
-| Marketing | AKA |
-| Press Representative | Amanda Meyer, Gerilyn Shur, Kianga Moore, Morgan Zysman, Rick Miramontez |
 | Producer | Jillian Robbins, John Johnson, Lee Daniels, Sue Wagner, The Public Theater |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Ashley Ingram, Billy Hopkins |
+| Advertising | AKA |
+| Assistant Company Manager | Adrian Bumpas |
 | Assistant Stage Manager | Ayisha Hunt, Shelley Miles |
+| Casting | Kate Murray |
+| Company Manager | Lee Poulin |
+| General Manager | Megan Curren |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | AKA |
+| Press Representative | Amanda Meyer, Gerilyn Shur, Kianga Moore, Morgan Zysman, Rick Miramontez |
 | Production Props | Ray Wetmore |
 | Production Stage Manager | Kevin Bertolacci |
 

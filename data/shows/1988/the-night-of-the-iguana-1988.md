@@ -222,9 +222,24 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "circle in the square press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "circle in the square senior press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "company manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "stage manager"
       name: "Hare"
       person_id: "112063"
@@ -234,6 +249,21 @@ people:
     - role: "Stage Manager"
       name: "Wm. Hare"
       person_id: "pbp-wmhare"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "Company Manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "Senior Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -448,25 +478,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Golden Group |
-| Casting | Hughes / Moss Casting |
-| Company Manager | Susan Elrod |
-| Press Representative | Leo Stern |
 | Producer | Circle in the Square |
-| Senior Press Agent | Merle Debuskey |
-| advertising | The Golden Group |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| circle in the square press representative | Leo Stern |
-| circle in the square senior press agent | Merle Debuskey |
-| company manager | Susan Elrod |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Susan Elrod |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Michael Ritchie |
+| Senior Press Agent | Merle Debuskey |
 | Stage Manager | Wm. Hare |
+| advertising | The Golden Group |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| circle in the square press representative | Leo Stern |
+| circle in the square senior press agent | Merle Debuskey |
+| company manager | Susan Elrod |
 | production stage manager | Michael F Ritchie |
 | stage manager | Hare |
 

@@ -501,6 +501,9 @@ people:
     - role: "assistant stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "press representative"
+      name: "Susan Bloch"
+      person_id: "102039"
     - role: "production stage manager"
       name: "Tim Ward"
       person_id: "105009"
@@ -513,6 +516,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Press Representative"
+      name: "Susan Bloch"
+      person_id: "102039"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -712,9 +718,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Susan Bloch |
 | Producer | Lincoln Center Theater |
-| press representative | Susan Bloch |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -722,9 +726,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Patrick Horrigan |
+| Press Representative | Susan Bloch |
 | Production Stage Manager | Tim Ward |
 | Stage Manager | Barbara Mae Phillips |
 | assistant stage manager | Patrick Horrigan |
+| press representative | Susan Bloch |
 | production stage manager | Tim Ward |
 | stage manager | Barbara Mae Phillips |
 

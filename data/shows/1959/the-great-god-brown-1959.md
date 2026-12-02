@@ -250,15 +250,36 @@ people:
     - role: "stage manager"
       name: "Gordon Davidson"
       person_id: "41263"
+    - role: "company manager"
+      name: "Harold Kussell"
+      person_id: "43340"
     - role: "production stage manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "associate press representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
     - role: "Production Stage Manager"
       name: "Richard Blofson"
       person_id: "92533"
     - role: "Stage Manager"
       name: "Gordon Davidson"
       person_id: "41263"
+    - role: "Company Manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "General Manager For the Phoenix Theatre"
+      name: "Nathan Parnes"
+      person_id: "83939"
+    - role: "General Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Associate Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -418,21 +439,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Robert Ganshaw |
-| Company Manager | Harold Kusell |
-| General Manager For the Phoenix Theatre | Nathan Parnes |
-| General Press Representative | Ben Kornzweig, Karl N Bernstein |
 | Producer | APA, The Phoenix Theatre |
-| associate press representative | Robert Ganshaw |
-| company manager | Harold Kussell |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Robert Ganshaw |
+| Company Manager | Harold Kusell |
+| General Manager For the Phoenix Theatre | Nathan Parnes |
+| General Press Representative | Ben Kornzweig, Karl N Bernstein |
 | Production Stage Manager | Richard Blofson |
 | Stage Manager | Gordon Davidson |
+| associate press representative | Robert Ganshaw |
+| company manager | Harold Kussell |
 | production stage manager | Richard Blofson |
 | stage manager | Gordon Davidson |
 

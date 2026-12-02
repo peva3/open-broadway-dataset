@@ -242,6 +242,21 @@ people:
     - role: "Stage Manager"
       name: "Gully Stanford"
       person_id: "pbp-gullystanford"
+    - role: "Casting"
+      name: "Feuer &amp; Ritzer"
+      person_id: "pbp-feuerampritzer"
+    - role: "General Manager"
+      name: "Dorothy Olim Associates, Inc."
+      person_id: "pbp-dorothyolimassociatesinc"
+    - role: "Company Manager"
+      name: "Gail Bell"
+      person_id: "pbp-gailbell"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Matthew Serino &amp; Associates"
+      person_id: "pbp-matthewserinoampassociates"
   orchestra:
     - instrument: "Drums"
       performer: "Ted Sommer"
@@ -444,12 +459,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino &amp; Associates |
 | Associate Producer | Marc Howard, Sheila-Barbara-Dinah Productions |
-| Casting | Feuer &amp; Ritzer |
-| Company Manager | Gail Bell |
-| General Manager | Dorothy Olim Associates, Inc. |
-| General Press Representative | David Powers |
 | Original Producer | Arena Stage, Center Theatre Group, Hartford Stage |
 | Producer | Judy Gordon, Richard S. Bright |
 
@@ -457,6 +467,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino &amp; Associates |
+| Casting | Feuer &amp; Ritzer |
+| Company Manager | Gail Bell |
+| General Manager | Dorothy Olim Associates, Inc. |
+| General Press Representative | David Powers |
 | Production Stage Manager | Ron Abbott |
 | Stage Manager | Gully Stanford |
 

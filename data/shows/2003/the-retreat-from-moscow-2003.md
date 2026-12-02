@@ -207,15 +207,30 @@ people:
       name: "McGhee Entertainment Inc"
       person_id: "77913"
   crew:
+    - role: "general press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - role: "stage manager"
       name: "Denise Yaney"
       person_id: "22988"
     - role: "production manager"
       name: "Gene O'Donovan"
       person_id: "38003"
+    - role: "general manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "associate company manager"
+      name: "Matthew Aibel"
+      person_id: "76653"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Manager"
       name: "Gene O'Donovan"
       person_id: "38003"
@@ -228,6 +243,36 @@ people:
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Associate Company Manager"
+      name: "Matthew Aibel"
+      person_id: "76653"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -587,30 +632,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Matthew Aibel |
 | Associate Producer | McGhee Entertainment Inc |
-| Casting | Daniel Swee |
-| General Manager | James Triner, Stuart Thompson Productions |
-| General Press Representative | Barlow Hartman |
-| Marketing | TMG - The Marketing Group |
-| Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
 | Producer | JAM Theatricals, Mary Lu Roffe, Ron Kastner, Stuart Thompson, Susan Quint Gallin, True Love Productions |
-| advertising | Inc. Spotco |
-| associate company manager | Matthew Aibel |
 | associate producer | McGhee Entertainment Inc |
-| casting | Daniel Swee |
-| general manager | James Triner |
-| general press representative | Barlow Hartman Public Relations |
 | producer | Stuart Thompson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Matthew Aibel |
+| Casting | Daniel Swee |
+| General Manager | James Triner, Stuart Thompson Productions |
+| General Press Representative | Barlow Hartman |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Manager | Aurora Productions, Gene O'Donovan |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
+| advertising | Inc. Spotco |
+| associate company manager | Matthew Aibel |
+| casting | Daniel Swee |
+| general manager | James Triner |
+| general press representative | Barlow Hartman Public Relations |
 | production manager | Gene O'Donovan |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |

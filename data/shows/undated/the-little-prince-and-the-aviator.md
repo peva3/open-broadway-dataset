@@ -238,9 +238,21 @@ people:
     - role: "assistant stage manager"
       name: "Allan Sobek"
       person_id: "3716"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "stage manager"
       name: "B J Allen"
       person_id: "7929"
+    - role: "casting"
+      name: "Cheryl Raab"
+      person_id: "17511"
+    - role: "general manager"
+      name: "Ltd. Grq Productions"
+      person_id: "37419"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Zoya Wyeth"
       person_id: "112642"
@@ -406,17 +418,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Ash  LeDonne |
-| casting | Cheryl Raab |
-| general manager | Ltd. Grq Productions |
-| general press representative | Merle Debuskey |
 | producer | A Joseph Tandet |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Allan Sobek |
+| casting | Cheryl Raab |
+| general manager | Ltd. Grq Productions |
+| general press representative | Merle Debuskey |
 | production stage manager | Zoya Wyeth |
 | stage manager | B J Allen |
 

@@ -552,7 +552,16 @@ people:
     - role: "Producer"
       name: "Irving Gaumont"
       person_id: "48748"
-  crew: []
+  crew:
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -595,7 +604,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -760,14 +768,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson, Karl N Bernstein, Merle Debuskey |
 | Producer | Irving Gaumont |
 | producer | Irving Gaumont |
 | producer (in association with) | Grace Rosenfeld |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Harvey B Sabinson, Karl N Bernstein, Merle Debuskey |
 
 ## Orchestra
 
@@ -808,7 +817,6 @@ Two dishonest partners in a grocery store, Sam Peck and Steve Jenkins, both run 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

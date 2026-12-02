@@ -109,12 +109,24 @@ people:
     - role: "stage manager"
       name: "Desmond Gallagher"
       person_id: "23181"
+    - role: "company manager"
+      name: "John D Jamison"
+      person_id: "57211"
+    - role: "press representative"
+      name: "Noel Meadow"
+      person_id: "85102"
     - role: "Stage Manager"
       name: "Desmond Gallagher"
       person_id: "23181"
     - role: "Assistant Stage Manager"
       name: "Curtis Karpe"
       person_id: "20138"
+    - role: "Company Manager"
+      name: "John D Jamison"
+      person_id: "57211"
+    - role: "Press Representative"
+      name: "Noel Meadow"
+      person_id: "85102"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -242,11 +254,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John D Jamison |
-| Press Representative | Noel Meadow |
 | Producer | Jules J Leventhal, O E Wee |
-| company manager | John D Jamison |
-| press representative | Noel Meadow |
 | producer | O E Wee |
 
 ## Stage Crew
@@ -254,8 +262,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Curtis Karpe |
+| Company Manager | John D Jamison |
+| Press Representative | Noel Meadow |
 | Stage Manager | Desmond Gallagher |
 | assistant stage manager | Curtis Karpe |
+| company manager | John D Jamison |
+| press representative | Noel Meadow |
 | stage manager | Desmond Gallagher |
 
 ## Orchestra

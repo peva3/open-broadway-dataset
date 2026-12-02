@@ -184,6 +184,18 @@ people:
     - role: "stage manager"
       name: "Barrie Moss"
       person_id: "8497"
+    - role: "general press representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
+    - role: "casting"
+      name: "Lois Planco"
+      person_id: "68372"
+    - role: "company manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
+    - role: "general manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
     - role: "production stage manager"
       name: "Thomas Kelly"
       person_id: "104583"
@@ -193,6 +205,21 @@ people:
     - role: "Stage Manager"
       name: "Barrie Moss"
       person_id: "8497"
+    - role: "Casting"
+      name: "Lois Planco"
+      person_id: "68372"
+    - role: "Casting"
+      name: "Ellen Chenoweth"
+      person_id: "pbp-ellenchenoweth"
+    - role: "General Manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "Company Manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
+    - role: "General Press Representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -332,15 +359,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Ellen Chenoweth, Lois Planco |
-| Company Manager | Malcolm Allen |
-| General Manager | Paul B Berkowsky |
-| General Press Representative | Jacksina and Freedman |
 | Producer | Laura Shapiro Kramer, Paramount Theatre Productions, Roberta Weissman |
-| casting | Lois Planco |
-| company manager | Malcolm Allen |
-| general manager | Paul B Berkowsky |
-| general press representative | Jacksina and Freedman |
 | producer | Roberta Weissman |
 | producer (in association with) | Jay D Kramer |
 
@@ -348,8 +367,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Ellen Chenoweth, Lois Planco |
+| Company Manager | Malcolm Allen |
+| General Manager | Paul B Berkowsky |
+| General Press Representative | Jacksina and Freedman |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Barrie Moss |
+| casting | Lois Planco |
+| company manager | Malcolm Allen |
+| general manager | Paul B Berkowsky |
+| general press representative | Jacksina and Freedman |
 | production stage manager | Thomas Kelly |
 | stage manager | Barrie Moss |
 

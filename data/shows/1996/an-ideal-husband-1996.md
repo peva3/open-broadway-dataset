@@ -317,12 +317,51 @@ people:
     - role: "stage manager"
       name: "Greg Schanuel"
       person_id: "41908"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "company manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "general press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "general manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "U.K. Casting"
+      name: "Gillian Diamond"
+      person_id: "40555"
     - role: "Production Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
     - role: "Stage Manager"
       name: "Gregory Schanuel"
       person_id: "42008"
+    - role: "U.S. Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Company Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "Eugenie Hero"
+      person_id: "pbp-eugeniehero"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -810,19 +849,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc., Jon Bierman |
-| Company Manager | Lisa M Poyer |
-| General Manager | Stuart Thompson Productions |
-| General Press Representative | Philip+Rinaldi+Publicity |
 | Original Producer | The Peter Hall Company |
-| Press Representative | Eugenie Hero, Philip Rinaldi |
 | Producer | Bill Kenwright |
-| U.K. Casting | Gillian Diamond |
-| U.S. Casting | Pat McCorkle |
-| advertising | Grey Entertainment & Media |
-| company manager | Lisa M Poyer |
-| general manager | Stuart Thompson Productions |
-| general press representative | Philip+Rinaldi+Publicity |
 | producer | Bill Kenwright |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -830,8 +858,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
+| Company Manager | Lisa M Poyer |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Press Representative | Eugenie Hero, Philip Rinaldi |
 | Production Stage Manager | David Hyslop |
 | Stage Manager | Gregory Schanuel |
+| U.K. Casting | Gillian Diamond |
+| U.S. Casting | Pat McCorkle |
+| advertising | Grey Entertainment & Media |
+| company manager | Lisa M Poyer |
+| general manager | Stuart Thompson Productions |
+| general press representative | Philip+Rinaldi+Publicity |
 | production stage manager | David Hyslop |
 | stage manager | Greg Schanuel |
 

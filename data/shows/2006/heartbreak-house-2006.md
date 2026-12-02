@@ -297,18 +297,54 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Jonathan Donahue"
       person_id: "59121"
     - role: "production stage manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "casting"
+      name: "Mele Nagler"
+      person_id: "78071"
+    - role: "company manager"
+      name: "Nichole Larson"
+      person_id: "84633"
+    - role: "roundabout general manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Production Stage Manager"
       name: "Leslie C Lyter"
       person_id: "66664"
     - role: "Stage Manager"
       name: "Jonathan Donahue"
       person_id: "59121"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Nichole Larson"
+      person_id: "84633"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "General Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "General Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "General Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -606,24 +642,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Company Manager | Nichole Larson |
-| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| casting | Mele Nagler |
-| company manager | Nichole Larson |
-| general press representative | Boneau  Bryan Brown |
 | producer | Roundabout Theatre Company |
-| roundabout general manager | Sydney Beers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Nichole Larson |
+| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Leslie C Lyter |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Jonathan Donahue |
+| casting | Mele Nagler |
+| company manager | Nichole Larson |
+| general press representative | Boneau  Bryan Brown |
 | production stage manager | Leslie C Lyter |
+| roundabout general manager | Sydney Beers |
 | stage manager | Jonathan Donahue |
 
 ## Orchestra

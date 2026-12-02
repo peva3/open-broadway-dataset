@@ -358,6 +358,9 @@ people:
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Danute Debney"
       person_id: "21225"
@@ -367,15 +370,39 @@ people:
     - role: "stage manager"
       name: "Peter Weicker"
       person_id: "89468"
+    - role: "press associate"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "John J Bonanni"
       person_id: "57788"
+    - role: "Casting"
+      name: "Warren Pincus"
+      person_id: "109544"
     - role: "Stage Manager"
       name: "Peter Weicker"
       person_id: "89468"
     - role: "Assistant Stage Manager"
       name: "Danute Debney"
       person_id: "21225"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Associate"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -556,18 +583,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Producer | Jamey Cohan |
-| Casting | Warren Pincus |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Shirley+Herz+Associates |
 | Original Producer | The Goodspeed Opera House |
-| Press Associate | Sam Rudy |
 | Producer | Rodger Hess |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Inc. Theatre Now |
-| general press representative | Shirley+Herz+Associates |
-| press associate | Sam Rudy |
 | producer | Roger H Hess |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -576,10 +594,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Danute Debney |
+| Casting | Warren Pincus |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Shirley+Herz+Associates |
+| Press Associate | Sam Rudy |
 | Production Stage Manager | John J Bonanni |
 | Stage Manager | Peter Weicker |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Danute Debney |
+| general manager | Inc. Theatre Now |
+| general press representative | Shirley+Herz+Associates |
+| press associate | Sam Rudy |
 | production stage manager | John J Bonanni |
 | stage manager | Peter Weicker |
 

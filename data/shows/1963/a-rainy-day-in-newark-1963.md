@@ -186,12 +186,24 @@ people:
     - role: "stage manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "press representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
     - role: "Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
     - role: "Stage Manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "Press Representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
+    - role: "Press Representative"
+      name: "Ruth Cage"
+      person_id: "97082"
+    - role: "Press Representative"
+      name: "Judith S Davidson"
+      person_id: "60734"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -330,16 +342,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Judith S Davidson, Ruth Cage, Samuel Lurie |
 | Producer | Stevens Productions, Inc. |
-| press representative | Samuel Lurie |
 | producer | Inc. Stevens Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Judith S Davidson, Ruth Cage, Samuel Lurie |
 | Stage Manager | James S Gelb, Joseph Olney |
+| press representative | Samuel Lurie |
 | production stage manager | James S Gelb |
 | stage manager | Joseph Olney |
 

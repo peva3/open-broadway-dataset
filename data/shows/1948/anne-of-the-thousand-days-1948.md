@@ -321,12 +321,21 @@ people:
       name: "Leland Hayward"
       person_id: "65886"
   crew:
+    - role: "press assistant"
+      name: "Arthur Cantor"
+      person_id: "6901"
     - role: "stage manager"
       name: "Maury Tuckerman"
       person_id: "77277"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "production stage manager"
       name: "Walter Wagner"
       person_id: "109352"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Walter Wagner"
       person_id: "109352"
@@ -339,6 +348,18 @@ people:
     - role: "Stage Manager"
       name: "Terence Anderson"
       person_id: "103414"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Assistant"
+      name: "Arthur Cantor"
+      person_id: "6901"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -608,21 +629,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Press Assistant | Arthur Cantor |
-| Press Representative | Walter Alford, William Fields |
 | Producer | Leland Hayward, The Playwrights' Company |
-| business manager | Victor Samrock |
-| press assistant | Arthur Cantor |
-| press representative | William Fields |
 | producer | Leland Hayward |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Press Assistant | Arthur Cantor |
+| Press Representative | Walter Alford, William Fields |
 | Production Stage Manager | Walter Wagner |
 | Stage Manager | Maury Tuckerman, Scott Jackson, Terence Anderson |
+| business manager | Victor Samrock |
+| press assistant | Arthur Cantor |
+| press representative | William Fields |
 | production stage manager | Walter Wagner |
 | stage manager | Maury Tuckerman |
 

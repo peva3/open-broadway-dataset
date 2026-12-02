@@ -75,7 +75,34 @@ people:
     - role: "Producer"
       name: "Emanuel Azenberg"
       person_id: "30525"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "company manager"
+      name: "Sean Free"
+      person_id: "99131"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "General Manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "Company Manager"
+      name: "Sean Free"
+      person_id: "99131"
+    - role: "Assistant Company Manager"
+      name: "Jason Ferguson"
+      person_id: "pbp-jasonferguson"
+    - role: "Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -131,7 +158,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -216,20 +242,21 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ben Sprecher, Elliot Martin, Emanuel Azenberg, Eve Holbrook, Ira Pittelman, Jeffrey A. Sine, Max Cooper, Michael Moore, Scott Rudin, William P. Miller |
+| producer | Ben Sprecher |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Jason Ferguson |
 | Company Manager | Sean Free |
 | General Manager | Abbie M Strassler |
 | Press Representative | Bill Evans &amp; Associates, Jim Randolph |
-| Producer | Ben Sprecher, Elliot Martin, Emanuel Azenberg, Eve Holbrook, Ira Pittelman, Jeffrey A. Sine, Max Cooper, Michael Moore, Scott Rudin, William P. Miller |
 | advertising | Inc. Serino Coyne |
 | company manager | Sean Free |
 | general manager | Abbie M Strassler |
-| producer | Ben Sprecher |
-
-## Stage Crew
-
-No stage crew credits recorded.
 
 ## Orchestra
 
@@ -279,7 +306,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

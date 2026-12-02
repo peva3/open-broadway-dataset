@@ -214,15 +214,24 @@ people:
       name: "The Playwrights' Company"
       person_id: "103876"
   crew:
+    - role: "company manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
     - role: "stage manager"
       name: "Daniel Broun"
       person_id: "20871"
     - role: "assistant stage manager"
       name: "E W Swackhamer"
       person_id: "26248"
+    - role: "associate press representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Production Stage Manager"
       name: "Robert Downing"
       person_id: "93998"
@@ -232,6 +241,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Durham"
       person_id: "92679"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Associate Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Associate Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -503,14 +527,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Reginald Denenholz, Walter Alford |
-| Business Manager | Victor Samrock |
-| Company Manager | Ben Rosenberg |
-| Press Representative | William Fields |
 | Producer | The Playwrights' Company |
-| associate press representative | Reginald Denenholz |
-| business manager | Victor Samrock |
-| company manager | Ben Rosenberg |
 | producer | John F Wharton |
 
 ## Stage Crew
@@ -518,9 +535,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Richard Durham |
+| Associate Press Representative | Reginald Denenholz, Walter Alford |
+| Business Manager | Victor Samrock |
+| Company Manager | Ben Rosenberg |
+| Press Representative | William Fields |
 | Production Stage Manager | Robert Downing |
 | Stage Manager | Daniel Broun |
 | assistant stage manager | E W Swackhamer |
+| associate press representative | Reginald Denenholz |
+| business manager | Victor Samrock |
+| company manager | Ben Rosenberg |
 | production stage manager | Robert Downing |
 | stage manager | Daniel Broun |
 

@@ -343,9 +343,45 @@ people:
       name: "Phil Ernst"
       person_id: "89568"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Devin M Keudell"
+      person_id: "23203"
     - role: "production stage manager"
       name: "Roberto Antier"
       person_id: "95092"
+    - role: "Production Company Manager"
+      name: "Roberto Antier"
+      person_id: "95092"
+    - role: "Associate General Manager"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Brian Rubin"
+      person_id: "12940"
+    - role: "Press Representative"
+      name: "Jen Kellener"
+      person_id: "pbp-jenkellener"
+    - role: "Press Representative"
+      name: "James Sapp"
+      person_id: "pbp-jamessapp"
+    - role: "Marketing and Promotions"
+      name: "Bravo Group"
+      person_id: "pbp-bravogroup"
+    - role: "Marketing and Promotions"
+      name: "The Walton Group"
+      person_id: "103955"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "piano"
       performer: "Christian Zárate"
@@ -626,25 +662,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | Amy Jacobs |
 | Associate Producer | Phil Ernst |
 | Executive Producer | Daniel Grinbank, Fernando Moya, Isabel Chapur |
-| General Press Representative | Aperture Public Relations |
-| Marketing and Promotions | Bravo Group, The Walton Group |
-| Press Representative | Brian Rubin, Chris Boneau, James Sapp, Jen Kellener |
 | Producer | Claudio Segovia, DG Productions |
-| Production Company Manager | Roberto Antier |
 | associate producer | Phil Ernst |
 | executive producer | Fernando Moya |
-| general manager | Devin M Keudell |
-| press representative | Boneau  Bryan Brown |
 | producer | DG Producciones |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Amy Jacobs |
+| General Press Representative | Aperture Public Relations |
+| Marketing and Promotions | Bravo Group, The Walton Group |
+| Press Representative | Brian Rubin, Chris Boneau, James Sapp, Jen Kellener |
+| Production Company Manager | Roberto Antier |
+| general manager | Devin M Keudell |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Roberto Antier |
 
 ## Orchestra

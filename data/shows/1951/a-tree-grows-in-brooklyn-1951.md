@@ -616,6 +616,18 @@ people:
       name: "George Abbott"
       person_id: "38274"
   crew:
+    - role: "general manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "press representative"
+      name: "Henry Senber"
+      person_id: "46372"
+    - role: "company manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "casting"
+      name: "Judith Abbott"
+      person_id: "60666"
     - role: "assistant stage manager"
       name: "Kenneth Utt"
       person_id: "63467"
@@ -637,6 +649,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Mooney"
       person_id: "58189"
+    - role: "Casting"
+      name: "Judith Abbott"
+      person_id: "60666"
+    - role: "General Manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "Company Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Henry Senber"
+      person_id: "46372"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -921,15 +954,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Judith Abbott |
-| Company Manager | Joseph Harris |
-| General Manager | Charles Harris |
-| Press Representative | Frank Goodman, Henry Senber, Richard Maney, Sol Jacobson |
 | Producer | George Abbott |
-| casting | Judith Abbott |
-| company manager | Joseph Harris |
-| general manager | Charles Harris |
-| press representative | Henry Senber |
 | producer (in association with) | Robert Fryer |
 
 ## Stage Crew
@@ -937,10 +962,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Mooney, Kenneth Utt |
+| Casting | Judith Abbott |
+| Company Manager | Joseph Harris |
+| General Manager | Charles Harris |
 | General Stage Manager | Robert E Griffith |
+| Press Representative | Frank Goodman, Henry Senber, Richard Maney, Sol Jacobson |
 | Stage Manager | Terence J. Little |
 | assistant stage manager | Kenneth Utt |
+| casting | Judith Abbott |
+| company manager | Joseph Harris |
+| general manager | Charles Harris |
 | general stage manager | Robert E Griffith |
+| press representative | Henry Senber |
 | stage manager | Terence Little |
 
 ## Orchestra

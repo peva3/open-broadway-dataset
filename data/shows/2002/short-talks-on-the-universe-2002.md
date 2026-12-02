@@ -315,12 +315,27 @@ people:
       name: "Mike Nichols"
       person_id: "79625"
   crew:
+    - role: "general press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "production stage manager"
       name: "David O'Brien"
       person_id: "22110"
+    - role: "company manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
     - role: "Production Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
+    - role: "General Manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "Company Manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -480,13 +495,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Jim Brandeberry |
-| General Manager | 321 Theatrical Management |
-| General Press Representative | Barlow Hartman |
 | Original Producer | Mike Nichols |
 | Producer | Target Stores |
-| company manager | Jim Brandeberry |
-| general press representative | Barlow Hartman Public Relations |
 | producer | Target Stores |
 | producer (original producer) | Mike Nichols |
 
@@ -494,7 +504,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jim Brandeberry |
+| General Manager | 321 Theatrical Management |
+| General Press Representative | Barlow Hartman |
 | Production Stage Manager | David O'Brien |
+| company manager | Jim Brandeberry |
+| general press representative | Barlow Hartman Public Relations |
 | production stage manager | David O'Brien |
 
 ## Orchestra

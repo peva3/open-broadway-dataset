@@ -189,6 +189,15 @@ people:
       name: "Irl Mowery"
       person_id: "48649"
   crew:
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "press representative"
+      name: "Anne Sloper"
+      person_id: "5916"
+    - role: "company manager"
+      name: "Carl Abraham"
+      person_id: "14213"
     - role: "assistant stage manager"
       name: "Carroll O'Connor"
       person_id: "15177"
@@ -204,6 +213,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Carroll O'Connor"
       person_id: "15177"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Company Manager"
+      name: "Carl Abraham"
+      person_id: "14213"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Jane Randall"
+      person_id: "52723"
+    - role: "Press Representative"
+      name: "Anne Sloper"
+      person_id: "5916"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -379,14 +406,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Irl Mowery |
-| Company Manager | Carl Abraham |
-| General Manager | Al Goldin |
-| Press Representative | Anne Sloper, Irvin Dorfman, Jane Randall, Nat N Dorfman |
 | Producer | Carroll Masterson, Charles R Wood, Harris Masterson |
 | associate producer | Irl Mowery |
-| company manager | Carl Abraham |
-| general manager | Al Goldin |
-| press representative | Anne Sloper |
 | producer | Charles R Wood |
 
 ## Stage Crew
@@ -394,8 +415,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Carroll O'Connor, John Allen |
+| Company Manager | Carl Abraham |
+| General Manager | Al Goldin |
+| Press Representative | Anne Sloper, Irvin Dorfman, Jane Randall, Nat N Dorfman |
 | Production Stage Manager | Edward Padula |
 | assistant stage manager | Carroll O'Connor |
+| company manager | Carl Abraham |
+| general manager | Al Goldin |
+| press representative | Anne Sloper |
 | stage manager | Edward Padula |
 
 ## Orchestra

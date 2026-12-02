@@ -289,9 +289,33 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "press associate"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "general press representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "associate general manager"
+      name: "John Gendron"
+      person_id: "57542"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "stage manager"
       name: "Àra Marx"
       person_id: "112673"
@@ -304,6 +328,42 @@ people:
     - role: "Stage Manager"
       name: "Àra Marx"
       person_id: "112673"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Associate General Manager"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Press Representative"
+      name: "Diana Rissetto"
+      person_id: "pbp-dianarissetto"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -755,6 +815,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alan D. Marks, Arlene Scanlan, Barbara &amp; Buddy Freitag, Bat-Barry Productions, Broadway+Across+America, JK Productions, Jamie deRoy, Jeffrey Finn, Jeffrey Richards, Jerry Frankel, Judith Resnick, Kathleen K Johnson, Ken Davenport, Michael Filerman, Patty Ann McKinnon, Ronald Frankel, Scott M. Delman, Steve Traxler, Terry Schnuck, Wendy Federman, Zev Buffman |
+| producer | Steve Traxler |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
 | Associate General Manager | John E Gendron |
 | Casting | Telsey + Company |
@@ -762,7 +829,9 @@ No music credits recorded.
 | General Manager | RichardsCliman Inc |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg, Irene Gandy, Jeffrey Richards Associates, Shane Marshall Brown |
-| Producer | Alan D. Marks, Arlene Scanlan, Barbara &amp; Buddy Freitag, Bat-Barry Productions, Broadway+Across+America, JK Productions, Jamie deRoy, Jeffrey Finn, Jeffrey Richards, Jerry Frankel, Judith Resnick, Kathleen K Johnson, Ken Davenport, Michael Filerman, Patty Ann McKinnon, Ronald Frankel, Scott M. Delman, Steve Traxler, Terry Schnuck, Wendy Federman, Zev Buffman |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Steven Zweigbaum |
+| Stage Manager | Àra Marx |
 | advertising | Inc. Serino Coyne |
 | associate general manager | John Gendron |
 | casting | Telsey + Company |
@@ -771,15 +840,6 @@ No music credits recorded.
 | general manager richards / climan, inc. | Tamar Climan |
 | general press representative | Irene Gandy |
 | press associate | Elon Rutberg |
-| producer | Steve Traxler |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Manager | Aurora Productions |
-| Production Stage Manager | Steven Zweigbaum |
-| Stage Manager | Àra Marx |
 | production manager | Aurora Productions |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Àra Marx |

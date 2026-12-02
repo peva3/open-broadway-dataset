@@ -121,12 +121,18 @@ people:
       name: "William Brown Meloney"
       person_id: "110309"
   crew:
+    - role: "press representative"
+      name: "Leo Freedman"
+      person_id: "66072"
     - role: "stage manager"
       name: "Robert Champlain"
       person_id: "93868"
     - role: "Stage Manager"
       name: "Robert Champlain"
       person_id: "93868"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -257,16 +263,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Leo Freedman |
 | Producer | William Brown Meloney |
-| press representative | Leo Freedman |
 | producer | William Brown Meloney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Leo Freedman |
 | Stage Manager | Robert Champlain |
+| press representative | Leo Freedman |
 | stage manager | Robert Champlain |
 
 ## Orchestra

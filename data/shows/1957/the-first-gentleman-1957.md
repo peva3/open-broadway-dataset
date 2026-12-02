@@ -297,6 +297,9 @@ people:
       name: "Alexander H Cohen"
       person_id: "2633"
   crew:
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "stage manager"
       name: "Rex Partington"
       person_id: "92330"
@@ -306,6 +309,15 @@ people:
     - role: "Stage Manager"
       name: "Jon Wiley"
       person_id: "59076"
+    - role: "General Manager"
+      name: "Robert Alex Baron"
+      person_id: "93681"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "BJ Westman"
+      person_id: "8005"
   orchestra:
     - instrument: "harpsicord"
       performer: "Abba Bogin"
@@ -590,10 +602,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Robert Alex Baron |
-| Press Representative | BJ Westman, David Powers |
 | Producer | Alexander H Cohen, Ralph Alswang |
-| press representative | Harvey B Sabinson |
 | producer | Alexander H Cohen |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -601,7 +610,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Robert Alex Baron |
+| Press Representative | BJ Westman, David Powers |
 | Stage Manager | Jon Wiley, Rex Partington |
+| press representative | Harvey B Sabinson |
 | stage manager | Rex Partington |
 
 ## Orchestra

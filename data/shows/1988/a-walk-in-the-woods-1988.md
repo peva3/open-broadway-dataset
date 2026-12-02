@@ -152,18 +152,51 @@ people:
       name: "Yale Repertory Theatre"
       person_id: "112215"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
     - role: "production stage manager"
       name: "Maureen F Gibson"
       person_id: "77067"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
     - role: "Production Stage Manager"
       name: "Maureen F Gibson"
       person_id: "77067"
     - role: "Stage Manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "West Coast Casting"
+      name: "Richard Pagano"
+      person_id: "pbp-richardpagano"
+    - role: "West Coast Casting"
+      name: "Sharon Bialy"
+      person_id: "pbp-sharonbialy"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -470,17 +503,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Fran Kumin, Meg Simon |
-| General Manager | Leonard Soloway |
-| General Press Representative | Jeffrey Richards |
 | Original Producer | Yale Repertory Theatre |
 | Producer | Lucille Lortel |
-| West Coast Casting | Richard Pagano, Sharon Bialy |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Meg Simon |
-| general manager | Leonard Soloway |
-| general press representative | Jeffrey Richards Associates |
 | producer | Lucille Lortel |
 | producer (in association with) | Yale Repertory Theatre |
 
@@ -488,8 +512,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Fran Kumin, Meg Simon |
+| General Manager | Leonard Soloway |
+| General Press Representative | Jeffrey Richards |
 | Production Stage Manager | Maureen F Gibson |
 | Stage Manager | Jim Woolley |
+| West Coast Casting | Richard Pagano, Sharon Bialy |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Meg Simon |
+| general manager | Leonard Soloway |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Maureen F Gibson |
 | stage manager | Jim Woolley |
 

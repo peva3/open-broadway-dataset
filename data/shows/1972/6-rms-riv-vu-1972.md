@@ -183,9 +183,33 @@ people:
     - role: "stage manager"
       name: "Alan Coleridge"
       person_id: "1787"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "advertising"
+      name: "Jeff Ash"
+      person_id: "54137"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "Stage Manager"
       name: "Alan Coleridge"
       person_id: "1787"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Advertising"
+      name: "Jeffrey Ash"
+      person_id: "pbp-jeffreyash"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -393,21 +417,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Jeffrey Ash |
 | Associate Producer | Roy A Somlyo |
-| General Manager | Roy A Somlyo |
-| Press Representative | David Powers, James D Proctor, Louise Weiner Ment |
 | Producer | Alexander H Cohen, Bernard Delfont |
-| advertising | Jeff Ash |
-| general manager | Roy A Somlyo |
-| press representative | James D Proctor |
 | producer | Bernard Delfont |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jeffrey Ash |
+| General Manager | Roy A Somlyo |
+| Press Representative | David Powers, James D Proctor, Louise Weiner Ment |
 | Stage Manager | Alan Coleridge |
+| advertising | Jeff Ash |
+| general manager | Roy A Somlyo |
+| press representative | James D Proctor |
 | stage manager | Alan Coleridge |
 
 ## Orchestra

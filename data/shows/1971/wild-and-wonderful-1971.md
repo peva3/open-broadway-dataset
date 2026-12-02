@@ -244,6 +244,9 @@ people:
     - role: "stage manager"
       name: "Louis Pulvino"
       person_id: "69231"
+    - role: "press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
     - role: "production stage manager"
       name: "Robert Keegan"
       person_id: "94333"
@@ -253,6 +256,15 @@ people:
     - role: "Stage Manager"
       name: "Louis Pulvino"
       person_id: "69231"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press"
+      name: "Jeanne Gibson Merrick"
+      person_id: "53975"
+    - role: "Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -412,11 +424,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | John C O'Regan |
-| Press | Jeanne Gibson Merrick |
-| Press Representative | Max Eisen, Milly Schoenbaum |
 | Producer | Rick Hobard |
 | associate producer | John C O'Regan |
-| press representative | Milly Schoenbaum |
 | producer | Rick Hobard |
 | producer (in association with) | Raymonde Weil |
 
@@ -424,8 +433,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press | Jeanne Gibson Merrick |
+| Press Representative | Max Eisen, Milly Schoenbaum |
 | Production Stage Manager | Robert Keegan |
 | Stage Manager | Louis Pulvino |
+| press representative | Milly Schoenbaum |
 | production stage manager | Robert Keegan |
 | stage manager | Louis Pulvino |
 

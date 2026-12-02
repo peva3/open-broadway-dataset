@@ -434,15 +434,33 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "lct general manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "advertising"
+      name: "Frank Verlizzo"
+      person_id: "36044"
+    - role: "company manager"
+      name: "Gillian Roth"
+      person_id: "40563"
     - role: "assistant stage manager"
       name: "Ilyse Bosch"
       person_id: "48170"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "assistant company manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
     - role: "production stage manager"
       name: "Perry Cline"
       person_id: "88933"
+    - role: "lct general press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -452,6 +470,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ilyse Bosch"
       person_id: "48170"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "Company Manager"
+      name: "Gillian Roth"
+      person_id: "40563"
+    - role: "Assistant Company Manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "LCT General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "James Russek"
+      person_id: "52107"
+    - role: "Advertising"
+      name: "Frank Verlizzo"
+      person_id: "36044"
+    - role: "Advertising"
+      name: "rave!"
+      person_id: "pbp-rave"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -644,30 +686,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Frank Verlizzo, James Russek, rave! |
-| Assistant Company Manager | Josh Lowenthal |
-| Casting | The TRC Company |
-| Company Manager | Gillian Roth |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel |
-| LCT General Press Representative | Philip Rinaldi |
 | Producer | Lincoln Center Theater |
-| advertising | Frank Verlizzo |
-| assistant company manager | Josh Lowenthal |
-| casting | Tara Rubin Casting |
-| company manager | Gillian Roth |
-| lct general manager | Adam Siegel |
-| lct general press representative | Philip Rinaldi |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Frank Verlizzo, James Russek, rave! |
+| Assistant Company Manager | Josh Lowenthal |
 | Assistant Stage Manager | Ilyse Bosch |
+| Casting | The TRC Company |
+| Company Manager | Gillian Roth |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Representative | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Perry Cline |
+| advertising | Frank Verlizzo |
+| assistant company manager | Josh Lowenthal |
 | assistant stage manager | Ilyse Bosch |
+| casting | Tara Rubin Casting |
+| company manager | Gillian Roth |
+| lct general manager | Adam Siegel |
+| lct general press representative | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Perry Cline |
 

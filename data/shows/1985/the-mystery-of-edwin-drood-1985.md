@@ -669,18 +669,39 @@ people:
       name: "Jason Steven Cohen"
       person_id: "53192"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "nysf production manager"
       name: "Andrew Mihok"
       person_id: "4766"
+    - role: "company manager"
+      name: "Bob MacDonald"
+      person_id: "12076"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "nysf general manager"
+      name: "Laurel Ann Wilson"
+      person_id: "65048"
+    - role: "nysf general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "assistant stage manager"
       name: "Michele Pigliavento"
       person_id: "79391"
+    - role: "nysf press representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
     - role: "stage manager"
       name: "Robin Herskowitz"
       person_id: "95137"
+    - role: "nysf casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "assistant company manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -693,9 +714,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michele Pigliavento"
       person_id: "79391"
+    - role: "NYSF Casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "General Manager"
+      name: "Laurel Ann Wilson"
+      person_id: "65048"
+    - role: "Company Manager"
+      name: "Bob MacDonald"
+      person_id: "12076"
+    - role: "Assistant Company Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "NYSF General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
     - role: "Assistant Stage Manager"
       name: "Laurent Giroux"
       person_id: "65152"
+    - role: "Company Manager"
+      name: "David Conte"
+      person_id: "21637"
   orchestra:
     - instrument: "Keyboards"
       performer: "Edward Strauss"
@@ -1956,24 +2001,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Assistant Company Manager | Susan Sampliner |
 | Associate Producer | Jason Steven Cohen |
-| Company Manager | Bob MacDonald, David Conte |
-| General Manager | Laurel Ann Wilson |
-| NYSF Casting | Rosemarie Tichler |
-| NYSF General Press Representative | Merle Debuskey |
 | Original Producer | New York Shakespeare Festival |
-| Press Representative | Richard Kornberg |
 | Producer | Joseph Papp |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | Susan Sampliner |
 | associate producer | Jason Steven Cohen |
-| company manager | Bob MacDonald |
-| nysf casting | Rosemarie Tichler |
-| nysf general manager | Laurel Ann Wilson |
-| nysf general press representative | Merle Debuskey |
-| nysf press representative | Richard Kornberg |
 | producer | Joseph Papp |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1981,11 +2012,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Susan Sampliner |
 | Assistant Stage Manager | Laurent Giroux, Michele Pigliavento |
+| Company Manager | Bob MacDonald, David Conte |
+| General Manager | Laurel Ann Wilson |
+| NYSF Casting | Rosemarie Tichler |
+| NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| Press Representative | Richard Kornberg |
 | Production Stage Manager | James Harker |
 | Stage Manager | Robin Herskowitz |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | Susan Sampliner |
 | assistant stage manager | Michele Pigliavento |
+| company manager | Bob MacDonald |
+| nysf casting | Rosemarie Tichler |
+| nysf general manager | Laurel Ann Wilson |
+| nysf general press representative | Merle Debuskey |
+| nysf press representative | Richard Kornberg |
 | nysf production manager | Andrew Mihok |
 | production stage manager | James Harker |
 | stage manager | Robin Herskowitz |

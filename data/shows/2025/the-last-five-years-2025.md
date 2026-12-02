@@ -308,6 +308,33 @@ people:
     - role: "Props Supervisor"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "Company Manager"
+      name: "Ryan Sweeney"
+      person_id: "pbp-ryansweeney"
+    - role: "Assistant Company Manager"
+      name: "Kelley Ho"
+      person_id: "pbp-kelleyho"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "Press Representative"
+      name: "Alex Seeley"
+      person_id: "pbp-alexseeley"
+    - role: "Press Representative"
+      name: "Hannah Wallace"
+      person_id: "pbp-hannahwallace"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
   orchestra:
     - instrument: "Piano"
       performer: "Paul Mutzabaugh"
@@ -636,20 +663,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Kelley Ho |
 | Co-Producer | Al Nocciolino, Aleff Productions, Batchelder.Federman.Gold, Be Forward Productions, Bellwether Productions, Brian Rooney, Burkhardt Turchin, Cohen.Gillon.Hetterly, Cynthia Stroum, DJD Productions, Eastern Standard Time, Elizabeth Armstrong, Erica Lynn Schwartz, FineWomen Productions, Freddy Wexler, Gabrielle Palitz, Haizlip Lynch, Image 32 Productions, Imaginespace, Independent Presenters Network, Jenen/Rubin, Joel Glassman/Westin Hicks, John Gore Organization, KKNS Productions, Koenigsberg.Laurence.Padgett, Lefon Productions, Mano-Horn Productions, Mikayla Kibel, Mott Price Productions, Napoleon Theatricals, Nederlander Presentations Inc, No Guarantees Productions, P3 Productions, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Rewired Talent Management, Roth-Manella Productions, WOWOW Inc., Z.A.M.K. Productions, ZK and Associates |
-| Company Manager | Ryan Sweeney |
-| Digital Marketing | SINE Digital |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alex Seeley, Hannah Wallace, Kelly Stotmeister, Matt Polk |
 | Producer | ATG Entertainment, Bee Carrozzini, Kristin Caskey, Mike Isaacson, Seaview, The Season |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Kelley Ho |
 | Assistant Stage Manager | Nic Steffes |
+| Company Manager | Ryan Sweeney |
+| Digital Marketing | SINE Digital |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alex Seeley, Hannah Wallace, Kelly Stotmeister, Matt Polk |
 | Production Stage Manager | Cody Renard Richard |
 | Props Supervisor | JR Goodman, Ray Wetmore |
 | Stage Manager | Jhanaë K-C Bonnick |

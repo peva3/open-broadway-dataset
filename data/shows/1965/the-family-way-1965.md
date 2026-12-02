@@ -254,12 +254,27 @@ people:
       name: "Eddie White"
       person_id: "26833"
   crew:
+    - role: "press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "Production Stage Manager"
       name: "Bill O'Brien"
       person_id: "11231"
     - role: "Stage Manager"
       name: "Clark Ranger"
       person_id: "18726"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Press Representative"
+      name: "Midori Tsuji"
+      person_id: "79523"
+    - role: "Press Representative"
+      name: "Richard Spittel"
+      person_id: "pbp-richardspittel"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -416,9 +431,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bill Doll, Midori Tsuji, Richard Spittel, Shirley Herz |
 | Producer | Eddie White, Leonard Sillman, Sandy Farber |
-| press representative | Shirley Herz |
 | producer | Eddie White |
 | producer (in association with) | Ann Rork |
 
@@ -426,8 +439,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll, Midori Tsuji, Richard Spittel, Shirley Herz |
 | Production Stage Manager | Bill O'Brien |
 | Stage Manager | Clark Ranger |
+| press representative | Shirley Herz |
 
 ## Orchestra
 

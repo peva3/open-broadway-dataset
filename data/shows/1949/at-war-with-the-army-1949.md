@@ -203,7 +203,22 @@ people:
     - role: "Producer"
       name: "Jerome E Rosenfeld"
       person_id: "54796"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general press representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "General Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -285,7 +300,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -394,17 +408,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Michel Mok, Samuel J Friedman |
-| Press Representative | Harvey B Sabinson |
 | Producer | Henry May, Jerome E Rosenfeld |
-| general press representative | Michel Mok |
-| press representative | Harvey B Sabinson |
 | producer | Jerome E Rosenfeld |
 | producer (in association with) | Charles Ray McCallum |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Press Representative | Michel Mok, Samuel J Friedman |
+| Press Representative | Harvey B Sabinson |
+| general press representative | Michel Mok |
+| press representative | Harvey B Sabinson |
 
 ## Orchestra
 
@@ -452,7 +467,6 @@ Puccinelli wants to be transferred from his dull job to active duty overseas, bu
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.

@@ -642,18 +642,36 @@ people:
       name: "Kathi Glist"
       person_id: "pbp-kathiglist"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
     - role: "second assistant stage manager"
       name: "Andrew Neal"
       person_id: "4769"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "production stage manager"
       name: "David Hyslop"
       person_id: "21874"
+    - role: "associate company manager"
+      name: "Janice Jacobson"
+      person_id: "52988"
     - role: "stage manager"
       name: "Michael Pule"
       person_id: "79082"
     - role: "production manager"
       name: "Patrick Sullivan"
       person_id: "87261"
+    - role: "company manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "website design/online marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
     - role: "assistant stage manager"
       name: "Travis Milliken"
       person_id: "106105"
@@ -672,6 +690,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Travis Milliken"
       person_id: "106105"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "Associate Company Manager"
+      name: "Janice Jacobson"
+      person_id: "52988"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Marketing"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Website Design/Online Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
@@ -1360,40 +1414,40 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Janice Jacobson |
 | Associate Producer | Bob Cuillo, Kathi Glist, Leni Sender, TGA Entertainment |
+| Producer | Clear Channel Entertainment, James L Nederlander, Kenneth D. Greenblatt, Martin Richards, Sam Crothers, Terry Allen Kramer |
+| associate producer | Leni Sender |
+| producer | Martin Richards |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
+| Advertising | SpotCo |
+| Assistant Stage Manager | Travis Milliken |
+| Associate Company Manager | Janice Jacobson |
 | Casting | Jim Carnahan |
 | Company Manager | Penelope Daulton |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Barlow Hartman |
 | Marketing | Clear Channel Entertainment |
 | Press Representative | Andy Snyder, John Barlow, Michael Hartman, Wayne Wolfe |
-| Producer | Clear Channel Entertainment, James L Nederlander, Kenneth D. Greenblatt, Martin Richards, Sam Crothers, Terry Allen Kramer |
-| Website Design/Online Marketing | Situation Interactive |
-| advertising | Inc. Spotco |
-| associate company manager | Janice Jacobson |
-| associate producer | Leni Sender |
-| company manager | Penelope Daulton |
-| general manager | Ltd. 101 Productions |
-| press representative | Barlow Hartman Public Relations |
-| producer | Martin Richards |
-| website design/online marketing | Situation Marketing |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Travis Milliken |
 | Production Manager | Arthur P Siccardi, Patrick Sullivan |
 | Production Stage Manager | David Hyslop, Steven Beckler |
 | Second Assistant Stage Manager | Andrew Neal |
 | Stage Manager | Michael Pule |
+| Website Design/Online Marketing | Situation Interactive |
+| advertising | Inc. Spotco |
 | assistant stage manager | Travis Milliken |
+| associate company manager | Janice Jacobson |
+| company manager | Penelope Daulton |
+| general manager | Ltd. 101 Productions |
+| press representative | Barlow Hartman Public Relations |
 | production manager | Patrick Sullivan |
 | production stage manager | David Hyslop |
 | second assistant stage manager | Andrew Neal |
 | stage manager | Michael Pule |
+| website design/online marketing | Situation Marketing |
 
 ## Orchestra
 

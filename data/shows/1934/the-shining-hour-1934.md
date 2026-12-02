@@ -100,12 +100,30 @@ people:
       name: "Max Gordon"
       person_id: "77337"
   crew:
+    - role: "company manager"
+      name: "AL Rheinstrom"
+      person_id: "418"
+    - role: "general manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "press representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
     - role: "stage manager"
       name: "JW Moran"
       person_id: "50015"
     - role: "Stage Manager"
       name: "JW Moran"
       person_id: "50015"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Company Manager"
+      name: "AL Rheinstrom"
+      person_id: "418"
+    - role: "Press Representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -246,20 +264,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | AL Rheinstrom |
-| General Manager | Ben A Boyar |
-| Press Representative | Howard S Benedict |
 | Producer | Max Gordon |
-| company manager | AL Rheinstrom |
-| general manager | Ben A Boyar |
-| press representative | Howard S Benedict |
 | producer | Max Gordon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | AL Rheinstrom |
+| General Manager | Ben A Boyar |
+| Press Representative | Howard S Benedict |
 | Stage Manager | JW Moran |
+| company manager | AL Rheinstrom |
+| general manager | Ben A Boyar |
+| press representative | Howard S Benedict |
 | stage manager | JW Moran |
 
 ## Orchestra

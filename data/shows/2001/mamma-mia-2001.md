@@ -1364,18 +1364,36 @@ people:
       name: "Andrew Treagus"
       person_id: "4811"
   crew:
+    - role: "marketing (us)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Andrew Fenton"
       person_id: "4696"
     - role: "production manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
+    - role: "press represenative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "assistant stage manager"
       name: "Charlene Speyerer"
       person_id: "15846"
+    - role: "casting consultant"
+      name: "David Grindrod"
+      person_id: "21798"
     - role: "stage manager"
       name: "Dean R Greer"
       person_id: "22589"
+    - role: "company manager"
+      name: "Rina L Saltzman"
+      person_id: "93420"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -1385,6 +1403,42 @@ people:
     - role: "Stage Manager"
       name: "Dean R Greer"
       person_id: "22589"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting Consultant"
+      name: "David Grindrod"
+      person_id: "21798"
+    - role: "Marketing Direction (Worldwide)"
+      name: "McCabes"
+      person_id: "77902"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "Company Manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Steven Padla"
+      person_id: "pbp-stevenpadla"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Karalee Dawn"
+      person_id: "pbp-karaleedawn"
+    - role: "Marketing - U.S."
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Andrew Fenton"
       person_id: "4696"
@@ -1400,6 +1454,54 @@ people:
     - role: "Assistant Stage Manager"
       name: "Charlene Speyerer"
       person_id: "15846"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "General Manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "General Manager"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Company Manager"
+      name: "Rina L Saltzman"
+      person_id: "93420"
+    - role: "Company Manager"
+      name: "J Anthony Magner"
+      person_id: "49251"
+    - role: "Associate Company Manager"
+      name: "Ryan Conway"
+      person_id: "pbp-ryanconway"
+    - role: "Associate Company Manager"
+      name: "Danielle Saks"
+      person_id: "pbp-daniellesaks"
+    - role: "Assistant Company Manager"
+      name: "Liza Garcia"
+      person_id: "pbp-lizagarcia"
+    - role: "Assistant Company Manager"
+      name: "Margaret Skoglund"
+      person_id: "pbp-margaretskoglund"
+    - role: "Assistant Company Manager"
+      name: "Lisa Jaeger"
+      person_id: "pbp-lisajaeger"
+    - role: "Press Representative"
+      name: "Jennie Mamary"
+      person_id: "pbp-jenniemamary"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Marketing - U.S."
+      name: "Allied Live"
+      person_id: "3854"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra:
     - instrument: "percussion"
       performer: "David Nyberg"
@@ -6177,38 +6279,38 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Lisa Jaeger, Liza Garcia, Margaret Skoglund |
-| Associate Company Manager | Danielle Saks, Ryan Conway |
-| Casting | The TRC Company |
-| Casting Consultant | David Grindrod |
-| Company Manager | Devin Keudell, J Anthony Magner, Rina L Saltzman |
 | Executive Producer for Littlestar Ltd. | Andrew Treagus |
-| General Manager | Amy Jacobs, Bespoke Theatricals, Devin Keudell, Nina Lannan Associates |
-| Interactive Marketing | Situation Interactive |
-| Marketing | Serino Coyne |
-| Marketing - U.S. | Allied Live, TMG - The Marketing Group |
-| Marketing Direction (Worldwide) | McCabes |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jackie Green, Jennie Mamary, Joe Perrotta, Karalee Dawn, Kelly Guiod, Steven Padla |
 | Producer | Björn Ulvaeus, Judy Craymer, Littlestar Ltd., Richard East |
-| advertising | Inc. Serino Coyne |
-| casting | Tara Rubin Casting |
-| casting consultant | David Grindrod |
-| company manager | Rina L Saltzman |
 | executive producer (littlestar ltd.) | Andrew Treagus |
-| marketing (us) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press represenative | Boneau  Bryan Brown |
 | producer (in association with) | Universal Music Group |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Lisa Jaeger, Liza Garcia, Margaret Skoglund |
 | Assistant Stage Manager | Charlene Speyerer |
+| Associate Company Manager | Danielle Saks, Ryan Conway |
+| Casting | The TRC Company |
+| Casting Consultant | David Grindrod |
+| Company Manager | Devin Keudell, J Anthony Magner, Rina L Saltzman |
+| General Manager | Amy Jacobs, Bespoke Theatricals, Devin Keudell, Nina Lannan Associates |
+| Interactive Marketing | Situation Interactive |
+| Marketing | Serino Coyne |
+| Marketing - U.S. | Allied Live, TMG - The Marketing Group |
+| Marketing Direction (Worldwide) | McCabes |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jackie Green, Jennie Mamary, Joe Perrotta, Karalee Dawn, Kelly Guiod, Steven Padla |
 | Production Manager | Arthur P Siccardi |
 | Production Stage Manager | Andrew Fenton, Sherry Cohen |
 | Stage Manager | Dean R Greer, Lisa Buxbaum, Michael Pule, Sherry Cohen |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Charlene Speyerer |
+| casting | Tara Rubin Casting |
+| casting consultant | David Grindrod |
+| company manager | Rina L Saltzman |
+| marketing (us) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press represenative | Boneau  Bryan Brown |
 | production manager | Arthur P Siccardi |
 | production stage manager | Andrew Fenton |
 | stage manager | Dean R Greer |

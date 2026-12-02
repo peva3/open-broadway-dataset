@@ -397,12 +397,18 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
     - role: "Stage Manager"
       name: "Will Letters"
       person_id: "pbp-willletters"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -588,18 +594,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Fred Menowitz |
-| Press Representative | David Powers |
 | Producer | Jerry Schlossberg, Joseph Cates |
 | associate producer | Fred Menowitz |
-| press representative | David Powers |
 | producer | Jerry Schlossberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Powers |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Will Letters |
+| press representative | David Powers |
 | production stage manager | Ben Janney |
 
 ## Orchestra

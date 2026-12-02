@@ -181,12 +181,27 @@ people:
       name: "Charles Flateman"
       person_id: "pbp-charlesflateman"
   crew:
+    - role: "press representative"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "company manager"
+      name: "David Jannone"
+      person_id: "21884"
     - role: "assistant stage manager"
       name: "James D Latus"
       person_id: "51382"
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general manager"
+      name: "Snug Harbor Productions"
+      person_id: "100443"
+    - role: "marketing"
+      name: "The Walton Group"
+      person_id: "103955"
     - role: "Production Stage Manager"
       name: "Rick Steiger"
       person_id: "93363"
@@ -196,6 +211,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard A. Borutta"
       person_id: "pbp-richardaborutta"
+    - role: "General Manager"
+      name: "Steven Chaikelson"
+      person_id: "101637"
+    - role: "General Manager"
+      name: "Snug Harbor Productions"
+      person_id: "100443"
+    - role: "Company Manager"
+      name: "David Jannone"
+      person_id: "21884"
+    - role: "Press Representative"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "Marketing"
+      name: "The Walton Group"
+      person_id: "103955"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "trombone"
       performer: "John Gale"
@@ -605,23 +638,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Charles Flateman, Jay Furman, Mark Krantz, Roy Furman |
-| Company Manager | David Jannone |
 | Executive Producer | Robert Cole |
-| General Manager | Snug Harbor Productions, Steven Chaikelson |
-| Marketing | The Walton Group |
 | NYSF Artistic Producer | Rosemarie Tichler |
 | NYSF Producer | George C Wolfe |
-| Press Representative | Carol R Fineman |
 | Producer | Creative Battery, John Schreiber, Margo Lion |
-| advertising | Inc. Spotco |
 | associate producer | Mark Krantz |
-| company manager | David Jannone |
 | executive producer | "i" Robert Cole |
-| general manager | Snug Harbor Productions |
-| marketing | The Walton Group |
-| press representative | Carol R Fineman |
 | producer | John Schreiber |
 | producer (in association with) | Cheryl Wiesenfeld |
 
@@ -629,9 +652,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | James Latus, Richard A. Borutta |
+| Company Manager | David Jannone |
+| General Manager | Snug Harbor Productions, Steven Chaikelson |
+| Marketing | The Walton Group |
+| Press Representative | Carol R Fineman |
 | Production Stage Manager | Rick Steiger |
+| advertising | Inc. Spotco |
 | assistant stage manager | James D Latus |
+| company manager | David Jannone |
+| general manager | Snug Harbor Productions |
+| marketing | The Walton Group |
+| press representative | Carol R Fineman |
 | production stage manager | Rick Steiger |
 
 ## Orchestra

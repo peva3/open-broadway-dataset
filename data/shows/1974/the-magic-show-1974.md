@@ -383,6 +383,18 @@ people:
       name: "Nan Pearlman"
       person_id: "83374"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "general press representative"
+      name: "Inc. Gifford / Wallace"
+      person_id: "40427"
     - role: "production stage manager"
       name: "Herb Vogler"
       person_id: "46505"
@@ -392,6 +404,9 @@ people:
     - role: "stage manager"
       name: "John Actman"
       person_id: "56735"
+    - role: "casting"
+      name: "Otto  Windsor"
+      person_id: "86337"
     - role: "Assistant Stage Manager"
       name: "Jay Fox"
       person_id: "53273"
@@ -401,6 +416,24 @@ people:
     - role: "Stage Manager"
       name: "John Actman"
       person_id: "56735"
+    - role: "Casting"
+      name: "Otto &amp; Windsor"
+      person_id: "pbp-ottoampwindsor"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "General Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising Representative"
+      name: "Mike Mones"
+      person_id: "79621"
   orchestra:
     - instrument: "percussion"
       performer: "Charles Birch"
@@ -725,31 +758,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Advertising Representative | Mike Mones |
 | Associate Producer | Nan Pearlman |
-| Casting | Otto &amp; Windsor |
 | Co-Producer | Edgar Lansbury, Ivan Reitman, Joseph Beruh |
-| Company Manager | Gary Gunas |
-| General Manager | Marvin A Krauss |
-| General Press Representative | Gifford / Wallace, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Jo Marie Wakefield |
 | associate producer | Nan Pearlman |
-| casting | Otto  Windsor |
-| company manager | Gary Gunas |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Inc. Gifford / Wallace |
 | producer | Ivan Reitman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Advertising Representative | Mike Mones |
 | Assistant Stage Manager | Jay Fox |
+| Casting | Otto &amp; Windsor |
+| Company Manager | Gary Gunas |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Gifford / Wallace, Inc. |
 | Production Stage Manager | Herb Vogler |
 | Stage Manager | John Actman |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jay Fox |
+| casting | Otto  Windsor |
+| company manager | Gary Gunas |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Inc. Gifford / Wallace |
 | production stage manager | Herb Vogler |
 | stage manager | John Actman |
 

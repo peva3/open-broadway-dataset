@@ -986,15 +986,45 @@ people:
       name: "Hal Luftig"
       person_id: "42913"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
     - role: "assistant stage manager"
       name: "Kelly Martindale"
       person_id: "63094"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "assistant company manager"
+      name: "Matthew Shepherd"
+      person_id: "76772"
+    - role: "associate general manager"
+      name: "Robert C Strickstein"
+      person_id: "93838"
+    - role: "company manager"
+      name: "Sandra Carlson"
+      person_id: "98469"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "press associate"
+      name: "Susanne Tighe"
+      person_id: "102256"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -1007,6 +1037,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Donna A Drake"
       person_id: "24428"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Hong Kong Casting"
+      name: "Patricia Kelly Pao"
+      person_id: "pbp-patriciakellypao"
+    - role: "General Manager"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Associate General Manager"
+      name: "Robert C Strickstein"
+      person_id: "93838"
+    - role: "Company Manager"
+      name: "Sandra Carlson"
+      person_id: "98469"
+    - role: "Assistant Company Manager"
+      name: "Matthew Shepard"
+      person_id: "76771"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Cindy Valk"
+      person_id: "18271"
+    - role: "Marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
@@ -2486,32 +2555,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Matthew Shepard |
-| Associate General Manager | Robert C Strickstein |
 | Associate Producer | Abbey Butler, Hal Luftig, Melvyn J. Estrin |
-| Casting | Jay Binder |
-| Company Manager | Sandra Carlson |
 | Executive Producer | David, Strong, Warner, Inc. |
-| General Manager | David, Strong, Warner, Inc. |
-| General Press Representative | Aperture Public Relations |
-| Hong Kong Casting | Patricia Kelly Pao |
-| Marketing | Dodger Marketing |
-| Marketing Consultant | Margery Singer |
-| Press Representative | Adrian Bryan Brown, Cindy Valk, Susanne Tighe |
 | Producer | James M Nederlander, John Frost, Perseus Productions, The Adelaide Festival Centre, The John F. Kennedy Center for the Performing Arts, The+Dodgers |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Matthew Shepherd |
-| associate general manager | Robert C Strickstein |
 | associate producer | Hal Luftig |
-| casting | Jay Binder |
-| company manager | Sandra Carlson |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Dodger Marketing |
-| marketing consultant | Margery Singer |
-| press associate | Susanne Tighe |
-| press representative | Boneau  Bryan Brown |
 | producer | Perseus Productions |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -2519,10 +2567,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Matthew Shepard |
 | Assistant Stage Manager | Donna A Drake, Kelly A Martindale, Tripp Phillips |
+| Associate General Manager | Robert C Strickstein |
+| Casting | Jay Binder |
+| Company Manager | Sandra Carlson |
+| General Manager | David, Strong, Warner, Inc. |
+| General Press Representative | Aperture Public Relations |
+| Hong Kong Casting | Patricia Kelly Pao |
+| Marketing | Dodger Marketing |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Adrian Bryan Brown, Cindy Valk, Susanne Tighe |
 | Production Stage Manager | Frank Hartenstein, Karen Armstrong |
 | Stage Manager | Karen Armstrong |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Matthew Shepherd |
 | assistant stage manager | Kelly Martindale |
+| associate general manager | Robert C Strickstein |
+| casting | Jay Binder |
+| company manager | Sandra Carlson |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Dodger Marketing |
+| marketing consultant | Margery Singer |
+| press associate | Susanne Tighe |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Frank Hartenstein |
 | stage manager | Karen Armstrong |
 

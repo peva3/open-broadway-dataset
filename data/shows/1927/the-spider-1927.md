@@ -290,9 +290,15 @@ people:
       name: "Sam H Harris"
       person_id: "98098"
   crew:
+    - role: "general press representative"
+      name: "Alex Yokel"
+      person_id: "2562"
     - role: "assistant stage manager"
       name: "Edw Mann"
       person_id: "27632"
+    - role: "business manager"
+      name: "J Frank Gibbons"
+      person_id: "49428"
     - role: "stage manager"
       name: "Jack Kingsbury"
       person_id: "50384"
@@ -302,6 +308,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Edward Mann"
       person_id: "28110"
+    - role: "Business Manager"
+      name: "J Frank Gibbons"
+      person_id: "49428"
+    - role: "Press Representative"
+      name: "Alexander Yokel"
+      person_id: "2729"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -474,19 +486,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | J Frank Gibbons |
-| Press Representative | Alexander Yokel |
 | Producer | Albert Lewis, Sam H Harris |
-| business manager | J Frank Gibbons |
-| general press representative | Alex Yokel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edward Mann |
+| Business Manager | J Frank Gibbons |
+| Press Representative | Alexander Yokel |
 | Stage Manager | Jack Kingsbury |
 | assistant stage manager | Edw Mann |
+| business manager | J Frank Gibbons |
+| general press representative | Alex Yokel |
 | stage manager | Jack Kingsbury |
 
 ## Orchestra

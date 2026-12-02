@@ -255,12 +255,24 @@ people:
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
   crew:
+    - role: "general manager"
+      name: "Berg  Birkenhead"
+      person_id: "9534"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
     - role: "stage manager"
       name: "Linnea Sundsten"
       person_id: "67882"
     - role: "production stage manager"
       name: "Scott Glenn"
       person_id: "98979"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Scott Glenn"
       person_id: "98979"
@@ -270,6 +282,24 @@ people:
     - role: "Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Berg  Birkenhead"
+      person_id: "9534"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Tracy Crum"
       person_id: "106066"
@@ -569,17 +599,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Johnson Liff Associates |
-| General Manager | Berg  Birkenhead |
-| General Press Representative | Bill Evans &amp; Associates |
 | Original Producer | Manhattan+Theatre+Club |
-| Press Representative | Jim Randolph, Sandra Manley |
 | Producer | Dasha Epstein, Emanuel Azenberg, Roger Berlind, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| casting | Johnson Liff  Zerman |
-| general manager | Berg  Birkenhead |
-| general press representative | Bill Evans +Associates |
 | producer | The Shubert Organization |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -587,8 +608,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Johnson Liff Associates |
+| General Manager | Berg  Birkenhead |
+| General Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Jim Randolph, Sandra Manley |
 | Production Stage Manager | Scott Glenn |
 | Stage Manager | Linnea Sundsten, Peter Lawrence, Tracy Crum |
+| advertising | Inc. Serino Coyne |
+| casting | Johnson Liff  Zerman |
+| general manager | Berg  Birkenhead |
+| general press representative | Bill Evans +Associates |
 | production stage manager | Scott Glenn |
 | stage manager | Linnea Sundsten |
 

@@ -99,9 +99,15 @@ people:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "press representative"
+      name: "Max Gendel"
+      person_id: "77334"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "Press Representative"
+      name: "Max Gendel"
+      person_id: "77334"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -229,9 +235,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | Nine O'Clock Theatre |
-| Press Representative | Max Gendel |
 | Producer | Alexander H Cohen |
-| press representative | Max Gendel |
 | producer (by arrangement with) | William Donaldson |
 | producer (original producer) | Nine O'Clock Theatre |
 
@@ -239,7 +243,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Max Gendel |
 | Production Stage Manager | Alan Hall |
+| press representative | Max Gendel |
 | production stage manager | Alan Hall |
 
 ## Orchestra

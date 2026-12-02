@@ -442,6 +442,12 @@ people:
       name: "Cambra Overend"
       person_id: "14031"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Adam Caldwell"
+      person_id: "760"
     - role: "Production Manager"
       name: "Paul Smithyman"
       person_id: "87999"
@@ -460,6 +466,27 @@ people:
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Assistant Company Manager"
+      name: "Mia Rosenfeld"
+      person_id: "pbp-miarosenfeld"
+    - role: "General Press Agent"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Associate"
+      name: "Nicholas Buchholz"
+      person_id: "pbp-nicholasbuchholz"
+    - role: "Press Associate"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Rehearsal Assistant Stage Manager"
       name: "Thomas Dieter"
       person_id: "pbp-thomasdieter"
@@ -1014,14 +1041,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Mia Rosenfeld |
-| Casting | Adam Caldwell, The Telsey Office |
 | Consulting Producer | Cambra Overend |
-| General Manager | Jessica Niebanck |
-| General Press Agent | Juliana Hannett |
-| Marketing | SpotCo |
-| Press Associate | Kelly Guiod, Nicholas Buchholz |
 | Producer | Lincoln Center Theater |
 
 ## Stage Crew
@@ -1030,6 +1050,13 @@ No guest appearances recorded.
 | --- | --- |
 | 1st Assistant Stage Manager | Christopher Kee Anaya-Gorman, Theresa Flanagan |
 | 2nd Assistant Stage Manager | Christopher Kee Anaya-Gorman, Thomas Dieter |
+| Advertising | SpotCo |
+| Assistant Company Manager | Mia Rosenfeld |
+| Casting | Adam Caldwell, The Telsey Office |
+| General Manager | Jessica Niebanck |
+| General Press Agent | Juliana Hannett |
+| Marketing | SpotCo |
+| Press Associate | Kelly Guiod, Nicholas Buchholz |
 | Production Manager | Paul Smithyman |
 | Production Stage Manager | Charles Means |
 | Props Supervisor | Kathy FabianPropstar |

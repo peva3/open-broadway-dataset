@@ -562,6 +562,15 @@ people:
       name: "Nederlander Presentations Inc"
       person_id: "84078"
   crew:
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Xavier Rubiano"
+      person_id: "pbp-xavierrubiano"
+    - role: "Casting"
+      name: "Tara Rubin"
+      person_id: "103088"
     - role: "Production Stage Manager"
       name: "Arabella Powell"
       person_id: "6431"
@@ -577,6 +586,45 @@ people:
     - role: "Props Supervisor"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "Company Manager"
+      name: "Carrie Jablansky"
+      person_id: "pbp-carriejablansky"
+    - role: "Assistant Company Manager"
+      name: "Stella Ji"
+      person_id: "pbp-stellaji"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Lilly Claar"
+      person_id: "pbp-lillyclaar"
+    - role: "Press Representative"
+      name: "Hannah Wallace"
+      person_id: "pbp-hannahwallace"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Company Manager"
+      name: "Jayla Pollock"
+      person_id: "pbp-jaylapollock"
+    - role: "Associate Company Manager"
+      name: "Jayla Pollock"
+      person_id: "pbp-jaylapollock"
+    - role: "Assistant Company Manager"
+      name: "Jayla Pollock"
+      person_id: "pbp-jaylapollock"
+    - role: "Assistant Company Manager"
+      name: "Gabriel Terry"
+      person_id: "pbp-gabrielterry"
   orchestra:
     - instrument: "Piano"
       performer: "Marco Paguia"
@@ -1608,21 +1656,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Gabriel Terry, Jayla Pollock, Stella Ji |
-| Associate Company Manager | Jayla Pollock |
-| Casting | Tara Rubin, The TRC Company, Xavier Rubiano |
-| Company Manager | Carrie Jablansky, Jayla Pollock |
 | Executive Producer | Allan Williams |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Hannah Wallace, Jessica Johnson, Lilly Claar, Matt Polk, Tom D'Ambrosio |
 | Producer | Ankit Agrawal/Constance Cincotta, Atlantic Theater Company, Barbara Broccoli, Brad Blume/The Klaes', Brooke &amp; Brian Devine, Cabo Productions, Cathy Dantchik, Composite Capital Partners, Creative Endeavor Office/Julie Boardman, DJ Stage Productions, David F. Schwartz, David Yazbek, Debbie Ohanian/Stone Arch Theatricals, F.K.R.J. Productions, Frederick Zollo, Front Row Productions, Grove • Reg &amp; Frank Marshall, Hadley Schnuck, Hannah Rosenthal, HoriPro, Inc., Independent Presenters Network, Ioana Alfonso/Eric Stine, Iris Smith, J. Todd Harris, James Francis Trezza, Jamie deRoy/Marvin Rosen, John Gore Organization, John Leguizamo, John Styles, LaChanze, Larry Levien, MacPac Entertainment, Marc Platt, Marco Ramirez, Matt Murphy, Nederlander Presentations Inc, Nick &amp; Nicky Gold, No Guarantees Productions, Olympus Theatricals &amp; Firemused Productions, Orin Wolf, Palitz Wiesenfeld Productions, Pam Hurst-Della Pietra/Philip van Dijk, Patrick Daly, Patrick Milling-Smith/Brian Carmody, Perakos-Fellman Adventures, Playful Productions, Rhythm &amp; Rain Productions, Richard &amp; Roberta Shaker, Roy Furman, Ruth Hendel/The Kaplans, Sanford Robertson, Sue Gilad &amp; Larry Rogowsky, The Shubert Organization, Viajes Miranda, William Berlind/W.M. Klausner, Yonge Street Theatricals, Zak Kilberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Gabriel Terry, Jayla Pollock, Stella Ji |
 | Assistant Stage Manager | María De Barros |
+| Associate Company Manager | Jayla Pollock |
+| Casting | Tara Rubin, The TRC Company, Xavier Rubiano |
+| Company Manager | Carrie Jablansky, Jayla Pollock |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Hannah Wallace, Jessica Johnson, Lilly Claar, Matt Polk, Tom D'Ambrosio |
 | Production Stage Manager | Arabella Powell |
 | Props Supervisor | JR Goodman, Ray Wetmore |
 | Stage Manager | Jonathan Castanien |

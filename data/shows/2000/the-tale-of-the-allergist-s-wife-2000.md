@@ -268,9 +268,24 @@ people:
       name: "Douglas S. Cramer"
       person_id: "pbp-douglasscramer"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Sean Free"
+      person_id: "99131"
+    - role: "general manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
@@ -280,6 +295,27 @@ people:
     - role: "Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Company Manager"
+      name: "Sean Free"
+      person_id: "99131"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Marketing/Promotions"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1052,27 +1088,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | David Caparelliotis, Nancy Piccione |
-| Company Manager | Sean Free |
 | Executive Producer | Barry Grove |
-| General Manager | Stuart Thompson Productions |
-| Marketing/Promotions | TMG - The Marketing Group |
-| Press Representative | Aperture Public Relations |
 | Producer | Carole Shorenstein Hays, Daryl Roth, Douglas S. Cramer, Manhattan+Theatre+Club, Stuart Thompson |
-| advertising | Inc. Spotco |
-| casting | Nancy Piccione |
-| company manager | Sean Free |
-| general manager | Stuart Thompson Productions |
-| press representative | Boneau  Bryan Brown |
 | producer | Stuart Thompson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | David Caparelliotis, Nancy Piccione |
+| Company Manager | Sean Free |
+| General Manager | Stuart Thompson Productions |
+| Marketing/Promotions | TMG - The Marketing Group |
+| Press Representative | Aperture Public Relations |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Laurie Goldfeder |
+| advertising | Inc. Spotco |
+| casting | Nancy Piccione |
+| company manager | Sean Free |
+| general manager | Stuart Thompson Productions |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | William Joseph Barnes |
 | stage manager | Laurie Goldfeder |
 

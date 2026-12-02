@@ -73,12 +73,36 @@ people:
       name: "Norman Twain"
       person_id: "85512"
   crew:
+    - role: "press assistant"
+      name: "Carl Samrock"
+      person_id: "14373"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "general manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "company manager"
+      name: "Virginia Snow"
+      person_id: "108031"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "General Manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "Company Manager"
+      name: "Virginia Snow"
+      person_id: "108031"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Assistant"
+      name: "Carl Samrock"
+      person_id: "14373"
   orchestra:
     - instrument: "bass"
       performer: "Herbert Tissier"
@@ -221,22 +245,22 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Virginia Snow |
-| General Manager | Sherman Gross |
-| Press Assistant | Carl Samrock |
-| Press Representative | Max Eisen |
 | Producer | Norman Twain |
-| company manager | Virginia Snow |
-| general manager | Sherman Gross |
-| press assistant | Carl Samrock |
-| press representative | Max Eisen |
 | producer | Norman Twain |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Virginia Snow |
+| General Manager | Sherman Gross |
+| Press Assistant | Carl Samrock |
+| Press Representative | Max Eisen |
 | Production Stage Manager | Martin Gold |
+| company manager | Virginia Snow |
+| general manager | Sherman Gross |
+| press assistant | Carl Samrock |
+| press representative | Max Eisen |
 | production stage manager | Martin Gold |
 
 ## Orchestra

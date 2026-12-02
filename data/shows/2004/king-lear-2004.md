@@ -503,12 +503,27 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "lct general manager"
+      name: "Adam Siegel"
+      person_id: "824"
     - role: "stage manager"
       name: "Brian Scott"
       person_id: "12947"
+    - role: "company manager"
+      name: "Gillian Roth"
+      person_id: "40563"
+    - role: "advertising"
+      name: "James Russek"
+      person_id: "52107"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "assistant company manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "lct general press agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -521,6 +536,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Julie Baldauff"
       person_id: "61136"
+    - role: "U.S. Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "LCT Assistant General Manager"
+      name: "Melanie Weinraub"
+      person_id: "78052"
+    - role: "Company Manager"
+      name: "Gillian Roth"
+      person_id: "40563"
+    - role: "Assistant Company Manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -826,20 +862,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Josh Lowenthal |
-| Company Manager | Gillian Roth |
-| LCT Assistant General Manager | Melanie Weinraub |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi |
 | Producer | Lincoln Center Theater |
-| U.S. Casting | Daniel Swee |
-| advertising | James Russek |
-| assistant company manager | Josh Lowenthal |
-| company manager | Gillian Roth |
-| lct general manager | Adam Siegel |
-| lct general press agent | Philip Rinaldi |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -847,10 +871,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Josh Lowenthal |
 | Assistant Stage Manager | Julie Baldauff |
+| Company Manager | Gillian Roth |
+| LCT Assistant General Manager | Melanie Weinraub |
 | LCT Associate Production Manager | Paul Smithyman |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Brian Scott |
+| U.S. Casting | Daniel Swee |
+| advertising | James Russek |
+| assistant company manager | Josh Lowenthal |
+| company manager | Gillian Roth |
+| lct general manager | Adam Siegel |
+| lct general press agent | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
 | stage manager | Brian Scott |
 

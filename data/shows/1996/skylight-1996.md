@@ -162,6 +162,18 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "associate company manager"
+      name: "Eric Muratalla"
+      person_id: "31212"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
@@ -174,6 +186,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Thom Widmann"
       person_id: "104316"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Associate Company Manager"
+      name: "Eric Muratalla"
+      person_id: "31212"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -536,17 +566,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Eric Muratalla |
-| General Manager | Stuart Thompson Productions |
-| General Press Representative | Aperture Public Relations |
 | Original Producer | National Theatre |
-| Press Representative | Adrian Bryan Brown, Bob Fennell |
 | Producer | Capital Cities / ABC Inc., Joan Cullman, Robert Fox, Roger Berlind, Scott Rudin, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Eric Muratalla |
-| general manager | Stuart Thompson Productions |
-| press representative | Boneau  Bryan Brown |
 | producer | Scott Rudin |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -554,9 +575,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Thom Widmann |
+| Associate Company Manager | Eric Muratalla |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Bob Fennell |
 | Production Stage Manager | Susie Cordon |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Thom Widmann |
+| associate company manager | Eric Muratalla |
+| general manager | Stuart Thompson Productions |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Susie Cordon |
 
 ## Orchestra

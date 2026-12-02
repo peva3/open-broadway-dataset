@@ -667,6 +667,9 @@ people:
     - role: "stage manager"
       name: "Bert Wood"
       person_id: "9941"
+    - role: "press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
@@ -679,6 +682,21 @@ people:
     - role: "Stage Manager"
       name: "Bert Wood"
       person_id: "9941"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Company Manager"
+      name: "Oscar Berlin"
+      person_id: "86208"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Carl Samrock"
+      person_id: "14373"
+    - role: "Press Representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -899,20 +917,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Kalman Ginzburg, Philip Turk |
-| Company Manager | Oscar Berlin |
-| General Manager | Al Goldin |
-| Press Representative | Carl Samrock, Cheryl Sue Dolby, Max Eisen |
 | Producer | Abe Margolies, Solomon Sagall, Zvi Kolitz |
 | associate producer | Philip Turk |
-| press representative | Max Eisen |
 | producer | Solomon Sagall |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Oscar Berlin |
+| General Manager | Al Goldin |
+| Press Representative | Carl Samrock, Cheryl Sue Dolby, Max Eisen |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Bert Wood, Norman Shelly |
+| press representative | Max Eisen |
 | production stage manager | Mortimer Halpern |
 | stage manager | Bert Wood |
 

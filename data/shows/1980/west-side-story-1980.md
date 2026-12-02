@@ -610,15 +610,30 @@ people:
       name: "Ruth Mitchell"
       person_id: "97326"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Arlene Grayson"
       person_id: "6573"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
     - role: "stage manager"
       name: "Brenna Krupa"
       person_id: "12747"
+    - role: "company manager"
+      name: "Michael Lonergan"
+      person_id: "78910"
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
@@ -628,6 +643,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Arlene Grayson"
       person_id: "6573"
+    - role: "Casting"
+      name: "TNI Casting"
+      person_id: "102898"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Michael Lonergan"
+      person_id: "78910"
+    - role: "General Press Representative"
+      name: "Hunt / Pucci Associates"
+      person_id: "pbp-huntpucciassociates"
+    - role: "Press Representative"
+      name: "Clarence Alsopp"
+      person_id: "pbp-clarencealsopp"
+    - role: "Press Representative"
+      name: "Jim Sapp"
+      person_id: "55552"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -917,22 +965,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Lawrence Weiner, Lawrence Weiner And Associates |
 | Associate Producer | Allan Tessler, Steven Jacobson, Stewart F Lane |
-| Casting | Barry Moss, Julie Hughes, TNI Casting |
-| Company Manager | Michael Lonergan |
 | Executive Producer | Ruth Mitchell |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Hunt / Pucci Associates |
-| Press Representative | Clarence Alsopp, Jim Sapp |
 | Producer | Gladys Nederlander, James M Nederlander, The John F. Kennedy Center for the Performing Arts |
-| advertising | Ash  LeDonne |
 | associate producer | Allan Tessler |
-| casting | Barry Moss |
-| company manager | Michael Lonergan |
 | executive producer | Ruth Mitchell |
-| general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Gladys Rackmil |
 | producer (in association with) | Zev Bufman |
 
@@ -940,10 +977,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Lawrence Weiner, Lawrence Weiner And Associates |
 | Assistant Stage Manager | Arlene Grayson |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| Company Manager | Michael Lonergan |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Hunt / Pucci Associates |
+| Press Representative | Clarence Alsopp, Jim Sapp |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Brenna Krupa |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Arlene Grayson |
+| casting | Barry Moss |
+| company manager | Michael Lonergan |
+| general manager | Inc. Theatre Now |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Patrick Horrigan |
 | stage manager | Brenna Krupa |
 

@@ -191,6 +191,9 @@ people:
       name: "Howard Alk"
       person_id: "47347"
   crew:
+    - role: "press"
+      name: "Arlene Wolf"
+      person_id: "6589"
     - role: "stage manager"
       name: "Gordon Davidson"
       person_id: "41263"
@@ -200,6 +203,21 @@ people:
     - role: "Stage Manager"
       name: "Jacqueline Chambord"
       person_id: "pbp-jacquelinechambord"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Company Manager"
+      name: "Jesse Long"
+      person_id: "55119"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Press Representative"
+      name: "Arlene Wolf"
+      person_id: "6589"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -372,18 +390,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Jesse Long |
-| General Manager | Walter Fried |
-| Press Representative | Arlene Wolf, Ben Washer, Frank Goodman |
 | Producer | Bernard Sahlins, Howard Alk, Max Liebman, Paul Sills |
-| press | Arlene Wolf |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jesse Long |
+| General Manager | Walter Fried |
+| Press Representative | Arlene Wolf, Ben Washer, Frank Goodman |
 | Production Stage Manager | Gordon Davidson |
 | Stage Manager | Jacqueline Chambord |
+| press | Arlene Wolf |
 | stage manager | Gordon Davidson |
 
 ## Orchestra

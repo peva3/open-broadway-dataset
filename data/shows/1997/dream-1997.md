@@ -437,9 +437,27 @@ people:
       name: "Elisa Sterling"
       person_id: "pbp-elisasterling"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "marketing"
+      name: "Inc. Fourfront"
+      person_id: "34472"
+    - role: "company manager"
+      name: "Joka Kops"
+      person_id: "58996"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
     - role: "stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -455,6 +473,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rachel Swenson"
       person_id: "pbp-rachelswenson"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Company Manager"
+      name: "Joka Kops"
+      person_id: "58996"
+    - role: "General Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Marketing"
+      name: "FourFront, Inc."
+      person_id: "pbp-fourfrontinc"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra:
     - instrument: "reeds"
       performer: "Andrew Sterman"
@@ -889,30 +925,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
 | Associate Producer | Elisa Sterling, L. Michael Post, Nancy La Vista, Nicole Michele Cuillo |
-| Casting | Hughes / Moss Casting |
-| Company Manager | Joka Kops |
-| General Manager | Ralph Roseman |
-| General Press Representative | Susan L Schulman |
-| Marketing | FourFront, Inc. |
 | Producer | Abraham Salaman, Bob Cuillo, Louise Westergaard, Mark Schwartz, Obie Bailey, Roger Dean, Stephen O'Neil |
-| advertising | Inc. Serino Coyne |
 | associate producer | Nancy La Vista |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Joka Kops |
-| general manager | Ralph Roseman |
-| general press representative | Susan L Schulman |
-| marketing | Inc. Fourfront |
 | producer | Louise Westergaard |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
 | Assistant Stage Manager | Jack Gianino, Rachel Swenson |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Joka Kops |
+| General Manager | Ralph Roseman |
+| General Press Representative | Susan L Schulman |
+| Marketing | FourFront, Inc. |
 | Production Stage Manager | Diane DiVita |
 | Stage Manager | Tripp Phillips |
+| advertising | Inc. Serino Coyne |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Joka Kops |
+| general manager | Ralph Roseman |
+| general press representative | Susan L Schulman |
+| marketing | Inc. Fourfront |
 | production stage manager | Diane DiVita |
 | stage manager | Tripp Phillips |
 

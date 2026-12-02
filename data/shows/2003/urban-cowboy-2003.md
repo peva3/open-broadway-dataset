@@ -530,12 +530,33 @@ people:
       name: "Barbara Freitag"
       person_id: "8222"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising photographer"
+      name: "George Holz"
+      person_id: "38903"
     - role: "stage manager"
       name: "Heather Fields"
       person_id: "44855"
+    - role: "casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "general manager"
+      name: "Leonard Soloway Prods"
+      person_id: "66453"
     - role: "assistant stage manager"
       name: "Neil Krasnow"
       person_id: "84137"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
     - role: "Properties"
       name: "Mike Pilipski"
       person_id: "pbp-mikepilipski"
@@ -548,6 +569,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ron Kidd"
       person_id: "pbp-ronkidd"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "Associate Company Manager"
+      name: "Grant A Rice"
+      person_id: "41802"
+    - role: "General Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Press Representative"
+      name: "Terence Womble"
+      person_id: "pbp-terencewomble"
+    - role: "Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising Photography"
+      name: "George Holz"
+      person_id: "38903"
   orchestra:
     - instrument: "drums"
       performer: "Brian Brake"
@@ -939,25 +996,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Advertising Photography | George Holz |
-| Associate Company Manager | Grant A Rice |
 | Associate Producer | Barbara Freitag |
-| Casting | Jack Bowdan, Jay Binder |
-| Company Manager | Sammy Ledbetter |
-| General Manager | Leonard Soloway |
-| General Press Representative | The Pete Sanders Group |
-| Marketing | The Nancy Richards Group |
-| Press Representative | Glenna Freedman, Pete Sanders, Terence Womble |
 | Producer | Chase Mishkin, Leonard Soloway |
-| advertising | Inc. Spotco |
-| advertising photographer | George Holz |
 | associate producer | Barbara Freitag |
-| casting | Jack Bowdan |
-| company manager | Sammy Ledbetter |
-| general manager | Leonard Soloway Prods |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Leonard Soloway |
 | producer (in association with) | Peter Fodor |
 
@@ -965,10 +1006,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Advertising Photography | George Holz |
 | Assistant Stage Manager | Neil Krasnow, Ron Kidd |
+| Associate Company Manager | Grant A Rice |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Sammy Ledbetter |
+| General Manager | Leonard Soloway |
+| General Press Representative | The Pete Sanders Group |
+| Marketing | The Nancy Richards Group |
+| Press Representative | Glenna Freedman, Pete Sanders, Terence Womble |
 | Properties | Mike Pilipski |
 | Stage Manager | Heather Fields |
+| advertising | Inc. Spotco |
+| advertising photographer | George Holz |
 | assistant stage manager | Neil Krasnow |
+| casting | Jack Bowdan |
+| company manager | Sammy Ledbetter |
+| general manager | Leonard Soloway Prods |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Heather Fields |
 
 ## Orchestra

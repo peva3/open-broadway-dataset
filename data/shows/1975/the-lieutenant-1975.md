@@ -289,6 +289,9 @@ people:
     - role: "production stage manager"
       name: "Bruce Hoover"
       person_id: "13186"
+    - role: "press representative"
+      name: "Marilyn Percy"
+      person_id: "73867"
     - role: "stage manager"
       name: "Phillip Moser"
       person_id: "89923"
@@ -298,6 +301,12 @@ people:
     - role: "Stage Manager"
       name: "Phillip Moser"
       person_id: "89923"
+    - role: "Press Representative"
+      name: "Alan Eichler"
+      person_id: "1808"
+    - role: "Press Representative"
+      name: "Marilyn Percy"
+      person_id: "73867"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -625,17 +634,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Alan Eichler, Marilyn Percy |
 | Producer | Joseph S Kutrzeba, Spofford J. Beadle |
-| press representative | Marilyn Percy |
 | producer | Joseph S Kutrzeba |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Alan Eichler, Marilyn Percy |
 | Production Stage Manager | Bruce A Hoover |
 | Stage Manager | Phillip Moser |
+| press representative | Marilyn Percy |
 | production stage manager | Bruce Hoover |
 | stage manager | Phillip Moser |
 

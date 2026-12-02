@@ -106,7 +106,28 @@ people:
     - role: "Original Producer"
       name: "Compagnie Renaud-Barrault"
       person_id: "pbp-compagnierenaudbarrault"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "General Press Representative"
+      name: "Michael Alpert Public Relations"
+      person_id: "pbp-michaelalpertpublicrelations"
+    - role: "General Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -150,7 +171,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -236,21 +256,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| General Press Representative | Marilynn LeVine, Michael Alpert Public Relations |
 | Original Producer | Compagnie Renaud-Barrault |
 | Producer | Le Treteau de Paris |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Marilynn LeVine |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Marilynn LeVine, Michael Alpert Public Relations |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Marilynn LeVine |
 
 ## Orchestra
 
@@ -296,7 +317,6 @@ No plot summary recorded.
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

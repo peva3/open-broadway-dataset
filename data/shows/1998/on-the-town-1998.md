@@ -738,12 +738,36 @@ people:
       name: "Wiley Hausam"
       person_id: "109858"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Inc. Fourfront"
+      person_id: "34472"
+    - role: "nysf casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "company manager"
+      name: "Julie Crosby"
+      person_id: "61159"
     - role: "stage manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "nysf general manager"
+      name: "Michael Hurst"
+      person_id: "78782"
+    - role: "associate company manager"
+      name: "Percy Gibson"
+      person_id: "88855"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "nysf press representative"
+      name: "Thomas V Naro"
+      person_id: "104787"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -756,6 +780,36 @@ people:
     - role: "Stage Manager"
       name: "Donna A Drake"
       person_id: "24428"
+    - role: "Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "NYSF General Manager"
+      name: "Michael Hurst"
+      person_id: "78782"
+    - role: "Company Manager"
+      name: "Julie Crosby"
+      person_id: "61159"
+    - role: "Associate Company Manager"
+      name: "Percy Gibson"
+      person_id: "88855"
+    - role: "General Press Representative"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "General Press Representative"
+      name: "Thomas V Naro"
+      person_id: "104787"
+    - role: "Marketing"
+      name: "FourFront, Inc."
+      person_id: "pbp-fourfrontinc"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "drums"
       performer: "Brian Grice"
@@ -1224,27 +1278,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Percy Gibson |
-| Casting | Heidi Griffiths, Jordan Thaler |
-| Company Manager | Julie Crosby |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Carol R Fineman, Thomas V Naro |
-| Marketing | FourFront, Inc. |
 | NYSF Associate Producer | Wiley Hausam |
-| NYSF General Manager | Michael Hurst |
 | Producer | The Joseph Papp Public Theater / New York Shakespeare Festival |
 | Public Theater/NYSF Artistic Producer | Rosemarie Tichler |
 | Public Theater/NYSF Producer | George C Wolfe |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Percy Gibson |
-| company manager | Julie Crosby |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Inc. Fourfront |
 | nysf associate producer | Wiley Hausam |
-| nysf casting | Jordan Thaler |
-| nysf general manager | Michael Hurst |
-| nysf press representative | Thomas V Naro |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (additional) | Scott Rudin |
 
@@ -1252,8 +1290,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Percy Gibson |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Julie Crosby |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Carol R Fineman, Thomas V Naro |
+| Marketing | FourFront, Inc. |
+| NYSF General Manager | Michael Hurst |
 | Production Manager | Peter Fulbright |
 | Stage Manager | Donna A Drake, Karen Armstrong, Kenneth J McGee |
+| advertising | Inc. Serino Coyne |
+| associate company manager | Percy Gibson |
+| company manager | Julie Crosby |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Inc. Fourfront |
+| nysf casting | Jordan Thaler |
+| nysf general manager | Michael Hurst |
+| nysf press representative | Thomas V Naro |
 | production manager | Peter Fulbright |
 | stage manager | Kenneth J McGee |
 

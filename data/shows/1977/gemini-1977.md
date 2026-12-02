@@ -261,9 +261,27 @@ people:
       name: "PAF Playhouse"
       person_id: "pbp-pafplayhouse"
   crew:
+    - role: "assistant company manager"
+      name: "Dennis Purcell"
+      person_id: "23073"
+    - role: "press assistant"
+      name: "Francine L Trevens"
+      person_id: "34945"
+    - role: "advertising"
+      name: "Great Scott Advertising"
+      person_id: "41864"
+    - role: "press representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "general manager"
+      name: "Jerry Arrow"
+      person_id: "54882"
     - role: "assistant stage manager"
       name: "Michael K Klingher"
       person_id: "78825"
+    - role: "company manager"
+      name: "Robert Lussier"
+      person_id: "94460"
     - role: "Production Stage Manager"
       name: "Fred Reinglas"
       person_id: "36607"
@@ -273,9 +291,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jeff Daniels"
       person_id: "54162"
+    - role: "General Manager"
+      name: "Jerry Arrow"
+      person_id: "54882"
+    - role: "Company Manager"
+      name: "Robert Lussier"
+      person_id: "94460"
+    - role: "Press Representative"
+      name: "Rima Corben"
+      person_id: "93414"
+    - role: "Advertising"
+      name: "Great Scott Advertising"
+      person_id: "41864"
     - role: "Production Stage Manager"
       name: "James M Arnemann"
       person_id: "51832"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Assistant"
+      name: "Francine L Trevens"
+      person_id: "34945"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -478,27 +514,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Great Scott Advertising |
-| Company Manager | Robert Lussier |
-| General Manager | Jerry Arrow |
-| Press Assistant | Francine L Trevens |
-| Press Representative | Irene Gandy, Rima Corben |
 | Producer | Jay Broad, PAF Playhouse, The Circle Repertory Company |
-| advertising | Great Scott Advertising |
-| assistant company manager | Dennis Purcell |
-| company manager | Robert Lussier |
-| general manager | Jerry Arrow |
-| press assistant | Francine L Trevens |
-| press representative | Irene Gandy |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Great Scott Advertising |
 | Assistant Stage Manager | Jeff Daniels, Michael K Klingher |
+| Company Manager | Robert Lussier |
+| General Manager | Jerry Arrow |
+| Press Assistant | Francine L Trevens |
+| Press Representative | Irene Gandy, Rima Corben |
 | Production Stage Manager | Fred Reinglas, James M Arnemann |
+| advertising | Great Scott Advertising |
+| assistant company manager | Dennis Purcell |
 | assistant stage manager | Michael K Klingher |
+| company manager | Robert Lussier |
+| general manager | Jerry Arrow |
+| press assistant | Francine L Trevens |
+| press representative | Irene Gandy |
 
 ## Orchestra
 

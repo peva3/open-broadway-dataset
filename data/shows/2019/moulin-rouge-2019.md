@@ -634,6 +634,15 @@ people:
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
   crew:
+    - role: "casting"
+      name: "Jim Simpson and"
+      person_id: "55558"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -646,6 +655,42 @@ people:
     - role: "Production Props"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Associate General Manager"
+      name: "Nick Ginsberg"
+      person_id: "pbp-nickginsberg"
+    - role: "Company Manager"
+      name: "Marc Borsak"
+      person_id: "71983"
+    - role: "Assistant Company Manager"
+      name: "Allison Dufford"
+      person_id: "pbp-allisondufford"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Melissa Cohen"
+      person_id: "pbp-melissacohen"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Digital Marketing"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Star Casting"
+      name: "Whitley Theatrical"
+      person_id: "pbp-whitleytheatrical"
     - role: "Production Props"
       name: "Colin Roche"
       person_id: "pbp-colinroche"
@@ -661,6 +706,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kyle Largent"
       person_id: "pbp-kylelargent"
+    - role: "General Manager"
+      name: "Nick Ginsberg"
+      person_id: "pbp-nickginsberg"
+    - role: "Company Manager"
+      name: "Allison Dufford"
+      person_id: "pbp-allisondufford"
+    - role: "Associate Company Manager"
+      name: "Allison Dufford"
+      person_id: "pbp-allisondufford"
+    - role: "Associate Company Manager"
+      name: "Stella Ji"
+      person_id: "pbp-stellaji"
+    - role: "Assistant Company Manager"
+      name: "Stella Ji"
+      person_id: "pbp-stellaji"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Jordan Goins"
+      person_id: "pbp-jordangoins"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Associate Company Manager"
+      name: "Emmy Steele"
+      person_id: "pbp-emmysteele"
+    - role: "Press Representative"
+      name: "Kenya Williams"
+      person_id: "pbp-kenyawilliams"
+    - role: "Company Manager"
+      name: "Kimberly Shaw"
+      person_id: "63863"
+    - role: "Assistant General Manager"
+      name: "Nzinga Williams"
+      person_id: "pbp-nzingawilliams"
   orchestra:
     - instrument: "Keyboard"
       performer: "Cian McCarthy"
@@ -1739,23 +1820,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
-| Assistant Company Manager | Allison Dufford, Stella Ji |
-| Assistant General Manager | Nzinga Williams |
-| Associate Company Manager | Allison Dufford, Emmy Steele, Stella Ji |
-| Associate General Manager | Nick Ginsberg |
-| Casting | Jim Carnahan, Stephen Kopel |
 | Co-Producer | AF Creative Media/International Theatre Fund, Aaron Lustbader, Adam Blanshay Productions/Nicolas &amp; Charles Talar, Aleri Entertainment, Baz &amp; Co./Len Blavatnik, CJ ENM, Candy Spelling/Tulchin Bartner, Carl Daikeler/Sandi Moran, Darren Bagert, Desantis-Baugh Productions, Endeavor Content, Eric Falkenstein/Suzanne Grant, Erica Lynn Schwartz/Matt Picheny/Stephanie Rosenberg, Gilad-Rogowsky/InStone Productions, Harmonia Holdings/Sophie Qi, Hunter Arnold, Iris Smith, Jennifer Fischer, John Gore Organization, MEHR-BB Entertainment, Nederlander Presentations/IPN, Peter May/Sandy Robertson, Red Mountain Theatre Company/42nd.Club, Roy Furman, Spencer B. Ross, Tom &amp; Pam Faludy, Triptyk Studios |
-| Company Manager | Allison Dufford, Kimberly Shaw, Marc Borsak |
-| Digital Marketing | RPM |
 | Executive Producer | Bill Damaschke |
-| General Manager | Aaron Lustbader, Foresight Theatrical, Nick Ginsberg |
-| General Press Representative | Aperture Public Relations |
 | Music Producer | Matt Stine |
-| Press Representative | Adrian Bryan Brown, Heath Schwartz, Jordan Goins, Kenya Williams, Melissa Cohen, Michelle Farabaugh, Susanne Tighe |
 | Producer | Carmen Pavlovic, Gerry Ryan, Global Creatures, Jujamcyn Theaters |
-| Star Casting | Whitley Theatrical |
-| casting | Jim Simpson and |
 | executive producer | Bill Damaschke |
 | music producer | Matt Stine |
 
@@ -1763,10 +1831,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Assistant Company Manager | Allison Dufford, Stella Ji |
+| Assistant General Manager | Nzinga Williams |
 | Assistant Stage Manager | Julie Baldauff, Kyle Largent, Michelle Bosch |
+| Associate Company Manager | Allison Dufford, Emmy Steele, Stella Ji |
+| Associate General Manager | Nick Ginsberg |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | Allison Dufford, Kimberly Shaw, Marc Borsak |
+| Digital Marketing | RPM |
+| General Manager | Aaron Lustbader, Foresight Theatrical, Nick Ginsberg |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Heath Schwartz, Jordan Goins, Kenya Williams, Melissa Cohen, Michelle Farabaugh, Susanne Tighe |
 | Production Props | Buist Bickley, Colin Roche |
 | Production Stage Manager | Davin De Santis, Michael J Passaro |
 | Stage Manager | Davin De Santis, Jason Pacella |
+| Star Casting | Whitley Theatrical |
+| casting | Jim Simpson and |
 
 ## Orchestra
 

@@ -225,6 +225,15 @@ people:
       name: "Sydney Beers"
       person_id: "102516"
   crew:
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "Casting"
+      name: "Jillian Cimini"
+      person_id: "55422"
     - role: "Production Stage Manager"
       name: "James Latus"
       person_id: "51788"
@@ -234,6 +243,45 @@ people:
     - role: "Production Properties Supervisor"
       name: "Lauren Page Russell"
       person_id: "pbp-laurenpagerussell"
+    - role: "General Manager"
+      name: "Nicholas J. Caccavo"
+      person_id: "pbp-nicholasjcaccavo"
+    - role: "General Manager"
+      name: "Michael Sheehan"
+      person_id: "79169"
+    - role: "Assistant General Manager, Theatre Operations"
+      name: "Wilson Plonk"
+      person_id: "pbp-wilsonplonk"
+    - role: "Assistant General Manager, Labor Relations"
+      name: "Maureen Fox"
+      person_id: "pbp-maureenfox"
+    - role: "Company Manager"
+      name: "Ryan Buchholz"
+      person_id: "pbp-ryanbuchholz"
+    - role: "Assistant Company Manager"
+      name: "Lucy Skrebutenas"
+      person_id: "pbp-lucyskrebutenas"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Chaliece Dillon"
+      person_id: "pbp-chaliecedillon"
+    - role: "Press Representative"
+      name: "Niamh McCarthy"
+      person_id: "pbp-niamhmccarthy"
+    - role: "Chief Marketing and Experience Officer, Roundabout Theatre Company"
+      name: "Kent Davidson"
+      person_id: "pbp-kentdavidson"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -438,24 +486,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Company Manager | Lucy Skrebutenas |
-| Assistant General Manager, Labor Relations | Maureen Fox |
 | Assistant General Manager, Producer | Carol Seungwon Lee |
-| Assistant General Manager, Theatre Operations | Wilson Plonk |
-| Casting | Carrie Gardner, Jillian Cimini, Stephen Kopel |
-| Chief Marketing and Experience Officer, Roundabout Theatre Company | Kent Davidson |
-| Company Manager | Ryan Buchholz |
 | Executive Producer, Roundabout Theatre Company | Sydney Beers |
-| General Manager | Michael Sheehan, Nicholas J. Caccavo |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alana Karpoff, Chaliece Dillon, Jessica Johnson, Matt Polk, Niamh McCarthy |
 | Producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Company Manager | Lucy Skrebutenas |
+| Assistant General Manager, Labor Relations | Maureen Fox |
+| Assistant General Manager, Theatre Operations | Wilson Plonk |
 | Assistant Stage Manager | Monét Thibou |
+| Casting | Carrie Gardner, Jillian Cimini, Stephen Kopel |
+| Chief Marketing and Experience Officer, Roundabout Theatre Company | Kent Davidson |
+| Company Manager | Ryan Buchholz |
+| General Manager | Michael Sheehan, Nicholas J. Caccavo |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alana Karpoff, Chaliece Dillon, Jessica Johnson, Matt Polk, Niamh McCarthy |
 | Production Properties Supervisor | Lauren Page Russell |
 | Production Stage Manager | James Latus |
 

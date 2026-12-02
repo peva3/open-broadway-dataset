@@ -251,18 +251,60 @@ people:
       name: "Andy Sawyer"
       person_id: "4901"
   crew:
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "general manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "company manager"
+      name: "Julie Crosby"
+      person_id: "61159"
     - role: "production stage manager"
       name: "Kelley Kirkpatrick"
       person_id: "63048"
     - role: "stage manager"
       name: "Marti McIntosh"
       person_id: "75194"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Stage Manager"
       name: "Kelley Kirkpatrick"
       person_id: "63048"
     - role: "Stage Manager"
       name: "Marti McIntosh"
       person_id: "75194"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "Casting"
+      name: "Paul Hardt"
+      person_id: "pbp-paulhardt"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "Company Manager"
+      name: "Julie Crosby"
+      person_id: "61159"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -544,28 +586,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Andy Sawyer, Magnesium.com , Inc, Neal Edelsen |
-| Casting | Amy Schecter, Paul Hardt, Stuart Howard |
-| Company Manager | Julie Crosby |
-| General Manager | James Triner, Stuart Thompson Productions |
-| General Press Representative | The Publicity Office |
-| Marketing | TMG - The Marketing Group |
 | Producer | Arlene Scanlan, Jeffrey Finn, Stuart Thompson |
-| advertising | Inc. Spotco |
 | associate producer | Andy Sawyer |
-| casting | Amy Schecter |
-| company manager | Julie Crosby |
-| general manager | James Triner |
-| press representative | The Publicity Office |
 | producer | Stuart Thompson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Amy Schecter, Paul Hardt, Stuart Howard |
+| Company Manager | Julie Crosby |
+| General Manager | James Triner, Stuart Thompson Productions |
+| General Press Representative | The Publicity Office |
+| Marketing | TMG - The Marketing Group |
 | Production Stage Manager | Kelley Kirkpatrick |
 | Stage Manager | Marti McIntosh |
+| advertising | Inc. Spotco |
+| casting | Amy Schecter |
+| company manager | Julie Crosby |
+| general manager | James Triner |
+| press representative | The Publicity Office |
 | production stage manager | Kelley Kirkpatrick |
 | stage manager | Marti McIntosh |
 

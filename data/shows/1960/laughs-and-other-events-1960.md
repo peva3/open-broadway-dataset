@@ -57,6 +57,9 @@ people:
     - role: "production stage manager"
       name: "David Haber"
       person_id: "21813"
+    - role: "press representative"
+      name: "Florence Rabinovitch"
+      person_id: "34215"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -177,13 +180,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| press representative | Florence Rabinovitch |
 | producer | Martin Tahse |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| press representative | Florence Rabinovitch |
 | production stage manager | David Haber |
 
 ## Orchestra

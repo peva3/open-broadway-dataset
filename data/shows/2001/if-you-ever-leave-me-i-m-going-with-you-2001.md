@@ -144,6 +144,12 @@ people:
       name: "Sandra L. De Ciccio"
       person_id: "pbp-sandraldeciccio"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -153,6 +159,12 @@ people:
     - role: "stage manager"
       name: "Scott Fields"
       person_id: "98968"
+    - role: "marketing"
+      name: "The Walton Group"
+      person_id: "103955"
+    - role: "company manager"
+      name: "Victoria Stevenson"
+      person_id: "107317"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -165,6 +177,33 @@ people:
     - role: "Stage Manager"
       name: "Scott Fields"
       person_id: "98968"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Manager"
+      name: "Victoria Stevenson"
+      person_id: "107317"
+    - role: "Company Manager"
+      name: "Victoria Stevenson"
+      person_id: "107317"
+    - role: "General Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Erin Dunn"
+      person_id: "pbp-erindunn"
+    - role: "Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Marketing"
+      name: "The Walton Group"
+      person_id: "103955"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -348,28 +387,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
 | Associate Producer | Donald R. De Ciccio, Larry Scott, Robert Bender, Sandra L. De Ciccio |
-| Company Manager | Victoria Stevenson |
-| General Manager | Leonard Soloway, Victoria Stevenson |
-| General Press Representative | The Pete Sanders Group |
-| Marketing | The Walton Group |
-| Press Representative | Erin Dunn, Glenna Freedman, Pete Sanders |
 | Producer | Leonard Soloway, Martin Melzer, Stephen Melzer, Steven M Levy |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Larry Scott |
-| company manager | Victoria Stevenson |
-| marketing | The Walton Group |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Leonard Soloway |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Victoria Stevenson |
+| General Manager | Leonard Soloway, Victoria Stevenson |
+| General Press Representative | The Pete Sanders Group |
+| Marketing | The Walton Group |
+| Press Representative | Erin Dunn, Glenna Freedman, Pete Sanders |
 | Production Manager | Arthur P Siccardi, Theatrical Services, Inc. |
 | Production Stage Manager | Fredric H Orner |
 | Stage Manager | Scott Fields |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Victoria Stevenson |
+| marketing | The Walton Group |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Arthur Siccardi |
 | production stage manager | Fredric H Orner |
 | stage manager | Scott Fields |

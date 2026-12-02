@@ -241,15 +241,48 @@ people:
       name: "Paul Libin"
       person_id: "87782"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "circle in the square company manager"
+      name: "Don Roe"
+      person_id: "24090"
+    - role: "press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "Lori Lundquist"
       person_id: "68646"
+    - role: "casting"
+      name: "Rosalie Joseph"
+      person_id: "95948"
     - role: "Production Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
     - role: "Stage Manager"
       name: "Lori Lundquist"
       person_id: "68646"
+    - role: "Casting"
+      name: "Rosalie Joseph"
+      person_id: "95948"
+    - role: "Circle in the Square Company Manager"
+      name: "Gordon G Forbes"
+      person_id: "41279"
+    - role: "Circle in the Square Company Manager"
+      name: "Don Roe"
+      person_id: "24090"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Kevin Rehac"
+      person_id: "pbp-kevinrehac"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -488,25 +521,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Casting | Rosalie Joseph |
-| Circle in the Square Company Manager | Don Roe, Gordon G Forbes |
 | Consulting Producer | Paul Libin |
-| General Press Representative | Jeffrey Richards Associates |
-| Press Representative | Irene Gandy, Kevin Rehac |
 | Producer | Circle in the Square |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Rosalie Joseph |
-| circle in the square company manager | Don Roe |
-| press representative | Jeffrey Richards Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Rosalie Joseph |
+| Circle in the Square Company Manager | Don Roe, Gordon G Forbes |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Irene Gandy, Kevin Rehac |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Lori Lundquist |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Rosalie Joseph |
+| circle in the square company manager | Don Roe |
+| press representative | Jeffrey Richards Associates |
 | stage manager | Lori Lundquist |
 
 ## Orchestra

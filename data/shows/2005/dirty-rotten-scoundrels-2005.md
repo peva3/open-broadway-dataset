@@ -682,15 +682,36 @@ people:
       name: "Harvey Weinstein"
       person_id: "44605"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
     - role: "assistant stage manager"
       name: "Dana Williams"
       person_id: "20823"
     - role: "stage manager"
       name: "Daniel S Rosokoff"
       person_id: "21055"
+    - role: "assistant company manager"
+      name: "Dina Steinberg"
+      person_id: "23597"
+    - role: "marketing"
+      name: "Margery Singer Company"
+      person_id: "72796"
+    - role: "company manager"
+      name: "Matthew Lambert"
+      person_id: "76723"
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "advertising"
+      name: "Spot Design"
+      person_id: "100707"
     - role: "Production Manager"
       name: "Full Stage Productions, LLC"
       person_id: "pbp-fullstageproductionsllc"
@@ -703,6 +724,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Dana Williams"
       person_id: "20823"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "Matthew Lambert"
+      person_id: "76723"
+    - role: "Company Manager"
+      name: "Dina Steinberg"
+      person_id: "23597"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Jon Dimond"
+      person_id: "pbp-jondimond"
+    - role: "Marketing"
+      name: "Margery Singer Company"
+      person_id: "72796"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "cello"
       performer: "Anja Wood"
@@ -1973,23 +2027,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Bernard Telsey |
-| Company Manager | Dina Steinberg, Matthew Lambert |
 | Executive Producer | Aldo Scrofani, Marty Bell |
-| General Manager | The Charlotte Wilcox Company |
-| General Press Representative | Barlow Hartman |
-| Marketing | Margery Singer Company |
-| Press Representative | John Barlow, Jon Dimond, Michael Hartman, Rick Miramontez |
 | Producer | Aldo Scrofani, Amanda Lipitz, Barbara Whitman, Barry Tatelman, Bernard Abrams, Chase Mishkin, Cheryl Wiesenfeld, Clear Channel Entertainment, David Brown, Debra Black, Dede Harris, Greg Smith, Harvey Weinstein, Jay S. Harris, Jean Cheever, Joyce Schweickert, Marty Bell, Michael Speyer, Roy Furman, Ruth Hendel, Sharon Karmazin, Susan Tatelman, Weissberger Theater Group |
-| advertising | Spot Design |
-| assistant company manager | Dina Steinberg |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Matthew Lambert |
 | executive producer | Aldo Scrofani |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Margery Singer Company |
-| press representative | Barlow Hartman Public Relations |
 | producer | Cheryl Wiesenfeld |
 | producer (in association with) | Dean Stolber |
 
@@ -1997,11 +2037,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Dana Williams |
+| Casting | Bernard Telsey |
+| Company Manager | Dina Steinberg, Matthew Lambert |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Barlow Hartman |
+| Marketing | Margery Singer Company |
+| Press Representative | John Barlow, Jon Dimond, Michael Hartman, Rick Miramontez |
 | Production Manager | Full Stage Productions, LLC |
 | Production Stage Manager | Michael Brunner |
 | Stage Manager | Daniel S Rosokoff |
+| advertising | Spot Design |
+| assistant company manager | Dina Steinberg |
 | assistant stage manager | Dana Williams |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Matthew Lambert |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Margery Singer Company |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Michael Brunner |
 | stage manager | Daniel S Rosokoff |
 

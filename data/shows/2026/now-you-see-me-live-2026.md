@@ -139,6 +139,27 @@ people:
     - role: "Production Stage Manager"
       name: "Rachel A. Zucker"
       person_id: "pbp-rachelazucker"
+    - role: "Company Manager"
+      name: "Michelle Tamagawa"
+      person_id: "pbp-michelletamagawa"
+    - role: "New York Engagement Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Faith Maciolek"
+      person_id: "pbp-faithmaciolek"
+    - role: "Press Representative"
+      name: "Reya Mosby"
+      person_id: "pbp-reyamosby"
+    - role: "Advertising and Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -281,18 +302,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising and Marketing | AKA |
 | Associate Producer | Devin Trabant |
-| Company Manager | Michelle Tamagawa |
 | Creative Producer | Simon Painter |
 | Executive Producer | Tim Lawson |
-| New York Engagement Press Representative | Aperture Public Relations |
-| Press Representative | Faith Maciolek, Heath Schwartz, Michelle Farabaugh, Reya Mosby |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | AKA |
+| Company Manager | Michelle Tamagawa |
+| New York Engagement Press Representative | Aperture Public Relations |
+| Press Representative | Faith Maciolek, Heath Schwartz, Michelle Farabaugh, Reya Mosby |
 | Production Manager | Isaac Ogilvie |
 | Production Stage Manager | Rachel A. Zucker |
 

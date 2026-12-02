@@ -139,6 +139,24 @@ people:
     - role: "assistant stage manager"
       name: "Brendan Burke"
       person_id: "12733"
+    - role: "general press representative"
+      name: "David Rothenberg"
+      person_id: "22220"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "press assistant"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "company manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
+    - role: "casting"
+      name: "Warren McClane"
+      person_id: "109528"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -148,6 +166,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Brendan Burke"
       person_id: "12733"
+    - role: "Casting"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Company Manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
+    - role: "General Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
+    - role: "Press Assistant"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Press Assistant"
+      name: "Robin Rudd"
+      person_id: "95174"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -372,20 +411,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Casting | G Warren McClane |
-| Company Manager | Seymour Herscher |
-| General Manager | Roy A Somlyo |
-| General Press Representative | David P Rothenberg |
 | Original Producer | Nine O'Clock Theatre |
-| Press Assistant | Michael Alpert, Robin Rudd |
 | Producer | Alexander H Cohen |
-| advertising | Ingram Ash |
-| casting | Warren McClane |
-| company manager | Seymour Herscher |
-| general manager | Roy A Somlyo |
-| general press representative | David Rothenberg |
-| press assistant | Michael Alpert |
 | producer (by arrangement with) | William Donaldson |
 | producer (original producer) | Nine O'Clock Theatre |
 
@@ -393,9 +420,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Brendan Burke, Hugh Alexander |
+| Casting | G Warren McClane |
+| Company Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| General Press Representative | David P Rothenberg |
+| Press Assistant | Michael Alpert, Robin Rudd |
 | Production Stage Manager | Alan Hall |
+| advertising | Ingram Ash |
 | assistant stage manager | Brendan Burke |
+| casting | Warren McClane |
+| company manager | Seymour Herscher |
+| general manager | Roy A Somlyo |
+| general press representative | David Rothenberg |
+| press assistant | Michael Alpert |
 | production stage manager | Alan Hall |
 
 ## Orchestra

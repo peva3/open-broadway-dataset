@@ -418,18 +418,63 @@ people:
       name: "James Bierman"
       person_id: "51221"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "casting"
+      name: "Anne McNulty"
+      person_id: "5872"
+    - role: "company manager"
+      name: "Beverly Edwards"
+      person_id: "10930"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "marketing"
+      name: "Eric Schnall"
+      person_id: "31247"
     - role: "production stage manager"
       name: "Frank Lombardi"
       person_id: "35687"
+    - role: "press associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Frank Lombardi"
       person_id: "35687"
     - role: "Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "Casting"
+      name: "Anne McNulty"
+      person_id: "5872"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Beverly Edwards"
+      person_id: "10930"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -725,31 +770,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Anne McNulty |
-| Company Manager | Beverly Edwards |
 | Donmar Executive Producer | James Bierman |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
 | Original Producer | The Donmar Warehouse |
-| Press Representative | Adrian Bryan Brown, Christine Olver, Jim Byk |
 | Producer | Arielle Tepper, Carl Moellenberg, Caro Newling, Matthew Byam Shaw, Neal Street Productions, Philip Morgaman/Frankie J. Grande, Ruth Hendel/Barbara Whitman, Scott M. Delman, Stephanie P McClelland, The Donmar Warehouse |
-| advertising | Inc. Spotco |
-| casting | Anne McNulty |
-| company manager | Beverly Edwards |
 | donmar executive producer | James Bierman |
-| general manager | Ltd. 101 Productions |
-| general press representative | Boneau  Bryan Brown |
-| marketing | Eric Schnall |
-| press associate | Jim Byk |
 | producer | Barbara Whitman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Anne McNulty |
+| Company Manager | Beverly Edwards |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Christine Olver, Jim Byk |
 | Production Stage Manager | Frank Lombardi |
 | Stage Manager | Diane DiVita |
+| advertising | Inc. Spotco |
+| casting | Anne McNulty |
+| company manager | Beverly Edwards |
+| general manager | Ltd. 101 Productions |
+| general press representative | Boneau  Bryan Brown |
+| marketing | Eric Schnall |
+| press associate | Jim Byk |
 | production stage manager | Frank Lombardi |
 | stage manager | Diane DiVita |
 

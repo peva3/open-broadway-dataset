@@ -350,12 +350,18 @@ people:
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
   crew:
+    - role: "general manager"
+      name: "Alan Mandell"
+      person_id: "1873"
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
     - role: "production manager"
       name: "Bruce A Hoover"
       person_id: "13111"
+    - role: "advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
     - role: "stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
@@ -368,6 +374,15 @@ people:
     - role: "Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "General Manager"
+      name: "Alan Mandell"
+      person_id: "1873"
+    - role: "Advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -598,20 +613,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs, Lawrence Weiner |
-| General Manager | Alan Mandell |
 | Producer | Lincoln Center Theater |
-| advertising | Hy Jacobs |
-| general manager | Alan Mandell |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner |
+| General Manager | Alan Mandell |
 | Production Manager | Bruce A Hoover |
 | Production Stage Manager | Barbara Mae Phillips |
 | Stage Manager | Patrick Horrigan |
+| advertising | Hy Jacobs |
+| general manager | Alan Mandell |
 | production manager | Bruce A Hoover |
 | production stage manager | Barbara Mae Phillips |
 | stage manager | Patrick Horrigan |

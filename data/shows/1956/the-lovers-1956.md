@@ -380,6 +380,18 @@ people:
     - role: "Stage Manager"
       name: "Kurt Cerf"
       person_id: "64208"
+    - role: "Company Manager"
+      name: "Morry Efron"
+      person_id: "81900"
+    - role: "General Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "General Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "General Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -554,8 +566,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Morry Efron |
-| General Press Representative | Reginald Denenholz, Walter Alford, William Fields |
 | Producer | Gayle Stine, The Playwrights' Company |
 | producer | Gayle Stine |
 
@@ -563,6 +573,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Morry Efron |
+| General Press Representative | Reginald Denenholz, Walter Alford, William Fields |
 | Production Stage Manager | Seymour Milbert |
 | Stage Manager | Kurt Cerf, Regis Caddic |
 | production stage manager | Seymour Milbert |

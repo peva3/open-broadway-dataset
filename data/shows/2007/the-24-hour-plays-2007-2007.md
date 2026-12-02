@@ -411,9 +411,15 @@ people:
       name: "Kurt Gardner"
       person_id: "64216"
   crew:
+    - role: "publicity"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Jennifer Marik"
       person_id: "54568"
+    - role: "casting consultant"
+      name: "Karen Kayser Benson"
+      person_id: "61797"
     - role: "assistant stage manager"
       name: "Michael Alifanz"
       person_id: "78409"
@@ -423,6 +429,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Alifanz"
       person_id: "78409"
+    - role: "Casting"
+      name: "Karen Kayser Benson"
+      person_id: "61797"
+    - role: "Publicity"
+      name: "Keith Sherman &amp; Associates"
+      person_id: "pbp-keithshermanampassociates"
+    - role: "Publicity"
+      name: "Rogers &amp; Cowan, Inc."
+      person_id: "pbp-rogersampcowaninc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -589,21 +604,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Karen Kayser Benson |
 | Producer | Francesca Silvestri, Kevin Chinoy, Kurt Gardner, Lindsay Bowen, The 24 Hour Plays, The Joyful Heart Foundation, Tina Fallon, Working Playground |
-| Publicity | Keith Sherman &amp; Associates, Rogers &amp; Cowan, Inc. |
 | associate producer | Philip Naudé |
-| casting consultant | Karen Kayser Benson |
 | producer | Francesca Silvestri |
-| publicity | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Michael Alifanz |
+| Casting | Karen Kayser Benson |
+| Publicity | Keith Sherman &amp; Associates, Rogers &amp; Cowan, Inc. |
 | Stage Manager | Jennifer Marik |
 | assistant stage manager | Michael Alifanz |
+| casting consultant | Karen Kayser Benson |
+| publicity | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Jennifer Marik |
 
 ## Orchestra

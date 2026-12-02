@@ -69,9 +69,36 @@ people:
       name: "The+Dodgers"
       person_id: "103739"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Eric Cornwell"
       person_id: "31135"
+    - role: "General Manager"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Tour Marketing/Press Representation"
+      name: "Catherine Major"
+      person_id: "pbp-catherinemajor"
+    - role: "Marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -194,23 +221,23 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| General Manager | Dodger Management Group |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Dodger Marketing |
 | Producer | The+Dodgers |
-| Tour Marketing/Press Representation | Catherine Major |
-| advertising | Inc. Serino Coyne |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Boneau  Bryan Brown |
-| marketing | Dodger Marketing |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| General Manager | Dodger Management Group |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
 | Production Manager | Eric Cornwell |
+| Tour Marketing/Press Representation | Catherine Major |
+| advertising | Inc. Serino Coyne |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Boneau  Bryan Brown |
+| marketing | Dodger Marketing |
 
 ## Orchestra
 

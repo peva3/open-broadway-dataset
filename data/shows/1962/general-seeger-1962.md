@@ -252,6 +252,9 @@ people:
       name: "Theodore Mann"
       person_id: "104166"
   crew:
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "stage manager"
       name: "Robert Crawley"
       person_id: "93930"
@@ -264,6 +267,9 @@ people:
     - role: "Stage Manager"
       name: "Robert Crawley"
       person_id: "93930"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -413,17 +419,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | James D Proctor |
 | Producer | Theatre of Michigan Company, Theodore Mann |
-| press representative | James D Proctor |
 | producer | Theodore Mann |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | James D Proctor |
 | Production Stage Manager | William Armitage |
 | Stage Manager | Robert Crawley |
+| press representative | James D Proctor |
 | production stage manager | William Armitage |
 | stage manager | Robert Crawley |
 

@@ -788,15 +788,39 @@ people:
       name: "LaJolla Playhouse"
       person_id: "64469"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Dan Hild"
       person_id: "20662"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "assistant company manager"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
     - role: "assistant stage manager"
       name: "Kelly Martindale"
       person_id: "63094"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "company manager"
+      name: "Sandy Carlson"
+      person_id: "98534"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "Company Manager"
+      name: "Sandra Carlson"
+      person_id: "98469"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -809,6 +833,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jill Larmett"
       person_id: "pbp-jilllarmett"
+    - role: "Casting (L.A.)"
+      name: "Mary Margiotta"
+      person_id: "pbp-marymargiotta"
+    - role: "Casting (L.A.)"
+      name: "Brian Chavanne"
+      person_id: "pbp-brianchavanne"
+    - role: "Casting (NY)"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Assistant Company Manager"
+      name: "Karl Baudendistel"
+      person_id: "61878"
     - role: "Production Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
@@ -818,6 +863,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Donna A Drake"
       person_id: "24428"
+    - role: "Assistant Company Manager"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
   orchestra:
     - instrument: "viola"
       performer: "Crystal Garner"
@@ -2247,26 +2295,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Joshua Rosenblum, Karl Baudendistel |
-| Casting (L.A.) | Brian Chavanne, Mary Margiotta |
-| Casting (NY) | Hughes / Moss Casting |
-| Company Manager | Sandra Carlson |
 | Executive Producer | David, Strong, Warner, Inc., Gary Gunas, Scott Zeiger |
-| General Manager | David, Strong, Warner, Inc. |
-| Marketing Consultant | Margery Singer |
 | Original Producer | LaJolla Playhouse |
-| Press Representative | Aperture Public Relations |
 | Producer | Kardana Productions, PACE Theatrical Group, Inc., The John F. Kennedy Center for the Performing Arts, The+Dodgers |
 | Producer, Kardana Productions | John N. Hart Jr. |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Joshua Rosenblum |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Sandy Carlson |
 | executive producer | Scott Zeiger |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing consultant | Margery Singer |
-| press representative | Boneau  Bryan Brown |
 | producer | Dodger Theatricals |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -2274,10 +2308,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Joshua Rosenblum, Karl Baudendistel |
 | Assistant Stage Manager | Donna A Drake, Jill Larmett, Kelly A Martindale |
+| Casting (L.A.) | Brian Chavanne, Mary Margiotta |
+| Casting (NY) | Hughes / Moss Casting |
+| Company Manager | Sandra Carlson |
+| General Manager | David, Strong, Warner, Inc. |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Aperture Public Relations |
 | Production Stage Manager | Frank Hartenstein, Karen Armstrong |
 | Stage Manager | Dan Hild, Karen Armstrong |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Joshua Rosenblum |
 | assistant stage manager | Kelly Martindale |
+| company manager | Sandy Carlson |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing consultant | Margery Singer |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Frank Hartenstein |
 | stage manager | Dan Hild |
 

@@ -180,9 +180,18 @@ people:
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
   crew:
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
     - role: "stage manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "company manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "general manager"
+      name: "Robert Cole Productions"
+      person_id: "93897"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
@@ -192,6 +201,39 @@ people:
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "Robert Cole Productions, Inc."
+      person_id: "pbp-robertcoleproductionsinc"
+    - role: "Company Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "Associate Company Manager"
+      name: "Brannon Wiles"
+      person_id: "12689"
+    - role: "Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "John Wimbs"
+      person_id: "58846"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -610,16 +652,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Associate Company Manager | Brannon Wiles |
-| Casting | Telsey + Company |
-| Company Manager | Lisa M Poyer |
-| General Manager | Robert Cole Productions, Inc. |
-| Press Representative | Don Summa, Jim Byk, John Wimbs, Richard Kornberg, Richard Kornberg &amp; Associates, Tom D'Ambrosio |
 | Producer | Chase Mishkin, Elliot Martin, Jujamcyn Theaters, Max Cooper |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Lisa M Poyer |
-| general manager | Robert Cole Productions |
 | producer | Chase Mishkin |
 | producer (in association with) | Elizabeth Williams, Elizabeth Williamson |
 
@@ -627,8 +660,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate Company Manager | Brannon Wiles |
+| Casting | Telsey + Company |
+| Company Manager | Lisa M Poyer |
+| General Manager | Robert Cole Productions, Inc. |
+| Press Representative | Don Summa, Jim Byk, John Wimbs, Richard Kornberg, Richard Kornberg &amp; Associates, Tom D'Ambrosio |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Lisa M Poyer |
+| general manager | Robert Cole Productions |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 

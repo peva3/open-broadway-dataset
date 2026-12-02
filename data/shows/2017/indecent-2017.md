@@ -404,6 +404,12 @@ people:
     - role: "production stage manager"
       name: "James Latus"
       person_id: "51788"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
     - role: "Production Stage Manager"
       name: "James Latus"
       person_id: "51788"
@@ -413,6 +419,36 @@ people:
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Company Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "Assistant Company Manager"
+      name: "Brian Tucker"
+      person_id: "pbp-briantucker"
+    - role: "General Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Press Representative"
+      name: "Miguel Mendiola"
+      person_id: "pbp-miguelmendiola"
+    - role: "Press Representative"
+      name: "Joe Trentacosta"
+      person_id: "56527"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -880,26 +916,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Brian Tucker |
 | Associate Producer | Adam Hess, Sharon Fallon, The National Yiddish Theatre – Folksbiene |
-| Casting | The TRC Company |
-| Company Manager | Lisa M Poyer |
-| General Press Representative | Sam+Rudy+Media+Relations |
-| Marketing | Leanne Schanzer Promotions |
-| Press Representative | Jim Byk, Joe Trentacosta, Miguel Mendiola, Sam Rudy, Shane Marshall Brown |
 | Producer | CoGro Partners, Cody Lassen, Dana M. Lerner, Daryl Roth, Elizabeth Armstrong, Elizabeth I McCann, Four Star Productions, JJ Maley, Jay Alix &amp; Una Jackman, Jerry Meyer, John Gore Organization, Julie Boardman, Kathleen K Johnson, Liebowitz/Grossman/Shields Productions, Mano-Horn Productions, Marc David Levine, Marc Platt, Nicole Eisenberg, Storyboard Entertainment |
 | associate producer | Actors Theatre |
-| casting | Tara Rubin Casting |
 | producer | Daryl Roth |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Brian Tucker |
+| Casting | The TRC Company |
+| Company Manager | Lisa M Poyer |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Marketing | Leanne Schanzer Promotions |
+| Press Representative | Jim Byk, Joe Trentacosta, Miguel Mendiola, Sam Rudy, Shane Marshall Brown |
 | Production Stage Manager | James Latus |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Amanda Spooner |
+| casting | Tara Rubin Casting |
 | production stage manager | James Latus |
 
 ## Orchestra

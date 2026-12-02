@@ -614,6 +614,9 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "general manager"
+      name: "Denise Cooper"
+      person_id: "22954"
     - role: "stage manager"
       name: "Matthew Lacey"
       person_id: "76722"
@@ -629,6 +632,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew Lacey"
       person_id: "76722"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Carly DiFulvio Allen"
+      person_id: "pbp-carlydifulvioallen"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Alexandra Cutler"
+      person_id: "pbp-alexandracutler"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Stage Manager"
       name: "Matthew Lacey"
       person_id: "76722"
@@ -1422,15 +1455,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Jim Carnahan, Stephen Kopel |
-| Company Manager | Carly DiFulvio Allen |
 | Executive Producer | Sydney Beers |
-| General Manager | Denise Cooper |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| general manager | Denise Cooper |
 | producer | Roundabout Theatre Company |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 
@@ -1439,9 +1465,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Matthew Lacey, Samantha Fremer |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Denise Cooper |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Production Properties Supervisor | Peter Safarin |
 | Production Stage Manager | Scott Taylor Rollison |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Matthew Lacey |
+| general manager | Denise Cooper |
 | production manager | Aurora Productions |
 | production stage manager | Scott Taylor Rollison |
 | stage manager | Matthew Lacey |

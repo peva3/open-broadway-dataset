@@ -186,18 +186,57 @@ people:
       name: "James Lipton"
       person_id: "51816"
   crew:
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
     - role: "production stage manager"
       name: "David Taylor"
       person_id: "22335"
+    - role: "press representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "advertising"
+      name: "J Walter Thompson"
+      person_id: "49828"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
     - role: "stage manager"
       name: "Joseph DePauw"
       person_id: "59535"
+    - role: "company manager"
+      name: "Maurice Schaded"
+      person_id: "77222"
     - role: "Production Stage Manager"
       name: "David Taylor"
       person_id: "22335"
     - role: "Stage Manager"
       name: "Joseph DePauw"
       person_id: "59535"
+    - role: "Casting"
+      name: "TNI Casting"
+      person_id: "102898"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Company Manager"
+      name: "Maurice Schaded"
+      person_id: "77222"
+    - role: "Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Advertising"
+      name: "The Entertainment Group of J. W. Thompson"
+      person_id: "pbp-theentertainmentgroupofjwthompson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -411,17 +450,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
-| Casting | Barry Moss, Julie Hughes, TNI Casting |
-| Company Manager | Maurice Schaded |
-| General Manager | Emanuel Azenberg, Jose Véga |
-| Press Representative | Howard Atlee |
 | Producer | James Lipton |
-| advertising | J Walter Thompson |
-| casting | Barry Moss |
-| company manager | Maurice Schaded |
-| general manager | Jose Véga |
-| press representative | Howard Atlee |
 | producer | James Lipton Productions |
 | producer (in association with) | Ron Dante |
 
@@ -429,8 +458,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| Company Manager | Maurice Schaded |
+| General Manager | Emanuel Azenberg, Jose Véga |
+| Press Representative | Howard Atlee |
 | Production Stage Manager | David Taylor |
 | Stage Manager | Joseph DePauw |
+| advertising | J Walter Thompson |
+| casting | Barry Moss |
+| company manager | Maurice Schaded |
+| general manager | Jose Véga |
+| press representative | Howard Atlee |
 | production stage manager | David Taylor |
 | stage manager | Joseph DePauw |
 

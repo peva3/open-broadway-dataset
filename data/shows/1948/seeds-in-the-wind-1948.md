@@ -180,6 +180,15 @@ people:
       name: "Harald Bromley"
       person_id: "43151"
   crew:
+    - role: "general manager"
+      name: "Al Rosen"
+      person_id: "1666"
+    - role: "general press representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "company press representative"
+      name: "Dick Williams"
+      person_id: "23544"
     - role: "assistant stage manager"
       name: "Oakley Bailey"
       person_id: "85638"
@@ -192,6 +201,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Oakley Bailey"
       person_id: "85638"
+    - role: "General Manager"
+      name: "Al Rosen"
+      person_id: "1666"
+    - role: "General Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Company Press Representative"
+      name: "Dick Williams"
+      person_id: "23544"
+    - role: "Company Press Representative"
+      name: "Michael O'Shea"
+      person_id: "79027"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -330,13 +351,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Press Representative | Dick Williams, Michael O'Shea |
-| General Manager | Al Rosen |
-| General Press Representative | Bill Doll |
 | Producer | Eunice Healey, Harald Bromley |
-| company press representative | Dick Williams |
-| general manager | Al Rosen |
-| general press representative | Bill Doll |
 | producer | Eunice Healey |
 
 ## Stage Crew
@@ -344,8 +359,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Oakley Bailey |
+| Company Press Representative | Dick Williams, Michael O'Shea |
+| General Manager | Al Rosen |
+| General Press Representative | Bill Doll |
 | Stage Manager | Thelma Chandler |
 | assistant stage manager | Oakley Bailey |
+| company press representative | Dick Williams |
+| general manager | Al Rosen |
+| general press representative | Bill Doll |
 | stage manager | Thelma Chandler |
 
 ## Orchestra

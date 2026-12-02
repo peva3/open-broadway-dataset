@@ -478,12 +478,24 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "associate general manager"
+      name: "Greg Backstrom"
+      person_id: "41875"
     - role: "stage manager"
       name: "Jon Krause"
       person_id: "59039"
     - role: "house manager"
       name: "LaConya Robinson"
       person_id: "64466"
+    - role: "company manager"
+      name: "Nichole Larson"
+      person_id: "84633"
+    - role: "roundabout general manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
@@ -493,6 +505,30 @@ people:
     - role: "Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Associate General Manager"
+      name: "Greg Backstrom"
+      person_id: "41875"
+    - role: "Company Manager"
+      name: "Nichole Larson"
+      person_id: "84633"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra:
     - instrument: "oboe, english horn, piccolo, clarinet, alto sax"
       performer: "Andrew Shreeves"
@@ -1196,27 +1232,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Associate General Manager | Greg Backstrom |
-| Company Manager | Nichole Larson |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jessica Johnson, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| associate general manager | Greg Backstrom |
-| company manager | Nichole Larson |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| roundabout general manager | Sydney Davolos |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate General Manager | Greg Backstrom |
+| Company Manager | Nichole Larson |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | William Joseph Barnes |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Jon Krause |
+| associate general manager | Greg Backstrom |
+| company manager | Nichole Larson |
 | house manager | LaConya Robinson |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | William Joseph Barnes |
+| roundabout general manager | Sydney Davolos |
 | stage manager | Jon Krause |
 
 ## Orchestra

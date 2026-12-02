@@ -136,6 +136,15 @@ people:
     - role: "Stage Manager"
       name: "William Whitehead"
       person_id: "111705"
+    - role: "Company Manager"
+      name: "Thomas Kilpatrick"
+      person_id: "104588"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -273,8 +282,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Thomas Kilpatrick |
-| Press Representative | Bill Doll, Bob Ullman |
 | Producer | Huntington Hartford, Stephen Mitchell |
 | producer | Stephen Mitchell |
 
@@ -282,6 +289,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Thomas Kilpatrick |
+| Press Representative | Bill Doll, Bob Ullman |
 | Stage Manager | Paul Foley, William Whitehead |
 | stage manager | Paul A Foley |
 

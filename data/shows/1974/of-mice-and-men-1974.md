@@ -150,6 +150,15 @@ people:
     - role: "Production Stage Manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "General Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "Company Manager"
+      name: "James Mennen"
+      person_id: "51914"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -292,9 +301,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | James Mennen |
-| General Manager | Leonard A Mulhern |
-| General Press Representative | Seymour Krawitz |
 | Producer | Elliot Martin |
 | producer | Elliot Martin |
 | producer (in association with) | Mortimer Levitt |
@@ -303,6 +309,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | James Mennen |
+| General Manager | Leonard A Mulhern |
+| General Press Representative | Seymour Krawitz |
 | Production Stage Manager | Harry Young |
 
 ## Orchestra

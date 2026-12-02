@@ -149,12 +149,39 @@ people:
       name: "Maggie Brohn"
       person_id: "71617"
   crew:
+    - role: "general manager"
+      name: "Baseline Theatrical"
+      person_id: "8650"
     - role: "Production Stage Manager"
       name: "Cynthia Cahill"
       person_id: "20184"
     - role: "Stage Manager"
       name: "Stephen Milosevich"
       person_id: "101349"
+    - role: "Assistant General Manager"
+      name: "Dylan Pager"
+      person_id: "pbp-dylanpager"
+    - role: "Company Manager"
+      name: "James Viggiano"
+      person_id: "52246"
+    - role: "General Press Representative"
+      name: "Rubenstein"
+      person_id: "pbp-rubenstein"
+    - role: "Press Representative"
+      name: "Nicole Suder"
+      person_id: "pbp-nicolesuder"
+    - role: "Press Representative"
+      name: "Alexis Reynolds"
+      person_id: "pbp-alexisreynolds"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -371,22 +398,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
-| Assistant General Manager | Dylan Pager |
-| Company Manager | James Viggiano |
 | Executive Producer | Maggie Brohn |
-| General Press Representative | Rubenstein |
-| Press Representative | Alexis Reynolds, Amy Jacobs, Juliana Hannett, Nicole Suder |
 | Producer | Andrew O'Connor, Atlantic Theater Company, Derren Brown, J.J. Abrams, Jeffrey Seller, Michael Vine, Mirvish Productions, Oliver Roth, Paul Sandler, Spencer B. Ross, Thomas Kail, Vaudeville NY Limited |
-| general manager | Baseline Theatrical |
 | producer | Jeffrey Seller |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Assistant General Manager | Dylan Pager |
+| Company Manager | James Viggiano |
+| General Press Representative | Rubenstein |
+| Press Representative | Alexis Reynolds, Amy Jacobs, Juliana Hannett, Nicole Suder |
 | Production Stage Manager | Cynthia Cahill |
 | Stage Manager | Stephen Milosevich |
+| general manager | Baseline Theatrical |
 
 ## Orchestra
 

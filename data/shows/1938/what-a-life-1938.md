@@ -222,12 +222,24 @@ people:
       name: "George Abbott"
       person_id: "38274"
   crew:
+    - role: "press representative"
+      name: "Barclay McCarty"
+      person_id: "8439"
+    - role: "business manager"
+      name: "Carl Fisher"
+      person_id: "14270"
     - role: "stage manager"
       name: "George W Smith"
       person_id: "39569"
     - role: "Stage Manager"
       name: "George W Smith"
       person_id: "39569"
+    - role: "Business Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Press Representative"
+      name: "Barclay McCarty"
+      person_id: "8439"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -398,18 +410,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Carl Fisher |
-| Press Representative | Barclay McCarty |
 | Producer | George Abbott |
-| business manager | Carl Fisher |
-| press representative | Barclay McCarty |
 | producer | George Abbott |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Carl Fisher |
+| Press Representative | Barclay McCarty |
 | Stage Manager | George W Smith |
+| business manager | Carl Fisher |
+| press representative | Barclay McCarty |
 | stage manager | George W Smith |
 
 ## Orchestra

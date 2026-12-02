@@ -299,9 +299,15 @@ people:
       name: "Erlanger Productions, Inc."
       person_id: "pbp-erlangerproductionsinc"
   crew:
+    - role: "general manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
     - role: "stage manager"
       name: "Edwin Saulpaugh"
       person_id: "28575"
+    - role: "press representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
     - role: "assistant stage manager"
       name: "William Torpey"
       person_id: "111612"
@@ -311,6 +317,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Torpey"
       person_id: "111612"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Press Representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
   orchestra:
     - instrument: "flute - saxophone"
       performer: "Ben Gaskins"
@@ -605,11 +617,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Erlanger Productions, Inc. |
-| General Manager | Ben A Boyar |
-| Press Representative | Howard S Benedict |
 | Producer | Max Gordon |
-| general manager | Ben A Boyar |
-| press representative | Howard S Benedict |
 | producer (in association with) | Inc. Erlanger Productions |
 
 ## Stage Crew
@@ -617,8 +625,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Torpey |
+| General Manager | Ben A Boyar |
+| Press Representative | Howard S Benedict |
 | Stage Manager | Edwin Saulpaugh |
 | assistant stage manager | William Torpey |
+| general manager | Ben A Boyar |
+| press representative | Howard S Benedict |
 | stage manager | Edwin Saulpaugh |
 
 ## Orchestra

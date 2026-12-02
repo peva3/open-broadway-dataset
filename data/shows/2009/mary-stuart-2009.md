@@ -371,18 +371,63 @@ people:
       name: "Chase Mishkin"
       person_id: "17432"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "casting (uk)"
+      name: "Anne McNulty"
+      person_id: "5872"
     - role: "production stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Brandon Kahn"
       person_id: "12658"
+    - role: "casting associate"
+      name: "Camille Hickman"
+      person_id: "14083"
+    - role: "casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Barclay Stiff"
       person_id: "8440"
     - role: "Stage Manager"
       name: "Brandon Kahn"
       person_id: "12658"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "Donmar Warehouse Casting"
+      name: "Anne McNulty"
+      person_id: "5872"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Sean Free"
+      person_id: "99131"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "General Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "General Press Representative"
+      name: "Rachel Stange"
+      person_id: "pbp-rachelstange"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -866,19 +911,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Daniel Swee |
-| Company Manager | Sean Free |
-| Donmar Warehouse Casting | Anne McNulty |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jim Byk, Rachel Stange |
 | Producer | Arielle Tepper, Barbara Whitman, CarlWend Productions, Caro Newling, Chase Mishkin, Daryl Roth, David Binder, Debra Black, James L Nederlander, Jean Doumanian, Matthew Byam Shaw, Neal Street Productions, Ruth Hendel, Scott M. Delman, Spring Sirkin |
-| advertising | Inc. Spotco |
-| casting | Daniel Swee |
-| casting (uk) | Anne McNulty |
-| casting associate | Camille Hickman |
-| general manager | Ltd. 101 Productions |
-| general press representative | Boneau  Bryan Brown |
 | producer | Barbara Whitman |
 | producer (original) | The Donmar Warehouse |
 
@@ -886,8 +919,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Daniel Swee |
+| Company Manager | Sean Free |
+| Donmar Warehouse Casting | Anne McNulty |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jim Byk, Rachel Stange |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Brandon Kahn |
+| advertising | Inc. Spotco |
+| casting | Daniel Swee |
+| casting (uk) | Anne McNulty |
+| casting associate | Camille Hickman |
+| general manager | Ltd. 101 Productions |
+| general press representative | Boneau  Bryan Brown |
 | production stage manager | Barclay Stiff |
 | stage manager | Brandon Kahn |
 

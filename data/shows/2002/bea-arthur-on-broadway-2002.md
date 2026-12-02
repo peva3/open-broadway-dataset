@@ -79,9 +79,51 @@ people:
       name: "USA OSTAR Theatricals"
       person_id: "106380"
   crew:
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "general manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "marketing"
+      name: "Leanne Schanzer"
+      person_id: "65525"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Sean Free"
+      person_id: "99131"
     - role: "Production Stage Manager"
       name: "Matt Berman"
       person_id: "76551"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "Company Manager"
+      name: "Sean Free"
+      person_id: "99131"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Marketing"
+      name: "Leanne Schanzer"
+      person_id: "65525"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Piano"
       performer: "Billy Goldenberg"
@@ -262,25 +304,25 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Sean Free |
-| General Manager | James Triner, Stuart Thompson Productions |
-| General Press Representative | Barlow Hartman |
-| Marketing | Leanne Schanzer |
-| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
 | Producer | Daryl Roth, M. Beverly Bartner, USA OSTAR Theatricals |
-| advertising | Inc. Spotco |
-| company manager | Sean Free |
-| general manager | James Triner |
-| marketing | Leanne Schanzer |
-| press representative | Barlow Hartman Public Relations |
 | producer | USA OSTAR Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Sean Free |
+| General Manager | James Triner, Stuart Thompson Productions |
+| General Press Representative | Barlow Hartman |
+| Marketing | Leanne Schanzer |
+| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Stage Manager | Matt Berman |
+| advertising | Inc. Spotco |
+| company manager | Sean Free |
+| general manager | James Triner |
+| marketing | Leanne Schanzer |
+| press representative | Barlow Hartman Public Relations |
 
 ## Orchestra
 

@@ -232,15 +232,60 @@ people:
     - role: "production stage manager"
       name: "Bonnie L Becker"
       person_id: "12426"
+    - role: "marketing"
+      name: "Hugh Hysell Communications"
+      person_id: "47681"
     - role: "stage manager"
       name: "J Philip Bassett"
       person_id: "49691"
+    - role: "advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
+    - role: "company manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
     - role: "Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "Casting"
+      name: "Bonnie Grisan"
+      person_id: "12420"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -492,6 +537,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bill Kenwright |
+| producer | Bill Kenwright |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Eliran Murphy Group |
 | Casting | Bonnie Grisan, Pat McCorkle |
 | Company Manager | Kimberly Kelley |
@@ -499,7 +551,8 @@ No guest appearances recorded.
 | General Press Representative | Philip Rinaldi |
 | Marketing | HHC Marketing |
 | Press Representative | Barbara Carroll |
-| Producer | Bill Kenwright |
+| Production Stage Manager | Bonnie L Becker |
+| Stage Manager | J Philip Bassett |
 | advertising | Jon Bierman |
 | casting | Pat McCorkle |
 | company manager | Kimberly Kelley |
@@ -507,14 +560,6 @@ No guest appearances recorded.
 | general manager richards / climan, inc. | Tamar Climan |
 | marketing | Hugh Hysell Communications |
 | press representative | Philip+Rinaldi+Publicity |
-| producer | Bill Kenwright |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Bonnie L Becker |
-| Stage Manager | J Philip Bassett |
 | production stage manager | Bonnie L Becker |
 | stage manager | J Philip Bassett |
 

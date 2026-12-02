@@ -347,9 +347,18 @@ people:
       name: "Gene Messinger"
       person_id: "37993"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Alpert  LeVine"
+      person_id: "4025"
     - role: "assistant stage manager"
       name: "Gerard Campbell"
       person_id: "40028"
+    - role: "company manager"
+      name: "James Kimo Gerald"
+      person_id: "51753"
     - role: "stage manager"
       name: "Robert Charles"
       person_id: "93870"
@@ -365,6 +374,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gerard Campbell"
       person_id: "40028"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Company Manager"
+      name: "James Kimo Gerald"
+      person_id: "51753"
+    - role: "Press Representative"
+      name: "Alpert  LeVine"
+      person_id: "4025"
+    - role: "Press Representative"
+      name: "Mark Goldstaub"
+      person_id: "74639"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -540,14 +561,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Gene Messinger, Herb Hugel |
-| Company Manager | James Kimo Gerald |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| Press Representative | Alpert  LeVine, Mark Goldstaub |
 | Producer | Anita MacShane, Arch Nadler, Urban Arts Theatre |
 | associate producer | Gene Messinger |
-| company manager | James Kimo Gerald |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Alpert  LeVine |
 | producer | Urban Arts Theatre |
 
 ## Stage Crew
@@ -555,9 +570,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Gerard Campbell |
+| Company Manager | James Kimo Gerald |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| Press Representative | Alpert  LeVine, Mark Goldstaub |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Robert Charles |
 | assistant stage manager | Gerard Campbell |
+| company manager | James Kimo Gerald |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Alpert  LeVine |
 | production stage manager | Robert L Borod |
 | stage manager | Robert Charles |
 

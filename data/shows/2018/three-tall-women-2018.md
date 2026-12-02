@@ -277,6 +277,12 @@ people:
       name: "Tom Ishizuka"
       person_id: "pbp-tomishizuka"
   crew:
+    - role: "general manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -286,6 +292,24 @@ people:
     - role: "Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Company Manager"
+      name: "Mike McLinden"
+      person_id: "pbp-mikemclinden"
+    - role: "Assistant Company Manager"
+      name: "Dylan Glen"
+      person_id: "pbp-dylanglen"
+    - role: "General Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Advertising"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -765,27 +789,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
-| Assistant Company Manager | Dylan Glen |
 | Associate Producer | Jillian Robbins, Tom Ishizuka |
-| Casting | Caparelliotis Casting |
-| Company Manager | Mike McLinden |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Press Representative | Sam+Rudy+Media+Relations |
-| Press Representative | Jim Byk |
 | Producer | Barry Diller, Benjamin Lowy &amp; Adrian Salpeter, Candy Spelling, David Mirvish, Diana DiMenna, Eli Bush, Eric Falkenstein, Gabrielle Palitz, James L Nederlander, Jamie deRoy, Jason Blum, Jay Alix &amp; Una Jackman, John Gore Organization, Len Blavatnik, Patty Baker, Peter May, Richard Winkler, Rosalind Productions, Inc., Scott Rudin, Ted Snowdon, Universal Theatrical Group, Wendy Federman &amp; Heni Koenigsberg |
 | associate producer | Jillian Robbins |
 | executive producer | Sue Wagner |
-| general manager | Joey+Parnes+Productions |
 | producer | Richard Winkler |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Dylan Glen |
+| Casting | Caparelliotis Casting |
+| Company Manager | Mike McLinden |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Press Representative | Jim Byk |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Lisa Buxbaum |
+| general manager | Joey+Parnes+Productions |
 
 ## Orchestra
 

@@ -428,6 +428,12 @@ people:
       name: "Will Aronson &amp; Hue Park"
       person_id: "pbp-willaronsonamphuepark"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
     - role: "Production Stage Manager"
       name: "Justin Scribner"
       person_id: "61599"
@@ -440,6 +446,33 @@ people:
     - role: "Tech Assistant Stage Manager"
       name: "Karlie Teruya"
       person_id: "pbp-karlieteruya"
+    - role: "Company Manager"
+      name: "Marc Borsak"
+      person_id: "71983"
+    - role: "Assistant Company Manager"
+      name: "Marcus Alan Wynn"
+      person_id: "pbp-marcusalanwynn"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Chaliece Dillon"
+      person_id: "pbp-chaliecedillon"
+    - role: "Press Representative"
+      name: "Nina Chae-Gordon"
+      person_id: "pbp-ninachaegordon"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Advertising"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Stage Manager"
       name: "Joanne Pan"
       person_id: "pbp-joannepan"
@@ -455,6 +488,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Karlie Teruya"
       person_id: "pbp-karlieteruya"
+    - role: "Company Manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
+    - role: "Company Manager"
+      name: "Brian Tucker"
+      person_id: "pbp-briantucker"
+    - role: "Press Representative"
+      name: "Alex Hudome"
+      person_id: "pbp-alexhudome"
+    - role: "Press Representative"
+      name: "Ashlyn Fitch"
+      person_id: "pbp-ashlynfitch"
   orchestra:
     - instrument: "Woodwinds"
       performer: "Rick Heckman"
@@ -1867,22 +1912,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Marcus Alan Wynn |
 | Associate Producer | Glass Half Full Productions |
-| Casting | Craig Burns, The Telsey Office |
-| Company Manager | Brian Tucker, Cathy Kwon, Marc Borsak |
-| Digital Advertising | Situation Interactive |
 | Executive Producer | Allan Williams |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alana Karpoff, Alex Hudome, Ashlyn Fitch, Chaliece Dillon, Matt Polk, Nina Chae-Gordon |
 | Producer | Adam Zotovich, Ali Daylami, At Rise Creative, Brad Blume, Brandon J. Schwartz, Broadway Strategic Return Fund, Clarissa Cueva, Curt Cronin, Darren Criss, Diego Kolankowsky, Fahs Productions, Grace Street Creative Group, Greg &amp; Lisa Love, Greg Field, Hugo Six, Hunter Arnold, Ira Pittelman, Jacob Stuckelman &amp; John Albert Harris, James L Nederlander, Jayne Baron Sherman, Jeffrey Richards, John Gore Organization, Kaplan-Gopal-MMC, Kayla Greenspan, Kent Knudsen, Louise L. Gund, Maia Kayla Glasman, Mark S. Golub &amp; David S. Golub, Michael Patrick &amp; Paul Gavriani, NHN Link Corporation, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Patrick W. Jones, Rebecca Gold, Ruth Hendel, Salmira Productions, Spencer B. Ross, Takonkiet Viravan, The Shubert Organization, Will Aronson &amp; Hue Park, Willette &amp; Manny Klausner, Wooran Foundation, Yonge Street Theatricals, You Should Smile More Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Marcus Alan Wynn |
 | Assistant Stage Manager | Joanne Pan, Karlie Teruya, Plato Seto, Veronica Lee |
+| Casting | Craig Burns, The Telsey Office |
+| Company Manager | Brian Tucker, Cathy Kwon, Marc Borsak |
+| Digital Advertising | Situation Interactive |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alana Karpoff, Alex Hudome, Ashlyn Fitch, Chaliece Dillon, Matt Polk, Nina Chae-Gordon |
 | Production Stage Manager | Justin Scribner |
 | Stage Manager | Joanne Pan, Plato Seto, Sarah G. Harris |
 | Tech Assistant Stage Manager | Karlie Teruya |

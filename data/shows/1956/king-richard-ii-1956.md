@@ -434,6 +434,18 @@ people:
     - role: "stage manager"
       name: "John Wayne"
       person_id: "58799"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "general press representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
+    - role: "associate press representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
+    - role: "company manager"
+      name: "Roy Jones"
+      person_id: "96558"
     - role: "Stage Manager"
       name: "John Wayne"
       person_id: "58799"
@@ -446,6 +458,24 @@ people:
     - role: "Old Vic Theatre Production Manager"
       name: "J.A. Titcombe"
       person_id: "pbp-jatitcombe"
+    - role: "Company Manager"
+      name: "Roy Jones"
+      person_id: "96558"
+    - role: "General Press Representative"
+      name: "Patrick Ide"
+      person_id: "pbp-patrickide"
+    - role: "Old Vic Theatre Publicity Manager"
+      name: "Patrick Ide"
+      person_id: "pbp-patrickide"
+    - role: "General Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
+    - role: "Associate Press Representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -623,17 +653,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Associate Press Representative | Michael Sweeley |
-| Company Manager | Roy Jones |
-| General Press Representative | Martin Feinstein, Patrick Ide |
-| Old Vic Theatre Publicity Manager | Patrick Ide |
 | Original Producer | The Old Vic Theatre |
 | Producer | Arts Council of Great Britain, Old Vic Trust, Ltd. |
-| advertising | Lawrence Weiner |
-| associate press representative | Michael Sweeley |
-| company manager | Roy Jones |
-| general press representative | Martin Feinstein |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Old Vic |
 
@@ -641,10 +662,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Joe Scott Parkinson |
+| Associate Press Representative | Michael Sweeley |
+| Company Manager | Roy Jones |
+| General Press Representative | Martin Feinstein, Patrick Ide |
 | Old Vic Theatre Production Manager | J.A. Titcombe |
+| Old Vic Theatre Publicity Manager | Patrick Ide |
 | Stage Manager | Elizabeth Butterfield, John Wayne |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Joe Scott Parkinson |
+| associate press representative | Michael Sweeley |
+| company manager | Roy Jones |
+| general press representative | Martin Feinstein |
 | stage manager | John Wayne |
 
 ## Orchestra

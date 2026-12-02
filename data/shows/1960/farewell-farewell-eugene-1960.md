@@ -125,6 +125,9 @@ people:
       name: "Ronald Rawson"
       person_id: "95799"
   crew:
+    - role: "press representative"
+      name: "Bob Ullman"
+      person_id: "12171"
     - role: "stage manager"
       name: "Frank Hamilton"
       person_id: "35530"
@@ -137,6 +140,9 @@ people:
     - role: "Stage Manager"
       name: "Frank Hamilton"
       person_id: "35530"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -268,17 +274,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bob Ullman |
 | Producer | Ronald Rawson |
-| press representative | Bob Ullman |
 | producer | Ronald Rawson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bob Ullman |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Frank Hamilton |
+| press representative | Bob Ullman |
 | production stage manager | Frederic de Wilde |
 | stage manager | Frank Hamilton |
 

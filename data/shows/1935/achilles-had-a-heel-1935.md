@@ -353,6 +353,9 @@ people:
     - role: "assistant stage manager"
       name: "Herbert Treitel"
       person_id: "46740"
+    - role: "business manager"
+      name: "Richard Highley"
+      person_id: "92819"
     - role: "Stage Manager"
       name: "Edwin Cushman"
       person_id: "28462"
@@ -362,6 +365,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Herbert Treitel"
       person_id: "46740"
+    - role: "Business Manager"
+      name: "Richard Highley"
+      person_id: "92819"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -522,9 +528,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Richard Highley |
 | Producer | Walter Hampden |
-| business manager | Richard Highley |
 | producer | Walter Hampden |
 
 ## Stage Crew
@@ -532,8 +536,10 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Herbert Treitel, Jack Lescoulie |
+| Business Manager | Richard Highley |
 | Stage Manager | Edwin Cushman |
 | assistant stage manager | Herbert Treitel |
+| business manager | Richard Highley |
 | stage manager | Edwin Cushman |
 
 ## Orchestra

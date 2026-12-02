@@ -53,9 +53,15 @@ people:
     - role: "stage manager"
       name: "Lee Kahrs"
       person_id: "65638"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Stage Manager"
       name: "Lee Kahrs"
       person_id: "65638"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -189,15 +195,15 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Original Production Producer | Joseph Papp |
-| advertising | Inc. Serino Coyne |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Stage Manager | Lee Kahrs |
+| advertising | Inc. Serino Coyne |
 | stage manager | Lee Kahrs |
 
 ## Orchestra

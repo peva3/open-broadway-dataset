@@ -403,18 +403,45 @@ people:
       name: "Lauren Mitchell"
       person_id: "65083"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
     - role: "production stage manager"
       name: "Julia P Jones"
       person_id: "61008"
     - role: "production manager"
       name: "Kai Brothers"
       person_id: "61690"
+    - role: "casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
+    - role: "company manager"
+      name: "Marc Borsak"
+      person_id: "71983"
+    - role: "press associate"
+      name: "Martine Sainvil"
+      person_id: "75400"
     - role: "stage manager"
       name: "Matthew Lacey"
       person_id: "76722"
     - role: "assistant stage manager"
       name: "Peggy A Taphorn"
       person_id: "88465"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "Robbie The Stockfish / Business Man #1"
+      name: "Victor W Hawks"
+      person_id: "107261"
+    - role: "Billy Boy Bill / Business Man #2"
+      name: "Lawrence Street"
+      person_id: "65392"
     - role: "Production Manager"
       name: "Tech Production Services, Inc."
       person_id: "pbp-techproductionservicesinc"
@@ -430,12 +457,51 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joe Bowerman"
       person_id: "56246"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
+    - role: "Casting"
+      name: "Cindi Rush"
+      person_id: "pbp-cindirush"
+    - role: "Company Manager"
+      name: "Marc Borsak"
+      person_id: "71983"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Martine Sainvil"
+      person_id: "75400"
+    - role: "Marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Assistant Stage Manager"
       name: "Peggy Taphorn"
       person_id: "pbp-peggytaphorn"
     - role: "Assistant Stage Manager"
       name: "Tanya Gillette"
       person_id: "pbp-tanyagillette"
+    - role: "Company Manager"
+      name: "J Anthony Magner"
+      person_id: "49251"
+    - role: "Associate Company Manager"
+      name: "Adam J Miller"
+      person_id: "788"
   orchestra:
     - instrument: "tenor trombone, euphonium"
       performer: "Ben Herrington"
@@ -1787,23 +1853,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Adam J Miller |
-| Billy Boy Bill / Business Man #2 | Lawrence Street |
-| Casting | Cindi Rush, Jay Binder, Laura Stanczyk |
-| Company Manager | J Anthony Magner, Marc Borsak |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Dodger Marketing |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Jim Byk, Martine Sainvil |
 | Producer | Lauren Mitchell, The Araca Group, The+Dodgers, TheatreDreams, Inc. |
-| Robbie The Stockfish / Business Man #1 | Victor W Hawks |
-| advertising | Inc. Serino Coyne |
-| casting | Laura Stanczyk |
-| company manager | Marc Borsak |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Dodger Marketing |
-| press associate | Martine Sainvil |
-| press representative | Boneau  Bryan Brown |
 | producer | The Araca Group |
 | producer (in association with) | Lauren Mitchell |
 
@@ -1811,12 +1861,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Joe Bowerman, Peggy Taphorn, Tanya Gillette |
+| Associate Company Manager | Adam J Miller |
 | Associate Production Manager | Carrie Silverstein |
+| Billy Boy Bill / Business Man #2 | Lawrence Street |
+| Casting | Cindi Rush, Jay Binder, Laura Stanczyk |
+| Company Manager | J Anthony Magner, Marc Borsak |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Jim Byk, Martine Sainvil |
 | Production Manager | Tech Production Services, Inc. |
 | Production Stage Manager | Julia P Jones |
+| Robbie The Stockfish / Business Man #1 | Victor W Hawks |
 | Stage Manager | Matthew Lacey |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Peggy A Taphorn |
+| casting | Laura Stanczyk |
+| company manager | Marc Borsak |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Dodger Marketing |
+| press associate | Martine Sainvil |
+| press representative | Boneau  Bryan Brown |
 | production manager | Kai Brothers |
 | production stage manager | Julia P Jones |
 | stage manager | Matthew Lacey |

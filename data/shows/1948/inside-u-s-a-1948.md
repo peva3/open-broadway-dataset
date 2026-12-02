@@ -809,9 +809,18 @@ people:
       name: "Arthur Schwartz"
       person_id: "7290"
   crew:
+    - role: "company manager"
+      name: "Abe Cohen"
+      person_id: "555"
     - role: "production stage manager"
       name: "Alan Anderson"
       person_id: "1747"
+    - role: "associate press representative"
+      name: "Mary Ward"
+      person_id: "76325"
+    - role: "general press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "stage manager"
       name: "Randell Henderson"
       person_id: "91313"
@@ -827,6 +836,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Walter N Kapp"
       person_id: "109221"
+    - role: "Company Manager"
+      name: "Abe Cohen"
+      person_id: "555"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Associate Press Representative"
+      name: "Mary Ward"
+      person_id: "76325"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1158,22 +1176,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Mary Ward |
-| Company Manager | Abe Cohen |
-| General Press Representative | Nat N Dorfman |
 | Producer | Arthur Schwartz |
-| associate press representative | Mary Ward |
-| company manager | Abe Cohen |
-| general press representative | Nat Dorfman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Walter N Kapp |
+| Associate Press Representative | Mary Ward |
+| Company Manager | Abe Cohen |
+| General Press Representative | Nat N Dorfman |
 | Production Stage Manager | Alan Anderson |
 | Stage Manager | Randell Henderson |
 | assistant stage manager | Walter N Kapp |
+| associate press representative | Mary Ward |
+| company manager | Abe Cohen |
+| general press representative | Nat Dorfman |
 | production stage manager | Alan Anderson |
 | stage manager | Randell Henderson |
 

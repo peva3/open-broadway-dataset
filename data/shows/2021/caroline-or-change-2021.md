@@ -517,6 +517,18 @@ people:
       name: "Nine Stories"
       person_id: "pbp-ninestories"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Jillian Cimini"
+      person_id: "55422"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
     - role: "Production Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
@@ -526,6 +538,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jhanaë K-C Bonnick"
       person_id: "pbp-jhanaekcbonnick"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Chaliece Dillon"
+      person_id: "pbp-chaliecedillon"
+    - role: "General Manager, Roundabout Theatre Company"
+      name: "Sydney Beers"
+      person_id: "102516"
   orchestra:
     - instrument: "Keyboard"
       performer: "Annastasia Victory"
@@ -992,11 +1028,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Carrie Gardner, Jillian Cimini, Jim Carnahan, Stephen Kopel |
-| Company Manager | Penelope Daulton |
-| General Manager, Roundabout Theatre Company | Sydney Beers |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Producer | ATG Entertainment, Benjamin Lowy Productions, Caiola Productions/Willette &amp; Manny Klausner, Chambers-D’Angora/Joseph &amp; Alyson Graci, Gavin Kalin Productions, Glass Half Full Productions, Hunter Arnold, Lot's Wife, Nine Stories, Roundabout Theatre Company |
 
 ## Stage Crew
@@ -1004,6 +1035,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jhanaë K-C Bonnick |
+| Casting | Carrie Gardner, Jillian Cimini, Jim Carnahan, Stephen Kopel |
+| Company Manager | Penelope Daulton |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Pat Sosnow |
 | Stage Manager | Jereme Kyle Lewis |
 

@@ -155,6 +155,18 @@ people:
     - role: "stage manager"
       name: "Joseph Bernard"
       person_id: "59422"
+    - role: "press representative"
+      name: "Mary Ward"
+      person_id: "76325"
+    - role: "company manager"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "production stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -167,6 +179,24 @@ people:
     - role: "Stage Manager"
       name: "Joseph Bernard"
       person_id: "59422"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "Mary Ward"
+      person_id: "76325"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -329,24 +359,24 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Victor Samrock |
-| Casting | Terry Fay |
-| Company Manager | Richard Seader |
-| General Manager | Victor Samrock |
-| Press Representative | Lewis Harmon, Mary Ward, Sol Jacobson |
 | Producer | Frederick Brisson |
-| casting | Terry Fay |
-| company manager | Richard Seader |
-| general manager | Victor Samrock |
-| press representative | Mary Ward |
 | producer | Frederick Brisson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | Richard Seader |
+| General Manager | Victor Samrock |
+| Press Representative | Lewis Harmon, Mary Ward, Sol Jacobson |
 | Production Manager | Fred Hebert |
 | Production Stage Manager | Wayne Carson |
 | Stage Manager | Joseph Bernard |
+| casting | Terry Fay |
+| company manager | Richard Seader |
+| general manager | Victor Samrock |
+| press representative | Mary Ward |
 | production manager | Fred Hebert |
 | production stage manager | Wayne Carson |
 | stage manager | Joseph Bernard |

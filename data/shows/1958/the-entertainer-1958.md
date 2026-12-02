@@ -217,9 +217,24 @@ people:
     - role: "stage manager"
       name: "Donald Wilson"
       person_id: "24406"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "company manager"
+      name: "Vince McKnight"
+      person_id: "107382"
     - role: "Production Stage Manager"
       name: "Neil C Hartley"
       person_id: "84107"
@@ -232,6 +247,27 @@ people:
     - role: "Stage Manager"
       name: "Roland Bull"
       person_id: "95484"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Vince McKnight"
+      person_id: "107382"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -433,17 +469,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Company Manager | Vince McKnight |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | David Merrick |
-| advertising | Fred Golden |
-| company manager | Vince McKnight |
-| general manager | Jack Schlissel |
-| general press representative | Harvey B Sabinson |
-| press representative | Sol Jacobson |
 | producer | David Merrick |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -451,8 +477,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Neil C Hartley |
 | Stage Manager | Ben Janney, Don Wilson, Roland Bull |
+| advertising | Fred Golden |
+| company manager | Vince McKnight |
+| general manager | Jack Schlissel |
+| general press representative | Harvey B Sabinson |
+| press representative | Sol Jacobson |
 | production stage manager | Neil Hartley |
 | stage manager | Donald Wilson |
 

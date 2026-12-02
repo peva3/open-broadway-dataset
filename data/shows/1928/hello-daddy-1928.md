@@ -491,12 +491,24 @@ people:
       name: "Lew M Fields"
       person_id: "66959"
   crew:
+    - role: "general manager"
+      name: "Leon Spachner"
+      person_id: "66276"
     - role: "stage manager"
       name: "Murray Jay Queen"
       person_id: "83041"
+    - role: "general press representative"
+      name: "Robert Reud"
+      person_id: "94727"
     - role: "Stage Manager"
       name: "Murray Jay Queen"
       person_id: "83041"
+    - role: "General Manager"
+      name: "Leon Spachner"
+      person_id: "66276"
+    - role: "General Press Representative"
+      name: "Robert Reud"
+      person_id: "94727"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -683,18 +695,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Leon Spachner |
-| General Press Representative | Robert Reud |
 | Producer | Lew M Fields |
-| general manager | Leon Spachner |
-| general press representative | Robert Reud |
 | producer | Lew M Fields |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Leon Spachner |
+| General Press Representative | Robert Reud |
 | Stage Manager | Murray Jay Queen |
+| general manager | Leon Spachner |
+| general press representative | Robert Reud |
 | stage manager | Murray Jay Queen |
 
 ## Orchestra

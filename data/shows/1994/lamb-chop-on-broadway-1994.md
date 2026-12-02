@@ -162,6 +162,12 @@ people:
       name: "Shari Lewis"
       person_id: "99508"
   crew:
+    - role: "general manager"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "press representative"
+      name: "Richard Gersh"
+      person_id: "92759"
     - role: "production stage manager"
       name: "Thom Schilling"
       person_id: "104313"
@@ -174,6 +180,15 @@ people:
     - role: "Stage Manager"
       name: "Todd Gajdusek"
       person_id: "105224"
+    - role: "General Manager"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Press Representative"
+      name: "Richard Gersh"
+      person_id: "92759"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -314,19 +329,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Elizabeth I McCann, Roy Gabay |
-| Press Representative | Richard Gersh |
 | Producer | James L Nederlander, James M Nederlander, Jim Golden, Shari Lewis |
-| general manager | Elizabeth I McCann |
-| press representative | Richard Gersh |
 | producer | James L Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Elizabeth I McCann, Roy Gabay |
+| Press Representative | Richard Gersh |
 | Production Stage Manager | Thom Schilling |
 | Stage Manager | Todd Gajdusek |
+| general manager | Elizabeth I McCann |
+| press representative | Richard Gersh |
 | production stage manager | Thom Schilling |
 | stage manager | Todd Gajdusek |
 

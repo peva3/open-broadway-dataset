@@ -217,18 +217,36 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
+    - role: "general manager"
+      name: "J Charles Gilbert"
+      person_id: "49325"
+    - role: "casting consultant"
+      name: "Jane Broder"
+      person_id: "52490"
     - role: "production stage manager"
       name: "John Paul"
       person_id: "58315"
     - role: "assistant stage manager"
       name: "Joseph Leon"
       person_id: "59762"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Production Stage Manager"
       name: "John Paul"
       person_id: "58315"
     - role: "Assistant Stage Manager"
       name: "Joseph Leon"
       person_id: "59762"
+    - role: "Casting Consultant"
+      name: "Jane Broder"
+      person_id: "52490"
+    - role: "General Manager"
+      name: "J Charles Gilbert"
+      person_id: "49325"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -394,13 +412,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting Consultant | Jane Broder |
-| General Manager | J Charles Gilbert |
-| Press Representative | Richard Maney |
 | Producer | Roger L Stevens |
-| casting consultant | Jane Broder |
-| general manager | J Charles Gilbert |
-| press representative | Richard Maney |
 | producer | Roger L Stevens |
 
 ## Stage Crew
@@ -408,8 +420,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Joseph Leon |
+| Casting Consultant | Jane Broder |
+| General Manager | J Charles Gilbert |
+| Press Representative | Richard Maney |
 | Production Stage Manager | John Paul |
 | assistant stage manager | Joseph Leon |
+| casting consultant | Jane Broder |
+| general manager | J Charles Gilbert |
+| press representative | Richard Maney |
 | production stage manager | John Paul |
 
 ## Orchestra

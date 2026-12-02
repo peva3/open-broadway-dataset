@@ -157,6 +157,9 @@ people:
     - role: "production stage manager"
       name: "Bill Ross"
       person_id: "11259"
+    - role: "press representative"
+      name: "George Ross"
+      person_id: "39330"
     - role: "stage manager"
       name: "Perry Bruskin"
       person_id: "88929"
@@ -166,6 +169,15 @@ people:
     - role: "Stage Manager"
       name: "Perry Bruskin"
       person_id: "88929"
+    - role: "General Manager"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Press Representative"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -309,10 +321,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | John H. Del Bondio |
-| Press Representative | George Ross, Madelin Blitzstein |
 | Producer | Shepard Traube |
-| press representative | George Ross |
 | producer | Shepard Traube |
 | producer (in association with) | Stephen W Sharmat |
 
@@ -320,8 +329,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | John H. Del Bondio |
+| Press Representative | George Ross, Madelin Blitzstein |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Perry Bruskin |
+| press representative | George Ross |
 | production stage manager | Bill Ross |
 | stage manager | Perry Bruskin |
 

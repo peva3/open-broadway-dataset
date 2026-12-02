@@ -215,9 +215,15 @@ people:
     - role: "stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "Stage Manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -367,9 +373,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Nat N Dorfman |
 | Producer | Dore Schary, The Theatre Guild |
-| press representative | Nat Dorfman |
 | producer | Dore Schary |
 | producer (by arrangement with) | Herbert Brodkin |
 
@@ -377,7 +381,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Nat N Dorfman |
 | Stage Manager | Harry Young |
+| press representative | Nat Dorfman |
 | stage manager | Harry Young |
 
 ## Orchestra

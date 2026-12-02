@@ -215,9 +215,21 @@ people:
       name: "Thelma Holt"
       person_id: "104036"
   crew:
+    - role: "associate company manager"
+      name: "Eric Muratalla"
+      person_id: "31212"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "general press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
     - role: "production stage manager"
       name: "Sally J Jacobs"
       person_id: "97938"
+    - role: "general manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
     - role: "stage manager"
       name: "Tom Santopietro"
       person_id: "105598"
@@ -227,6 +239,24 @@ people:
     - role: "Stage Manager"
       name: "Tom Santopietro"
       person_id: "105598"
+    - role: "U. S. Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "Casting"
+      name: "Tim Sutton"
+      person_id: "105003"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Associate Company Manager"
+      name: "Eric Muratalla"
+      person_id: "31212"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -685,18 +715,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Associate Company Manager | Eric Muratalla |
-| Casting | Tim Sutton |
-| General Manager | Stuart Thompson Productions |
-| General Press Representative | Philip+Rinaldi+Publicity |
 | London Producer | Thelma Holt |
 | Producer | Bill Kenwright |
-| U. S. Casting | Pat McCorkle |
-| advertising | Grey Entertainment & Media |
-| associate company manager | Eric Muratalla |
-| general manager | Stuart Thompson Productions |
-| general press representative | Philip+Rinaldi+Publicity |
 | producer | Bill Kenwright |
 | producer (in association with) | Thelma Holt |
 
@@ -704,8 +724,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Company Manager | Eric Muratalla |
+| Casting | Tim Sutton |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Philip+Rinaldi+Publicity |
 | Production Stage Manager | Sally Jacobs |
 | Stage Manager | Tom Santopietro |
+| U. S. Casting | Pat McCorkle |
+| advertising | Grey Entertainment & Media |
+| associate company manager | Eric Muratalla |
+| general manager | Stuart Thompson Productions |
+| general press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Sally J Jacobs |
 | stage manager | Tom Santopietro |
 

@@ -199,15 +199,36 @@ people:
     - role: "stage manager"
       name: "Arthur Marlowe"
       person_id: "7171"
+    - role: "casting"
+      name: "Bettina Cerf"
+      person_id: "10439"
     - role: "assistant stage manager"
       name: "Clement Fowler"
       person_id: "18962"
+    - role: "press representative"
+      name: "Joseph Heidt"
+      person_id: "59664"
+    - role: "company manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
     - role: "Stage Manager"
       name: "Arthur Marlowe"
       person_id: "7171"
     - role: "Assistant Stage Manager"
       name: "Clement Fowler"
       person_id: "18962"
+    - role: "Casting"
+      name: "Bettina Cerf"
+      person_id: "10439"
+    - role: "Company Manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
+    - role: "Press Representative"
+      name: "Joseph Heidt"
+      person_id: "90523"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -351,13 +372,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Bettina Cerf |
-| Company Manager | Lawrence Farrell |
-| Press Representative | Joseph Heidt, Reginald Denenholz |
 | Producer | The Theatre Guild |
-| casting | Bettina Cerf |
-| company manager | Lawrence Farrell |
-| press representative | Joseph Heidt |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Ltd. H.m. Tennent |
 
@@ -366,8 +381,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Clement Fowler |
+| Casting | Bettina Cerf |
+| Company Manager | Lawrence Farrell |
+| Press Representative | Joseph Heidt, Reginald Denenholz |
 | Stage Manager | Arthur Marlowe |
 | assistant stage manager | Clement Fowler |
+| casting | Bettina Cerf |
+| company manager | Lawrence Farrell |
+| press representative | Joseph Heidt |
 | stage manager | Arthur Marlowe |
 
 ## Orchestra

@@ -157,6 +157,12 @@ people:
     - role: "Production Stage Manager"
       name: "Perry Bruskin"
       person_id: "88929"
+    - role: "General Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
+    - role: "General Press Representative"
+      name: "Joel Kudler"
+      person_id: "pbp-joelkudler"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -291,7 +297,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | David P Rothenberg, Joel Kudler |
 | Producer | Michael Ellis |
 | producer | Michael Ellis |
 
@@ -299,6 +304,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | David P Rothenberg, Joel Kudler |
 | Production Stage Manager | Perry Bruskin |
 | production stage manager | Perry Bruskin |
 

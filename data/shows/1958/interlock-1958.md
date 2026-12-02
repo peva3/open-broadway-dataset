@@ -111,6 +111,9 @@ people:
       name: "Walter N Trenerry"
       person_id: "109223"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
     - role: "stage manager"
       name: "Edmund Baylies"
       person_id: "27278"
@@ -120,6 +123,18 @@ people:
     - role: "Stage Manager"
       name: "Maxwell Glanville"
       person_id: "77526"
+    - role: "General Manager"
+      name: "Charles Mooney"
+      person_id: "16758"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -249,17 +264,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Charles Mooney |
-| Press Representative | Bernard Simon, David Powers, Harvey B Sabinson |
 | Producer | Julius Fleischmann, Richard Meyers, Walter N Trenerry |
-| press representative | Bernard Simon |
 | producer | Walter N Trenerry |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Charles Mooney |
+| Press Representative | Bernard Simon, David Powers, Harvey B Sabinson |
 | Stage Manager | Edmund Baylies, Maxwell Glanville |
+| press representative | Bernard Simon |
 | stage manager | Edmund Baylies |
 
 ## Orchestra

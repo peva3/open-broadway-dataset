@@ -260,6 +260,18 @@ people:
     - role: "assistant stage manager"
       name: "Jess Richards"
       person_id: "55086"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "press representative"
+      name: "Les Schecter"
+      person_id: "66609"
+    - role: "company manager"
+      name: "Maurice Winters"
+      person_id: "77252"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
     - role: "stage manager"
       name: "Phil King"
       person_id: "89588"
@@ -272,6 +284,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jess Richards"
       person_id: "55086"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Company Manager"
+      name: "Maurice Winters"
+      person_id: "77252"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Les Schecter"
+      person_id: "66609"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -491,24 +518,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Company Manager | Maurice Winters |
-| General Manager | Morris Jacobs |
-| Press Representative | Frank Goodman, Les Schecter |
 | Producer | Richard Rodgers |
-| advertising | Lawrence Weiner And Associates |
-| company manager | Maurice Winters |
-| general manager | Morris Jacobs |
-| press representative | Les Schecter |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Jess Richards |
+| Company Manager | Maurice Winters |
+| General Manager | Morris Jacobs |
+| Press Representative | Frank Goodman, Les Schecter |
 | Production Stage Manager | Harry Young |
 | Stage Manager | Phil King |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Jess Richards |
+| company manager | Maurice Winters |
+| general manager | Morris Jacobs |
+| press representative | Les Schecter |
 | production stage manager | Harry Young |
 | stage manager | Phil King |
 

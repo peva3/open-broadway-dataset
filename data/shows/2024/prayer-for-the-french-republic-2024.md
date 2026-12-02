@@ -243,6 +243,12 @@ people:
       name: "Barry Grove"
       person_id: "8536"
   crew:
+    - role: "Casting"
+      name: "Kelly Gillespie"
+      person_id: "pbp-kellygillespie"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
     - role: "Production Manager"
       name: "Celeste Lagrotteria"
       person_id: "pbp-celestelagrotteria"
@@ -255,6 +261,33 @@ people:
     - role: "Properties Supervisor"
       name: "Jessica Zivny"
       person_id: "pbp-jessicazivny"
+    - role: "Interim General Manager, Manhattan Theatre Club"
+      name: "Matthew W Krawiec"
+      person_id: "76787"
+    - role: "Associate General Manager"
+      name: "Robert Carroll"
+      person_id: "93858"
+    - role: "Company Manager"
+      name: "Lady del Castillo"
+      person_id: "pbp-ladydelcastillo"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Colleen Donahue"
+      person_id: "pbp-colleendonahue"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -546,20 +579,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | Robert Carroll |
-| Casting | Caparelliotis Casting, Kelly Gillespie |
-| Company Manager | Lady del Castillo |
 | Executive Producer Emeritus, Manhattan Theatre Club | Barry Grove |
-| General Press Representative | Aperture Public Relations |
-| Interim General Manager, Manhattan Theatre Club | Matthew W Krawiec |
-| Press Representative | Amy Kass, Chris Boneau, Colleen Donahue, Michelle Farabaugh |
 | Producer | Manhattan+Theatre+Club |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Robert Carroll |
+| Casting | Caparelliotis Casting, Kelly Gillespie |
+| Company Manager | Lady del Castillo |
+| General Press Representative | Aperture Public Relations |
+| Interim General Manager, Manhattan Theatre Club | Matthew W Krawiec |
+| Press Representative | Amy Kass, Chris Boneau, Colleen Donahue, Michelle Farabaugh |
 | Production Manager | Celeste Lagrotteria |
 | Production Stage Manager | Richard A. Hodge |
 | Properties Supervisor | Jessica Zivny |

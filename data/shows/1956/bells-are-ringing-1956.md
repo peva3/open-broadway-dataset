@@ -752,9 +752,21 @@ people:
     - role: "general stage manager"
       name: "Billy Matthews"
       person_id: "11573"
+    - role: "press representative"
+      name: "Dick Weaver"
+      person_id: "23542"
     - role: "assistant stage manager"
       name: "Fred Smith"
       person_id: "36639"
+    - role: "general press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "general manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "casting"
+      name: "Ruth Frankenstein"
+      person_id: "97158"
     - role: "stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -767,6 +779,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Fred Smith"
       person_id: "36639"
+    - role: "Casting"
+      name: "Ruth Frankenstein"
+      person_id: "97158"
+    - role: "General Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "Press Representative"
+      name: "Max Gendel"
+      person_id: "77334"
     - role: "General Stage Manager"
       name: "Billy Matthews"
       person_id: "11573"
@@ -776,6 +803,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Paul Davis"
       person_id: "87543"
+    - role: "Press Representative"
+      name: "Dick Weaver"
+      person_id: "23542"
+    - role: "Press"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1268,26 +1301,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Ruth Frankenstein |
-| General Manager | Peter Davis |
-| General Press Representative | Nat N Dorfman |
-| Press | Alfred H Tamarin |
-| Press Representative | Dick Weaver, John L Toohey, Max Gendel |
 | Producer | The Theatre Guild |
-| casting | Ruth Frankenstein |
-| general manager | Peter Davis |
-| general press representative | Nat Dorfman |
-| press representative | Dick Weaver |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Fred Smith, Paul Davis |
+| Casting | Ruth Frankenstein |
+| General Manager | Peter Davis |
+| General Press Representative | Nat N Dorfman |
 | General Stage Manager | Billy Matthews, Charles Atkin |
+| Press | Alfred H Tamarin |
+| Press Representative | Dick Weaver, John L Toohey, Max Gendel |
 | Stage Manager | Joseph Dooley, Ruth Mitchell |
 | assistant stage manager | Fred Smith |
+| casting | Ruth Frankenstein |
+| general manager | Peter Davis |
+| general press representative | Nat Dorfman |
 | general stage manager | Billy Matthews |
+| press representative | Dick Weaver |
 | stage manager | Ruth Mitchell |
 
 ## Orchestra

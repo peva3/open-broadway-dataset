@@ -946,9 +946,18 @@ people:
       name: "Michael Todd"
       person_id: "79229"
   crew:
+    - role: "general manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "general press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "production stage manager"
       name: "David Jones"
       person_id: "21893"
+    - role: "press representative"
+      name: "Dick Williams"
+      person_id: "23544"
     - role: "associate stage manager"
       name: "Frank Coletti"
       person_id: "35308"
@@ -958,6 +967,9 @@ people:
     - role: "assistant stage manager"
       name: "Freddie Nay"
       person_id: "36758"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "Production Manager"
       name: "Frank Hall"
       person_id: "35527"
@@ -970,6 +982,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Fred Nay"
       person_id: "36568"
+    - role: "General Manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "General Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Dick Williams"
+      person_id: "23544"
+    - role: "Press Representative"
+      name: "Michael O'Shea"
+      person_id: "79027"
+    - role: "Press Representative"
+      name: "Byron Bentley"
+      person_id: "pbp-byronbentley"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1360,27 +1390,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| General Manager | Ben F Stein |
-| General Press Representative | Bill Doll |
-| Press Representative | Byron Bentley, Dick Williams, Michael O'Shea |
 | Producer | Michael Todd |
-| advertising | Lawrence Weiner |
-| general manager | Ben F Stein |
-| general press representative | Bill Doll |
-| press representative | Dick Williams |
 | producer | Michael Todd |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Fred Nay |
 | Associate Stage Manager | Frank Coletti |
+| General Manager | Ben F Stein |
+| General Press Representative | Bill Doll |
+| Press Representative | Byron Bentley, Dick Williams, Michael O'Shea |
 | Prodiction Stage Manager | David Jones |
 | Production Manager | Frank Hall |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Freddie Nay |
 | associate stage manager | Frank Coletti |
+| general manager | Ben F Stein |
+| general press representative | Bill Doll |
+| press representative | Dick Williams |
 | production manager | Frank Hall |
 | production stage manager | David Jones |
 

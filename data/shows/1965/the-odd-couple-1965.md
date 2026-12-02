@@ -214,9 +214,24 @@ people:
     - role: "stage manager"
       name: "Bernard Pollock"
       person_id: "9667"
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "press representative"
+      name: "Harry Nigro"
+      person_id: "44273"
     - role: "production stage manager"
       name: "Harvey Medlinsky"
       person_id: "44587"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "company manager"
+      name: "William Craver"
+      person_id: "110440"
     - role: "Production Stage Manager"
       name: "Harvey Medlinsky"
       person_id: "44587"
@@ -226,6 +241,24 @@ people:
     - role: "Stage Manager"
       name: "Bernard Pollack"
       person_id: "9666"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "William Craver"
+      person_id: "110440"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press"
+      name: "Harry Nigro"
+      person_id: "44273"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -479,26 +512,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | William Craver |
-| General Manager | C Edwin Knill |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
 | Original Producer | Arnold Saint Subber, David J Cogan, Nancy Enterprises, Inc. |
-| Press | Harry Nigro |
 | Producer | Arnold Saint Subber |
-| advertising | Ingram Ash |
-| company manager | William Craver |
-| general manager | C Edwin Knill |
-| general press representative | Lee Solters |
-| press representative | Harry Nigro |
 | producer (original producer) | Inc. Nancy Enterprises |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | William Craver |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press | Harry Nigro |
 | Production Stage Manager | Harvey Medlinsky |
 | Stage Manager | Bernard Pollack, Bernard Pollock |
+| advertising | Ingram Ash |
+| company manager | William Craver |
+| general manager | C Edwin Knill |
+| general press representative | Lee Solters |
+| press representative | Harry Nigro |
 | production stage manager | Harvey Medlinsky |
 | stage manager | Bernard Pollock |
 

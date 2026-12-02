@@ -239,15 +239,39 @@ people:
       name: "Greg Holland"
       person_id: "41886"
   crew:
+    - role: "press associate"
+      name: "Aaron Meier"
+      person_id: "491"
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "company manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "Charles Means"
       person_id: "16737"
     - role: "stage manager"
       name: "Elizabeth Moloney"
       person_id: "29683"
+    - role: "associate general manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "assistant company manager"
+      name: "Laura Penney"
+      person_id: "64990"
+    - role: "casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -257,6 +281,33 @@ people:
     - role: "Stage Manager"
       name: "Elizabeth Moloney"
       person_id: "29683"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "Company Manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1127,34 +1178,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | David Caparelliotis, Nancy Piccione |
-| Company Manager | Bobby Driggers |
 | Executive Producer | Barry Grove, Greg Holland |
-| General Manager | James Triner, Stuart Thompson Productions |
-| General Press Representative | Aperture Public Relations |
-| Marketing | TMG - The Marketing Group |
 | Original Producer | Manhattan+Theatre+Club |
-| Press Representative | Jim Byk |
 | Producer | Carole Shorenstein Hays, Manhattan+Theatre+Club, Roger Berlind, Scott Rudin |
-| advertising | Inc. Spotco |
-| assistant company manager | Laura Penney |
-| associate general manager | James Triner |
-| casting | Nancy Piccione |
-| company manager | Bobby Driggers |
 | executive producer | Greg Holland |
-| general manager | Stuart Thompson Productions |
-| press associate | Aaron Meier |
-| press representative | Boneau  Bryan Brown |
 | producer | Scott Rudin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | David Caparelliotis, Nancy Piccione |
+| Company Manager | Bobby Driggers |
+| General Manager | James Triner, Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Jim Byk |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Elizabeth Moloney |
+| advertising | Inc. Spotco |
+| assistant company manager | Laura Penney |
+| associate general manager | James Triner |
+| casting | Nancy Piccione |
+| company manager | Bobby Driggers |
+| general manager | Stuart Thompson Productions |
+| press associate | Aaron Meier |
+| press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Charles Means |
 | stage manager | Elizabeth Moloney |

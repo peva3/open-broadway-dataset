@@ -87,12 +87,21 @@ people:
       name: "Norman Kean"
       person_id: "85425"
   crew:
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "production stage manager"
       name: "R Derek Swire"
       person_id: "90648"
     - role: "Production Stage Manager"
       name: "R Derek Swire"
       person_id: "90648"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -219,9 +228,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson, Marilynn LeVine |
 | Producer | Norman Kean, Preston Fischer |
-| press representative | Harvey B Sabinson |
 | producer | Norman Kean |
 | producer (by arrangement with) | Ltd. Marc Princi |
 
@@ -229,7 +236,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Marilynn LeVine |
 | Production Stage Manager | R Derek Swire |
+| press representative | Harvey B Sabinson |
 | production stage manager | R Derek Swire |
 
 ## Orchestra

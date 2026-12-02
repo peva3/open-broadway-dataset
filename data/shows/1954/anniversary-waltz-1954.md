@@ -164,9 +164,15 @@ people:
       name: "Bernard Hart"
       person_id: "9612"
   crew:
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
     - role: "production stage manager"
       name: "Donald Hershey"
       person_id: "24269"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "stage manager"
       name: "Terry Little"
       person_id: "103568"
@@ -176,6 +182,15 @@ people:
     - role: "Stage Manager"
       name: "Terence J. Little"
       person_id: "pbp-terencejlittle"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -320,19 +335,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Al Goldin |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | Bernard Hart, Joseph M Hyman |
-| general manager | Al Goldin |
-| press representative | Nat Dorfman |
 | producer | Joseph M Hyman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Al Goldin |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Production Stage Manager | Don Hershey |
 | Stage Manager | Terence J. Little |
+| general manager | Al Goldin |
+| press representative | Nat Dorfman |
 | production stage manager | Donald Hershey |
 | stage manager | Terry Little |
 

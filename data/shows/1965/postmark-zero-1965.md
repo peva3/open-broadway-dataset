@@ -154,12 +154,18 @@ people:
     - role: "production stage manager"
       name: "Norman E Rothstein"
       person_id: "85396"
+    - role: "press representative"
+      name: "Robert Larkin"
+      person_id: "94390"
     - role: "Production Stage Manager"
       name: "Norman E Rothstein"
       person_id: "85396"
     - role: "Stage Manager"
       name: "Bud Coffey"
       person_id: "13371"
+    - role: "Press Representative"
+      name: "Robert Larkin"
+      person_id: "94390"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -292,17 +298,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Robert Larkin |
 | Producer | Burton C. D'Lugoff, Franklin Fried, Robert Nemiroff |
-| press representative | Robert Larkin |
 | producer | Triangle Prods |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Robert Larkin |
 | Production Stage Manager | Norman E Rothstein |
 | Stage Manager | Bud Coffey |
+| press representative | Robert Larkin |
 | production stage manager | Norman E Rothstein |
 | stage manager | Bud Coffey |
 

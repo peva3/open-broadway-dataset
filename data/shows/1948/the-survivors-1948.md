@@ -241,9 +241,21 @@ people:
       name: "Bernard Hart"
       person_id: "9612"
   crew:
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "company manager"
+      name: "Albert A Cohen"
+      person_id: "1990"
     - role: "assistant stage manager"
       name: "Edgar Small"
       person_id: "26952"
+    - role: "general press representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "associate press representative"
+      name: "Robert Hector"
+      person_id: "94233"
     - role: "stage manager"
       name: "Robert Payson"
       person_id: "94650"
@@ -253,6 +265,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Edgar Small"
       person_id: "26952"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Company Manager"
+      name: "Albert A Cohen"
+      person_id: "1990"
+    - role: "General Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Associate Press Representative"
+      name: "Robert Hector"
+      person_id: "94233"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -401,15 +425,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Robert Hector |
-| Company Manager | Albert A Cohen |
-| General Manager | Al Goldin |
-| General Press Representative | Michel Mok |
 | Producer | Bernard Hart, Martin Gabel |
-| associate press representative | Robert Hector |
-| company manager | Albert A Cohen |
-| general manager | Al Goldin |
-| general press representative | Michel Mok |
 | producer | Bernard Hart |
 
 ## Stage Crew
@@ -417,8 +433,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edgar Small |
+| Associate Press Representative | Robert Hector |
+| Company Manager | Albert A Cohen |
+| General Manager | Al Goldin |
+| General Press Representative | Michel Mok |
 | Stage Manager | Robert Payson |
 | assistant stage manager | Edgar Small |
+| associate press representative | Robert Hector |
+| company manager | Albert A Cohen |
+| general manager | Al Goldin |
+| general press representative | Michel Mok |
 | stage manager | Robert Payson |
 
 ## Orchestra

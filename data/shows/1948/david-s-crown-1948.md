@@ -187,9 +187,30 @@ people:
       name: "Habimah"
       person_id: "pbp-habimah"
   crew:
+    - role: "company manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
+    - role: "press representative"
+      name: "Gerald Goode"
+      person_id: "39879"
     - role: "Production Manager"
       name: "Robert Woods"
       person_id: "95014"
+    - role: "Casting"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - role: "Company Manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
+    - role: "Press Representative"
+      name: "Gerald Goode"
+      person_id: "39879"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Jewish Press"
+      name: "William Mercur"
+      person_id: "111172"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -330,14 +351,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Alan Schneider |
-| Company Manager | Chandos Sweet |
-| Jewish Press | William Mercur |
 | Original Producer | Habimah |
-| Press Representative | Gerald Goode, William Fields |
 | Producer | American Fund for Palestinian Institutions, Theatre Incorporated |
-| company manager | Chandos Sweet |
-| press representative | Gerald Goode |
 | producer | Incorporated |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -345,7 +360,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Alan Schneider |
+| Company Manager | Chandos Sweet |
+| Jewish Press | William Mercur |
+| Press Representative | Gerald Goode, William Fields |
 | Production Manager | Robert Woods |
+| company manager | Chandos Sweet |
+| press representative | Gerald Goode |
 
 ## Orchestra
 

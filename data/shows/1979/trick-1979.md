@@ -146,6 +146,15 @@ people:
       name: "Sheila Tronn Cooper"
       person_id: "99657"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Becky Flora"
+      person_id: "8977"
     - role: "house manager"
       name: "Daniel Melnick"
       person_id: "21007"
@@ -161,9 +170,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Barrett"
       person_id: "56848"
+    - role: "General Manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
     - role: "House Manager"
       name: "Daniel Melnick"
       person_id: "21007"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Press Representative"
+      name: "Becky Flora"
+      person_id: "8977"
+    - role: "Press Representative"
+      name: "Beatrice Da Silva"
+      person_id: "pbp-beatricedasilva"
+    - role: "Press Representative"
+      name: "Glen Gary"
+      person_id: "pbp-glengary"
+    - role: "Advertising"
+      name: "Interart"
+      person_id: "pbp-interart"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -298,27 +325,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Interart |
 | Associate Producer | Paul B Berkowsky, Sheila Tronn Cooper |
-| General Manager | Paul B Berkowsky |
-| General Press Representative | The Merlin Group, Ltd. |
-| Press Representative | Beatrice Da Silva, Becky Flora, Glen Gary |
 | Producer | Joshua Logan |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Sheila Tronn Cooper |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Becky Flora |
 | producer | Joshua Logan |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart |
 | Assistant Stage Manager | John Barrett |
+| General Manager | Paul B Berkowsky |
+| General Press Representative | The Merlin Group, Ltd. |
 | House Manager | Daniel Melnick |
+| Press Representative | Beatrice Da Silva, Becky Flora, Glen Gary |
 | Production Stage Manager | Thomas A Kelly |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | John Barrett |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | house manager | Daniel Melnick |
+| press representative | Becky Flora |
 | production stage manager | Tom Kelly |
 
 ## Orchestra

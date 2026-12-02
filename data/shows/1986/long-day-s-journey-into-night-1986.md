@@ -193,9 +193,24 @@ people:
     - role: "stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "assistant stage manager"
       name: "Laura MacDermott"
       person_id: "64963"
+    - role: "company manager"
+      name: "Leslie Butler"
+      person_id: "66662"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "assistant company manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
     - role: "Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
@@ -205,6 +220,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Laura MacDermott"
       person_id: "64963"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Leslie Butler"
+      person_id: "66662"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -516,17 +546,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Mona Berwald Schlachter |
-| Casting | Fran Kumin, Meg Simon |
-| Company Manager | Leslie Butler |
-| General Manager | Robert Kamlot |
-| General Press Representative | Bill Evans &amp; Associates |
 | Producer | Emanuel Azenberg, PACE Theatrical Group, Inc., Roger Berlind, Roger Peters, The Shubert Organization |
-| assistant company manager | Sammy Ledbetter |
 | associate producer | Mona Berwald Schlachter |
-| casting | Meg Simon |
-| company manager | Leslie Butler |
-| general manager | Robert Kamlot |
-| general press representative | Bill Evans +Associates |
 | producer | Roger Peters |
 
 ## Stage Crew
@@ -534,8 +555,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Laura MacDermott |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Leslie Butler |
+| General Manager | Robert Kamlot |
+| General Press Representative | Bill Evans &amp; Associates |
 | Stage Manager | Barbara Mae Phillips, Martin Herzer |
+| assistant company manager | Sammy Ledbetter |
 | assistant stage manager | Laura MacDermott |
+| casting | Meg Simon |
+| company manager | Leslie Butler |
+| general manager | Robert Kamlot |
+| general press representative | Bill Evans +Associates |
 | stage manager | Barbara Mae Phillips |
 
 ## Orchestra

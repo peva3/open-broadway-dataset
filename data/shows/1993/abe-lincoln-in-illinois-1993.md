@@ -700,15 +700,30 @@ people:
     - role: "assistant stage manager"
       name: "Alexis Shorter"
       person_id: "2820"
+    - role: "company manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
     - role: "stage manager"
       name: "Jane E Neufeld"
       person_id: "52548"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "lct general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -721,6 +736,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alexis Shorter"
       person_id: "2820"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "LCT General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1091,28 +1121,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Casting | Meg Simon |
-| Company Manager | Edward J Nelson |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Representative | Merle Debuskey |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| casting | Meg Simon |
-| company manager | Edward J Nelson |
-| lct general manager | Steven C Callahan |
-| lct general press representative | Merle Debuskey |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
 | Assistant Stage Manager | Alexis Shorter |
+| Casting | Meg Simon |
+| Company Manager | Edward J Nelson |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Michael Brunner |
 | Stage Manager | Jane E Neufeld |
+| advertising | Russek Advertising |
 | assistant stage manager | Alexis Shorter |
+| casting | Meg Simon |
+| company manager | Edward J Nelson |
+| lct general manager | Steven C Callahan |
+| lct general press representative | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Michael Brunner |
 | stage manager | Jane E Neufeld |

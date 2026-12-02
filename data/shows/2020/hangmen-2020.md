@@ -328,6 +328,36 @@ people:
     - role: "Stage Manager"
       name: "Hannah Sullivan"
       person_id: "pbp-hannahsullivan"
+    - role: "Associate General Manager"
+      name: "Lisa Jaeger"
+      person_id: "pbp-lisajaeger"
+    - role: "Associate General Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "Associate General Manager"
+      name: "Michael Demniak"
+      person_id: "pbp-michaeldemniak"
+    - role: "Associate General Manager"
+      name: "Mattea Cogliano-Benedict"
+      person_id: "pbp-matteacoglianobenedict"
+    - role: "Company Manager"
+      name: "Joel Glassman"
+      person_id: "pbp-joelglassman"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Molly Wyatt"
+      person_id: "pbp-mollywyatt"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -559,18 +589,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
-| Associate General Manager | Kate Egan, Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak |
 | Associate Producer | Susie Graves |
-| Company Manager | Joel Glassman |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Matt Polk, Molly Wyatt |
 | Producer | Atlantic Theater Company, Craig Balsam, David Mirvish, Elizabeth I McCann, Jamie deRoy/Sandy Robertson, Jean Doumanian, John Gore Organization, Jon B Platt, Len Blavatnik, M. Kilburg Reedy/Excelsior Entertainment, Patrick Myles/Alexander "Sandy" Marshall, Richard Fishman, Robert Fox, Stephanie P McClelland, The Royal Court Theatre, The Shubert Organization |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Associate General Manager | Kate Egan, Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak |
+| Company Manager | Joel Glassman |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Matt Polk, Molly Wyatt |
 | Production Stage Manager | Scott Taylor Rollison |
 | Stage Manager | Hannah Sullivan |
 

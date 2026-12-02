@@ -586,9 +586,18 @@ people:
       name: "The Royal Shakespeare Company"
       person_id: "pbp-theroyalshakespearecompany"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "general press representative"
+      name: "Cindy Valk"
+      person_id: "18271"
     - role: "company stage manager"
       name: "Jane Tamlyn"
       person_id: "52773"
@@ -601,6 +610,9 @@ people:
     - role: "assistant stage manager"
       name: "Stephen Dobbin"
       person_id: "101246"
+    - role: "company manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
     - role: "Production Manager"
       name: "Simon Opie"
       person_id: "100296"
@@ -619,6 +631,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stephen Dobbin"
       person_id: "101246"
+    - role: "New York Casting Consultant"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Company Manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "General Press Representative"
+      name: "Keith Sherman"
+      person_id: "63021"
+    - role: "General Press Representative"
+      name: "Cindy Valk"
+      person_id: "18271"
+    - role: "Advertising"
+      name: "Ash / LeDonne / Fisher"
+      person_id: "pbp-ashledonnefisher"
   orchestra:
     - instrument: "horn"
       performer: "Brooks Tillotson"
@@ -954,17 +993,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash / LeDonne / Fisher |
-| Company Manager | Susan Gustafson |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
-| New York Casting Consultant | Johnson Liff Associates |
 | Original Producer | The Royal Shakespeare Company |
 | Producer | Allan Carr, Cynthia Wood, Dale Duffy, Elizabeth I McCann, James M Nederlander, Nelle Nugent |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Susan Gustafson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Cindy Valk |
 | producer | Cynthia Wood |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -973,14 +1003,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash / LeDonne / Fisher |
 | Assistant Stage Manager | Stephen Dobbin |
+| Company Manager | Susan Gustafson |
 | Company Stage Manager | Jane Tamlyn |
 | Deputy Stage Manager | Hilary Groves |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
+| New York Casting Consultant | Johnson Liff Associates |
 | Production Manager | Simon Opie |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Michael Dembowicz |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Stephen Dobbin |
+| company manager | Susan Gustafson |
 | company stage manager | Jane Tamlyn |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Cindy Valk |
 | production manager | Simon Opie |
 | production stage manager | Alan Hall |
 | stage manager | Michael Dembowicz |

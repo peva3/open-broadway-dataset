@@ -559,6 +559,18 @@ people:
     - role: "assistant stage manager"
       name: "David Drisin"
       person_id: "21682"
+    - role: "company manager"
+      name: "John Scott"
+      person_id: "58522"
+    - role: "press representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "general press representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "general manager"
+      name: "Nelle Nugent"
+      person_id: "84247"
     - role: "Master of Properties"
       name: "Barry-Robert Molitch"
       person_id: "pbp-barryrobertmolitch"
@@ -574,6 +586,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Drisin"
       person_id: "21682"
+    - role: "General Manager"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Company Manager"
+      name: "John Scott"
+      person_id: "58522"
+    - role: "General Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "General Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -794,16 +821,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John Scott |
-| General Manager | Nelle Nugent |
-| General Press Representative | Marilynn LeVine, Michael Alpert |
 | Original Producer | The Houston Grand Opera |
-| Press Representative | Joshua Ellis |
 | Producer | Adela Holzer, James M Nederlander, Victor Lurie |
-| company manager | John Scott |
-| general manager | Nelle Nugent |
-| general press representative | Marilynn LeVine |
-| press representative | Joshua Ellis |
 | producer | James M Nederlander |
 | producer ((chicago and westport) produced by arrangement with) | Dramatic Publishing Company |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -813,10 +832,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Drisin |
+| Company Manager | John Scott |
+| General Manager | Nelle Nugent |
+| General Press Representative | Marilynn LeVine, Michael Alpert |
 | Master of Properties | Barry-Robert Molitch |
+| Press Representative | Joshua Ellis |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Clinton Turner Davis, Elizabeth Caldwell |
 | assistant stage manager | David Drisin |
+| company manager | John Scott |
+| general manager | Nelle Nugent |
+| general press representative | Marilynn LeVine |
+| press representative | Joshua Ellis |
 | production stage manager | Ben Janney |
 | stage manager | Clinton Davis |
 

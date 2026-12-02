@@ -417,12 +417,24 @@ people:
     - role: "production stage manager"
       name: "Martin Fried"
       person_id: "75252"
+    - role: "press representative"
+      name: "Midori Tsuji"
+      person_id: "79523"
     - role: "Production Stage Manager"
       name: "Martin Fried"
       person_id: "75252"
     - role: "Stage Manager"
       name: "Bernard Pollack"
       person_id: "9666"
+    - role: "Press Representative"
+      name: "Bill Doll &amp; Company, Inc."
+      person_id: "pbp-billdollampcompanyinc"
+    - role: "Press"
+      name: "Midori Tsuji"
+      person_id: "79523"
+    - role: "Press"
+      name: "Shirley Herz"
+      person_id: "99918"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -671,18 +683,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press | Midori Tsuji, Shirley Herz |
-| Press Representative | Bill Doll &amp; Company, Inc. |
 | Producer | The Actors Studio |
-| press representative | Midori Tsuji |
 | producer | The Actors Studio |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press | Midori Tsuji, Shirley Herz |
+| Press Representative | Bill Doll &amp; Company, Inc. |
 | Production Stage Manager | Martin Fried |
 | Stage Manager | Bernard Pollack |
+| press representative | Midori Tsuji |
 | production stage manager | Martin Fried |
 | stage manager | Bernard Pollack |
 

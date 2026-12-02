@@ -293,6 +293,15 @@ people:
     - role: "Stage Manager"
       name: "Barnett Epstein"
       person_id: "8454"
+    - role: "Press Representative"
+      name: "Susan Bloch"
+      person_id: "102039"
+    - role: "Press Representative"
+      name: "Jan Henry James"
+      person_id: "pbp-janhenryjames"
+    - role: "Press Representative"
+      name: "Sedgwick Clark"
+      person_id: "pbp-sedgwickclark"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -455,7 +464,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Jan Henry James, Sedgwick Clark, Susan Bloch |
 | Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -463,6 +471,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Jan Henry James, Sedgwick Clark, Susan Bloch |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Barnett Epstein |
 | production stage manager | Christopher Kelly |

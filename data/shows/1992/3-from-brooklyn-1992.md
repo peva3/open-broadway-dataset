@@ -155,18 +155,42 @@ people:
       name: "Don Ravella"
       person_id: "pbp-donravella"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Bern Gautier"
       person_id: "9552"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "general press representative"
+      name: "Judy Jacksina"
+      person_id: "60793"
     - role: "production stage manager"
       name: "Laura Kravets"
       person_id: "64950"
+    - role: "company manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
     - role: "Production Stage Manager"
       name: "Laura Kravets"
       person_id: "64950"
     - role: "Stage Manager"
       name: "Bern Gautier"
       person_id: "9552"
+    - role: "General Manager"
+      name: "Michael Frazier"
+      person_id: "78674"
+    - role: "Company Manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "General Press Representative"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -340,23 +364,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Company Manager | Peter Bogyo |
-| General Manager | Michael Frazier |
-| General Press Representative | Judy Jacksina |
 | Producer | Don Ravella, Larry Spellman, Michael Frazier |
-| advertising | Grey Entertainment & Media |
-| company manager | Peter Bogyo |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Judy Jacksina |
 | producer | Larry Spellman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Company Manager | Peter Bogyo |
+| General Manager | Michael Frazier |
+| General Press Representative | Judy Jacksina |
 | Production Stage Manager | Laura Kravets |
 | Stage Manager | Bern Gautier |
+| advertising | Grey Entertainment & Media |
+| company manager | Peter Bogyo |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Judy Jacksina |
 | production stage manager | Laura Kravets |
 | stage manager | Bern Gautier |
 

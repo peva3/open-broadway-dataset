@@ -206,15 +206,45 @@ people:
     - role: "assistant stage manager"
       name: "Elsa Walden"
       person_id: "30278"
+    - role: "company manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "general manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "casting"
+      name: "Ruth Frankenstein"
+      person_id: "97158"
     - role: "Stage Manager"
       name: "Karl Nielsen"
       person_id: "61921"
     - role: "Assistant Stage Manager"
       name: "Elsa Walden"
       person_id: "30278"
+    - role: "Casting"
+      name: "Ruth Frankenstein"
+      person_id: "97158"
+    - role: "General Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Business Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Company Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -393,16 +423,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Peter Davis |
-| Casting | Ruth Frankenstein |
-| Company Manager | Ira Bernstein |
-| General Manager | Peter Davis |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | The Theatre Guild |
-| casting | Ruth Frankenstein |
-| company manager | Ira Bernstein |
-| general manager | Peter Davis |
-| press representative | Irvin Dorfman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -410,8 +431,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Elsa Walden |
+| Business Manager | Peter Davis |
+| Casting | Ruth Frankenstein |
+| Company Manager | Ira Bernstein |
+| General Manager | Peter Davis |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Elsa Walden |
+| casting | Ruth Frankenstein |
+| company manager | Ira Bernstein |
+| general manager | Peter Davis |
+| press representative | Irvin Dorfman |
 | stage manager | Karl Nielsen |
 
 ## Orchestra

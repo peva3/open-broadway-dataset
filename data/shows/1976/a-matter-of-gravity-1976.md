@@ -198,12 +198,45 @@ people:
     - role: "stage manager"
       name: "Bill Becker"
       person_id: "11037"
+    - role: "company manager"
+      name: "David Hedges"
+      person_id: "21831"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "general manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "press associate"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Ben Strobach"
       person_id: "9311"
     - role: "Stage Manager"
       name: "Bill Becker"
       person_id: "11037"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "David Hedges"
+      person_id: "21831"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Associate"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -370,27 +403,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Casting | Terry Fay |
-| Company Manager | David Hedges |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Seymour Krawitz |
-| Press Associate | Patricia Krawitz |
 | Producer | Konrad Matthaei, Robert Whitehead, Roger L Stevens |
-| advertising | Lawrence Weiner And Associates |
 | assistant to the producer | Doris Blum |
-| company manager | David Hedges |
-| general manager | Oscar E Olesen |
-| general press representative | Seymour Krawitz |
-| press associate | Patricia McLean Krawitz |
 | producer | Robert Whitehead |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Terry Fay |
+| Company Manager | David Hedges |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
+| Press Associate | Patricia Krawitz |
 | Production Stage Manager | Ben Strobach |
 | Stage Manager | Bill Becker |
+| advertising | Lawrence Weiner And Associates |
+| company manager | David Hedges |
+| general manager | Oscar E Olesen |
+| general press representative | Seymour Krawitz |
+| press associate | Patricia McLean Krawitz |
 | production stage manager | Ben Strobach |
 | stage manager | Bill Becker |
 

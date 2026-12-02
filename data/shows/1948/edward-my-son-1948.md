@@ -169,15 +169,30 @@ people:
     - role: "assistant stage manager"
       name: "George Calvert"
       person_id: "38485"
+    - role: "company manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
     - role: "stage manager"
       name: "Richard Bender"
       person_id: "92513"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Stage Manager"
       name: "Richard Bender"
       person_id: "92513"
     - role: "Assistant Stage Manager"
       name: "George Calvert"
       person_id: "38485"
+    - role: "Company Manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -329,11 +344,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Morton Gottlieb |
-| Press Representative | Frank Goodman, Richard Maney |
 | Producer | Gilbert Miller, Henry Sherek |
-| company manager | Morton Gottlieb |
-| press representative | Richard Maney |
 | producer | Henry Sherek |
 
 ## Stage Crew
@@ -341,8 +352,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | George Calvert |
+| Company Manager | Morton Gottlieb |
+| Press Representative | Frank Goodman, Richard Maney |
 | Stage Manager | Richard Bender |
 | assistant stage manager | George Calvert |
+| company manager | Morton Gottlieb |
+| press representative | Richard Maney |
 | stage manager | Richard Bender |
 
 ## Orchestra

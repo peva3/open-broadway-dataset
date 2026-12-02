@@ -287,15 +287,39 @@ people:
       name: "Barry Grove"
       person_id: "8536"
   crew:
+    - role: "marketing consultant"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denise Cooper"
+      person_id: "22954"
     - role: "stage manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "general manager"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - role: "casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
     - role: "mtc production manager"
       name: "Ryan McMahon"
       person_id: "97548"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "marketing consultants"
+      name: "Group"
+      person_id: "103832"
     - role: "MTC Production Manager"
       name: "Ryan McMahon"
       person_id: "97548"
@@ -305,6 +329,39 @@ people:
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Company Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Erika Creagh"
+      person_id: "pbp-erikacreagh"
+    - role: "Marketing Consultant"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -530,23 +587,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | David Caparelliotis, Nancy Piccione |
-| Company Manager | Denise Cooper |
-| General Press Representative | Aperture Public Relations |
 | MTC Executive Producer | Barry Grove |
-| MTC General Manager | Florie Seery |
-| Marketing Consultant | TMG - The Marketing Group |
-| Press Representative | Aaron Meier, Chris Boneau, Erika Creagh, Jim Byk |
 | Producer | Manhattan+Theatre+Club |
-| advertising | Inc. Spotco |
-| casting | Nancy Piccione |
-| company manager | Denise Cooper |
-| general manager | Harold Wolpert |
-| marketing consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing consultants | Group |
-| press associate | Aaron Meier |
-| press representative | Boneau  Bryan Brown |
 | producer | Manhattan+Theatre+Club |
 | producer (by special arrangement with) | Julian Schlossberg |
 
@@ -554,10 +596,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | David Caparelliotis, Nancy Piccione |
+| Company Manager | Denise Cooper |
+| General Press Representative | Aperture Public Relations |
+| MTC General Manager | Florie Seery |
 | MTC Production Manager | Ryan McMahon |
+| Marketing Consultant | TMG - The Marketing Group |
+| Press Representative | Aaron Meier, Chris Boneau, Erika Creagh, Jim Byk |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
+| advertising | Inc. Spotco |
+| casting | Nancy Piccione |
+| company manager | Denise Cooper |
+| general manager | Harold Wolpert |
+| marketing consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing consultants | Group |
 | mtc production manager | Ryan McMahon |
+| press associate | Aaron Meier |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 

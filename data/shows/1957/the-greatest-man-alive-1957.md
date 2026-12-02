@@ -151,6 +151,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Windom"
       person_id: "111717"
+    - role: "General Manager"
+      name: "Richard E French"
+      person_id: "92682"
+    - role: "General Press Representative"
+      name: "George Ross"
+      person_id: "39330"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -284,8 +290,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Richard E French |
-| General Press Representative | George Ross |
 | Producer | Frederick Fox |
 | producer (in association with) | Elliott Nugent |
 
@@ -294,6 +298,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Windom |
+| General Manager | Richard E French |
+| General Press Representative | George Ross |
 | Production Stage Manager | Sterling Mace |
 | assistant stage manager | William Windom |
 | production stage manager | Sterling Mace |

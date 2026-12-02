@@ -280,15 +280,36 @@ people:
       name: "Great Lakes Theater Festival"
       person_id: "pbp-greatlakestheaterfestival"
   crew:
+    - role: "general manager"
+      name: "Ltd. Grq Productions"
+      person_id: "37419"
     - role: "stage manager"
       name: "Michael R Prevulsky"
       person_id: "79087"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "Stage Manager"
       name: "Michael R Prevulsky"
       person_id: "79087"
     - role: "Stage Manager"
       name: "Richard Costabile"
       person_id: "92620"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Manager"
+      name: "GRQ Productions, Ltd."
+      person_id: "pbp-grqproductionsltd"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -512,16 +533,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Golden Group |
 | Assistant Producer | Dick Miller |
-| Casting | Pat McCorkle |
-| General Manager | GRQ Productions, Ltd. |
 | Original Producer | Great Lakes Theater Festival |
-| Press Representative | Frank Goodman |
 | Producer | Frank Goodman |
-| advertising | The Golden Group |
-| casting | Pat McCorkle |
-| general manager | Ltd. Grq Productions |
 | producer | Frank Goodman |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -529,7 +543,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Pat McCorkle |
+| General Manager | GRQ Productions, Ltd. |
+| Press Representative | Frank Goodman |
 | Stage Manager | Michael R Prevulsky, Richard Costabile |
+| advertising | The Golden Group |
+| casting | Pat McCorkle |
+| general manager | Ltd. Grq Productions |
 | stage manager | Michael R Prevulsky |
 
 ## Orchestra

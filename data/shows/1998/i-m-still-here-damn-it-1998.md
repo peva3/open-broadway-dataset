@@ -52,12 +52,51 @@ people:
       name: "Arielle Tepper"
       person_id: "pbp-arielletepper"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Inc. Fourfront"
+      person_id: "34472"
+    - role: "company manager"
+      name: "James Lawson"
+      person_id: "51792"
     - role: "production manager"
       name: "Jerry Wortman"
       person_id: "55053"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Manager"
       name: "Jerry Wortman"
       person_id: "55053"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "James Lawson"
+      person_id: "51792"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Marketing"
+      name: "FourFront, Inc."
+      person_id: "pbp-fourfrontinc"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Bass Guitar"
       performer: "Michael Stanzilis"
@@ -261,24 +300,24 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | James Lawson |
-| General Manager | Niko Companies, Ltd. |
-| Marketing | FourFront, Inc. |
-| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Producer | Arielle Tepper, Contemporary Productions, Inc., an SFX Entertainment company |
-| advertising | Inc. Spotco |
-| company manager | James Lawson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Inc. Fourfront |
-| press representative | The Publicity Office |
 | producer | Arielle Tepper Madover |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | James Lawson |
+| General Manager | Niko Companies, Ltd. |
+| Marketing | FourFront, Inc. |
+| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Manager | Jerry Wortman |
+| advertising | Inc. Spotco |
+| company manager | James Lawson |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Inc. Fourfront |
+| press representative | The Publicity Office |
 | production manager | Jerry Wortman |
 
 ## Orchestra

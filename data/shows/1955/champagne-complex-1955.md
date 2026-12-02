@@ -95,6 +95,9 @@ people:
       name: "Gayle Stine"
       person_id: "37852"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
     - role: "assistant stage manager"
       name: "Peter Eilers"
       person_id: "89126"
@@ -107,6 +110,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Peter Eilers"
       person_id: "89126"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -236,9 +242,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | C Edwin Knill |
 | Producer | Gayle Stine |
-| general manager | C Edwin Knill |
 | producer | Gayle Stine |
 
 ## Stage Crew
@@ -246,8 +250,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Peter Eilers |
+| General Manager | C Edwin Knill |
 | Stage Manager | Peter Zeisler |
 | assistant stage manager | Peter Eilers |
+| general manager | C Edwin Knill |
 | stage manager | Peter Zeisler |
 
 ## Orchestra

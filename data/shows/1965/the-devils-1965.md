@@ -578,12 +578,27 @@ people:
     - role: "assistant stage manager"
       name: "Frank Rowley"
       person_id: "35914"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "stage manager"
       name: "Jake Hamilton"
       person_id: "51093"
+    - role: "general press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "production stage manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "press associate"
+      name: "Louise Weiner"
+      person_id: "69655"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "company manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
     - role: "Production Stage Manager"
       name: "Jean Barrere"
       person_id: "53430"
@@ -596,6 +611,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frank Rowley"
       person_id: "35914"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Company Manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
+    - role: "General Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "General Press Representative"
+      name: "Max Gendel"
+      person_id: "77334"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -802,26 +832,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | Seymour Herscher |
-| General Manager | Roy A Somlyo |
-| General Press Representative | James D Proctor, Max Gendel |
 | Producer | Alexander H Cohen |
-| advertising | Ingram Ash |
-| company manager | Seymour Herscher |
-| general manager | Roy A Somlyo |
-| general press representative | James D Proctor |
-| press associate | Louise Weiner |
 | producer | Alexander H Cohen |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Frank Rowley, Harry Clark |
+| Company Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| General Press Representative | James D Proctor, Max Gendel |
 | Production Stage Manager | Jean Barrere |
 | Stage Manager | Jake Hamilton |
+| advertising | Ingram Ash |
 | assistant stage manager | Frank Rowley |
+| company manager | Seymour Herscher |
+| general manager | Roy A Somlyo |
+| general press representative | James D Proctor |
+| press associate | Louise Weiner |
 | production stage manager | Jean Barrere |
 | stage manager | Jake Hamilton |
 

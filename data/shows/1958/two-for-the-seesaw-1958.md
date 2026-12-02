@@ -112,6 +112,15 @@ people:
       name: "Fred Coe"
       person_id: "36352"
   crew:
+    - role: "general press representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "press representative"
+      name: "Howard Newman"
+      person_id: "47494"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
     - role: "production stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
@@ -127,6 +136,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Via"
       person_id: "93220"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Press Representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
     - role: "Stage Manager"
       name: "Richard Via"
       person_id: "93220"
@@ -136,6 +157,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Steven Meyer"
       person_id: "101689"
+    - role: "Company Manager"
+      name: "Leon Spachner"
+      person_id: "66276"
+    - role: "Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -350,14 +377,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Leon Spachner |
-| General Manager | Joseph Harris |
-| General Press Representative | Arthur Cantor |
-| Press Representative | Gertrude Kirschner, Howard Newman, Ted Goldsmith |
 | Producer | Fred Coe |
-| general manager | Joseph Harris |
-| general press representative | Arthur Cantor |
-| press representative | Howard Newman |
 | producer | Fred Coe |
 
 ## Stage Crew
@@ -365,9 +385,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Richard Via, Steven Meyer, William Armitage |
+| Company Manager | Leon Spachner |
+| General Manager | Joseph Harris |
+| General Press Representative | Arthur Cantor |
+| Press Representative | Gertrude Kirschner, Howard Newman, Ted Goldsmith |
 | Production Stage Manager | Porter Van Zandt |
 | Stage Manager | Phillip Pruneau, Richard Via |
 | assistant stage manager | Richard Via |
+| general manager | Joseph Harris |
+| general press representative | Arthur Cantor |
+| press representative | Howard Newman |
 | production stage manager | Porter Van Zandt |
 
 ## Orchestra

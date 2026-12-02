@@ -464,15 +464,27 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "lct general manager"
+      name: "Adam Siegel"
+      person_id: "824"
     - role: "assistant stage manager"
       name: "Claudia Lynch"
       person_id: "18849"
+    - role: "company manager"
+      name: "Gillian Roth"
+      person_id: "40563"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "assistant company manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "lct general press agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -488,6 +500,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Claudia Lynch"
       person_id: "18849"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "LCT Assistant General Manager"
+      name: "Melanie Weinraub"
+      person_id: "78052"
+    - role: "Company Manager"
+      name: "Gillian Roth"
+      person_id: "40563"
+    - role: "Assistant Company Manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Rave Advertising"
+      person_id: "pbp-raveadvertising"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -965,29 +995,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
-| Assistant Company Manager | Josh Lowenthal |
-| Company Manager | Gillian Roth |
-| LCT Assistant General Manager | Melanie Weinraub |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi |
 | Producer | Lincoln Center Theater |
-| assistant company manager | Josh Lowenthal |
-| company manager | Gillian Roth |
-| lct general manager | Adam Siegel |
-| lct general press agent | Philip Rinaldi |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Rave Advertising |
+| Assistant Company Manager | Josh Lowenthal |
 | Assistant Stage Manager | Adam John Hunter, Claudia Lynch |
+| Company Manager | Gillian Roth |
+| LCT Assistant General Manager | Melanie Weinraub |
 | LCT Associate Production Manager | Paul Smithyman |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Karen Armstrong |
+| assistant company manager | Josh Lowenthal |
 | assistant stage manager | Claudia Lynch |
+| company manager | Gillian Roth |
+| lct general manager | Adam Siegel |
+| lct general press agent | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Karen Armstrong |
 

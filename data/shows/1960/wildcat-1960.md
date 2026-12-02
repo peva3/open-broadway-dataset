@@ -431,6 +431,15 @@ people:
     - role: "stage manager"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "company manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
@@ -440,6 +449,15 @@ people:
     - role: "Stage Manager"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -646,21 +664,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Ira Bernstein |
-| General Manager | Joseph Harris |
-| Press Representative | Harvey B Sabinson |
 | Producer | Michael Kidd, N Richard Nash |
-| company manager | Ira Bernstein |
-| general manager | Joseph Harris |
-| press representative | Harvey B Sabinson |
 | producer | N Richard Nash |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ira Bernstein |
+| General Manager | Joseph Harris |
+| Press Representative | Harvey B Sabinson |
 | Production Stage Manager | Terence J. Little |
 | Stage Manager | Arthur Rubin |
+| company manager | Ira Bernstein |
+| general manager | Joseph Harris |
+| press representative | Harvey B Sabinson |
 | production stage manager | Terence Little |
 | stage manager | Arthur Rubin |
 

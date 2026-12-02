@@ -278,15 +278,30 @@ people:
       name: "Alecia Parker"
       person_id: "2406"
   crew:
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
     - role: "stage manager"
       name: "Betsy Nicholson"
       person_id: "10400"
+    - role: "general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "company manager"
+      name: "Robert H Wallner"
+      person_id: "94194"
     - role: "assistant stage manager"
       name: "Ron Brice"
       person_id: "95600"
+    - role: "press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
@@ -296,6 +311,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ron Brice"
       person_id: "95600"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "Company Manager"
+      name: "Rob Wallner"
+      person_id: "93631"
+    - role: "Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -692,19 +725,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
 | Associate Producer | Alecia Parker |
-| Casting | Amy Schecter, Stuart Howard |
-| Company Manager | Rob Wallner |
-| General Manager | Charlotte W Wilcox |
-| Press Representative | Shirley+Herz+Associates |
 | Producer | Barry &amp; Fran Weissler |
-| advertising | Grey Entertainment & Media |
 | associate producer | Alecia Parker |
-| casting | Amy Schecter |
-| company manager | Robert H Wallner |
-| general manager | Charlotte W Wilcox |
-| press representative | Shirley+Herz+Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | James Cushing |
 
@@ -712,10 +735,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
 | Assistant Stage Manager | Ron Brice |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Rob Wallner |
+| General Manager | Charlotte W Wilcox |
+| Press Representative | Shirley+Herz+Associates |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Betsy Nicholson |
+| advertising | Grey Entertainment & Media |
 | assistant stage manager | Ron Brice |
+| casting | Amy Schecter |
+| company manager | Robert H Wallner |
+| general manager | Charlotte W Wilcox |
+| press representative | Shirley+Herz+Associates |
 | production stage manager | Patrick Horrigan |
 | stage manager | Betsy Nicholson |
 

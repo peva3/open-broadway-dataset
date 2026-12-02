@@ -210,12 +210,27 @@ people:
       name: "New Phoenix Repertory Co."
       person_id: "pbp-newphoenixrepertoryco"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant press representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "assistant general manager"
+      name: "John Wessel"
+      person_id: "58817"
     - role: "stage manager"
       name: "Louis Pulvino"
       person_id: "69231"
+    - role: "general manager"
+      name: "Marilyn S Miller"
+      person_id: "73876"
     - role: "production stage manager"
       name: "Murray Gitlin"
       person_id: "83035"
+    - role: "press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "assistant stage manager"
       name: "Val Mayer"
       person_id: "106533"
@@ -228,6 +243,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Val Mayer"
       person_id: "106533"
+    - role: "General Manager"
+      name: "Marilyn S Miller"
+      person_id: "73876"
+    - role: "Assistant General Manager"
+      name: "John Wessel"
+      person_id: "58817"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Assistant Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -380,27 +413,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Assistant General Manager | John Wessel |
-| Assistant Press Representative | Bill Evans |
-| General Manager | Marilyn S Miller |
-| Press Representative | Mary Bryant, Shirley Herz |
 | Producer | New Phoenix Repertory Co. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant general manager | John Wessel |
-| assistant press representative | Bill Evans |
-| general manager | Marilyn S Miller |
-| press representative | Shirley Herz |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant General Manager | John Wessel |
+| Assistant Press Representative | Bill Evans |
 | Assistant Stage Manager | Val Mayer |
+| General Manager | Marilyn S Miller |
+| Press Representative | Mary Bryant, Shirley Herz |
 | Production Stage Manager | Murray Gitlin |
 | Stage Manager | Louis Pulvino |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant general manager | John Wessel |
+| assistant press representative | Bill Evans |
 | assistant stage manager | Val Mayer |
+| general manager | Marilyn S Miller |
+| press representative | Shirley Herz |
 | production stage manager | Murray Gitlin |
 | stage manager | Louis Pulvino |
 

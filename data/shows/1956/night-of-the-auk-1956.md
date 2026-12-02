@@ -97,6 +97,9 @@ people:
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
+    - role: "press representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
     - role: "stage manager"
       name: "Ray Boyle"
       person_id: "91476"
@@ -109,6 +112,21 @@ people:
     - role: "Stage Manager"
       name: "Ray Boyle"
       person_id: "91476"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Company Manager"
+      name: "Milton Pollack"
+      person_id: "80119"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Walrath J. Beach"
+      person_id: "pbp-walrathjbeach"
+    - role: "Press Representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -244,19 +262,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Milton Pollack |
-| General Manager | Max Allentuck |
-| Press Representative | Arthur Cantor, Gertrude Kirschner, Walrath J. Beach |
 | Producer | Kermit Bloomgarden |
-| press representative | Arthur Cantor |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Milton Pollack |
+| General Manager | Max Allentuck |
+| Press Representative | Arthur Cantor, Gertrude Kirschner, Walrath J. Beach |
 | Production Stage Manager | Robert Carrington |
 | Stage Manager | Ray Boyle |
+| press representative | Arthur Cantor |
 | production stage manager | Robert Carrington |
 | stage manager | Ray Boyle |
 

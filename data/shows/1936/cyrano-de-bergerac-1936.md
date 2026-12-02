@@ -540,6 +540,9 @@ people:
     - role: "stage manager"
       name: "Edwin Cushman"
       person_id: "28462"
+    - role: "business manager"
+      name: "Richard Highley"
+      person_id: "92819"
     - role: "assistant stage manager"
       name: "Robert C Schnitzer"
       person_id: "93837"
@@ -552,6 +555,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Harvey Sayers"
       person_id: "44593"
+    - role: "Business Manager"
+      name: "Richard Highley"
+      person_id: "92819"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -747,18 +753,17 @@ No direction and choreography credits recorded.
 
 ## Producing and Management
 
-| Role | Person |
-| --- | --- |
-| Business Manager | Richard Highley |
-| business manager | Richard Highley |
+No producing and management credits recorded.
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Harvey Sayers, Robert C Schnitzer |
+| Business Manager | Richard Highley |
 | Stage Manager | Edwin Cushman |
 | assistant stage manager | Robert C Schnitzer |
+| business manager | Richard Highley |
 | stage manager | Edwin Cushman |
 
 ## Orchestra

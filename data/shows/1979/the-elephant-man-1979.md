@@ -402,6 +402,24 @@ people:
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Becky Flora"
+      person_id: "8977"
+    - role: "press associate"
+      name: "David LeShay"
+      person_id: "21971"
+    - role: "casting consultant"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "general press representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "company manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
     - role: "stage manager"
       name: "William Chance"
       person_id: "110379"
@@ -411,12 +429,36 @@ people:
     - role: "Production Stage Manager"
       name: "Pat DeRousie"
       person_id: "86784"
+    - role: "Casting Consultant"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "Company Manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
     - role: "Production Stage Manager"
       name: "William Dodds"
       person_id: "110504"
     - role: "Stage Manager"
       name: "William Chance"
       person_id: "110379"
+    - role: "Company Manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
+    - role: "Press Associate"
+      name: "David LeShay"
+      person_id: "21971"
+    - role: "Press Representative"
+      name: "Becky Flora"
+      person_id: "8977"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -944,22 +986,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Ray Larsen, Ted Snowdon |
-| Casting Consultant | Johnson Liff Associates |
-| Company Manager | Sam Pagliaro, Susan Gustafson |
-| General Press Representative | Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Original Producer | The American National Theatre and Academy |
-| Press Associate | David LeShay |
-| Press Representative | Becky Flora |
 | Producer | Elizabeth I McCann, Nelle Nugent, Richmond Crinkley |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Ted Snowdon |
-| casting consultant | Johnson Liff Associates |
-| company manager | Susan Gustafson |
-| general press representative | Joshua Ellis |
-| press associate | David LeShay |
-| press representative | Becky Flora |
 | producer | Nelle Nugent |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -967,8 +997,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting Consultant | Johnson Liff Associates |
+| Company Manager | Sam Pagliaro, Susan Gustafson |
+| General Press Representative | Joshua Ellis, Solters / Roskin / Friedman, Inc. |
+| Press Associate | David LeShay |
+| Press Representative | Becky Flora |
 | Production Stage Manager | Pat DeRousie, William Dodds |
 | Stage Manager | William Chance |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting consultant | Johnson Liff Associates |
+| company manager | Susan Gustafson |
+| general press representative | Joshua Ellis |
+| press associate | David LeShay |
+| press representative | Becky Flora |
 | production stage manager | William Dodds |
 | stage manager | William Chance |
 

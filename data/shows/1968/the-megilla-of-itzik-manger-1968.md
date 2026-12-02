@@ -213,7 +213,25 @@ people:
     - role: "Producer"
       name: "Alice Peerce"
       person_id: "pbp-alicepeerce"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "general manager"
+      name: "Lawrence Rothman"
+      person_id: "65377"
+    - role: "General Manager"
+      name: "Lawrence Rothman"
+      person_id: "65377"
+    - role: "Company Manager"
+      name: "Lawrence Rothman"
+      person_id: "65377"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Lisa Lipsky"
+      person_id: "68017"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -255,7 +273,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -359,18 +376,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Lawrence Rothman |
-| General Manager | Lawrence Rothman |
-| Press Representative | David Lipsky, Lisa Lipsky |
 | Producer | Alice Peerce, Solomon Sagall, Zvi Kolitz |
 | assistant to the producer | Joel Sagall |
-| general manager | Lawrence Rothman |
-| press representative | David Lipsky |
 | producer | Solomon Sagall |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Lawrence Rothman |
+| General Manager | Lawrence Rothman |
+| Press Representative | David Lipsky, Lisa Lipsky |
+| general manager | Lawrence Rothman |
+| press representative | David Lipsky |
 
 ## Orchestra
 
@@ -409,7 +427,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

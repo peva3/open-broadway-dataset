@@ -205,15 +205,27 @@ people:
       name: "Burry Fredrik"
       person_id: "13535"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Audrey Koran"
       person_id: "7626"
     - role: "assistant stage manager"
       name: "Edward Earle"
       person_id: "27837"
+    - role: "general manager"
+      name: "Frank Scardino"
+      person_id: "35938"
     - role: "production stage manager"
       name: "Robert Corpora"
       person_id: "93913"
+    - role: "press assistant"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Production Stage Manager"
       name: "Robert Corpora"
       person_id: "93913"
@@ -223,6 +235,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Edward Earle"
       person_id: "27837"
+    - role: "General Manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Assistant"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Press Intern"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -294,7 +321,7 @@ awards:
     result: "nominated"
     recipient: "Eva Le Gallienne"
     recipient_type: "person"
-    person_id: "32624"
+    person_id: "32623"
     productions:
       - "To Grandmother's House We Go"
     production_ids:
@@ -421,16 +448,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| General Manager | Frank Scardino |
-| General Press Representative | Shirley+Herz+Associates |
-| Press Assistant | Sam Rudy |
-| Press Intern | Peter Cromarty |
 | Producer | Burry Fredrik, Doris Cole Abrahams |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Frank Scardino |
-| general press representative | Shirley+Herz+Associates |
-| press assistant | Sam Rudy |
 | producer | Burry Fredrik |
 | producer (in association with) | Leon Becker |
 
@@ -438,10 +456,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Edward Earle |
+| General Manager | Frank Scardino |
+| General Press Representative | Shirley+Herz+Associates |
+| Press Assistant | Sam Rudy |
+| Press Intern | Peter Cromarty |
 | Production Stage Manager | Robert Corpora |
 | Stage Manager | Audrey Koran |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Edward Earle |
+| general manager | Frank Scardino |
+| general press representative | Shirley+Herz+Associates |
+| press assistant | Sam Rudy |
 | production stage manager | Robert Corpora |
 | stage manager | Audrey Koran |
 

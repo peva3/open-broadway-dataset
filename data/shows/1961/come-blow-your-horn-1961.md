@@ -215,18 +215,51 @@ people:
       name: "Michael Ellis"
       person_id: "78632"
   crew:
+    - role: "press representative"
+      name: "Dick Weaver"
+      person_id: "23542"
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "press assistant"
+      name: "Judith S Davidson"
+      person_id: "60734"
+    - role: "casting"
+      name: "Lenny Debin Inc"
+      person_id: "65987"
     - role: "stage manager"
       name: "Ronnie Welsh"
       person_id: "95878"
+    - role: "company manager"
+      name: "Stewart Long"
+      person_id: "101757"
+    - role: "general manager"
+      name: "Walter Fried"
+      person_id: "109066"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
     - role: "Stage Manager"
       name: "Ron Welsh"
       person_id: "95707"
+    - role: "Casting"
+      name: "Lenny Debin Inc"
+      person_id: "65987"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Company Manager"
+      name: "Stewart Long"
+      person_id: "101757"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Dick Weaver"
+      person_id: "23542"
+    - role: "Press Assistant"
+      name: "Judith S Davidson"
+      person_id: "60734"
     - role: "Production Stage Manager"
       name: "James Russo"
       person_id: "52109"
@@ -236,6 +269,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "E M Margolese"
       person_id: "26172"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -393,17 +429,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Lenny Debin Inc |
-| Company Manager | Stewart Long |
-| General Manager | Walter Fried |
-| Press Assistant | Judith S Davidson |
-| Press Representative | Dick Weaver, Merle Debuskey, Seymour Krawitz |
 | Producer | Michael Ellis, William Hammerstein |
-| casting | Lenny Debin Inc |
-| company manager | Stewart Long |
-| general manager | Walter Fried |
-| press assistant | Judith S Davidson |
-| press representative | Dick Weaver |
 | producer | William Hammerstein |
 
 ## Stage Crew
@@ -411,8 +437,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | E M Margolese |
+| Casting | Lenny Debin Inc |
+| Company Manager | Stewart Long |
+| General Manager | Walter Fried |
+| Press Assistant | Judith S Davidson |
+| Press Representative | Dick Weaver, Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Frederic de Wilde, James Russo |
 | Stage Manager | E M Margolese, Ron Welsh |
+| casting | Lenny Debin Inc |
+| company manager | Stewart Long |
+| general manager | Walter Fried |
+| press assistant | Judith S Davidson |
+| press representative | Dick Weaver |
 | production stage manager | Frederic de Wilde |
 | stage manager | Ronnie Welsh |
 

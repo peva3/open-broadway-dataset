@@ -105,9 +105,21 @@ people:
     - role: "production stage manager"
       name: "Elizabeth Caldwell"
       person_id: "29513"
+    - role: "press representative"
+      name: "Maurice Turet"
+      person_id: "77242"
     - role: "Production Stage Manager"
       name: "Elizabeth Caldwell"
       person_id: "29513"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Barbara Eisen"
+      person_id: "pbp-barbaraeisen"
+    - role: "Press Representative"
+      name: "Maurice Turet"
+      person_id: "77242"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -316,16 +328,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Barbara Eisen, Maurice Turet, Max Eisen |
 | Producer | Rick Hobard |
-| press representative | Maurice Turet |
 | producer | Rick Hobard |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Barbara Eisen, Maurice Turet, Max Eisen |
 | Production Stage Manager | Elizabeth Caldwell |
+| press representative | Maurice Turet |
 | production stage manager | Elizabeth Caldwell |
 
 ## Orchestra

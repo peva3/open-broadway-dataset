@@ -181,7 +181,13 @@ people:
     - role: "Producer"
       name: "George M Cohan"
       person_id: "39064"
-  crew: []
+  crew:
+    - role: "company manager"
+      name: "James Troup"
+      person_id: "52232"
+    - role: "Company Manager"
+      name: "James Troup"
+      person_id: "52232"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -225,7 +231,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -323,14 +328,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | James Troup |
 | Producer | George M Cohan |
-| company manager | James Troup |
 | producer | George M Cohan |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | James Troup |
+| company manager | James Troup |
 
 ## Orchestra
 
@@ -364,7 +370,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

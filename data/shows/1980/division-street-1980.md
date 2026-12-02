@@ -232,9 +232,24 @@ people:
       name: "Kenneth S Brecher"
       person_id: "63438"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Bill Evans"
+      person_id: "11120"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "associate general manager"
+      name: "Linda Cohen"
+      person_id: "67729"
     - role: "stage manager"
       name: "Mary Michele Miner"
       person_id: "76115"
@@ -244,6 +259,24 @@ people:
     - role: "Stage Manager"
       name: "Mary Michele Miner"
       person_id: "76115"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Associate General Manager"
+      name: "Linda Cohen"
+      person_id: "67729"
+    - role: "Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -387,20 +420,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Associate General Manager | Linda Cohen |
 | Associate Producer | Kenneth S Brecher, William P Wingate |
-| Casting | Johnson Liff Associates |
-| General Manager | Jose Véga |
 | Original Producer | Center Theatre Group |
-| Press Representative | Bill Evans, Howard Atlee |
 | Producer | Center Theatre Group, Emanuel Azenberg, Gordon Davidson, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| associate general manager | Linda Cohen |
 | associate producer | William P Wingate |
-| casting | Johnson Liff Associates |
-| general manager | Jose Véga |
-| press representative | Bill Evans |
 | producer | Gordon Davidson |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -408,8 +431,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate General Manager | Linda Cohen |
+| Casting | Johnson Liff Associates |
+| General Manager | Jose Véga |
+| Press Representative | Bill Evans, Howard Atlee |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Mary Michele Miner |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| associate general manager | Linda Cohen |
+| casting | Johnson Liff Associates |
+| general manager | Jose Véga |
+| press representative | Bill Evans |
 | production stage manager | Franklin Keysar |
 | stage manager | Mary Michele Miner |
 

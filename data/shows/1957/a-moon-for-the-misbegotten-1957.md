@@ -108,18 +108,36 @@ people:
       name: "Stanley Chase"
       person_id: "100854"
   crew:
+    - role: "national press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "production stage manager"
       name: "Gene Perlowin"
       person_id: "38015"
     - role: "stage manager"
       name: "John Weaver"
       person_id: "58800"
+    - role: "general manager"
+      name: "Norman Maibaum"
+      person_id: "85446"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Gene Perlowin"
       person_id: "38015"
     - role: "Stage Manager"
       name: "John Weaver"
       person_id: "58800"
+    - role: "General Manager"
+      name: "Norman Maibaum"
+      person_id: "85446"
+    - role: "National Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -273,21 +291,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Norman Maibaum |
-| National Press Representative | Bill Doll |
-| Press Representative | Seymour Krawitz |
 | Producer | Carmen Capalbo, Stanley Chase |
-| general manager | Norman Maibaum |
-| national press representative | Bill Doll |
-| press representative | Seymour Krawitz |
 | producer | Stanley Chase |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Norman Maibaum |
+| National Press Representative | Bill Doll |
+| Press Representative | Seymour Krawitz |
 | Production Stage Manager | Gene Perlowin |
 | Stage Manager | John Weaver |
+| general manager | Norman Maibaum |
+| national press representative | Bill Doll |
+| press representative | Seymour Krawitz |
 | production stage manager | Gene Perlowin |
 | stage manager | John Weaver |
 

@@ -161,9 +161,36 @@ people:
       name: "Michael Speyer"
       person_id: "79193"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
     - role: "Production Manager"
       name: "Elisha L. Griego"
       person_id: "pbp-elishalgriego"
+    - role: "Casting"
+      name: "Meredith Tucker"
+      person_id: "pbp-meredithtucker"
+    - role: "Company Manager"
+      name: "Carol M. Oune"
+      person_id: "pbp-carolmoune"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Emily McGill"
+      person_id: "pbp-emilymcgill"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Bass"
       performer: "Mark Prentice"
@@ -319,23 +346,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Billy Rapaport, Michael Speyer, Scott Prisand |
-| Casting | Meredith Tucker |
-| Company Manager | Carol M. Oune |
-| General Press Representative | The Hartman Group |
 | Music Producer | Steven Van+Zandt |
-| Press Representative | Emily McGill, Michael Hartman, Wayne Wolfe, Whitney Holden Gore |
 | Producer | Base Entertainment, Larry Magid, Marc Brickman, Maureen Van Zandt, Steven Van+Zandt |
 | associate producer | Michael Speyer |
-| general manager | Bespoke Theatricals |
 | producer | Steven Van+Zandt |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Meredith Tucker |
+| Company Manager | Carol M. Oune |
+| General Press Representative | The Hartman Group |
+| Press Representative | Emily McGill, Michael Hartman, Wayne Wolfe, Whitney Holden Gore |
 | Production Manager | Elisha L. Griego |
+| general manager | Bespoke Theatricals |
 
 ## Orchestra
 

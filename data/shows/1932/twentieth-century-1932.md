@@ -229,12 +229,18 @@ people:
       name: "Philip Dunning"
       person_id: "89708"
   crew:
+    - role: "company manager"
+      name: "Carl Fisher"
+      person_id: "14270"
     - role: "assistant stage manager"
       name: "J Ascher Smith"
       person_id: "49260"
     - role: "stage manager"
       name: "Joseph Crehan"
       person_id: "59512"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Stage Manager"
       name: "Joseph Crehan"
       person_id: "59512"
@@ -244,6 +250,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cliffman Jewel"
       person_id: "19053"
+    - role: "Company Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -402,11 +414,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Carl Fisher |
-| Press Representative | Richard Maney |
 | Producer | George Abbott, Philip Dunning |
-| company manager | Carl Fisher |
-| press representative | Richard Maney |
 | producer | Philip Dunning |
 
 ## Stage Crew
@@ -414,8 +422,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Cliffman Jewel, J Ascher Smith |
+| Company Manager | Carl Fisher |
+| Press Representative | Richard Maney |
 | Stage Manager | Joseph Crehan |
 | assistant stage manager | J Ascher Smith |
+| company manager | Carl Fisher |
+| press representative | Richard Maney |
 | stage manager | Joseph Crehan |
 
 ## Orchestra

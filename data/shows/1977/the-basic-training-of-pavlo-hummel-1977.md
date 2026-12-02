@@ -324,9 +324,21 @@ people:
       name: "New York Shakespeare Festival"
       person_id: "pbp-newyorkshakespearefestival"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Barbara Dilker"
       person_id: "8199"
+    - role: "press representative"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "general manager"
+      name: "Laurel Ann Wilson"
+      person_id: "65048"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
@@ -336,6 +348,21 @@ people:
     - role: "Stage Manager"
       name: "Barbara Dilker"
       person_id: "8199"
+    - role: "General Manager"
+      name: "Laurel Ann Wilson"
+      person_id: "65048"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "Press Representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -569,16 +596,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| General Manager | Laurel Ann Wilson |
-| General Press Representative | Max Eisen |
 | Original Producer | New York Shakespeare Festival, The Theatre Company of Boston |
-| Press Representative | Barbara Glenn, Judy Jacksina |
 | Producer | Carmen F Zollo, Moe Septee |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Laurel Ann Wilson |
-| general press representative | Max Eisen |
-| press representative | Judy Jacksina |
 | producer | Carmen F Zollo |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -586,8 +605,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | Laurel Ann Wilson |
+| General Press Representative | Max Eisen |
+| Press Representative | Barbara Glenn, Judy Jacksina |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Barbara Dilker |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Laurel Ann Wilson |
+| general press representative | Max Eisen |
+| press representative | Judy Jacksina |
 | production stage manager | Patrick Horrigan |
 | stage manager | Barbara Dilker |
 

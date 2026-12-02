@@ -273,6 +273,12 @@ people:
     - role: "assistant stage manager"
       name: "Donald Keyes"
       person_id: "24292"
+    - role: "general manager"
+      name: "John Yorke"
+      person_id: "58876"
+    - role: "press representative"
+      name: "Mary Ward"
+      person_id: "76325"
     - role: "stage manager"
       name: "Thelma Chandler"
       person_id: "104016"
@@ -288,6 +294,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cavada Humphrey"
       person_id: "15536"
+    - role: "General Manager"
+      name: "John Yorke"
+      person_id: "58876"
+    - role: "Press Represetative"
+      name: "Mary Ward"
+      person_id: "76325"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -450,11 +462,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | John Yorke |
-| Press Represetative | Mary Ward |
 | Producer | American Repertory Theater |
-| general manager | John Yorke |
-| press representative | Mary Ward |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -462,8 +470,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Cavada Humphrey, Donald Keyes |
+| General Manager | John Yorke |
+| Press Represetative | Mary Ward |
 | Stage Manager | Emery Battis, Thelma Chandler |
 | assistant stage manager | Donald Keyes |
+| general manager | John Yorke |
+| press representative | Mary Ward |
 | stage manager | Thelma Chandler |
 
 ## Orchestra

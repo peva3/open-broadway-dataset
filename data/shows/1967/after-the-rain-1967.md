@@ -208,15 +208,36 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
+    - role: "general manager"
+      name: "Edward H Davis"
+      person_id: "27936"
     - role: "stage manager"
       name: "Nelle Nugent"
       person_id: "84247"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
     - role: "Stage Manager"
       name: "Nelle Nugent"
       person_id: "84247"
+    - role: "General Manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -370,13 +391,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| General Manager | Edward H Davis |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Helen Jacobson |
-| advertising | Blaine Thompson |
-| general manager | Edward H Davis |
-| press representative | Sol Jacobson |
 | producer | Helen Jacobson |
 | producer (by arrangement with) | John Roberts |
 
@@ -384,8 +399,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | Edward H Davis |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Nelle Nugent |
+| advertising | Blaine Thompson |
+| general manager | Edward H Davis |
+| press representative | Sol Jacobson |
 | production stage manager | Ben Janney |
 | stage manager | Nelle Nugent |
 

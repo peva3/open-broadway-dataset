@@ -319,12 +319,24 @@ people:
       name: "Fred Coe"
       person_id: "36352"
   crew:
+    - role: "press representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "company manager"
+      name: "Mitchell Brower"
+      person_id: "81187"
     - role: "production stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
     - role: "assistant stage manager"
       name: "Richard Mulligan"
       person_id: "92997"
+    - role: "press assistant"
+      name: "Violet Welles"
+      person_id: "107733"
     - role: "stage manager"
       name: "William Armitage"
       person_id: "110188"
@@ -340,6 +352,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Charles Gerald"
       person_id: "16342"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Mitchell Brower"
+      person_id: "81187"
+    - role: "General Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
+    - role: "Press Representative"
+      name: "Tony Geiss"
+      person_id: "105893"
+    - role: "Press Assistant"
+      name: "Violet Welles"
+      person_id: "107733"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -616,16 +646,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Mitchell Brower |
-| General Manager | Joseph Harris |
-| General Press Representative | Arthur Cantor |
-| Press Assistant | Violet Welles |
-| Press Representative | Gertrude Kirschner, Tony Geiss |
 | Producer | Fred Coe |
-| company manager | Mitchell Brower |
-| general manager | Joseph Harris |
-| press assistant | Violet Welles |
-| press representative | Gertrude Kirschner |
 | producer | Fred Coe |
 | producer (in association with) | Arthur Cantor |
 
@@ -634,9 +655,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Charles Gerald, Richard Mulligan |
+| Company Manager | Mitchell Brower |
+| General Manager | Joseph Harris |
+| General Press Representative | Arthur Cantor |
+| Press Assistant | Violet Welles |
+| Press Representative | Gertrude Kirschner, Tony Geiss |
 | Production Stage Manager | Porter Van Zandt |
 | Stage Manager | William Armitage |
 | assistant stage manager | Richard Mulligan |
+| company manager | Mitchell Brower |
+| general manager | Joseph Harris |
+| press assistant | Violet Welles |
+| press representative | Gertrude Kirschner |
 | production stage manager | Porter Van Zandt |
 | stage manager | William Armitage |
 

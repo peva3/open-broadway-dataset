@@ -495,6 +495,18 @@ people:
     - role: "assistant stage manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "company manager"
+      name: "Mala Mosher"
+      person_id: "71736"
+    - role: "general press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -507,6 +519,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Assistant General Manager"
+      name: "Andrew Flatt"
+      person_id: "4698"
+    - role: "Company Manager"
+      name: "Mala Yee Mosher"
+      person_id: "pbp-malayeemosher"
+    - role: "Assistant Company Manager"
+      name: "M. Asher Richelli"
+      person_id: "pbp-masherrichelli"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra:
     - instrument: "cello"
       performer: "Anik Oulianine"
@@ -964,18 +994,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Assistant Company Manager | M. Asher Richelli |
-| Assistant General Manager | Andrew Flatt |
-| Company Manager | Mala Yee Mosher |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Philip Rinaldi |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| company manager | Mala Mosher |
-| general press representative | Philip+Rinaldi+Publicity |
-| lct general manager | Steven C Callahan |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -983,11 +1003,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant Company Manager | M. Asher Richelli |
+| Assistant General Manager | Andrew Flatt |
 | Assistant Production Manager | Paul Smithyman |
 | Assistant Stage Manager | Lisa Iacucci |
+| Company Manager | Mala Yee Mosher |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Erica Schwartz |
+| advertising | Russek Advertising |
 | assistant stage manager | Lisa Iacucci |
+| company manager | Mala Mosher |
+| general press representative | Philip+Rinaldi+Publicity |
+| lct general manager | Steven C Callahan |
 | lct production manager | Jeff Hamlin |
 | stage manager | Erica Schwartz |
 

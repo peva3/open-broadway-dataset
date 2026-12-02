@@ -137,6 +137,9 @@ people:
     - role: "production stage manager"
       name: "David M Pardoll"
       person_id: "22017"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "stage manager"
       name: "Richard Roat"
       person_id: "93089"
@@ -149,6 +152,21 @@ people:
     - role: "Stage Manager"
       name: "Wally Strauss"
       person_id: "108884"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -325,19 +343,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harold Kusell |
-| General Manager | Jack Schlissel |
-| Press Representative | David Powers, Harvey B Sabinson, Max Eisen |
 | Producer | David Merrick |
-| press representative | Harvey B Sabinson |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harold Kusell |
+| General Manager | Jack Schlissel |
+| Press Representative | David Powers, Harvey B Sabinson, Max Eisen |
 | Production Stage Manager | David M Pardoll |
 | Stage Manager | Richard Roat, Wally Strauss |
+| press representative | Harvey B Sabinson |
 | production stage manager | David M Pardoll |
 | stage manager | Richard Roat |
 

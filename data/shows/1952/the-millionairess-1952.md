@@ -134,9 +134,15 @@ people:
     - role: "stage manager"
       name: "Judith Spearman"
       person_id: "60740"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "production stage manager"
       name: "Osmund Willson"
       person_id: "86288"
+    - role: "company manager"
+      name: "Peter Davis"
+      person_id: "89097"
     - role: "Production Stage Manager"
       name: "Osmund Willson"
       person_id: "86288"
@@ -146,6 +152,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andrew Broughton"
       person_id: "4657"
+    - role: "Casting Representative"
+      name: "Bettina Cerf"
+      person_id: "10439"
+    - role: "Company Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -321,12 +339,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting Representative | Bettina Cerf |
-| Company Manager | Peter Davis |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | The Theatre Guild |
-| company manager | Peter Davis |
-| press representative | Nat Dorfman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ltd. H.m. Tennent |
 
@@ -335,9 +348,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Andrew Broughton |
+| Casting Representative | Bettina Cerf |
+| Company Manager | Peter Davis |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Production Stage Manager | Osmund Willson |
 | Stage Manager | Judith Spearman |
 | assistant stage manager | Andrew Broughton |
+| company manager | Peter Davis |
+| press representative | Nat Dorfman |
 | production stage manager | Osmund Willson |
 | stage manager | Judith Spearman |
 

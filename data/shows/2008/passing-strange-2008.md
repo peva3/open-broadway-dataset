@@ -400,9 +400,24 @@ people:
     - role: "assistant stage manager"
       name: "Cynthia Cahill"
       person_id: "20184"
+    - role: "casting (additional casting)"
+      name: "Jack Bowdan"
+      person_id: "50097"
     - role: "stage manager"
       name: "Jason Hindelang"
       person_id: "53129"
+    - role: "casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "company manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "press representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "production stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -415,6 +430,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cynthia Cahill"
       person_id: "20184"
+    - role: "Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "Additional Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Additional Casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "General Manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Company Manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "General Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Press Representative"
+      name: "Dale R. Heller"
+      person_id: "pbp-dalerheller"
+    - role: "Press Representative"
+      name: "Robert Lasko"
+      person_id: "pbp-robertlasko"
+    - role: "Press Representative"
+      name: "Charles J. Siedenburg"
+      person_id: "pbp-charlesjsiedenburg"
+    - role: "Interactive Marketing and Website Design"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Special Marketing"
+      name: "Walk Tall Girl Productions"
+      person_id: "108793"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Assistant Stage Manager"
       name: "John Bantay"
       person_id: "56834"
@@ -1084,27 +1141,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | Jack Bowdan, Jay Binder |
-| Advertising | Serino Coyne |
 | Assistant Producer | John Johnson |
 | Associate Producer | Sue Wagner |
-| Casting | Heidi Griffiths, Jordan Thaler |
-| Company Manager | Kim Sellon |
 | Executive Producer | Joey Parnes |
-| General Manager | Joey Parnes |
-| General Press Representative | Sam Rudy |
-| Interactive Marketing and Website Design | Situation Interactive |
-| Press Representative | Charles J. Siedenburg, Dale R. Heller, Robert Lasko, Sam Rudy |
 | Producer | Barbara &amp; Buddy Freitag, Berkeley Repertory Theatre, Bill Kenwright, Bob Boyett, Broadway+Across+America, Chase Mishkin, Elie Hirschfeld, Elizabeth I McCann, Emily Landau, Jacki Barlia Florin, Jed Bernstein, Larry Hirschhorn, Ostar Productions, Patricia Flicker Addiss, Peter May, Ruth Hendel, Spring Sirkin, The Public Theater, The Shubert Organization, Vasi Laurence, Wendy Federman |
-| Special Marketing | Walk Tall Girl Productions |
-| advertising | Inc. Serino Coyne |
 | assistant producer | John Johnson |
 | associate producer | SD Wagner |
-| casting | Jordan Thaler |
-| casting (additional casting) | Jack Bowdan |
-| company manager | Kim Sellon |
 | executive producer | Joey Parnes |
-| press representative | Sam+Rudy+Media+Relations |
 | producer | Spring Sirkin |
 | producer (in association with) | The Joseph Papp Public Theater / New York Shakespea Eusti |
 
@@ -1112,10 +1155,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Jack Bowdan, Jay Binder |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Cynthia Cahill, John Bantay |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Kim Sellon |
+| General Manager | Joey Parnes |
+| General Press Representative | Sam Rudy |
+| Interactive Marketing and Website Design | Situation Interactive |
+| Press Representative | Charles J. Siedenburg, Dale R. Heller, Robert Lasko, Sam Rudy |
 | Production Stage Manager | Tripp Phillips |
+| Special Marketing | Walk Tall Girl Productions |
 | Stage Manager | Jason Hindelang |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Cynthia Cahill |
+| casting | Jordan Thaler |
+| casting (additional casting) | Jack Bowdan |
+| company manager | Kim Sellon |
+| press representative | Sam+Rudy+Media+Relations |
 | production stage manager | Tripp Phillips |
 | stage manager | Jason Hindelang |
 

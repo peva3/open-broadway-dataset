@@ -437,15 +437,45 @@ people:
       name: "Randolph Sturrup"
       person_id: "91340"
   crew:
+    - role: "general manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
     - role: "Production Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
     - role: "Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "General Manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "Company Manager"
+      name: "Jennifer Hindman Kemp"
+      person_id: "54541"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Frances White"
+      person_id: "34874"
+    - role: "Advertising and Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
     - role: "Stage Manager"
       name: "Jereme Kyle Lewis"
       person_id: "pbp-jeremekylelewis"
+    - role: "Company Manager"
+      name: "Elizabeth M Talmadge"
+      person_id: "29663"
   orchestra:
     - instrument: "Piano"
       performer: "Lynne Shankel"
@@ -806,7 +836,7 @@ awards:
     result: "nominated"
     recipient: "Vanessa Williams"
     recipient_type: "person"
-    person_id: "106717"
+    person_id: "106718"
     productions:
       - "The Trip to Bountiful"
     production_ids:
@@ -989,16 +1019,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising and Marketing | AKA |
 | Associate Producer | Faith Gay, Francesca Zambello, Marvet Britto, Randolph Sturrup |
-| Casting | Caparelliotis Casting |
-| Company Manager | Elizabeth M Talmadge, Jennifer Hindman Kemp |
-| General Manager | Peter Bogyo |
-| General Press Representative | The Hartman Group |
-| Press Representative | Frances White, Michael Hartman, Tom D'Ambrosio |
 | Producer | Alia Jones-Harvey, Carl Moellenberg, Carole L. Haber, David R Weinreb, Fifty Church Street Productions, Hallie Foote, Kenneth Teaton, Kevin Liles, Kimberly Chandler, Nelle Nugent, Paula Marie Black, Philip Geier, Ricardo Hornos, Stephen C. Byrd, Tyson Chandler, Wendy Federman |
 | associate producer | Francesca Zambello |
-| general manager | Peter Bogyo |
 | producer | David R Weinreb |
 | producer (in association with) | Joseph Sirola |
 
@@ -1006,8 +1029,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | AKA |
+| Casting | Caparelliotis Casting |
+| Company Manager | Elizabeth M Talmadge, Jennifer Hindman Kemp |
+| General Manager | Peter Bogyo |
+| General Press Representative | The Hartman Group |
+| Press Representative | Frances White, Michael Hartman, Tom D'Ambrosio |
 | Production Stage Manager | Robert Bennett |
 | Stage Manager | Diane DiVita, Jereme Kyle Lewis |
+| general manager | Peter Bogyo |
 
 ## Orchestra
 

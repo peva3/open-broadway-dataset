@@ -260,6 +260,30 @@ people:
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "Casting Associate"
+      name: "Kate Murray"
+      person_id: "pbp-katemurray"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "Assistant Company Manager"
+      name: "Mike McLinden"
+      person_id: "pbp-mikemclinden"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -515,14 +539,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Mike McLinden |
-| Casting | Heidi Griffiths |
-| Casting Associate | Kate Murray |
-| Company Manager | Penelope Daulton |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Press Representative | Philip+Rinaldi+Publicity |
-| Press Representative | Amanda Kaus, Philip Rinaldi |
 | Producer | Catherine &amp; Fred Adler, Daryl Roth, David Merrick Arts Foundation, Eli Bush, Elizabeth I McCann, Heni Koenigsberg, Joan Raffe &amp; Jhett Tolentino, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, The Araca Group, The Shubert Organization, TulchinBartner Productions, William Berlind |
 | executive producer | Sue Wagner |
 | producer | Jhett Tolentino |
@@ -531,6 +548,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Mike McLinden |
+| Casting | Heidi Griffiths |
+| Casting Associate | Kate Murray |
+| Company Manager | Penelope Daulton |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Press Representative | Amanda Kaus, Philip Rinaldi |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
 

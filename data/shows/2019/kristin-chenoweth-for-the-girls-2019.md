@@ -139,6 +139,18 @@ people:
     - role: "Production Stage Manager"
       name: "Rocky Noel"
       person_id: "pbp-rockynoel"
+    - role: "General Manager"
+      name: "Live Wire Theatrical"
+      person_id: "pbp-livewiretheatrical"
+    - role: "General Manager"
+      name: "Robert Ahrens"
+      person_id: "93677"
+    - role: "General Manager"
+      name: "Chris Aniello"
+      person_id: "17670"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Guitar/Violin"
       performer: "Elana Arian"
@@ -302,14 +314,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| General Manager | Chris Aniello, Live Wire Theatrical, Robert Ahrens |
 | Producer | James L Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| General Manager | Chris Aniello, Live Wire Theatrical, Robert Ahrens |
 | Production Stage Manager | Rocky Noel |
 
 ## Orchestra

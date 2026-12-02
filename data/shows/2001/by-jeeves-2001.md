@@ -300,6 +300,15 @@ people:
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "company manager"
+      name: "Bruce Kagel"
+      person_id: "13194"
     - role: "production stage manager"
       name: "Daniel S Rosokoff"
       person_id: "21055"
@@ -309,6 +318,15 @@ people:
     - role: "stage manager"
       name: "Nancy Elizabeth Vest"
       person_id: "83471"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "marketing"
+      name: "The Walton Group"
+      person_id: "103955"
+    - role: "casting"
+      name: "Warren Pincus"
+      person_id: "109544"
     - role: "Production Stage Manager"
       name: "Daniel S Rosokoff"
       person_id: "21055"
@@ -318,6 +336,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jamison Stern"
       person_id: "52376"
+    - role: "Casting"
+      name: "Sarah Hughes"
+      person_id: "pbp-sarahhughes"
+    - role: "Casting"
+      name: "Warren Pincus"
+      person_id: "109544"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "Bruce Kagel"
+      person_id: "13194"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Marketing"
+      name: "The Walton Group"
+      person_id: "103955"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "drums/percussion"
       performer: "Brad Flickinger"
@@ -603,30 +651,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Sarah Hughes, Warren Pincus |
-| Company Manager | Bruce Kagel |
-| General Manager | The Charlotte Wilcox Company |
-| General Press Representative | Barlow Hartman |
-| Marketing | The Walton Group |
-| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
 | Producer | The Goodspeed Opera House |
-| advertising | Inc. Serino Coyne |
-| casting | Warren Pincus |
-| company manager | Bruce Kagel |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | The Walton Group |
-| press representative | Barlow Hartman Public Relations |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Jamison Stern |
+| Casting | Sarah Hughes, Warren Pincus |
+| Company Manager | Bruce Kagel |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Barlow Hartman |
+| Marketing | The Walton Group |
+| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Stage Manager | Daniel S Rosokoff |
 | Stage Manager | Nancy Elizabeth Vest |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Jamison Stern |
+| casting | Warren Pincus |
+| company manager | Bruce Kagel |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | The Walton Group |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Daniel S Rosokoff |
 | stage manager | Nancy Elizabeth Vest |
 

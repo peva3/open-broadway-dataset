@@ -584,15 +584,33 @@ people:
       name: "Fred Coe"
       person_id: "36352"
   crew:
+    - role: "press assistant"
+      name: "Dan Langan"
+      person_id: "20680"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general manager"
+      name: "Joseph P Harris"
+      person_id: "59899"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - role: "assistant stage manager"
       name: "Lynn Montgomery"
       person_id: "70459"
+    - role: "casting"
+      name: "Marion Dougherty Associates"
+      person_id: "74026"
     - role: "stage manager"
       name: "Philip Mandelker"
       person_id: "89785"
     - role: "production manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "company manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
     - role: "Production Manager"
       name: "Porter Van Zandt"
       person_id: "90351"
@@ -605,6 +623,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lynn Montgomery"
       person_id: "70459"
+    - role: "Casting"
+      name: "Marion Dougherty Associates"
+      person_id: "74026"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Company Manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -847,29 +883,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Casting | Marion Dougherty Associates |
-| Company Manager | Sam Pagliaro |
-| General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | Karl N Bernstein |
 | Producer | Fred Coe |
-| advertising | Ingram Ash |
 | assistant to the producer | Nancy Simmons |
-| casting | Marion Dougherty Associates |
-| company manager | Sam Pagliaro |
-| general manager | Joseph P Harris |
-| general press representative | Karl Bernstein |
-| press assistant | Dan Langan |
 | producer | Fred Coe |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | James Haire, Lynn Montgomery |
+| Casting | Marion Dougherty Associates |
+| Company Manager | Sam Pagliaro |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Karl N Bernstein |
 | Production Manager | Porter Van Zandt |
 | Stage Manager | Philip Mandelker |
+| advertising | Ingram Ash |
 | assistant stage manager | Lynn Montgomery |
+| casting | Marion Dougherty Associates |
+| company manager | Sam Pagliaro |
+| general manager | Joseph P Harris |
+| general press representative | Karl Bernstein |
+| press assistant | Dan Langan |
 | production manager | Porter Van Zandt |
 | stage manager | Philip Mandelker |
 

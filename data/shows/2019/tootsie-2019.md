@@ -613,6 +613,12 @@ people:
       name: "Independent Presenters Network"
       person_id: "pbp-independentpresentersnetwork"
   crew:
+    - role: "casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - role: "Production Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
@@ -622,6 +628,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Samantha Fremer"
       person_id: "pbp-samanthafremer"
+    - role: "Company Manager"
+      name: "Claire Trempe"
+      person_id: "18418"
+    - role: "Associate Company Manager"
+      name: "Todd Piskin"
+      person_id: "pbp-toddpiskin"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Lauren Murphy"
+      person_id: "pbp-laurenmurphy"
+    - role: "Press Representative"
+      name: "Alex Seeley"
+      person_id: "pbp-alexseeley"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising and Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing Supervision"
+      name: "Michele Groner"
+      person_id: "pbp-michelegroner"
   orchestra:
     - instrument: "Keyboard 2"
       performer: "Andrea Grody"
@@ -1669,24 +1702,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising and Marketing | SpotCo |
-| Associate Company Manager | Todd Piskin |
-| Casting | Jim Carnahan |
-| Company Manager | Claire Trempe |
-| General Press Representative | Polk &amp; Co. |
-| Marketing Supervision | Michele Groner |
-| Press Representative | Alex Seeley, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Producer | 2 J's and an A, Inc., Benjamin Lowy, Boyett/Miller, Brad Lamm, Brunish/Caiola/Fuld Jr./Epic Theatricals, Candy Spelling, Carol R Fineman, Char-Park Productions, Chris and Ashlee Clarke, Cindy and Jay Gutterman/Marlene and Gary Cohen, Columbia Live Stage, Drew Hodges and Peter Kukielski, Fakston Productions, Frederike and Bill Hecht, Independent Presenters Network, Iris Smith, JAA Productions/Stella LaRue/Silva Theatrical Group, JAM Theatricals, James Fantaci, James L Nederlander, Jamie DeRoy/Catherine Adler/Wendy Federman/Heni Koenigsberg, Janet and Marvin Rosen, John Gore Organization, Jonathan Littman, Judith Ann Abrams Productions, Larry J. Kroll/Douglas L. Meyer, Michael Harrison/David Ian, Peter May, Robert Greenblatt, Ronald Frankel, Roy Furman, Sally Horchow, Scott Sanders, Seriff Productions LLC, Stephanie P McClelland, TOHO Co., LTD., Ted Liebowitz/Lassen Blume Baldwin, The Woodland Hills Broadway Group, Tom McGrath/42nd.club, Unibail-Rodamco-Westfield, Victoria Lang/Scott Mauro |
-| casting | Jim Carnahan C.S.A. |
 | producer | Columbia Live Stage |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | SpotCo |
 | Assistant Stage Manager | Samantha Fremer |
+| Associate Company Manager | Todd Piskin |
+| Casting | Jim Carnahan |
+| Company Manager | Claire Trempe |
+| General Press Representative | Polk &amp; Co. |
+| Marketing Supervision | Michele Groner |
+| Press Representative | Alex Seeley, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Production Stage Manager | Scott Taylor Rollison |
 | Stage Manager | Matthew Lacey |
+| casting | Jim Carnahan C.S.A. |
 
 ## Orchestra
 

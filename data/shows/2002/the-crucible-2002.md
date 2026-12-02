@@ -472,18 +472,60 @@ people:
       name: "Debbie Bisno"
       person_id: "22628"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "press representative"
+      name: "Don Summa"
+      person_id: "24116"
     - role: "stage manager"
       name: "Laura Brown MacKinnon"
       person_id: "64867"
+    - role: "company manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "marketing"
+      name: "The Walton Group"
+      person_id: "103955"
     - role: "Production Stage Manager"
       name: "Susie Cordon"
       person_id: "102263"
     - role: "Stage Manager"
       name: "Laura Brown MacKinnon"
       person_id: "64867"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "General Manager"
+      name: "Robert Cole Productions, Inc."
+      person_id: "pbp-robertcoleproductionsinc"
+    - role: "Company Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Marketing"
+      name: "The Walton Group"
+      person_id: "103955"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -980,22 +1022,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Debbie Bisno, Eric Falkenstein, Toby Simkin |
-| Casting | Daniel Swee |
-| Company Manager | Lisa M Poyer |
-| General Manager | Robert Cole Productions, Inc. |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Marketing | The Walton Group |
-| Press Representative | Don Summa, Richard Kornberg |
 | Producer | Adam Epstein, Allan S. Gordon, Bob Boyett, David Richenthal, Elan McAllister, Harriet Newman Leve, Jennifer Manocherian, Margo Lion, Max Cooper, Nick Starr, Roy Furman, Us Productions, Vida Ulemek |
-| advertising | Inc. Spotco |
 | associate producer | Toby Simkin |
-| casting | Daniel Swee |
-| company manager | Lisa M Poyer |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | The Walton Group |
-| press representative | Don Summa |
 | producer | David Richenthal |
 | producer (by special arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Morton Swinsky |
@@ -1004,8 +1033,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Daniel Swee |
+| Company Manager | Lisa M Poyer |
+| General Manager | Robert Cole Productions, Inc. |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | The Walton Group |
+| Press Representative | Don Summa, Richard Kornberg |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Laura Brown MacKinnon |
+| advertising | Inc. Spotco |
+| casting | Daniel Swee |
+| company manager | Lisa M Poyer |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | The Walton Group |
+| press representative | Don Summa |
 | production stage manager | Susie Cordon |
 | stage manager | Laura Brown MacKinnon |
 

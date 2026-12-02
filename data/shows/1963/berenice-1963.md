@@ -131,9 +131,15 @@ people:
     - role: "stage manager"
       name: "Edy Nichola"
       person_id: "28629"
+    - role: "press representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
     - role: "Stage Manager"
       name: "Edy Nichola"
       person_id: "28629"
+    - role: "Press"
+      name: "Martin Feinstein"
+      person_id: "75249"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -273,9 +279,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press | Martin Feinstein |
 | Producer | S Hurok |
-| press representative | Martin Feinstein |
 | producer | S Hurok |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -283,7 +287,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press | Martin Feinstein |
 | Stage Manager | Edy Nichola |
+| press representative | Martin Feinstein |
 | stage manager | Edy Nichola |
 
 ## Orchestra

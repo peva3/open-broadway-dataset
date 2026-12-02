@@ -102,18 +102,30 @@ people:
       name: "Arthur Rubin"
       person_id: "7274"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production manager"
       name: "Gary Speakman"
       person_id: "37771"
     - role: "stage manager"
       name: "Jed DeFillipis"
       person_id: "54125"
+    - role: "advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
     - role: "Production Manager"
       name: "Gary Speakman"
       person_id: "37771"
     - role: "Stage Manager"
       name: "Jed DeFillipis"
       person_id: "54125"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "Advertising"
+      name: "LeDonne &amp; Wilner"
+      person_id: "pbp-ledonneampwilner"
   orchestra:
     - instrument: "drums"
       performer: "Bud Harner"
@@ -298,19 +310,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
-| General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Producer | Arthur Rubin, Garry C Kief, James L Nederlander, James M Nederlander |
-| advertising | LeDonne  Wilner |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Arthur Rubin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Production Manager | Gary Speakman |
 | Stage Manager | Jed DeFillipis |
+| advertising | LeDonne  Wilner |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Gary Speakman |
 | stage manager | Jed DeFillipis |
 

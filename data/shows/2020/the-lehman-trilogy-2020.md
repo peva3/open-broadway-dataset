@@ -331,6 +331,12 @@ people:
       name: "Scott Rudin"
       person_id: "99051"
   crew:
+    - role: "Casting"
+      name: "Wendy Spon"
+      person_id: "pbp-wendyspon"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -346,9 +352,57 @@ people:
     - role: "Stage Manager"
       name: "Cynthia Cahill"
       person_id: "20184"
+    - role: "General Manager"
+      name: "Wagner Johnson Productions"
+      person_id: "pbp-wagnerjohnsonproductions"
+    - role: "U.K. General Manager"
+      name: "Jack Bull"
+      person_id: "pbp-jackbull"
+    - role: "Associate General Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Company Manager"
+      name: "Deirdre Murphy"
+      person_id: "pbp-deirdremurphy"
+    - role: "Associate Company Manager"
+      name: "Dylan Glen"
+      person_id: "pbp-dylanglen"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Kendall Edwards"
+      person_id: "pbp-kendalledwards"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Stage Manager"
       name: "Melissa M Spengler"
       person_id: "78105"
+    - role: "Advertising"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
+    - role: "Assistant Company Manager"
+      name: "Nicole Parlamas"
+      person_id: "pbp-nicoleparlamas"
+    - role: "Press Representative"
+      name: "Caroline Weber"
+      person_id: "pbp-carolineweber"
+    - role: "Press Representative"
+      name: "Amanda Meyer"
+      person_id: "pbp-amandameyer"
+    - role: "Press Representative"
+      name: "Gerilyn Shur"
+      person_id: "pbp-gerilynshur"
+    - role: "Associate General Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -809,26 +863,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Executive Producer | Jillian Robbins, John Johnson, Sue Wagner |
+| Producer | 42nd.Club/Phil &amp; Claire Kenny, ATG Entertainment, Adam Rodner, Amanda Dubois, Annapurna Theatre, Barry Diller, Caro Newling, Catherine Schreiber/Adam Zell, Catwenjam Productions, Craig Balsam/Heni Koenigsberg/John Yonover, David Geffen, Delman Whitney, Eli Bush, Fiery Angel/Seth A. Goldstein, Gavin Kalin Productions, Glass Half Full Productions, Harris Rubin Productions, Independent Presenters Network, James L Nederlander, John Gore Organization, Kallish Weinstein Creative, Kash Bennett, Kors Le Pere Theatricals LLC, Lisa Burger, Mark Pigott KBE. KStJ, National Theatre, Neal Street Productions, No Guarantees Productions, Paul &amp; Selina Burdell/Bill Damaschke, Playing Field, Richard Winkler/Alan Shorr/Dawn Smalberg, Scott Rudin, Starry Night Entertainment, Stephanie P McClelland, The Shubert Organization, TulchinBartner Productions |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | BLT Communications, SpotCo |
 | Assistant Company Manager | Nicole Parlamas |
 | Associate Company Manager | Dylan Glen |
 | Associate General Manager | Lizbeth Cone, Megan Curren |
 | Casting | Jim Carnahan, Wendy Spon |
 | Company Manager | Deirdre Murphy |
-| Executive Producer | Jillian Robbins, John Johnson, Sue Wagner |
 | General Manager | Wagner Johnson Productions |
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Amanda Meyer, Caroline Weber, Gerilyn Shur, Kendall Edwards, Marie Bshara, Rick Miramontez |
-| Producer | 42nd.Club/Phil &amp; Claire Kenny, ATG Entertainment, Adam Rodner, Amanda Dubois, Annapurna Theatre, Barry Diller, Caro Newling, Catherine Schreiber/Adam Zell, Catwenjam Productions, Craig Balsam/Heni Koenigsberg/John Yonover, David Geffen, Delman Whitney, Eli Bush, Fiery Angel/Seth A. Goldstein, Gavin Kalin Productions, Glass Half Full Productions, Harris Rubin Productions, Independent Presenters Network, James L Nederlander, John Gore Organization, Kallish Weinstein Creative, Kash Bennett, Kors Le Pere Theatricals LLC, Lisa Burger, Mark Pigott KBE. KStJ, National Theatre, Neal Street Productions, No Guarantees Productions, Paul &amp; Selina Burdell/Bill Damaschke, Playing Field, Richard Winkler/Alan Shorr/Dawn Smalberg, Scott Rudin, Starry Night Entertainment, Stephanie P McClelland, The Shubert Organization, TulchinBartner Productions |
-| U.K. General Manager | Jack Bull |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
 | Production Manager | Aurora Productions, Jim Leaver |
 | Production Stage Manager | David Lober |
 | Stage Manager | Cynthia Cahill, Danielle Ranno, Melissa M Spengler |
+| U.K. General Manager | Jack Bull |
 
 ## Orchestra
 

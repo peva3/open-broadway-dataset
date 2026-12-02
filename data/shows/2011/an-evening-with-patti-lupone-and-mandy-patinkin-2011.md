@@ -124,6 +124,9 @@ people:
       name: "Groundswell Theatricals, Inc."
       person_id: "pbp-groundswelltheatricalsinc"
   crew:
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Manager"
       name: "Eric Cornwell"
       person_id: "31135"
@@ -133,6 +136,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Laura Skolnik"
       person_id: "pbp-lauraskolnik"
+    - role: "Company Manager"
+      name: "Jennifer Hindman Kemp"
+      person_id: "54541"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising and Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Piano"
       performer: "Paul Ford"
@@ -318,21 +339,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising and Marketing | Serino Coyne |
-| Company Manager | Jennifer Hindman Kemp |
 | Executive Producer | Groundswell Theatricals, Inc. |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Christine Olver, Susanne Tighe |
 | Producer | Jessica R Jenen, Jon B Platt, Staci Levine, The+Dodgers |
-| general manager richards / climan, inc. | Tamar Climan |
 | producer | Jon B Platt |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | Serino Coyne |
 | Assistant Stage Manager | Laura Skolnik |
+| Company Manager | Jennifer Hindman Kemp |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Christine Olver, Susanne Tighe |
 | Production Manager | Eric Cornwell |
 | Production Stage Manager | Matthew Aaron Stern |
+| general manager richards / climan, inc. | Tamar Climan |
 
 ## Orchestra
 

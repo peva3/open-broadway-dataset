@@ -256,6 +256,39 @@ people:
     - role: "Production Stage Manager"
       name: "Lee Micklin"
       person_id: "65673"
+    - role: "General Manager"
+      name: "KGM Theatrical"
+      person_id: "pbp-kgmtheatrical"
+    - role: "Company Manager"
+      name: "Joel Glassman"
+      person_id: "pbp-joelglassman"
+    - role: "Assistant Company Manager"
+      name: "Anna Elisabeth Wheeler"
+      person_id: "pbp-annaelisabethwheeler"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "Maggie Trabucco"
+      person_id: "pbp-maggietrabucco"
+    - role: "Press Representative"
+      name: "Kelly Wells"
+      person_id: "pbp-kellywells"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing Strategy & Directions"
+      name: "On the Rialto"
+      person_id: "86069"
+    - role: "Digital Marketing & Advertising"
+      name: "ARTHOUSE"
+      person_id: "pbp-arthouse"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -436,6 +469,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Carl Daikeler, Curt Cronin, David Carpenter, David and Susan Buchanan, EMK International, Gary Nelson, Gerry Ohrstrom, Hunter Arnold, John Arthur Pinckard, John Joseph, John Paterakis, Kayla Greenspan, Mark and Alison Law, Michael T. Cohen, Van Kaplan/Jeff Wald |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Anna Elisabeth Wheeler |
 | Company Manager | Joel Glassman |
@@ -444,12 +483,6 @@ No direction and choreography credits recorded.
 | General Press Representative | Vivacity Media Group |
 | Marketing Strategy & Directions | On the Rialto |
 | Press Representative | Kelly Wells, Leslie Papa, Maggie Trabucco, Whitney Holden Gore |
-| Producer | Carl Daikeler, Curt Cronin, David Carpenter, David and Susan Buchanan, EMK International, Gary Nelson, Gerry Ohrstrom, Hunter Arnold, John Arthur Pinckard, John Joseph, John Paterakis, Kayla Greenspan, Mark and Alison Law, Michael T. Cohen, Van Kaplan/Jeff Wald |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
 | Production Stage Manager | Lee Micklin |
 
 ## Orchestra

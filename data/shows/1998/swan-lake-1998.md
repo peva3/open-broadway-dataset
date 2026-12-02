@@ -661,12 +661,30 @@ people:
       name: "Cameron Mackintosh"
       person_id: "14047"
   crew:
+    - role: "company manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "general manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "associate general manager"
+      name: "Allan Williams"
+      person_id: "3730"
     - role: "production stage manager"
       name: "Kate Elliott"
       person_id: "62027"
     - role: "stage manager"
       name: "Maximo Torres"
       person_id: "77462"
+    - role: "marketing"
+      name: "Scott Walton Communications"
+      person_id: "99079"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Stage Manager"
       name: "Kate Elliott"
       person_id: "62027"
@@ -685,6 +703,30 @@ people:
     - role: "Technical Production Manager"
       name: "Jake Bell"
       person_id: "51083"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "Associate General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Company Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "U.K. Rehearsal Company Manager"
+      name: "Simon Lacey"
+      person_id: "pbp-simonlacey"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Marketing"
+      name: "Scott Walton Communications"
+      person_id: "99079"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Keyboard II"
       performer: "Jack Buckhannan"
@@ -1316,6 +1358,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Adventures in Motion Pictures, Cameron Mackintosh |
+| producer | Cameron Mackintosh |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
 | Associate General Manager | Allan Williams |
 | Company Manager | Adam Siegel |
@@ -1323,24 +1372,17 @@ No guest appearances recorded.
 | General Press Representative | The Publicity Office |
 | Marketing | Scott Walton Communications |
 | Press Representative | Marc Thibodeau |
-| Producer | Adventures in Motion Pictures, Cameron Mackintosh |
+| Production Stage Manager | Kate Elliott |
+| Stage Manager | Maximo Torres |
+| Technical Production Manager | Jake Bell, John H. Paull, III |
 | U.K. Rehearsal Company Manager | Simon Lacey |
+| U.K. Rehearsal Stage Manager | Brady Wheadon, Jonathan Stott |
 | advertising | Inc. Serino Coyne |
 | associate general manager | Allan Williams |
 | company manager | Adam Siegel |
 | general manager | Alan Wasser |
 | general press representative | The Publicity Office |
 | marketing | Scott Walton Communications |
-| producer | Cameron Mackintosh |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Kate Elliott |
-| Stage Manager | Maximo Torres |
-| Technical Production Manager | Jake Bell, John H. Paull, III |
-| U.K. Rehearsal Stage Manager | Brady Wheadon, Jonathan Stott |
 | production stage manager | Kate Elliott |
 | stage manager | Maximo Torres |
 

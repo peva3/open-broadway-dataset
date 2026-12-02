@@ -113,6 +113,9 @@ people:
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "press representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -122,6 +125,12 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -398,9 +407,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co - Producer | Robert W Dowling, Robert Whitehead |
-| Press Representative | Patricia Krawitz, Seymour Krawitz |
 | Producer | Roger L Stevens |
-| press representative | Patricia Krawitz |
 | producer | Roger L Stevens |
 | producer (co-producer) | Robert Whitehead |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -409,8 +416,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Patricia Krawitz, Seymour Krawitz |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Wayne Carson |
+| press representative | Patricia Krawitz |
 | production stage manager | Frederic de Wilde |
 | stage manager | Wayne Carson |
 

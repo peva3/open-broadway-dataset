@@ -625,6 +625,9 @@ people:
       name: "Albert Selden"
       person_id: "2236"
   crew:
+    - role: "press representative"
+      name: "Frank Goodman"
+      person_id: "35496"
     - role: "production stage manager"
       name: "Michael Ellis"
       person_id: "78632"
@@ -637,6 +640,12 @@ people:
     - role: "Stage Manager"
       name: "Paul Leaf"
       person_id: "87777"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -855,18 +864,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Walter Fried |
-| Press Representative | Frank Goodman |
 | Producer | Albert Selden, Richard Kollmar |
-| press representative | Frank Goodman |
 | producer | Albert Selden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Walter Fried |
+| Press Representative | Frank Goodman |
 | Production Stage Manager | Michael Ellis |
 | Stage Manager | Paul Leaf |
+| press representative | Frank Goodman |
 | production stage manager | Michael Ellis |
 | stage manager | Paul Leaf |
 

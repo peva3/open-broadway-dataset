@@ -625,12 +625,30 @@ people:
       name: "Joseph M Hyman"
       person_id: "59794"
   crew:
+    - role: "associate press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "press representative"
+      name: "Dick Williams"
+      person_id: "23544"
     - role: "general stage manager"
       name: "Don Hershey"
       person_id: "23990"
     - role: "stage manager"
       name: "Francis Spencer"
       person_id: "35084"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "casting"
+      name: "Maurice Lapue"
+      person_id: "77176"
+    - role: "general press representative"
+      name: "Michel Mok"
+      person_id: "79358"
     - role: "General Stage Manager"
       name: "Don Hershey"
       person_id: "23990"
@@ -640,6 +658,33 @@ people:
     - role: "Stage Manager"
       name: "Francis Spencer"
       person_id: "35084"
+    - role: "Casting"
+      name: "Jane Deacy"
+      person_id: "pbp-janedeacy"
+    - role: "Casting"
+      name: "Maurice Lapue"
+      person_id: "77176"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "General Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Associate Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "General Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Dick Williams"
+      person_id: "23544"
+    - role: "Press Representative"
+      name: "Michael O'Shea"
+      person_id: "79027"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1015,27 +1060,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Associate Press Representative | Abner D Klipstein |
-| Casting | Jane Deacy, Maurice Lapue |
-| General Manager | Al Goldin |
-| General Press Representative | Bill Doll, Michel Mok |
-| Press Representative | Dick Williams, Michael O'Shea |
 | Producer | Joseph M Hyman |
-| advertising | Lawrence Weiner |
-| associate press representative | Abner D Klipstein |
-| casting | Maurice Lapue |
-| general manager | Al Goldin |
-| general press representative | Michel Mok |
-| press representative | Dick Williams |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Associate Press Representative | Abner D Klipstein |
+| Casting | Jane Deacy, Maurice Lapue |
+| General Manager | Al Goldin |
+| General Press Representative | Bill Doll, Michel Mok |
 | General Stage Manager | Don Hershey |
+| Press Representative | Dick Williams, Michael O'Shea |
 | Stage Manager | Francis Spencer, Sterling Mace |
+| advertising | Lawrence Weiner |
+| associate press representative | Abner D Klipstein |
+| casting | Maurice Lapue |
+| general manager | Al Goldin |
+| general press representative | Michel Mok |
 | general stage manager | Don Hershey |
+| press representative | Dick Williams |
 | stage manager | Francis Spencer |
 
 ## Orchestra

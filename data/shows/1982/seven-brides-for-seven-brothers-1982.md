@@ -575,6 +575,15 @@ people:
       name: "Bernard Hodes"
       person_id: "9617"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "general press representative"
+      name: "David A Powers"
+      person_id: "21469"
     - role: "assistant stage manager"
       name: "Jack Ritschel"
       person_id: "50606"
@@ -593,6 +602,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jack Ritschel"
       person_id: "50606"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -819,25 +837,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Bernard Hodes, Martin Gould |
-| General Manager | Marvin A. Krauss Associates |
-| General Press Representative | David Powers |
 | Producer | Kaslan Productions, Inc. |
-| advertising | Ash  LeDonne |
 | associate producer | Bernard Hodes |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | David A Powers |
 | producer | Inc. Kaslan Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Jack Ritschel |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | David Powers |
 | Production Stage Manager | Larry Dean |
 | Stage Manager | Polly Wood |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Jack Ritschel |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | David A Powers |
 | production stage manager | Larry Dean Harris |
 | stage manager | Polly Wood |
 

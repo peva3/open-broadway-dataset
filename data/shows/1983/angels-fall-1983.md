@@ -148,18 +148,39 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "production stage manager"
       name: "Fred Reinglas"
       person_id: "36607"
     - role: "stage manager"
       name: "Ginny Martino"
       person_id: "40635"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "general manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
     - role: "Production Stage Manager"
       name: "Fred Reinglas"
       person_id: "36607"
     - role: "Stage Manager"
       name: "Ginny Martino"
       person_id: "40635"
+    - role: "General Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "General Manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -352,21 +373,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| General Manager | Jay Kingwill, Leonard A Mulhern |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Elliot Martin, Lucille Lortel, The Circle Repertory Company, The John F. Kennedy Center for the Performing Arts, The Shubert Organization |
-| advertising | Ash  LeDonne |
-| general manager | Leonard A Mulhern |
-| general press representative | Jeffrey Richards Associates |
 | producer | Elliot Martin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| General Manager | Jay Kingwill, Leonard A Mulhern |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Fred Reinglas |
 | Stage Manager | Ginny Martino |
+| advertising | Ash  LeDonne |
+| general manager | Leonard A Mulhern |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Fred Reinglas |
 | stage manager | Ginny Martino |
 

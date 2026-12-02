@@ -152,6 +152,9 @@ people:
       name: "Gabriel Katzka"
       person_id: "37440"
   crew:
+    - role: "press representative"
+      name: "David Lipsky"
+      person_id: "21997"
     - role: "production stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
@@ -164,6 +167,12 @@ people:
     - role: "Stage Manager"
       name: "Keith Herrington"
       person_id: "62984"
+    - role: "Company Manager"
+      name: "Clarence Jacobson"
+      person_id: "18624"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -298,18 +307,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Clarence Jacobson |
-| Press Representative | David Lipsky |
 | Producer | Fred F Finklehoffe, Gabriel Katzka, Mark Marvin |
-| press representative | David Lipsky |
 | producer | Mark Marvin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Clarence Jacobson |
+| Press Representative | David Lipsky |
 | Production Stage Manager | Herman Shapiro |
 | Stage Manager | Keith Herrington |
+| press representative | David Lipsky |
 | production stage manager | Herman Shapiro |
 | stage manager | Keith Herrington |
 

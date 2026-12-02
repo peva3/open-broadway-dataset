@@ -559,12 +559,27 @@ people:
       name: "Barry M Brown"
       person_id: "8562"
   crew:
+    - role: "general manager"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
     - role: "production stage manager"
       name: "Craig Jacobs"
       person_id: "19971"
     - role: "assistant stage manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "company manager"
+      name: "Nancy Nagel Gibbs"
+      person_id: "83548"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "stage manager"
       name: "Tom Capps"
       person_id: "105321"
@@ -580,6 +595,30 @@ people:
     - role: "Automation & Showdeck"
       name: "Feller Precision"
       person_id: "pbp-fellerprecision"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "General Manager"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "Company Manager"
+      name: "Nancy Nagel Gibbs"
+      person_id: "83548"
+    - role: "Company Manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Barbara Darwall"
+      person_id: "8195"
   orchestra:
     - instrument: "1st trumpet"
       performer: "Anthony Gorruso"
@@ -1647,17 +1686,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Amy Schecter, Stuart Howard |
-| Company Manager | Barbara Darwall, Jim Brandeberry, Nancy Nagel Gibbs |
-| General Manager | Alecia Parker |
-| General Press Representative | Shirley+Herz+Associates |
 | Producer | Barry &amp; Fran Weissler, Barry M Brown, Kathy Levin |
-| advertising | Inc. Serino Coyne |
-| casting | Amy Schecter |
-| company manager | Nancy Nagel Gibbs |
-| general manager | Alecia Parker |
-| general press representative | Shirley+Herz+Associates |
 | producer | Fran Weissler |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1665,11 +1694,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | James Bernardi |
 | Automation & Showdeck | Feller Precision |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Barbara Darwall, Jim Brandeberry, Nancy Nagel Gibbs |
+| General Manager | Alecia Parker |
+| General Press Representative | Shirley+Herz+Associates |
 | Production Stage Manager | Craig Jacobs |
 | Stage Manager | Tom Capps |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | James Bernardi |
+| casting | Amy Schecter |
+| company manager | Nancy Nagel Gibbs |
+| general manager | Alecia Parker |
+| general press representative | Shirley+Herz+Associates |
 | production stage manager | Craig Jacobs |
 | stage manager | Tom Capps |
 

@@ -332,6 +332,21 @@ people:
     - role: "assistant stage manager"
       name: "Anna Jo Gender"
       person_id: "5580"
+    - role: "company manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "general manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -341,6 +356,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Anna Jo Gender"
       person_id: "5580"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Company Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Assistant Stage Manager"
       name: "Deborah Clelland"
       person_id: "22671"
@@ -909,27 +939,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Meg Simon |
-| Company Manager | Florie Seery |
-| General Manager | James Walsh |
-| General Press Representative | Jeffrey Richards Associates |
 | Original Producer | Seattle Repertory Theatre |
 | Producer | James Walsh |
-| advertising | Inc. Serino Coyne |
-| casting | Meg Simon |
-| company manager | Florie Seery |
-| general manager | James Walsh |
-| general press representative | Jeffrey Richards Associates |
 | producer (original producer) | Seattle Repertory Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Anna Jo Gender, Deborah Clelland, Ruth E Rinklin |
+| Casting | Meg Simon |
+| Company Manager | Florie Seery |
+| General Manager | James Walsh |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Warren Crane |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Anna Jo Gender |
+| casting | Meg Simon |
+| company manager | Florie Seery |
+| general manager | James Walsh |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Warren Crane |
 
 ## Orchestra

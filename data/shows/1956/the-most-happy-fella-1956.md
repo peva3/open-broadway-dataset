@@ -709,12 +709,33 @@ people:
     - role: "production stage manager"
       name: "Henri Caubisens"
       person_id: "45897"
+    - role: "company manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "press representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
     - role: "stage manager"
       name: "Terence Little"
       person_id: "103420"
     - role: "Stage Manager"
       name: "Henri Caubisens"
       person_id: "45897"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Company Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1140,21 +1161,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Joseph Harris |
-| General Manager | Max Allentuck |
-| Press Representative | Arthur Cantor, Robert Ganshaw |
 | Producer | Kermit Bloomgarden, Lynn Loesser |
-| company manager | Joseph Harris |
-| general manager | Max Allentuck |
-| press representative | Robert Ganshaw |
 | producer | Lynn Loesser |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph Harris |
+| General Manager | Max Allentuck |
+| Press Representative | Arthur Cantor, Robert Ganshaw |
 | Stage Manager | Henri Caubisens |
 | assistant stage manager | Arthur Rubin |
+| company manager | Joseph Harris |
+| general manager | Max Allentuck |
+| press representative | Robert Ganshaw |
 | production stage manager | Henri Caubisens |
 | stage manager | Terence Little |
 

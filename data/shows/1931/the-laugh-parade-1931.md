@@ -641,6 +641,12 @@ people:
     - role: "assistant stage manager"
       name: "Al Barron"
       person_id: "1536"
+    - role: "company manager"
+      name: "Fred R Zweifel"
+      person_id: "36603"
+    - role: "business manager"
+      name: "George A Florida"
+      person_id: "38255"
     - role: "stage manager"
       name: "William C Schrode"
       person_id: "110338"
@@ -650,6 +656,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Al Baron"
       person_id: "1535"
+    - role: "Business Manager"
+      name: "George A Florida"
+      person_id: "38255"
+    - role: "Company Manager"
+      name: "Fred R Zweifel"
+      person_id: "36603"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -858,19 +870,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | George A Florida |
-| Company Manager | Fred R Zweifel |
 | Producer | Ed Wynn |
-| business manager | George A Florida |
-| company manager | Fred R Zweifel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Al Baron |
+| Business Manager | George A Florida |
+| Company Manager | Fred R Zweifel |
 | Stage Manager | William C Schrode |
 | assistant stage manager | Al Barron |
+| business manager | George A Florida |
+| company manager | Fred R Zweifel |
 | stage manager | William C Schrode |
 
 ## Orchestra

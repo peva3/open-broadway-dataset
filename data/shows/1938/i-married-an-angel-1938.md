@@ -618,12 +618,30 @@ people:
     - role: "assistant stage manager"
       name: "Elwell Cobb"
       person_id: "30499"
+    - role: "general manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "assistant press representative"
+      name: "Howard Newman"
+      person_id: "47494"
+    - role: "business manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
+    - role: "press representative"
+      name: "James Proctor"
+      person_id: "52038"
     - role: "Stage Manager"
       name: "Edward Mendelsohn"
       person_id: "28137"
     - role: "Assistant Stage Manager"
       name: "Edward Brinkmann"
       person_id: "27724"
+    - role: "General Manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "Business Manager"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
   orchestra:
     - instrument: "harp"
       performer: "Casper Reardon"
@@ -843,13 +861,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | John H. Del Bondio |
-| General Manager | Forrest C Haring |
 | Producer | Dwight Deere Wiman |
-| assistant press representative | Howard Newman |
-| business manager | JH Del Bondio |
-| general manager | Forrest C Haring |
-| press representative | James Proctor |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -857,8 +869,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edward Brinkmann |
+| Business Manager | John H. Del Bondio |
+| General Manager | Forrest C Haring |
 | Stage Manager | Edward Mendelsohn |
+| assistant press representative | Howard Newman |
 | assistant stage manager | Elwell Cobb |
+| business manager | JH Del Bondio |
+| general manager | Forrest C Haring |
+| press representative | James Proctor |
 | stage manager | Edward Mendelsohn |
 
 ## Orchestra

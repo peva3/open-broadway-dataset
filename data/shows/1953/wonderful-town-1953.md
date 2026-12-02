@@ -616,12 +616,21 @@ people:
       name: "Robert Fryer"
       person_id: "94126"
   crew:
+    - role: "general manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "associate press representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "assistant stage manager"
       name: "Edmund Balin"
       person_id: "27276"
     - role: "stage manager"
       name: "Hal Prince"
       person_id: "42927"
+    - role: "press representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
     - role: "production stage manager"
       name: "Robert Griffith"
       person_id: "94178"
@@ -631,6 +640,18 @@ people:
     - role: "Stage Manager"
       name: "Harold Prince"
       person_id: "43400"
+    - role: "General Manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
+    - role: "Press Representative"
+      name: "Marian Byram"
+      person_id: "pbp-marianbyram"
+    - role: "Associate Press Representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "Assistant Stage Manager"
       name: "Edmund Balin"
       person_id: "27276"
@@ -1143,13 +1164,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | David Powers |
-| General Manager | Charles Harris |
-| Press Representative | Marian Byram, Phyllis Perlman |
 | Producer | Robert Fryer |
-| associate press representative | David Powers |
-| general manager | Charles Harris |
-| press representative | Phyllis Perlman |
 | producer | Robert Fryer |
 
 ## Stage Crew
@@ -1157,9 +1172,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edmund Balin, Walter Rinner |
+| Associate Press Representative | David Powers |
+| General Manager | Charles Harris |
+| Press Representative | Marian Byram, Phyllis Perlman |
 | Production Stage Manager | Robert E Griffith |
 | Stage Manager | Harold Prince |
 | assistant stage manager | Edmund Balin |
+| associate press representative | David Powers |
+| general manager | Charles Harris |
+| press representative | Phyllis Perlman |
 | production stage manager | Robert Griffith |
 | stage manager | Hal Prince |
 

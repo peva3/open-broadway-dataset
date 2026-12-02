@@ -173,9 +173,24 @@ people:
     - role: "assistant stage manager"
       name: "Doreen Richards"
       person_id: "24585"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "company manager"
+      name: "Herb Cherin"
+      person_id: "46484"
     - role: "production stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "assistant press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "general manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Production Stage Manager"
       name: "Jose Véga"
       person_id: "59334"
@@ -185,6 +200,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Doreen Richards"
       person_id: "24585"
+    - role: "General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Company Manager"
+      name: "Herb Cherin"
+      person_id: "46484"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Assistant Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -321,17 +354,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| Assistant Press Representative | Mary Bryant |
-| Company Manager | Herb Cherin |
-| General Manager | Richard Horner |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | David Black |
-| advertising | Fred Golden |
-| assistant press representative | Mary Bryant |
-| company manager | Herb Cherin |
-| general manager | Richard Horner |
-| press representative | Sol Jacobson |
 | producer | David Black |
 | producer (by arrangement with) | Michael Redgrave Productions |
 
@@ -339,10 +362,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Assistant Press Representative | Mary Bryant |
 | Assistant Stage Manager | Doreen Richards |
+| Company Manager | Herb Cherin |
+| General Manager | Richard Horner |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Jose Véga |
 | Stage Manager | Alan Foster |
+| advertising | Fred Golden |
+| assistant press representative | Mary Bryant |
 | assistant stage manager | Doreen Richards |
+| company manager | Herb Cherin |
+| general manager | Richard Horner |
+| press representative | Sol Jacobson |
 | production stage manager | Jose Véga |
 | stage manager | Alan Foster |
 

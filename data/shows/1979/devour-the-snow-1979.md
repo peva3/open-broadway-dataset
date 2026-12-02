@@ -242,18 +242,63 @@ people:
       name: "The Hudson Guild Theatre"
       person_id: "pbp-thehudsonguildtheatre"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "general press representative"
+      name: "Bill Evans"
+      person_id: "11120"
     - role: "production stage manager"
       name: "Frank Marino"
       person_id: "35723"
+    - role: "associate general manager"
+      name: "Harold Sogard"
+      person_id: "43436"
     - role: "assistant stage manager"
       name: "Joanne Dorian"
       person_id: "56122"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "Production Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
     - role: "Assistant Stage Manager"
       name: "Joanne Dorian"
       person_id: "56122"
+    - role: "Casting"
+      name: "TNI Casting"
+      person_id: "102898"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Associate General Manager"
+      name: "Harold Sogard"
+      person_id: "43436"
+    - role: "General Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "General Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "General Press Representative"
+      name: "Jim Baldassare"
+      person_id: "55435"
+    - role: "General Press Representative"
+      name: "Claudia McAllister"
+      person_id: "18850"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -401,18 +446,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Associate General Manager | Harold Sogard |
-| Casting | Barry Moss, Julie Hughes, TNI Casting |
-| General Manager | Max Allentuck |
-| General Press Representative | Bill Evans, Claudia McAllister, Howard Atlee, Jim Baldassare |
 | Original Producer | The Hudson Guild Theatre |
 | Producer | Craig Anderson, Dasha Epstein, Emanuel Azenberg, The Shubert Organization |
-| advertising | Ash  LeDonne |
-| associate general manager | Harold Sogard |
-| casting | Barry Moss |
-| general manager | Max Allentuck |
-| general press representative | Bill Evans |
 | producer | Dasha Epstein |
 | producer (original producer) | American Theatre Arts |
 
@@ -420,9 +455,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Joanne Dorian |
+| Associate General Manager | Harold Sogard |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| General Manager | Max Allentuck |
+| General Press Representative | Bill Evans, Claudia McAllister, Howard Atlee, Jim Baldassare |
 | Production Stage Manager | Frank Marino |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Joanne Dorian |
+| associate general manager | Harold Sogard |
+| casting | Barry Moss |
+| general manager | Max Allentuck |
+| general press representative | Bill Evans |
 | production stage manager | Frank Marino |
 
 ## Orchestra

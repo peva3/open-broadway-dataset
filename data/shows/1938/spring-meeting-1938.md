@@ -135,15 +135,30 @@ people:
       name: "Philip Merivale"
       person_id: "89793"
   crew:
+    - role: "company manager"
+      name: "Albert A Cohen"
+      person_id: "1990"
     - role: "assistant stage manager"
       name: "Betty Hare"
       person_id: "10629"
+    - role: "general press representative"
+      name: "C P Greneker"
+      person_id: "13812"
     - role: "stage manager"
       name: "John Dodsworth"
       person_id: "57285"
+    - role: "press representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
     - role: "Stage Manager"
       name: "John Dodsworth"
       person_id: "57285"
+    - role: "Company Manager"
+      name: "Albert A Cohen"
+      person_id: "1990"
+    - role: "Press Representitive"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -283,12 +298,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Albert A Cohen |
-| Press Representitive | Reuben Rabinovitch |
 | Producer | Gladys Merivale, Philip Merivale |
-| company manager | Albert A Cohen |
-| general press representative | C P Greneker |
-| press representative | Reuben Rabinovitch |
 | producer | Philip Merivale |
 | producer (in association with) | George Jessel |
 
@@ -296,8 +306,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Albert A Cohen |
+| Press Representitive | Reuben Rabinovitch |
 | Stage Manager | John Dodsworth |
 | assistant stage manager | Betty Hare |
+| company manager | Albert A Cohen |
+| general press representative | C P Greneker |
+| press representative | Reuben Rabinovitch |
 | stage manager | John Dodsworth |
 
 ## Orchestra

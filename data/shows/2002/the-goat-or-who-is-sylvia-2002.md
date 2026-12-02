@@ -253,18 +253,75 @@ people:
       name: "Jeffrey A. Sine"
       person_id: "pbp-jeffreyasine"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising photographer"
+      name: "Alistair Thain"
+      person_id: "3621"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
     - role: "stage manager"
       name: "Charles Means"
       person_id: "16737"
+    - role: "company manager"
+      name: "Elizabeth M Blitzer"
+      person_id: "29662"
     - role: "production stage manager"
       name: "Erica Schwartz"
       person_id: "31308"
+    - role: "general manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "press representative"
+      name: "Sam Rudy"
+      person_id: "98184"
     - role: "Production Stage Manager"
       name: "Erica Schwartz"
       person_id: "31308"
     - role: "Stage Manager"
       name: "Charles Means"
       person_id: "16737"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Company Manager"
+      name: "Elizabeth M Blitzer"
+      person_id: "29662"
+    - role: "Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Press Representative"
+      name: "Kevin P McAnarney"
+      person_id: "63696"
+    - role: "Press Representative"
+      name: "Nancy Khuu"
+      person_id: "pbp-nancykhuu"
+    - role: "Press Representative"
+      name: "James Shubert"
+      person_id: "pbp-jamesshubert"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising Photography"
+      name: "Alastair Thain"
+      person_id: "pbp-alastairthain"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -756,6 +813,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bob Boyett, Carole Shorenstein Hays, Daryl Roth, Elizabeth I McCann, Frederick Zollo, Jeffrey A. Sine, Nicholas Paleologos, Scott Nederlander, Scott Rudin, Terry Allen Kramer, ZPI |
+| producer | Sine  ZPI |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
 | Advertising Photography | Alastair Thain |
 | Casting | Bernard Telsey |
@@ -763,7 +827,8 @@ No music credits recorded.
 | General Manager | Joey Parnes |
 | Marketing | TMG - The Marketing Group |
 | Press Representative | James Shubert, Kevin P McAnarney, Nancy Khuu, Sam Rudy, Shirley Herz, Shirley+Herz+Associates |
-| Producer | Bob Boyett, Carole Shorenstein Hays, Daryl Roth, Elizabeth I McCann, Frederick Zollo, Jeffrey A. Sine, Nicholas Paleologos, Scott Nederlander, Scott Rudin, Terry Allen Kramer, ZPI |
+| Production Stage Manager | Erica Schwartz |
+| Stage Manager | Charles Means |
 | advertising | Inc. Spotco |
 | advertising photographer | Alistair Thain |
 | casting | Inc. Bernard Telsey Casting |
@@ -771,14 +836,6 @@ No music credits recorded.
 | general manager | Joey Parnes |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Sam Rudy |
-| producer | Sine  ZPI |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Erica Schwartz |
-| Stage Manager | Charles Means |
 | production stage manager | Erica Schwartz |
 | stage manager | Charles Means |
 

@@ -133,12 +133,21 @@ people:
       name: "Iris W Keitel"
       person_id: "48639"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "David LeShay"
+      person_id: "21971"
     - role: "production stage manager"
       name: "James Bernardi"
       person_id: "51218"
     - role: "stage manager"
       name: "Laura deBuys"
       person_id: "65041"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
     - role: "assistant stage manager"
       name: "Robin Klein"
       person_id: "95147"
@@ -151,6 +160,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robin Klein"
       person_id: "95147"
+    - role: "General Manager"
+      name: "Richard Horner Associates, Ltd."
+      person_id: "pbp-richardhornerassociatesltd"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "David LeShay"
+      person_id: "21971"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -289,27 +316,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Kenneth Salinsky |
 | Executive Producer | Iris W Keitel |
-| General Manager | Leonard Soloway, Richard Horner Associates, Ltd. |
-| General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Producer | Allen Klein |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Kenneth Salinsky |
 | executive producer | Iris W Keitel |
-| general manager | Leonard Soloway |
-| general press representative | David LeShay |
 | producer | Allen Klein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Robin Klein |
+| General Manager | Leonard Soloway, Richard Horner Associates, Ltd. |
+| General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | James Bernardi |
 | Stage Manager | Laura deBuys |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Robin Klein |
+| general manager | Leonard Soloway |
+| general press representative | David LeShay |
 | production stage manager | James Bernardi |
 | stage manager | Laura deBuys |
 

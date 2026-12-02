@@ -210,6 +210,15 @@ people:
     - role: "stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "general manager"
+      name: "Ernest MacAuley"
+      person_id: "31536"
+    - role: "company manager"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "assistant stage manager"
       name: "Sara Seegar"
       person_id: "98663"
@@ -222,6 +231,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Edmund Glover"
       person_id: "27304"
+    - role: "General Manager"
+      name: "Ernest MacAuley"
+      person_id: "31536"
+    - role: "Company Manager"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -365,21 +386,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John Tuerk |
-| General Manager | Ernest MacAuley |
-| Press Representative | Richard Maney, Ted Goldsmith |
 | Producer | Frank Mandel |
-| company manager | John Tuerk |
-| general manager | Ernest MacAuley |
-| press representative | Richard Maney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edmund Glover, Sara Seegar |
+| Company Manager | John Tuerk |
+| General Manager | Ernest MacAuley |
+| Press Representative | Richard Maney, Ted Goldsmith |
 | Stage Manager | Del Hughes |
 | assistant stage manager | Sara Seegar |
+| company manager | John Tuerk |
+| general manager | Ernest MacAuley |
+| press representative | Richard Maney |
 | stage manager | Del Hughes |
 
 ## Orchestra

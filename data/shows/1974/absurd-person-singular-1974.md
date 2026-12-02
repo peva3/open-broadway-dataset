@@ -215,6 +215,18 @@ people:
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
+    - role: "press representative"
+      name: "Joe Wolhandler Associates"
+      person_id: "56554"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -224,6 +236,21 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Press Representative"
+      name: "Joe Wolhandler"
+      person_id: "56553"
+    - role: "Advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -501,15 +528,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
-| Casting | Terry Fay |
-| General Manager | Victor Samrock |
-| Press Representative | Joe Wolhandler |
 | Producer | The John F. Kennedy Center for the Performing Arts, The Theatre Guild |
-| advertising | Hy Jacobs |
-| casting | Terry Fay |
-| general manager | Victor Samrock |
-| press representative | Joe Wolhandler Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Michael Codron |
 
@@ -517,8 +536,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
+| Casting | Terry Fay |
+| General Manager | Victor Samrock |
+| Press Representative | Joe Wolhandler |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Wayne Carson |
+| advertising | Hy Jacobs |
+| casting | Terry Fay |
+| general manager | Victor Samrock |
+| press representative | Joe Wolhandler Associates |
 | production stage manager | Frederic de Wilde |
 | stage manager | Wayne Carson |
 

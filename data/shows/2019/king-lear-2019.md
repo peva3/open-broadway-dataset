@@ -387,6 +387,33 @@ people:
     - role: "Production Props Supervisor"
       name: "Claire Rufiange"
       person_id: "pbp-clairerufiange"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "Assistant Company Manager"
+      name: "Dylan Glen"
+      person_id: "pbp-dylanglen"
+    - role: "Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Advertising"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital Marketing Consultant"
+      name: "Tyler Fowler"
+      person_id: "pbp-tylerfowler"
+    - role: "Digital Marketing Consultant"
+      name: "Ian Tarbert"
+      person_id: "pbp-iantarbert"
   orchestra:
     - instrument: "Violin"
       performer: "Cenovia Cummins"
@@ -736,13 +763,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
-| Assistant Company Manager | Dylan Glen |
 | Associate Producer | Jillian Robbins |
-| Company Manager | Lizbeth Cone |
-| Digital Marketing Consultant | Ian Tarbert, Tyler Fowler |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Press Representative | DKC/O&amp;M, Marie Bshara, Rick Miramontez |
 | Producer | Adam Rodner, Al Nocciolino, Barbara Manocherian, Candy Spelling, Eli Bush, James L Nederlander, Jamie deRoy, Jay Alix &amp; Una Jackman, John Gore Organization, Len Blavatnik, No Guarantees Productions, Rosalind Productions, Inc., Scott Rudin, Stephanie P McClelland, The Shubert Organization, True Love Productions, Universal Theatrical Group, Wendy Federman |
 | associate producer | Jillian Robbins |
 | producer | Candy Spelling |
@@ -751,7 +773,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Dylan Glen |
 | Assistant Stage Manager | Mariah P. Mackenzie |
+| Company Manager | Lizbeth Cone |
+| Digital Marketing Consultant | Ian Tarbert, Tyler Fowler |
+| Press Representative | DKC/O&amp;M, Marie Bshara, Rick Miramontez |
 | Production Props Supervisor | Claire Rufiange, Ray Wetmore |
 | Production Stage Manager | Kevin Bertolacci |
 | Stage Manager | Lisa Buxbaum |

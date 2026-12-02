@@ -256,18 +256,48 @@ people:
       name: "Playwrights Horizons"
       person_id: "90253"
   crew:
+    - role: "general press representative"
+      name: "Bob Ullman"
+      person_id: "12171"
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "advertising"
+      name: "Inc. Julian Koenig"
+      person_id: "61083"
+    - role: "casting"
+      name: "Lynne Stuart"
+      person_id: "70518"
+    - role: "general manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
+    - role: "company manager"
+      name: "Stanley D Silver"
+      person_id: "100856"
     - role: "Production Stage Manager"
       name: "Jay Adler"
       person_id: "53230"
     - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "Casting"
+      name: "Lynne Stuart"
+      person_id: "70518"
+    - role: "General Manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
+    - role: "Company Manager"
+      name: "Stanley D Silver"
+      person_id: "100856"
+    - role: "General Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Advertising"
+      name: "Julian Koenig, Inc."
+      person_id: "pbp-juliankoeniginc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -428,18 +458,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Julian Koenig, Inc. |
-| Casting | Lynne Stuart |
-| Company Manager | Stanley D Silver |
-| General Manager | Malcolm Allen |
-| General Press Representative | Bob Ullman |
 | Original Producer | Playwrights Horizons |
 | Producer | Hinks Shimberg, John Wulp, Richard Horner, Roger Berlind |
-| advertising | Inc. Julian Koenig |
-| casting | Lynne Stuart |
-| company manager | Stanley D Silver |
-| general manager | Malcolm Allen |
-| general press representative | Bob Ullman |
 | producer | John Wulp |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -447,8 +467,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Julian Koenig, Inc. |
+| Casting | Lynne Stuart |
+| Company Manager | Stanley D Silver |
+| General Manager | Malcolm Allen |
+| General Press Representative | Bob Ullman |
 | Production Stage Manager | Jay Adler |
 | Stage Manager | Charles Kindl |
+| advertising | Inc. Julian Koenig |
+| casting | Lynne Stuart |
+| company manager | Stanley D Silver |
+| general manager | Malcolm Allen |
+| general press representative | Bob Ullman |
 | production stage manager | Jay Adler |
 | stage manager | Charles Kindl |
 

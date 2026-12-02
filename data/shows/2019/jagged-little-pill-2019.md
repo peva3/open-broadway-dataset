@@ -693,6 +693,9 @@ people:
     - role: "production stage manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
     - role: "Production Stage Manager"
       name: "Ira Mont"
       person_id: "48368"
@@ -702,12 +705,51 @@ people:
     - role: "Assistant Stage Manager"
       name: "Taylor Brennan"
       person_id: "pbp-taylorbrennan"
+    - role: "General Manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "Company Manager"
+      name: "Roseanna Sharrow"
+      person_id: "pbp-roseannasharrow"
+    - role: "Assistant Company Manager"
+      name: "Ryan Sweeney"
+      person_id: "pbp-ryansweeney"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "Kelly Wells"
+      person_id: "pbp-kellywells"
+    - role: "Press Representative"
+      name: "Maggie Trabucco"
+      person_id: "pbp-maggietrabucco"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Casting"
+      name: "C12 Casting"
+      person_id: "pbp-c12casting"
     - role: "Stage Manager"
       name: "Victoria Navarro"
       person_id: "pbp-victorianavarro"
     - role: "Assistant Stage Manager"
       name: "Alex Eberle"
       person_id: "pbp-alexeberle"
+    - role: "Press Representative"
+      name: "Macy Sullivan"
+      person_id: "pbp-macysullivan"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Keyboard"
       performer: "Bryan Perri"
@@ -1486,22 +1528,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
-| Advertising & Marketing | SpotCo |
-| Assistant Company Manager | Ryan Sweeney |
-| Casting | C12 Casting, Stephen Kopel |
-| Company Manager | Roseanna Sharrow |
-| General Manager | RCI Theatricals |
-| General Press Representative | Vivacity Media Group |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Kelly Wells, Leslie Papa, Macy Sullivan, Maggie Trabucco, Whitney Holden Gore |
 | Producer | 42nd.Club, Arvind Ethan David, BSL Partners, Bard Theatricals, Bellanca Smigel Rutter, Betsy Dollinger, Burnt Umber Productions, Caiola Productions, Christina Isaly Liceaga, Concord Theatricals, Daryl Roth, David Mirvish, Dean Borell Moravis Silver, Eva Price, FG Productions, Geffen Playhouse-Tenenbaum-Feinberg, Harmonia Holdings/Sophie Qi, Independent Presenters Network, Iris Smith, James L Nederlander, Jana Bezdek, Jason Taylor and Sydney Suiter, Jeremiah J. Harris &amp; Darren P. Deverna, John Gore Organization, Jujamcyn Theaters, Lamplighter Projects, Len Blavatnik, Level Forward &amp; Abigail Disney, M. Kilburg Reedy, Melissa M. Jones and Barbara H. Freitag, Rachel Weinstein, Spencer B. Ross, Stephanie Kramer, Stephen G. Johnson, Sue Gilad &amp; Larry Rogowsky, Sundowners, Susan Edelstein, The Araca Group, Universal Music Group, Vivek J. Tiwary, W.I.T. Productions/Gabriel Creative Partners |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | Ryan Sweeney |
 | Assistant Stage Manager | Alex Eberle, Taylor Brennan |
+| Casting | C12 Casting, Stephen Kopel |
+| Company Manager | Roseanna Sharrow |
+| General Manager | RCI Theatricals |
+| General Press Representative | Vivacity Media Group |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Kelly Wells, Leslie Papa, Macy Sullivan, Maggie Trabucco, Whitney Holden Gore |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Jennifer N Rogers, Victoria Navarro |
 | production stage manager | Ira Mont |

@@ -120,7 +120,16 @@ people:
     - role: "Associate Producer"
       name: "George Platt"
       person_id: "39251"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "Press"
+      name: "Shirley Herz"
+      person_id: "99918"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -192,7 +201,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -294,16 +302,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | George Platt |
-| Press | Shirley Herz |
-| Press Representative | Samuel J Friedman |
 | Producer | Hillard Elkins |
 | associate producer | George Platt |
-| press representative | Shirley Herz |
 | producer | Hillard Elkins |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press | Shirley Herz |
+| Press Representative | Samuel J Friedman |
+| press representative | Shirley Herz |
 
 ## Orchestra
 
@@ -351,7 +360,6 @@ Dr. Rank then arrives. Nora teases him and builds up to ask him for a favour, bu
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

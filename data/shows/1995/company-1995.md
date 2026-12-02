@@ -376,18 +376,60 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "roundabout general manager"
+      name: "Ellen Richard"
+      person_id: "29995"
     - role: "production stage manager"
       name: "Lori M Doyle"
       person_id: "68648"
     - role: "stage manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
     - role: "Production Stage Manager"
       name: "Lori M Doyle"
       person_id: "68648"
     - role: "Stage Manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "Roundabout General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "Roundabout Assistant General Manager"
+      name: "Kelly Welch"
+      person_id: "pbp-kellywelch"
+    - role: "Company Manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Andy Shearer"
+      person_id: "4905"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Advertising"
+      name: "Nappi / Eliran / Murphy, Ltd."
+      person_id: "pbp-nappieliranmurphyltd"
   orchestra:
     - instrument: "trombone"
       performer: "Bruce Bonvissuto"
@@ -757,29 +799,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran / Murphy, Ltd. |
-| Casting | Pat McCorkle |
-| Company Manager | Denys Baker |
-| General Press Representative | Aperture Public Relations |
 | Original Producer on Broadway | Harold Prince |
-| Press Representative | Adrian Bryan Brown, Andy Shearer, Susanne Tighe |
 | Producer | Roundabout Theatre Company |
-| Roundabout Assistant General Manager | Kelly Welch |
-| Roundabout General Manager | Ellen Richard |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Pat McCorkle |
-| company manager | Denys Baker |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| roundabout general manager | Ellen Richard |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Casting | Pat McCorkle |
+| Company Manager | Denys Baker |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Andy Shearer, Susanne Tighe |
 | Production Stage Manager | Lori M Doyle |
+| Roundabout Assistant General Manager | Kelly Welch |
+| Roundabout General Manager | Ellen Richard |
 | Stage Manager | Matthew T Mundinger |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Pat McCorkle |
+| company manager | Denys Baker |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Lori M Doyle |
+| roundabout general manager | Ellen Richard |
 | stage manager | Matthew T Mundinger |
 
 ## Orchestra

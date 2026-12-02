@@ -306,12 +306,24 @@ people:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
     - role: "Stage Manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
   orchestra:
     - instrument: "cello"
       performer: "David Everhart"
@@ -674,18 +686,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William Conn |
-| Press Representative | Susan L Schulman |
 | Producer | Circle in the Square |
-| company manager | William Conn |
-| press representative | Susan L Schulman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William Conn |
+| Press Representative | Susan L Schulman |
 | Stage Manager | James Bernardi, Randall Brooks |
+| company manager | William Conn |
+| press representative | Susan L Schulman |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 

@@ -228,6 +228,12 @@ people:
     - role: "Stage Manager"
       name: "Adam G. Perl"
       person_id: "pbp-adamgperl"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "General Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -460,7 +466,6 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Bernard Gersten |
 | Executive Producer | Alfred De Liagre, Jr. |
-| General Press Representative | Faith Geer, Merle Debuskey |
 | Original Producer | New York Shakespeare Festival |
 | Producer | Joseph Papp, The American National Theatre and Academy |
 | producer | Jeanne Warner |
@@ -469,6 +474,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Faith Geer, Merle Debuskey |
 | Stage Manager | Adam G. Perl |
 
 ## Orchestra

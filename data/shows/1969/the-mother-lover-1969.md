@@ -90,12 +90,21 @@ people:
       name: "Leland Hayward"
       person_id: "65886"
   crew:
+    - role: "press representative"
+      name: "Frank Goodman"
+      person_id: "35496"
     - role: "stage manager"
       name: "Hal Halvorsen"
       person_id: "42897"
     - role: "Stage Manager"
       name: "Hal Halvorsen"
       person_id: "42897"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Alan Eichler"
+      person_id: "1808"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -222,9 +231,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Alan Eichler, Frank Goodman |
 | Producer | Leland Hayward |
-| press representative | Frank Goodman |
 | producer | Leland Hayward |
 | producer (in association with) | AVCO Embassy Pictures |
 
@@ -232,7 +239,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Alan Eichler, Frank Goodman |
 | Stage Manager | Hal Halvorsen |
+| press representative | Frank Goodman |
 | stage manager | Hal Halvorsen |
 
 ## Orchestra

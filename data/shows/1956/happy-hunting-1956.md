@@ -804,6 +804,15 @@ people:
       name: "Jo Mielziner"
       person_id: "55771"
   crew:
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "company manager"
+      name: "Emmett R Callahan"
+      person_id: "30966"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "stage manager"
       name: "John Scott"
       person_id: "58522"
@@ -819,12 +828,36 @@ people:
     - role: "Stage Manager"
       name: "Lo Hardin"
       person_id: "68270"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Emmett R Callahan"
+      person_id: "30966"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "Stage Manager"
       name: "Paul Libin"
       person_id: "87782"
     - role: "Stage Manager"
       name: "Word Baker"
       person_id: "pbp-wordbaker"
+    - role: "Casting"
+      name: "Word Baker"
+      person_id: "pbp-wordbaker"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1267,21 +1300,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Word Baker |
-| Company Manager | Emmett R Callahan |
-| General Manager | Herman Bernstein |
-| Press Representative | Abner D Klipstein, Leo Freedman, Reginald Denenholz, Walter Alford, William Fields |
 | Producer | Jo Mielziner |
-| company manager | Emmett R Callahan |
-| general manager | Herman Bernstein |
-| press representative | Abner D Klipstein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Word Baker |
+| Company Manager | Emmett R Callahan |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, Leo Freedman, Reginald Denenholz, Walter Alford, William Fields |
 | Production Stage Manager | Robert Downing |
 | Stage Manager | John Scott, Lo Hardin, Paul Libin, Word Baker |
+| company manager | Emmett R Callahan |
+| general manager | Herman Bernstein |
+| press representative | Abner D Klipstein |
 | production stage manager | Robert Downing |
 | stage manager | John Scott |
 

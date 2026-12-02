@@ -311,6 +311,12 @@ people:
     - role: "Production Stage Manager"
       name: "Peter J. Perry"
       person_id: "pbp-peterjperry"
+    - role: "General Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "General Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -478,7 +484,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | William Domnitz |
-| General Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Arthur Miller, Edward Padula |
 | producer | Edward Padula |
 
@@ -486,6 +491,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Peter J. Perry |
 
 ## Orchestra

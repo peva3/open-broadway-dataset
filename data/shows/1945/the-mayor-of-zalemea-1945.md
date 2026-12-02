@@ -153,7 +153,13 @@ people:
     - role: "Producer"
       name: "Harry G. Alsberg"
       person_id: "pbp-harrygalsberg"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "M Eleanor Fitzgerald"
+      person_id: "70634"
+    - role: "Press"
+      name: "Marjorie Barkentin"
+      person_id: "pbp-marjoriebarkentin"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -197,7 +203,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -287,14 +292,15 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | M Eleanor Fitzgerald |
-| Press | Marjorie Barkentin |
 | Producer | Harry G. Alsberg, Readers Theater Inc |
 | producer | Readers Theater Inc |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | M Eleanor Fitzgerald |
+| Press | Marjorie Barkentin |
 
 ## Orchestra
 
@@ -329,7 +335,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

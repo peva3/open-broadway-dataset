@@ -385,15 +385,27 @@ people:
       name: "James M Nederlander"
       person_id: "51839"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Inc. Gifford / Wallace"
+      person_id: "40427"
     - role: "assistant stage manager"
       name: "Joel Tropper"
       person_id: "56625"
     - role: "stage manager"
       name: "John Actman"
       person_id: "56735"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
     - role: "production stage manager"
       name: "Robert V Straus"
       person_id: "94920"
+    - role: "company manager"
+      name: "Sally Campbell"
+      person_id: "97899"
     - role: "Production Stage Manager"
       name: "Robert V Straus"
       person_id: "94920"
@@ -403,6 +415,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joel Tropper"
       person_id: "56625"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "Sally Campbell Morse"
+      person_id: "97900"
+    - role: "General Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
+    - role: "Advertising"
+      name: "Interart"
+      person_id: "pbp-interart"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -610,25 +634,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Interart |
-| Company Manager | Sally Campbell Morse |
-| General Manager | Marvin A Krauss |
-| General Press Representative | Gifford / Wallace, Inc. |
 | Producer | Edgar Lansbury, James M Nederlander, Joseph Beruh |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Sally Campbell |
-| general manager | Marvin A Krauss |
-| general press representative | Inc. Gifford / Wallace |
 | producer | James M Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart |
 | Assistant Stage Manager | Joel Tropper |
+| Company Manager | Sally Campbell Morse |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Gifford / Wallace, Inc. |
 | Production Stage Manager | Robert V Straus |
 | Stage Manager | John Actman |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Joel Tropper |
+| company manager | Sally Campbell |
+| general manager | Marvin A Krauss |
+| general press representative | Inc. Gifford / Wallace |
 | production stage manager | Robert V Straus |
 | stage manager | John Actman |
 

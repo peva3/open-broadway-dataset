@@ -237,15 +237,42 @@ people:
       name: "La+Mama Experimental+Theatre+Club"
       person_id: "64444"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Gail Galvani Bell"
+      person_id: "37517"
+    - role: "general press representative"
+      name: "Inc. Gifford / Wallace"
+      person_id: "40427"
     - role: "assistant stage manager"
       name: "Kitty Rea"
       person_id: "64044"
+    - role: "press"
+      name: "Tom Trenkle"
+      person_id: "105650"
     - role: "Stage Manager"
       name: "Michael J Frank"
       person_id: "78791"
     - role: "Assistant Stage Manager"
       name: "Kitty Rea"
       person_id: "64044"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Company Manager"
+      name: "Gail Bell"
+      person_id: "pbp-gailbell"
+    - role: "General Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra:
     - instrument: "bass"
       performer: "Chris Warwin"
@@ -482,19 +509,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
 | Associate Producer | Charles Haid |
-| Company Manager | Gail Bell |
-| General Manager | Marvin A. Krauss Associates |
-| General Press Representative | Gifford / Wallace, Inc. |
 | Original Producer | La+Mama Experimental+Theatre+Club |
 | Producer | Edgar Lansbury, Joseph Beruh, Stuart Duncan, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Charles Haid |
-| company manager | Gail Galvani Bell |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Inc. Gifford / Wallace |
-| press | Tom Trenkle |
 | producer | The Shubert Organization |
 | producer (original producer) | La+Mama Experimental+Theatre+Club |
 
@@ -502,9 +520,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Kitty Rea |
+| Company Manager | Gail Bell |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Gifford / Wallace, Inc. |
 | Stage Manager | Michael J Frank |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Kitty Rea |
+| company manager | Gail Galvani Bell |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Inc. Gifford / Wallace |
+| press | Tom Trenkle |
 
 ## Orchestra
 

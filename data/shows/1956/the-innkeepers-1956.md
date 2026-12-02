@@ -159,6 +159,12 @@ people:
     - role: "Stage Manager"
       name: "Ray Boyle"
       person_id: "91476"
+    - role: "Company Manager"
+      name: "Clifford Hayman"
+      person_id: "19081"
+    - role: "General Press Representative"
+      name: "David Shearer"
+      person_id: "pbp-davidshearer"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -294,8 +300,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Clifford Hayman |
-| General Press Representative | David Shearer |
 | Producer | Gordon W Pollock |
 | producer | Gordon W Pollock |
 | producer (in association with) | Peter Flournoy |
@@ -304,6 +308,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Clifford Hayman |
+| General Press Representative | David Shearer |
 | Stage Manager | Elliot Martin, Ray Boyle |
 | stage manager | Elliot Martin |
 

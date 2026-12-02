@@ -172,6 +172,9 @@ people:
     - role: "production stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "Production Stage Manager"
       name: "Kermit Kegley"
       person_id: "63554"
@@ -181,6 +184,18 @@ people:
     - role: "Stage Manager"
       name: "George Hyland"
       person_id: "pbp-georgehyland"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press"
+      name: "Martin Schwartz"
+      person_id: "75354"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -326,18 +341,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press | Martin Schwartz |
-| Press Representative | Harvey B Sabinson, Lee Solters, Richard Maney |
 | Producer | David Merrick |
-| press representative | Lee Solters |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press | Martin Schwartz |
+| Press Representative | Harvey B Sabinson, Lee Solters, Richard Maney |
 | Production Stage Manager | Kermit Kegley |
 | Stage Manager | George Hyland, John Karlen |
+| press representative | Lee Solters |
 | production stage manager | Kermit Kegley |
 | stage manager | John Karlen |
 

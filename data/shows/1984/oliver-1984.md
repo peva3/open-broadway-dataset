@@ -752,9 +752,21 @@ people:
       name: "Peter Neufeld"
       person_id: "89354"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Bethe Ward"
       person_id: "10365"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
     - role: "production manager"
       name: "Paul MacKay"
       person_id: "87802"
@@ -764,6 +776,9 @@ people:
     - role: "production stage manager"
       name: "Sam Stickler"
       person_id: "98209"
+    - role: "company manager"
+      name: "Steven H David"
+      person_id: "101655"
     - role: "Production Manager"
       name: "Paul MacKay"
       person_id: "87802"
@@ -776,6 +791,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Jay Alexander"
       person_id: "92855"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "Steven H David"
+      person_id: "101655"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra:
     - instrument: "Bass"
       performer: "Bill Ellison"
@@ -1032,19 +1062,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Johnson Liff Associates |
-| Company Manager | Steven H David |
 | Executive Producer | Peter Neufeld, R. Tyler Gatchell, Jr. |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | Cameron Mackintosh, Carole Shorenstein Hays, James M Nederlander |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Johnson Liff Associates |
-| company manager | Steven H David |
 | executive producer | Peter Neufeld |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Carole J Shorenstein |
 | producer (by arrangement with) | Southbrook Group |
 
@@ -1052,11 +1072,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Richard Jay Alexander |
+| Casting | Johnson Liff Associates |
+| Company Manager | Steven H David |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Manager | Paul MacKay |
 | Production Stage Manager | Sam Stickler |
 | Stage Manager | Bethe Ward |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Richard Jay Alexander |
+| casting | Johnson Liff Associates |
+| company manager | Steven H David |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Paul MacKay |
 | production stage manager | Sam Stickler |
 | stage manager | Bethe Ward |

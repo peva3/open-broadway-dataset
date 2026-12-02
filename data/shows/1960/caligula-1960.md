@@ -378,6 +378,9 @@ people:
       name: "Ridgely Bullock"
       person_id: "pbp-ridgelybullock"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "stage manager"
       name: "Richard Casey"
       person_id: "92583"
@@ -390,6 +393,15 @@ people:
     - role: "Stage Manager"
       name: "Richard Casey"
       person_id: "92583"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Press Representative"
+      name: "Ruth Cage"
+      person_id: "97082"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -583,17 +595,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ben Washer, Frank Goodman, Ruth Cage |
 | Producer | Chandler Cowles, Charles Bowden, Ridgely Bullock |
-| press representative | Ben Washer |
 | producer | Chandler Cowles |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Washer, Frank Goodman, Ruth Cage |
 | Production Stage Manager | Richard Evans |
 | Stage Manager | Richard Casey |
+| press representative | Ben Washer |
 | production stage manager | Richard Evans |
 | stage manager | Richard Casey |
 

@@ -183,6 +183,18 @@ people:
     - role: "Stage Manager"
       name: "James Frasher"
       person_id: "51529"
+    - role: "General Manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "Company Manager"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "General Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -333,10 +345,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernie Rich |
-| Company Manager | Arthur Rubin |
-| General Manager | Irving Cooper |
-| General Press Representative | Bill Doll |
-| Press Representative | Robert Ganshaw |
 | Producer | Milton Blackstone, Monte Proser, Ramrod |
 | producer | Monte Proser |
 | producer (in association with) | Bernie Rich |
@@ -345,6 +353,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Arthur Rubin |
+| General Manager | Irving Cooper |
+| General Press Representative | Bill Doll |
+| Press Representative | Robert Ganshaw |
 | Production Stage Manager | Billy Matthews |
 | Stage Manager | James Frasher |
 

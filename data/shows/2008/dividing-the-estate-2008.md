@@ -293,6 +293,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cole P. Bonenberger"
       person_id: "pbp-colepbonenberger"
+    - role: "Casting"
+      name: "Stephanie Klapper"
+      person_id: "101145"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "Associate General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Associate Production Manager"
       name: "Paul Smithyman"
       person_id: "87999"
@@ -550,13 +568,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | Jessica Niebanck |
-| Casting | Stephanie Klapper |
-| Company Manager | Matthew Markoff |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi |
 | Original Producer | McCarter Theatre |
 | Previous Producer | Great Lakes Theater Festival, Stevens Center of the North Carolina School of the Arts |
 | Producer | Lincoln Center Theater |
@@ -566,8 +578,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Cole P. Bonenberger |
+| Associate General Manager | Jessica Niebanck |
 | Associate Production Manager | Paul Smithyman |
+| Casting | Stephanie Klapper |
+| Company Manager | Matthew Markoff |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Roy Harris |
 

@@ -257,18 +257,42 @@ people:
       name: "Oliver Rea"
       person_id: "85990"
   crew:
+    - role: "press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
     - role: "assistant stage manager"
       name: "Ben Morse"
       person_id: "9261"
+    - role: "business manager"
+      name: "Edward Choate"
+      person_id: "27764"
     - role: "stage manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "company manager"
+      name: "Thomas V Bodkin"
+      person_id: "104784"
     - role: "Stage Manager"
       name: "Jean Barrere"
       person_id: "53430"
     - role: "Assistant Stage Manager"
       name: "Ben Morse"
       person_id: "9261"
+    - role: "Business Manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Company Manager"
+      name: "Thomas V Bodkin"
+      person_id: "104784"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -454,24 +478,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Business Manager | Edward Choate |
-| Company Manager | Thomas V Bodkin |
-| Press Representative | Barry Hyams |
 | Producer | Oliver Rea, Robert Whitehead |
-| advertising | Lawrence Weiner |
-| business manager | Edward Choate |
-| company manager | Thomas V Bodkin |
-| press representative | Barry Hyams |
 | producer | Robert Whitehead |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Ben Morse |
+| Business Manager | Edward Choate |
+| Company Manager | Thomas V Bodkin |
+| Press Representative | Barry Hyams |
 | Stage Manager | Jean Barrere |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Ben Morse |
+| business manager | Edward Choate |
+| company manager | Thomas V Bodkin |
+| press representative | Barry Hyams |
 | stage manager | Jean Barrere |
 
 ## Orchestra

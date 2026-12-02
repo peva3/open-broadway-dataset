@@ -278,18 +278,57 @@ people:
       name: "The Abbey Theatre of Dublin"
       person_id: "pbp-theabbeytheatreofdublin"
   crew:
+    - role: "company manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "general press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "general manager"
+      name: "James Triner"
+      person_id: "52228"
     - role: "production stage manager"
       name: "Nevin Hedley"
       person_id: "84482"
     - role: "stage manager"
       name: "Patricia McGregor"
       person_id: "87052"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Nevin Hedley"
       person_id: "84482"
     - role: "Stage Manager"
       name: "Patricia McGregor"
       person_id: "87052"
+    - role: "Additional U.S. Casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "Company Manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -622,17 +661,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional U.S. Casting | Cindy Tolan |
-| Advertising | SpotCo |
-| Company Manager | Barbara Crompton |
-| General Manager | James Triner, Stuart Thompson Productions |
 | Original Producer | The Abbey Theatre of Dublin |
-| Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Wayne Wolfe |
 | Producer | Daryl Roth, James M Nederlander, Roger Berlind, Scott Rudin |
-| advertising | Inc. Spotco |
-| company manager | Barbara Crompton |
-| general manager | James Triner |
-| general press representative | Barlow Hartman Public Relations |
 | producer | Scott Rudin |
 | producer (by arrangement with) | Jedediah Wheeler |
 | producer (in association with) | Jean Stein |
@@ -642,8 +672,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional U.S. Casting | Cindy Tolan |
+| Advertising | SpotCo |
+| Company Manager | Barbara Crompton |
+| General Manager | James Triner, Stuart Thompson Productions |
+| Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Stage Manager | Nevin Hedley |
 | Stage Manager | Patricia McGregor |
+| advertising | Inc. Spotco |
+| company manager | Barbara Crompton |
+| general manager | James Triner |
+| general press representative | Barlow Hartman Public Relations |
 | production stage manager | Nevin Hedley |
 | stage manager | Patricia McGregor |
 

@@ -631,9 +631,18 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "casting"
+      name: "Julie Hughes"
+      person_id: "61193"
     - role: "production stage manager"
       name: "Kenneth Porter"
       person_id: "63421"
+    - role: "general press representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "company manager"
+      name: "Robb Lady"
+      person_id: "93637"
     - role: "stage manager"
       name: "Val Mayer"
       person_id: "106533"
@@ -652,6 +661,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Wallace Munro"
       person_id: "108844"
+    - role: "Casting"
+      name: "TNI Casting"
+      person_id: "102898"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "General Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -870,15 +897,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Julie Hughes, TNI Casting |
-| Company Manager | Robb Lady |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Original Producer | Harold Prince |
 | Producer | Nederlander Producing Company of America, Inc., The John F. Kennedy Center for the Performing Arts, The Shubert Organization |
-| casting | Julie Hughes |
-| company manager | Robb Lady |
-| general press representative | Maria Cristina Pucci |
 | producer | The Shubert Organization |
 | producer (in association with) | Inc. Theatre Now |
 | producer (original producer) | Harold S Prince |
@@ -888,9 +908,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Wallace Munro |
+| Casting | Julie Hughes, TNI Casting |
+| Company Manager | Robb Lady |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Production Stage Manager | Kenneth Porter |
 | Stage Manager | Tobias Mostel, Val Mayer |
 | assistant stage manager | Wallace Munro |
+| casting | Julie Hughes |
+| company manager | Robb Lady |
+| general press representative | Maria Cristina Pucci |
 | production stage manager | Kenneth Porter |
 | stage manager | Val Mayer |
 

@@ -136,9 +136,15 @@ people:
     - role: "assistant stage manager"
       name: "John Philip"
       person_id: "58337"
+    - role: "company manager"
+      name: "Louis Epstein"
+      person_id: "69060"
     - role: "production stage manager"
       name: "Milton Stern"
       person_id: "80149"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "Production Stage Manager"
       name: "Milton Stern"
       person_id: "80149"
@@ -148,6 +154,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Philip"
       person_id: "58337"
+    - role: "Company Manager"
+      name: "Louis Epstein"
+      person_id: "69060"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -282,20 +297,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Louis Epstein |
-| Press | Irvin Dorfman |
-| Press Representative | Nat N Dorfman |
 | Producer | Edward D Dowling |
-| company manager | Louis Epstein |
-| press representative | Nat Dorfman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ellen Blume, John Philip |
+| Company Manager | Louis Epstein |
+| Press | Irvin Dorfman |
+| Press Representative | Nat N Dorfman |
 | Production Stage Manager | Milton Stern |
 | assistant stage manager | John Philip |
+| company manager | Louis Epstein |
+| press representative | Nat Dorfman |
 | production stage manager | Milton Stern |
 
 ## Orchestra

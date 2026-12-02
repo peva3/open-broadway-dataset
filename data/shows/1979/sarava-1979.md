@@ -455,12 +455,24 @@ people:
     - role: "stage manager"
       name: "Douglas F Goodman"
       person_id: "25659"
+    - role: "general manager"
+      name: "Ltd. Grq Productions"
+      person_id: "37419"
     - role: "assistant stage manager"
       name: "John Brigleb"
       person_id: "56967"
+    - role: "press representative"
+      name: "MJ Boyer"
+      person_id: "70875"
+    - role: "casting"
+      name: "Mary Jo Slater"
+      person_id: "75926"
     - role: "production manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
+    - role: "advertising"
+      name: "Inc. William Hofstetter"
+      person_id: "110861"
     - role: "Production Manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
@@ -470,6 +482,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Brigleb"
       person_id: "56967"
+    - role: "Casting"
+      name: "Mary Jo Slater"
+      person_id: "75926"
+    - role: "General Manager"
+      name: "GRQ Productions, Ltd."
+      person_id: "pbp-grqproductionsltd"
+    - role: "General Manager"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Press Representative"
+      name: "MJ Boyer"
+      person_id: "70875"
+    - role: "Advertising"
+      name: "Bill Hofstetter"
+      person_id: "11158"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -684,16 +711,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Bill Hofstetter |
-| Casting | Mary Jo Slater |
-| General Manager | GRQ Productions, Ltd., Manny Kladitis |
 | Original Producer | Mitch Leigh |
-| Press Representative | MJ Boyer |
 | Producer | Eugene V Wolsk |
-| advertising | Inc. William Hofstetter |
-| casting | Mary Jo Slater |
-| general manager | Ltd. Grq Productions |
-| press representative | MJ Boyer |
 | producer | Eugene V Wolsk |
 | producer (original producer) | Mitch Leigh |
 
@@ -701,10 +720,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Bill Hofstetter |
 | Assistant Stage Manager | John Brigleb |
+| Casting | Mary Jo Slater |
+| General Manager | GRQ Productions, Ltd., Manny Kladitis |
+| Press Representative | MJ Boyer |
 | Production Manager | Nicholas Russiyan |
 | Stage Manager | Douglas F Goodman |
+| advertising | Inc. William Hofstetter |
 | assistant stage manager | John Brigleb |
+| casting | Mary Jo Slater |
+| general manager | Ltd. Grq Productions |
+| press representative | MJ Boyer |
 | production manager | Nicholas Russiyan |
 | stage manager | Douglas F Goodman |
 

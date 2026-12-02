@@ -161,9 +161,21 @@ people:
       name: "Victor Samrock"
       person_id: "107230"
   crew:
+    - role: "company manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
     - role: "production stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "general press representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
+    - role: "press assistant"
+      name: "Stanley F Kamkinsky"
+      person_id: "100866"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -173,6 +185,21 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "Company Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "General Press Representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
+    - role: "General Press Representative"
+      name: "Warren Pincus"
+      person_id: "109544"
+    - role: "Press Assistant"
+      name: "Stanley F Kamkinsky"
+      person_id: "100866"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -326,24 +353,24 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lyn Austin, Victor Samrock |
-| Casting | Terry Fay |
-| Company Manager | Ben Rosenberg |
-| General Press Representative | Samuel Lurie, Warren Pincus |
-| Press Assistant | Stanley F Kamkinsky |
 | Producer | Stevens Productions, Inc. |
 | associate producer | Victor Samrock |
-| casting | Terry Fay |
-| company manager | Ben Rosenberg |
-| general press representative | Samuel Lurie |
-| press assistant | Stanley F Kamkinsky |
 | producer | Inc. Stevens Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | Ben Rosenberg |
+| General Press Representative | Samuel Lurie, Warren Pincus |
+| Press Assistant | Stanley F Kamkinsky |
 | Production Stage Manager | John Drew Devereaux |
 | Stage Manager | Wayne Carson |
+| casting | Terry Fay |
+| company manager | Ben Rosenberg |
+| general press representative | Samuel Lurie |
+| press assistant | Stanley F Kamkinsky |
 | production stage manager | John Drew Devereaux |
 | stage manager | Wayne Carson |
 

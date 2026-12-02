@@ -265,6 +265,12 @@ people:
     - role: "production stage manager"
       name: "Keene Curtis"
       person_id: "62943"
+    - role: "press representative"
+      name: "Mae Lyons"
+      person_id: "71551"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "stage manager"
       name: "William Dodds"
       person_id: "110504"
@@ -274,6 +280,24 @@ people:
     - role: "Stage Manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Representative"
+      name: "Mae Lyons"
+      person_id: "71551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -450,20 +474,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Company Manager | Morton Gottlieb |
-| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
 | Producer | Charles Russell, Gilbert Miller, Lance Hamilton, The Playwrights' Company |
-| business manager | Victor Samrock |
-| press representative | Mae Lyons |
 | producer | Charles Russell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Company Manager | Morton Gottlieb |
+| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
 | Production Stage Manager | Keene Curtis |
 | Stage Manager | William Dodds |
+| business manager | Victor Samrock |
+| press representative | Mae Lyons |
 | production stage manager | Keene Curtis |
 | stage manager | William Dodds |
 

@@ -308,18 +308,63 @@ people:
       name: "Michael Codron"
       person_id: "78543"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting (additional casting)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "general press representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "casting"
+      name: "DAVID RUBIN"
+      person_id: "20402"
     - role: "assistant stage manager"
       name: "Jane E Cooper"
       person_id: "52546"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "press representative"
+      name: "Sandra Manley"
+      person_id: "98497"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "Assistant Stage Manager"
       name: "Jane E Cooper"
       person_id: "52546"
+    - role: "Casting"
+      name: "Mary Goldberg"
+      person_id: "75810"
+    - role: "Casting"
+      name: "DAVID RUBIN"
+      person_id: "20402"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "General Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Press Representative"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
+    - role: "Additional Casting"
+      name: "Simon &amp; Kumin Casting, Inc."
+      person_id: "pbp-simonampkumincastinginc"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Assistant Company Manager"
+      name: "Leslie Butler"
+      person_id: "66662"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -726,30 +771,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | Simon &amp; Kumin Casting, Inc. |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Assistant Company Manager | Leslie Butler |
-| Casting | DAVID RUBIN, Mary Goldberg |
-| General Manager | Jose Véga, Robert Kamlot |
-| General Press Representative | Bill Evans |
 | Original Producer in London | Michael Codron |
-| Press Representative | Sandra Manley |
 | Producer | Byron Goldman, Emanuel Azenberg, Icarus Productions, Ivan Bloch, Michael Codron, Roger Berlind, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | DAVID RUBIN |
-| casting (additional casting) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Jose Véga |
-| general press representative | Bill Evans |
-| press representative | Sandra Manley |
 | producer | Icarus Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Simon &amp; Kumin Casting, Inc. |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Leslie Butler |
 | Assistant Stage Manager | Jane E Cooper |
+| Casting | DAVID RUBIN, Mary Goldberg |
+| General Manager | Jose Véga, Robert Kamlot |
+| General Press Representative | Bill Evans |
+| Press Representative | Sandra Manley |
 | Production Stage Manager | Alan Hall |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jane E Cooper |
+| casting | DAVID RUBIN |
+| casting (additional casting) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Jose Véga |
+| general press representative | Bill Evans |
+| press representative | Sandra Manley |
 | production stage manager | Alan Hall |
 
 ## Orchestra

@@ -174,12 +174,30 @@ people:
       name: "Robert Whitehead"
       person_id: "94992"
   crew:
+    - role: "company manager"
+      name: "David Hedges"
+      person_id: "21831"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "press representative"
+      name: "Fred Weterick"
+      person_id: "36711"
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
     - role: "stage manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "general manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "assistant stage manager"
       name: "William Becker"
       person_id: "110242"
@@ -321,19 +339,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Fred Golden |
-| casting | Terry Fay |
-| company manager | David Hedges |
-| general manager | Oscar E Olesen |
-| general press representative | Seymour Krawitz |
-| press representative | Fred Weterick |
 | producer | Robert Whitehead |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| advertising | Fred Golden |
 | assistant stage manager | William Becker |
+| casting | Terry Fay |
+| company manager | David Hedges |
+| general manager | Oscar E Olesen |
+| general press representative | Seymour Krawitz |
+| press representative | Fred Weterick |
 | production stage manager | Frederic de Wilde |
 | stage manager | Howard Fischer |
 

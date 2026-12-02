@@ -673,18 +673,30 @@ people:
       name: "Laurence Schwab"
       person_id: "65142"
   crew:
+    - role: "general manager"
+      name: "Charles L Hertzman"
+      person_id: "16595"
     - role: "assistant stage manager"
       name: "Jack Fleming"
       person_id: "50242"
     - role: "stage manager"
       name: "O J Vanasse"
       person_id: "85608"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Stage Manager"
       name: "O J Vanasse"
       person_id: "85608"
     - role: "Assistant Stage Manager"
       name: "Jack Fleming"
       person_id: "50242"
+    - role: "General Manager"
+      name: "Charles L Hertzman"
+      person_id: "16595"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -924,19 +936,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Charles L Hertzman |
-| Press Representative | Richard Maney |
 | Producer | Buddy DeSylva, Laurence Schwab |
-| general manager | Charles L Hertzman |
-| press representative | Richard Maney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jack Fleming |
+| General Manager | Charles L Hertzman |
+| Press Representative | Richard Maney |
 | Stage Manager | O J Vanasse |
 | assistant stage manager | Jack Fleming |
+| general manager | Charles L Hertzman |
+| press representative | Richard Maney |
 | stage manager | O J Vanasse |
 
 ## Orchestra

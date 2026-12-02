@@ -520,6 +520,15 @@ people:
     - role: "assistant stage manager"
       name: "Norman Shelly"
       person_id: "85494"
+    - role: "company manager"
+      name: "Sam Handelsman"
+      person_id: "98100"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "general manager"
+      name: "Walter Fried"
+      person_id: "109066"
     - role: "Production Stage Manager"
       name: "Leonard Auerbach"
       person_id: "66337"
@@ -532,6 +541,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Edwin Bruce"
       person_id: "28443"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Company Manager"
+      name: "Sam Handelsman"
+      person_id: "98100"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Associate"
+      name: "Madi Ross"
+      person_id: "71474"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -735,14 +759,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Sam Handelsman |
-| General Manager | Walter Fried |
-| Press Associate | Madi Ross |
-| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Producer | Philip Rose, Swanlee |
-| company manager | Sam Handelsman |
-| general manager | Walter Fried |
-| press representative | Seymour Krawitz |
 | producer | Philip Rose |
 
 ## Stage Crew
@@ -750,9 +767,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edwin Bruce, Norman Shelly |
+| Company Manager | Sam Handelsman |
+| General Manager | Walter Fried |
+| Press Associate | Madi Ross |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Leonard Auerbach |
 | Stage Manager | Mortimer V Halpern |
 | assistant stage manager | Norman Shelly |
+| company manager | Sam Handelsman |
+| general manager | Walter Fried |
+| press representative | Seymour Krawitz |
 | production stage manager | Leonard Auerbach |
 | stage manager | Mortimer Halpern |
 

@@ -149,9 +149,21 @@ people:
       name: "Harold Clurman Theater"
       person_id: "43236"
   crew:
+    - role: "general manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "press representative"
+      name: "C George Willard"
+      person_id: "13742"
     - role: "production stage manager"
       name: "David S Rosenak"
       person_id: "22240"
+    - role: "general press representative"
+      name: "Joe Wolhandler Associates"
+      person_id: "56554"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
     - role: "assistant stage manager"
       name: "Susan Lang"
       person_id: "102128"
@@ -164,6 +176,27 @@ people:
     - role: "Stage Manager"
       name: "Daniel Pollack"
       person_id: "21040"
+    - role: "General Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "General Press Representative"
+      name: "Joe Wolhandler"
+      person_id: "56553"
+    - role: "Press Representative"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "Press Representative"
+      name: "Marilyn White"
+      person_id: "pbp-marilynwhite"
+    - role: "Press Representative"
+      name: "Richard Dahl"
+      person_id: "pbp-richarddahl"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -323,16 +356,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, Serino, Coyne &amp; Nappi |
-| General Manager | Albert Poland |
-| General Press Representative | Joe Wolhandler |
 | Original Producer | Harold Clurman Theater |
-| Press Representative | C George Willard, Marilyn White, Richard Dahl |
 | Producer | Jack Garfein |
-| advertising | Mike Mones |
-| general manager | Albert Poland |
-| general press representative | Joe Wolhandler Associates |
-| press representative | C George Willard |
 | producer | Jack Garfein |
 | producer (in association with) | Jack Clark |
 | producer (original producer) | Harold Clurman Theater |
@@ -341,9 +366,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, Serino, Coyne &amp; Nappi |
+| General Manager | Albert Poland |
+| General Press Representative | Joe Wolhandler |
+| Press Representative | C George Willard, Marilyn White, Richard Dahl |
 | Production Stage Manager | David S Rosenak |
 | Stage Manager | Daniel Pollack, Susan Lang |
+| advertising | Mike Mones |
 | assistant stage manager | Susan Lang |
+| general manager | Albert Poland |
+| general press representative | Joe Wolhandler Associates |
+| press representative | C George Willard |
 | production stage manager | David S Rosenak |
 
 ## Orchestra

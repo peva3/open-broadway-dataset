@@ -174,12 +174,42 @@ people:
       name: "The Long Wharf Theatre"
       person_id: "pbp-thelongwharftheatre"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "assistant stage manager"
       name: "Leon Gagliardi"
       person_id: "66207"
+    - role: "general manager"
+      name: "Soloway  Francis"
+      person_id: "100504"
     - role: "Assistant Stage Manager"
       name: "Leon Gagliardi"
       person_id: "66207"
+    - role: "General Manager"
+      name: "Soloway  Francis"
+      person_id: "100504"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "General Press Representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
+    - role: "General Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "General Press Representative"
+      name: "Alan Eichler"
+      person_id: "1808"
+    - role: "General Press Representative"
+      name: "Helen Stern"
+      person_id: "45617"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -341,14 +371,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| General Manager | Soloway  Francis |
-| General Press Representative | Alan Eichler, Helen Stern, Jeffrey Richards Associates, Robert Ganshaw, Warren Knowlton |
 | Original Producer | The Long Wharf Theatre |
 | Producer | Lester Osterman Jr., Marc Howard, The John F. Kennedy Center for the Performing Arts |
-| advertising | Ash  LeDonne |
-| general manager | Soloway  Francis |
-| general press representative | Jeffrey Richards Associates |
 | producer | Lester Osterman |
 | producer (in association with) | Spencer H Berlin |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -357,8 +381,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Leon Gagliardi |
+| General Manager | Soloway  Francis |
+| General Press Representative | Alan Eichler, Helen Stern, Jeffrey Richards Associates, Robert Ganshaw, Warren Knowlton |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Leon Gagliardi |
+| general manager | Soloway  Francis |
+| general press representative | Jeffrey Richards Associates |
 
 ## Orchestra
 

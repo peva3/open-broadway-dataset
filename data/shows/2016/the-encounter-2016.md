@@ -189,6 +189,12 @@ people:
       name: "Judith Dimant"
       person_id: "60682"
   crew:
+    - role: "general manager"
+      name: "Joe Watson"
+      person_id: "56537"
+    - role: "company manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
     - role: "Production Manager"
       name: "Niall Black"
       person_id: "pbp-niallblack"
@@ -204,6 +210,27 @@ people:
     - role: "Complicite Company Stage Manager"
       name: "Joanne Woolley"
       person_id: "pbp-joannewoolley"
+    - role: "Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "Assistant Company Manager"
+      name: "Jason Haft"
+      person_id: "pbp-jasonhaft"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Melissa Cohen"
+      person_id: "pbp-melissacohen"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -509,16 +536,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Jason Haft |
-| Company Manager | Sammy Ledbetter |
-| General Press Representative | Aperture Public Relations |
 | Original Producer | Complicite |
-| Press Representative | Chris Boneau, Jackie Green, Melissa Cohen |
 | Producer | Barbara &amp; Alan D. Marks, D. Rebecca Davies/Marks-Moore-Turnbull Group, Dan D'Angelo, Don Clark, Douglas L. Meyer, Gary Goddard Entertainment/Jerry Katell, Ian Bentley, James D Stern, Jim Kierstead, Larry Kroll/David L. Shapiro, Marc Routh, Richard Frankel, Steven Baruch, Timothy Headington, Tom Viertel, Willette &amp; Manny Klausner |
 | Producer for Complicite | Judith Dimant |
-| company manager | Sammy Ledbetter |
-| general manager | Joe Watson |
 | producer | Tom Viertel |
 | producer (originally produced by) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (producer for complicite) | Judith Dimant |
@@ -527,11 +547,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jason Haft |
+| Company Manager | Sammy Ledbetter |
 | Complicite Company Stage Manager | Joanne Woolley |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Jackie Green, Melissa Cohen |
 | Production Manager | Niall Black |
 | Production Stage Manager | Adam John Hunter |
 | Stage Manager | William H Lang |
 | Touring Production Manager | Thomas Pattullo |
+| company manager | Sammy Ledbetter |
+| general manager | Joe Watson |
 
 ## Orchestra
 

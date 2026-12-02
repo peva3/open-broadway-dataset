@@ -204,12 +204,27 @@ people:
       name: "Gordon Gray Jr."
       person_id: "41283"
   crew:
+    - role: "press representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
     - role: "stage manager"
       name: "Robert Moeser"
       person_id: "94557"
     - role: "Stage Manager"
       name: "Robert Moeser"
       person_id: "94557"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "Press Representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
   orchestra:
     - instrument: "drums"
       performer: "Herb Lovell"
@@ -492,17 +507,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Gordon Gray Jr. |
-| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
 | Producer | Arch Lustberg, Edward Padula |
 | associate producer | Gordon Gray Jr. |
-| press representative | Harriett Trachtenberg |
 | producer | Edward Padula |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
 | Stage Manager | Robert Moeser |
+| press representative | Harriett Trachtenberg |
 | stage manager | Robert Moeser |
 
 ## Orchestra

@@ -421,15 +421,30 @@ people:
       name: "Scott / Bloom Productions, Ltd."
       person_id: "pbp-scottbloomproductionsltd"
   crew:
+    - role: "general press representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
     - role: "assistant stage manager"
       name: "Betty Lynd"
       person_id: "10712"
     - role: "stage manager"
       name: "David Taylor"
       person_id: "22335"
+    - role: "company manager"
+      name: "James Mennen"
+      person_id: "51914"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
     - role: "production stage manager"
       name: "Martin Herzer"
       person_id: "75273"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
@@ -442,6 +457,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Betty Lynd"
       person_id: "10712"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -624,18 +654,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Associate Producer | Scott / Bloom Productions, Ltd. |
-| Casting | Terry Fay |
-| General Manager | Leonard Soloway |
-| General Press Representative | Betty Lee Hunt |
 | Producer | Ken Marsolais |
-| advertising | Matthew Serino |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Terry Fay |
-| company manager | James Mennen |
-| general manager | Leonard Soloway |
-| general press representative | Betty Lee Hunt |
 | producer | Ken Marsolais |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -643,10 +664,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Betty Lynd, Steven Kelly |
+| Casting | Terry Fay |
+| General Manager | Leonard Soloway |
+| General Press Representative | Betty Lee Hunt |
 | Production Stage Manager | Martin Herzer |
 | Stage Manager | David Taylor |
+| advertising | Matthew Serino |
 | assistant stage manager | Betty Lynd |
+| casting | Terry Fay |
+| company manager | James Mennen |
+| general manager | Leonard Soloway |
+| general press representative | Betty Lee Hunt |
 | production stage manager | Martin Herzer |
 | stage manager | David Taylor |
 

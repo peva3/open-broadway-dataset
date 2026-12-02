@@ -256,15 +256,39 @@ people:
       name: "Franco Zeffirelli"
       person_id: "35136"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "associate general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
     - role: "assistant stage manager"
       name: "Dorie DonVito"
       person_id: "24606"
     - role: "production stage manager"
       name: "Larry Forde"
       person_id: "64695"
+    - role: "general manager"
+      name: "Norman E Rothstein"
+      person_id: "85396"
+    - role: "press representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
     - role: "stage manager"
       name: "Robert Rigamonti"
       person_id: "94735"
+    - role: "press assistant"
+      name: "Scott Mauro"
+      person_id: "99021"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "company manager"
+      name: "Terence Erkkila"
+      person_id: "103418"
     - role: "Production Stage Manager"
       name: "Larry Forde"
       person_id: "64695"
@@ -274,6 +298,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Dorie DonVito"
       person_id: "24606"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "General Manager"
+      name: "William C. Cohen"
+      person_id: "pbp-williamccohen"
+    - role: "General Manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "General Manager"
+      name: "Norman E Rothstein"
+      person_id: "85396"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Associate General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "Company Manager"
+      name: "Terence Erkkila"
+      person_id: "103418"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
+    - role: "Press Assistant"
+      name: "Scott H. Mauro"
+      person_id: "pbp-scotthmauro"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -432,24 +495,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Associate General Manager | Charlotte W Wilcox |
-| Casting | Barry Moss, Julie Hughes |
-| Company Manager | Terence Erkkila |
-| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
-| General Press Representative | Seymour Krawitz |
 | Original Producer | Franco Zeffirelli |
-| Press Assistant | Scott H. Mauro |
-| Press Representative | Patricia Krawitz |
 | Producer | Danny O'Donovan, Helen Montagu |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| associate general manager | Charlotte W Wilcox |
-| casting | Barry Moss |
-| company manager | Terence Erkkila |
-| general manager | Norman E Rothstein |
-| general press representative | Seymour Krawitz |
-| press assistant | Scott Mauro |
-| press representative | Patricia Krawitz |
 | producer | Danny O'Donovan |
 | producer (in association with) | Mecca Productions |
 
@@ -457,10 +504,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Dorie DonVito |
+| Associate General Manager | Charlotte W Wilcox |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Terence Erkkila |
+| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
+| General Press Representative | Seymour Krawitz |
+| Press Assistant | Scott H. Mauro |
+| Press Representative | Patricia Krawitz |
 | Production Stage Manager | Larry Forde |
 | Stage Manager | Robert Rigamonti |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Dorie DonVito |
+| associate general manager | Charlotte W Wilcox |
+| casting | Barry Moss |
+| company manager | Terence Erkkila |
+| general manager | Norman E Rothstein |
+| general press representative | Seymour Krawitz |
+| press assistant | Scott Mauro |
+| press representative | Patricia Krawitz |
 | production stage manager | Larry Forde |
 | stage manager | Robert Rigamonti |
 

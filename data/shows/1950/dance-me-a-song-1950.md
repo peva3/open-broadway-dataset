@@ -568,12 +568,18 @@ people:
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew:
+    - role: "business manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
     - role: "general stage manager"
       name: "John E Sola"
       person_id: "57357"
     - role: "assistant stage manager"
       name: "Robert B Sola"
       person_id: "93723"
+    - role: "press representative"
+      name: "Tom Weatherly"
+      person_id: "105669"
     - role: "stage manager"
       name: "Tony Albert"
       person_id: "105831"
@@ -586,6 +592,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert B Sola"
       person_id: "93723"
+    - role: "Business Manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "Business Manager"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
+    - role: "Press Representative"
+      name: "Tom Weatherly"
+      person_id: "105669"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -801,11 +816,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Forrest C Haring, John H. Del Bondio |
-| Press Representative | Tom Weatherly |
 | Producer | Dwight Deere Wiman |
-| business manager | Forrest C Haring |
-| press representative | Tom Weatherly |
 | producer | Dwight Deere Wiman |
 | producer (in association with) | Robert Ross |
 
@@ -814,10 +825,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Robert B Sola |
+| Business Manager | Forrest C Haring, John H. Del Bondio |
 | General Stage Manager | John E Sola |
+| Press Representative | Tom Weatherly |
 | Stage Manager | Tony Albert |
 | assistant stage manager | Robert B Sola |
+| business manager | Forrest C Haring |
 | general stage manager | John E Sola |
+| press representative | Tom Weatherly |
 | stage manager | Tony Albert |
 
 ## Orchestra

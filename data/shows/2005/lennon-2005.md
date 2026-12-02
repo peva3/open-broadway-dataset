@@ -358,18 +358,42 @@ people:
       name: "Louise Forlenza"
       person_id: "69446"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "casting"
+      name: "Janet Foster"
+      person_id: "52858"
     - role: "assistant stage manager"
       name: "Justin Scribner"
       person_id: "61599"
     - role: "stage manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "general manager"
+      name: "Maggie Edelman"
+      person_id: "71623"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "associate company manager"
+      name: "Shaun W Moorman"
+      person_id: "99578"
+    - role: "web design/online marketing strategy"
+      name: "Situation Marketing"
+      person_id: "100363"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -382,6 +406,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Justin Scribner"
       person_id: "61599"
+    - role: "Casting"
+      name: "Janet Foster"
+      person_id: "52858"
+    - role: "Company Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "Associate Company Manager"
+      name: "Shaun Moorman"
+      person_id: "pbp-shaunmoorman"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Web Design and Online Marketing Strategy"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "percussion"
       performer: "Dave Yee"
@@ -690,41 +744,41 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Shaun Moorman |
 | Associate Producer | Louise Forlenza |
-| Casting | Janet Foster |
-| Company Manager | Chris Morey |
 | Executive Producer | Nina Lannan |
-| General Press Representative | Aperture Public Relations |
-| Marketing | TMG - The Marketing Group |
-| Press Representative | Chris Boneau, Juliana Hannett, Susanne Tighe |
 | Producer | Allan McKeown, Clear Channel Entertainment, Edgar Lansbury, Jeffrey A. Sine |
-| Web Design and Online Marketing Strategy | Situation Interactive |
-| advertising | Inc. Spotco |
-| associate company manager | Shaun W Moorman |
 | associate producer | Louise Forlenza |
-| casting | Janet Foster |
-| company manager | Chris Morey |
 | executive producer | Nina Lannan |
-| general manager | Maggie Edelman |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Boneau  Bryan Brown |
 | producer | Jeffrey Sine |
-| web design/online marketing strategy | Situation Marketing |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Justin Scribner |
+| Associate Company Manager | Shaun Moorman |
+| Casting | Janet Foster |
+| Company Manager | Chris Morey |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Chris Boneau, Juliana Hannett, Susanne Tighe |
 | Production Manager | Arthur P Siccardi |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Laurie Goldfeder |
+| Web Design and Online Marketing Strategy | Situation Interactive |
+| advertising | Inc. Spotco |
 | assistant stage manager | Justin Scribner |
+| associate company manager | Shaun W Moorman |
+| casting | Janet Foster |
+| company manager | Chris Morey |
+| general manager | Maggie Edelman |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Boneau  Bryan Brown |
 | production manager | Arthur Siccardi |
 | production stage manager | Arthur Gaffin |
 | stage manager | Laurie Goldfeder |
+| web design/online marketing strategy | Situation Marketing |
 
 ## Orchestra
 

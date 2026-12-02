@@ -644,15 +644,30 @@ people:
       name: "MCA/ Universal"
       person_id: "pbp-mcauniversal"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
     - role: "production stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
     - role: "stage manager"
       name: "Bonnie L Becker"
       person_id: "12426"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "assistant stage manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "company manager"
+      name: "Lauren Singer"
+      person_id: "65096"
     - role: "Production Stage Manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
@@ -662,6 +677,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "General Manager"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Company Manager"
+      name: "Lauren Singer"
+      person_id: "65096"
+    - role: "Press Representative"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra:
     - instrument: "cello"
       performer: "Bruce Wang"
@@ -1083,28 +1116,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Casting | Amy Schecter, Stuart Howard |
-| Company Manager | Lauren Singer |
-| General Manager | David, Strong, Warner, Inc. |
-| Press Representative | Jeffrey Richards |
 | Producer | MCA/ Universal, Stevie Phillips |
-| advertising | Grey Entertainment & Media |
 | assistant to the producer | Carl D White |
-| casting | Amy Schecter |
-| company manager | Lauren Singer |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Jeffrey Richards Associates |
 | producer | Stevie Phillips |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
 | Assistant Stage Manager | Kimberly Russell |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Lauren Singer |
+| General Manager | David, Strong, Warner, Inc. |
+| Press Representative | Jeffrey Richards |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Bonnie L Becker |
+| advertising | Grey Entertainment & Media |
 | assistant stage manager | Kimberly Russell |
+| casting | Amy Schecter |
+| company manager | Lauren Singer |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Jeffrey Richards Associates |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Bonnie L Becker |
 

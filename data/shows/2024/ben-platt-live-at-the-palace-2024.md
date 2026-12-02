@@ -105,6 +105,39 @@ people:
     - role: "Tour Production Manager"
       name: "Pierce Scott"
       person_id: "pbp-piercescott"
+    - role: "General Manager"
+      name: "Wagner Johnson Productions"
+      person_id: "pbp-wagnerjohnsonproductions"
+    - role: "Associate General Manager"
+      name: "Dylan Glen"
+      person_id: "pbp-dylanglen"
+    - role: "Associate General Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "Company Manager"
+      name: "Brian Tucker"
+      person_id: "pbp-briantucker"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Press Representative"
+      name: "Morgan Zysman"
+      person_id: "pbp-morganzysman"
+    - role: "Influencer Marketing"
+      name: "ArtsInsider"
+      person_id: "pbp-artsinsider"
+    - role: "Influencer Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Drums"
       performer: "Josh Bailey"
@@ -271,20 +304,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate General Manager | Celina Lam, Dylan Glen |
-| Company Manager | Brian Tucker |
 | Consulting Producer | Runyonland Productions |
-| General Manager | Wagner Johnson Productions |
-| General Press Representative | DKC/O&amp;M |
-| Influencer Marketing | AKA, ArtsInsider |
-| Press Representative | Aaron Meier, Briana Sanchez, Morgan Zysman, Rick Miramontez |
 | Producer | AEG Live, Immersive Music, Interscope Geffen A&amp;M |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Associate General Manager | Celina Lam, Dylan Glen |
 | Broadway Production Manager | Martijn Appelo, XYZ Live |
+| Company Manager | Brian Tucker |
+| General Manager | Wagner Johnson Productions |
+| General Press Representative | DKC/O&amp;M |
+| Influencer Marketing | AKA, ArtsInsider |
+| Press Representative | Aaron Meier, Briana Sanchez, Morgan Zysman, Rick Miramontez |
 | Tour Production Manager | Pierce Scott, Profusion Productions |
 
 ## Orchestra

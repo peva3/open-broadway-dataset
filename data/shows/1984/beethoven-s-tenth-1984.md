@@ -229,6 +229,18 @@ people:
       name: "Sandra Moss"
       person_id: "98502"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Buckley  Urbanski"
+      person_id: "13363"
+    - role: "company manager"
+      name: "G Warren McClane"
+      person_id: "37392"
     - role: "production stage manager"
       name: "Jake Hamilton"
       person_id: "51093"
@@ -241,6 +253,18 @@ people:
     - role: "Stage Manager"
       name: "Joseph Cappelli"
       person_id: "59468"
+    - role: "General Manager"
+      name: "Buckley &amp; Urbanski"
+      person_id: "pbp-buckleyampurbanski"
+    - role: "Company Manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "General Press Representative"
+      name: "Marilynn LeVine Public Relations"
+      person_id: "pbp-marilynnlevinepublicrelations"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -387,15 +411,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Company Manager | G Warren McClane |
-| General Manager | Buckley &amp; Urbanski |
-| General Press Representative | Marilynn LeVine Public Relations |
 | Producer | Douglas Urbanski, Robert A Buckley, Sandra Moss |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | G Warren McClane |
-| general manager | Buckley  Urbanski |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Douglas Urbanski |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -403,8 +419,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | G Warren McClane |
+| General Manager | Buckley &amp; Urbanski |
+| General Press Representative | Marilynn LeVine Public Relations |
 | Production Stage Manager | Jake Hamilton |
 | Stage Manager | Joseph Cappelli |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | G Warren McClane |
+| general manager | Buckley  Urbanski |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Jake Hamilton |
 | stage manager | Joe Cappelli |
 

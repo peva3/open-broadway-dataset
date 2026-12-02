@@ -311,6 +311,9 @@ people:
       name: "John Johnson"
       person_id: "57844"
   crew:
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -320,9 +323,39 @@ people:
     - role: "Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
+    - role: "Company Manager"
+      name: "Kendall Booher"
+      person_id: "63254"
+    - role: "Assistant Company Manager"
+      name: "Tyler Siems"
+      person_id: "pbp-tylersiems"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Scott Braun"
+      person_id: "pbp-scottbraun"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
     - role: "Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Press Representative"
+      name: "Matthew Troillett"
+      person_id: "pbp-matthewtroillett"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -841,13 +874,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
-| Assistant Company Manager | Tyler Siems |
-| Casting | Caparelliotis Casting |
-| Company Manager | Kendall Booher |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Andy Snyder, Matthew Troillett, Rick Miramontez, Scott Braun |
 | Producer | ATG Entertainment, Al Nocciolino, Barbara Freitag &amp; Patty Baker, Barry Diller, Benjamin Lowy &amp; Adrian Salpeter, Carole Shorenstein Hays, Diana DiMenna, Eli Bush, Heni Koenigsberg, James L Nederlander, Jay Alix &amp; Una Jackman, John Gore Organization, John Mara, Jr. &amp; Benjamin Simpson, Just+For+Laughs+Theatricals, Len Blavatnik, Peter May, Scott Rudin, Seth A. Goldstein, Stephanie P McClelland, True Love Productions, Universal Theatrical Group |
 | producer | Scott Rudin, Stephanie P McClelland |
 
@@ -855,6 +882,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Tyler Siems |
+| Casting | Caparelliotis Casting |
+| Company Manager | Kendall Booher |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Andy Snyder, Matthew Troillett, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | J. Jason Daunter |
 | Stage Manager | Lisa Buxbaum, Sherry Cohen |

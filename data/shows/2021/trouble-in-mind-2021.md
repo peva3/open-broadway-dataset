@@ -236,6 +236,15 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "Casting"
+      name: "Jillian Cimini"
+      person_id: "55422"
     - role: "Production Stage Manager"
       name: "Alfredo Macias"
       person_id: "pbp-alfredomacias"
@@ -245,6 +254,39 @@ people:
     - role: "Production Properties Supervisor"
       name: "Samantha Shoffner"
       person_id: "pbp-samanthashoffner"
+    - role: "General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Kathryn McCumber"
+      person_id: "pbp-kathrynmccumber"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Chaliece Dillon"
+      person_id: "pbp-chaliecedillon"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "General Manager, Roundabout Theatre Company"
+      name: "Sydney Beers"
+      person_id: "102516"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -638,7 +680,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roundabout Theatre Company |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
+| Assistant Stage Manager | Fatimah Amill |
 | Casting | Carrie Gardner, Jillian Cimini, Stephen Kopel |
 | Company Manager | Kathryn McCumber |
 | Digital Marketing | Situation Interactive |
@@ -646,13 +695,6 @@ No music credits recorded.
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Jessica Johnson, Matt Polk |
-| Producer | Roundabout Theatre Company |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Fatimah Amill |
 | Production Properties Supervisor | Samantha Shoffner |
 | Production Stage Manager | Alfredo Macias |
 

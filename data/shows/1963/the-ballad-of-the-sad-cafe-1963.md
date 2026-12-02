@@ -307,9 +307,21 @@ people:
     - role: "assistant stage manager"
       name: "Ernest Austin"
       person_id: "31444"
+    - role: "general press representative"
+      name: "Howard Atlee"
+      person_id: "47351"
     - role: "production stage manager"
       name: "John Maxtone Graham"
       person_id: "58082"
+    - role: "press associate"
+      name: "Michael O'Shea"
+      person_id: "79027"
+    - role: "business manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "company manager"
+      name: "Thomas Bodkin"
+      person_id: "104362"
     - role: "Production Stage Manager"
       name: "John Maxtone Graham"
       person_id: "58082"
@@ -319,6 +331,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ernest Austin"
       person_id: "31444"
+    - role: "Business Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "Thomas V Bodkin"
+      person_id: "104784"
+    - role: "Press"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Press Associate"
+      name: "Michael O'Shea"
+      person_id: "79027"
+    - role: "Press Associate"
+      name: "Robert Larkin"
+      person_id: "94390"
   orchestra:
     - instrument: "percussion"
       performer: "Herbert Harris"
@@ -633,15 +660,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Oscar E Olesen |
-| Company Manager | Thomas V Bodkin |
-| Press | Howard Atlee |
-| Press Associate | Michael O'Shea, Robert Larkin |
 | Producer | Ben Edwards, Lewis Allen |
-| business manager | Oscar Olesen |
-| company manager | Thomas Bodkin |
-| general press representative | Howard Atlee |
-| press associate | Michael O'Shea |
 | producer | Ben Edwards |
 
 ## Stage Crew
@@ -649,9 +668,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ernest Austin |
+| Business Manager | Oscar E Olesen |
+| Company Manager | Thomas V Bodkin |
+| Press | Howard Atlee |
+| Press Associate | Michael O'Shea, Robert Larkin |
 | Production Stage Manager | John Maxtone Graham |
 | Stage Manager | Don Gilliland |
 | assistant stage manager | Ernest Austin |
+| business manager | Oscar Olesen |
+| company manager | Thomas Bodkin |
+| general press representative | Howard Atlee |
+| press associate | Michael O'Shea |
 | production stage manager | John Maxtone Graham |
 | stage manager | Don Gilliland |
 

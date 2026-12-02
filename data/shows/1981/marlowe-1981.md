@@ -378,12 +378,21 @@ people:
       name: "Raymond Serra"
       person_id: "91795"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alisa Adler"
       person_id: "3572"
+    - role: "company manager"
+      name: "Barbara Carrellas"
+      person_id: "8165"
     - role: "stage manager"
       name: "Bo Metzler"
       person_id: "11911"
+    - role: "press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "assistant stage manager"
       name: "Tony Berk"
       person_id: "105843"
@@ -396,6 +405,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tony Berk"
       person_id: "105843"
+    - role: "General Manager"
+      name: "Weiler / Miller / Carrellas"
+      person_id: "pbp-weilermillercarrellas"
+    - role: "Company Manager"
+      name: "Barbara Carrellas"
+      person_id: "8165"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -596,14 +614,8 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Raymond Serra |
 | Co-Producer | Robert R Blume |
-| Company Manager | Barbara Carrellas |
-| General Manager | Weiler / Miller / Carrellas |
-| Press Representative | Max Eisen |
 | Producer | John Annunziato, Tony Conforti |
 | associate producer | Raymond Serra |
-| company manager | Barbara Carrellas |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Max Eisen |
 | producer (co-producer) | Robert R Blume |
 | producer (in association with) | Billy Gaff |
 
@@ -612,9 +624,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Tony Berk |
+| Company Manager | Barbara Carrellas |
+| General Manager | Weiler / Miller / Carrellas |
+| Press Representative | Max Eisen |
 | Production Stage Manager | Alisa Adler |
 | Stage Manager | Bo Metzler |
 | assistant stage manager | Tony Berk |
+| company manager | Barbara Carrellas |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Max Eisen |
 | production stage manager | Alisa Adler |
 | stage manager | Bo Metzler |
 

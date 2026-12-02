@@ -462,18 +462,30 @@ people:
       name: "Brooklyn Academy of Music"
       person_id: "pbp-brooklynacademyofmusic"
   crew:
+    - role: "general manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "production manager (uk)"
       name: "Dan Watkins"
       person_id: "20767"
     - role: "production stage manager"
       name: "Jane Pole"
       person_id: "52720"
+    - role: "company manager"
+      name: "John E Gendron"
+      person_id: "57344"
     - role: "assistant stage manager"
       name: "Laura Levis"
       person_id: "64957"
     - role: "stage manager"
       name: "Lorna Seymour"
       person_id: "68699"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "UK Production Manager"
       name: "Dan Watkins"
       person_id: "20767"
@@ -492,6 +504,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Laura Levis"
       person_id: "64957"
+    - role: "Additional Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Additional Casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "General Manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "Company Manager"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Michelle Bergmann"
+      person_id: "pbp-michellebergmann"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -859,17 +901,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | Jack Bowdan, Jay Binder |
-| Advertising | Serino Coyne |
-| Company Manager | John E Gendron |
-| General Manager | Abbie M Strassler |
-| General Press Representative | Barlow Hartman |
-| Press Representative | John Barlow, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Producer | Adriana Mnuchin, Bill Ballard, Brooklyn Academy of Music, David Mirvish, Duncan C Weldon, Emanuel Azenberg, Jeffrey Archer, Paul Elliott, Rodger Hess, Terri B. Childs, Timothy Childs |
-| advertising | Inc. Serino Coyne |
-| company manager | John E Gendron |
-| general manager | Abbie M Strassler |
-| press representative | Barlow Hartman Public Relations |
 | producer | Duncan C Weldon |
 | producer (original producer) | Chichester Festival Theatre |
 
@@ -877,11 +909,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Jack Bowdan, Jay Binder |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Laura Levis, Sarah Coates |
+| Company Manager | John E Gendron |
+| General Manager | Abbie M Strassler |
+| General Press Representative | Barlow Hartman |
+| Press Representative | John Barlow, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Production Stage Manager | Jane Pole |
 | Stage Manager | Lorna Seymour |
 | UK Production Manager | Dan Watkins, The Production Desk, Ltd. |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Laura Levis |
+| company manager | John E Gendron |
+| general manager | Abbie M Strassler |
+| press representative | Barlow Hartman Public Relations |
 | production manager (uk) | Dan Watkins |
 | production stage manager | Jane Pole |
 | stage manager | Lorna Seymour |

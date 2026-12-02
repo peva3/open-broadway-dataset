@@ -183,12 +183,48 @@ people:
       name: "Jamie deRoy"
       person_id: "52368"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting (additional casting)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "production stage manager"
       name: "Tina M Newhauser"
       person_id: "105135"
+    - role: "advertising"
+      name: "Triton Advertising"
+      person_id: "106200"
     - role: "Production Stage Manager"
       name: "Tina M Newhauser"
       person_id: "105135"
+    - role: "Casting"
+      name: "Rush and Super Casting, Ltd"
+      person_id: "pbp-rushandsupercastingltd"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "General Press Representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Advertising"
+      name: "Triton Advertising"
+      person_id: "106200"
+    - role: "Assistant Company Manager"
+      name: "Jennifer Hindman Kemp"
+      person_id: "54541"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -632,22 +668,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Triton Advertising |
-| Assistant Company Manager | Jennifer Hindman Kemp |
 | Associate Producer | Jamie deRoy |
-| Casting | Rush and Super Casting, Ltd |
 | Executive Producer | William Franzblau |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | Peter Cromarty |
-| Marketing | Leanne Schanzer Promotions |
 | Producer | Anne Gallagher, Bruce Lazarus, Elsa Daspin Suisman, Jae French, Jay H. Harris, Judith Resnick, Larry Spellman, Lawrence S Toppall, Libby Adler Mages, Louise Westergaard, Mari Glick, Martha R. Gasparian, William Franzblau |
-| advertising | Triton Advertising |
 | associate producer | Jamie deRoy |
-| casting (additional casting) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| marketing | Leanne Schanzer Promotions |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Louise Westergaard |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -655,7 +679,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Triton Advertising |
+| Assistant Company Manager | Jennifer Hindman Kemp |
+| Casting | Rush and Super Casting, Ltd |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Peter Cromarty |
+| Marketing | Leanne Schanzer Promotions |
 | Production Stage Manager | Tina M Newhauser |
+| advertising | Triton Advertising |
+| casting (additional casting) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| marketing | Leanne Schanzer Promotions |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Tina M Newhauser |
 
 ## Orchestra

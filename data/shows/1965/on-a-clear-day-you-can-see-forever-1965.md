@@ -634,12 +634,24 @@ people:
       name: "Alan Jay Lerner"
       person_id: "1849"
   crew:
+    - role: "general press representative"
+      name: "Barry Kobrin"
+      person_id: "8554"
     - role: "assistant stage manager"
       name: "Bill Siegler"
       person_id: "11277"
     - role: "stage manager"
       name: "Edward Preston"
       person_id: "28222"
+    - role: "general manager"
+      name: "Irving Squires"
+      person_id: "48807"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "business manager"
+      name: "Ronald Lee"
+      person_id: "95779"
     - role: "production stage manager"
       name: "Ross Bowman"
       person_id: "96385"
@@ -652,12 +664,30 @@ people:
     - role: "Stage Manager"
       name: "Edward Preston"
       person_id: "28222"
+    - role: "General Manager"
+      name: "Irving Squires"
+      person_id: "48807"
+    - role: "Business Manager"
+      name: "Ronald S Lee"
+      person_id: "95807"
+    - role: "General Press Representative"
+      name: "The Mike Merrick Company"
+      person_id: "pbp-themikemerrickcompany"
+    - role: "General Press Representative"
+      name: "Barry Kobrin"
+      person_id: "8554"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "Assistant Stage Manager"
       name: "Bill Siegler"
       person_id: "11277"
     - role: "Assistant Stage Manager"
       name: "Louis Kosman"
       person_id: "69155"
+    - role: "General Manager"
+      name: "Barry Kobrin"
+      person_id: "8554"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -992,15 +1022,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Business Manager | Ronald S Lee |
-| General Manager | Barry Kobrin, Irving Squires |
-| General Press Representative | Barry Kobrin, The Mike Merrick Company |
 | Producer | Alan Jay Lerner |
-| advertising | Lawrence Weiner And Associates |
-| business manager | Ronald Lee |
-| general manager | Irving Squires |
-| general press representative | Barry Kobrin |
 | producer | Alan Jay Lerner |
 | producer (in association with) | Rogo Productions |
 
@@ -1008,10 +1030,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Bill Siegler, Louis Kosman |
+| Business Manager | Ronald S Lee |
+| General Manager | Barry Kobrin, Irving Squires |
+| General Press Representative | Barry Kobrin, The Mike Merrick Company |
 | Production Stage Manager | Ross Bowman |
 | Stage Manager | Edward Preston, Pat Chandler |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Bill Siegler |
+| business manager | Ronald Lee |
+| general manager | Irving Squires |
+| general press representative | Barry Kobrin |
 | production stage manager | Ross Bowman |
 | stage manager | Edward Preston |
 

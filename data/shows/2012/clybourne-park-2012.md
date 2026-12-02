@@ -290,6 +290,42 @@ people:
     - role: "Stage Manager"
       name: "James Latus"
       person_id: "51788"
+    - role: "Casting"
+      name: "Alaine Alldaffer"
+      person_id: "1738"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Company Manager"
+      name: "Heidi Neven"
+      person_id: "44931"
+    - role: "Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Joyce Friedmann"
+      person_id: "pbp-joycefriedmann"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Carol M. Oune"
+      person_id: "pbp-carolmoune"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -675,13 +711,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Alaine Alldaffer |
-| Company Manager | Carol M. Oune, Heidi Neven |
 | Executive Producer | Red Awning |
-| General Manager | Bespoke Theatricals |
-| Marketing | Serino Coyne |
-| Press Representative | Andy Snyder, DKC/O&amp;M, Joyce Friedmann, Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
 | Producer | Center Theatre Group, Dan Frishwasser, Daryl Roth, Eric Falkenstein, Harris Karma Productions, JTG Theatricals, Jane Bergère, Jon B Platt, Jujamcyn Theaters, Quintet Productions, Roger Berlind, Ruth Hendel |
 | producer | JTG Theatricals |
 
@@ -689,6 +719,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Alaine Alldaffer |
+| Company Manager | Carol M. Oune, Heidi Neven |
+| General Manager | Bespoke Theatricals |
+| Marketing | Serino Coyne |
+| Press Representative | Andy Snyder, DKC/O&amp;M, Joyce Friedmann, Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
 | Production Stage Manager | CA Clark |
 | Stage Manager | James Latus |
 | production stage manager | CA Clark |

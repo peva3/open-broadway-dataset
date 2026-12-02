@@ -815,12 +815,27 @@ people:
       name: "Frank Gero"
       person_id: "35480"
   crew:
+    - role: "associate company manager"
+      name: "Adam Miller"
+      person_id: "807"
+    - role: "general manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "assistant stage manager"
       name: "Charles Underhill"
       person_id: "17069"
     - role: "production stage manager"
       name: "Peter von+Mayrhauser"
       person_id: "89497"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "company manager"
+      name: "Thomas Schlenk"
+      person_id: "104743"
     - role: "Production Stage Manager"
       name: "Peter von+Mayrhauser"
       person_id: "89497"
@@ -839,6 +854,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Seth Sklar Heyn"
       person_id: "99351"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "Company Manager"
+      name: "Thomas Schlenk"
+      person_id: "104743"
+    - role: "Associate Company Manager"
+      name: "Adam J Miller"
+      person_id: "788"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Advertising (US)"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Advertising (UK)"
+      name: "Dewynters, Limited"
+      person_id: "pbp-dewynterslimited"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -1754,22 +1802,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising (UK) | Dewynters, Limited |
-| Advertising (US) | Serino Coyne |
-| Associate Company Manager | Adam J Miller |
 | Associate Producer | Frank Gero |
-| Casting | Jim Carnahan |
-| Company Manager | Thomas Schlenk |
-| General Manager | Alan Wasser Associates |
-| General Press Representative | Barlow Hartman |
-| Press Representative | Carol R Fineman, John Barlow, Leslie Papa, Michael Hartman |
 | Producer | Barbara Broccoli, Dana Broccoli, East of Doheny, Frederick Zollo, Harvey Weinstein, Jeffrey A. Sine, Michael G. Wilson, Michael Rose Limited, Nicholas Paleologos |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Adam Miller |
 | associate producer | Frank Gero |
-| company manager | Thomas Schlenk |
-| general manager | Alan Wasser Associates |
-| press representative | Barlow Hartman Public Relations |
 | producer | Frederick M Zollo |
 | producer (by special arrangement with) | MGM On Stage |
 
@@ -1777,11 +1812,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising (UK) | Dewynters, Limited |
+| Advertising (US) | Serino Coyne |
 | Assistant Stage Manager | Charles Underhill, Jack McLeod, Seth Sklar Heyn |
+| Associate Company Manager | Adam J Miller |
+| Casting | Jim Carnahan |
+| Company Manager | Thomas Schlenk |
+| General Manager | Alan Wasser Associates |
+| General Press Representative | Barlow Hartman |
+| Press Representative | Carol R Fineman, John Barlow, Leslie Papa, Michael Hartman |
 | Production Manager | David Benken, Jake Bell |
 | Production Stage Manager | Michael J Passaro, Peter von+Mayrhauser |
 | Stage Manager | Charles Underhill, Michael J Passaro |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Charles Underhill |
+| associate company manager | Adam Miller |
+| company manager | Thomas Schlenk |
+| general manager | Alan Wasser Associates |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Peter von+Mayrhauser |
 
 ## Orchestra

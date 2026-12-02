@@ -139,6 +139,9 @@ people:
       name: "Morton Gottlieb"
       person_id: "81933"
   crew:
+    - role: "press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -151,6 +154,9 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -282,17 +288,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Dorothy Ross |
 | Producer | Helen Bonfils, Morton Gottlieb, Peter Bridge |
-| press representative | Dorothy Ross |
 | producer | Morton Gottlieb |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Dorothy Ross |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Wayne Carson |
+| press representative | Dorothy Ross |
 | production stage manager | Warren Crane |
 | stage manager | Wayne Carson |
 

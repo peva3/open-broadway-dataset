@@ -213,6 +213,12 @@ people:
       name: "Courtney Burr"
       person_id: "19901"
   crew:
+    - role: "general manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "assistant stage manager"
       name: "William Culloo"
       person_id: "110453"
@@ -222,6 +228,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Culloo"
       person_id: "110453"
+    - role: "General Manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -385,11 +397,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Charles Harris |
-| Press Representative | Richard Maney |
 | Producer | Courtney Burr |
-| general manager | Charles Harris |
-| press representative | Richard Maney |
 | producer | Courtney Burr |
 
 ## Stage Crew
@@ -397,8 +405,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Culloo |
+| General Manager | Charles Harris |
+| Press Representative | Richard Maney |
 | Stage Manager | Courtney Burr |
 | assistant stage manager | William Culloo |
+| general manager | Charles Harris |
+| press representative | Richard Maney |
 
 ## Orchestra
 

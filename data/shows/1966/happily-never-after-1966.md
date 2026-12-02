@@ -171,6 +171,9 @@ people:
       name: "Frank Granat"
       person_id: "35501"
   crew:
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "stage manager"
       name: "Robert Baines"
       person_id: "93730"
@@ -183,6 +186,15 @@ people:
     - role: "Stage Manager"
       name: "Robert Baines"
       person_id: "93730"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -320,17 +332,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
 | Producer | Frank Granat, George W George |
-| press representative | Lee Solters |
 | producer | Frank Granat |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Robert Baines |
+| press representative | Lee Solters |
 | production stage manager | William Dodds |
 | stage manager | Robert Baines |
 

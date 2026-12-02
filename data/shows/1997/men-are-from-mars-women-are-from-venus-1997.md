@@ -76,9 +76,24 @@ people:
     - role: "production stage manager"
       name: "Gary Lanvy"
       person_id: "37730"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "press representative"
+      name: "Inc. Susan Blond"
+      person_id: "102041"
+    - role: "General Manager"
+      name: "Marty Hom"
+      person_id: "75414"
     - role: "Production Stage Manager"
       name: "Gary Lanvy"
       person_id: "37730"
+    - role: "Press Representative"
+      name: "Susan Blond, Inc."
+      person_id: "pbp-susanblondinc"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -208,19 +223,19 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| General Manager | Marty Hom |
-| Press Representative | Susan Blond, Inc. |
 | Producer | Skylar Communications |
-| advertising | Inc. Serino Coyne |
-| press representative | Inc. Susan Blond |
 | producer | Skylar Communications |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| General Manager | Marty Hom |
+| Press Representative | Susan Blond, Inc. |
 | Production Stage Manager | Gary Lanvy |
+| advertising | Inc. Serino Coyne |
+| press representative | Inc. Susan Blond |
 | production stage manager | Gary Lanvy |
 
 ## Orchestra

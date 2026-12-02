@@ -372,15 +372,33 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Daniel Kuney"
+      person_id: "20974"
+    - role: "casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
     - role: "stage manager"
       name: "Janet Takami"
       person_id: "52955"
+    - role: "press associate"
+      name: "Matt Polk"
+      person_id: "76618"
     - role: "production stage manager"
       name: "Nevin Hadley"
       person_id: "84481"
+    - role: "general manager"
+      name: "Rebecca Habel"
+      person_id: "91870"
     - role: "dresser"
       name: "Renee Mariotti"
       person_id: "92211"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Properties Supervisor"
       name: "Peter Sarafin"
       person_id: "pbp-petersarafin"
@@ -393,6 +411,57 @@ people:
     - role: "Stage Manager"
       name: "Janet Takami"
       person_id: "52955"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "General Manager"
+      name: "Rebecca Habel"
+      person_id: "91870"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Nichole Jennino"
+      person_id: "84632"
+    - role: "Assistant Company Manager"
+      name: "Carly DiFulvio Allen"
+      person_id: "pbp-carlydifulvioallen"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Company Manager"
+      name: "Daniel Kuney"
+      person_id: "20974"
+    - role: "Company Manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1297,38 +1366,38 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Carly DiFulvio Allen |
 | Associate Producer | Marek J. Cantor, Sydney Beers |
-| Casting | Jack Bowdan, Jay Binder |
-| Company Manager | Bobby Driggers, Daniel Kuney, Nichole Jennino |
 | Executive Producer | 101 Productions, Ltd. |
 | Fiery Angel Ltd. Executive Producer | Edward Snape |
-| General Manager | Rebecca Habel, Roy Gabay |
-| General Press Representative | Aperture Public Relations |
-| Interactive Marketing | Situation Interactive |
-| Marketing | HHC Marketing |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
 | Producer | Barbara Manocherian, Bob Boyett, Douglas Denoff, Harriet Newman Leve, Jennifer Manocherian, Manocherian Golden Prods., Olympus Theatricals, Pam Laudenslager, Patricia Flicker Addiss, Peg McFeeley Golden, Ron Nicynski, Roundabout Theatre Company, Stewart F. Lane/Bonnie Comley, Tim Levy, Wendy Federman |
-| Roundabout General Manager | Sydney Beers |
-| advertising | Inc. Spotco |
-| casting | Jack Bowdan |
-| company manager | Daniel Kuney |
 | executive producer | Ltd. 101 Productions |
-| general manager | Rebecca Habel |
-| press associate | Matt Polk |
-| press representative | Boneau  Bryan Brown |
 | producer (in association with) | Olympus Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Carly DiFulvio Allen |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Bobby Driggers, Daniel Kuney, Nichole Jennino |
+| General Manager | Rebecca Habel, Roy Gabay |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Marketing | HHC Marketing |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Properties Supervisor | Peter Sarafin |
 | Production Stage Manager | Nevin Hedley |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Janet Takami |
+| advertising | Inc. Spotco |
+| casting | Jack Bowdan |
+| company manager | Daniel Kuney |
 | dresser | Renee Mariotti |
+| general manager | Rebecca Habel |
+| press associate | Matt Polk |
+| press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Nevin Hadley |
 | stage manager | Janet Takami |

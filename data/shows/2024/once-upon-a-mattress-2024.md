@@ -390,6 +390,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tracy Burns"
       person_id: "106064"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Associate General Manager"
+      name: "Steven H David"
+      person_id: "101655"
+    - role: "Company Manager"
+      name: "Marcia Goldberg"
+      person_id: "72150"
+    - role: "Assistant Company Manager"
+      name: "Brian Sumby"
+      person_id: "12960"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Keyboards"
       performer: "Todd Ellison"
@@ -874,22 +907,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Brian Sumby |
-| Associate General Manager | Steven H David |
-| Casting | Jay Binder |
-| Company Manager | Marcia Goldberg |
 | Executive Producer | David, Strong, Warner, Inc., Dodger Management Group |
-| General Manager | David, Strong, Warner, Inc. |
-| Marketing Consultant | Margery Singer |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Aperture Public Relations, Susanne Tighe |
 | Producer | Joop Van+Den+Ende, The+Dodgers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Brian Sumby |
 | Assistant Stage Manager | Tracy Burns |
+| Associate General Manager | Steven H David |
+| Casting | Jay Binder |
+| Company Manager | Marcia Goldberg |
+| General Manager | David, Strong, Warner, Inc. |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Aperture Public Relations, Susanne Tighe |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Brian Meister |

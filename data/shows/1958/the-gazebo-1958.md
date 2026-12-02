@@ -214,12 +214,42 @@ people:
     - role: "stage manager"
       name: "John Ford"
       person_id: "57468"
+    - role: "press associate"
+      name: "Mae Lyons"
+      person_id: "71551"
+    - role: "company manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Fred Hebert"
       person_id: "36442"
     - role: "Stage Manager"
       name: "E W Swackhamer"
       person_id: "26248"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Associate"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Associate"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Associate"
+      name: "Mae Lyons"
+      person_id: "71551"
     - role: "Production Stage Manager"
       name: "E W Swackhamer"
       person_id: "26248"
@@ -393,23 +423,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Company Manager | Morton Gottlieb |
-| Press Associate | Mae Lyons, Reginald Denenholz, Walter Alford |
-| Press Representative | William Fields |
 | Producer | Frederick Brisson, The Playwrights' Company |
-| business manager | Victor Samrock |
-| company manager | Morton Gottlieb |
-| press associate | Mae Lyons |
-| press representative | William Fields |
 | producer | Frederick Brisson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Company Manager | Morton Gottlieb |
+| Press Associate | Mae Lyons, Reginald Denenholz, Walter Alford |
+| Press Representative | William Fields |
 | Production Stage Manager | E W Swackhamer, Fred Hebert |
 | Stage Manager | E W Swackhamer, John Ford |
+| business manager | Victor Samrock |
+| company manager | Morton Gottlieb |
+| press associate | Mae Lyons |
+| press representative | William Fields |
 | production stage manager | E W Swackhamer |
 | stage manager | John Ford |
 

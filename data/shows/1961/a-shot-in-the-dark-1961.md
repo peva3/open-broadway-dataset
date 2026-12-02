@@ -173,21 +173,51 @@ people:
       name: "Leland Hayward"
       person_id: "65886"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "production stage manager"
       name: "David Gray Jr."
       person_id: "21791"
+    - role: "press assistant"
+      name: "Fred Weterick"
+      person_id: "36711"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "stage manager"
       name: "Pierre Epstein"
       person_id: "90168"
+    - role: "company manager"
+      name: "Richard Skinner"
+      person_id: "93155"
     - role: "Production Stage Manager"
       name: "David Gray Jr."
       person_id: "21791"
     - role: "Stage Manager"
       name: "Pierre Epstein"
       person_id: "90168"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Richard Skinner"
+      person_id: "93155"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Press Assistant"
+      name: "David P Rothenberg"
+      person_id: "22119"
     - role: "Stage Manager"
       name: "Thomas Ruisinger"
       person_id: "104733"
+    - role: "Press Assistant"
+      name: "Fred Weterick"
+      person_id: "36711"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -363,23 +393,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Richard Skinner |
-| General Manager | Herman Bernstein |
-| Press Assistant | David P Rothenberg, Fred Weterick |
-| Press Representative | Ben Washer, Frank Goodman |
 | Producer | Leland Hayward |
-| company manager | Richard Skinner |
-| general manager | Herman Bernstein |
-| press assistant | Fred Weterick |
-| press representative | Ben Washer |
 | producer | Leland Hayward |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Skinner |
+| General Manager | Herman Bernstein |
+| Press Assistant | David P Rothenberg, Fred Weterick |
+| Press Representative | Ben Washer, Frank Goodman |
 | Production Stage Manager | David Gray Jr. |
 | Stage Manager | Pierre Epstein, Thomas Ruisinger |
+| company manager | Richard Skinner |
+| general manager | Herman Bernstein |
+| press assistant | Fred Weterick |
+| press representative | Ben Washer |
 | production stage manager | David Gray Jr. |
 | stage manager | Pierre Epstein |
 

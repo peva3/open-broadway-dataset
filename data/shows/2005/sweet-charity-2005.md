@@ -607,9 +607,39 @@ people:
       name: "Daniel M Posener"
       person_id: "20989"
   crew:
+    - role: "general manager"
+      name: "BJ Holt"
+      person_id: "8000"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "stage manager"
       name: "Bryan Landrine"
       person_id: "13303"
+    - role: "company manager"
+      name: "Hilary Hamilton"
+      person_id: "46955"
+    - role: "assistant company manager"
+      name: "Jeff Klein"
+      person_id: "54190"
+    - role: "marketing manager"
+      name: "Ken Sperr"
+      person_id: "63234"
+    - role: "casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
+    - role: "associate general manager"
+      name: "\"ii\" Michael Buchanan"
+      person_id: "78502"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "v.p. world wide marketing"
+      name: "Scott Moore"
+      person_id: "99028"
+    - role: "website design/internet marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
     - role: "Production Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
@@ -619,6 +649,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stephen R Gruse"
       person_id: "101378"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
+    - role: "General Manager"
+      name: "BJ Holt"
+      person_id: "8000"
+    - role: "Associate General Manager"
+      name: "Michael Buchanan"
+      person_id: "78501"
+    - role: "Company Manager"
+      name: "Hilary Hamilton"
+      person_id: "46955"
+    - role: "Assistant Company Manager"
+      name: "Jeff Klein"
+      person_id: "54190"
+    - role: "Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Associate"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Press Associate"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "V.P. World Wide Marketing"
+      name: "Scott A Moore"
+      person_id: "98924"
+    - role: "Marketing Manager"
+      name: "Ken Sperr"
+      person_id: "63234"
+    - role: "Website/Internet Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Stage Manager"
       name: "Bryan Landrine"
       person_id: "13303"
@@ -1379,43 +1448,43 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Jeff Klein |
-| Associate General Manager | Michael Buchanan |
 | Associate Producer | Daniel M Posener, Jay Binder |
-| Casting | Jay Binder, Laura Stanczyk |
-| Company Manager | Hilary Hamilton |
 | Executive Producer | Alecia Parker |
-| General Manager | BJ Holt |
-| Marketing Manager | Ken Sperr |
-| Press Associate | Dennis Crowley, Ryan Ratelle |
-| Press Representative | Barlow Hartman |
 | Producer | Barry &amp; Fran Weissler, Clear Channel Entertainment |
-| V.P. World Wide Marketing | Scott A Moore |
-| Website/Internet Marketing | Situation Interactive |
-| advertising | Inc. Spotco |
-| assistant company manager | Jeff Klein |
-| associate general manager | "ii" Michael Buchanan |
 | associate producer | Daniel M Posener |
-| casting | Laura Stanczyk |
-| company manager | Hilary Hamilton |
 | executive producer | Alecia Parker |
-| general manager | BJ Holt |
-| marketing manager | Ken Sperr |
-| press representative | Barlow Hartman Public Relations |
 | producer | Barry Weissler |
 | producer (in association with) | Harvey Weinstein, Sam Feldman |
-| v.p. world wide marketing | Scott Moore |
-| website design/internet marketing | Situation Marketing |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Jeff Klein |
 | Assistant Stage Manager | Stephen R Gruse |
+| Associate General Manager | Michael Buchanan |
+| Casting | Jay Binder, Laura Stanczyk |
+| Company Manager | Hilary Hamilton |
+| General Manager | BJ Holt |
+| Marketing Manager | Ken Sperr |
+| Press Associate | Dennis Crowley, Ryan Ratelle |
+| Press Representative | Barlow Hartman |
 | Production Stage Manager | David O'Brien |
 | Stage Manager | Beverly Jenkins, Bryan Landrine |
+| V.P. World Wide Marketing | Scott A Moore |
+| Website/Internet Marketing | Situation Interactive |
+| advertising | Inc. Spotco |
+| assistant company manager | Jeff Klein |
+| associate general manager | "ii" Michael Buchanan |
+| casting | Laura Stanczyk |
+| company manager | Hilary Hamilton |
+| general manager | BJ Holt |
+| marketing manager | Ken Sperr |
+| press representative | Barlow Hartman Public Relations |
 | stage manager | Bryan Landrine |
+| v.p. world wide marketing | Scott Moore |
+| website design/internet marketing | Situation Marketing |
 
 ## Orchestra
 

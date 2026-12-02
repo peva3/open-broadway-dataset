@@ -138,6 +138,9 @@ people:
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "stage manager"
       name: "Richard Vath"
       person_id: "93217"
@@ -147,6 +150,12 @@ people:
     - role: "Stage Manager"
       name: "Richard Vath"
       person_id: "93217"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Harry Nigro"
+      person_id: "44273"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -280,17 +289,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harry Nigro, Harvey B Sabinson |
 | Producer | Martin Melcher |
-| press representative | Harvey B Sabinson |
 | producer | Martin Melcher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harry Nigro, Harvey B Sabinson |
 | Production Stage Manager | Del Hughes |
 | Stage Manager | Richard Vath |
+| press representative | Harvey B Sabinson |
 | production stage manager | Del Hughes |
 | stage manager | Richard Vath |
 

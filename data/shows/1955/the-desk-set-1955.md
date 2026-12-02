@@ -201,12 +201,21 @@ people:
       name: "Lawrence Carr"
       person_id: "65265"
   crew:
+    - role: "company manager"
+      name: "Ben F Stein"
+      person_id: "9173"
     - role: "assistant stage manager"
       name: "Doris Roberts"
       person_id: "24745"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "stage manager"
       name: "Keene Curtis"
       person_id: "62943"
+    - role: "press representative"
+      name: "Maxine Keith"
+      person_id: "77487"
     - role: "production manager"
       name: "Robert Linden"
       person_id: "94425"
@@ -219,9 +228,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Doris Roberts"
       person_id: "24745"
+    - role: "Company Manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "Press Representative"
+      name: "Maxine Keith"
+      person_id: "77487"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Stage Manager"
       name: "Keene Curtis"
       person_id: "62943"
+    - role: "General Manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "Company Manager"
+      name: "David Lawlor"
+      person_id: "21963"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -384,25 +408,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| Company Manager | Ben F Stein, David Lawlor |
-| General Manager | Ben F Stein |
-| Press Representative | Maxine Keith |
 | Producer | Lawrence Carr, Robert Fryer |
-| advertising | Fred Golden |
 | assistant to the producers | Charles Summers |
-| company manager | Ben F Stein |
-| press representative | Maxine Keith |
 | producer | Robert Fryer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Doris Roberts, Wayne Carson |
+| Company Manager | Ben F Stein, David Lawlor |
+| General Manager | Ben F Stein |
+| Press Representative | Maxine Keith |
 | Production Manager | Robert Linden |
 | Stage Manager | Keene Curtis |
+| advertising | Fred Golden |
 | assistant stage manager | Doris Roberts |
+| company manager | Ben F Stein |
+| press representative | Maxine Keith |
 | production manager | Robert Linden |
 | stage manager | Keene Curtis |
 

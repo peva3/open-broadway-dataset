@@ -84,9 +84,24 @@ people:
     - role: "production manager"
       name: "Chris Kansey"
       person_id: "17724"
+    - role: "advertising"
+      name: "Entertrainment Advertising Associates"
+      person_id: "31071"
+    - role: "press representative"
+      name: "Lisa Markowitz"
+      person_id: "68025"
     - role: "Production Manager"
       name: "Chris Kansey"
       person_id: "17724"
+    - role: "Press Representative"
+      name: "Elliot Hubbard"
+      person_id: "pbp-elliothubbard"
+    - role: "Press Representative"
+      name: "Lisa Markowitz"
+      person_id: "68025"
+    - role: "Advertising"
+      name: "Entertrainment Advertising Associates"
+      person_id: "31071"
   orchestra:
     - instrument: "bass guitarist, vocalist"
       performer: "Kasim Sulton"
@@ -235,18 +250,18 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Entertrainment Advertising Associates |
-| Press Representative | Elliot Hubbard, Lisa Markowitz |
 | Producer | John Scher |
-| advertising | Entertrainment Advertising Associates |
-| press representative | Lisa Markowitz |
 | producer | "i" John Scher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Entertrainment Advertising Associates |
+| Press Representative | Elliot Hubbard, Lisa Markowitz |
 | Production Manager | Chris Kansey |
+| advertising | Entertrainment Advertising Associates |
+| press representative | Lisa Markowitz |
 | production manager | Chris Kansey |
 
 ## Orchestra

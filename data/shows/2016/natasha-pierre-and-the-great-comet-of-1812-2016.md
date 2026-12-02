@@ -306,6 +306,9 @@ people:
     - role: "production stage manager"
       name: "Karyn Meek"
       person_id: "61963"
+    - role: "casting"
+      name: "StewartWhitley"
+      person_id: "101770"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -466,13 +469,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| casting | StewartWhitley |
 | producer | Bryan Weingarten |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| casting | StewartWhitley |
 | production stage manager | Karyn Meek |
 
 ## Orchestra

@@ -573,9 +573,18 @@ people:
       name: "Buddy DeSylva"
       person_id: "13416"
   crew:
+    - role: "press representative"
+      name: "Jack Charash"
+      person_id: "50134"
     - role: "stage manager"
       name: "Murray Queen"
       person_id: "83056"
+    - role: "general press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "company manager"
+      name: "Warren O'Hara"
+      person_id: "109539"
     - role: "assistant stage manager"
       name: "Willie Torpey"
       person_id: "111782"
@@ -585,6 +594,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Willie Torpery"
       person_id: "pbp-willietorpery"
+    - role: "Company Manager"
+      name: "Warren O'Hara"
+      person_id: "109539"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Jack Charash"
+      person_id: "50134"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -818,13 +836,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Warren O'Hara |
-| General Press Representative | Nat N Dorfman |
-| Press Representative | Jack Charash |
 | Producer | Buddy DeSylva |
-| company manager | Warren O'Hara |
-| general press representative | Nat Dorfman |
-| press representative | Jack Charash |
 | producer | BG DeSylva |
 
 ## Stage Crew
@@ -832,8 +844,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Willie Torpery |
+| Company Manager | Warren O'Hara |
+| General Press Representative | Nat N Dorfman |
+| Press Representative | Jack Charash |
 | Stage Manager | Murray Queen |
 | assistant stage manager | Willie Torpey |
+| company manager | Warren O'Hara |
+| general press representative | Nat Dorfman |
+| press representative | Jack Charash |
 | stage manager | Murray Queen |
 
 ## Orchestra

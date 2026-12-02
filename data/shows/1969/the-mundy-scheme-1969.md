@@ -175,6 +175,12 @@ people:
     - role: "Stage Manager"
       name: "William Rooney"
       person_id: "111412"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Press Representative"
+      name: "Ruth Cage"
+      person_id: "97082"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,7 +317,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Dorothy Ross, Ruth Cage |
 | Producer | Helen Bonfils, Morton Gottlieb |
 | producer | Morton Gottlieb |
 | producer (by arrangement with) | Olympia Productions |
@@ -320,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Dorothy Ross, Ruth Cage |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | William Rooney |
 | production stage manager | Warren Crane |

@@ -167,6 +167,9 @@ people:
     - role: "production stage manager"
       name: "Gene Perlowin"
       person_id: "38015"
+    - role: "press representative"
+      name: "Robert Ullman"
+      person_id: "94916"
     - role: "stage manager"
       name: "Rome Smith"
       person_id: "95584"
@@ -176,6 +179,15 @@ people:
     - role: "Stage Manager"
       name: "Rome Smith"
       person_id: "95584"
+    - role: "General Manager"
+      name: "Norman Maibaum"
+      person_id: "85446"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -385,18 +397,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Norman Maibaum |
-| Press Representative | Bill Doll, Bob Ullman |
 | Producer | Carmen Capalbo, Stanley Chase |
-| press representative | Robert Ullman |
 | producer | Stanley Chase |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Norman Maibaum |
+| Press Representative | Bill Doll, Bob Ullman |
 | Production Stage Manager | Gene Perlowin |
 | Stage Manager | Rome Smith |
+| press representative | Robert Ullman |
 | production stage manager | Gene Perlowin |
 | stage manager | Rome Smith |
 

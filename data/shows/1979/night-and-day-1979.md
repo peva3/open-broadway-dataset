@@ -219,12 +219,24 @@ people:
       name: "Michael Codron"
       person_id: "78543"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "general press representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
     - role: "assistant stage manager"
       name: "Leslie Lyles"
       person_id: "66723"
+    - role: "company manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
@@ -237,6 +249,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Leslie Lyles"
       person_id: "66723"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "Company Manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "General Press Representative"
+      name: "Solters &amp; Roskin, Inc."
+      person_id: "pbp-soltersamproskininc"
+    - role: "General Press Representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -438,28 +465,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Johnson Liff Associates |
-| Company Manager | Susan Gustafson |
 | Executive Producer | Elizabeth I McCann, Nelle Nugent |
-| General Press Representative | Solters &amp; Roskin, Inc., Tom Trenkle |
 | Original Producer in London | Michael Codron |
 | Producer | James M Nederlander, Michael Codron, The John F. Kennedy Center for the Performing Arts |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Johnson Liff Associates |
-| company manager | Susan Gustafson |
 | executive producer | Nelle Nugent |
-| general press representative | Joshua Ellis |
 | producer | James M Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Leslie Lyles |
+| Casting | Johnson Liff Associates |
+| Company Manager | Susan Gustafson |
+| General Press Representative | Solters &amp; Roskin, Inc., Tom Trenkle |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Jay Adler |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Leslie Lyles |
+| casting | Johnson Liff Associates |
+| company manager | Susan Gustafson |
+| general press representative | Joshua Ellis |
 | production stage manager | William Dodds |
 | stage manager | Jay Adler |
 

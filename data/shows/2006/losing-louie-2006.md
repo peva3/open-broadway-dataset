@@ -262,12 +262,30 @@ people:
     - role: "production stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "David H Lurie"
       person_id: "21810"
+    - role: "company manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "mtc general manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "press associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
     - role: "mtc production manager"
       name: "Ryan McMahon"
       person_id: "97548"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Manager"
       name: "Ryan McMahon"
       person_id: "97548"
@@ -277,6 +295,33 @@ people:
     - role: "Stage Manager"
       name: "David H Lurie"
       person_id: "21810"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Company Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "General Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "General Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "General Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -486,20 +531,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | Lindsey Sag |
-| Company Manager | Denise Cooper |
 | Executive Producer | Barry Grove |
-| General Manager | Florie Seery |
-| General Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Heath Schwartz, Jim Byk |
 | Producer | Manhattan+Theatre+Club |
 | West End Production Producer | Michael Codron |
-| advertising | Inc. Spotco |
-| casting | Nancy Piccione |
-| company manager | Denise Cooper |
-| general press representative | Boneau  Bryan Brown |
-| mtc general manager | Florie Seery |
-| press associate | Heath Schwartz |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement) | James L Nederlander |
 
@@ -507,10 +541,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Lindsey Sag |
+| Company Manager | Denise Cooper |
+| General Manager | Florie Seery |
+| General Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Heath Schwartz, Jim Byk |
 | Production Manager | Ryan McMahon |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | David H Lurie |
+| advertising | Inc. Spotco |
+| casting | Nancy Piccione |
+| company manager | Denise Cooper |
+| general press representative | Boneau  Bryan Brown |
+| mtc general manager | Florie Seery |
 | mtc production manager | Ryan McMahon |
+| press associate | Heath Schwartz |
 | production stage manager | Barclay Stiff |
 | stage manager | David H Lurie |
 

@@ -331,6 +331,12 @@ people:
       name: "New Phoenix Repertory Co."
       person_id: "pbp-newphoenixrepertoryco"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant press representative"
+      name: "Bill Evans"
+      person_id: "11120"
     - role: "stage manager"
       name: "Elisabeth Seley"
       person_id: "29400"
@@ -346,6 +352,21 @@ people:
     - role: "Stage Manager"
       name: "Elisabeth Seley"
       person_id: "29400"
+    - role: "General Manager for The Phoenix Theatre"
+      name: "Marilyn S Miller"
+      person_id: "73876"
+    - role: "Assistant General Manager for The Phoenix Theatre"
+      name: "Greg Taylor"
+      person_id: "41917"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Assistant Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -535,22 +556,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Assistant General Manager for The Phoenix Theatre | Greg Taylor |
-| Assistant Press Representative | Bill Evans |
-| General Manager for The Phoenix Theatre | Marilyn S Miller |
-| Press Representative | Mary Bryant |
 | Producer | New Phoenix Repertory Co. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant press representative | Bill Evans |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant General Manager for The Phoenix Theatre | Greg Taylor |
+| Assistant Press Representative | Bill Evans |
+| General Manager for The Phoenix Theatre | Marilyn S Miller |
+| Press Representative | Mary Bryant |
 | Production Stage Manager | Robert Beard |
 | Stage Manager | Elisabeth Seley, Jonathan Penzner |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant press representative | Bill Evans |
 | production stage manager | Robert Beard |
 | stage manager | Elisabeth Seley |
 

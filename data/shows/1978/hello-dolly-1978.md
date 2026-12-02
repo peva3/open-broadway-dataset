@@ -577,9 +577,21 @@ people:
       name: "The Houston Grand Opera"
       person_id: "pbp-thehoustongrandopera"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "assistant stage manager"
       name: "Judith Binus"
       person_id: "60673"
+    - role: "casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "company manager"
+      name: "Morry Efron"
+      person_id: "81900"
     - role: "production stage manager"
       name: "Pat Tolson"
       person_id: "86875"
@@ -595,6 +607,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Judith Binus"
       person_id: "60673"
+    - role: "Casting"
+      name: "TNI Casting"
+      person_id: "102898"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "General Manager"
+      name: "Schlissel &amp; Kingwill, Inc."
+      person_id: "pbp-schlisselampkingwillinc"
+    - role: "General Manager"
+      name: "Robert A Buckley"
+      person_id: "93662"
+    - role: "Company Manager"
+      name: "Morry Efron"
+      person_id: "81900"
+    - role: "General Press Representative"
+      name: "Solters &amp; Roskin, Inc."
+      person_id: "pbp-soltersamproskininc"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -839,28 +872,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Robert A Buckley |
-| Casting | Julie Hughes, TNI Casting |
-| Company Manager | Morry Efron |
-| General Manager | Robert A Buckley, Schlissel &amp; Kingwill, Inc. |
-| General Press Representative | Solters &amp; Roskin, Inc. |
 | Producer | James M Nederlander, The Houston Grand Opera |
-| advertising | Ash  LeDonne |
 | associate producer | Robert A Buckley |
-| casting | Julie Hughes |
-| company manager | Morry Efron |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | James M Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Judith Binus |
+| Casting | Julie Hughes, TNI Casting |
+| Company Manager | Morry Efron |
+| General Manager | Robert A Buckley, Schlissel &amp; Kingwill, Inc. |
+| General Press Representative | Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Pat Tolson |
 | Stage Manager | TL Boston |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Judith Binus |
+| casting | Julie Hughes |
+| company manager | Morry Efron |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Pat Tolson |
 | stage manager | TL Boston |
 

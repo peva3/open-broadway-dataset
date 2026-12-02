@@ -581,6 +581,9 @@ people:
       name: "Jerry Moss"
       person_id: "pbp-jerrymoss"
   crew:
+    - role: "general manager"
+      name: "Baseline Theatricals"
+      person_id: "8651"
     - role: "Production Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
@@ -590,9 +593,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Eric Tysinger"
       person_id: "pbp-erictysinger"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
+    - role: "UK Casting"
+      name: "Pippa Ailion"
+      person_id: "pbp-pippaailion"
     - role: "Props Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Company Manager"
+      name: "Nick Lugo"
+      person_id: "84688"
+    - role: "Assistant Company Manager"
+      name: "Kaitlin Fine"
+      person_id: "pbp-kaitlinfine"
+    - role: "General Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Piano"
       performer: "Rob Mathes"
@@ -1094,25 +1124,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Kaitlin Fine |
-| Casting | Craig Burns, Telsey + Company |
-| Company Manager | Nick Lugo |
-| General Press Representative | Sam+Rudy+Media+Relations |
-| Press Representative | Sam Rudy, Shane Marshall Brown |
 | Producer | Herb Alpert, James L Nederlander, Jeffrey Seller, Jerry Moss, Kathryn Schenker, Kevin McCollum, Roy Furman, Sander Jacobs |
-| UK Casting | Pippa Ailion |
-| general manager | Baseline Theatricals |
 | producer | Jeffrey Seller |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Kaitlin Fine |
 | Assistant Stage Manager | Eric Tysinger |
+| Casting | Craig Burns, Telsey + Company |
+| Company Manager | Nick Lugo |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Press Representative | Sam Rudy, Shane Marshall Brown |
 | Production Stage Manager | J Philip Bassett |
 | Props Supervisor | Buist Bickley |
 | Stage Manager | Amber White |
+| UK Casting | Pippa Ailion |
+| general manager | Baseline Theatricals |
 
 ## Orchestra
 

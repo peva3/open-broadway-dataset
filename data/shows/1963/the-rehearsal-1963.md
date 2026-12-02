@@ -191,6 +191,9 @@ people:
       name: "David Merrick"
       person_id: "22057"
   crew:
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
@@ -203,6 +206,18 @@ people:
     - role: "Stage Manager"
       name: "Paul Phillips"
       person_id: "87907"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -352,9 +367,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Betty Lee Hunt, Harvey B Sabinson, James D Proctor, Lee Solters |
 | Producer | David Merrick |
-| press representative | Lee Solters |
 | producer | David Merrick |
 | producer (by arrangement with) | Ltd. H.m. Tennent |
 
@@ -362,8 +375,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Betty Lee Hunt, Harvey B Sabinson, James D Proctor, Lee Solters |
 | Production Stage Manager | Lucia Victor |
 | Stage Manager | Paul Phillips |
+| press representative | Lee Solters |
 | production stage manager | Lucia Victor |
 | stage manager | Paul Phillips |
 

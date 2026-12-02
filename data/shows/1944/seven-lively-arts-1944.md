@@ -876,6 +876,9 @@ people:
     - role: "stage manager"
       name: "RO Brooks"
       person_id: "90799"
+    - role: "general manager"
+      name: "Robert Milford"
+      person_id: "94544"
     - role: "General Stage Manager"
       name: "Frank Hall"
       person_id: "35527"
@@ -885,6 +888,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "George Hunter"
       person_id: "38918"
+    - role: "General Manager"
+      name: "Robert Milford"
+      person_id: "94544"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1178,18 +1184,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Robert Milford |
 | Producer | Billy Rose |
-| general manager | Robert Milford |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | George Hunter |
+| General Manager | Robert Milford |
 | General Stage Manager | Frank Hall |
 | Stage Manager | RO Brooks |
 | assistant stage manager | George Hunter |
+| general manager | Robert Milford |
 | general stage manager | Frank Hall |
 | stage manager | RO Brooks |
 

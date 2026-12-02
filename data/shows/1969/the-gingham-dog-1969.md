@@ -183,12 +183,21 @@ people:
     - role: "production stage manager"
       name: "Bruce A Hoover"
       person_id: "13111"
+    - role: "press representative"
+      name: "John A Prescott"
+      person_id: "56726"
     - role: "Production Stage Manager"
       name: "Bruce A Hoover"
       person_id: "13111"
     - role: "Stage Manager"
       name: "Joseph Cali"
       person_id: "59462"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Press Representative"
+      name: "John A Prescott"
+      person_id: "56726"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -328,17 +337,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | David G Meyers |
-| Press Representative | John A Prescott, Robert Ganshaw |
 | Producer | Duane Wilder, Haila Stoddard, Harold Scott, Mark Wright |
-| press representative | John A Prescott |
 | producer | Mark Wright |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | John A Prescott, Robert Ganshaw |
 | Production Stage Manager | Bruce A Hoover |
 | Stage Manager | Joseph Cali |
+| press representative | John A Prescott |
 | production stage manager | Bruce A Hoover |
 
 ## Orchestra

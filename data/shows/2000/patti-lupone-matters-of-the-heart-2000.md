@@ -78,9 +78,15 @@ people:
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
   crew:
+    - role: "company manager"
+      name: "Adam Siegel"
+      person_id: "824"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
   orchestra:
     - instrument: "cello"
       performer: "Arthur Fiocco"
@@ -223,14 +229,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| company manager | Adam Siegel |
-| lct general manager | Steven C Callahan |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| company manager | Adam Siegel |
+| lct general manager | Steven C Callahan |
 | lct production manager | Jeff Hamlin |
 
 ## Orchestra

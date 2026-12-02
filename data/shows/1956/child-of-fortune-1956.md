@@ -159,6 +159,15 @@ people:
     - role: "Stage Manager"
       name: "Rex Partington"
       person_id: "92330"
+    - role: "General Manager"
+      name: "Dick Weaver"
+      person_id: "23542"
+    - role: "General Press Representative"
+      name: "Dick Weaver"
+      person_id: "23542"
+    - role: "Company Manager"
+      name: "Hames Miller"
+      person_id: "pbp-hamesmiller"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,9 +320,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Hames Miller |
-| General Manager | Dick Weaver |
-| General Press Representative | Dick Weaver |
 | Producer | Jed Harris |
 | producer | Jed Harris |
 
@@ -321,6 +327,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Hames Miller |
+| General Manager | Dick Weaver |
+| General Press Representative | Dick Weaver |
 | Stage Manager | George Greenberg, Rex Partington |
 | stage manager | George Greenberg |
 

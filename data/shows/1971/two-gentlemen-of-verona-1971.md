@@ -576,9 +576,30 @@ people:
     - role: "stage manager"
       name: "D W Koehler"
       person_id: "20376"
+    - role: "advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "general manager"
+      name: "Eugene Wolsk"
+      person_id: "32479"
+    - role: "press representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "nysf press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "company manager"
+      name: "Michael Brandman"
+      person_id: "78487"
     - role: "production stage manager"
       name: "R Derek Swire"
       person_id: "90648"
+    - role: "nysf associate press representative"
+      name: "Robert Ullman"
+      person_id: "94916"
+    - role: "nysf casting"
+      name: "Vincent Gugleotti Jr."
+      person_id: "107431"
     - role: "Production Stage Manager"
       name: "R Derek Swire"
       person_id: "90648"
@@ -588,9 +609,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Anthony Neely"
       person_id: "6220"
+    - role: "NYSF Casting"
+      name: "Vincent Gugleotti Jr."
+      person_id: "107431"
+    - role: "NYSF Casting"
+      name: "Jeanne Hepple"
+      person_id: "53984"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
+    - role: "General Manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "General Manager"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Company Manager"
+      name: "Michael Brandman"
+      person_id: "78487"
+    - role: "NYSF Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "NYSF Associate Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
   orchestra:
     - instrument: "cello"
       performer: "Avron Coleman"
@@ -1274,35 +1325,35 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
 | Associate Producer | Bernard Gersten |
-| Company Manager | Michael Brandman |
-| General Manager | Emanuel Azenberg, Eugene V Wolsk |
-| NYSF Associate Press Representative | Bob Ullman |
-| NYSF Casting | Jeanne Hepple, Vincent Gugleotti Jr. |
-| NYSF Press Representative | Merle Debuskey |
-| Press Representative | Faith Geer |
 | Producer | New York Shakespeare Festival |
-| advertising | Don Josephson |
 | associate producer | Bernard Gersten |
-| company manager | Michael Brandman |
-| general manager | Eugene Wolsk |
-| nysf associate press representative | Robert Ullman |
-| nysf casting | Vincent Gugleotti Jr. |
-| nysf press representative | Merle Debuskey |
-| press representative | Faith Geer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
 | Assistant Stage Manager | Anthony Neely |
+| Company Manager | Michael Brandman |
+| General Manager | Emanuel Azenberg, Eugene V Wolsk |
+| NYSF Associate Press Representative | Bob Ullman |
+| NYSF Casting | Jeanne Hepple, Vincent Gugleotti Jr. |
+| NYSF Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| Press Representative | Faith Geer |
 | Production Stage Manager | R Derek Swire |
 | Stage Manager | D W Koehler |
+| advertising | Don Josephson |
 | assistant stage manager | Anthony Neely |
+| company manager | Michael Brandman |
+| general manager | Eugene Wolsk |
+| nysf associate press representative | Robert Ullman |
+| nysf casting | Vincent Gugleotti Jr. |
+| nysf press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
+| press representative | Faith Geer |
 | production stage manager | R Derek Swire |
 | stage manager | D W Koehler |
 

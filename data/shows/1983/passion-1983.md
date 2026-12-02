@@ -263,18 +263,48 @@ people:
       name: "Robert Pesola"
       person_id: "94658"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Brent Peek Productions"
+      person_id: "12762"
+    - role: "company manager"
+      name: "David Hedges"
+      person_id: "21831"
     - role: "production stage manager"
       name: "Fred Reinglas"
       person_id: "36607"
     - role: "stage manager"
       name: "Jody Boese"
       person_id: "56201"
+    - role: "casting"
+      name: "Mary Colquhoun"
+      person_id: "75677"
     - role: "Production Stage Manager"
       name: "Fred Reinglas"
       person_id: "36607"
     - role: "Stage Manager"
       name: "Jody Boese"
       person_id: "56201"
+    - role: "Casting"
+      name: "Mary Colquhoun"
+      person_id: "75677"
+    - role: "General Manager"
+      name: "Brent Peek Productions"
+      person_id: "12762"
+    - role: "Company Manager"
+      name: "David Hedges"
+      person_id: "21831"
+    - role: "General Press Representative"
+      name: "Hunt / Pucci Associates"
+      person_id: "pbp-huntpucciassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -450,19 +480,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Robert Pesola |
-| Casting | Mary Colquhoun |
-| Company Manager | David Hedges |
-| General Manager | Brent Peek Productions |
-| General Press Representative | Hunt / Pucci Associates |
 | Producer | BMP Productions, Eve Skina, John Roach, Martin Markinson, Mike Merrick, Richmond Crinkley, Tina Chen |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Robert Pesola |
-| casting | Mary Colquhoun |
-| company manager | David Hedges |
-| general manager | Brent Peek Productions |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Eve Skina |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -470,8 +490,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Mary Colquhoun |
+| Company Manager | David Hedges |
+| General Manager | Brent Peek Productions |
+| General Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Fred Reinglas |
 | Stage Manager | Jody Boese |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Mary Colquhoun |
+| company manager | David Hedges |
+| general manager | Brent Peek Productions |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Fred Reinglas |
 | stage manager | Jody Boese |
 

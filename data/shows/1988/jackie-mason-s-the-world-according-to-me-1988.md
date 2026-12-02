@@ -75,12 +75,39 @@ people:
       name: "Jyll Rosenfeld"
       person_id: "61634"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "company manager"
+      name: "Thomas P Santopietro"
+      person_id: "104692"
+    - role: "general press representative"
+      name: "Inc. Zarem"
+      person_id: "112526"
     - role: "Production Stage Manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Company Manager"
+      name: "Tom Santopietro"
+      person_id: "105598"
+    - role: "General Press Representative"
+      name: "Zarem Inc."
+      person_id: "pbp-zareminc"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -203,24 +230,24 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Jyll Rosenfeld |
-| Company Manager | Tom Santopietro |
-| General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | Zarem Inc. |
 | Producer | Nick Vanoff |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Jyll Rosenfeld |
-| company manager | Thomas P Santopietro |
-| general manager | Joseph Harris |
-| general press representative | Inc. Zarem |
 | producer | Nick Vanoff |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Tom Santopietro |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Zarem Inc. |
 | Production Stage Manager | Don Myers |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Thomas P Santopietro |
+| general manager | Joseph Harris |
+| general press representative | Inc. Zarem |
 | production stage manager | Don Myers |
 
 ## Orchestra

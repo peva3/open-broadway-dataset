@@ -290,6 +290,12 @@ people:
       name: "Barry Grove"
       person_id: "8536"
   crew:
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Casting"
+      name: "Kelly Gillespie"
+      person_id: "pbp-kellygillespie"
     - role: "Production Manager"
       name: "Celeste Lagrotteria"
       person_id: "pbp-celestelagrotteria"
@@ -299,6 +305,33 @@ people:
     - role: "Stage Manager"
       name: "Benjamin E.C. Pfister"
       person_id: "pbp-benjaminecpfister"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Company Manager"
+      name: "Robert Carroll"
+      person_id: "93858"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "General Press Representative"
+      name: "Melissa Cohen"
+      person_id: "pbp-melissacohen"
+    - role: "General Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "General Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -740,14 +773,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Artistic Producer, Manhattan Theatre Club | Stephen M Kaus |
-| Associate General Manager | Lindsey Sag |
-| Casting | Kelly Gillespie, Nancy Piccione |
-| Company Manager | Robert Carroll |
 | Executive Producer, Manhattan Theatre Club | Barry Grove |
-| General Manager | Florie Seery |
-| General Press Representative | Amy Kass, Aperture Public Relations, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Line Producer, Manhattan Theatre Club | Nicki Hunter |
 | Producer | Manhattan+Theatre+Club |
 | producer | Manhattan+Theatre+Club |
@@ -756,6 +783,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Lindsey Sag |
+| Casting | Kelly Gillespie, Nancy Piccione |
+| Company Manager | Robert Carroll |
+| General Manager | Florie Seery |
+| General Press Representative | Amy Kass, Aperture Public Relations, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Manager | Celeste Lagrotteria |
 | Production Stage Manager | Narda Alcorn |
 | Stage Manager | Benjamin E.C. Pfister |

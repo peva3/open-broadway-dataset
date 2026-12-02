@@ -183,6 +183,15 @@ people:
     - role: "stage manager"
       name: "Donald Bain"
       person_id: "24170"
+    - role: "company manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "general manager"
+      name: "Harry Fleischman"
+      person_id: "43965"
+    - role: "press representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
     - role: "assistant stage manager"
       name: "Rhoderick Walker"
       person_id: "92391"
@@ -198,6 +207,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Avril Conquest"
       person_id: "7861"
+    - role: "General Manager"
+      name: "Harry Fleischman"
+      person_id: "43965"
+    - role: "Company Manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
     - role: "General Stage Manager"
       name: "William Owen"
       person_id: "pbp-williamowen"
@@ -207,6 +231,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rhoderick Walker"
       person_id: "92391"
+    - role: "Company Manager"
+      name: "D'Arcy Miller"
+      person_id: "20298"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -580,13 +610,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | D'Arcy Miller, Harry Essex |
-| General Manager | Harry Fleischman |
-| Press Representative | Frank Goodman, Lewis Harmon, Peggy Phillips, Richard Maney |
 | Producer | Gilbert Miller |
-| company manager | Harry Essex |
-| general manager | Harry Fleischman |
-| press representative | Peggy Phillips |
 | producer | Gilbert Miller |
 | producer (by arrangement with) | Ltd. Sherek Players |
 
@@ -595,10 +619,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Avril Conquest, Rhoderick Walker |
+| Company Manager | D'Arcy Miller, Harry Essex |
+| General Manager | Harry Fleischman |
 | General Stage Manager | Barnett Owen, Kenneth Fraser, Richard Bender, William Owen |
+| Press Representative | Frank Goodman, Lewis Harmon, Peggy Phillips, Richard Maney |
 | Stage Manager | Donald Bain |
 | assistant stage manager | Rhoderick Walker |
+| company manager | Harry Essex |
+| general manager | Harry Fleischman |
 | general stage manager | Barnett Owen |
+| press representative | Peggy Phillips |
 | stage manager | Donald Bain |
 
 ## Orchestra

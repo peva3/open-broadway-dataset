@@ -92,9 +92,24 @@ people:
       name: "Hy Saporta"
       person_id: "47832"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "D W Koehler"
       person_id: "20376"
+    - role: "company manager"
+      name: "Dorothy Olim"
+      person_id: "25311"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "stage manager"
       name: "Richard Thayer"
       person_id: "93193"
@@ -104,6 +119,27 @@ people:
     - role: "Stage Manager"
       name: "Richard Thayer"
       person_id: "93193"
+    - role: "General Manager"
+      name: "Grayson &amp; Olim Management"
+      person_id: "pbp-graysonampolimmanagement"
+    - role: "Company Manager"
+      name: "Dorothy Olim"
+      person_id: "25311"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -228,19 +264,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Company Manager | Dorothy Olim |
-| General Manager | Grayson &amp; Olim Management |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press | Leo Stern |
 | Producer | Johnna Levine, Joseph I Levine |
 | Producer in association with | Hy Saporta |
-| advertising | Fred Golden |
 | associate producer | Ben Gerard |
-| company manager | Dorothy Olim |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Lee Solters |
-| press representative | Leo Stern |
 | producer | Joseph I Levine |
 | producer (in association with) | Hy Saporta |
 
@@ -248,8 +274,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Company Manager | Dorothy Olim |
+| General Manager | Grayson &amp; Olim Management |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press | Leo Stern |
 | Production Stage Manager | D W Koehler |
 | Stage Manager | Richard Thayer |
+| advertising | Fred Golden |
+| company manager | Dorothy Olim |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Lee Solters |
+| press representative | Leo Stern |
 | production stage manager | D W Koehler |
 | stage manager | Richard Thayer |
 

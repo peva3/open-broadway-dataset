@@ -635,6 +635,9 @@ people:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "stage manager"
       name: "Steven Adler"
       person_id: "101615"
@@ -644,6 +647,12 @@ people:
     - role: "Stage Manager"
       name: "Steven Adler"
       person_id: "101615"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -913,17 +922,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Patricia Krawitz, Seymour Krawitz |
 | Producer | Don Gregory, Mike Merrick |
-| press representative | Seymour Krawitz |
 | producer | Mike Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Patricia Krawitz, Seymour Krawitz |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Steven Adler |
+| press representative | Seymour Krawitz |
 | production stage manager | Alan Hall |
 | stage manager | Steven Adler |
 

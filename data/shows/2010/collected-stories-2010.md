@@ -222,12 +222,27 @@ people:
       name: "Barry Grove"
       person_id: "8536"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "mtc general manager"
+      name: "Florie Seery"
+      person_id: "34349"
     - role: "production manager"
       name: "Kurt Gardner"
       person_id: "64216"
     - role: "production stage manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
     - role: "stage manager"
       name: "Timothy R Semon"
       person_id: "105093"
@@ -240,6 +255,36 @@ people:
     - role: "Stage Manager"
       name: "Timothy R Semon"
       person_id: "105093"
+    - role: "Casting"
+      name: "Melcap Casting"
+      person_id: "78067"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Company Manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -490,28 +535,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | David Caparelliotis, Melcap Casting |
-| Company Manager | Seth Shepsle |
-| General Press Representative | Aperture Public Relations |
 | MTC Executive Producer | Barry Grove |
-| MTC General Manager | Florie Seery |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
 | Producer | Manhattan+Theatre+Club |
-| advertising | Inc. Spotco |
-| casting | David Caparelliotis |
-| company manager | Seth Shepsle |
-| general press representative | Boneau  Bryan Brown |
-| mtc general manager | Florie Seery |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | David Caparelliotis, Melcap Casting |
+| Company Manager | Seth Shepsle |
+| General Press Representative | Aperture Public Relations |
+| MTC General Manager | Florie Seery |
 | MTC Production Manager | Kurt Gardner |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
 | Production Stage Manager | Laurie Goldfeder |
 | Stage Manager | Timothy R Semon |
+| advertising | Inc. Spotco |
+| casting | David Caparelliotis |
+| company manager | Seth Shepsle |
+| general press representative | Boneau  Bryan Brown |
+| mtc general manager | Florie Seery |
 | production manager | Kurt Gardner |
 | production stage manager | Laurie Goldfeder |
 | stage manager | Timothy R Semon |

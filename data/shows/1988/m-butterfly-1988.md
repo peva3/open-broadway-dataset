@@ -365,6 +365,9 @@ people:
       name: "David Geffen"
       person_id: "21762"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Barry Kearsley"
       person_id: "8549"
@@ -374,6 +377,15 @@ people:
     - role: "assistant stage manager"
       name: "Glen Gardali"
       person_id: "40919"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "general press representative"
+      name: "Inc. Springer Associates"
+      person_id: "100713"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -383,6 +395,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Glen Gardali"
       person_id: "40919"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Press Representative"
+      name: "Springer Associates PR"
+      person_id: "pbp-springerassociatespr"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
     - role: "Assistant Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
@@ -1371,25 +1398,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Casting | Fran Kumin, Meg Simon |
-| General Manager | Joseph Harris |
-| General Press Representative | Springer Associates PR |
 | Producer | David Geffen, Stuart Ostrow |
-| advertising | Grey Entertainment & Media |
-| casting | Meg Simon |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Inc. Springer Associates |
 | producer | Stuart Ostrow |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
 | Assistant Stage Manager | Glen Gardali, Jon Krause |
+| Casting | Fran Kumin, Meg Simon |
+| General Manager | Joseph Harris |
+| General Press Representative | Springer Associates PR |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Barry Kearsley |
+| advertising | Grey Entertainment & Media |
 | assistant stage manager | Glen Gardali |
+| casting | Meg Simon |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Inc. Springer Associates |
 | production stage manager | Bob Borod |
 | stage manager | Barry Kearsley |
 

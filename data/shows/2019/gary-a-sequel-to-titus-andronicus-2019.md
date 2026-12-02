@@ -267,6 +267,9 @@ people:
       name: "Jillian Robbins"
       person_id: "55428"
   crew:
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -279,6 +282,30 @@ people:
     - role: "Production Props Supervisor"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Company Manager"
+      name: "Jessica Fried"
+      person_id: "55162"
+    - role: "Assistant Company Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Advertising"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -658,15 +685,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
-| Assistant Company Manager | Celina Lam |
 | Associate Producer | Jillian Robbins |
-| Casting | Telsey + Company |
-| Company Manager | Jessica Fried |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Manager | Joey+Parnes+Productions |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Marie Bshara, Rick Miramontez |
 | Producer | Adam Rodner, Al Nocciolino, Barbara Manocherian, Barry Diller, Bruce Robert Harris and Jack W. Batman, Columbia Live Stage, Eli Bush, Eric Falkenstein, James L Nederlander, Jamie deRoy, Jay Alix &amp; Una Jackman, John Gore Organization, No Guarantees Productions, Scott Rudin, Spring Sirkin, Suzanne Grant, Universal Theatrical Group, Wendy Federman |
 | associate producer | Jillian Robbins |
 | producer | Columbia Live Stage |
@@ -675,6 +695,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Celina Lam |
+| Casting | Telsey + Company |
+| Company Manager | Jessica Fried |
+| General Manager | Joey+Parnes+Productions |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Marie Bshara, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | William Joseph Barnes |

@@ -468,12 +468,27 @@ people:
       name: "Whitehead-Stevens"
       person_id: "pbp-whiteheadstevens"
   crew:
+    - role: "company manager"
+      name: "David Hedges"
+      person_id: "21831"
     - role: "assistant stage manager"
       name: "Donnis Honeycutt"
       person_id: "24501"
     - role: "stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "general manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
@@ -486,6 +501,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Donnis Honeycutt"
       person_id: "24501"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "David Hedges"
+      person_id: "21831"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra:
     - instrument: "Drums"
       performer: "Ted Sommer"
@@ -717,27 +747,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Casting | Terry Fay |
-| Company Manager | David Hedges |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | J. W. Fisher, Joan Cullman, Jujamcyn Theaters, Roger L Stevens, Whitehead-Stevens |
-| advertising | Lawrence Weiner And Associates |
-| casting | Terry Fay |
-| company manager | David Hedges |
-| general manager | Oscar E Olesen |
-| general press representative | Jeffrey Richards Associates |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Donnis Honeycutt |
+| Casting | Terry Fay |
+| Company Manager | David Hedges |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Jay Adler |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Donnis Honeycutt |
+| casting | Terry Fay |
+| company manager | David Hedges |
+| general manager | Oscar E Olesen |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | William Dodds |
 | stage manager | Jay Adler |
 

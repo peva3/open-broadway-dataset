@@ -139,9 +139,21 @@ people:
       name: "Michael Maurer"
       person_id: "78948"
   crew:
+    - role: "casting"
+      name: "Diane Silverstadt"
+      person_id: "23409"
+    - role: "general manager"
+      name: "Gindi Theatrical Management"
+      person_id: "40609"
     - role: "stage manager"
       name: "John F Weeks"
       person_id: "57427"
+    - role: "company manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "production stage manager"
       name: "Tom Aberger"
       person_id: "105271"
@@ -151,6 +163,21 @@ people:
     - role: "Stage Manager"
       name: "John F Weeks"
       person_id: "57427"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "Casting"
+      name: "Diane Silverstadt"
+      person_id: "23409"
+    - role: "General Manager"
+      name: "Gindi Theatrical Management"
+      person_id: "40609"
+    - role: "Company Manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -330,15 +357,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Diane Silverstadt, Pat McCorkle |
-| Company Manager | Peter Bogyo |
-| General Manager | Gindi Theatrical Management |
-| Press Representative | Shirley Herz |
 | Producer | Michael Maurer |
-| casting | Diane Silverstadt |
-| company manager | Peter Bogyo |
-| general manager | Gindi Theatrical Management |
-| press representative | Shirley+Herz+Associates |
 | producer | Michael Maurer |
 | producer (in association with) | The Broadway Alliance |
 
@@ -346,8 +365,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Diane Silverstadt, Pat McCorkle |
+| Company Manager | Peter Bogyo |
+| General Manager | Gindi Theatrical Management |
+| Press Representative | Shirley Herz |
 | Production Stage Manager | Tom Aberger |
 | Stage Manager | John F Weeks |
+| casting | Diane Silverstadt |
+| company manager | Peter Bogyo |
+| general manager | Gindi Theatrical Management |
+| press representative | Shirley+Herz+Associates |
 | production stage manager | Tom Aberger |
 | stage manager | John F Weeks |
 

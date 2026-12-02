@@ -190,15 +190,27 @@ people:
     - role: "stage manager"
       name: "Allison Mackie"
       person_id: "3874"
+    - role: "press representative"
+      name: "David Roggensack"
+      person_id: "22206"
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Production Stage Manager"
       name: "Michael Ritchie"
       person_id: "79112"
     - role: "Stage Manager"
       name: "Allison Mackie"
       person_id: "3874"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -354,11 +366,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William Conn |
-| Press Representative | David Roggensack |
 | Producer | Circle in the Square |
-| company manager | William Conn |
-| press representative | David Roggensack |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Kenyon Festival Theater |
 
@@ -366,8 +374,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
 | Production Stage Manager | Michael Ritchie |
 | Stage Manager | Allison Mackie |
+| company manager | William Conn |
+| press representative | David Roggensack |
 | production stage manager | Michael F Ritchie |
 | stage manager | Allison Mackie |
 

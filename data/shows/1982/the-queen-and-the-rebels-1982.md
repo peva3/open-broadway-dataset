@@ -212,15 +212,39 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "circle in the square advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "stage manager"
       name: "Buzz Cohen"
       person_id: "13614"
+    - role: "circle in the square press representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "circle in the square casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
+    - role: "circle in the square company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Production Stage Manager"
       name: "Ken Marsolais"
       person_id: "63194"
     - role: "Stage Manager"
       name: "Buzz Cohen"
       person_id: "13614"
+    - role: "Casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -389,15 +413,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Lynn Kressel |
-| Company Manager | William Conn |
-| Press Representative | David Roggensack |
 | Producer | Circle in the Square |
-| circle in the square advertising | Ash  LeDonne |
-| circle in the square casting | Lynn Kressel |
-| circle in the square company manager | William Conn |
-| circle in the square press representative | David Roggensack |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement with) | Lita Starr |
 
@@ -405,8 +421,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
 | Production Stage Manager | Ken Marsolais |
 | Stage Manager | Buzz Cohen |
+| circle in the square advertising | Ash  LeDonne |
+| circle in the square casting | Lynn Kressel |
+| circle in the square company manager | William Conn |
+| circle in the square press representative | David Roggensack |
 | stage manager | Buzz Cohen |
 
 ## Orchestra

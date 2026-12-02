@@ -209,18 +209,57 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "David R Calhoun"
+      person_id: "22168"
     - role: "stage manager"
       name: "Debra A Acquavella"
       person_id: "22721"
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "roundabout general manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Jay Adler"
       person_id: "53230"
     - role: "Stage Manager"
       name: "Debra A Acquavella"
       person_id: "22721"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "David Calhoun"
+      person_id: "21593"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Amy Dinnerman"
+      person_id: "pbp-amydinnerman"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -423,27 +462,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Company Manager | David Calhoun |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Amy Dinnerman, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| company manager | David R Calhoun |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| roundabout general manager | Sydney Davolos |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | David Calhoun |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Amy Dinnerman, Matt Polk |
 | Production Stage Manager | Jay Adler |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Debra A Acquavella |
+| company manager | David R Calhoun |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Jay Adler |
+| roundabout general manager | Sydney Davolos |
 | stage manager | Debra A Acquavella |
 
 ## Orchestra

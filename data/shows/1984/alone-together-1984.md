@@ -180,18 +180,42 @@ people:
       name: "The Whole Theatre Company"
       person_id: "pbp-thewholetheatrecompany"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Inc. Attisano Levine"
+      person_id: "7556"
     - role: "production stage manager"
       name: "Larry Forde"
       person_id: "64695"
     - role: "stage manager"
       name: "Mark Rubinsky"
       person_id: "74779"
+    - role: "casting"
+      name: "Stuart Howard Associates"
+      person_id: "101839"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Larry Forde"
       person_id: "64695"
     - role: "Stage Manager"
       name: "Mark Rubinsky"
       person_id: "74779"
+    - role: "Casting"
+      name: "Stuart Howard Associates Ltd."
+      person_id: "pbp-stuarthowardassociatesltd"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "General Press Representative"
+      name: "Mark Goldstaub Public Relations"
+      person_id: "pbp-markgoldstaubpublicrelations"
+    - role: "Advertising"
+      name: "Attisano Levine, Inc."
+      person_id: "pbp-attisanolevineinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -329,16 +353,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Attisano Levine, Inc. |
-| Casting | Stuart Howard Associates Ltd. |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Mark Goldstaub Public Relations |
 | Original Producer | The Whole Theatre Company |
 | Producer | Arnold Mittelman, Lynne Peyser |
-| advertising | Inc. Attisano Levine |
-| casting | Stuart Howard Associates |
-| general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Lynne Peyser |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -346,8 +362,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| Casting | Stuart Howard Associates Ltd. |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Mark Goldstaub Public Relations |
 | Production Stage Manager | Larry Forde |
 | Stage Manager | Mark Rubinsky |
+| advertising | Inc. Attisano Levine |
+| casting | Stuart Howard Associates |
+| general manager | Inc. Theatre Now |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Larry Forde |
 | stage manager | Mark Rubinsky |
 

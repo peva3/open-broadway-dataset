@@ -374,6 +374,9 @@ people:
       name: "ZKM Media"
       person_id: "pbp-zkmmedia"
   crew:
+    - role: "Casting"
+      name: "C12 Casting"
+      person_id: "pbp-c12casting"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -386,12 +389,48 @@ people:
     - role: "Production Props Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Company Manager"
+      name: "Claire Trempe"
+      person_id: "18418"
+    - role: "Assistant Company Manager"
+      name: "Luca Fontes"
+      person_id: "pbp-lucafontes"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Press Representative"
+      name: "Timmy Boyko"
+      person_id: "pbp-timmyboyko"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Michelle Bosch"
       person_id: "79412"
     - role: "Stage Manager"
       name: "Noam Lautman"
       person_id: "pbp-noamlautman"
+    - role: "Associate General Manager"
+      name: "Kyle Christopher"
+      person_id: "pbp-kylechristopher"
+    - role: "Press Representative"
+      name: "Morgan Zysman"
+      person_id: "pbp-morganzysman"
+    - role: "Advertising & Marketing"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Digital Advertising"
+      name: "ARTHOUSE"
+      person_id: "pbp-arthouse"
   orchestra:
     - instrument: "Keyboard"
       performer: "Jason Howland"
@@ -1417,22 +1456,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | RPM, Serino Coyne |
-| Assistant Company Manager | Luca Fontes |
-| Associate General Manager | Kyle Christopher |
-| Casting | C12 Casting |
 | Co-Producer | Bob Boyett, David W. Busch, DudaAllen, EST/Emily Tisch, Gordon-Helfner, HoriPro, Inc., James L Nederlander, Jeffrey A. Sine, Jeremiah J Harris, Jimi Westbrook, John Gore Organization, Karen Fairchild, Madison Wells Live, Richard A Smith, S&amp;Co., Silvia Schmid, Sony Music Entertainment, Terry Schnuck, ZKM Media |
-| Company Manager | Claire Trempe |
-| Digital Advertising | ARTHOUSE |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Briana Sanchez, Morgan Zysman, Rick Miramontez, Timmy Boyko |
 | Producer | AEG Presents/Jay Marciano/Gary Gersh, Jason Owen, Mike Bosner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | RPM, Serino Coyne |
+| Assistant Company Manager | Luca Fontes |
 | Assistant Stage Manager | Matthew Henao |
+| Associate General Manager | Kyle Christopher |
+| Casting | C12 Casting |
+| Company Manager | Claire Trempe |
+| Digital Advertising | ARTHOUSE |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Briana Sanchez, Morgan Zysman, Rick Miramontez, Timmy Boyko |
 | Production Props Supervisor | Buist Bickley |
 | Production Stage Manager | Michael J Passaro, Michelle Bosch |
 | Stage Manager | Michelle Bosch, Noam Lautman |

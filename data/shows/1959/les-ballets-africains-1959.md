@@ -246,12 +246,24 @@ people:
       name: "Luben Vichey"
       person_id: "69725"
   crew:
+    - role: "general manager"
+      name: "Howard Kussell"
+      person_id: "47458"
     - role: "stage manager"
       name: "Richard Evans"
       person_id: "92697"
+    - role: "press representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
     - role: "Stage Manager"
       name: "Richard Evans"
       person_id: "92697"
+    - role: "General Manager"
+      name: "Howard Kussell"
+      person_id: "47458"
+    - role: "Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -406,18 +418,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Howard Kussell |
-| Press Representative | Samuel J Friedman |
 | Producer | Luben Vichey |
-| general manager | Howard Kussell |
-| press representative | Samuel J Friedman |
 | producer | Luben Vichey |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Howard Kussell |
+| Press Representative | Samuel J Friedman |
 | Stage Manager | Richard Evans |
+| general manager | Howard Kussell |
+| press representative | Samuel J Friedman |
 | stage manager | Richard Evans |
 
 ## Orchestra

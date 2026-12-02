@@ -136,6 +136,9 @@ people:
     - role: "production stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "stage manager"
       name: "Nicholas Gray"
       person_id: "84568"
@@ -145,6 +148,9 @@ people:
     - role: "Stage Manager"
       name: "Nicholas Gray"
       person_id: "84568"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -279,9 +285,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson |
 | Producer | Lester Osterman Jr. |
-| press representative | Harvey B Sabinson |
 | producer | Lester Osterman Jr. |
 | producer (in association with) | Shirley Bernstein |
 
@@ -289,8 +293,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson |
 | Production Stage Manager | Harry Young |
 | Stage Manager | Nicholas Gray |
+| press representative | Harvey B Sabinson |
 | production stage manager | Harry Young |
 | stage manager | Nicholas Gray |
 

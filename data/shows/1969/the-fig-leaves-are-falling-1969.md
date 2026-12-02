@@ -472,6 +472,9 @@ people:
       name: "John Bowab"
       person_id: "56939"
   crew:
+    - role: "press representative"
+      name: "Lisa Lipsky"
+      person_id: "68017"
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
@@ -484,6 +487,12 @@ people:
     - role: "Stage Manager"
       name: "Wallace Engelhardt"
       person_id: "108820"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Lisa Lipsky"
+      person_id: "68017"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -714,16 +723,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Lipsky, Lisa Lipsky |
 | Producer | John Bowab, Joseph Harris, Lawrence Carr |
-| press representative | Lisa Lipsky |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Lipsky, Lisa Lipsky |
 | Production Stage Manager | Terence J. Little |
 | Stage Manager | Wallace Engelhardt |
+| press representative | Lisa Lipsky |
 | production stage manager | Terence Little |
 | stage manager | Wallace Engelhardt |
 

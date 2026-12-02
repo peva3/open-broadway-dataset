@@ -335,6 +335,18 @@ people:
     - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
@@ -545,16 +557,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Pat McCorkle |
-| Company Manager | Bruce Klinger |
-| General Manager | Stuart Thompson |
-| General Press Representative | David Powers |
 | Producer | David Brown, Kathy Levin, Lewis Allen, Robert Whitehead, Roger L Stevens, Suntory International Corporation, The Shubert Organization |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Pat McCorkle |
+| Company Manager | Bruce Klinger |
+| General Manager | Stuart Thompson |
+| General Press Representative | David Powers |
 | Production Stage Manager | Dianne Trulock |
 | Stage Manager | David Hyslop, John Handy |
 

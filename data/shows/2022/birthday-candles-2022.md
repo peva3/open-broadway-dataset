@@ -246,6 +246,9 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
     - role: "Production Stage Manager"
       name: "Jennifer Rae Moore"
       person_id: "54587"
@@ -255,6 +258,39 @@ people:
     - role: "Production Properties Supervisor"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Kathryn McCumber"
+      person_id: "pbp-kathrynmccumber"
+    - role: "Press Representative"
+      name: "Chaliece Dillon"
+      person_id: "pbp-chaliecedillon"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "General Manager, Roundabout Theatre Company"
+      name: "Sydney Beers"
+      person_id: "102516"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -543,20 +579,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Carrie Gardner |
-| Company Manager | Kathryn McCumber |
-| Digital Marketing | Situation Interactive |
-| General Manager | Denise Cooper |
-| General Manager, Roundabout Theatre Company | Sydney Beers |
-| Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Jessica Johnson, Matt Polk, Polk &amp; Co. |
 | Producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Kaitlin Leigh Marsh |
+| Casting | Carrie Gardner |
+| Company Manager | Kathryn McCumber |
+| Digital Marketing | Situation Interactive |
+| General Manager | Denise Cooper |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Jessica Johnson, Matt Polk, Polk &amp; Co. |
 | Production Properties Supervisor | Andrew Diaz |
 | Production Stage Manager | Jennifer Rae Moore |
 

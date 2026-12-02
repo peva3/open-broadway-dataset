@@ -175,6 +175,24 @@ people:
     - role: "Stage Manager"
       name: "William Chambers"
       person_id: "110378"
+    - role: "General Manager"
+      name: "Richard Osorio"
+      person_id: "93028"
+    - role: "Company Manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "General Press Representative"
+      name: "Arthur Solomon"
+      person_id: "7311"
+    - role: "General Press Representative"
+      name: "Irene Pinn"
+      person_id: "pbp-irenepinn"
+    - role: "Advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -313,10 +331,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
-| Company Manager | Martin Cohen |
-| General Manager | Richard Osorio |
-| General Press Representative | Arthur Solomon, Irene Pinn |
 | Producer | Arthur Cantor, Nick Vanoff |
 | producer | Nicholas Vanoff |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -325,6 +339,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
+| Company Manager | Martin Cohen |
+| General Manager | Richard Osorio |
+| General Press Representative | Arthur Solomon, Irene Pinn |
 | Production Manager | Stephen Gardner |
 | Stage Manager | William Chambers |
 | stage manager | William Chambers |

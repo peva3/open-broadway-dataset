@@ -237,18 +237,42 @@ people:
       name: "Aaron Ziegelman"
       person_id: "511"
   crew:
+    - role: "company manager"
+      name: "Barry Hoffman"
+      person_id: "8541"
     - role: "production stage manager"
       name: "Don Lamb"
       person_id: "24017"
+    - role: "general manager"
+      name: "Elias Goldin"
+      person_id: "29311"
     - role: "stage manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "Production Stage Manager"
       name: "Don Lamb"
       person_id: "24017"
     - role: "Stage Manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "General Manager"
+      name: "Elias Goldin"
+      person_id: "29311"
+    - role: "Company Manager"
+      name: "Barry Hoffman"
+      person_id: "8541"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -399,14 +423,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Aaron Ziegelman |
-| Company Manager | Barry Hoffman |
-| General Manager | Elias Goldin |
-| Press Representative | Martin Shwartz, Patricia Krawitz, Seymour Krawitz |
 | Producer | Sandy Farber, Stanley Barnett |
 | associate producer | Aaron Ziegelman |
-| company manager | Barry Hoffman |
-| general manager | Elias Goldin |
-| press representative | Martin Shwartz |
 | producer | Sandy Farber |
 | producer (in association with) | Nate Friedman, Nathan Friedman |
 
@@ -414,8 +432,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Barry Hoffman |
+| General Manager | Elias Goldin |
+| Press Representative | Martin Shwartz, Patricia Krawitz, Seymour Krawitz |
 | Production Stage Manager | Don Lamb |
 | Stage Manager | James Bernardi |
+| company manager | Barry Hoffman |
+| general manager | Elias Goldin |
+| press representative | Martin Shwartz |
 | production stage manager | Don Lamb |
 | stage manager | James Bernardi |
 

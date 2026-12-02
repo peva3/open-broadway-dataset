@@ -147,12 +147,36 @@ people:
       name: "Arthur Rubin"
       person_id: "7274"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Gino Giglio"
+      person_id: "40644"
     - role: "stage manager"
       name: "Michael McGiveney"
       person_id: "78967"
     - role: "Stage Manager"
       name: "Michael McGiveney"
       person_id: "78967"
+    - role: "NY General Manager"
+      name: "Camille Ranson"
+      person_id: "14091"
+    - role: "Tour General Manager"
+      name: "Steve Kirsner"
+      person_id: "pbp-stevekirsner"
+    - role: "Company Manager"
+      name: "Gino Giglio"
+      person_id: "40644"
+    - role: "Press Representative"
+      name: "Michael Alpert Public Relations"
+      person_id: "pbp-michaelalpertpublicrelations"
+    - role: "Advertising"
+      name: "Ash / LeDonne / Fisher"
+      person_id: "pbp-ashledonnefisher"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -291,22 +315,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash / LeDonne / Fisher |
-| Company Manager | Gino Giglio |
-| NY General Manager | Camille Ranson |
-| Press Representative | Michael Alpert Public Relations |
 | Producer | Arthur Rubin, James M Nederlander |
-| Tour General Manager | Steve Kirsner |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Gino Giglio |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Arthur Rubin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash / LeDonne / Fisher |
+| Company Manager | Gino Giglio |
+| NY General Manager | Camille Ranson |
+| Press Representative | Michael Alpert Public Relations |
 | Stage Manager | Michael McGiveney |
+| Tour General Manager | Steve Kirsner |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Gino Giglio |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Michael McGiveney |
 
 ## Orchestra

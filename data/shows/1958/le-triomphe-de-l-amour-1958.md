@@ -152,12 +152,27 @@ people:
     - role: "stage manager"
       name: "Gene Perlowin"
       person_id: "38015"
+    - role: "company manager"
+      name: "George A Perper"
+      person_id: "38262"
+    - role: "press representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
     - role: "Stage Manager"
       name: "Gene Perlowin"
       person_id: "38015"
     - role: "Stage Manager"
       name: "Jean-Jacques De Kerday"
       person_id: "pbp-jeanjacquesdekerday"
+    - role: "Company Manager"
+      name: "George A Perper"
+      person_id: "38262"
+    - role: "Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
+    - role: "Press Representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -312,11 +327,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | George A Perper |
-| Press Representative | Martin Feinstein, Michael Sweeley |
 | Producer | S Hurok |
-| company manager | George A Perper |
-| press representative | Michael Sweeley |
 | producer | S Hurok |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -324,7 +335,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | George A Perper |
+| Press Representative | Martin Feinstein, Michael Sweeley |
 | Stage Manager | Gene Perlowin, Jean-Jacques De Kerday |
+| company manager | George A Perper |
+| press representative | Michael Sweeley |
 | stage manager | Gene Perlowin |
 
 ## Orchestra

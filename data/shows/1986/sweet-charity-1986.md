@@ -546,12 +546,27 @@ people:
       name: "Joseph Harris"
       person_id: "59656"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Craig Jacobs"
       person_id: "19971"
     - role: "assistant stage manager"
       name: "David Blackwell"
       person_id: "21552"
+    - role: "advertising"
+      name: "Fisher  Co"
+      person_id: "33787"
+    - role: "casting"
+      name: "Howard Feuer"
+      person_id: "47405"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "company manager"
+      name: "Kathleen Lowe"
+      person_id: "62509"
     - role: "stage manager"
       name: "Lani Ball"
       person_id: "64594"
@@ -570,6 +585,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Blackwell"
       person_id: "21552"
+    - role: "Casting"
+      name: "Howard Feuer"
+      person_id: "47405"
+    - role: "General Manager"
+      name: "Joseph P. Harris Associates"
+      person_id: "pbp-josephpharrisassociates"
+    - role: "Company Manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Fisher &amp; Co."
+      person_id: "pbp-fisherampco"
   orchestra:
     - instrument: "trombone"
       performer: "Bob Hankle"
@@ -1331,28 +1361,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher &amp; Co. |
-| Casting | Howard Feuer |
-| Company Manager | Kathy Lowe |
-| General Manager | Joseph P. Harris Associates |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Arthur Rubin, James M Nederlander, Jerome Minskoff, Joseph Harris |
-| advertising | Fisher  Co |
-| casting | Howard Feuer |
-| company manager | Kathleen Lowe |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Jeffrey Richards Associates |
 | producer | Arthur Rubin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher &amp; Co. |
 | Assistant Stage Manager | David Blackwell |
+| Casting | Howard Feuer |
+| Company Manager | Kathy Lowe |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Manager | Phil Friedman |
 | Production Stage Manager | Craig Jacobs |
 | Stage Manager | Lani Ball |
+| advertising | Fisher  Co |
 | assistant stage manager | David Blackwell |
+| casting | Howard Feuer |
+| company manager | Kathleen Lowe |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Jeffrey Richards Associates |
 | production manager | Phil Friedman |
 | production stage manager | Craig Jacobs |
 | stage manager | Lani Ball |

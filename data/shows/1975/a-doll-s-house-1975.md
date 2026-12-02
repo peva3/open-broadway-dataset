@@ -264,6 +264,9 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "nysf production manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -273,9 +276,27 @@ people:
     - role: "stage manager"
       name: "D W Koehler"
       person_id: "20376"
+    - role: "nysf general manager"
+      name: "David Black"
+      person_id: "21550"
+    - role: "press representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "nysf general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "assistant stage manager"
       name: "Michael Chambers"
       person_id: "78531"
+    - role: "company manager"
+      name: "Patricia Carney"
+      person_id: "86942"
+    - role: "nysf at lincoln center general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "press assistant"
+      name: "Sally Campbell"
+      person_id: "97899"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -288,6 +309,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Chambers"
       person_id: "78531"
+    - role: "NYSF at Lincoln Center General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "NYSF General Manager"
+      name: "David Black"
+      person_id: "21551"
+    - role: "Company Manager"
+      name: "Patricia Carney"
+      person_id: "86942"
+    - role: "NYSF General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "Press Assistant"
+      name: "Sally Campbell Morse"
+      person_id: "97900"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -486,37 +528,37 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
 | Associate Producer | Bernard Gersten |
-| Company Manager | Patricia Carney |
 | Consultant to the Producer | Novella Nelson |
-| NYSF General Manager | David Black |
-| NYSF General Press Representative | Merle Debuskey |
-| NYSF at Lincoln Center General Manager | Robert Kamlot |
-| Press Assistant | Sally Campbell Morse |
-| Press Representative | Faith Geer |
 | Producer | New York Shakespeare Festival |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Gail Merrifield |
 | associate producer | Bernard Gersten |
-| company manager | Patricia Carney |
-| nysf at lincoln center general manager | Robert Kamlot |
-| nysf general manager | David Black |
-| nysf general press representative | Merle Debuskey |
-| press assistant | Sally Campbell |
-| press representative | Faith Geer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Michael Chambers |
+| Company Manager | Patricia Carney |
+| NYSF General Manager | David Black |
+| NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| NYSF at Lincoln Center General Manager | Robert Kamlot |
+| Press Assistant | Sally Campbell Morse |
+| Press Representative | Faith Geer |
 | Production Stage Manager | Barnett Epstein |
 | Stage Manager | D W Koehler |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Michael Chambers |
+| company manager | Patricia Carney |
+| nysf at lincoln center general manager | Robert Kamlot |
+| nysf general manager | David Black |
+| nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
+| press assistant | Sally Campbell |
+| press representative | Faith Geer |
 | production stage manager | Barnett Epstein |
 | stage manager | D W Koehler |
 

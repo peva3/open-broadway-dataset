@@ -450,6 +450,9 @@ people:
       name: "Adam Parr"
       person_id: "pbp-adamparr"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
     - role: "stage manager"
       name: "J Philip Bassett"
       person_id: "49691"
@@ -465,6 +468,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michelle Heller"
       person_id: "pbp-michelleheller"
+    - role: "Associate General Manager"
+      name: "Steve Dow"
+      person_id: "101508"
+    - role: "Company Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Website/Interactive Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Integrated Marketing & Sponsorships"
+      name: "Indomitable Entertainment"
+      person_id: "pbp-indomitableentertainment"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -703,17 +733,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Associate General Manager | Steve Dow |
 | Associate Producer | Adam Parr, Ilene Starger, May Chu, Michael Fong/John Schmidt, Robert L. Hutt |
-| Company Manager | Kate Egan |
-| General Press Representative | DKC/O&amp;M |
-| Integrated Marketing & Sponsorships | Indomitable Entertainment |
 | Lead Producer | Colin Ingram |
-| Press Representative | Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
 | Producer | Dominic Ianno, Donovan Mannato, Geoffrey Thomas, Paul Edwards, Stephane Bibeau |
-| Website/Interactive Marketing | SpotCo |
-| general manager | Bespoke Theatricals |
 | producer | Geoffrey Thomas |
 | producer (in association with) | Ilene Starger |
 
@@ -721,9 +743,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
 | Assistant Stage Manager | Michelle Heller |
+| Associate General Manager | Steve Dow |
+| Company Manager | Kate Egan |
+| General Press Representative | DKC/O&amp;M |
+| Integrated Marketing & Sponsorships | Indomitable Entertainment |
+| Press Representative | Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | J Philip Bassett |
+| Website/Interactive Marketing | SpotCo |
+| general manager | Bespoke Theatricals |
 | props supervisor | Kathy Fabian |
 | stage manager | J Philip Bassett |
 

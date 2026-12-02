@@ -458,12 +458,24 @@ people:
     - role: "production stage manager"
       name: "Edward Preston"
       person_id: "28222"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "Production Stage Manager"
       name: "Edward Preston"
       person_id: "28222"
     - role: "Stage Manager"
       name: "Edward Julien"
       person_id: "28029"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -653,18 +665,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | David W Sampliner |
-| Press Representative | Harvey B Sabinson, Lee Solters, Leo Stern |
 | Producer | André Gouldston, Jack Farren, Stephen Mellow |
 | associate producer | David W Sampliner |
-| press representative | Leo Stern |
 | producer | Stephen Mellow |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters, Leo Stern |
 | Production Stage Manager | Edward Preston |
 | Stage Manager | Edward Julien |
+| press representative | Leo Stern |
 | production stage manager | Edward Preston |
 | stage manager | Edward Julien |
 

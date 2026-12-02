@@ -63,7 +63,13 @@ people:
     - role: "Original Producer"
       name: "The 1977 Music Dance Festival from The Soviet Union"
       person_id: "pbp-the1977musicdancefestivalfromthesovietunion"
-  crew: []
+  crew:
+    - role: "General Press Representative"
+      name: "Dan Langan"
+      person_id: "20680"
+    - role: "General Press Representative"
+      name: "Patt Dale"
+      person_id: "87326"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -109,7 +115,6 @@ gaps:
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -184,7 +189,6 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Dan Langan, Patt Dale |
 | Original Producer | The 1977 Music Dance Festival from The Soviet Union |
 | Producer | United Euram |
 | producer | Euram |
@@ -192,7 +196,9 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Press Representative | Dan Langan, Patt Dale |
 
 ## Orchestra
 
@@ -224,7 +230,6 @@ No plot summary recorded.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

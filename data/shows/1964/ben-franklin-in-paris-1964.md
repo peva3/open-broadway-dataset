@@ -534,9 +534,27 @@ people:
     - role: "stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "general manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "company manager"
+      name: "George Oshrin"
+      person_id: "39211"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "assistant stage manager"
       name: "John Hallow"
       person_id: "57641"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "casting consultant"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
@@ -549,6 +567,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Hallow"
       person_id: "57641"
+    - role: "General Manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "Company Manager"
+      name: "George Oshrin"
+      person_id: "39211"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -769,28 +805,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | George Oshrin |
-| General Manager | Edward H Davis |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | David Powers |
 | Producer | Frank Granat, George W George |
-| advertising | Ingram Ash |
-| casting consultant | Michael Shurtleff |
-| company manager | George Oshrin |
-| general manager | Edward H Davis |
-| general press representative | Lee Solters |
-| press representative | David Powers |
 | producer | Frank Granat |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | John Hallow |
+| Company Manager | George Oshrin |
+| General Manager | Edward H Davis |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Ben Janney |
+| advertising | Ingram Ash |
 | assistant stage manager | John Hallow |
+| casting consultant | Michael Shurtleff |
+| company manager | George Oshrin |
+| general manager | Edward H Davis |
+| general press representative | Lee Solters |
+| press representative | David Powers |
 | production stage manager | William Dodds |
 | stage manager | Ben Janney |
 

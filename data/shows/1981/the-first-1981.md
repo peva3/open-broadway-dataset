@@ -555,6 +555,21 @@ people:
       name: "Roger Luby"
       person_id: "95416"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "company manager"
+      name: "James G Mennen"
+      person_id: "51535"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
@@ -576,6 +591,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sarah Whitman"
       person_id: "98825"
+    - role: "Casting"
+      name: "Simon &amp; Kumin Casting, Inc."
+      person_id: "pbp-simonampkumincastinginc"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "James Mennen"
+      person_id: "51914"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra:
     - instrument: "cello"
       performer: "Anne Callahan"
@@ -986,28 +1016,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Roger Luby |
-| Casting | Simon &amp; Kumin Casting, Inc. |
-| Company Manager | James Mennen |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | Michael Harvey, Neil Bogart, Peter A. Bobley, Zev Buffman |
-| advertising | Ash  LeDonne |
 | associate producer | Roger Luby |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | James G Mennen |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | David Blackwell, Sarah Whitman |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | James Mennen |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Sarah Whitman |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | James G Mennen |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
 

@@ -157,18 +157,57 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
+    - role: "general press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
     - role: "assistant stage manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "press assistant"
+      name: "Lila Glaser"
+      person_id: "67196"
+    - role: "company manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
     - role: "Assistant Stage Manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "General Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press Representative"
+      name: "Robert Hector"
+      person_id: "94233"
+    - role: "Press Assistant"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -418,28 +457,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| Casting | Terry Fay |
-| Company Manager | Oscar E Olesen |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Barry Hyams |
-| Press Assistant | Lila Glaser King |
-| Press Representative | Barry Hyams, Robert Hector |
 | Producer | Robert Whitehead, Roger L Stevens |
-| advertising | Fred Golden |
-| casting | Terry Fay |
-| company manager | Oscar Olesen |
-| general press representative | Barry Hyams |
-| press assistant | Lila Glaser |
 | producer | Robert Whitehead |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Howard Fischer |
+| Casting | Terry Fay |
+| Company Manager | Oscar E Olesen |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Barry Hyams |
+| Press Assistant | Lila Glaser King |
+| Press Representative | Barry Hyams, Robert Hector |
 | Production Stage Manager | Frederic de Wilde |
+| advertising | Fred Golden |
 | assistant stage manager | Howard Fischer |
+| casting | Terry Fay |
+| company manager | Oscar Olesen |
+| general press representative | Barry Hyams |
+| press assistant | Lila Glaser |
 | production stage manager | Frederic de Wilde |
 
 ## Orchestra

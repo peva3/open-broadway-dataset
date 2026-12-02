@@ -315,12 +315,18 @@ people:
     - role: "stage manager"
       name: "Robert Crawley"
       person_id: "93930"
+    - role: "press representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
     - role: "Production Stage Manager"
       name: "Fred Hebert"
       person_id: "36442"
     - role: "Stage Manager"
       name: "Robert Crawley"
       person_id: "93930"
+    - role: "Press Representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -489,9 +495,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Samuel Lurie |
 | Producer | Frederick Brisson, Roger L Stevens |
-| press representative | Samuel Lurie |
 | producer | Roger L Stevens |
 | producer (in association with) | Samuel Taylor |
 
@@ -499,8 +503,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Samuel Lurie |
 | Production Stage Manager | Fred Hebert |
 | Stage Manager | Robert Crawley |
+| press representative | Samuel Lurie |
 | stage manager | Robert Crawley |
 
 ## Orchestra

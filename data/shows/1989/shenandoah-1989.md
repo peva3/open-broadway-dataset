@@ -460,15 +460,30 @@ people:
       name: "Peter Ingster"
       person_id: "89237"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Amelia Linden"
       person_id: "4264"
+    - role: "general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
     - role: "stage manager"
       name: "Jim Roe"
       person_id: "55544"
+    - role: "casting"
+      name: "Karen Hazzard"
+      person_id: "61788"
+    - role: "company manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -478,6 +493,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Amelia Linden"
       person_id: "4264"
+    - role: "Casting"
+      name: "Karen Hazzard"
+      person_id: "61788"
+    - role: "General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "Company Manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
+    - role: "General Press Representative"
+      name: "The Joshua Ellis Office"
+      person_id: "pbp-thejoshuaellisoffice"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Bass"
       performer: "Bill Ellison"
@@ -709,27 +739,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Karen Hazzard |
-| Company Manager | Leo K Cohen |
-| General Manager | Charlotte W Wilcox |
-| General Press Representative | The Joshua Ellis Office |
 | Producer | Howard Hurst, Peter Ingster, Sophie Hurst |
-| advertising | Inc. Serino Coyne |
-| casting | Karen Hazzard |
-| company manager | Leo K Cohen |
-| general manager | Charlotte W Wilcox |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Peter Ingster |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Amelia Linden |
+| Casting | Karen Hazzard |
+| Company Manager | Leo K Cohen |
+| General Manager | Charlotte W Wilcox |
+| General Press Representative | The Joshua Ellis Office |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Jim Roe |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Amelia Linden |
+| casting | Karen Hazzard |
+| company manager | Leo K Cohen |
+| general manager | Charlotte W Wilcox |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mortimer Halpern |
 | stage manager | Jim Roe |
 

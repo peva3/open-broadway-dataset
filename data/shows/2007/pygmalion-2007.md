@@ -363,12 +363,24 @@ people:
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
     - role: "properties coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "company manager"
+      name: "Nichole Jennino"
+      person_id: "84632"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "roundabout general manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -378,6 +390,21 @@ people:
     - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Nichole Jennino"
+      person_id: "84632"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -629,26 +656,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Company Manager | Nichole Jennino |
-| General Press Representative | Aperture Public Relations |
-| Marketing | TMG - The Marketing Group |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| advertising | Inc. Spotco |
-| company manager | Nichole Jennino |
-| press representative | Boneau  Bryan Brown |
-| roundabout general manager | Sydney Beers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Nichole Jennino |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
 | Production Stage Manager | Arthur Gaffin |
 | Properties Coordinator | Kathy FabianPropstar |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | David Sugarman |
+| advertising | Inc. Spotco |
+| company manager | Nichole Jennino |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Arthur Gaffin |
 | properties coordinator | Kathy FabianPropstar |
+| roundabout general manager | Sydney Beers |
 | stage manager | David Sugarman |
 
 ## Orchestra

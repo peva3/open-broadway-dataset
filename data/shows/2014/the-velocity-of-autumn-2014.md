@@ -208,6 +208,12 @@ people:
       name: "Michael Rubenstein"
       person_id: "pbp-michaelrubenstein"
   crew:
+    - role: "general manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "casting"
+      name: "Geoff Josselson"
+      person_id: "38170"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -217,6 +223,36 @@ people:
     - role: "Stage Manager"
       name: "Scott Rowen"
       person_id: "99050"
+    - role: "Casting"
+      name: "Geoff Josselson"
+      person_id: "38170"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Manager"
+      name: "Mark Shacket"
+      person_id: "pbp-markshacket"
+    - role: "Company Manager"
+      name: "Carol M. Oune"
+      person_id: "pbp-carolmoune"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Sasha Pensanti"
+      person_id: "pbp-sashapensanti"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -415,17 +451,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
 | Associate Producer | Craig J. Horsley, Joan and Marvin Rosenberg, John Perkoff &amp; Michelle Schaap, Kimberly Loren Eaton, Lauren Class Schneider, Michael Rubenstein, Sharleen Cooper Cohen |
-| Casting | Geoff Josselson |
-| Company Manager | Carol M. Oune |
-| General Manager | Foresight Theatrical, Mark Shacket |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Matt Polk, Sasha Pensanti, Wayne Wolfe |
 | Producer | Catherine Adler, Dominick LaRuffa, Jr., Frederick R. Adler, Hop Theatricals, Joan Raffe &amp; Jhett Tolentino, KIRN Productions, Larry Kaye, Michael J. Moritz, Jr., Rob Hinderliter, The Broadway Consortium, Van Dean |
 | associate producer | Lauren Class Schneider |
-| casting | Geoff Josselson |
-| general manager | Foresight Theatrical |
 | producer | Jhett Tolentino |
 | producer (in association with) | James Valletti, Jonathan Demar |
 
@@ -433,9 +461,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Casting | Geoff Josselson |
+| Company Manager | Carol M. Oune |
+| General Manager | Foresight Theatrical, Mark Shacket |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Matt Polk, Sasha Pensanti, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Bonnie L Becker |
 | Stage Manager | Scott Rowen |
+| casting | Geoff Josselson |
+| general manager | Foresight Theatrical |
 
 ## Orchestra
 

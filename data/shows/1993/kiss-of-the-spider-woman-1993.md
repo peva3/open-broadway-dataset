@@ -595,21 +595,57 @@ people:
       name: "Livent, Inc."
       person_id: "pbp-liventinc"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Alan R Markinson"
+      person_id: "1911"
     - role: "production stage manager"
       name: "Beverley Randolph"
       person_id: "10917"
     - role: "assistant stage manager"
       name: "Bonnie Metzgar"
       person_id: "12436"
+    - role: "general manager"
+      name: "Frank P Scardino"
+      person_id: "35829"
+    - role: "casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
     - role: "stage manager"
       name: "Michael Pule"
       person_id: "79082"
+    - role: "press associate"
+      name: "William Wolfe"
+      person_id: "111723"
     - role: "Production Stage Manager"
       name: "Beverley Randolph"
       person_id: "10917"
     - role: "Stage Manager"
       name: "Clayton Phillips"
       person_id: "18938"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "Company Manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "General Press Representative (US)"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "General Press Representative (Canada)"
+      name: "Norman Zaiger"
+      person_id: "pbp-normanzaiger"
+    - role: "Press Associate"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
     - role: "Production Stage Manager"
       name: "Bonnie Panson"
       person_id: "12441"
@@ -622,6 +658,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bonnie Metzgar"
       person_id: "12436"
+    - role: "Company Manager"
+      name: "Alan R Markinson"
+      person_id: "1911"
   orchestra:
     - instrument: "viola ii"
       performer: "Ann Barak"
@@ -1914,29 +1953,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Casting | Johnson Liff Associates |
-| Company Manager | Alan R Markinson, Jim Brandeberry |
-| General Manager | Frank Scardino |
-| General Press Representative (Canada) | Norman Zaiger |
-| General Press Representative (US) | Mary Bryant |
-| Press Associate | Wayne Wolfe |
 | Producer | Livent, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Johnson Liff  Zerman |
-| company manager | Alan R Markinson |
-| general manager | Frank P Scardino |
-| press associate | William Wolfe |
 | producer | Inc. Livent |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant Stage Manager | Bonnie Metzgar, Dale Kaufman |
+| Casting | Johnson Liff Associates |
+| Company Manager | Alan R Markinson, Jim Brandeberry |
+| General Manager | Frank Scardino |
+| General Press Representative (Canada) | Norman Zaiger |
+| General Press Representative (US) | Mary Bryant |
+| Press Associate | Wayne Wolfe |
 | Production Stage Manager | Beverley Randolph, Bonnie Panson |
 | Stage Manager | Clayton Phillips, Michael Pule |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Bonnie Metzgar |
+| casting | Johnson Liff  Zerman |
+| company manager | Alan R Markinson |
+| general manager | Frank P Scardino |
+| press associate | William Wolfe |
 | production stage manager | Beverley Randolph |
 | stage manager | Michael Pule |
 

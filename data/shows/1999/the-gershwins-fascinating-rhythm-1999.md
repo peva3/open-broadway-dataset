@@ -324,12 +324,27 @@ people:
       name: "Jerry Frankel"
       person_id: "54925"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Carl Pasbjerg"
+      person_id: "14356"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
     - role: "assistant stage manager"
       name: "Tracy Burns"
       person_id: "106064"
@@ -342,6 +357,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tracy Burns"
       person_id: "106064"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "James Lawson"
+      person_id: "51792"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Erin Dunn"
+      person_id: "pbp-erindunn"
+    - role: "Marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
+    - role: "Advertising"
+      name: "Berenter Greenhouse &amp; Webster"
+      person_id: "pbp-berentergreenhouseampwebster"
   orchestra:
     - instrument: "trumpet 2"
       performer: "Bud Burridge"
@@ -623,21 +671,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Berenter Greenhouse &amp; Webster |
 | Associate Producer | Jerry Frankel, Magicworks Entertainment |
-| Casting | Bernard Telsey |
-| Company Manager | James Lawson |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Aperture Public Relations |
-| Marketing | The Karpel Group |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Chris Boneau, Erin Dunn, Matt Polk |
 | Producer | Manny Kladitis, The Columbia Concerts Corporation |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Jerry Frankel |
-| casting | Inc. Bernard Telsey Casting |
-| general manager | Carl Pasbjerg |
-| marketing | The Karpel Group |
-| press representative | Boneau  Bryan Brown |
 | producer | Inc. Columbia Artist Theatricals |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -645,10 +681,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Berenter Greenhouse &amp; Webster |
 | Assistant Stage Manager | Tracy Burns |
+| Casting | Bernard Telsey |
+| Company Manager | James Lawson |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing | The Karpel Group |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Chris Boneau, Erin Dunn, Matt Polk |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Tracy Burns |
+| casting | Inc. Bernard Telsey Casting |
+| general manager | Carl Pasbjerg |
+| marketing | The Karpel Group |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 

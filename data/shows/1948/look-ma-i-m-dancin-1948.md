@@ -549,6 +549,15 @@ people:
       name: "George Abbott"
       person_id: "38274"
   crew:
+    - role: "general manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "assistant company manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "production stage manager"
       name: "Robert Griffith"
       person_id: "94178"
@@ -561,6 +570,18 @@ people:
     - role: "Stage Manager"
       name: "Walter Stane"
       person_id: "109318"
+    - role: "General Manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "Assistant Company Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -809,20 +830,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Company Manager | Joseph Harris |
-| General Manager | Charles Harris |
-| Press Representative | Frank Goodman, Richard Maney |
 | Producer | George Abbott |
-| assistant company manager | Joseph Harris |
-| general manager | Charles Harris |
-| press representative | Richard Maney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Company Manager | Joseph Harris |
+| General Manager | Charles Harris |
+| Press Representative | Frank Goodman, Richard Maney |
 | Production Stage Manager | Robert E Griffith |
 | Stage Manager | Walter Stane |
+| assistant company manager | Joseph Harris |
+| general manager | Charles Harris |
+| press representative | Richard Maney |
 | production stage manager | Robert Griffith |
 | stage manager | Walter Stane |
 

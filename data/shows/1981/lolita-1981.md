@@ -250,15 +250,24 @@ people:
       name: "Robert Hartman"
       person_id: "94221"
   crew:
+    - role: "general press representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
     - role: "production stage manager"
       name: "Jon R Hand"
       person_id: "59058"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
     - role: "assistant stage manager"
       name: "Norman Abrams"
       person_id: "85352"
     - role: "stage manager"
       name: "Sally Hassenfelt"
       person_id: "97930"
+    - role: "general manager"
+      name: "Soloway  Francis"
+      person_id: "100504"
     - role: "Production Stage Manager"
       name: "Jon R Hand"
       person_id: "59058"
@@ -268,6 +277,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Norman Abrams"
       person_id: "85352"
+    - role: "General Manager"
+      name: "Soloway  Francis"
+      person_id: "100504"
+    - role: "General Press Representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -427,27 +445,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Kee Young |
 | Executive Producer | Robert Hartman |
-| General Manager | Soloway  Francis |
-| General Press Representative | Henry Luhrman Associates |
 | Producer | Jerry Sherlock |
-| advertising | Jon Wilner |
 | associate producer | Kee Young |
 | executive producer | Robert Hartman |
-| general manager | Soloway  Francis |
-| general press representative | Henry Luhrman Associates |
 | producer | Jerry Sherlock |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Norman Abrams |
+| General Manager | Soloway  Francis |
+| General Press Representative | Henry Luhrman Associates |
 | Production Stage Manager | Jon R Hand |
 | Stage Manager | Sally Hassenfelt |
+| advertising | Jon Wilner |
 | assistant stage manager | Norman Abrams |
+| general manager | Soloway  Francis |
+| general press representative | Henry Luhrman Associates |
 | production stage manager | Jon R Hand |
 | stage manager | Sally Hassenfelt |
 

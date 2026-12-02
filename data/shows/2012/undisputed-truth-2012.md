@@ -111,6 +111,24 @@ people:
     - role: "Production Stage Manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "General Manager"
+      name: "Jeffrey Chrzczon"
+      person_id: "54282"
+    - role: "Press Representative"
+      name: "Sunshine Sachs &amp; Associates"
+      person_id: "pbp-sunshinesachsampassociates"
+    - role: "Press Representative"
+      name: "Ken Sunshine"
+      person_id: "pbp-kensunshine"
+    - role: "Press Representative"
+      name: "Emily Fox"
+      person_id: "pbp-emilyfox"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -240,11 +258,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Executive Producer | Kiki Tyson |
 | Executive/Original Producer | Adam Steck |
-| General Manager | Jeffrey Chrzczon, Niko Companies, Ltd. |
-| Press Representative | Emily Fox, Ken Sunshine, Sunshine Sachs &amp; Associates |
 | Producer | James L Nederlander, Spike Lee, Terry Allen Kramer |
 | producer | James L Nederlander |
 
@@ -252,6 +267,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| General Manager | Jeffrey Chrzczon, Niko Companies, Ltd. |
+| Press Representative | Emily Fox, Ken Sunshine, Sunshine Sachs &amp; Associates |
 | Production Stage Manager | Gwendolyn M Gilliam |
 
 ## Orchestra

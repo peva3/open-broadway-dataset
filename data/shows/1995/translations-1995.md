@@ -244,9 +244,21 @@ people:
       name: "Noel Pearson"
       person_id: "85104"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "company manager"
+      name: "Kathleen Lowe"
+      person_id: "62509"
+    - role: "press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
@@ -256,6 +268,21 @@ people:
     - role: "Stage Manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -457,16 +484,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Casting | Hughes / Moss Casting |
-| Company Manager | Kathy Lowe |
-| General Manager | Joseph Harris |
-| Press Representative | Shirley+Herz+Associates |
 | Producer | Noel Pearson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Kathleen Lowe |
-| press representative | Shirley+Herz+Associates |
 | producer | Noel Pearson |
 | producer (in association with) | Joseph Harris |
 
@@ -474,8 +492,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Kathy Lowe |
+| General Manager | Joseph Harris |
+| Press Representative | Shirley+Herz+Associates |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Allison Sommers |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Kathleen Lowe |
+| press representative | Shirley+Herz+Associates |
 | production stage manager | Susie Cordon |
 | stage manager | Allison Sommers |
 

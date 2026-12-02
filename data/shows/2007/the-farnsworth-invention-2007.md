@@ -525,15 +525,42 @@ people:
       name: "The Pelican Group"
       person_id: "pbp-thepelicangroup"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "assistant general manager"
+      name: "Dean A Carpenter"
+      person_id: "22554"
+    - role: "general manager"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "associate general manager"
+      name: "Jennifer F Vaughan"
+      person_id: "54520"
+    - role: "company manager"
+      name: "Jennifer Hindman Kemp"
+      person_id: "54541"
     - role: "stage manager"
       name: "Kelly Martindale"
       person_id: "63094"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting (west coast)"
+      name: "Sherry Thomas"
+      person_id: "99837"
     - role: "assistant stage manager"
       name: "Stephanie Atlan"
       person_id: "101116"
+    - role: "casting (east coast)"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -543,6 +570,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stephanie Atlan"
       person_id: "101116"
+    - role: "East Coast Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "West Coast Casting"
+      name: "Sharon Bialy"
+      person_id: "pbp-sharonbialy"
+    - role: "West Coast Casting"
+      name: "Sherry Thomas"
+      person_id: "99837"
+    - role: "General Manager"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "Associate General Manager"
+      name: "Jennifer F Vaughan"
+      person_id: "54520"
+    - role: "Assistant General Manager"
+      name: "Dean A Carpenter"
+      person_id: "22554"
+    - role: "Company Manager"
+      name: "Jennifer Hindman Kemp"
+      person_id: "54541"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -877,31 +943,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant General Manager | Dean A Carpenter |
-| Associate General Manager | Jennifer F Vaughan |
 | Associate Producer | Lauren Mitchell |
-| Company Manager | Jennifer Hindman Kemp |
-| East Coast Casting | The TRC Company |
 | Executive Producer | Sally Campbell Morse |
-| General Manager | Dodger Management Group |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Dodger Marketing |
-| Press Representative | Adrian Bryan Brown, Heath Schwartz, Susanne Tighe |
 | Producer | Aubrey Dan, Dancap Productions, Inc., Frederick Zollo, Jeffrey A. Sine, Latitude Link, Rabbit Ears, LLC, Steven Spielberg, The Pelican Group, The+Dodgers |
-| West Coast Casting | Sharon Bialy, Sherry Thomas |
-| advertising | Inc. Serino Coyne |
-| assistant general manager | Dean A Carpenter |
-| associate general manager | Jennifer F Vaughan |
 | associate producer | Lauren Mitchell |
-| casting (east coast) | Tara Rubin Casting |
-| casting (west coast) | Sherry Thomas |
-| company manager | Jennifer Hindman Kemp |
 | executive producer | Sally Campbell Morse |
-| general manager | Dodger Management Group |
-| marketing | Dodger Marketing |
 | page to stage producer | La Jolla Playhouse |
-| press representative | Boneau  Bryan Brown |
 | producer | Steven Spielberg |
 | producer (in association with) | Frederick Zollo |
 
@@ -909,10 +956,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant General Manager | Dean A Carpenter |
 | Assistant Stage Manager | Stephanie Atlan |
+| Associate General Manager | Jennifer F Vaughan |
+| Company Manager | Jennifer Hindman Kemp |
+| East Coast Casting | The TRC Company |
+| General Manager | Dodger Management Group |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Press Representative | Adrian Bryan Brown, Heath Schwartz, Susanne Tighe |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Kelly A Martindale |
+| West Coast Casting | Sharon Bialy, Sherry Thomas |
+| advertising | Inc. Serino Coyne |
+| assistant general manager | Dean A Carpenter |
 | assistant stage manager | Stephanie Atlan |
+| associate general manager | Jennifer F Vaughan |
+| casting (east coast) | Tara Rubin Casting |
+| casting (west coast) | Sherry Thomas |
+| company manager | Jennifer Hindman Kemp |
+| general manager | Dodger Management Group |
+| marketing | Dodger Marketing |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Frank Hartenstein |
 | stage manager | Kelly Martindale |
 

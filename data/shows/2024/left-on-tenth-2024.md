@@ -204,6 +204,33 @@ people:
     - role: "Production Props Maestro"
       name: "Christopher M. Pantuso"
       person_id: "pbp-christophermpantuso"
+    - role: "Company Manager"
+      name: "Rebecca F. Sherman"
+      person_id: "pbp-rebeccafsherman"
+    - role: "Assistant Company Manager"
+      name: "Viraj Shriwardhankar"
+      person_id: "pbp-virajshriwardhankar"
+    - role: "General Press Representative"
+      name: "Rubenstein"
+      person_id: "pbp-rubenstein"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Nicole Suder"
+      person_id: "pbp-nicolesuder"
+    - role: "Press Representative"
+      name: "Marta Gryb"
+      person_id: "pbp-martagryb"
+    - role: "Press Representative"
+      name: "Nicole Abbattista"
+      person_id: "pbp-nicoleabbattista"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -437,19 +464,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Viraj Shriwardhankar |
 | Co-Producer | Bob Boyett, Caiola Productions, Dale Franzen, Douglas Denoff, Elizabeth Armstrong, Gayle Cohen Heller, Jennifer Kroman, Jodi Kaplan, John Gore Organization, Jordan Roth, Marcy Syms, Peter May, Rita Wilson, Sheldon Stone, Tom Tuft, Willette &amp; Manny Klausner |
-| Company Manager | Rebecca F. Sherman |
-| General Press Representative | Rubenstein |
-| Marketing | AKA |
-| Press Representative | Amy Jacobs, Marta Gryb, Nicole Abbattista, Nicole Suder |
 | Producer | Daryl Roth |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Viraj Shriwardhankar |
+| Company Manager | Rebecca F. Sherman |
+| General Press Representative | Rubenstein |
+| Marketing | AKA |
+| Press Representative | Amy Jacobs, Marta Gryb, Nicole Abbattista, Nicole Suder |
 | Production Props Maestro | Christopher M. Pantuso |
 | Production Stage Manager | Michelle Bosch |
 | Stage Manager | Noam Lautman |

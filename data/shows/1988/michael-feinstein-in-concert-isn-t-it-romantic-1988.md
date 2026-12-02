@@ -128,9 +128,18 @@ people:
       name: "Jonathan Scharer"
       person_id: "59192"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Kenneth Cox"
       person_id: "63316"
+    - role: "advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
     - role: "production manager"
       name: "Sam Ellis"
       person_id: "98076"
@@ -140,6 +149,21 @@ people:
     - role: "Production Stage Manager"
       name: "Kenneth Cox"
       person_id: "63316"
+    - role: "General Manager"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "General Press Representative"
+      name: "The Joshua Ellis Office"
+      person_id: "pbp-thejoshuaellisoffice"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Advertising"
+      name: "LeDonne &amp; Wilner"
+      person_id: "pbp-ledonneampwilner"
   orchestra:
     - instrument: "drums"
       performer: "Dave Ratajczak"
@@ -335,22 +359,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
-| General Manager | David, Strong, Warner, Inc. |
-| General Press Representative | The Joshua Ellis Office |
-| Press Representative | Adrian Bryan Brown, Jackie Green |
 | Producer | Jonathan Scharer, Ron Delsener |
-| advertising | LeDonne  Wilner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Jonathan Scharer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| General Manager | David, Strong, Warner, Inc. |
+| General Press Representative | The Joshua Ellis Office |
+| Press Representative | Adrian Bryan Brown, Jackie Green |
 | Production Manager | Sam Ellis |
 | Production Stage Manager | Kenneth Cox |
+| advertising | LeDonne  Wilner |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Sam Ellis |
 | production stage manager | Kenneth Cox |
 

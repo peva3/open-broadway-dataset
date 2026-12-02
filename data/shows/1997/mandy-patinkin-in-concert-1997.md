@@ -52,7 +52,46 @@ people:
     - role: "Producer"
       name: "Endemol Theatre Productions"
       person_id: "pbp-endemoltheatreproductions"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "marketing"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "General Manager"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "Marketing"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Piano"
       performer: "Paul Ford"
@@ -118,7 +157,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -196,21 +234,22 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Endemol Theatre Productions |
+| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
 | General Manager | Dodger Management Group |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Margery Singer |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Ellen Levene, Jackie Green, Susanne Tighe |
-| Producer | Endemol Theatre Productions |
 | advertising | Inc. Serino Coyne |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Boneau  Bryan Brown |
 | marketing | Margery Singer |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-
-## Stage Crew
-
-No stage crew credits recorded.
 
 ## Orchestra
 
@@ -263,7 +302,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

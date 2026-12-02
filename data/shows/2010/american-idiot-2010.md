@@ -643,6 +643,9 @@ people:
       name: "Christopher Maring"
       person_id: "pbp-christophermaring"
   crew:
+    - role: "general manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
     - role: "assistant stage manager"
       name: "Bethany Russell"
       person_id: "10363"
@@ -652,6 +655,24 @@ people:
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "company manager"
+      name: "Kimberly Helms"
+      person_id: "63851"
+    - role: "assistant company manager"
+      name: "Rachel Scheer"
+      person_id: "90874"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general press representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
@@ -661,6 +682,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bethany Russell"
       person_id: "10363"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "General Manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "Company Manager"
+      name: "Kimberly Helms"
+      person_id: "63851"
+    - role: "Assistant Company Manager"
+      name: "Rachel Scheer"
+      person_id: "90874"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Alyssa Hart"
+      person_id: "pbp-alyssahart"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "guitar 2"
       performer: "Alec Berlin"
@@ -1452,25 +1509,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Rachel Scheer |
 | Associate Producer | Christopher Maring, Jay Kuo, Lorenzo Thione, Pat Magnarella, SenovvA, Tix Productions, Tracy Straus and Barney Straus |
-| Casting | Carrie Gardner, Jim Carnahan |
-| Company Manager | Kimberly Helms |
-| General Manager | Abbie M Strassler |
-| General Press Representative | The Hartman Group |
-| Interactive Marketing | Situation Interactive |
-| Marketing | Type A Marketing |
-| Press Representative | Alyssa Hart, Leslie Papa, Michael Hartman |
 | Producer | Aged in Wood, Allan S. Gordon, Berkeley Repertory Theatre, Burnt Umber Productions, Carl Moellenberg, Chris Bensinger, Deborah Barrera, Elan McAllister, Gary Kaplan, Hop Theatricals, Ira Pittelman, Jeffrey Finn, Larry Welk, Latitude Link, Michael Filerman, Ruth Hendel, Scott M. Delman, Stephen Hendel, Tom Hulce, Vivek J. Tiwary |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Rachel Scheer |
 | associate producer | Tix Productions |
-| casting | Jim Carnahan C.S.A. |
-| company manager | Kimberly Helms |
-| general manager | Abbie M Strassler |
-| general press representative | The Hartman Group |
-| marketing | Type A Marketing |
 | producer | Larry Welk |
 | producer (in association with) | John Pinckard |
 
@@ -1478,10 +1519,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Rachel Scheer |
 | Assistant Stage Manager | Bethany Russell |
+| Casting | Carrie Gardner, Jim Carnahan |
+| Company Manager | Kimberly Helms |
+| General Manager | Abbie M Strassler |
+| General Press Representative | The Hartman Group |
+| Interactive Marketing | Situation Interactive |
+| Marketing | Type A Marketing |
+| Press Representative | Alyssa Hart, Leslie Papa, Michael Hartman |
 | Production Stage Manager | James Harker |
 | Stage Manager | Freda Farrell |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Rachel Scheer |
 | assistant stage manager | Bethany Russell |
+| casting | Jim Carnahan C.S.A. |
+| company manager | Kimberly Helms |
+| general manager | Abbie M Strassler |
+| general press representative | The Hartman Group |
+| marketing | Type A Marketing |
 | production stage manager | James Harker |
 | stage manager | Freda Farrell |
 

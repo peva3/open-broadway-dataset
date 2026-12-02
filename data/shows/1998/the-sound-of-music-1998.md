@@ -646,12 +646,27 @@ people:
       name: "PACE Theatrical Group, Inc."
       person_id: "pbp-pacetheatricalgroupinc"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Cromarty and Company"
+      person_id: "20059"
     - role: "stage manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "company manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "general manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "assistant stage manager"
       name: "Thom Widmann"
       person_id: "104316"
@@ -667,6 +682,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Thom Widmann"
       person_id: "104316"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "General Manager"
+      name: "Laura Green"
+      person_id: "64914"
+    - role: "Company Manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "Assistant Company Manager"
+      name: "Jackie Newman"
+      person_id: "50824"
+    - role: "General Press Representative"
+      name: "Cromarty and Company"
+      person_id: "20059"
+    - role: "Press Representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Press Associate"
+      name: "Alice C. Herrick"
+      person_id: "pbp-alicecherrick"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Tina Braun"
+      person_id: "pbp-tinabraun"
+    - role: "Advertising"
+      name: "Sandy Block"
+      person_id: "98530"
   orchestra:
     - instrument: "bass"
       performer: "Bill Ellison"
@@ -1527,22 +1575,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Sandy Block, Serino Coyne, Tina Braun |
-| Assistant Company Manager | Jackie Newman |
 | Associate Producer | James D Stern, PACE Theatrical Group, Inc. |
-| Company Manager | Kathy Lowe |
-| General Manager | Laura Green, Richard Frankel Productions |
-| General Press Representative | Cromarty and Company |
-| Marketing | TMG - The Marketing Group |
-| Press Associate | Alice C. Herrick |
-| Press Representative | Peter Cromarty |
 | Producer | Hallmark Entertainment, Jujamcyn Theaters, Richard Frankel, Steven Baruch, Tom Viertel |
-| advertising | Inc. Serino Coyne |
 | associate producer | James D Stern |
-| company manager | Kathy Lowe |
-| general manager | Richard Frankel Productions |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Cromarty and Company |
 | producer | Thomas Viertel |
 | producer (in association with) | Marc Routh |
 
@@ -1550,10 +1585,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Sandy Block, Serino Coyne, Tina Braun |
+| Assistant Company Manager | Jackie Newman |
 | Assistant Stage Manager | Joe Bowerman, Thom Widmann |
+| Company Manager | Kathy Lowe |
+| General Manager | Laura Green, Richard Frankel Productions |
+| General Press Representative | Cromarty and Company |
+| Marketing | TMG - The Marketing Group |
+| Press Associate | Alice C. Herrick |
+| Press Representative | Peter Cromarty |
 | Production Manager | Peter Fulbright |
 | Stage Manager | Ira Mont |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Thom Widmann |
+| company manager | Kathy Lowe |
+| general manager | Richard Frankel Productions |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Cromarty and Company |
 | production manager | Peter Fulbright |
 | stage manager | Ira Mont |
 

@@ -345,6 +345,12 @@ people:
       name: "Miranda Gohh"
       person_id: "pbp-mirandagohh"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Jason Thinger"
+      person_id: "pbp-jasonthinger"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -357,6 +363,39 @@ people:
     - role: "Production Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "General Manager"
+      name: "Ryan Conway"
+      person_id: "pbp-ryanconway"
+    - role: "General Manager"
+      name: "Architect Theatrical"
+      person_id: "pbp-architecttheatrical"
+    - role: "Company Manager"
+      name: "Miguel Ortiz"
+      person_id: "pbp-miguelortiz"
+    - role: "Associate Company Manager"
+      name: "Wes Haskell"
+      person_id: "pbp-weshaskell"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Press Representative"
+      name: "Timmy Boyko"
+      person_id: "pbp-timmyboyko"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Production Stage Manager"
       name: "Lee Micklin"
       person_id: "65673"
@@ -375,6 +414,39 @@ people:
     - role: "Stage Manager"
       name: "Alexander Allen"
       person_id: "pbp-alexanderallen"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "General Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "Associate General Manager"
+      name: "Mattea Cogliano-Benedict"
+      person_id: "pbp-matteacoglianobenedict"
+    - role: "Associate General Manager"
+      name: "Michael Demniak"
+      person_id: "pbp-michaeldemniak"
+    - role: "Associate General Manager"
+      name: "Lisa Jaeger"
+      person_id: "pbp-lisajaeger"
+    - role: "Assistant General Manager"
+      name: "Kiana Alexander"
+      person_id: "pbp-kianaalexander"
+    - role: "Assistant General Manager"
+      name: "Taylor Courtney"
+      person_id: "pbp-taylorcourtney"
+    - role: "Assistant General Manager"
+      name: "Kerrick Dougherty"
+      person_id: "pbp-kerrickdougherty"
+    - role: "Assistant General Manager"
+      name: "AJ Orth"
+      person_id: "pbp-ajorth"
+    - role: "Assistant Company Manager"
+      name: "Mikayla Bump"
+      person_id: "pbp-mikaylabump"
+    - role: "Press Representative"
+      name: "Morgan Zysman"
+      person_id: "pbp-morganzysman"
   orchestra:
     - instrument: "Keyboard"
       performer: "Sonny Paladino"
@@ -1275,26 +1347,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Mikayla Bump |
-| Assistant General Manager | AJ Orth, Kerrick Dougherty, Kiana Alexander, Taylor Courtney |
-| Associate Company Manager | Wes Haskell |
-| Associate General Manager | Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak |
 | Associate Producer | Miranda Gohh |
-| Casting | Jason Thinger, Jim Carnahan |
 | Co-Producer | Adam Riemer, BB Investments, LLC, Caiola Productions, Deborah Green, Gaudio Family Group, H. Richard Hopper, Hunter Arnold, James L Nederlander, Jonathan and Rae Corr, Joseph J. Grano, Marco Santarelli, Marguerite Steed Hoffman, Mark E. Jacobs, Matthew Salloway, Networks Presentations, Patty Baker, Paul Dainty AM, Rob Kolson, Ron Kastner, Roy Putrino, Ryan Conway, Sandi Moran, Scott Abrams, Sharon Karmazin, Sheri Biller &amp; Les Biller, Starlight Theatre, Theatre Producers of Color, Trisha Blake, Universal Music Group, Universal Theatrical Group, Valli Family Group, Witzend Productions |
-| Company Manager | Miguel Ortiz |
-| Digital Marketing | Situation Interactive |
-| General Manager | Architect Theatrical, Bespoke Theatricals, Kate Egan, Ryan Conway |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Briana Sanchez, Morgan Zysman, Rick Miramontez, Timmy Boyko |
 | Producer | Bob Gaudio, Ken Davenport |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Mikayla Bump |
+| Assistant General Manager | AJ Orth, Kerrick Dougherty, Kiana Alexander, Taylor Courtney |
 | Assistant Stage Manager | Alexander Allen, Colyn W. Fiendel |
+| Associate Company Manager | Wes Haskell |
+| Associate General Manager | Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak |
+| Casting | Jason Thinger, Jim Carnahan |
+| Company Manager | Miguel Ortiz |
+| Digital Marketing | Situation Interactive |
+| General Manager | Architect Theatrical, Bespoke Theatricals, Kate Egan, Ryan Conway |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Briana Sanchez, Morgan Zysman, Rick Miramontez, Timmy Boyko |
 | Production Manager | Aurora Productions |
 | Production Props Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Julie DeVore, Lee Micklin, Rachel Sterner |

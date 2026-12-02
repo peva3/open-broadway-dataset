@@ -183,15 +183,30 @@ people:
       name: "The Royal Court Theatre"
       person_id: "pbp-theroyalcourttheatre"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Darcy Stephens"
       person_id: "21258"
+    - role: "advertising"
+      name: "Grey Advertising"
+      person_id: "42108"
     - role: "production stage manager"
       name: "Matthew Silver"
       person_id: "76773"
+    - role: "general manager"
+      name: "Steven M Levy"
+      person_id: "101681"
+    - role: "company manager"
+      name: "Victoria Stevenson"
+      person_id: "107317"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -201,6 +216,39 @@ people:
     - role: "Stage Manager"
       name: "Darcy Stephens"
       person_id: "21258"
+    - role: "U.S. Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Soloway/Levy Productions, Inc."
+      person_id: "pbp-solowaylevyproductionsinc"
+    - role: "Company Manager"
+      name: "Victoria Stevenson"
+      person_id: "107317"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Andy Shearer"
+      person_id: "4905"
+    - role: "Press Representative"
+      name: "Amy Nieporent"
+      person_id: "pbp-amynieporent"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "James Sapp"
+      person_id: "pbp-jamessapp"
+    - role: "Marketing"
+      name: "Pro-Marketing"
+      person_id: "pbp-promarketing"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -862,22 +910,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
 | Associate Producer | Charles Whitehead |
-| Company Manager | Victoria Stevenson |
-| General Manager | Soloway/Levy Productions, Inc. |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Pro-Marketing |
 | Original Producer | The Druid Theatre Company, The Royal Court Theatre |
-| Press Representative | Amy Nieporent, Andy Shearer, Chris Boneau, James Sapp, Susanne Tighe |
 | Producer | Atlantic Theater Company, Chase Mishkin, Julian Schlossberg, Leonard Soloway, Norma Langworthy, Randall L Wreghitt, Steven M Levy |
-| U.S. Casting | Bernard Telsey |
-| advertising | Grey Advertising |
 | associate producer | Charles Whitehead |
-| company manager | Victoria Stevenson |
-| general manager | Steven M Levy |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Boneau  Bryan Brown |
 | producer | Randall L Wreghitt |
 | producer (in association with) | Julian Schlossberg |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -886,9 +922,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Company Manager | Victoria Stevenson |
+| General Manager | Soloway/Levy Productions, Inc. |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Pro-Marketing |
+| Press Representative | Amy Nieporent, Andy Shearer, Chris Boneau, James Sapp, Susanne Tighe |
 | Production Manager | Arthur P Siccardi |
 | Production Stage Manager | Matthew Silver |
 | Stage Manager | Darcy Stephens |
+| U.S. Casting | Bernard Telsey |
+| advertising | Grey Advertising |
+| company manager | Victoria Stevenson |
+| general manager | Steven M Levy |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Boneau  Bryan Brown |
 | production manager | Arthur Siccardi |
 | production stage manager | Matthew Silver |
 | stage manager | Darcy Stephens |

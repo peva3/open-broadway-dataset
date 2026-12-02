@@ -1187,12 +1187,33 @@ people:
       name: "Rhoda Mayerson"
       person_id: "92386"
   crew:
+    - role: "associate company manager"
+      name: "Aliza Wassner"
+      person_id: "3635"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "press representative"
+      name: "Don Summa"
+      person_id: "24116"
     - role: "production stage manager"
       name: "Frank Lombardi"
       person_id: "35687"
     - role: "assistant stage manager"
       name: "Marisha Ploski"
       person_id: "74269"
+    - role: "general manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "company manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "assistant company manager"
+      name: "Tracy Geltman"
+      person_id: "106071"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -1202,6 +1223,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marisha Ploski"
       person_id: "74269"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "General Manager"
+      name: "Laura Green"
+      person_id: "64914"
+    - role: "Company Manager"
+      name: "Marc Borsak"
+      person_id: "71983"
+    - role: "Associate Company Manager"
+      name: "Aliza Wassner"
+      person_id: "3635"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Carrie Friedman"
+      person_id: "pbp-carriefriedman"
+    - role: "Promotions/Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Frank Lombardi"
       person_id: "35687"
@@ -1217,6 +1277,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Thomas J Gates"
       person_id: "104552"
+    - role: "Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "Company Manager"
+      name: "Aliza Wassner"
+      person_id: "3635"
+    - role: "Associate Company Manager"
+      name: "Tracy Geltman"
+      person_id: "106071"
+    - role: "Assistant Company Manager"
+      name: "Tracy Geltman"
+      person_id: "106071"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Alyssa Hart"
+      person_id: "pbp-alyssahart"
   orchestra:
     - instrument: "trombone"
       performer: "Birch Johnson"
@@ -4555,25 +4633,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Tracy Geltman |
-| Associate Company Manager | Aliza Wassner, Tracy Geltman |
 | Associate Producer | Aspen Group, Daniel C Staton, Rhoda Mayerson |
-| Casting | Bernard Telsey, Craig Burns |
-| Company Manager | Aliza Wassner, Marc Borsak, Sammy Ledbetter |
-| General Manager | Laura Green, Richard Frankel Productions |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Press Representative | Alyssa Hart, Carrie Friedman, Don Summa, Richard Kornberg, Rick Miramontez, Tom D'Ambrosio |
 | Producer | Adam Epstein, Douglas L. Meyer, Elan McAllister, Frederic H Mayerson, James D Stern, Margo Lion, New Line Cinema, Rick Steiner, Sports and Entertainment Limited, The Gordon/Frost Organization, The RFBV Group |
-| Promotions/Marketing | TMG - The Marketing Group |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Tracy Geltman |
-| associate company manager | Aliza Wassner |
 | associate producer | Daniel C Staton |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Sammy Ledbetter |
-| general manager | Richard Frankel Productions |
-| press representative | Don Summa |
 | producer | Tom Viertel |
 | producer (in association with) | Morton Swinsky |
 
@@ -4581,10 +4643,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Tracy Geltman |
 | Assistant Stage Manager | Jason Brouillard, Marisha Ploski, Thomas J Gates |
+| Associate Company Manager | Aliza Wassner, Tracy Geltman |
+| Casting | Bernard Telsey, Craig Burns |
+| Company Manager | Aliza Wassner, Marc Borsak, Sammy Ledbetter |
+| General Manager | Laura Green, Richard Frankel Productions |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Press Representative | Alyssa Hart, Carrie Friedman, Don Summa, Richard Kornberg, Rick Miramontez, Tom D'Ambrosio |
 | Production Stage Manager | Frank Lombardi, Lois Griffing, Steven Beckler |
+| Promotions/Marketing | TMG - The Marketing Group |
 | Stage Manager | J Philip Bassett, Marisha Ploski |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Tracy Geltman |
 | assistant stage manager | Marisha Ploski |
+| associate company manager | Aliza Wassner |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Sammy Ledbetter |
+| general manager | Richard Frankel Productions |
+| press representative | Don Summa |
 | production stage manager | Frank Lombardi |
 
 ## Orchestra

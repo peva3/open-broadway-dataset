@@ -307,6 +307,12 @@ people:
       name: "Mandy Greenfield"
       person_id: "71853"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Florie Seery"
+      person_id: "34349"
     - role: "MTC Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
@@ -322,6 +328,39 @@ people:
     - role: "Stage Manager"
       name: "Kathryn L McKee"
       person_id: "62646"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Additional Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "MTC Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Company Manager"
+      name: "Erin Moeller"
+      person_id: "31384"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -689,20 +728,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | Telsey + Company |
-| Advertising | SpotCo |
-| Casting | Caparelliotis Casting |
-| Company Manager | Erin Moeller |
-| General Press Representative | Aperture Public Relations |
 | MTC Artistic Line Producer | Lisa McNulty |
 | MTC Artistic Producer | Mandy Greenfield |
-| MTC Associate General Manager | Lindsey Sag |
 | MTC Executive Producer | Barry Grove |
-| MTC General Manager | Florie Seery |
-| Press Representative | Aaron Meier, Chris Boneau, Emily Meagher, Michelle Farabaugh |
 | Producer | Manhattan+Theatre+Club |
-| general manager | Florie Seery |
-| general press representative | Boneau  Bryan Brown |
 | producer | Manhattan+Theatre+Club |
 | producer (by special arrangement with) | Frederick Zollo, The Shubert Organization |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
@@ -712,11 +741,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Telsey + Company |
+| Advertising | SpotCo |
+| Casting | Caparelliotis Casting |
+| Company Manager | Erin Moeller |
+| General Press Representative | Aperture Public Relations |
 | MTC Assistant Production Manager | Steven Dalton |
+| MTC Associate General Manager | Lindsey Sag |
 | MTC Associate Production Manager | Bethany Weinstein Stewert |
+| MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |
+| Press Representative | Aaron Meier, Chris Boneau, Emily Meagher, Michelle Farabaugh |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Kathryn L McKee |
+| general manager | Florie Seery |
+| general press representative | Boneau  Bryan Brown |
 
 ## Orchestra
 

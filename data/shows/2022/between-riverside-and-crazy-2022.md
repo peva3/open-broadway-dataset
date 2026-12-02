@@ -221,6 +221,15 @@ people:
       name: "Atlantic Theater Company"
       person_id: "pbp-atlantictheatercompany"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "Casting"
+      name: "Karyn Casl"
+      person_id: "pbp-karyncasl"
     - role: "Production Manager"
       name: "Kyrie Bayles"
       person_id: "pbp-kyriebayles"
@@ -233,6 +242,33 @@ people:
     - role: "Production Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "General Manager"
+      name: "Chris McGinnis"
+      person_id: "pbp-chrismcginnis"
+    - role: "Associate General Manager"
+      name: "Connor Davis"
+      person_id: "pbp-connordavis"
+    - role: "Company Manager"
+      name: "Ashlyn Smith"
+      person_id: "pbp-ashlynsmith"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Lauren Duffy"
+      person_id: "pbp-laurenduffy"
+    - role: "Press Representative"
+      name: "Emma Bird"
+      person_id: "pbp-emmabird"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -504,20 +540,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Associate General Manager | Connor Davis |
-| Casting | Karyn Casl, The Telsey Office, William Cantler |
-| Company Manager | Ashlyn Smith |
-| General Manager | Chris McGinnis |
-| General Press Representative | Polk &amp; Co. |
 | Original Producer | Atlantic Theater Company |
-| Press Representative | Emma Bird, Lauren Duffy, Matt Polk, Tom D'Ambrosio |
 | Producer | Second Stage Theater |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Associate General Manager | Connor Davis |
+| Casting | Karyn Casl, The Telsey Office, William Cantler |
+| Company Manager | Ashlyn Smith |
+| General Manager | Chris McGinnis |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Emma Bird, Lauren Duffy, Matt Polk, Tom D'Ambrosio |
 | Production Manager | Kyrie Bayles |
 | Production Props Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | John C. Moore |

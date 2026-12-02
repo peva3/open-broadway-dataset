@@ -467,15 +467,30 @@ people:
       name: "Elizabeth I McCann"
       person_id: "29619"
   crew:
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
     - role: "assistant stage manager"
       name: "Andrew Feigin"
       person_id: "4695"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "Maureen F Gibson"
       person_id: "77067"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "company manager"
+      name: "Robb Lady"
+      person_id: "93637"
     - role: "production stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
@@ -485,6 +500,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andrew Feigin"
       person_id: "4695"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Company Manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -752,17 +785,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Amy Schecter, Stuart Howard |
-| Company Manager | Robb Lady |
-| General Manager | Ralph Roseman |
-| General Press Representative | Jeffrey Richards |
 | Producer | Charlene Nederlander, Daryl Roth, Elizabeth I McCann, James M Nederlander, Terry Allen Kramer |
-| advertising | Inc. Serino Coyne |
-| casting | Amy Schecter |
-| company manager | Robb Lady |
-| general manager | Ralph Roseman |
-| general press representative | Jeffrey Richards Associates |
 | producer | Daryl Roth |
 | producer (in association with) | Charles Suisman |
 
@@ -770,10 +793,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Andrew Feigin |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Robb Lady |
+| General Manager | Ralph Roseman |
+| General Press Representative | Jeffrey Richards |
 | Production Stage Manager | Robert Bennett |
 | Stage Manager | Maureen F Gibson |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Andrew Feigin |
+| casting | Amy Schecter |
+| company manager | Robb Lady |
+| general manager | Ralph Roseman |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Maureen F Gibson |
 

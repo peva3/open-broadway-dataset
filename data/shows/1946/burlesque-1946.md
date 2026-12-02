@@ -255,12 +255,30 @@ people:
       name: "Jean Dalrymple"
       person_id: "53503"
   crew:
+    - role: "company manager"
+      name: "Arthur Singer"
+      person_id: "7308"
+    - role: "press representative"
+      name: "Marian Graham"
+      person_id: "73202"
     - role: "stage manager"
       name: "Norman Morgan"
       person_id: "85459"
+    - role: "general manager"
+      name: "Rex Connor"
+      person_id: "92310"
     - role: "Stage Manager"
       name: "Norman Morgan"
       person_id: "85459"
+    - role: "General Manager"
+      name: "Rex Connor"
+      person_id: "92310"
+    - role: "Company Manager"
+      name: "Arthur Singer"
+      person_id: "7308"
+    - role: "Press Representative"
+      name: "Marian Graham"
+      person_id: "73202"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -446,20 +464,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Arthur Singer |
-| General Manager | Rex Connor |
-| Press Representative | Marian Graham |
 | Producer | Jean Dalrymple |
-| company manager | Arthur Singer |
-| general manager | Rex Connor |
-| press representative | Marian Graham |
 | producer | Jean Dalrymple |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Arthur Singer |
+| General Manager | Rex Connor |
+| Press Representative | Marian Graham |
 | Stage Manager | Norman Morgan |
+| company manager | Arthur Singer |
+| general manager | Rex Connor |
+| press representative | Marian Graham |
 | stage manager | Norman Morgan |
 
 ## Orchestra

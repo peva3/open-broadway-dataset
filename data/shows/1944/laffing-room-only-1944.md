@@ -1090,15 +1090,33 @@ people:
     - role: "assistant stage manager"
       name: "Cliff Crist"
       person_id: "19027"
+    - role: "company manager"
+      name: "George Leffler"
+      person_id: "39024"
     - role: "stage manager"
       name: "Henning Irgens"
       person_id: "45885"
+    - role: "press representative"
+      name: "Stanley Seiden"
+      person_id: "100949"
     - role: "Stage Manager"
       name: "Henning Irgens"
       person_id: "45885"
     - role: "Assistant Stage Manager"
       name: "Cliff Crist"
       person_id: "19027"
+    - role: "Company Manager"
+      name: "George Leffler"
+      person_id: "39024"
+    - role: "Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
+    - role: "Press Representative"
+      name: "Joe Flynn"
+      person_id: "56318"
+    - role: "Press Representative"
+      name: "Stanley Seiden"
+      person_id: "100949"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1386,11 +1404,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | George Leffler |
-| Press Representative | CP Greneker, Joe Flynn, Stanley Seiden |
 | Producer | Chic Johnson, Messrs Shubert, Ole Olsen |
-| company manager | George Leffler |
-| press representative | Stanley Seiden |
 | producer | Ole Olsen |
 
 ## Stage Crew
@@ -1398,8 +1412,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Cliff Crist |
+| Company Manager | George Leffler |
+| Press Representative | CP Greneker, Joe Flynn, Stanley Seiden |
 | Stage Manager | Henning Irgens |
 | assistant stage manager | Cliff Crist |
+| company manager | George Leffler |
+| press representative | Stanley Seiden |
 | stage manager | Henning Irgens |
 
 ## Orchestra

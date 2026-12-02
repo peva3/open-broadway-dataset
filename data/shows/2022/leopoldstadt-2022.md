@@ -584,6 +584,15 @@ people:
       name: "Richard Winkler/Alan Shorr"
       person_id: "pbp-richardwinkleralanshorr"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Maureen Kelleher"
+      person_id: "pbp-maureenkelleher"
+    - role: "UK Casting"
+      name: "Amy Ball"
+      person_id: "4335"
     - role: "UK Production Manager"
       name: "Paul Hennessy"
       person_id: "pbp-paulhennessy"
@@ -602,6 +611,27 @@ people:
     - role: "Production Properties"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "Company Manager"
+      name: "Brittany Weber"
+      person_id: "pbp-brittanyweber"
+    - role: "Associate Company Manager"
+      name: "Carrie Jablansky"
+      person_id: "pbp-carriejablansky"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Angela Yamarone"
+      person_id: "pbp-angelayamarone"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1311,23 +1341,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Associate Company Manager | Carrie Jablansky |
-| Casting | Jim Carnahan, Maureen Kelleher |
-| Company Manager | Brittany Weber |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Angela Yamarone, Michelle Farabaugh |
 | Producer | Brad Edgerton, Brian Spector/Judith Seinfeld, Burnt Umber Productions, Cue to Cue Productions, Delman Sloan, Dodge Hall Productions/Waverly Productions, Eilene Davidson, Gavin Kalin, Harris Rubin Productions, Heni Koenigsberg/Wendy Federman, Hunter Arnold, Iris Smith, Jamie deRoy/Catherine Adler, Lorne Michaels, Mallory Factor &amp; Rupert Gavin, No Guarantees Productions, Patrick Gracey, Ricardo Hornos/Robert Tichio, Richard Winkler/Alan Shorr, Robert Nederlander, Jr., Roy Furman, Sanford Robertson, Sonia Friedman Productions, Stephanie P McClelland, Thomas S. Perakos/Stephanie Kramer |
-| UK Casting | Amy Ball |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
 | Assistant Stage Manager | Daryl A. Laurenza, Norman Anthony Small |
+| Associate Company Manager | Carrie Jablansky |
+| Casting | Jim Carnahan, Maureen Kelleher |
+| Company Manager | Brittany Weber |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Angela Yamarone, Michelle Farabaugh |
 | Production Properties | Andrew Diaz |
 | Production Stage Manager | Martha Donaldson |
 | Stage Manager | Lisa Buxbaum |
+| UK Casting | Amy Ball |
 | UK Production Manager | Paul Hennessy |
 
 ## Orchestra

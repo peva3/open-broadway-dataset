@@ -261,18 +261,60 @@ people:
       name: "Barry Grove"
       person_id: "8536"
   crew:
+    - role: "press associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denise Cooper"
+      person_id: "22954"
     - role: "production stage manager"
       name: "Ed Fitzgerald"
       person_id: "26559"
+    - role: "mtc general manager"
+      name: "Harold Wolpert"
+      person_id: "43485"
     - role: "stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
+    - role: "casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
     - role: "Production Stage Manager"
       name: "Ed Fitzgerald"
       person_id: "26559"
     - role: "Stage Manager"
       name: "James FitzSimmons"
       person_id: "51515"
+    - role: "MTC General Manager"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - role: "MTC Associate General Manager"
+      name: "Gilbert Medina"
+      person_id: "pbp-gilbertmedina"
+    - role: "Company Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Karalee Dawn"
+      person_id: "pbp-karaleedawn"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -507,27 +549,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Denise Cooper |
-| General Press Representative | Aperture Public Relations |
-| MTC Associate General Manager | Gilbert Medina |
 | MTC Executive Producer | Barry Grove |
-| MTC General Manager | Harold Wolpert |
-| Press Representative | Aaron Meier, Chris Boneau, Jim Byk, Karalee Dawn |
 | Producer | Manhattan+Theatre+Club |
-| casting | Nancy Piccione |
-| company manager | Denise Cooper |
-| mtc general manager | Harold Wolpert |
-| press associate | Aaron Meier |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Denise Cooper |
+| General Press Representative | Aperture Public Relations |
+| MTC Associate General Manager | Gilbert Medina |
+| MTC General Manager | Harold Wolpert |
+| Press Representative | Aaron Meier, Chris Boneau, Jim Byk, Karalee Dawn |
 | Production Stage Manager | Ed Fitzgerald |
 | Stage Manager | James FitzSimmons |
+| casting | Nancy Piccione |
+| company manager | Denise Cooper |
+| mtc general manager | Harold Wolpert |
+| press associate | Aaron Meier |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Ed Fitzgerald |
 | stage manager | James FitzSimmons |
 

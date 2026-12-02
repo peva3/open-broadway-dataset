@@ -269,12 +269,21 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "company manager"
+      name: "Lynn Landis"
+      person_id: "70447"
     - role: "stage manager"
       name: "Mark Baltazar"
       person_id: "74571"
+    - role: "lct general press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -284,6 +293,15 @@ people:
     - role: "Stage Manager"
       name: "Mark Baltazar"
       person_id: "74571"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Company Manager"
+      name: "Lynn Landis"
+      person_id: "70447"
+    - role: "LCT General Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra:
     - instrument: "bass"
       performer: "Michael Goetz"
@@ -572,14 +590,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Lynn Landis |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Merle Debuskey |
 | Producer | Lincoln Center Theater |
-| company manager | Lynn Landis |
-| lct general manager | Steven C Callahan |
-| lct general press agent | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -587,9 +599,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lynn Landis |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Michael Ritchie |
 | Stage Manager | Mark Baltazar |
+| company manager | Lynn Landis |
+| lct general manager | Steven C Callahan |
+| lct general press agent | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Michael F Ritchie |
 | stage manager | Mark Baltazar |

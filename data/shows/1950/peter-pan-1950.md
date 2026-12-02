@@ -463,6 +463,9 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
     - role: "assistant stage manager"
       name: "Kenneth Utt"
       person_id: "63467"
@@ -472,6 +475,9 @@ people:
     - role: "stage manager"
       name: "Phil Stein"
       person_id: "89631"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -481,6 +487,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kenneth Utt"
       person_id: "89528"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -803,11 +821,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Al Goldin |
-| Press Representative | Arthur Cantor, Walter Alford, William Fields |
 | Producer | Peter Lawrence, Roger L Stevens, The Shubert Organization |
-| general manager | Al Goldin |
-| press representative | William Fields |
 | producer | R L Stevens |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -816,9 +830,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Kenneth Utt |
+| General Manager | Al Goldin |
+| Press Representative | Arthur Cantor, Walter Alford, William Fields |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Phil Stein |
 | assistant stage manager | Kenneth Utt |
+| general manager | Al Goldin |
+| press representative | William Fields |
 | production stage manager | Mortimer Halpern |
 | stage manager | Phil Stein |
 

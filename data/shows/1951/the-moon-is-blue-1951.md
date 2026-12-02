@@ -103,12 +103,27 @@ people:
       name: "Richard Meyers"
       person_id: "92984"
   crew:
+    - role: "general manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
     - role: "stage manager"
       name: "John Effrat"
       person_id: "57372"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Stage Manager"
       name: "John Effrat"
       person_id: "57372"
+    - role: "General Manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -635,11 +650,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Chandos Sweet |
-| Press Representative | Frank Goodman, Richard Maney |
 | Producer | Richard Aldrich, Richard Meyers |
-| general manager | Chandos Sweet |
-| press representative | Richard Maney |
 | producer | Richard Meyers |
 | producer (in association with) | Julius Fleischmann |
 
@@ -647,7 +658,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Chandos Sweet |
+| Press Representative | Frank Goodman, Richard Maney |
 | Stage Manager | John Effrat |
+| general manager | Chandos Sweet |
+| press representative | Richard Maney |
 | stage manager | John Effrat |
 
 ## Orchestra

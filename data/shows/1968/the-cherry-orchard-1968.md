@@ -243,6 +243,9 @@ people:
     - role: "stage manager"
       name: "Harley Hackett"
       person_id: "43184"
+    - role: "press representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
     - role: "Stage Manager"
       name: "George Darveris"
       person_id: "38575"
@@ -252,6 +255,9 @@ people:
     - role: "Stage Manager"
       name: "Harley Hackett"
       person_id: "43184"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -411,16 +417,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Reginald Denenholz |
 | Producer | APA Phoenix Repertory Company |
-| press representative | Reginald Denenholz |
 | producer | APA Phoenix Repertory Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Reginald Denenholz |
 | Stage Manager | Dan Bly, George Darveris, Harley Hackett |
+| press representative | Reginald Denenholz |
 | stage manager | Harley Hackett |
 
 ## Orchestra

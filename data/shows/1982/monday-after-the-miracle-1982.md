@@ -182,12 +182,27 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "general press representative"
+      name: "David LeShay"
+      person_id: "21971"
+    - role: "casting"
+      name: "Jeremy Ritzer"
+      person_id: "54749"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
     - role: "stage manager"
       name: "Laura deBuys"
       person_id: "65041"
     - role: "assistant stage manager"
       name: "Paul Haggard"
       person_id: "87665"
+    - role: "associate general manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
@@ -200,6 +215,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Paul Haggard"
       person_id: "87665"
+    - role: "Casting"
+      name: "Howard Feuer"
+      person_id: "47405"
+    - role: "Casting"
+      name: "Jeremy Ritzer"
+      person_id: "54749"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Associate General Manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "Associate General Manager"
+      name: "Steven E Goldstein"
+      person_id: "101640"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "David LeShay"
+      person_id: "21971"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -357,27 +405,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Don Josephson |
-| Associate General Manager | Peter T Kulok, Steven E Goldstein |
-| Casting | Howard Feuer, Jeremy Ritzer |
-| General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Producer | Raymond Katz, Sandy Gallin, The John F. Kennedy Center for the Performing Arts |
-| advertising | Ash  LeDonne |
-| associate general manager | Peter T Kulok |
-| casting | Jeremy Ritzer |
-| general manager | Joseph Harris |
-| general press representative | David LeShay |
 | producer | Raymond Katz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Don Josephson |
 | Assistant Stage Manager | Paul Haggard |
+| Associate General Manager | Peter T Kulok, Steven E Goldstein |
+| Casting | Howard Feuer, Jeremy Ritzer |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Laura deBuys |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Paul Haggard |
+| associate general manager | Peter T Kulok |
+| casting | Jeremy Ritzer |
+| general manager | Joseph Harris |
+| general press representative | David LeShay |
 | production stage manager | Susie Cordon |
 | stage manager | Laura deBuys |
 

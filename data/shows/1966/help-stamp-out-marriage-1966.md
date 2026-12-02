@@ -123,12 +123,21 @@ people:
       name: "Don Herbert"
       person_id: "23989"
   crew:
+    - role: "press representative"
+      name: "Joe Wolhandler"
+      person_id: "56553"
     - role: "stage manager"
       name: "Wallace Engelhardt"
       person_id: "108820"
     - role: "Stage Manager"
       name: "Wallace Engelhardt"
       person_id: "108820"
+    - role: "Press Representative"
+      name: "Joe Wolhandler"
+      person_id: "56553"
+    - role: "Press Representative"
+      name: "Marianne MacKay"
+      person_id: "73284"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -258,16 +267,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Joe Wolhandler, Marianne MacKay |
 | Producer | Don Herbert, Peter Bridge, The Theatre Guild |
-| press representative | Joe Wolhandler |
 | producer | Don Herbert |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Joe Wolhandler, Marianne MacKay |
 | Stage Manager | Wallace Engelhardt |
+| press representative | Joe Wolhandler |
 | stage manager | Wallace Engelhardt |
 
 ## Orchestra

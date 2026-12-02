@@ -499,12 +499,36 @@ people:
       name: "American Conservatory Theatre"
       person_id: "pbp-americanconservatorytheatre"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "associate general manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "company manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "marketing"
+      name: "Margery Singer"
+      person_id: "72795"
     - role: "stage manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "general manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "press associate"
+      name: "Susanne Tighe"
+      person_id: "102256"
     - role: "assistant stage manager"
       name: "Tamlyn Freund"
       person_id: "103013"
+    - role: "assistant company manager"
+      name: "Thia Calloway"
+      person_id: "104296"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -514,6 +538,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tamlyn Freund"
       person_id: "103013"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Company Manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "Assistant Company Manager"
+      name: "Thia Calloway"
+      person_id: "104296"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Jim Sapp"
+      person_id: "55552"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "guitar / banjo"
       performer: "Andy Schwartz"
@@ -1105,27 +1165,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Thia Calloway |
 | Associate Producer | Kevin C Whitman |
-| Casting | Jay Binder |
-| Company Manager | Kimberly Kelley |
 | Dodger Endemol Theatricals Lead Producer | Matt Olin |
-| General Manager | Florie Seery, Stuart Thompson |
-| General Press Representative | Aperture Public Relations |
-| Marketing Consultant | Margery Singer |
 | Original Producer | American Conservatory Theatre |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Jim Sapp, Susanne Tighe |
 | Producer | Bill Haber, Endemol Theatre Productions, Hal Luftig, Lauren Mitchell, Richard Samson, Robert Gailus |
-| assistant company manager | Thia Calloway |
-| associate general manager | Florie Seery |
 | associate producer | Kevin C Whitman |
-| casting | Jay Binder |
-| company manager | Kimberly Kelley |
-| general manager | Stuart Thompson |
-| marketing | Margery Singer |
-| press associate | Susanne Tighe |
-| press representative | Boneau  Bryan Brown |
 | producer | Dodger Endemol Theatricals |
 | producer (in association with) | Bill Haber |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1134,10 +1178,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Thia Calloway |
 | Assistant Stage Manager | Tamlyn Freund |
+| Casting | Jay Binder |
+| Company Manager | Kimberly Kelley |
+| General Manager | Florie Seery, Stuart Thompson |
+| General Press Representative | Aperture Public Relations |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Jim Sapp, Susanne Tighe |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Rolt Smith |
+| assistant company manager | Thia Calloway |
 | assistant stage manager | Tamlyn Freund |
+| associate general manager | Florie Seery |
+| casting | Jay Binder |
+| company manager | Kimberly Kelley |
+| general manager | Stuart Thompson |
+| marketing | Margery Singer |
+| press associate | Susanne Tighe |
+| press representative | Boneau  Bryan Brown |
 | stage manager | Rolt Smith |
 
 ## Orchestra

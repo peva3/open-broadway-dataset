@@ -130,9 +130,21 @@ people:
     - role: "stage manager"
       name: "Edward McHugh"
       person_id: "28128"
+    - role: "general manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "press representative"
+      name: "Willard Keefe"
+      person_id: "110103"
     - role: "Stage Manager"
       name: "Edward McHugh"
       person_id: "28128"
+    - role: "General Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -263,11 +275,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Peter Davis |
-| Press Representative | Willard Keefe |
 | Producer | Victor Payne Jennings |
-| general manager | Peter Davis |
-| press representative | Willard Keefe |
 | producer | Victor Payne Jennings |
 | producer (in association with) | Arthur Hopkins |
 
@@ -275,7 +283,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Peter Davis |
+| Press Representative | Willard Keefe |
 | Stage Manager | Edward McHugh |
+| general manager | Peter Davis |
+| press representative | Willard Keefe |
 | stage manager | Edward McHugh |
 
 ## Orchestra

@@ -586,9 +586,24 @@ people:
     - role: "stage manager"
       name: "Bernard Hart"
       person_id: "9612"
+    - role: "company manager"
+      name: "John H Potter"
+      person_id: "57625"
     - role: "general stage manager"
       name: "John Kennedy"
       person_id: "57874"
+    - role: "press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "casting"
+      name: "Myra Hampton Streger"
+      person_id: "83130"
     - role: "assistant stage manager"
       name: "Ward Tallmon"
       person_id: "109443"
@@ -607,6 +622,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ward Tallmon"
       person_id: "109443"
+    - role: "Casting"
+      name: "Myra Hampton Streger"
+      person_id: "83130"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Company Manager"
+      name: "John H Potter"
+      person_id: "57625"
+    - role: "Press"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "Press"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra:
     - instrument: "assistant to mr. horner"
       performer: "Lester Polakov"
@@ -901,28 +934,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Casting | Myra Hampton Streger |
-| Company Manager | John H Potter |
-| General Manager | Morris Jacobs |
-| Press | Ben Kornzweig, John Peter Toohey |
 | Producer | Sam H Harris |
-| advertising | Lawrence Weiner |
-| casting | Myra Hampton Streger |
-| company manager | John H Potter |
-| general manager | Morris Jacobs |
-| press representative | John Peter Toohey |
 | producer | Sam H Harris |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Frank Spencer, John McCahill, Ward Tallmon |
+| Casting | Myra Hampton Streger |
+| Company Manager | John H Potter |
+| General Manager | Morris Jacobs |
 | General Stage Manager | E John Kennedy |
+| Press | Ben Kornzweig, John Peter Toohey |
 | Stage Manager | Bernard Hart |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Ward Tallmon |
+| casting | Myra Hampton Streger |
+| company manager | John H Potter |
+| general manager | Morris Jacobs |
 | general stage manager | John Kennedy |
+| press representative | John Peter Toohey |
 | stage manager | Bernard Hart |
 
 ## Orchestra

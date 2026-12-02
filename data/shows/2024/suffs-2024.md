@@ -535,6 +535,12 @@ people:
       name: "Bryan McCaffrey"
       person_id: "pbp-bryanmccaffrey"
   crew:
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "Casting"
+      name: "Kate Murray"
+      person_id: "pbp-katemurray"
     - role: "Production Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
@@ -550,6 +556,54 @@ people:
     - role: "Production Props"
       name: "Denise J. Grillo"
       person_id: "pbp-denisejgrillo"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Associate General Manager"
+      name: "Susie Brant"
+      person_id: "pbp-susiebrant"
+    - role: "Company Manager"
+      name: "Jenny Peek"
+      person_id: "pbp-jennypeek"
+    - role: "General Press Representative"
+      name: "Rubenstein"
+      person_id: "pbp-rubenstein"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Nicole Suder"
+      person_id: "pbp-nicolesuder"
+    - role: "Press Representative"
+      name: "Marta Gryb"
+      person_id: "pbp-martagryb"
+    - role: "Press Representative"
+      name: "Andy Jacobson"
+      person_id: "pbp-andyjacobson"
+    - role: "Press Representative"
+      name: "Anna Chichester"
+      person_id: "pbp-annachichester"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing Supervisor"
+      name: "Brand Nexus"
+      person_id: "pbp-brandnexus"
+    - role: "Marketing Supervisor"
+      name: "Michele Groner"
+      person_id: "pbp-michelegroner"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Associate General Manager"
+      name: "Jessica Fried"
+      person_id: "55162"
+    - role: "Assistant General Manager"
+      name: "Adam First"
+      person_id: "pbp-adamfirst"
   orchestra:
     - instrument: "Keyboard 2"
       performer: "Andrea Grody"
@@ -1376,12 +1430,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Miranda Gohh, Morgan Steward |
+| Co-Producer | 16 Sunset Productions, Alissandra Aronow/Wandi Productions, Allison Rubler, Ari Conte, Brian Spector, Bryan McCaffrey, Burkhardt Jones Productions/Adam Cohen, Candy Spelling, Christin Brecher, Chutzpah Productions, Craig Balsam/Jennifer Kroman, Cue to Cue Productions, David Carroll, Edward Walson, Erica Lynn Schwartz, Funroe Productions/Kim Khoury, Jennifer Friedland, John Gore Organization, Judith Teel Davis &amp; Joe Carroll, Julie Cohen, Kevin Ryan &amp; Diane Scott Carter, Laura Lonergan, Louise L. Gund, Lynne &amp; Marvin Garelick, Michelle Noh/Todd B. Rubin, Morgan Steward, Nederlander Presentations Inc, Needle Productions/Oddly Specific Productions, Nothing Ventured Productions, Peter May, Phenomenal Media &amp; Meena Harris, Renee Ring &amp; Paul Zofnass, Rose Maxi, Roy Furman, Sally Martin, Sanford Robertson, Seaview/Level Forward, Sheri Clark Henriksen/Robert Tichio, Six Point Productions/Theatre Nerd Productions, Soto Productions/The Cohn Sisters, Stanley S. Shuman/Marcie Hermelin Orley, Stone Arch Theatricals/Mayer Productions, The Broadway Investor's Club, The Mehiels, The Shubert Organization, Theatre Producers of Color, Tom and Michael D’Angora, True Story Productions, Vasi Laurence/Nick Padgett, Vibecke Dahle Dellapolla/Samantha Squeri, Walport Productions, Xan Weiser/Matters of the Art, Zuckerberg/Segal |
+| Producer | Hillary Rodham Clinton, Jill Furman, Malala Yousafzai, Rachel Sussman, The Public Theater |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
 | Assistant General Manager | Adam First |
+| Assistant Stage Manager | Jessie Moore, Matthew Kurtis Lutz |
 | Associate General Manager | Jessica Fried, Susie Brant |
-| Associate Producer | Miranda Gohh, Morgan Steward |
 | Casting | Heidi Griffiths, Kate Murray |
-| Co-Producer | 16 Sunset Productions, Alissandra Aronow/Wandi Productions, Allison Rubler, Ari Conte, Brian Spector, Bryan McCaffrey, Burkhardt Jones Productions/Adam Cohen, Candy Spelling, Christin Brecher, Chutzpah Productions, Craig Balsam/Jennifer Kroman, Cue to Cue Productions, David Carroll, Edward Walson, Erica Lynn Schwartz, Funroe Productions/Kim Khoury, Jennifer Friedland, John Gore Organization, Judith Teel Davis &amp; Joe Carroll, Julie Cohen, Kevin Ryan &amp; Diane Scott Carter, Laura Lonergan, Louise L. Gund, Lynne &amp; Marvin Garelick, Michelle Noh/Todd B. Rubin, Morgan Steward, Nederlander Presentations Inc, Needle Productions/Oddly Specific Productions, Nothing Ventured Productions, Peter May, Phenomenal Media &amp; Meena Harris, Renee Ring &amp; Paul Zofnass, Rose Maxi, Roy Furman, Sally Martin, Sanford Robertson, Seaview/Level Forward, Sheri Clark Henriksen/Robert Tichio, Six Point Productions/Theatre Nerd Productions, Soto Productions/The Cohn Sisters, Stanley S. Shuman/Marcie Hermelin Orley, Stone Arch Theatricals/Mayer Productions, The Broadway Investor's Club, The Mehiels, The Shubert Organization, Theatre Producers of Color, Tom and Michael D’Angora, True Story Productions, Vasi Laurence/Nick Padgett, Vibecke Dahle Dellapolla/Samantha Squeri, Walport Productions, Xan Weiser/Matters of the Art, Zuckerberg/Segal |
 | Company Manager | Jenny Peek |
 | Digital Marketing | Situation Interactive |
 | General Manager | 101 Productions, Ltd. |
@@ -1389,13 +1450,6 @@ No guest appearances recorded.
 | Marketing | SpotCo |
 | Marketing Supervisor | Brand Nexus, Michele Groner |
 | Press Representative | Amy Jacobs, Andy Jacobson, Anna Chichester, Marta Gryb, Nicole Suder |
-| Producer | Hillary Rodham Clinton, Jill Furman, Malala Yousafzai, Rachel Sussman, The Public Theater |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Jessie Moore, Matthew Kurtis Lutz |
 | Production Props | Denise J. Grillo |
 | Production Stage Manager | Lisa Iacucci |
 | Stage Manager | David Lurie-Perret |

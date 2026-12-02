@@ -147,9 +147,24 @@ people:
       name: "FDM Productions"
       person_id: "33352"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Craig Jacobs"
       person_id: "19971"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "casting"
+      name: "Mary Colquhoun"
+      person_id: "75677"
+    - role: "company manager"
+      name: "Roger Gindi"
+      person_id: "95384"
     - role: "stage manager"
       name: "Trey Hunt"
       person_id: "106155"
@@ -159,6 +174,21 @@ people:
     - role: "Stage Manager"
       name: "Trey Hunt"
       person_id: "106155"
+    - role: "Casting"
+      name: "Mary Colquhoun"
+      person_id: "75677"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "Roger Alan Gindi"
+      person_id: "95340"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -317,25 +347,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Mary Colquhoun |
-| Company Manager | Roger Alan Gindi |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | FDM Productions, Warner Theatre Productions, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Mary Colquhoun |
-| company manager | Roger Gindi |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Jeffrey Richards Associates |
 | producer | FDM Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Mary Colquhoun |
+| Company Manager | Roger Alan Gindi |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Craig Jacobs |
 | Stage Manager | Trey Hunt |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Mary Colquhoun |
+| company manager | Roger Gindi |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Craig Jacobs |
 | stage manager | Trey Hunt |
 

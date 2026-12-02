@@ -794,15 +794,33 @@ people:
       name: "Valerie Gordon"
       person_id: "106597"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "stage manager"
       name: "Brian Meister"
       person_id: "12913"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
+    - role: "press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -815,12 +833,69 @@ people:
     - role: "Stage Manager"
       name: "Mindy Farbrother"
       person_id: "pbp-mindyfarbrother"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "General Manager"
+      name: "R. Tyler Gatchell, Jr."
+      person_id: "pbp-rtylergatchelljr"
+    - role: "General Manager"
+      name: "Peter Neufeld"
+      person_id: "89354"
+    - role: "Associate General Manager"
+      name: "Nina Lannan"
+      person_id: "84947"
+    - role: "Assistant to the General Manager"
+      name: "Wendy Orshan"
+      person_id: "109704"
+    - role: "Company Manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "Assistant Company Manager"
+      name: "Diana L Fairbanks"
+      person_id: "23290"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Press Representative"
+      name: "Erin Dunn"
+      person_id: "pbp-erindunn"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "John J Bonanni"
       person_id: "57788"
     - role: "Stage Manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "Company Manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "Company Manager"
+      name: "Richard Biederman"
+      person_id: "92525"
+    - role: "Company Manager"
+      name: "Frank Lott"
+      person_id: "35692"
+    - role: "Company Manager"
+      name: "Susan Bristow"
+      person_id: "pbp-susanbristow"
+    - role: "Assistant Company Manager"
+      name: "Percy Gibson"
+      person_id: "88855"
+    - role: "Assistant Company Manager"
+      name: "Sean Free"
+      person_id: "99131"
   orchestra:
     - instrument: "Keyboards"
       performer: "Pam Drews Phillips"
@@ -2710,33 +2785,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Diana L Fairbanks, Percy Gibson, Sean Free |
-| Assistant to the General Manager | Wendy Orshan |
-| Associate General Manager | Nina Lannan |
 | Associate Producer | Richard Godwin, Valerie Gordon |
-| Casting | Hughes / Moss Casting |
-| Company Manager | Abbie M Strassler, David Auster, Frank Lott, Richard Biederman, Susan Bristow |
-| General Manager | Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
-| General Press Representative | Bill Evans &amp; Associates |
-| Press Representative | Erin Dunn, Jim Randolph, Susan L Schulman |
 | Producer | Elizabeth Williams, Roger Horchow |
-| advertising | Inc. Serino Coyne |
 | associate producer | Valerie Gordon |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Abbie M Strassler |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Bill Evans +Associates |
-| press representative | Susan L Schulman |
 | producer | Elizabeth Williams |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Diana L Fairbanks, Percy Gibson, Sean Free |
+| Assistant to the General Manager | Wendy Orshan |
+| Associate General Manager | Nina Lannan |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Abbie M Strassler, David Auster, Frank Lott, Richard Biederman, Susan Bristow |
+| General Manager | Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
+| General Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Erin Dunn, Jim Randolph, Susan L Schulman |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | John J Bonanni, Steven Zweigbaum |
 | Stage Manager | Brian Meister, John J Bonanni, Mindy Farbrother |
+| advertising | Inc. Serino Coyne |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Abbie M Strassler |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Bill Evans +Associates |
+| press representative | Susan L Schulman |
 | production manager | Peter Fulbright |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Brian Meister |

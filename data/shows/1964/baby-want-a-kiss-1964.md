@@ -130,6 +130,9 @@ people:
     - role: "stage manager"
       name: "JR Crawford"
       person_id: "49979"
+    - role: "press representative"
+      name: "Judith S Davidson"
+      person_id: "60734"
     - role: "production stage manager"
       name: "Richard Blofson"
       person_id: "92533"
@@ -139,6 +142,18 @@ people:
     - role: "Stage Manager"
       name: "JR Crawford"
       person_id: "49979"
+    - role: "General Manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
+    - role: "Press Representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
+    - role: "Press Representative"
+      name: "Judith S Davidson"
+      person_id: "60734"
+    - role: "Press Representative"
+      name: "Stanley F. Kaminsky"
+      person_id: "pbp-stanleyfkaminsky"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -270,18 +285,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Arthur Waxman |
-| Press Representative | Judith S Davidson, Samuel Lurie, Stanley F. Kaminsky |
 | Producer | The Actors Studio |
-| press representative | Judith S Davidson |
 | producer | The Actors Studio |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Arthur Waxman |
+| Press Representative | Judith S Davidson, Samuel Lurie, Stanley F. Kaminsky |
 | Production Stage Manager | Richard Blofson |
 | Stage Manager | JR Crawford |
+| press representative | Judith S Davidson |
 | production stage manager | Richard Blofson |
 | stage manager | JR Crawford |
 

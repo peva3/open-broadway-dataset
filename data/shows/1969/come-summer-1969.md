@@ -525,12 +525,24 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "press representative"
+      name: "Violet Welles"
+      person_id: "107733"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
     - role: "Stage Manager"
       name: "Frank Hamilton"
       person_id: "35530"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -749,17 +761,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
 | Producer | Albert Selden, Hal James |
-| press representative | Violet Welles |
 | producer | Albert W Selden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Frank Hamilton |
+| press representative | Violet Welles |
 | production stage manager | Phil Friedman |
 | stage manager | Frank Hamilton |
 

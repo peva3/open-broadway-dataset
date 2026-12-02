@@ -391,6 +391,15 @@ people:
     - role: "stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
     - role: "Production Manager"
       name: "Paul Smithyman"
       person_id: "87999"
@@ -403,6 +412,30 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Andrea Cibelli"
       person_id: "pbp-andreacibelli"
+    - role: "General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Associate General Manager"
+      name: "Laura Stuart"
+      person_id: "65023"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Assistant Company Manager"
+      name: "Andrew Lieberman"
+      person_id: "4748"
+    - role: "General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Associate"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Press Assistant"
+      name: "Nicholas Buchholz"
+      person_id: "pbp-nicholasbuchholz"
+    - role: "Advertising, Marketing, Digital"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Keyboard 2"
       performer: "Kimberly Grigsby"
@@ -886,6 +919,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
+| 1st Assistant Stage Manager | Janet Takami |
+| 2nd Assistant Stage Manager | Andrea Cibelli |
 | Advertising, Marketing, Digital | SpotCo |
 | Assistant Company Manager | Andrew Lieberman |
 | Associate General Manager | Laura Stuart |
@@ -895,17 +936,9 @@ No guest appearances recorded.
 | General Press Agent | Philip Rinaldi |
 | Press Assistant | Nicholas Buchholz |
 | Press Associate | Amanda Kaus |
-| Producer | Lincoln Center Theater |
-| casting | Telsey + Company |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| 1st Assistant Stage Manager | Janet Takami |
-| 2nd Assistant Stage Manager | Andrea Cibelli |
 | Production Manager | Paul Smithyman |
 | Production Stage Manager | Rick Steiger |
+| casting | Telsey + Company |
 | stage manager | Rick Steiger |
 
 ## Orchestra

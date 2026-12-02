@@ -214,12 +214,54 @@ people:
       name: "Fred Coe"
       person_id: "36352"
   crew:
+    - role: "casting"
+      name: "Alixe Gordon"
+      person_id: "3633"
     - role: "stage manager"
       name: "Ellen Wittman"
       person_id: "30026"
+    - role: "business manager"
+      name: "Harold Kussell"
+      person_id: "43340"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "press assistant"
+      name: "Michael Bruno"
+      person_id: "78497"
+    - role: "assistant to general managers"
+      name: "Nancy Simmons"
+      person_id: "83590"
     - role: "Stage Manager"
       name: "Ellen Wittman"
       person_id: "30026"
+    - role: "Casting"
+      name: "Alixe Gordon"
+      person_id: "3633"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Business Manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Press Representative"
+      name: "Michael Bruno"
+      person_id: "78497"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -400,20 +442,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Business Manager | Harold Kusell |
-| Casting | Alixe Gordon |
-| General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Michael Bruno |
 | Producer | Fred Coe |
-| advertising | Ingram Ash |
-| assistant to general managers | Nancy Simmons |
-| business manager | Harold Kussell |
-| casting | Alixe Gordon |
-| general manager | Joseph Harris |
-| general press representative | Karl Bernstein |
-| press assistant | Michael Bruno |
 | producer | Fred Coe |
 | producer (in association with) | Ltd. Hiller Productions |
 
@@ -421,7 +450,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Business Manager | Harold Kusell |
+| Casting | Alixe Gordon |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Michael Bruno |
 | Stage Manager | Ellen Wittman |
+| advertising | Ingram Ash |
+| assistant to general managers | Nancy Simmons |
+| business manager | Harold Kussell |
+| casting | Alixe Gordon |
+| general manager | Joseph Harris |
+| general press representative | Karl Bernstein |
+| press assistant | Michael Bruno |
 | stage manager | Ellen Wittman |
 
 ## Orchestra

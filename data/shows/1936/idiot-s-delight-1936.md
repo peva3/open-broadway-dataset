@@ -289,6 +289,9 @@ people:
     - role: "stage manager"
       name: "George Greenberg"
       person_id: "38809"
+    - role: "company manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
     - role: "assistant stage manager"
       name: "Tomasso Tittoni"
       person_id: "105694"
@@ -301,6 +304,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tomasso Tittoni"
       person_id: "105694"
+    - role: "Company Manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -505,9 +511,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Lawrence Farrell |
 | Producer | The Theatre Guild |
-| company manager | Lawrence Farrell |
 | producer | Guild |
 
 ## Stage Crew
@@ -515,8 +519,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | LeRoi Operti, Tomasso Tittoni |
+| Company Manager | Lawrence Farrell |
 | Stage Manager | George Greenberg |
 | assistant stage manager | Tomasso Tittoni |
+| company manager | Lawrence Farrell |
 | stage manager | George Greenberg |
 
 ## Orchestra

@@ -353,9 +353,15 @@ people:
       name: "Maurice Evans"
       person_id: "77141"
   crew:
+    - role: "company manager"
+      name: "Edgar Runkle"
+      person_id: "26947"
     - role: "general stage manager"
       name: "Edward P Dimond"
       person_id: "28188"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
     - role: "assistant stage manager"
       name: "Rhys Williams"
       person_id: "92400"
@@ -371,6 +377,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rhys Williams"
       person_id: "92400"
+    - role: "Company Manager"
+      name: "Edgar Runkle"
+      person_id: "26947"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -536,11 +551,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edgar Runkle |
-| Press Representative | John L Toohey, Richard Maney |
 | Producer | Maurice Evans |
-| company manager | Edgar Runkle |
-| press representative | John L Toohey |
 | producer | Maurice Evans |
 
 ## Stage Crew
@@ -548,9 +559,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Donald Arbury, Rhys Williams, Richard Janaver |
+| Company Manager | Edgar Runkle |
 | General Stage Manager | Edward P Dimond |
+| Press Representative | John L Toohey, Richard Maney |
 | assistant stage manager | Rhys Williams |
+| company manager | Edgar Runkle |
 | general stage manager | Edward P Dimond |
+| press representative | John L Toohey |
 
 ## Orchestra
 

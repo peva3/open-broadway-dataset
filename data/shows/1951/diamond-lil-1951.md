@@ -404,6 +404,12 @@ people:
     - role: "assistant stage manager"
       name: "Patsy Perroni"
       person_id: "87315"
+    - role: "press representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "general manager"
+      name: "William S Levine"
+      person_id: "111437"
     - role: "Stage Manager"
       name: "Michael Ellis"
       person_id: "78632"
@@ -413,6 +419,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Patsy Perroni"
       person_id: "87315"
+    - role: "General Manager"
+      name: "William S Levine"
+      person_id: "111437"
+    - role: "Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -639,11 +651,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | William S Levine |
-| Press Representative | Samuel J Friedman |
 | Producer | George W Brandt |
-| general manager | William S Levine |
-| press representative | Samuel J Friedman |
 | producer | George Brandt |
 
 ## Stage Crew
@@ -651,8 +659,12 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Lester Laurence, Patsy Perroni |
+| General Manager | William S Levine |
+| Press Representative | Samuel J Friedman |
 | Stage Manager | Michael Ellis |
 | assistant stage manager | Patsy Perroni |
+| general manager | William S Levine |
+| press representative | Samuel J Friedman |
 | stage manager | Michael Ellis |
 
 ## Orchestra

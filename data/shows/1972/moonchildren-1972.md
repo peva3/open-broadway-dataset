@@ -257,12 +257,24 @@ people:
     - role: "stage manager"
       name: "George Curley"
       person_id: "38561"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "Stage Manager"
       name: "George Curley"
       person_id: "38561"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -499,10 +511,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Samuel Liff |
-| Press Representative | Harvey B Sabinson, Lee Solters, Marilynn LeVine |
 | Producer | David Merrick |
 | associate producer | Samuel Liff |
-| press representative | Lee Solters |
 | producer | David Merrick |
 | producer (by arrangement with) | Martin Rosen |
 | producer (in association with) | Byron Goldman |
@@ -512,8 +522,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters, Marilynn LeVine |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | George Curley |
+| press representative | Lee Solters |
 | production stage manager | Alan Hall |
 | stage manager | George Curley |
 

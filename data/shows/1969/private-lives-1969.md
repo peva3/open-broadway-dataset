@@ -163,18 +163,54 @@ people:
       name: "APA"
       person_id: "pbp-apa"
   crew:
+    - role: "advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
     - role: "assistant stage manager"
       name: "Bob Beard"
       person_id: "11929"
+    - role: "company manager"
+      name: "David Lawlor"
+      person_id: "21963"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "production stage manager"
       name: "Lo Hardin"
       person_id: "68270"
+    - role: "press representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
     - role: "Production Stage Manager"
       name: "Lo Hardin"
       person_id: "68270"
     - role: "Assistant Stage Manager"
       name: "Bob Beard"
       person_id: "11929"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "David Lawlor"
+      person_id: "21963"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -386,20 +422,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Associate Producer | Samuel Liff |
-| Company Manager | David Lawlor |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
 | Original Producer | APA |
-| Press Representative | Ted Goldsmith |
 | Producer | David Merrick |
-| advertising | Blaine Thompson |
 | associate producer | Samuel Liff |
-| company manager | David Lawlor |
-| general manager | Jack Schlissel |
-| general press representative | Lee Solters |
-| press representative | Ted Goldsmith |
 | producer | David Merrick |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -407,9 +433,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Bob Beard |
+| Company Manager | David Lawlor |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Ted Goldsmith |
 | Production Stage Manager | Alan Hall, Lo Hardin |
+| advertising | Blaine Thompson |
 | assistant stage manager | Bob Beard |
+| company manager | David Lawlor |
+| general manager | Jack Schlissel |
+| general press representative | Lee Solters |
+| press representative | Ted Goldsmith |
 | production stage manager | Lo Hardin |
 
 ## Orchestra

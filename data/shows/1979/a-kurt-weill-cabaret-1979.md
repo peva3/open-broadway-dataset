@@ -88,7 +88,28 @@ people:
     - role: "Producer"
       name: "Arthur Shafman"
       person_id: "7294"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Christopher Dunlop"
+      person_id: "18059"
+    - role: "advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
+    - role: "press representative"
+      name: "Robert Pontarelli"
+      person_id: "94675"
+    - role: "General Manager"
+      name: "Christopher Dunlop"
+      person_id: "18059"
+    - role: "Press Representative"
+      name: "Robert Pontarelli"
+      person_id: "94675"
+    - role: "Advertising"
+      name: "Interart"
+      person_id: "pbp-interart"
+    - role: "Advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
   orchestra:
     - instrument: "Drums"
       performer: "Ted Sommer"
@@ -134,7 +155,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -226,17 +246,18 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Interart, Michael DeLuise |
-| General Manager | Christopher Dunlop |
-| Press Representative | Robert Pontarelli |
 | Producer | Arthur Shafman, Arthur Shafman International, Ltd. |
-| advertising | Michael DeLuise |
-| general manager | Christopher Dunlop |
-| press representative | Robert Pontarelli |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Interart, Michael DeLuise |
+| General Manager | Christopher Dunlop |
+| Press Representative | Robert Pontarelli |
+| advertising | Michael DeLuise |
+| general manager | Christopher Dunlop |
+| press representative | Robert Pontarelli |
 
 ## Orchestra
 
@@ -280,7 +301,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

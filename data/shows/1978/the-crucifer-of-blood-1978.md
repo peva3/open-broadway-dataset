@@ -299,12 +299,27 @@ people:
       name: "The Studio Arena Theatre"
       person_id: "pbp-thestudioarenatheatre"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "company manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
     - role: "stage manager"
       name: "Robert Charles"
       person_id: "93870"
     - role: "production stage manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "casting consultant"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -314,6 +329,24 @@ people:
     - role: "Stage Manager"
       name: "Alisa Adler"
       person_id: "3572"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "Company Manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Advertising"
+      name: "The Entertainment Group of J. W. Thompson"
+      person_id: "pbp-theentertainmentgroupofjwthompson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -589,18 +622,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
-| Casting | Terry Fay |
-| Company Manager | Malcolm Allen |
-| General Press Representative | Seymour Krawitz |
 | Original Producer | The Studio Arena Theatre |
-| Press Representative | Louise Weiner Ment, Patricia Krawitz |
 | Producer | John Wulp, Lester Osterman Jr., Richard Horner, Terry Allen Kramer |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting consultant | Terry Fay |
-| company manager | Malcolm Allen |
-| general press representative | Seymour Krawitz |
-| press representative | Louise Weiner Ment |
 | producer | John Wulp |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -608,8 +631,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
+| Casting | Terry Fay |
+| Company Manager | Malcolm Allen |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Louise Weiner Ment, Patricia Krawitz |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Alisa Adler, Robert Charles |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting consultant | Terry Fay |
+| company manager | Malcolm Allen |
+| general press representative | Seymour Krawitz |
+| press representative | Louise Weiner Ment |
 | production stage manager | Robert L Borod |
 | stage manager | Robert Charles |
 

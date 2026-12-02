@@ -136,6 +136,9 @@ people:
       name: "Irene Mayer Selznick"
       person_id: "48505"
   crew:
+    - role: "press representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
@@ -148,6 +151,9 @@ people:
     - role: "Stage Manager"
       name: "Eugene Stuckmann"
       person_id: "32454"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -288,9 +294,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Arthur Cantor |
 | Producer | Irene Mayer Selznick |
-| press representative | Arthur Cantor |
 | producer | Irene Mayer Selznick |
 | producer (in association with) | Ltd. H.m. Tennent |
 
@@ -298,8 +302,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Arthur Cantor |
 | Production Stage Manager | Del Hughes |
 | Stage Manager | Eugene Stuckmann |
+| press representative | Arthur Cantor |
 | production stage manager | Del Hughes |
 | stage manager | Eugene Stuckmann |
 

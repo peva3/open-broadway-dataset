@@ -234,18 +234,63 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "company manager"
+      name: "Denys Baker"
+      person_id: "23102"
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
     - role: "Production Stage Manager"
       name: "Jay Adler"
       person_id: "53230"
     - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "Roundabout General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "Assistant General Manager"
+      name: "Kelly Welch"
+      person_id: "pbp-kellywelch"
+    - role: "Roundabout Business Manager"
+      name: "Amy McPherson"
+      person_id: "pbp-amymcpherson"
+    - role: "Assistant Business Manager"
+      name: "Bill Sheldon"
+      person_id: "pbp-billsheldon"
+    - role: "Company Manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Andy Shearer"
+      person_id: "4905"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Advertising"
+      name: "Nappi / Eliran / Murphy, Ltd."
+      person_id: "pbp-nappieliranmurphyltd"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -471,6 +516,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roundabout Theatre Company |
+| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Nappi / Eliran / Murphy, Ltd. |
 | Assistant Business Manager | Bill Sheldon |
 | Assistant General Manager | Kelly Welch |
@@ -478,21 +530,14 @@ No music credits recorded.
 | Company Manager | Denys Baker |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Andy Shearer, Susanne Tighe |
-| Producer | Roundabout Theatre Company |
+| Production Stage Manager | Jay Adler |
 | Roundabout Business Manager | Amy McPherson |
 | Roundabout General Manager | Ellen Richard |
+| Stage Manager | Charles Kindl |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Pat McCorkle |
 | company manager | Denys Baker |
 | press representative | Boneau  Bryan Brown |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Jay Adler |
-| Stage Manager | Charles Kindl |
 | production stage manager | Jay Adler |
 | stage manager | Charles Kindl |
 

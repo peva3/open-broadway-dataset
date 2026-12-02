@@ -371,12 +371,18 @@ people:
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
   crew:
+    - role: "general manager"
+      name: "Alan Mandell"
+      person_id: "1873"
     - role: "production manager"
       name: "Bruce Hoover"
       person_id: "13186"
     - role: "production stage manager"
       name: "Craig Anderson"
       person_id: "19949"
+    - role: "advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
     - role: "stage manager"
       name: "Robert Lowe"
       person_id: "94453"
@@ -386,6 +392,18 @@ people:
     - role: "Stage Manager"
       name: "Robert Lowe"
       person_id: "94453"
+    - role: "Casting"
+      name: "Frederick Brahms"
+      person_id: "36877"
+    - role: "General Manager"
+      name: "Alan Mandell"
+      person_id: "1873"
+    - role: "Advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -564,20 +582,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
-| Casting | Frederick Brahms |
-| General Manager | Alan Mandell |
 | Producer | Lincoln Center Theater |
-| advertising | Hy Jacobs |
-| general manager | Alan Mandell |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
+| Casting | Frederick Brahms |
+| General Manager | Alan Mandell |
 | Production Stage Manager | Craig Anderson |
 | Stage Manager | Robert Lowe |
+| advertising | Hy Jacobs |
+| general manager | Alan Mandell |
 | production manager | Bruce Hoover |
 | production stage manager | Craig Anderson |
 | stage manager | Robert Lowe |

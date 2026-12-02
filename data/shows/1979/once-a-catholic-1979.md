@@ -252,9 +252,21 @@ people:
       name: "Eddie Kulukundis"
       person_id: "26769"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Alpert  LeVine"
+      person_id: "4025"
     - role: "stage manager"
       name: "Audrey Koran"
       person_id: "7626"
+    - role: "company manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
     - role: "assistant stage manager"
       name: "Linda Beckett"
       person_id: "67717"
@@ -270,6 +282,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Linda Beckett"
       person_id: "67717"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
+    - role: "General Press Representative"
+      name: "Alpert  LeVine"
+      person_id: "4025"
+    - role: "General Press Representative"
+      name: "Mark Goldstaub"
+      person_id: "74639"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -446,15 +473,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Company Manager | Douglas C Baker |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Alpert  LeVine, Mark Goldstaub |
 | Producer | Doris Cole Abrahams, Eddie Kulukundis |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Douglas C Baker |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Alpert  LeVine |
 | producer | Eddie Kulukundis |
 | producer (by arrangement with) | Knightsbridge Theatrical Productions |
 | producer (in association with) | Leon Becker |
@@ -463,10 +482,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Linda Beckett |
+| Company Manager | Douglas C Baker |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Alpert  LeVine, Mark Goldstaub |
 | Production Stage Manager | Robert Vandergriff |
 | Stage Manager | Audrey Koran |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Linda Beckett |
+| company manager | Douglas C Baker |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Alpert  LeVine |
 | production stage manager | Robert Vandergriff |
 | stage manager | Audrey Koran |
 

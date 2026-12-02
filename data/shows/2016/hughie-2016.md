@@ -179,6 +179,27 @@ people:
     - role: "Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Casting"
+      name: "Calleri Casting"
+      person_id: "14007"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -415,11 +436,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Casting | Calleri Casting |
-| Company Manager | Lizbeth Cone |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
 | Producer | Adam Zotovich, Arielle Tepper, Bob Boyett, CJ ENM, Darren Bagert, Debbie Bisno, Falkenstein Simons LTD, Hagemann Rosenthal Associates, Jeffrey Finn, Joan Raffe &amp; Jhett Tolentino, Julie Boardman, Martin McCallum, Michael Grandage Company, Seaview, Stacey Mindich |
 | executive producer | Ltd. 101 Productions |
 | producer | Adam Zotovich |
@@ -428,6 +444,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Casting | Calleri Casting |
+| Company Manager | Lizbeth Cone |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Lisa Buxbaum |

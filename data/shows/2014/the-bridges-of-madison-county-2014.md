@@ -496,6 +496,12 @@ people:
       name: "PJ Miller"
       person_id: "86525"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "Production Stage Manager"
       name: "Jennifer Rae Moore"
       person_id: "54587"
@@ -505,6 +511,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "B. Bales Karlin"
       person_id: "pbp-bbaleskarlin"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Abbie Brady-Dalton"
+      person_id: "pbp-abbiebradydalton"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Katrina Elliott"
+      person_id: "pbp-katrinaelliott"
+    - role: "Assistant Company Manager"
+      name: "Mike McLinden"
+      person_id: "pbp-mikemclinden"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
+    - role: "Press Representative"
+      name: "Christopher Pineda"
+      person_id: "pbp-christopherpineda"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Interactive Marketing Services"
+      name: "Broadway's+Best+Shows"
+      person_id: "13043"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -1077,20 +1122,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Mike McLinden |
 | Associate Producer | Michael Crea, PJ Miller, Steven Strauss |
-| Casting | Abbie Brady-Dalton, Telsey + Company |
-| Company Manager | Katrina Elliott |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Jeffrey Richards Associates |
-| Interactive Marketing Services | Broadway's+Best+Shows |
-| Marketing | Serino Coyne |
-| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Producer | Aaron Priest, Bellanca Smigel Rutter, Caiola Productions, Carl Daikeler, Cathy Chernoff, David Lancaster, Hunter Arnold, Independent Presenters Network, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Ken Davenport, Ken Greiner, Libby Adler Mages, Mari Glick Stuart, Mark S. Golub &amp; David S. Golub, Michael Desantis, Red Mountain Theatre Company, Remmel T. Dickinson, Scott M. Delman, Stacey Mindich, The Shubert Organization, Warner Brothers Theatre Ventures, Will Trice |
 | associate producer | Steven Strauss |
-| general manager | Ltd. 101 Productions |
-| general press representative | Jeffrey Richards Associates |
 | producer | Will Trice |
 | producer (in association with) | Williamstown Theatre Festival |
 | producer (producer, williamstown theatre festival) | Stephen M Kaus |
@@ -1099,9 +1133,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Mike McLinden |
 | Assistant Stage Manager | B. Bales Karlin |
+| Casting | Abbie Brady-Dalton, Telsey + Company |
+| Company Manager | Katrina Elliott |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing Services | Broadway's+Best+Shows |
+| Marketing | Serino Coyne |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Production Stage Manager | Jennifer Rae Moore |
 | Stage Manager | Lisa Ann Chernoff |
+| general manager | Ltd. 101 Productions |
+| general press representative | Jeffrey Richards Associates |
 
 ## Orchestra
 

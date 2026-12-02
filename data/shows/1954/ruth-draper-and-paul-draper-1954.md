@@ -62,9 +62,18 @@ people:
     - role: "stage manager"
       name: "Barnett Owen"
       person_id: "8455"
+    - role: "general manager"
+      name: "Ben Boyar"
+      person_id: "9147"
+    - role: "press representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
     - role: "Stage Manager"
       name: "Barnett Owen"
       person_id: "8455"
+    - role: "Press Representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -182,17 +191,17 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Phillip Bloom |
 | Producer | Charles Bowden, Richard Barr |
-| general manager | Ben Boyar |
-| press representative | Phillip Bloom |
 | producer | Charles Bowden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Phillip Bloom |
 | Stage Manager | Barnett Owen |
+| general manager | Ben Boyar |
+| press representative | Phillip Bloom |
 | stage manager | Barnett Owen |
 
 ## Orchestra

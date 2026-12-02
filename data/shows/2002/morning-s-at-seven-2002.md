@@ -320,12 +320,24 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "lct general manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "lct casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - role: "assistant stage manager"
       name: "Denise Yaney"
       person_id: "22988"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "company manager"
+      name: "LA Glassburn"
+      person_id: "64413"
+    - role: "lct general press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
@@ -341,6 +353,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "Company Manager"
+      name: "LA Glassburn"
+      person_id: "64413"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Rave Advertising"
+      person_id: "pbp-raveadvertising"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -899,27 +923,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
-| Company Manager | LA Glassburn |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi |
 | Producer | Lincoln Center Theater |
-| company manager | LA Glassburn |
-| lct casting | Daniel Swee |
-| lct general manager | Adam Siegel |
-| lct general press representative | Philip Rinaldi |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Rave Advertising |
 | Assistant Stage Manager | Denise Yaney |
+| Company Manager | LA Glassburn |
 | LCT Assistant Production Manager | Paul Smithyman |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Roy Harris |
 | assistant stage manager | Denise Yaney |
+| company manager | LA Glassburn |
+| lct casting | Daniel Swee |
+| lct general manager | Adam Siegel |
+| lct general press representative | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Roy Harris |
 

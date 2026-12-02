@@ -701,15 +701,27 @@ people:
       name: "James W Gardiner"
       person_id: "52257"
   crew:
+    - role: "company manager"
+      name: "Al Jones"
+      person_id: "1610"
     - role: "assistant stage manager"
       name: "Alan North"
       person_id: "1900"
+    - role: "national press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "stage manager"
       name: "Edward Strum"
       person_id: "28321"
     - role: "production stage manager"
       name: "John Cornell"
       person_id: "57168"
+    - role: "press representative"
+      name: "Robert Ullman"
+      person_id: "94916"
+    - role: "press assistant"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "John Cornell"
       person_id: "57168"
@@ -719,6 +731,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alan North"
       person_id: "1900"
+    - role: "General Manager"
+      name: "Al Jones"
+      person_id: "1610"
+    - role: "Company Manager"
+      name: "Al Jones"
+      person_id: "1610"
+    - role: "National Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Press Assistant"
+      name: "Seymour Krawitz"
+      person_id: "99379"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1001,26 +1028,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Al Jones |
-| General Manager | Al Jones |
-| National Press Representative | Bill Doll |
-| Press Assistant | Seymour Krawitz |
-| Press Representative | Bob Ullman |
 | Producer | James W Gardiner, Richard Kollmar |
 | assistant to the producer | Edward Blum |
-| company manager | Al Jones |
-| national press representative | Bill Doll |
-| press assistant | Seymour Krawitz |
-| press representative | Robert Ullman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Alan North |
+| Company Manager | Al Jones |
+| General Manager | Al Jones |
+| National Press Representative | Bill Doll |
+| Press Assistant | Seymour Krawitz |
+| Press Representative | Bob Ullman |
 | Production Stage Manager | John Cornell |
 | Stage Manager | Edward Strum |
 | assistant stage manager | Alan North |
+| company manager | Al Jones |
+| national press representative | Bill Doll |
+| press assistant | Seymour Krawitz |
+| press representative | Robert Ullman |
 | production stage manager | John Cornell |
 | stage manager | Edward Strum |
 

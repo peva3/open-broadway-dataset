@@ -539,6 +539,12 @@ people:
       name: "Albert Selden"
       person_id: "2236"
   crew:
+    - role: "company manager"
+      name: "Abe Cohen"
+      person_id: "555"
+    - role: "general press representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
     - role: "assistant stage manager"
       name: "Jim Smock"
       person_id: "55560"
@@ -548,6 +554,12 @@ people:
     - role: "stage manager"
       name: "Sterling Mace"
       person_id: "101455"
+    - role: "press representative"
+      name: "Tony Geiss"
+      person_id: "105893"
+    - role: "general manager"
+      name: "Walter Fried"
+      person_id: "109066"
     - role: "Production Stage Manager"
       name: "Paul Leaf"
       person_id: "87777"
@@ -557,6 +569,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Smock"
       person_id: "55560"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Company Manager"
+      name: "Abe Cohen"
+      person_id: "555"
+    - role: "General Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Tony Geiss"
+      person_id: "105893"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -753,15 +777,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Abe Cohen |
-| General Manager | Walter Fried |
-| General Press Representative | Arthur Cantor |
-| Press Representative | Tony Geiss |
 | Producer | Albert Selden |
-| company manager | Abe Cohen |
-| general manager | Walter Fried |
-| general press representative | Arthur Cantor |
-| press representative | Tony Geiss |
 | producer | Albert W Selden |
 
 ## Stage Crew
@@ -769,9 +785,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jim Smock |
+| Company Manager | Abe Cohen |
+| General Manager | Walter Fried |
+| General Press Representative | Arthur Cantor |
+| Press Representative | Tony Geiss |
 | Production Stage Manager | Paul Leaf |
 | Stage Manager | Sterling Mace |
 | assistant stage manager | Jim Smock |
+| company manager | Abe Cohen |
+| general manager | Walter Fried |
+| general press representative | Arthur Cantor |
+| press representative | Tony Geiss |
 | production stage manager | Paul Leaf |
 | stage manager | Sterling Mace |
 

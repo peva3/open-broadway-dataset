@@ -248,6 +248,21 @@ people:
       name: "Michael Codron"
       person_id: "78543"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "company manager"
+      name: "David Conte"
+      person_id: "21637"
+    - role: "casting"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
     - role: "stage manager"
       name: "Laura deBuys"
       person_id: "65041"
@@ -257,6 +272,9 @@ people:
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "assistant company manager"
+      name: "Tom Santopietro"
+      person_id: "105598"
     - role: "Production Stage Manager"
       name: "Susie Cordon"
       person_id: "102263"
@@ -266,6 +284,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Patrick Clear"
       person_id: "87159"
+    - role: "Casting"
+      name: "Feuer &amp; Ritzer"
+      person_id: "pbp-feuerampritzer"
+    - role: "General Manager"
+      name: "Joseph P. Harris Associates"
+      person_id: "pbp-josephpharrisassociates"
+    - role: "Company Manager"
+      name: "David Conte"
+      person_id: "21637"
+    - role: "Assistant Company Manager"
+      name: "Tom Santopietro"
+      person_id: "105598"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -582,20 +618,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Assistant Company Manager | Tom Santopietro |
-| Casting | Feuer &amp; Ritzer |
-| Company Manager | David Conte |
-| General Manager | Joseph P. Harris Associates |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Original Producer in London | Michael Codron |
 | Producer | James M Nederlander, Jerome Minskoff, Michael Codron, Robert Fryer, The John F. Kennedy Center for the Performing Arts |
-| advertising | Ash  LeDonne |
-| assistant company manager | Tom Santopietro |
-| casting | Feuer  Ritzer |
-| company manager | David Conte |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | James M Nederlander |
 | producer (in association with) | Inc. Mtm Enterprises |
 
@@ -603,10 +627,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant Company Manager | Tom Santopietro |
 | Assistant Stage Manager | Patrick Clear |
+| Casting | Feuer &amp; Ritzer |
+| Company Manager | David Conte |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Laura deBuys |
+| advertising | Ash  LeDonne |
+| assistant company manager | Tom Santopietro |
 | assistant stage manager | Patrick Clear |
+| casting | Feuer  Ritzer |
+| company manager | David Conte |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Susie Cordon |
 | stage manager | Laura deBuys |
 

@@ -271,9 +271,24 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Alex Scott"
       person_id: "2545"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "press representative"
+      name: "Susan Chicoine"
+      person_id: "102057"
+    - role: "company manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
@@ -283,6 +298,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alex Scott"
       person_id: "2545"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "Company Manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Susan Chicoine"
+      person_id: "102057"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -542,26 +572,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Golden Group |
-| Casting | Hughes / Moss Casting |
-| Company Manager | Susan Elrod |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Susan Chicoine |
 | Producer | Circle in the Square |
-| advertising | The Golden Group |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Susan Elrod |
-| general press representative | Merle Debuskey |
-| press representative | Susan Chicoine |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
 | Assistant Stage Manager | Alex Scott |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Susan Elrod |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Susan Chicoine |
 | Production Stage Manager | Wm. Hare |
+| advertising | The Golden Group |
 | assistant stage manager | Alex Scott |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Susan Elrod |
+| general press representative | Merle Debuskey |
+| press representative | Susan Chicoine |
 | production stage manager | Hare |
 
 ## Orchestra

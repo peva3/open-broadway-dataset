@@ -94,18 +94,42 @@ people:
       name: "Four Star International"
       person_id: "pbp-fourstarinternational"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "company manager"
+      name: "Jo Rosner"
+      person_id: "55777"
     - role: "assistant stage manager"
       name: "Leanna Lenhart"
       person_id: "65522"
     - role: "production stage manager"
       name: "Martha Knight"
       person_id: "75109"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
     - role: "Production Stage Manager"
       name: "Martha Knight"
       person_id: "75109"
     - role: "Assistant Stage Manager"
       name: "Leanna Lenhart"
       person_id: "65522"
+    - role: "General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
   orchestra:
     - instrument: "\"Ragtime Piano\""
       performer: "Sam Anderson"
@@ -232,17 +256,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Associate Producer | Dan Lieberman |
-| General Manager | Richard Horner |
 | Original Producer | Four Star International, George Spota |
-| Press Representative | Faith Geer |
 | Producer | Don Saxon, Kevin Krown |
-| advertising | Matthew Serino |
 | associate producer | Dan Lieberman |
-| company manager | Jo Rosner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Faith Geer |
 | producer | Don Saxon |
 | producer (in association with) | Kathy Raitt |
 | producer (original producer) | George Spota |
@@ -251,9 +268,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Leanna Lenhart |
+| General Manager | Richard Horner |
+| Press Representative | Faith Geer |
 | Production Stage Manager | Martha Knight |
+| advertising | Matthew Serino |
 | assistant stage manager | Leanna Lenhart |
+| company manager | Jo Rosner |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Faith Geer |
 | production stage manager | Martha Knight |
 
 ## Orchestra

@@ -824,12 +824,24 @@ people:
       name: "Ray Stark"
       person_id: "91626"
   crew:
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
     - role: "assistant stage manager"
       name: "Bill Letters"
       person_id: "11187"
     - role: "production stage manager"
       name: "Bill O'Brien"
       person_id: "11231"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "company manager"
+      name: "John Larson"
+      person_id: "57950"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "stage manager"
       name: "Tom Stone"
       person_id: "105627"
@@ -845,6 +857,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Howard"
       person_id: "94267"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Company Manager"
+      name: "John Larson"
+      person_id: "57950"
+    - role: "General Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "General Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Advertising/Publicity Consultant"
+      name: "Edward S. Feldman"
+      person_id: "pbp-edwardsfeldman"
+    - role: "Advertising Representative"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Production Stage Manager"
       name: "Bill O'Brien"
       person_id: "11231"
@@ -854,6 +884,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bill Letters"
       person_id: "11187"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra:
     - instrument: "Trumpet Soloist"
       performer: "Dick Perry"
@@ -1449,18 +1485,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising Representative | Fred Golden |
-| Advertising/Publicity Consultant | Edward S. Feldman |
 | Associate Producer | Al Goldin |
-| Company Manager | John Larson |
-| General Manager | Al Goldin |
-| General Press Representative | Frank Goodman, Walter Alford |
-| Press Representative | Frank Goodman, Martin Shwartz |
 | Producer | Ray Stark |
-| advertising | Fred Golden |
-| company manager | John Larson |
-| general manager | Al Goldin |
-| press representative | Martin Shwartz |
 | producer | Ray Stark |
 | producer (in association with) | Seven Arts Productions |
 
@@ -1468,10 +1494,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Fred Golden |
+| Advertising/Publicity Consultant | Edward S. Feldman |
 | Assistant Stage Manager | Bill Letters, Joseph Dooley, Robert Howard |
+| Company Manager | John Larson |
+| General Manager | Al Goldin |
+| General Press Representative | Frank Goodman, Walter Alford |
+| Press Representative | Frank Goodman, Martin Shwartz |
 | Production Stage Manager | Bill O'Brien, Richard Evans |
 | Stage Manager | Daniel Broun, Tom Stone |
+| advertising | Fred Golden |
 | assistant stage manager | Bill Letters |
+| company manager | John Larson |
+| general manager | Al Goldin |
+| press representative | Martin Shwartz |
 | production stage manager | Bill O'Brien |
 | stage manager | Tom Stone |
 

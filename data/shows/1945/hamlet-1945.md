@@ -334,9 +334,21 @@ people:
       name: "Michael Todd"
       person_id: "79229"
   crew:
+    - role: "general press representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "company press representative"
+      name: "Dick Williams"
+      person_id: "23544"
     - role: "stage manager"
       name: "George Cotton"
       person_id: "38545"
+    - role: "general manager"
+      name: "James Colligan"
+      person_id: "51346"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
@@ -346,9 +358,15 @@ people:
     - role: "general stage manager"
       name: "Sammy Lambert"
       person_id: "98280"
+    - role: "casting"
+      name: "Sidney Piermont"
+      person_id: "100146"
     - role: "production manager"
       name: "Walter Williams"
       person_id: "109368"
+    - role: "company manager"
+      name: "William G Norton"
+      person_id: "110652"
     - role: "Production Manager"
       name: "Walter Williams"
       person_id: "109368"
@@ -367,6 +385,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Casting"
+      name: "Sidney Piermont"
+      person_id: "100146"
+    - role: "General Manager"
+      name: "James Colligan"
+      person_id: "51346"
+    - role: "Company Manager"
+      name: "William G Norton"
+      person_id: "110652"
+    - role: "General Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Company Press Representative"
+      name: "Mort Nathanson"
+      person_id: "81904"
+    - role: "Company Press Representative"
+      name: "Dick Williams"
+      person_id: "23544"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -540,30 +579,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Casting | Sidney Piermont |
-| Company Manager | William G Norton |
-| Company Press Representative | Dick Williams, Mort Nathanson |
-| General Manager | James Colligan |
-| General Press Representative | Bill Doll |
 | Producer | Michael Todd |
-| advertising | Lawrence Weiner |
-| casting | Sidney Piermont |
-| company manager | William G Norton |
-| company press representative | Dick Williams |
-| general manager | James Colligan |
-| general press representative | Bill Doll |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Bernard Gersten, Robert Hartung |
+| Casting | Sidney Piermont |
+| Company Manager | William G Norton |
+| Company Press Representative | Dick Williams, Mort Nathanson |
+| General Manager | James Colligan |
+| General Press Representative | Bill Doll |
 | General Stage Manager | Sammy Lambert |
 | Production Manager | Walter Williams |
 | Production Stage Manager | Robert Downing |
 | Stage Manager | George Cotton |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Robert Hartung |
+| casting | Sidney Piermont |
+| company manager | William G Norton |
+| company press representative | Dick Williams |
+| general manager | James Colligan |
+| general press representative | Bill Doll |
 | general stage manager | Sammy Lambert |
 | production manager | Walter Williams |
 | production stage manager | Robert Downing |

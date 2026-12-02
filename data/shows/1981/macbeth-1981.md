@@ -400,9 +400,24 @@ people:
       name: "McCann &amp; Nugent Productions, Inc."
       person_id: "pbp-mccannampnugentproductionsinc"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Esquire Jauchem"
       person_id: "31710"
+    - role: "assistant company manager"
+      name: "Jean Passanante"
+      person_id: "53700"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "company manager"
+      name: "Mario De Maria"
+      person_id: "73921"
     - role: "stage manager"
       name: "Nancy Finn"
       person_id: "83480"
@@ -418,6 +433,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Esquire Jauchem"
       person_id: "31710"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "Company Manager"
+      name: "Mario De Maria"
+      person_id: "73921"
+    - role: "Assistant Company Manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Assistant Company Manager"
+      name: "Jean Passanante"
+      person_id: "53700"
+    - role: "Press Representative"
+      name: "Hunt / Pucci Associates"
+      person_id: "pbp-huntpucciassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra:
     - instrument: "bassoon"
       performer: "Andrew Schwartz"
@@ -634,29 +667,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Assistant Company Manager | Jean Passanante, Joey Parnes |
-| Casting | Johnson Liff Associates |
-| Company Manager | Mario De Maria |
 | Executive Producer | McCann &amp; Nugent Productions, Inc. |
-| Press Representative | Hunt / Pucci Associates |
 | Producer | Lincoln Center Theater, Richmond Crinkley |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | Jean Passanante |
-| casting | Johnson Liff Associates |
-| company manager | Mario De Maria |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Jean Passanante, Joey Parnes |
 | Assistant Stage Manager | Esquire Jauchem |
+| Casting | Johnson Liff Associates |
+| Company Manager | Mario De Maria |
+| Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Robert Bennett |
 | Stage Manager | Nancy T Finn |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | Jean Passanante |
 | assistant stage manager | Esquire Jauchem |
+| casting | Johnson Liff Associates |
+| company manager | Mario De Maria |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Nancy Finn |
 

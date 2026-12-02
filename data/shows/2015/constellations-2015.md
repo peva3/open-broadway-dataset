@@ -220,6 +220,33 @@ people:
     - role: "Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Company Manager"
+      name: "Erin Moeller"
+      person_id: "31384"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -519,12 +546,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Line Producer | Barclay Stiff |
-| Casting | Jim Carnahan, Nancy Piccione |
-| Company Manager | Erin Moeller |
-| General Manager | Florie Seery |
-| General Press Representative | Aperture Public Relations |
 | MTC Executive Producer | Barry Grove |
-| Press Representative | Aaron Meier, Chris Boneau, Emily Meagher, Michelle Farabaugh |
 | Producer | Manhattan+Theatre+Club, The Royal Court Theatre |
 | Royal Court Theatre Executive Producer | Lucy Davies |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -539,6 +561,11 @@ No music credits recorded.
 | Assistant Production Manager | Steven Dalton |
 | Assistant Properties Supervisor | Lily Fairbanks |
 | Associate Production Manager | Bethany Weinstein Stewert |
+| Casting | Jim Carnahan, Nancy Piccione |
+| Company Manager | Erin Moeller |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Aaron Meier, Chris Boneau, Emily Meagher, Michelle Farabaugh |
 | Production Manager | Joshua Helman |
 | Production Stage Manager | Peter Wolf |
 | Properties Supervisor | Scott Laule |

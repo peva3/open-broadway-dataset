@@ -347,6 +347,18 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "circle in the square general manager"
+      name: "Don Roe"
+      person_id: "24090"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "Peggy Peterson"
       person_id: "88659"
@@ -359,6 +371,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Wm. Hare"
       person_id: "pbp-wmhare"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "General Manager"
+      name: "Don Roe"
+      person_id: "24090"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -655,25 +682,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Casting | Amy Schecter, Stuart Howard |
 | Consulting Producer | Paul Libin |
-| General Manager | Don Roe |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Circle in the Square |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Amy Schecter |
-| circle in the square general manager | Don Roe |
-| general press representative | Jeffrey Richards Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant Stage Manager | Wm. Hare |
+| Casting | Amy Schecter, Stuart Howard |
+| General Manager | Don Roe |
+| General Press Representative | Jeffrey Richards Associates |
 | Stage Manager | Peggy Peterson |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Hare |
+| casting | Amy Schecter |
+| circle in the square general manager | Don Roe |
+| general press representative | Jeffrey Richards Associates |
 | stage manager | Peggy Peterson |
 
 ## Orchestra

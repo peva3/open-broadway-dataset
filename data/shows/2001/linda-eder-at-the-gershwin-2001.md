@@ -112,12 +112,18 @@ people:
       name: "David Hart"
       person_id: "21822"
   crew:
+    - role: "company manager"
+      name: "Thom Clay"
+      person_id: "104303"
     - role: "Production Manager/Sound Engineer"
       name: "Jeffery Osborne"
       person_id: "pbp-jefferyosborne"
     - role: "Assistant Production Manager"
       name: "Paul Monahan"
       person_id: "pbp-paulmonahan"
+    - role: "Company Manager"
+      name: "Thom Clay"
+      person_id: "104303"
   orchestra:
     - instrument: "trumpet"
       performer: "Barry Danielian"
@@ -326,10 +332,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Thom Clay |
 | Executive Producer | David Hart |
 | Producer | Clear Channel Entertainment, Nederlander Presentations Inc |
-| company manager | Thom Clay |
 | producer | Nederlander Productions |
 | producer (in association with) | David Hart |
 
@@ -338,7 +342,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Production Manager | Paul Monahan |
+| Company Manager | Thom Clay |
 | Production Manager/Sound Engineer | Jeffery Osborne |
+| company manager | Thom Clay |
 
 ## Orchestra
 

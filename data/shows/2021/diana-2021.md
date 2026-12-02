@@ -627,6 +627,15 @@ people:
       name: "LaJolla Playhouse"
       person_id: "64469"
   crew:
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Rachel Hoffman"
+      person_id: "90846"
     - role: "Production Stage Manager"
       name: "Martha Donaldson"
       person_id: "75062"
@@ -642,6 +651,48 @@ people:
     - role: "Production Props"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "Associate General Manager"
+      name: "Andrew Joy"
+      person_id: "pbp-andrewjoy"
+    - role: "Company Manager"
+      name: "Kimberly Shaw"
+      person_id: "63863"
+    - role: "Assistant Company Manager"
+      name: "Carrie Jablansky"
+      person_id: "pbp-carriejablansky"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Amanda Meyer"
+      person_id: "pbp-amandameyer"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Morgan Zysman"
+      person_id: "pbp-morganzysman"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing Direction"
+      name: "Bond Theatrical Group"
+      person_id: "pbp-bondtheatricalgroup"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Company Manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Ted Arthur"
@@ -994,26 +1045,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Carrie Jablansky |
-| Associate General Manager | Andrew Joy |
-| Casting | Rachel Hoffman, Telsey + Company, The Telsey Office |
 | Co-Producer | Arlene Scanlan &amp; Witzend Productions, Barbara Whitman, Betsy Dollinger, Brad &amp; Louise Edgerton, Gary &amp; Marlene Cohen, HoriPro, Inc., Hunter Arnold, James L Nederlander, Jeremiah J. Harris &amp; Darren P. Deverna, John H. Tyson, Leah Dagen &amp; Cynthia Stroum, Linda G. Scott, Margot Astrachan &amp; Specialechau, Molly Morris, Parrothead Productions, Patty Baker, Peak6, Richard Winkler/Alan Shorr, Rodney Rigby, Shapiro Jensen Schroeder &amp; Grove Theatrical, The Shubert Organization, Two Guys Productions, Wendy Gillespie &amp; Karen Tanz, Yonge Street Theatricals |
-| Company Manager | Cathy Kwon, Kimberly Shaw |
-| General Press Representative | DKC/O&amp;M |
-| Marketing Direction | Bond Theatrical Group |
-| Press Representative | Alana Karpoff, Amanda Meyer, Briana Sanchez, Morgan Zysman, Pete Sanders, Rick Miramontez |
 | Producer | Frank Marshall, Grove Entertainment, LaJolla Playhouse, The Araca Group |
-| casting | Telsey + Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Carrie Jablansky |
 | Assistant Stage Manager | Jennifer Kozumplik, Sherry Cohen |
+| Associate General Manager | Andrew Joy |
+| Casting | Rachel Hoffman, Telsey + Company, The Telsey Office |
+| Company Manager | Cathy Kwon, Kimberly Shaw |
+| General Press Representative | DKC/O&amp;M |
+| Marketing Direction | Bond Theatrical Group |
+| Press Representative | Alana Karpoff, Amanda Meyer, Briana Sanchez, Morgan Zysman, Pete Sanders, Rick Miramontez |
 | Production Props | Ray Wetmore |
 | Production Stage Manager | Martha Donaldson |
 | Stage Manager | Mark Dobrow |
+| casting | Telsey + Company |
 
 ## Orchestra
 

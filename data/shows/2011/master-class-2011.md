@@ -267,6 +267,15 @@ people:
       name: "Ted Snowdon"
       person_id: "103282"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "company manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
     - role: "MTC Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
@@ -279,6 +288,39 @@ people:
     - role: "Stage Manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "Kennedy Center Casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "MTC Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Company Manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Company Manager"
+      name: "Erin Moeller"
+      person_id: "31384"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -537,32 +579,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Co-Producer | Marks-Moore-Turnbull Group, Max Cooper, Ted Snowdon |
-| Company Manager | Erin Moeller, Seth Shepsle |
-| General Press Representative | Aperture Public Relations |
-| Kennedy Center Casting | Laura Stanczyk |
 | MTC Artistic Line Producer | Lisa McNulty |
 | MTC Artistic Producer | Mandy Greenfield |
-| MTC Associate General Manager | Lindsey Sag |
 | MTC Executive Producer | Barry Grove |
-| MTC General Manager | Florie Seery |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
 | Producer | Maberry Theatricals, Manhattan+Theatre+Club |
 | artistic producer | Mandy Greenfield |
-| company manager | Seth Shepsle |
-| general manager | Florie Seery |
-| general press representative | Boneau  Bryan Brown |
 | producer | Maberry Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Erin Moeller, Seth Shepsle |
+| General Press Representative | Aperture Public Relations |
+| Kennedy Center Casting | Laura Stanczyk |
+| MTC Associate General Manager | Lindsey Sag |
 | MTC Associate Production Manager | Bethany Weinstein Stewert |
+| MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Allison Sommers |
+| company manager | Seth Shepsle |
+| general manager | Florie Seery |
+| general press representative | Boneau  Bryan Brown |
 
 ## Orchestra
 

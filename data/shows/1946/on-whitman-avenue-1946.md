@@ -216,6 +216,12 @@ people:
       name: "Mark Marvin"
       person_id: "74722"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "company manager"
+      name: "Charles Mulligan"
+      person_id: "16769"
     - role: "stage manager"
       name: "Harry Altner"
       person_id: "43717"
@@ -228,6 +234,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joanna Albus"
       person_id: "56075"
+    - role: "Company Manager"
+      name: "Charles Mulligan"
+      person_id: "16769"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "Press Representative"
+      name: "June Greenwall"
+      person_id: "61430"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -373,11 +388,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Charles Mulligan |
-| Press Representative | Bernard Simon, June Greenwall |
 | Producer | Canada Lee, Mark Marvin |
-| company manager | Charles Mulligan |
-| press representative | Bernard Simon |
 | producer | Mark Marvin |
 | producer (in association with) | George McLain |
 
@@ -386,8 +397,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Joanna Albus |
+| Company Manager | Charles Mulligan |
+| Press Representative | Bernard Simon, June Greenwall |
 | Stage Manager | Harry Altner |
 | assistant stage manager | Joanna Albus |
+| company manager | Charles Mulligan |
+| press representative | Bernard Simon |
 | stage manager | Harry Altner |
 
 ## Orchestra

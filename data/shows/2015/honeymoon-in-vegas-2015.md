@@ -585,6 +585,9 @@ people:
     - role: "props supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "general manager"
+      name: "Roy Gabay Productions"
+      person_id: "96534"
     - role: "Props"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -597,6 +600,63 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andrea Cibelli"
       person_id: "pbp-andreacibelli"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Justin Huff"
+      person_id: "61572"
+    - role: "General Manager"
+      name: "Roy Gabay Productions"
+      person_id: "96534"
+    - role: "Company Manager"
+      name: "Chris Aniello"
+      person_id: "17670"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Advertising/Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Interactive Marketing"
+      name: "Damian Bazadona"
+      person_id: "pbp-damianbazadona"
+    - role: "Interactive Marketing"
+      name: "Eric Bornemann"
+      person_id: "pbp-ericbornemann"
+    - role: "Interactive Marketing"
+      name: "Katryn Geane"
+      person_id: "pbp-katryngeane"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Press Representative"
+      name: "Matthew Troillett"
+      person_id: "pbp-matthewtroillett"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Interactive Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Piano"
       performer: "James Sampliner"
@@ -1119,18 +1179,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
-| Advertising/Marketing | SpotCo |
 | Associate Producer | David Goldyn |
-| Casting | Justin Huff, Telsey + Company |
-| Company Manager | Chris Aniello |
-| General Manager | Roy Gabay Productions |
-| General Press Representative | Aperture Public Relations, DKC/O&amp;M |
-| Interactive Marketing | Damian Bazadona, Eric Bornemann, Katryn Geane, Serino Coyne, Situation Interactive |
-| Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass, Matthew Troillett, Rick Miramontez, Ryan Ratelle |
 | Producer | Dan Farah, Dan Frishwasser, Dena Hammerstein, Howard Hoffman/Anna Czekaj, Important Musicals, King's Leaves, LG Scott, Leslie Greif/Thom Beers, Martin Markinson, Metro Card, Rich Entertainment Group, Roy Gabay, Sharon Karmazin, Susan Dietz &amp; Lenny Beer |
 | associate producer | David Goldyn |
-| general manager | Roy Gabay Productions |
 | producer | LG Scott |
 | producer (in association with) | Rick Steiner |
 
@@ -1138,10 +1189,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Advertising/Marketing | SpotCo |
 | Assistant Stage Manager | Andrea Cibelli |
+| Casting | Justin Huff, Telsey + Company |
+| Company Manager | Chris Aniello |
+| General Manager | Roy Gabay Productions |
+| General Press Representative | Aperture Public Relations, DKC/O&amp;M |
+| Interactive Marketing | Damian Bazadona, Eric Bornemann, Katryn Geane, Serino Coyne, Situation Interactive |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass, Matthew Troillett, Rick Miramontez, Ryan Ratelle |
 | Production Stage Manager | Matt DiCarlo |
 | Props | Kathy FabianPropstar |
 | Stage Manager | Rachel Bauder |
+| general manager | Roy Gabay Productions |
 | props supervisor | Kathy FabianPropstar |
 
 ## Orchestra

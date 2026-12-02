@@ -249,15 +249,30 @@ people:
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
   crew:
+    - role: "press representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "company manager"
+      name: "Gino Giglio"
+      person_id: "40644"
     - role: "assistant stage manager"
       name: "Larry McMillian"
       person_id: "64751"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "production stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "stage manager"
       name: "Ron Abbott"
       person_id: "95595"
+    - role: "general manager"
+      name: "Susan Chase"
+      person_id: "102056"
     - role: "Production Stage Manager"
       name: "Marnel Sumner"
       person_id: "74908"
@@ -267,6 +282,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Larry McMillan"
       person_id: "64750"
+    - role: "General Manager"
+      name: "Theatre Management Associates, Inc."
+      person_id: "pbp-theatremanagementassociatesinc"
+    - role: "General Manager"
+      name: "Susan Chase"
+      person_id: "102056"
+    - role: "Company Manager"
+      name: "Gino Giglio"
+      person_id: "40644"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -442,20 +478,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
 | Associate Producer | James L. D. Roser |
-| Company Manager | Gino Giglio |
-| General Manager | Susan Chase, Theatre Management Associates, Inc. |
-| General Press Representative | Max Eisen |
 | Original Producer | The Goodspeed Opera House |
-| Press Representative | Barbara Glenn, Irene Gandy |
 | Producer | Ashton Springer, Stephens-Weitzenhoffer Productions, William Callahan |
-| advertising | Lawrence Weiner And Associates |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Gino Giglio |
-| general manager | Susan Chase |
-| general press representative | Max Eisen |
-| press representative | Barbara Glenn |
 | producer | Ashton Springer |
 | producer (in association with) | Irwin Meyer |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -464,10 +490,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Larry McMillan |
+| Company Manager | Gino Giglio |
+| General Manager | Susan Chase, Theatre Management Associates, Inc. |
+| General Press Representative | Max Eisen |
+| Press Representative | Barbara Glenn, Irene Gandy |
 | Production Stage Manager | Marnel Sumner |
 | Stage Manager | Ron Abbott |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Larry McMillian |
+| company manager | Gino Giglio |
+| general manager | Susan Chase |
+| general press representative | Max Eisen |
+| press representative | Barbara Glenn |
 | production stage manager | Marnel Sumner |
 | stage manager | Ron Abbott |
 

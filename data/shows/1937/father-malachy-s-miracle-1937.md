@@ -324,18 +324,33 @@ people:
       name: "Delos Chappell"
       person_id: "22894"
   crew:
+    - role: "general manager"
+      name: "Ben Ketcham"
+      person_id: "9231"
     - role: "assistant stage manager"
       name: "Charles F O'Connor"
       person_id: "16275"
     - role: "stage manager"
       name: "Paul Porter"
       person_id: "87919"
+    - role: "press representative"
+      name: "Philo Higley"
+      person_id: "89949"
     - role: "Stage Manager"
       name: "Paul Porter"
       person_id: "87919"
     - role: "Assistant Stage Manager"
       name: "Charles F O'Connor"
       person_id: "16275"
+    - role: "General Manager"
+      name: "Ben Ketcham"
+      person_id: "9231"
+    - role: "Press Representative"
+      name: "Ruth Benedict"
+      person_id: "97057"
+    - role: "Press Representative"
+      name: "Philo Higley"
+      person_id: "89949"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -495,11 +510,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Ben Ketcham |
-| Press Representative | Philo Higley, Ruth Benedict |
 | Producer | Delos Chappell |
-| general manager | Ben Ketcham |
-| press representative | Philo Higley |
 | producer | Delos Chappell |
 
 ## Stage Crew
@@ -507,8 +518,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Charles F O'Connor |
+| General Manager | Ben Ketcham |
+| Press Representative | Philo Higley, Ruth Benedict |
 | Stage Manager | Paul Porter |
 | assistant stage manager | Charles F O'Connor |
+| general manager | Ben Ketcham |
+| press representative | Philo Higley |
 | stage manager | Paul Porter |
 
 ## Orchestra

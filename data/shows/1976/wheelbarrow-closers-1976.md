@@ -145,12 +145,30 @@ people:
       name: "Irving Warhaftig"
       person_id: "pbp-irvingwarhaftig"
   crew:
+    - role: "press representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
     - role: "production stage manager"
       name: "Gary Stein"
       person_id: "37772"
     - role: "assistant stage manager"
       name: "Jane Barish"
       person_id: "52472"
+    - role: "company manager"
+      name: "Jerry Arrow"
+      person_id: "54882"
+    - role: "press assistant"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "advertising"
+      name: "Wesson and Warhaftig"
+      person_id: "109765"
+    - role: "Press Assistant"
+      name: "Judy Jacksina"
+      person_id: "60793"
     - role: "Mr. Aiello's wardrobe designed exclusively"
       name: "Jacques Bellini"
       person_id: "pbp-jacquesbellini"
@@ -160,6 +178,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jane Barish"
       person_id: "52472"
+    - role: "Company Manager"
+      name: "Jerry Arrow"
+      person_id: "54882"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Advertising"
+      name: "Wesson and Warhaftig"
+      person_id: "109765"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -299,19 +332,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Wesson and Warhaftig |
 | Associate Producer | Howard Wesson, Irving Warhaftig, Michael Bash |
-| Company Manager | Jerry Arrow |
-| General Press Representative | Max Eisen |
-| Press Assistant | Judy Jacksina |
-| Press Representative | Barbara Glenn, Irene Gandy |
 | Producer | Tony Conforti |
-| advertising | Wesson and Warhaftig |
 | associate producer | Howard Wesson |
-| company manager | Jerry Arrow |
-| general press representative | Max Eisen |
-| press assistant | Judy Jacksina |
-| press representative | Barbara Glenn |
 | producer | Tony Conforti |
 | producer (in association with) | George Tunick |
 
@@ -319,10 +342,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Wesson and Warhaftig |
 | Assistant Stage Manager | Jane Barish |
+| Company Manager | Jerry Arrow |
+| General Press Representative | Max Eisen |
 | Mr. Aiello's wardrobe designed exclusively | Jacques Bellini |
+| Press Assistant | Judy Jacksina |
+| Press Representative | Barbara Glenn, Irene Gandy |
 | Production Stage Manager | Gary Stein |
+| advertising | Wesson and Warhaftig |
 | assistant stage manager | Jane Barish |
+| company manager | Jerry Arrow |
+| general press representative | Max Eisen |
+| press assistant | Judy Jacksina |
+| press representative | Barbara Glenn |
 | production stage manager | Gary Stein |
 
 ## Orchestra

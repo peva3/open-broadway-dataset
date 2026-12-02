@@ -399,6 +399,21 @@ people:
       name: "David Merrick"
       person_id: "22057"
   crew:
+    - role: "casting"
+      name: "Alan Shayne"
+      person_id: "1930"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "stage manager"
       name: "May Muth"
       person_id: "77741"
@@ -408,6 +423,9 @@ people:
     - role: "assistant stage manager"
       name: "Robert Schear"
       person_id: "94783"
+    - role: "company manager"
+      name: "Vince McKnight"
+      person_id: "107382"
     - role: "Production Stage Manager"
       name: "Richard Blofson"
       person_id: "92533"
@@ -417,6 +435,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Schear"
       person_id: "94783"
+    - role: "Plays and Casting for David Merrick"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "Casting"
+      name: "Alan Shayne"
+      person_id: "1930"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Gino Giglio"
+      person_id: "40644"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Company Manager"
+      name: "Vince McKnight"
+      person_id: "107382"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -660,30 +708,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Casting | Alan Shayne |
-| Company Manager | Gino Giglio, Vince McKnight |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Plays and Casting for David Merrick | Michael Shurtleff |
-| Press Representative | David Powers |
 | Producer | David Merrick |
-| advertising | Fred Golden |
-| casting | Alan Shayne |
-| company manager | Vince McKnight |
-| general manager | Jack Schlissel |
-| general press representative | Lee Solters |
-| press representative | David Powers |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Robert Schear |
+| Casting | Alan Shayne |
+| Company Manager | Gino Giglio, Vince McKnight |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Plays and Casting for David Merrick | Michael Shurtleff |
+| Press Representative | David Powers |
 | Production Stage Manager | Richard Blofson |
 | Stage Manager | May Muth |
+| advertising | Fred Golden |
 | assistant stage manager | Robert Schear |
+| casting | Alan Shayne |
+| company manager | Vince McKnight |
+| general manager | Jack Schlissel |
+| general press representative | Lee Solters |
+| press representative | David Powers |
 | production stage manager | Richard Blofson |
 | stage manager | May Muth |
 

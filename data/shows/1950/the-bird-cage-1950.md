@@ -175,6 +175,9 @@ people:
     - role: "stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -323,7 +326,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Merle Debuskey |
 | Producer | Lars Nordenson, Walter Fried |
 | producer | Lars Nordenson |
 
@@ -331,6 +333,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Merle Debuskey |
 | stage manager | James Gelb |
 
 ## Orchestra

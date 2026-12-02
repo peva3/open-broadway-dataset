@@ -535,12 +535,21 @@ people:
     - role: "stage manager"
       name: "Howard Perloff"
       person_id: "47508"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Production Stage Manager"
       name: "Edward Julien"
       person_id: "28029"
     - role: "Stage Manager"
       name: "Howard Perloff"
       person_id: "47508"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -788,16 +797,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Edward Padula, L Slade Brown |
-| press representative | Sol Jacobson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Edward Julien |
 | Stage Manager | Howard Perloff |
+| press representative | Sol Jacobson |
 | production stage manager | Edward Julien |
 | stage manager | Howard Perloff |
 

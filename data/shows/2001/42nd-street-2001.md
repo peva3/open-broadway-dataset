@@ -1000,9 +1000,30 @@ people:
     - role: "production stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "3rd assistiant stage manager"
       name: "Charlene Speyerer"
       person_id: "15846"
+    - role: "marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "assistant company manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "company manager"
+      name: "Sandra Carlson"
+      person_id: "98469"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -1018,6 +1039,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Laura Brown MacKinnon"
       person_id: "64867"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Company Manager"
+      name: "Sandra Carlson"
+      person_id: "98469"
+    - role: "Assistant Company Manager"
+      name: "Scott Wilcox"
+      person_id: "99086"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Adriana Douzos"
+      person_id: "pbp-adrianadouzos"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
@@ -1048,6 +1105,12 @@ people:
     - role: "3rd Assistant Stage Manager"
       name: "Charlene Speyerer"
       person_id: "15846"
+    - role: "Company Manager"
+      name: "Michael Lonergan"
+      person_id: "78910"
+    - role: "Assistant Company Manager"
+      name: "Kelly Rach"
+      person_id: "63104"
   orchestra:
     - instrument: "piano"
       performer: "Fred Lassen"
@@ -3137,24 +3200,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Kelly Rach, Scott Wilcox |
-| Casting | Jay Binder |
-| Company Manager | Michael Lonergan, Sandra Carlson |
 | Executive Producer | Dodger Management Group, Matt Olin |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Dodger Marketing |
-| Marketing Consultant | Margery Singer |
-| Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Jacobs, Jim Byk, Susanne Tighe |
 | Producer | Joop Van+Den+Ende, Stage Holding, The+Dodgers |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Nathan Gehan |
-| casting | Jay Binder |
-| company manager | Sandra Carlson |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Dodger Marketing |
-| marketing consultant | Margery Singer |
-| press representative | Boneau  Bryan Brown |
 | producer | Joop Van+Den+Ende |
 
 ## Stage Crew
@@ -3163,9 +3211,24 @@ No guest appearances recorded.
 | --- | --- |
 | 3rd Assistant Stage Manager | Charlene Speyerer |
 | 3rd assistiant stage manager | Charlene Speyerer |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Kelly Rach, Scott Wilcox |
 | Assistant Stage Manager | Adam John Hunter, Janet Friedman, Laura Brown MacKinnon, Patty Lyons, Tripp Phillips, Zoya Kachadurian |
+| Casting | Jay Binder |
+| Company Manager | Michael Lonergan, Sandra Carlson |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Jacobs, Jim Byk, Susanne Tighe |
 | Production Stage Manager | Arturo E Porazzi, Frank Hartenstein, Karen Armstrong, Tripp Phillips |
 | Stage Manager | Karen Armstrong, Patty Lyons, Tripp Phillips |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Nathan Gehan |
+| casting | Jay Binder |
+| company manager | Sandra Carlson |
+| marketing | Dodger Marketing |
+| marketing consultant | Margery Singer |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Tripp Phillips |
 

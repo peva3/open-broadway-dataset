@@ -442,18 +442,75 @@ people:
       name: "Theatre Previews at Duke"
       person_id: "pbp-theatrepreviewsatduke"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Amy Merlino"
+      person_id: "4406"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "assistant company manager"
+      name: "Janice Anderson"
+      person_id: "52972"
     - role: "assistant stage manager"
       name: "Joe Bowerman"
       person_id: "56246"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
     - role: "stage manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "marketing"
+      name: "Group"
+      person_id: "103832"
     - role: "Assistant Stage Manager"
       name: "Joe Bowerman"
       person_id: "56246"
     - role: "Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "Casting"
+      name: "Bob Kale"
+      person_id: "pbp-bobkale"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Amy Merlino"
+      person_id: "4406"
+    - role: "Assistant Company Manager"
+      name: "Janice Anderson"
+      person_id: "52972"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra:
     - instrument: "percussion"
       performer: "James Saporito"
@@ -938,23 +995,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Assistant Company Manager | Janice Anderson |
-| Casting | Barry Moss, Bob Kale |
 | Co-Producer | John &amp; Danita Thomas, Scott Freiman, Theatre Previews at Duke, Thomas Keegan |
-| Company Manager | Amy Merlino |
-| General Manager | RichardsCliman Inc |
-| Marketing | TMG - The Marketing Group |
-| Press Representative | Glenna Freedman, Jeremy Shaffer, Pete Sanders, The Pete Sanders Group |
 | Producer | Addiss/Duke Associates, Chase Mishkin, Dani Davis, Jack Utsick Presents, Jana Robbins, Ken Gentry, Lisa Vioni, Randall L Wreghitt, Ruben Brache, Worldwide Entertainment |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | Janice Anderson |
-| casting | Barry Moss |
-| company manager | Amy Merlino |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| marketing | Group |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Randall L Wreghitt |
 | producer (in association with) | Danita Thomas, Thomas Keegan |
 
@@ -962,9 +1004,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Assistant Company Manager | Janice Anderson |
 | Assistant Stage Manager | Joe Bowerman |
+| Casting | Barry Moss, Bob Kale |
+| Company Manager | Amy Merlino |
+| General Manager | RichardsCliman Inc |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Glenna Freedman, Jeremy Shaffer, Pete Sanders, The Pete Sanders Group |
 | Stage Manager | Scott Taylor Rollison |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | Janice Anderson |
 | assistant stage manager | Joe Bowerman |
+| casting | Barry Moss |
+| company manager | Amy Merlino |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| marketing | Group |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Scott Taylor Rollison |
 
 ## Orchestra

@@ -157,6 +157,21 @@ people:
       name: "Yale Repertory Theatre"
       person_id: "112215"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "company manager"
+      name: "Linda Cohen"
+      person_id: "67729"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
     - role: "production stage manager"
       name: "Neal Ann Stephens"
       person_id: "84000"
@@ -169,6 +184,24 @@ people:
     - role: "Stage Manager"
       name: "Sally Jacobs"
       person_id: "97939"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Company Manager"
+      name: "Linda Cohen"
+      person_id: "67729"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
     - role: "Stage Manager"
       name: "Karen Azenberg"
       person_id: "pbp-karenazenberg"
@@ -475,18 +508,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Fran Kumin, Meg Simon |
-| Company Manager | Linda Cohen |
-| General Manager | Jose Véga |
-| General Press Representative | Bill Evans &amp; Associates |
 | Original Producer | Yale Repertory Theatre |
 | Producer | Dasha Epstein, David Geffen, Emanuel Azenberg, Freydberg Bloch Prods, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Meg Simon |
-| company manager | Linda Cohen |
-| general manager | Jose Véga |
-| general press representative | Bill Evans +Associates |
 | producer | Freydberg Bloch Prods |
 | producer (original producer) | Yale Repertory Theatre |
 
@@ -494,8 +517,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Linda Cohen |
+| General Manager | Jose Véga |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Neal Ann Stephens |
 | Stage Manager | Karen Azenberg, Sally Jacobs |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Meg Simon |
+| company manager | Linda Cohen |
+| general manager | Jose Véga |
+| general press representative | Bill Evans +Associates |
 | production stage manager | Neal Ann Stephens |
 | stage manager | Sally J Greenhut |
 

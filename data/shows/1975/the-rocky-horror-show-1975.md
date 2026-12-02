@@ -238,12 +238,39 @@ people:
       name: "Michael White"
       person_id: "79289"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
+    - role: "general manager"
+      name: "Avnet  Krauss"
+      person_id: "7848"
     - role: "production stage manager"
       name: "David H Banks"
       person_id: "21805"
     - role: "Production Stage Manager"
       name: "David H Banks"
       person_id: "21805"
+    - role: "Casting"
+      name: "Geri Windsor and Associates"
+      person_id: "pbp-geriwindsorandassociates"
+    - role: "Press Representative"
+      name: "Michael Alpert Public Relations"
+      person_id: "pbp-michaelalpertpublicrelations"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "Press Representative"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
+    - role: "Press Representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -473,14 +500,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | John Beug |
-| Casting | Geri Windsor and Associates |
 | Original Producer | Michael White |
-| Press Representative | Anne Obert Weinberg, Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations, Warren Knowlton |
 | Producer | Lou Adler |
 | associate producer | John Beug |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Avnet  Krauss |
-| press representative | Anne Obert Weinberg |
 | producer | Lou Adler |
 | producer (original producer) | Michael White |
 
@@ -488,7 +510,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Geri Windsor and Associates |
+| Press Representative | Anne Obert Weinberg, Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations, Warren Knowlton |
 | Production Stage Manager | David H Banks |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Avnet  Krauss |
+| press representative | Anne Obert Weinberg |
 | production stage manager | David H Banks |
 
 ## Orchestra

@@ -352,12 +352,48 @@ people:
       name: "Ginger Montel"
       person_id: "40619"
   crew:
+    - role: "general manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "company manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
     - role: "stage manager"
       name: "J Philip Bassett"
       person_id: "49691"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Press Representative"
+      name: "Terry M. Lilly"
+      person_id: "pbp-terrymlilly"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -598,27 +634,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Ginger Montel |
-| Casting | Jay Binder |
-| Company Manager | Edward J Nelson |
-| General Manager | Abbie M Strassler |
-| General Press Representative | Bill Evans &amp; Associates |
-| Press Representative | Jim Randolph, Terry M. Lilly |
 | Producer | Emanuel Azenberg, Ira Pittelman, James L Nederlander, James M Nederlander, Kevin McCollum, Scott Nederlander |
-| advertising | Inc. Serino Coyne |
 | associate producer | Ginger Montel |
-| casting | Jay Binder |
-| company manager | Edward J Nelson |
-| general manager | Abbie M Strassler |
-| press representative | Bill Evans +Associates |
 | producer | Ira Pittelman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Jay Binder |
+| Company Manager | Edward J Nelson |
+| General Manager | Abbie M Strassler |
+| General Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Jim Randolph, Terry M. Lilly |
 | Stage Manager | J Philip Bassett |
+| advertising | Inc. Serino Coyne |
+| casting | Jay Binder |
+| company manager | Edward J Nelson |
+| general manager | Abbie M Strassler |
+| press representative | Bill Evans +Associates |
 | stage manager | J Philip Bassett |
 
 ## Orchestra

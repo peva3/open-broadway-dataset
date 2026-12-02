@@ -300,9 +300,21 @@ people:
     - role: "assistant stage manager"
       name: "Andre Love"
       person_id: "4540"
+    - role: "press representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
@@ -312,6 +324,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andre Love"
       person_id: "4540"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -470,15 +497,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
-| General Manager | Ralph Roseman |
-| General Press Representative | Max Eisen |
-| Press | Barbara Glenn |
 | Producer | A. Deshe, Chaim Topol |
-| advertising | Mike Mones |
-| general manager | Ralph Roseman |
-| general press representative | Max Eisen |
-| press representative | Barbara Glenn |
 | producer | "Pashanel" A. Deshe |
 | producer (by arrangement with) | Academy Theatre |
 
@@ -486,9 +505,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
 | Assistant Stage Manager | Andre Love, Barbara Dilker |
+| General Manager | Ralph Roseman |
+| General Press Representative | Max Eisen |
+| Press | Barbara Glenn |
 | Production Stage Manager | Patrick Horrigan |
+| advertising | Mike Mones |
 | assistant stage manager | Andre Love |
+| general manager | Ralph Roseman |
+| general press representative | Max Eisen |
+| press representative | Barbara Glenn |
 | production stage manager | Patrick Horrigan |
 
 ## Orchestra

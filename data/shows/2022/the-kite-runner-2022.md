@@ -378,6 +378,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ana M Garcia"
       person_id: "4466"
+    - role: "Associate General Manager"
+      name: "Megan Dettmer"
+      person_id: "pbp-megandettmer"
+    - role: "Company Manager"
+      name: "Deirdre Murphy"
+      person_id: "pbp-deirdremurphy"
+    - role: "Assistant Company Manager"
+      name: "HyoJu Hong"
+      person_id: "pbp-hyojuhong"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Faith Maciolek"
+      person_id: "pbp-faithmaciolek"
+    - role: "Advertising/Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Social Media & Influencer Marketing"
+      name: "YesBroadway Productions"
+      person_id: "pbp-yesbroadwayproductions"
+    - role: "Assistant Company Manager"
+      name: "Kevin Gallagher"
+      person_id: "pbp-kevingallagher"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -646,26 +676,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | Serino Coyne |
-| Assistant Company Manager | HyoJu Hong, Kevin Gallagher |
-| Associate General Manager | Megan Dettmer |
 | Associate Producer | Victoria Detres |
 | Co-Producer | Cathy Dantchik, Daniel Marracino, David Bryant, David Zevin, Dominick LaRuffa Jr./Batchelder Gleberman Productions, Flashner/Michaely, Franklin Theatrical, Full Out Creative, Jeremy Handelman, Jodi Kaplan, Jon Messner, Kate Cannova/Jamie Joeyen-Waldorf/Samantha Squeri, Louise L. Gund, Marcy Syms, Michael Seiden/Kim Vasquez, P3 Productions, Rande &amp; Ken Greiner, Red Tail Entertainment, Rogers &amp; Ganns Productions, Wendy Gillespie |
-| Company Manager | Deirdre Murphy |
 | Executive Producer | Daryl Roth |
-| General Press Representative | Aperture Public Relations |
 | Originating Producer | Nottingham Playhouse, The Liverpool Playhouse |
-| Press Representative | Chris Boneau, Faith Maciolek, Jackie Green |
 | Producer | Broadway &amp; Beyond Theatricals, Hunter Arnold, Jayne Baron Sherman, Kayla Greenspan, Ryan Bogner, Tracey McFarland, Victoria Lang |
-| Social Media & Influencer Marketing | YesBroadway Productions |
 | U.K. Producer | Flying Entertainment Ltd/Kilimanjaro Productions, Martin Dodd, Stuart Galbraith &amp; Paul Walden, UK Productions Ltd. |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | Serino Coyne |
+| Assistant Company Manager | HyoJu Hong, Kevin Gallagher |
 | Assistant Stage Manager | Ana M Garcia |
+| Associate General Manager | Megan Dettmer |
+| Company Manager | Deirdre Murphy |
+| General Press Representative | Aperture Public Relations |
 | Poduction Stage Manager | James Latus |
+| Press Representative | Chris Boneau, Faith Maciolek, Jackie Green |
+| Social Media & Influencer Marketing | YesBroadway Productions |
 
 ## Orchestra
 

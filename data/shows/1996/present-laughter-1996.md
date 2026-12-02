@@ -250,18 +250,63 @@ people:
       name: "Joelle Anderson"
       person_id: "pbp-joelleanderson"
   crew:
+    - role: "general manager"
+      name: "Albert Poland"
+      person_id: "2197"
     - role: "production stage manager"
       name: "Barnaby Harris"
       person_id: "8450"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "John J Harmon"
       person_id: "57802"
+    - role: "company manager"
+      name: "Nick Kaledin"
+      person_id: "84676"
     - role: "Production Stage Manager"
       name: "Barnaby Harris"
       person_id: "8450"
     - role: "Stage Manager"
       name: "John J Harmon"
       person_id: "57802"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Company Manager"
+      name: "Nick Kaledin"
+      person_id: "84676"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Mark Cannistraro"
+      person_id: "pbp-markcannistraro"
+    - role: "Press Representative"
+      name: "Roger Bean"
+      person_id: "pbp-rogerbean"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
+    - role: "Promotions and Marketing"
+      name: "Pro-Marketing"
+      person_id: "pbp-promarketing"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -706,20 +751,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc., Jon Bierman |
 | Assistant Producer | Ilana Kats, Joelle Anderson |
-| Casting | Telsey + Company |
-| Company Manager | Nick Kaledin |
-| General Manager | Albert Poland |
-| General Press Representative | Jeffrey Richards Associates |
-| Press Representative | Irene Gandy, Mark Cannistraro, Roger Bean |
 | Producer | Anita Waxman, David Richenthal |
-| Promotions and Marketing | Pro-Marketing |
-| advertising | Grey Entertainment & Media |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Nick Kaledin |
-| general manager | Albert Poland |
-| press representative | Jeffrey Richards Associates |
 | producer | Anita Waxman |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -727,8 +760,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
+| Casting | Telsey + Company |
+| Company Manager | Nick Kaledin |
+| General Manager | Albert Poland |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Irene Gandy, Mark Cannistraro, Roger Bean |
 | Production Stage Manager | Barnaby Harris |
+| Promotions and Marketing | Pro-Marketing |
 | Stage Manager | John J Harmon |
+| advertising | Grey Entertainment & Media |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Nick Kaledin |
+| general manager | Albert Poland |
+| press representative | Jeffrey Richards Associates |
 | production stage manager | Barnaby Harris |
 | stage manager | John J Harmon |
 

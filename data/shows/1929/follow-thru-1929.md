@@ -812,15 +812,27 @@ people:
     - role: "assistant stage manager"
       name: "Arthur Appel"
       person_id: "6822"
+    - role: "general manager"
+      name: "Charles L Hertzman"
+      person_id: "16595"
     - role: "stage manager"
       name: "Edwin Saulpaugh"
       person_id: "28575"
+    - role: "general press representative"
+      name: "Milton Raison"
+      person_id: "80124"
     - role: "Stage Manager"
       name: "Edwin Saulpaugh"
       person_id: "28575"
     - role: "Assistant Stage Manager"
       name: "Arthur Appel"
       person_id: "6822"
+    - role: "General Manager"
+      name: "Charles L Hertzman"
+      person_id: "16595"
+    - role: "General Press Representative"
+      name: "Milton Raison"
+      person_id: "80124"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1062,11 +1074,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Charles L Hertzman |
-| General Press Representative | Milton Raison |
 | Producer | Frank Mandel, Laurence Schwab |
-| general manager | Charles L Hertzman |
-| general press representative | Milton Raison |
 | producer | Laurence Schwab |
 
 ## Stage Crew
@@ -1074,8 +1082,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Arthur Appel |
+| General Manager | Charles L Hertzman |
+| General Press Representative | Milton Raison |
 | Stage Manager | Edwin Saulpaugh |
 | assistant stage manager | Arthur Appel |
+| general manager | Charles L Hertzman |
+| general press representative | Milton Raison |
 | stage manager | Edwin Saulpaugh |
 
 ## Orchestra

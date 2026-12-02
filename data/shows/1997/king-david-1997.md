@@ -612,9 +612,18 @@ people:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "company manager"
+      name: "Ken Silverman"
+      person_id: "63232"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -624,6 +633,15 @@ people:
     - role: "Stage Manager"
       name: "Karen Potosnak"
       person_id: "pbp-karenpotosnak"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Company Manager"
+      name: "Ken Silverman"
+      person_id: "63232"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -850,15 +868,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Marshall B Purdy |
-| Casting | Jay Binder |
 | Co-Producer | Ritza B Barath |
-| Company Manager | Ken Silverman |
-| General Press Representative | Aperture Public Relations |
 | Producer | André Djaoui, Disney Theatrical Productions |
 | associate producer | Marshall B Purdy |
-| casting | Jay Binder |
-| company manager | Ken Silverman |
-| general press representative | Boneau  Bryan Brown |
 | producer | Disney Theatrical Productions |
 | producer (co-producer) | Ritza B Barath |
 | producer and president, disney theatrical group | Thomas Schumacher |
@@ -867,8 +879,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Jay Binder |
+| Company Manager | Ken Silverman |
+| General Press Representative | Aperture Public Relations |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Jim Woolley, Karen Potosnak |
+| casting | Jay Binder |
+| company manager | Ken Silverman |
+| general press representative | Boneau  Bryan Brown |
 | production stage manager | Alan Hall |
 | stage manager | Jim Woolley |
 

@@ -242,7 +242,13 @@ people:
     - role: "Producer"
       name: "Aaron Russo"
       person_id: "499"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -301,7 +307,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -415,15 +420,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Howard Atlee |
 | Producer | Aaron Russo |
-| press representative | Howard Atlee |
 | producer | Aaron Russo |
 | producer (in association with) | Ron Delsener |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Howard Atlee |
+| press representative | Howard Atlee |
 
 ## Orchestra
 
@@ -470,7 +476,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

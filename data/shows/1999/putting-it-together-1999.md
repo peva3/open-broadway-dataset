@@ -326,12 +326,30 @@ people:
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
   crew:
+    - role: "general manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "associate general manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "assistant to the general manager"
+      name: "Bill Klemm"
+      person_id: "11179"
+    - role: "company manager"
+      name: "Gillian Roth"
+      person_id: "40563"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
     - role: "production stage manager"
       name: "Peter Von Mayrhauser"
       person_id: "89459"
     - role: "stage manager"
       name: "Robert Witherow"
       person_id: "95008"
+    - role: "general press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Stage Manager"
       name: "Peter von+Mayrhauser"
       person_id: "89497"
@@ -353,6 +371,36 @@ people:
     - role: "Assistant Technical Production Manager"
       name: "Laura Eichholz"
       person_id: "64897"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "Associate General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Company Manager"
+      name: "Gillian Roth"
+      person_id: "40563"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Press Representative"
+      name: "Brett Oberman"
+      person_id: "pbp-brettoberman"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "oboe/english horn"
       performer: "Elizabeth Kieronski"
@@ -708,23 +756,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | Allan Williams |
-| Casting | Johnson Liff Associates |
-| Company Manager | Gillian Roth |
 | Executive Producer | David Caddick, Martin McCallum |
-| General Manager | Alan Wasser |
-| General Press Representative | The Publicity Office |
 | Original Producer of the 1993 New York City Production | Manhattan+Theatre+Club |
-| Press Representative | Bob Fennell, Brett Oberman, Marc Thibodeau, Michael S Borowski |
 | Producer | Cameron Mackintosh |
-| assistant to the general manager | Bill Klemm |
-| associate general manager | Allan Williams |
-| casting | Johnson Liff Associates |
-| company manager | Gillian Roth |
 | executive producer | Martin McCallum |
-| general manager | Alan Wasser |
-| general press representative | The Publicity Office |
 | producer | Cameron Mackintosh |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -732,11 +767,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Technical Production Manager | Laura Eichholz |
+| Associate General Manager | Allan Williams |
 | Associate Technical Production Manager | Jack Anderson |
+| Casting | Johnson Liff Associates |
+| Company Manager | Gillian Roth |
+| General Manager | Alan Wasser |
+| General Press Representative | The Publicity Office |
+| Press Representative | Bob Fennell, Brett Oberman, Marc Thibodeau, Michael S Borowski |
 | Production Stage Manager | Peter von+Mayrhauser |
 | Stage Manager | Robert Witherow, Susie Walsh |
 | Technical Production Manager | Jake Bell, John H. Paull, III |
+| assistant to the general manager | Bill Klemm |
+| associate general manager | Allan Williams |
+| casting | Johnson Liff Associates |
+| company manager | Gillian Roth |
+| general manager | Alan Wasser |
+| general press representative | The Publicity Office |
 | production stage manager | Peter Von Mayrhauser |
 | stage manager | Robert Witherow |
 

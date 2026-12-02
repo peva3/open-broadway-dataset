@@ -546,6 +546,18 @@ people:
     - role: "assistant stage manager"
       name: "John Triggs"
       person_id: "58698"
+    - role: "company manager"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "press representative"
+      name: "Phil Stevenson"
+      person_id: "89632"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Casting"
+      name: "Jane Broder"
+      person_id: "52490"
     - role: "Stage Manager"
       name: "Glenn Coulter"
       person_id: "40959"
@@ -555,6 +567,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Charles Polacheck"
       person_id: "16843"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Phil Stevenson"
+      person_id: "89632"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -748,14 +772,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Casting | Jane Broder |
-| Company Manager | John Tuerk |
-| Press Representative | Phil Stevenson, William Fields |
 | Producer | The Playwrights' Company |
-| business manager | Victor Samrock |
-| company manager | John Tuerk |
-| press representative | Phil Stevenson |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -763,8 +780,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Charles Polacheck, John Triggs |
+| Business Manager | Victor Samrock |
+| Casting | Jane Broder |
+| Company Manager | John Tuerk |
+| Press Representative | Phil Stevenson, William Fields |
 | Stage Manager | Glenn Coulter |
 | assistant stage manager | John Triggs |
+| business manager | Victor Samrock |
+| company manager | John Tuerk |
+| press representative | Phil Stevenson |
 | stage manager | Glenn Coulter |
 
 ## Orchestra

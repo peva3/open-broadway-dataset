@@ -293,15 +293,30 @@ people:
       name: "Urban Arts Theatre"
       person_id: "106450"
   crew:
+    - role: "general manager"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "national press representative"
+      name: "Burnham Callaghan Associates"
+      person_id: "13515"
     - role: "stage manager"
       name: "Jonathan Weiss"
       person_id: "59220"
     - role: "assistant stage manager"
       name: "Leslie Hardesty Sisson"
       person_id: "66696"
+    - role: "general press representative"
+      name: "Owen Levy"
+      person_id: "86420"
     - role: "production stage manager"
       name: "Robert Borod"
       person_id: "93788"
+    - role: "company manager"
+      name: "Stephanie S Hughley"
+      person_id: "101169"
+    - role: "advertising"
+      name: "Inc. Winner Communications"
+      person_id: "111993"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -311,6 +326,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Leslie Hardesty Sisson"
       person_id: "66696"
+    - role: "General Manager"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "General Manager"
+      name: "Patricia Morinelli"
+      person_id: "87061"
+    - role: "Company Manager"
+      name: "Stephanie S Hughley"
+      person_id: "101169"
+    - role: "General Press Representative"
+      name: "Owen Levy"
+      person_id: "86420"
+    - role: "National Press Representative"
+      name: "Burnham Callaghan Associates"
+      person_id: "13515"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Advertising"
+      name: "Winner Communications, Inc."
+      person_id: "pbp-winnercommunicationsinc"
   orchestra:
     - instrument: "trumpet and trombone"
       performer: "Butch Ingram"
@@ -563,20 +599,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates, Winner Communications, Inc. |
 | Associate Producer | Jerry R Moore |
 | Co-Producer | Urban Arts Theatre |
-| Company Manager | Stephanie S Hughley |
-| General Manager | Alecia Parker, Patricia Morinelli |
-| General Press Representative | Owen Levy |
-| National Press Representative | Burnham Callaghan Associates |
 | Producer | Barry &amp; Fran Weissler |
-| advertising | Inc. Winner Communications |
 | associate producer | Jerry R Moore |
-| company manager | Stephanie S Hughley |
-| general manager | Alecia Parker |
-| general press representative | Owen Levy |
-| national press representative | Burnham Callaghan Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (co-producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -584,10 +610,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates, Winner Communications, Inc. |
 | Assistant Stage Manager | Leslie Hardesty Sisson |
+| Company Manager | Stephanie S Hughley |
+| General Manager | Alecia Parker, Patricia Morinelli |
+| General Press Representative | Owen Levy |
+| National Press Representative | Burnham Callaghan Associates |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Jonathan Weiss |
+| advertising | Inc. Winner Communications |
 | assistant stage manager | Leslie Hardesty Sisson |
+| company manager | Stephanie S Hughley |
+| general manager | Alecia Parker |
+| general press representative | Owen Levy |
+| national press representative | Burnham Callaghan Associates |
 | production stage manager | Robert Borod |
 | stage manager | Jonathan Weiss |
 

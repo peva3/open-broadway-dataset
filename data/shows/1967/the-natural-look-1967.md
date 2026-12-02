@@ -214,6 +214,12 @@ people:
     - role: "Stage Manager"
       name: "Gene Perlowin"
       person_id: "38015"
+    - role: "General Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "General Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -355,7 +361,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Frank Goodman, Martin Shwartz |
 | Producer | David Black, Helen Harvey, Lorin E Price |
 | producer | Lorin E Price |
 | producer (in association with) | Susan Slade |
@@ -364,6 +369,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Frank Goodman, Martin Shwartz |
 | Production Manager | Jose Véga |
 | Stage Manager | Gene Perlowin |
 | production manager | Jose Véga |

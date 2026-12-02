@@ -162,6 +162,48 @@ people:
     - role: "Production Stage Manager"
       name: "Julia P Jones"
       person_id: "61008"
+    - role: "General Manager"
+      name: "MagicSpace Entertainment"
+      person_id: "71662"
+    - role: "General Manager"
+      name: "Dave Stinson"
+      person_id: "pbp-davestinson"
+    - role: "Company Manager"
+      name: "David Barnathan"
+      person_id: "pbp-davidbarnathan"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Lana Picciano"
+      person_id: "pbp-lanapicciano"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "National Publicity"
+      name: "DKC"
+      person_id: "pbp-dkc"
+    - role: "National Publicity Representative"
+      name: "Dayana Alvarado"
+      person_id: "pbp-dayanaalvarado"
+    - role: "National Publicity Representative"
+      name: "Brett Gold"
+      person_id: "pbp-brettgold"
+    - role: "National Publicity Representative"
+      name: "Jeff Klein"
+      person_id: "54190"
+    - role: "Advertising/Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing Consultant"
+      name: "Marketing Entertainment Group of America, Inc."
+      person_id: "pbp-marketingentertainmentgroupofamericainc"
+    - role: "Marketing Consultant"
+      name: "Keith Hurd"
+      person_id: "62987"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -329,17 +371,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | AKA |
-| Company Manager | David Barnathan |
 | Creative Producer | Neil Dorward |
 | Executive Producer | Andrew Spencer, Tim Lawson |
 | Executive/Creative Producer | Simon Painter |
-| General Manager | Dave Stinson, MagicSpace Entertainment |
-| General Press Representative | Aperture Public Relations |
-| Marketing Consultant | Keith Hurd, Marketing Entertainment Group of America, Inc. |
-| National Publicity | DKC |
-| National Publicity Representative | Brett Gold, Dayana Alvarado, Jeff Klein |
-| Press Representative | Adrian Bryan Brown, Lana Picciano, Michelle Farabaugh |
 | Producer | Jonathan Sanford, Kilburn Live, MagicSpace Entertainment |
 | U.K. Producer | Illusionists Live |
 | executive producer | Tim Lawson |
@@ -349,6 +383,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
+| Company Manager | David Barnathan |
+| General Manager | Dave Stinson, MagicSpace Entertainment |
+| General Press Representative | Aperture Public Relations |
+| Marketing Consultant | Keith Hurd, Marketing Entertainment Group of America, Inc. |
+| National Publicity | DKC |
+| National Publicity Representative | Brett Gold, Dayana Alvarado, Jeff Klein |
+| Press Representative | Adrian Bryan Brown, Lana Picciano, Michelle Farabaugh |
 | Production Stage Manager | Julia P Jones |
 
 ## Orchestra

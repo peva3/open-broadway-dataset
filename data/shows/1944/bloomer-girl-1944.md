@@ -699,12 +699,24 @@ people:
       name: "John C Wilson"
       person_id: "57054"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "press representative"
+      name: "David Tebet"
+      person_id: "22337"
+    - role: "company manager"
+      name: "James Troup"
+      person_id: "52232"
     - role: "assistant stage manager"
       name: "Ralph Sassano"
       person_id: "91173"
     - role: "stage manager"
       name: "Robert Calley"
       person_id: "93844"
+    - role: "casting"
+      name: "William Liebling"
+      person_id: "111076"
     - role: "Stage Manager"
       name: "Robert Calley"
       person_id: "93844"
@@ -714,6 +726,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Haas"
       person_id: "92786"
+    - role: "Casting"
+      name: "William Liebling"
+      person_id: "111076"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "James Troup"
+      person_id: "52232"
+    - role: "Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - role: "Press Representative"
+      name: "David Tebet"
+      person_id: "22337"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -968,15 +995,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | William Liebling |
-| Company Manager | James Troup |
-| General Manager | C Edwin Knill |
-| Press Representative | David Tebet, Willard Keefe |
 | Producer | John C Wilson |
-| casting | William Liebling |
-| company manager | James Troup |
-| general manager | C Edwin Knill |
-| press representative | David Tebet |
 | producer | John C Wilson |
 | producer (in association with) | Nat Goldstone |
 
@@ -985,8 +1004,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ralph Sassano, Richard Haas |
+| Casting | William Liebling |
+| Company Manager | James Troup |
+| General Manager | C Edwin Knill |
+| Press Representative | David Tebet, Willard Keefe |
 | Stage Manager | Robert Calley |
 | assistant stage manager | Ralph Sassano |
+| casting | William Liebling |
+| company manager | James Troup |
+| general manager | C Edwin Knill |
+| press representative | David Tebet |
 | stage manager | Robert Calley |
 
 ## Orchestra

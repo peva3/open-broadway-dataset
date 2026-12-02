@@ -150,9 +150,21 @@ people:
     - role: "stage manager"
       name: "Ellen Wittman"
       person_id: "30026"
+    - role: "advertising"
+      name: "Violet Welles"
+      person_id: "107733"
     - role: "Stage Manager"
       name: "Ellen Wittman"
       person_id: "30026"
+    - role: "Advertising"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Violet Welles"
+      person_id: "107733"
+    - role: "Advertising"
+      name: "Faith Geer"
+      person_id: "33381"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,16 +323,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Faith Geer, Merle Debuskey, Violet Welles |
 | Producer | Cy Feuer, Ernest H Martin |
-| advertising | Violet Welles |
 | producer | Ernest H Martin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Faith Geer, Merle Debuskey, Violet Welles |
 | Stage Manager | Ellen Wittman |
+| advertising | Violet Welles |
 | stage manager | Ellen Wittman |
 
 ## Orchestra

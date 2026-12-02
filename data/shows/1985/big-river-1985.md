@@ -658,15 +658,42 @@ people:
       name: "TM Productions, Inc."
       person_id: "pbp-tmproductionsinc"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting (los angeles)"
+      name: "Bruce H Newberg"
+      person_id: "13177"
     - role: "stage manager"
       name: "C Scott Crawford"
       person_id: "13838"
+    - role: "general press representative"
+      name: "Cindy Valk"
+      person_id: "18271"
+    - role: "general manager"
+      name: "Don Scott Cooper"
+      person_id: "24145"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "associate general manager"
+      name: "Greg Backstrom"
+      person_id: "41875"
+    - role: "company manager"
+      name: "Jean Haring"
+      person_id: "53582"
     - role: "assistant stage manager"
       name: "Marianne Cane"
       person_id: "73274"
+    - role: "casting"
+      name: "Stanley Soble"
+      person_id: "100963"
+    - role: "roundabout general manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -676,6 +703,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marianne Cane"
       person_id: "73274"
+    - role: "Casting"
+      name: "Stanley Soble"
+      person_id: "100963"
+    - role: "Casting"
+      name: "Jason La Padura"
+      person_id: "53147"
+    - role: "General Manager"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Company Manager"
+      name: "Sandra Carlson"
+      person_id: "98469"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "General Press Representative"
+      name: "Keith Sherman"
+      person_id: "63021"
+    - role: "General Press Representative"
+      name: "Cindy Valk"
+      person_id: "18271"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
     - role: "Assistant Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
@@ -1984,35 +2041,35 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Arthur Katz, Emily Landau, Frederic H Mayerson, TM Productions, Inc. |
+| Producer | Heidi Ettinger, M. Anthony Fisher, Rick Steiner, Rocco Landesman, The+Dodgers |
+| associate producer | Fred Mayerson |
+| producer | Deaf West Theatre |
+| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Stage Manager | Karen Armstrong, Marianne Cane, Neal Jones |
 | Casting | Jason La Padura, Stanley Soble |
 | Company Manager | Sandra Carlson |
 | General Manager | David, Strong, Warner, Inc. |
 | General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
-| Producer | Heidi Ettinger, M. Anthony Fisher, Rick Steiner, Rocco Landesman, The+Dodgers |
+| Production Stage Manager | Frank Hartenstein |
+| Stage Manager | Steven Adler |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant stage manager | Marianne Cane |
 | associate general manager | Greg Backstrom |
-| associate producer | Fred Mayerson |
 | casting | Stanley Soble |
 | casting (los angeles) | Bruce H Newberg |
 | company manager | Jean Haring |
 | general manager | Don Scott Cooper |
 | general press representative | Cindy Valk |
 | press representative | Boneau  Bryan Brown |
-| producer | Deaf West Theatre |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| roundabout general manager | Sydney Davolos |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Karen Armstrong, Marianne Cane, Neal Jones |
-| Production Stage Manager | Frank Hartenstein |
-| Stage Manager | Steven Adler |
-| assistant stage manager | Marianne Cane |
 | production stage manager | Frank Hartenstein |
+| roundabout general manager | Sydney Davolos |
 | stage manager | C Scott Crawford |
 
 ## Orchestra

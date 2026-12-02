@@ -212,6 +212,12 @@ people:
     - role: "assistant stage manager"
       name: "Dale Duffy"
       person_id: "20513"
+    - role: "press assistant"
+      name: "Mae Lyons"
+      person_id: "71551"
+    - role: "press associate"
+      name: "Reginald Denenholz"
+      person_id: "92034"
     - role: "stage manager"
       name: "Thomas Toner"
       person_id: "104776"
@@ -221,6 +227,24 @@ people:
     - role: "Stage Manager"
       name: "Thomas Toner"
       person_id: "104776"
+    - role: "General Manager for Mr. Ferrer"
+      name: "Milton Baron"
+      person_id: "80052"
+    - role: "Business Manager for the Playwrights\\' Company"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Press Representative for The Playwrights' Company"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Associate"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Associate"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Assistant"
+      name: "Mae Lyons"
+      person_id: "71551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -375,22 +399,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager for the Playwrights\' Company | Victor Samrock |
-| General Manager for Mr. Ferrer | Milton Baron |
-| Press Assistant | Mae Lyons |
-| Press Associate | Reginald Denenholz, Walter Alford |
-| Press Representative for The Playwrights' Company | William Fields |
 | Producer | José Ferrer, The Playwrights' Company |
-| press assistant | Mae Lyons |
-| press associate | Reginald Denenholz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager for the Playwrights\' Company | Victor Samrock |
+| General Manager for Mr. Ferrer | Milton Baron |
+| Press Assistant | Mae Lyons |
+| Press Associate | Reginald Denenholz, Walter Alford |
+| Press Representative for The Playwrights' Company | William Fields |
 | Production Stage Manager | Bernard Gersten |
 | Stage Manager | Thomas Toner |
 | assistant stage manager | Dale Duffy |
+| press assistant | Mae Lyons |
+| press associate | Reginald Denenholz |
 | production stage manager | Bernard Gersten |
 | stage manager | Thomas Toner |
 

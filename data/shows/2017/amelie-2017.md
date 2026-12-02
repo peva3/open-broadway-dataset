@@ -454,9 +454,30 @@ people:
       name: "Tsinghua Culture Media Corp"
       person_id: "106284"
   crew:
+    - role: "advertising & marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "company manager"
+      name: "Kimberly Shaw"
+      person_id: "63863"
+    - role: "press"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "casting"
+      name: "Stephen Kopel C.S.A."
+      person_id: "101316"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
@@ -466,6 +487,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kelly A Martindale"
       person_id: "63068"
+    - role: "Company Manager"
+      name: "Kimberly Shaw"
+      person_id: "63863"
+    - role: "Assistant Company Manager"
+      name: "Alexandra Wolfe"
+      person_id: "pbp-alexandrawolfe"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Keyboard"
       performer: "Kimberly Grigsby"
@@ -716,20 +758,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Assistant Company Manager | Alexandra Wolfe |
 | Associate Producer | Disk Garage, Lauren Heirigs, Nelke Planning Co. Ltd, Stephanie Cowan, Tsinghua Culture Media Corp, YL Entertainment &amp; Sports Corp. |
-| Casting | Jim Carnahan, Stephen Kopel |
-| Company Manager | Kimberly Shaw |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Jeffrey Fauver, Kelly Stotmeister, Matt Polk |
 | Producer | Aaron Harnick, Berkeley Repertory Theatre, Center Theatre Group, David Broser, David Mirvish, Harbor Entertainment, John Gore Organization, Jujamcyn Theaters, Marc Routh, Saltaire Investment Group, Simone Genatt Haft, Spencer B. Ross, Terry Schnuck, Triptyk Studios |
-| advertising & marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Tsinghua Culture Media Corp |
-| casting | Stephen Kopel C.S.A. |
-| company manager | Kimberly Shaw |
-| general manager richards / climan, inc. | Tamar Climan |
-| press | Polk  Co |
 | producer | Triptyk Studios |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
 | producer (president emeritus, jujamcyn theaters) | Rocco Landesman |
@@ -740,9 +771,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | Alexandra Wolfe |
 | Assistant Stage Manager | Kelly A Martindale |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | Kimberly Shaw |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Jeffrey Fauver, Kelly Stotmeister, Matt Polk |
 | Production Stage Manager | James Harker |
 | Stage Manager | Cherie B. Tay |
+| advertising & marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Stephen Kopel C.S.A. |
+| company manager | Kimberly Shaw |
+| general manager richards / climan, inc. | Tamar Climan |
+| press | Polk  Co |
 | production stage manager | James Harker |
 
 ## Orchestra

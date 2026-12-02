@@ -197,6 +197,18 @@ people:
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "company manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "general manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -206,6 +218,18 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -346,23 +370,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Terry Fay |
-| Company Manager | James Walsh |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Seymour Krawitz |
 | Producer | Robert Whitehead, Roger L Stevens |
-| casting | Terry Fay |
-| company manager | James Walsh |
-| general manager | Oscar E Olesen |
-| general press representative | Seymour Krawitz |
 | producer | Robert Whitehead |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | James Walsh |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Wayne Carson |
+| casting | Terry Fay |
+| company manager | James Walsh |
+| general manager | Oscar E Olesen |
+| general press representative | Seymour Krawitz |
 | production stage manager | Frederic de Wilde |
 | stage manager | Wayne Carson |
 

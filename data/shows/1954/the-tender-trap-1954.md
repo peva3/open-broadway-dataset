@@ -126,18 +126,30 @@ people:
       name: "Clinton Wilder"
       person_id: "19179"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "assistant stage manager"
       name: "Peter Turgeon"
       person_id: "89450"
     - role: "stage manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "general manager"
+      name: "Walter Fried"
+      person_id: "109066"
     - role: "Stage Manager"
       name: "Robert Downing"
       person_id: "93998"
     - role: "Assistant Stage Manager"
       name: "Peter Turgeon"
       person_id: "89450"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -278,11 +290,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Walter Fried |
-| Press Representative | Ben Kornzweig |
 | Producer | Clinton Wilder |
-| general manager | Walter Fried |
-| press representative | Ben Kornzweig |
 | producer | Clinton Wilder |
 
 ## Stage Crew
@@ -290,8 +298,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Peter Turgeon |
+| General Manager | Walter Fried |
+| Press Representative | Ben Kornzweig |
 | Stage Manager | Robert Downing |
 | assistant stage manager | Peter Turgeon |
+| general manager | Walter Fried |
+| press representative | Ben Kornzweig |
 | stage manager | Robert Downing |
 
 ## Orchestra

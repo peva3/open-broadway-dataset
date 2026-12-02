@@ -395,6 +395,9 @@ people:
       name: "The Committed Artists"
       person_id: "103722"
   crew:
+    - role: "casting"
+      name: "Billy Hopkins"
+      person_id: "11537"
     - role: "production stage manager"
       name: "Bruce A Hoover"
       person_id: "13111"
@@ -404,9 +407,24 @@ people:
     - role: "stage manager"
       name: "Jerry Cleveland"
       person_id: "54904"
+    - role: "lct company manager"
+      name: "Lynn Landis"
+      person_id: "70447"
+    - role: "lct general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "assistant stage manager"
       name: "Monique Martin"
       person_id: "81677"
+    - role: "company manager"
+      name: "Rheba Flegelman"
+      person_id: "92363"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -419,6 +437,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Monique Martin"
       person_id: "81677"
+    - role: "Casting"
+      name: "Risa Bramon"
+      person_id: "pbp-risabramon"
+    - role: "Casting"
+      name: "Billy Hopkins"
+      person_id: "11537"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "LCT Company Manager"
+      name: "Lynn Landis"
+      person_id: "70447"
+    - role: "Committed Artists' Company Manager"
+      name: "Mali Hlatshwayo"
+      person_id: "pbp-malihlatshwayo"
+    - role: "Company Manager"
+      name: "Rheba Flegelman"
+      person_id: "92363"
+    - role: "LCT General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
   orchestra:
     - instrument: "drums"
       performer: "Bruce Mwandla"
@@ -1155,22 +1200,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Casting | Billy Hopkins, Risa Bramon |
-| Committed Artists' Company Manager | Mali Hlatshwayo |
-| Company Manager | Bruce Klinger, Rheba Flegelman |
-| LCT Company Manager | Lynn Landis |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Representative | Merle Debuskey |
 | Original Producer | The Committed Artists |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| casting | Billy Hopkins |
-| company manager | Rheba Flegelman |
-| lct company manager | Lynn Landis |
-| lct general manager | Steven C Callahan |
-| lct general press representative | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Lucille Lortel |
 | producer (original producer) | The Committed Artists |
@@ -1179,11 +1211,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
 | Assistant Stage Manager | Monique Martin |
+| Casting | Billy Hopkins, Risa Bramon |
+| Committed Artists' Company Manager | Mali Hlatshwayo |
+| Company Manager | Bruce Klinger, Rheba Flegelman |
+| LCT Company Manager | Lynn Landis |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Bruce A Hoover |
 | Stage Manager | Jerry Cleveland |
+| advertising | Russek Advertising |
 | assistant stage manager | Monique Martin |
+| casting | Billy Hopkins |
+| company manager | Rheba Flegelman |
+| lct company manager | Lynn Landis |
+| lct general manager | Steven C Callahan |
+| lct general press representative | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Bruce A Hoover |
 | stage manager | Jerry Cleveland |

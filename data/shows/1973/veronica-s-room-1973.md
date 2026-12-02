@@ -154,9 +154,24 @@ people:
       name: "Morton Gottlieb"
       person_id: "81933"
   crew:
+    - role: "general manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
     - role: "stage manager"
       name: "Everett McGill"
       person_id: "33071"
+    - role: "press assistant"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "company manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "general press representative"
+      name: "Ruth Cage"
+      person_id: "97082"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -166,6 +181,24 @@ people:
     - role: "Stage Manager"
       name: "Everett McGill"
       person_id: "33071"
+    - role: "General Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Company Manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "General Press Representative"
+      name: "Ruth Cage"
+      person_id: "97082"
+    - role: "Press Assistant"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -344,25 +377,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, Matthew Serino |
-| Company Manager | Martin Cohen |
-| General Manager | Ben Rosenberg |
-| General Press Representative | Ruth Cage |
-| Press Assistant | Joshua Ellis |
 | Producer | Morton Gottlieb |
-| advertising | Matthew Serino |
-| company manager | Martin Cohen |
-| general manager | Ben Rosenberg |
-| general press representative | Ruth Cage |
-| press assistant | Joshua Ellis |
 | producer | Morton Gottlieb |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, Matthew Serino |
+| Company Manager | Martin Cohen |
+| General Manager | Ben Rosenberg |
+| General Press Representative | Ruth Cage |
+| Press Assistant | Joshua Ellis |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Everett McGill |
+| advertising | Matthew Serino |
+| company manager | Martin Cohen |
+| general manager | Ben Rosenberg |
+| general press representative | Ruth Cage |
+| press assistant | Joshua Ellis |
 | production stage manager | Warren Crane |
 | stage manager | Everett McGill |
 

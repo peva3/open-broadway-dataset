@@ -451,9 +451,18 @@ people:
     - role: "production stage manager"
       name: "BD Kranz"
       person_id: "7987"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general press representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
     - role: "stage manager"
       name: "Larry Baker"
       person_id: "64642"
+    - role: "general manager"
+      name: "Robert Milford"
+      person_id: "94544"
     - role: "assistant stage manager"
       name: "Ted Cappy"
       person_id: "103185"
@@ -466,6 +475,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ted Cappy"
       person_id: "103185"
+    - role: "General Manager"
+      name: "Robert Milford"
+      person_id: "94544"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -661,13 +679,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Robert Milford |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Harvey B Sabinson |
 | Producer | Vinton Freedley |
-| general manager | Robert Milford |
-| general press representative | Karl N Bernstein |
-| press representative | Harvey B Sabinson |
 | producer | Vinton Freedley |
 | producer (in association with) | Russell Markert |
 
@@ -676,9 +688,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ted Cappy |
+| General Manager | Robert Milford |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson |
 | Production Stage Manager | Ben Kranz |
 | Stage Manager | Larry Baker |
 | assistant stage manager | Ted Cappy |
+| general manager | Robert Milford |
+| general press representative | Karl N Bernstein |
+| press representative | Harvey B Sabinson |
 | production stage manager | BD Kranz |
 | stage manager | Larry Baker |
 

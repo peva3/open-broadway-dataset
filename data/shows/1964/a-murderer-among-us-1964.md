@@ -186,6 +186,9 @@ people:
     - role: "production stage manager"
       name: "Joseph Brownstone"
       person_id: "59445"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "stage manager"
       name: "Mike Flanagan"
       person_id: "79593"
@@ -195,6 +198,15 @@ people:
     - role: "Stage Manager"
       name: "Mike Flanagan"
       person_id: "79593"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Jerry Gold"
+      person_id: "pbp-jerrygold"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -335,9 +347,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson, Jerry Gold, Lee Solters |
 | Producer | Jeff Britton |
-| press representative | Lee Solters |
 | producer | Jeff Britton |
 | producer (in association with) | Nan Lawrence |
 
@@ -345,8 +355,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Jerry Gold, Lee Solters |
 | Production Stage Manager | Joseph Brownstone |
 | Stage Manager | Mike Flanagan |
+| press representative | Lee Solters |
 | production stage manager | Joseph Brownstone |
 | stage manager | Mike Flanagan |
 

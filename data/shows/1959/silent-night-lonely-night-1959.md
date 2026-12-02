@@ -120,18 +120,54 @@ people:
       name: "The Playwrights' Company"
       person_id: "103876"
   crew:
+    - role: "casting"
+      name: "Ann Kingsbury"
+      person_id: "5317"
+    - role: "company manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
     - role: "stage manager"
       name: "Fred Baker"
       person_id: "36298"
     - role: "production stage manager"
       name: "Keene Curtis"
       person_id: "62943"
+    - role: "press associate"
+      name: "Mae Lyons"
+      person_id: "71551"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Keene Curtis"
       person_id: "62943"
     - role: "Stage Manager"
       name: "Fred Baker"
       person_id: "36298"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "Casting"
+      name: "Ann Kingsbury"
+      person_id: "5317"
+    - role: "Company Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Associate"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Associate"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Associate"
+      name: "Mae Lyons"
+      person_id: "71551"
+    - role: "Press Associate"
+      name: "Jane Tupper"
+      person_id: "pbp-janetupper"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -264,23 +300,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Ann Kingsbury, Terry Fay |
-| Company Manager | Ben Rosenberg |
-| Press Associate | Jane Tupper, Mae Lyons, Reginald Denenholz, Walter Alford |
-| Press Representative | William Fields |
 | Producer | The Playwrights' Company |
-| casting | Ann Kingsbury |
-| company manager | Ben Rosenberg |
-| press associate | Mae Lyons |
-| press representative | William Fields |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Ann Kingsbury, Terry Fay |
+| Company Manager | Ben Rosenberg |
+| Press Associate | Jane Tupper, Mae Lyons, Reginald Denenholz, Walter Alford |
+| Press Representative | William Fields |
 | Production Stage Manager | Keene Curtis |
 | Stage Manager | Fred Baker |
+| casting | Ann Kingsbury |
+| company manager | Ben Rosenberg |
+| press associate | Mae Lyons |
+| press representative | William Fields |
 | production stage manager | Keene Curtis |
 | stage manager | Fred Baker |
 

@@ -415,6 +415,21 @@ people:
     - role: "general stage manager"
       name: "Charles Atkin"
       person_id: "15912"
+    - role: "casting"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "company manager"
+      name: "Maurice Winters"
+      person_id: "77252"
+    - role: "general press representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
     - role: "stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -427,6 +442,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Beau Tilden"
       person_id: "8943"
+    - role: "Casting"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "Assistant Casting"
+      name: "Barbara Wolferman"
+      person_id: "8426"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Company Manager"
+      name: "Maurice Winters"
+      person_id: "77252"
+    - role: "General Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -850,28 +883,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Assistant Casting | Barbara Wolferman |
-| Casting | John Fearnley |
-| Company Manager | Maurice Winters |
-| General Manager | Morris Jacobs |
-| General Press Representative | Michel Mok |
 | Producer | Rodgers &amp; Hammerstein |
-| advertising | Lawrence Weiner |
-| casting | John Fearnley |
-| company manager | Maurice Winters |
-| general manager | Morris Jacobs |
-| general press representative | Michel Mok |
 | producer | Richard Rodgers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Assistant Casting | Barbara Wolferman |
 | Assistant Stage Manager | Beau Tilden |
+| Casting | John Fearnley |
+| Company Manager | Maurice Winters |
+| General Manager | Morris Jacobs |
+| General Press Representative | Michel Mok |
 | General Stage Manager | Charles Atkin |
 | Stage Manager | Ruth Mitchell |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Beau Tilden |
+| casting | John Fearnley |
+| company manager | Maurice Winters |
+| general manager | Morris Jacobs |
+| general press representative | Michel Mok |
 | general stage manager | Charles Atkin |
 | stage manager | Ruth Mitchell |
 

@@ -142,18 +142,54 @@ people:
       name: "William Livingston"
       person_id: "pbp-williamlivingston"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "general manager"
+      name: "David Lawlor"
+      person_id: "21963"
+    - role: "press representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "company manager"
+      name: "Milton Moss"
+      person_id: "80111"
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
     - role: "stage manager"
       name: "Robert Bruyr"
       person_id: "93813"
+    - role: "general press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
     - role: "Stage Manager"
       name: "Robert Bruyr"
       person_id: "93813"
+    - role: "General Manager"
+      name: "David Lawlor"
+      person_id: "21963"
+    - role: "Company Manager"
+      name: "Milton Moss"
+      person_id: "80111"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jeffrey Ash"
+      person_id: "pbp-jeffreyash"
+    - role: "Advertising"
+      name: "Richard Kagey"
+      person_id: "pbp-richardkagey"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -286,27 +322,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jeffrey Ash, Richard Kagey |
 | Associate Producer | Nadine Koval, Sally Sears, William Livingston |
-| Company Manager | Milton Moss |
-| General Manager | David Lawlor |
-| General Press Representative | Shirley Herz |
-| Press Representative | Louise Weiner Ment |
 | Producer | Burry Fredrik, Joel Key Rice |
-| advertising | Ash  LeDonne |
 | associate producer | Sally Sears |
-| company manager | Milton Moss |
-| general manager | David Lawlor |
-| general press representative | Shirley Herz |
-| press representative | Louise Weiner Ment |
 | producer | Joel Key Rice |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jeffrey Ash, Richard Kagey |
+| Company Manager | Milton Moss |
+| General Manager | David Lawlor |
+| General Press Representative | Shirley Herz |
+| Press Representative | Louise Weiner Ment |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Robert Bruyr |
+| advertising | Ash  LeDonne |
+| company manager | Milton Moss |
+| general manager | David Lawlor |
+| general press representative | Shirley Herz |
+| press representative | Louise Weiner Ment |
 | production stage manager | Peter Lawrence |
 | stage manager | Robert Bruyr |
 

@@ -313,12 +313,51 @@ people:
     - role: "production stage manager"
       name: "Beverly Jenkins"
       person_id: "10941"
+    - role: "casting"
+      name: "Bonnie Grisan"
+      person_id: "12420"
+    - role: "company manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general press representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
     - role: "Stage Manager"
       name: "Alex Lyu Volckhausen"
       person_id: "2514"
+    - role: "Casting"
+      name: "Melcap Casting"
+      person_id: "78067"
+    - role: "Original Casting"
+      name: "Bonnie Grisan"
+      person_id: "12420"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "General Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Press Representative"
+      name: "Dale R. Heller"
+      person_id: "pbp-dalerheller"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -805,27 +844,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Melcap Casting |
-| Company Manager | Lizbeth Cone |
-| General Press Representative | Sam+Rudy+Media+Relations |
-| Original Casting | Bonnie Grisan |
-| Press Representative | Dale R. Heller, Sam Rudy |
 | Producer | Burnt Umber Productions, Center Theatre Group, Jeffrey Seller, Kevin McCollum, Robyn Goodman, Ruth Hendel, Sander Jacobs, Stephen Kocis, Walter Grossman, Zeilinger Productions |
-| advertising | Inc. Spotco |
-| casting | Bonnie Grisan |
-| company manager | Lizbeth Cone |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| general press representative | Sam+Rudy+Media+Relations |
 | producer | Brian Zeilinger |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Melcap Casting |
+| Company Manager | Lizbeth Cone |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Original Casting | Bonnie Grisan |
+| Press Representative | Dale R. Heller, Sam Rudy |
 | Production Stage Manager | Beverly Jenkins |
 | Stage Manager | Alex Lyu Volckhausen |
+| advertising | Inc. Spotco |
+| casting | Bonnie Grisan |
+| company manager | Lizbeth Cone |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| general press representative | Sam+Rudy+Media+Relations |
 | production stage manager | Beverly Jenkins |
 | stage manager | Alex Lyu Volckhausen |
 

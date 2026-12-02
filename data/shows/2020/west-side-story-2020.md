@@ -902,6 +902,12 @@ people:
       name: "Patricia Delgado"
       person_id: "pbp-patriciadelgado"
   crew:
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
     - role: "Production Manager"
       name: "Full Stage Productions, LLC"
       person_id: "pbp-fullstageproductionsllc"
@@ -920,6 +926,39 @@ people:
     - role: "Production Props Supervisor"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "Company Manager"
+      name: "Jessica Fried"
+      person_id: "55162"
+    - role: "Associate Company Manager"
+      name: "Dylan Glen"
+      person_id: "pbp-dylanglen"
+    - role: "Assistnat Company Manager"
+      name: "Ali Zinman"
+      person_id: "pbp-alizinman"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Gerilyn Shur"
+      person_id: "pbp-gerilynshur"
+    - role: "Press Representative"
+      name: "Caroline Weber"
+      person_id: "pbp-carolineweber"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Dance Press Consultant"
+      name: "Billy Zavelson"
+      person_id: "11641"
+    - role: "Advertising"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Piano/Celesta/Keyboard"
       performer: "Meghann Zervoulis"
@@ -1463,16 +1502,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
-| Assistnat Company Manager | Ali Zinman |
-| Associate Company Manager | Dylan Glen |
 | Associate Producer | Patricia Delgado |
-| Casting | Bernard Telsey, Telsey + Company |
-| Company Manager | Jessica Fried |
-| Dance Press Consultant | Billy Zavelson |
 | Executive Producer | Jillian Robbins, John Johnson, Sue Wagner |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Caroline Weber, Gerilyn Shur, Marie Bshara, Rick Miramontez |
 | Producer | Adam Rodner, Barry Diller, David Geffen, Eli Bush, James L Nederlander, Scott Rudin |
 | Video Producer | Taylor Shung |
 
@@ -1480,7 +1511,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
 | Assistant Stage Manager | Alice M. Pollitt, Trisha Henson |
+| Assistnat Company Manager | Ali Zinman |
+| Associate Company Manager | Dylan Glen |
+| Casting | Bernard Telsey, Telsey + Company |
+| Company Manager | Jessica Fried |
+| Dance Press Consultant | Billy Zavelson |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Caroline Weber, Gerilyn Shur, Marie Bshara, Rick Miramontez |
 | Production Manager | Full Stage Productions, LLC |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | Kevin Bertolacci |

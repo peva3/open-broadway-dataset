@@ -243,6 +243,15 @@ people:
       name: "Sonia Mudbhatkal"
       person_id: "pbp-soniamudbhatkal"
   crew:
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Karyn Casl"
+      person_id: "pbp-karyncasl"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
     - role: "Production Manager"
       name: "James E. Cleveland"
       person_id: "pbp-jamesecleveland"
@@ -255,6 +264,30 @@ people:
     - role: "Stage Manager"
       name: "Ashley-Rose Galligan"
       person_id: "pbp-ashleyrosegalligan"
+    - role: "General Manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "Company Manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
+    - role: "Assistant Company Manager"
+      name: "Ashlyn Smith"
+      person_id: "pbp-ashlynsmith"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Molly Wyatt"
+      person_id: "pbp-mollywyatt"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -606,21 +639,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Ashlyn Smith |
 | Associate Producer | Haley McIntosh |
-| Casting | Karyn Casl, Telsey + Company, William Cantler |
-| Company Manager | Bobby Driggers |
-| General Manager | RCI Theatricals |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Jessica Johnson, Matt Polk, Molly Wyatt |
 | Producer | Brian Anthony Moreland, Caiola Productions, Czekaj Productions, Eric Falkenstein, Evamere Entertainment, Filmnation Entertainment/Faliro House, Gemini Theatrical Investors LLC, Iris Smith, Jacob Soroken Porter, Jane Bergère, Jayne Baron Sherman, Jeffrey Richards, Ken Greiner, Kristin Foster, Lincoln Center Theater, Mark S. Golub &amp; David S. Golub, Rebecca Gold, Salman and Vienn Al-Rashid, Scott H. Mauro, Sonia Mudbhatkal, Spencer B. Ross, The Williamstown Theatre Festival, Wendy Morgan-Hunter |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Ashlyn Smith |
 | Assistant Production Manager | Michael Gurdo |
+| Casting | Karyn Casl, Telsey + Company, William Cantler |
+| Company Manager | Bobby Driggers |
+| General Manager | RCI Theatricals |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Jessica Johnson, Matt Polk, Molly Wyatt |
 | Production Manager | James E. Cleveland |
 | Production Stage Manager | Richard A. Hodge |
 | Stage Manager | Ashley-Rose Galligan |

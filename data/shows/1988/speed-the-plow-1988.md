@@ -197,12 +197,27 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "casting"
+      name: "Billy Hopkins"
+      person_id: "11537"
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "company manager"
+      name: "Helen Meier"
+      person_id: "45444"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "lct general press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "production stage manager"
       name: "Thomas A Kelly"
       person_id: "104325"
@@ -215,6 +230,24 @@ people:
     - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "Casting"
+      name: "Risa Bramon"
+      person_id: "pbp-risabramon"
+    - role: "Casting"
+      name: "Billy Hopkins"
+      person_id: "11537"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Company Manager"
+      name: "Helen V Meier"
+      person_id: "45663"
+    - role: "LCT General Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -675,27 +708,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Casting | Billy Hopkins, Risa Bramon |
-| Company Manager | Helen V Meier |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Merle Debuskey |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| casting | Billy Hopkins |
-| company manager | Helen Meier |
-| lct general manager | Steven C Callahan |
-| lct general press agent | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting | Billy Hopkins, Risa Bramon |
+| Company Manager | Helen V Meier |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Charles Kindl |
+| advertising | Russek Advertising |
+| casting | Billy Hopkins |
+| company manager | Helen Meier |
+| lct general manager | Steven C Callahan |
+| lct general press agent | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Thomas A Kelly |
 | stage manager | Charles Kindl |

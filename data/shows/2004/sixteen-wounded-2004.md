@@ -253,18 +253,72 @@ people:
       name: "Patrick Catullo"
       person_id: "pbp-patrickcatullo"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "production stage manager"
       name: "David Hyslop"
       person_id: "21874"
     - role: "stage manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "company manager"
+      name: "Elie Landau"
+      person_id: "29318"
+    - role: "casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "marketing"
+      name: "Lauren Doll"
+      person_id: "65066"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "website design/online marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
     - role: "Production Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
     - role: "Stage Manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Elie Landau"
+      person_id: "29318"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Marketing"
+      name: "Lauren Doll"
+      person_id: "65066"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -525,34 +579,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Jerry Meyer, Patrick Catullo |
+| Producer | Debra Black, Jujamcyn Theaters, Lisa Vioni, Michael Watt, Producers Four, Robert G Bartner |
+| associate producer | Jerry Meyer |
+| producer | Producers Four |
+| producer (in association with) | Michael Watt |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
+| Advertising | Serino Coyne |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Elie Landau |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Barlow Hartman |
 | Marketing | Lauren Doll |
 | Press Representative | Andy Snyder, Bill Coyle, John Barlow, Michael Hartman |
-| Producer | Debra Black, Jujamcyn Theaters, Lisa Vioni, Michael Watt, Producers Four, Robert G Bartner |
+| Production Stage Manager | David Hyslop |
+| Stage Manager | Deirdre McCrane |
 | advertising | Inc. Serino Coyne |
-| associate producer | Jerry Meyer |
 | casting | Jack Bowdan |
 | company manager | Elie Landau |
 | general manager | Ltd. 101 Productions |
 | marketing | Lauren Doll |
 | press representative | Barlow Hartman Public Relations |
-| producer | Producers Four |
-| producer (in association with) | Michael Watt |
-| website design/online marketing | Situation Marketing |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | David Hyslop |
-| Stage Manager | Deirdre McCrane |
 | production stage manager | David Hyslop |
 | stage manager | Deirdre McCrane |
+| website design/online marketing | Situation Marketing |
 
 ## Orchestra
 

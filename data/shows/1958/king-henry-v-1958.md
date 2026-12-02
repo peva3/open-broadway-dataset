@@ -388,9 +388,24 @@ people:
     - role: "assistant stage manager"
       name: "Andrew Laird"
       person_id: "4741"
+    - role: "general manager"
+      name: "Douglas Morris"
+      person_id: "25719"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "general press representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
     - role: "stage manager"
       name: "Maurice Stewart"
       person_id: "77237"
+    - role: "press representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
+    - role: "company manager"
+      name: "Roy Parker"
+      person_id: "96597"
     - role: "production manager"
       name: "William Downing"
       person_id: "110516"
@@ -406,6 +421,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andrew Laird"
       person_id: "4741"
+    - role: "General Manager"
+      name: "Douglas Morris"
+      person_id: "25719"
+    - role: "Company Manager"
+      name: "Roy Parker"
+      person_id: "96597"
+    - role: "General Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
+    - role: "Press Representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "General Manager"
+      name: "Wolfe Kaufman"
+      person_id: "112078"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -576,27 +609,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Company Manager | Roy Parker |
-| General Manager | Douglas Morris, Wolfe Kaufman |
-| General Press Representative | Martin Feinstein |
-| Press Representative | Michael Sweeley |
 | Producer | Arts Council of Great Britain, Old Vic Trust, Ltd., S Hurok |
-| advertising | Lawrence Weiner |
-| company manager | Roy Parker |
-| general manager | Douglas Morris |
-| general press representative | Martin Feinstein |
-| press representative | Michael Sweeley |
 | producer | S Hurok |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Andrew Laird |
+| Company Manager | Roy Parker |
+| General Manager | Douglas Morris, Wolfe Kaufman |
+| General Press Representative | Martin Feinstein |
+| Press Representative | Michael Sweeley |
 | Production Manager | William Downing |
 | Stage Manager | Maurice Stewart, Peter Smith |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Andrew Laird |
+| company manager | Roy Parker |
+| general manager | Douglas Morris |
+| general press representative | Martin Feinstein |
+| press representative | Michael Sweeley |
 | production manager | William Downing |
 | stage manager | Maurice Stewart |
 

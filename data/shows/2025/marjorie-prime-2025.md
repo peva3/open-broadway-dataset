@@ -182,6 +182,9 @@ people:
       name: "Creative Partners Productions"
       person_id: "pbp-creativepartnersproductions"
   crew:
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - role: "Production Stage Manager"
       name: "Charles M. Turner III"
       person_id: "16671"
@@ -191,6 +194,33 @@ people:
     - role: "Props Supervisor"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "Associate General Manager"
+      name: "Mickey Lee Nelson"
+      person_id: "pbp-mickeyleenelson"
+    - role: "Company Manager"
+      name: "Kate Wall"
+      person_id: "pbp-katewall"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Nicolette Carcaldi"
+      person_id: "pbp-nicolettecarcaldi"
+    - role: "Press Representative"
+      name: "Colleen Dunn"
+      person_id: "19354"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Chief Marketing Officer, Second Stage Theater"
+      name: "Laura DiLorenzo"
+      person_id: "pbp-lauradilorenzo"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -527,21 +557,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Associate General Manager | Mickey Lee Nelson |
-| Casting | Daniel Swee |
-| Chief Marketing Officer, Second Stage Theater | Laura DiLorenzo |
 | Co-Producer | Creative Partners Productions |
-| Company Manager | Kate Wall |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Colleen Dunn, Matt Polk, Nicolette Carcaldi, Tom D'Ambrosio |
 | Producer | Second Stage Theater |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Assistant Stage Manager | Sara Sahin |
+| Associate General Manager | Mickey Lee Nelson |
+| Casting | Daniel Swee |
+| Chief Marketing Officer, Second Stage Theater | Laura DiLorenzo |
+| Company Manager | Kate Wall |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colleen Dunn, Matt Polk, Nicolette Carcaldi, Tom D'Ambrosio |
 | Production Stage Manager | Charles M. Turner III |
 | Props Supervisor | Andrew Diaz |
 

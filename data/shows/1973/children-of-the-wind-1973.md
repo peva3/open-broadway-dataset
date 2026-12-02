@@ -153,6 +153,12 @@ people:
     - role: "Stage Manager"
       name: "Ray Parker"
       person_id: "pbp-rayparker"
+    - role: "General Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "General Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -286,13 +292,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Buff Cobb, Shepard Traube |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Larry Forde |
 | Stage Manager | Ray Parker |
 | production stage manager | Larry Forde |

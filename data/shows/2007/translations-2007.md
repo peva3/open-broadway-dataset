@@ -284,15 +284,33 @@ people:
       name: "McCarter Theatre"
       person_id: "pbp-mccartertheatre"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "mtc general manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "press associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
     - role: "stage manager"
       name: "Kasey Ostopchuck"
       person_id: "61965"
+    - role: "casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
     - role: "production stage manager"
       name: "Richard Costabile"
       person_id: "92620"
     - role: "production manager"
       name: "Ryan McMahon"
       person_id: "97548"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
     - role: "Production Manager"
       name: "Ryan McMahon"
       person_id: "97548"
@@ -305,6 +323,45 @@ people:
     - role: "Stage Manager"
       name: "Kasey Ostopchuck"
       person_id: "61965"
+    - role: "Casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Company Manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "General Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "General Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "General Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "General Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -561,30 +618,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | Lindsey Sag |
-| Casting | David Caparelliotis, Laura Stanczyk, Nancy Piccione |
-| Company Manager | Seth Shepsle |
 | Executive Producer | Barry Grove |
-| General Manager | Florie Seery |
-| General Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver, Heath Schwartz, Jim Byk |
 | Producer | Manhattan+Theatre+Club, McCarter Theatre |
-| advertising | Inc. Spotco |
-| casting | Laura Stanczyk |
-| company manager | Seth Shepsle |
-| mtc general manager | Florie Seery |
-| press associate | Heath Schwartz |
-| press representative | Boneau  Bryan Brown |
 | producer | McCarter Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Lindsey Sag |
 | Associate Production Manager | Bridget Markov |
+| Casting | David Caparelliotis, Laura Stanczyk, Nancy Piccione |
+| Company Manager | Seth Shepsle |
+| General Manager | Florie Seery |
+| General Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver, Heath Schwartz, Jim Byk |
 | Production Manager | Ryan McMahon |
 | Production Stage Manager | Richard Costabile |
 | Stage Manager | Kasey Ostopchuck |
+| advertising | Inc. Spotco |
+| casting | Laura Stanczyk |
+| company manager | Seth Shepsle |
+| mtc general manager | Florie Seery |
+| press associate | Heath Schwartz |
+| press representative | Boneau  Bryan Brown |
 | production manager | Ryan McMahon |
 | production stage manager | Richard Costabile |
 | stage manager | Kasey Ostopchuck |

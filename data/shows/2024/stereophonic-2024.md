@@ -363,6 +363,12 @@ people:
       name: "Zachary Baer"
       person_id: "pbp-zacharybaer"
   crew:
+    - role: "Casting"
+      name: "Alaine Alldaffer"
+      person_id: "1738"
+    - role: "Casting"
+      name: "Taylor Williams"
+      person_id: "103146"
     - role: "Production Stage Manager"
       name: "Erin Gioia Albrecht"
       person_id: "pbp-eringioiaalbrecht"
@@ -381,9 +387,60 @@ people:
     - role: "Original Props Supervision"
       name: "Sean Frank"
       person_id: "pbp-seanfrank"
+    - role: "General Manager"
+      name: "Wagner Johnson Productions"
+      person_id: "pbp-wagnerjohnsonproductions"
+    - role: "General Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Associate General Manager"
+      name: "Dylan Glen"
+      person_id: "pbp-dylanglen"
+    - role: "Associate General Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "Company Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "Assistant Company Manager"
+      name: "Chandler Jez"
+      person_id: "pbp-chandlerjez"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Kendall Edwards"
+      person_id: "pbp-kendalledwards"
+    - role: "Press Representative"
+      name: "Bailey Everett"
+      person_id: "pbp-baileyeverett"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "General Manager, Playwrights Horizons"
+      name: "Carol Fishman"
+      person_id: "pbp-carolfishman"
     - role: "Production Stage Manager"
       name: "Cynthia Cahill"
       person_id: "20184"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "Assistant Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "Associate Company Manager"
+      name: "Uriel Trepman Attie"
+      person_id: "pbp-urieltrepmanattie"
+    - role: "Assistant Company Manager"
+      name: "Uriel Trepman Attie"
+      person_id: "pbp-urieltrepmanattie"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1430,25 +1487,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Chandler Jez, Lizbeth Cone, Uriel Trepman Attie |
-| Associate Company Manager | Uriel Trepman Attie |
-| Associate General Manager | Celina Lam, Dylan Glen |
-| Casting | Alaine Alldaffer, Taylor Williams |
 | Co-Producer | 42nd.Club, Alex Levy &amp; David Aron, Alexander Donnelly, Anna Schafer, Bruce &amp; Peggy Wanta, Burnt Umber Productions, Candy Kosow Gold, Cathy Dantchik, Concord Theatricals, Craig Balsam, Creative Partners Productions, DJD Productions, Dann Fink, Dori Berinstein, Douglas Denoff, Echo Lake Productions, Emerald Drive, Faliro House, FilmNation Entertainment, GFOUR Productions, Hillary Wyatt, James Bolosh, Jenen/Rubin, John Gore Organization, Jonathan Demar, Katrina McCann, LAMF Protozoa, Larry Hirschhorn, Marissa Palley &amp; Daniel Aron, No Guarantees Productions, Rachel Bendit &amp; Mark Bernstein, Roy Gabay, Ruth Hendel, Sean Walsh, Soto Namoff Productions, Stella La Rue, Stephanie P McClelland, The Cohn Sisters, Wendy Federman &amp; Heni Koenigsberg, Wes Grantom, Willette &amp; Manny Klausner, Winkler &amp; Smalberg, deRoy Howard |
-| Company Manager | Celina Lam, Lizbeth Cone |
 | Executive Producer | Zachary Baer |
-| General Manager | Megan Curren, Wagner Johnson Productions |
-| General Manager, Playwrights Horizons | Carol Fishman |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Producer | Ashley Melone &amp; Nick Mills, Jillian Robbins, John Johnson, Linden Productions, Seaview, Sonia Friedman Productions, Sue Wagner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Chandler Jez, Lizbeth Cone, Uriel Trepman Attie |
+| Associate Company Manager | Uriel Trepman Attie |
+| Associate General Manager | Celina Lam, Dylan Glen |
+| Casting | Alaine Alldaffer, Taylor Williams |
+| Company Manager | Celina Lam, Lizbeth Cone |
+| General Manager | Megan Curren, Wagner Johnson Productions |
+| General Manager, Playwrights Horizons | Carol Fishman |
+| General Press Representative | DKC/O&amp;M |
 | Original Props Supervision | Matt Carlin, Sean Frank |
+| Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Production Properties | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Cynthia Cahill, Erin Gioia Albrecht |
 | Stage Manager | Andie Burns |

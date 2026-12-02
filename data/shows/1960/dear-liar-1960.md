@@ -109,9 +109,15 @@ people:
     - role: "stage manager"
       name: "Edmund Baylies"
       person_id: "27278"
+    - role: "press representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
     - role: "Stage Manager"
       name: "Edmund Baylies"
       person_id: "27278"
+    - role: "Press"
+      name: "Martin Feinstein"
+      person_id: "75249"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -251,9 +257,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press | Martin Feinstein |
 | Producer | Guthrie McClintic |
-| press representative | Martin Feinstein |
 | producer | Guthrie McClintic |
 | producer (in association with) | S Hurok |
 
@@ -261,7 +265,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press | Martin Feinstein |
 | Stage Manager | Edmund Baylies |
+| press representative | Martin Feinstein |
 | stage manager | Edmund Baylies |
 
 ## Orchestra

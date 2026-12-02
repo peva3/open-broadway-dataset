@@ -338,12 +338,30 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "casting"
+      name: "Billy Hopkins"
+      person_id: "11537"
     - role: "production stage manager"
       name: "George Darveris"
       person_id: "38575"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "company manager"
+      name: "Lynn Landis"
+      person_id: "70447"
+    - role: "lct general press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "marketing"
+      name: "Ziff Marketing"
+      person_id: "112590"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -353,6 +371,27 @@ people:
     - role: "Deck Stage Manager"
       name: "Chet Leaming"
       person_id: "17573"
+    - role: "Casting"
+      name: "Risa Bramon"
+      person_id: "pbp-risabramon"
+    - role: "Casting"
+      name: "Billy Hopkins"
+      person_id: "11537"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Company Manager"
+      name: "Lynn Landis"
+      person_id: "70447"
+    - role: "LCT General Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Marketing"
+      name: "Ziff Marketing"
+      person_id: "112590"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -631,30 +670,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Casting | Billy Hopkins, Risa Bramon |
-| Company Manager | Lynn Landis |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Merle Debuskey |
-| Marketing | Ziff Marketing |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| casting | Billy Hopkins |
-| company manager | Lynn Landis |
-| lct general manager | Steven C Callahan |
-| lct general press agent | Merle Debuskey |
-| marketing | Ziff Marketing |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting | Billy Hopkins, Risa Bramon |
+| Company Manager | Lynn Landis |
 | Deck Stage Manager | Chet Leaming |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
+| Marketing | Ziff Marketing |
 | Production Stage Manager | George Darveris |
+| advertising | Russek Advertising |
+| casting | Billy Hopkins |
+| company manager | Lynn Landis |
+| lct general manager | Steven C Callahan |
+| lct general press agent | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
+| marketing | Ziff Marketing |
 | production stage manager | George Darveris |
 
 ## Orchestra

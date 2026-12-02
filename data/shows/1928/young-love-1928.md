@@ -92,6 +92,9 @@ people:
     - role: "stage manager"
       name: "Julius Evans"
       person_id: "61339"
+    - role: "business manager"
+      name: "PD Kramer"
+      person_id: "86505"
     - role: "Stage Manager"
       name: "Julius Evans"
       person_id: "61339"
@@ -222,7 +225,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Kenneth MacGowan, Sidney Ross |
-| business manager | PD Kramer |
 | producer | Sidney Ross |
 
 ## Stage Crew
@@ -230,6 +232,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Stage Manager | Julius Evans |
+| business manager | PD Kramer |
 | stage manager | Julius Evans |
 
 ## Orchestra

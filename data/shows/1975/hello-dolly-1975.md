@@ -554,9 +554,18 @@ people:
       name: "Robert Cherin"
       person_id: "93875"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Kenneth Porter"
       person_id: "63421"
+    - role: "general manager"
+      name: "Norman E Rothstein"
+      person_id: "85396"
     - role: "assistant stage manager"
       name: "Richard Maxon"
       person_id: "92968"
@@ -572,6 +581,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Maxon"
       person_id: "92968"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "General Manager"
+      name: "William C. Cohen"
+      person_id: "pbp-williamccohen"
+    - role: "General Manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "General Manager"
+      name: "Norman E Rothstein"
+      person_id: "85396"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -776,13 +803,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| General Manager | Edward H Davis, Norman E Rothstein, Theatre Now, Inc., William C. Cohen |
-| General Press Representative | Betty Lee Hunt Associates, Inc. |
 | Producer | Robert Cherin |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Norman E Rothstein |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Robert Cherin |
 | producer (in association with) | Inc. Theatre Now |
 
@@ -790,10 +811,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Richard Maxon |
+| General Manager | Edward H Davis, Norman E Rothstein, Theatre Now, Inc., William C. Cohen |
+| General Press Representative | Betty Lee Hunt Associates, Inc. |
 | Production Stage Manager | Kenneth Porter |
 | Stage Manager | Robert Vandergriff |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Richard Maxon |
+| general manager | Norman E Rothstein |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Kenneth Porter |
 | stage manager | Robert Vandergriff |
 

@@ -149,18 +149,36 @@ people:
       name: "Bob Banner Associates"
       person_id: "11925"
   crew:
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Marshall Young"
+      person_id: "75011"
     - role: "stage manager"
       name: "Maxine Taylor"
       person_id: "77515"
     - role: "production stage manager"
       name: "Norman Grogan"
       person_id: "85413"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Norman Grogan"
       person_id: "85413"
     - role: "Stage Manager"
       name: "Maxine S Taylor"
       person_id: "77508"
+    - role: "General Manager"
+      name: "Marshall Young"
+      person_id: "75011"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -319,21 +337,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| General Manager | Marshall Young |
-| Press Representative | Seymour Krawitz |
 | Producer | Bob Banner Associates |
-| advertising | Fred Golden |
-| general manager | Marshall Young |
-| press representative | Seymour Krawitz |
 | producer | Bob Banner Associates |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| General Manager | Marshall Young |
+| Press Representative | Seymour Krawitz |
 | Production Stage Manager | Norman Grogan |
 | Stage Manager | Maxine S Taylor |
+| advertising | Fred Golden |
+| general manager | Marshall Young |
+| press representative | Seymour Krawitz |
 | production stage manager | Norman Grogan |
 | stage manager | Maxine Taylor |
 

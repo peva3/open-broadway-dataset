@@ -716,12 +716,36 @@ people:
       name: "The Public Theater"
       person_id: "103884"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate company manager"
+      name: "Adam J Miller"
+      person_id: "788"
+    - role: "general manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "production stage manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "casting"
+      name: "Megan Larche"
+      person_id: "77962"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "web design/online marketing strategy"
+      name: "Steve Tate"
+      person_id: "101602"
+    - role: "company manager"
+      name: "Susan Bell"
+      person_id: "102029"
     - role: "stage manager"
       name: "Timothy Semon"
       person_id: "105099"
@@ -737,6 +761,48 @@ people:
     - role: "Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Megan Larche Dominick"
+      person_id: "pbp-meganlarchedominick"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "Associate General Manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "Associate Company Manager"
+      name: "Adam J Miller"
+      person_id: "788"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Website Design & Online Marketing Strategy"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Marketing Services"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
@@ -755,6 +821,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kathryn L McKee"
       person_id: "62646"
+    - role: "Company Manager"
+      name: "Adam J Miller"
+      person_id: "788"
+    - role: "Assistant Company Manager"
+      name: "Michael Altbaum"
+      person_id: "78412"
+    - role: "Marketing Manager"
+      name: "Apel"
+      person_id: "pbp-apel"
   orchestra:
     - instrument: "keyboard 1"
       performer: "Ann Gerschefski"
@@ -1837,8 +1912,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | The Public Theater |
+| Producer | Vienna Waits Productions |
+| producer | Vienna Waits Productions |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Michael Altbaum |
+| Assistant Stage Manager | Jon Krause, Kathryn L McKee, Michael Gorman, Timothy R Semon |
 | Associate Company Manager | Adam J Miller |
 | Associate General Manager | Aaron Lustbader |
 | Casting | Jay Binder, Megan Larche Dominick |
@@ -1847,9 +1931,10 @@ No guest appearances recorded.
 | General Press Representative | Barlow Hartman |
 | Marketing Manager | Apel |
 | Marketing Services | TMG - The Marketing Group |
-| Original Producer | The Public Theater |
 | Press Representative | Andy Snyder, John Barlow, Michael Hartman, Wayne Wolfe |
-| Producer | Vienna Waits Productions |
+| Production Manager | Arthur P Siccardi |
+| Production Stage Manager | Laurie Goldfeder, William Joseph Barnes |
+| Stage Manager | Justin Scribner, Laurie Goldfeder, Timothy R Semon |
 | Website Design & Online Marketing Strategy | Situation Interactive |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Adam J Miller |
@@ -1858,20 +1943,10 @@ No guest appearances recorded.
 | general manager | Alan Wasser Associates |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barlow Hartman Public Relations |
-| producer | Vienna Waits Productions |
-| web design/online marketing strategy | Steve Tate |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Jon Krause, Kathryn L McKee, Michael Gorman, Timothy R Semon |
-| Production Manager | Arthur P Siccardi |
-| Production Stage Manager | Laurie Goldfeder, William Joseph Barnes |
-| Stage Manager | Justin Scribner, Laurie Goldfeder, Timothy R Semon |
 | production manager | Arthur Siccardi |
 | production stage manager | Laurie Goldfeder |
 | stage manager | Timothy Semon |
+| web design/online marketing strategy | Steve Tate |
 
 ## Orchestra
 

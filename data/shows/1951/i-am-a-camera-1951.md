@@ -137,9 +137,18 @@ people:
       name: "Gertrude Macy"
       person_id: "40294"
   crew:
+    - role: "press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
     - role: "stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "company manager"
+      name: "Manning Gurian"
+      person_id: "71876"
+    - role: "assistant press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "assistant stage manager"
       name: "Roy Monsell"
       person_id: "96588"
@@ -149,6 +158,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Roy Monsell"
       person_id: "96588"
+    - role: "Company Manager"
+      name: "Manning Gurian"
+      person_id: "71876"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Assistant Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "Stage Manager"
       name: "Howard Whitfield"
       person_id: "47567"
@@ -453,13 +471,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Martin Shwartz |
-| Company Manager | Manning Gurian |
-| Press Representative | Barry Hyams |
 | Producer | Gertrude Macy |
-| assistant press representative | Martin Shwartz |
-| company manager | Manning Gurian |
-| press representative | Barry Hyams |
 | producer | Gertrude Macy |
 | producer (in association with) | Walter Starcke |
 
@@ -467,9 +479,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Martin Shwartz |
 | Assistant Stage Manager | Roy Monsell |
+| Company Manager | Manning Gurian |
+| Press Representative | Barry Hyams |
 | Stage Manager | Howard Whitfield, Jose Véga |
+| assistant press representative | Martin Shwartz |
 | assistant stage manager | Roy Monsell |
+| company manager | Manning Gurian |
+| press representative | Barry Hyams |
 | stage manager | Jose Véga |
 
 ## Orchestra

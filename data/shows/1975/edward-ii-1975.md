@@ -416,12 +416,21 @@ people:
       name: "The Acting Company"
       person_id: "103661"
   crew:
+    - role: "general press representative"
+      name: "Inc. Gifford / Wallace"
+      person_id: "40427"
     - role: "production stage manager"
       name: "Howard Crampton Smith"
       person_id: "47384"
     - role: "assistant stage manager"
       name: "Jo Mayer"
       person_id: "55768"
+    - role: "company manager"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
     - role: "stage manager"
       name: "Sam Clester"
       person_id: "98058"
@@ -434,6 +443,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jo Mayer"
       person_id: "55768"
+    - role: "Company Manager"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "General Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -620,23 +641,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Michael DeLuise, The Blaine Thompson Agency |
-| Company Manager | Manny Kladitis |
-| General Press Representative | Gifford / Wallace, Inc. |
 | Producer | The Acting Company |
-| advertising | Michael DeLuise |
-| company manager | Manny Kladitis |
-| general press representative | Inc. Gifford / Wallace |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Michael DeLuise, The Blaine Thompson Agency |
 | Assistant Stage Manager | Jo Mayer |
+| Company Manager | Manny Kladitis |
+| General Press Representative | Gifford / Wallace, Inc. |
 | Production Stage Manager | Howard Crampton Smith |
 | Stage Manager | Sam Clester |
+| advertising | Michael DeLuise |
 | assistant stage manager | Jo Mayer |
+| company manager | Manny Kladitis |
+| general press representative | Inc. Gifford / Wallace |
 | production stage manager | Howard Crampton Smith |
 | stage manager | Sam Clester |
 

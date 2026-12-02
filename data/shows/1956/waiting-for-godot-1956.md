@@ -131,6 +131,21 @@ people:
     - role: "Stage Manager"
       name: "Oliver K Berg"
       person_id: "85979"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "General Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "General Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -270,8 +285,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Ben A Boyar |
-| General Press Representative | Betty Lee Hunt, Bill Doll, Martin Shwartz, Seymour Krawitz |
 | Producer | Michael Myerberg |
 | producer | Michael Myerberg |
 | producer (by arrangement with) | Independent Plays Limited |
@@ -280,6 +293,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ben A Boyar |
+| General Press Representative | Betty Lee Hunt, Bill Doll, Martin Shwartz, Seymour Krawitz |
 | Stage Manager | Oliver K Berg |
 | assistant stage manager | Oliver K Berg |
 

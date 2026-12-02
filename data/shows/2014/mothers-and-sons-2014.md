@@ -235,12 +235,51 @@ people:
       name: "Susan Dietz"
       person_id: "pbp-susandietz"
   crew:
+    - role: "press representative"
+      name: "OM Co"
+      person_id: "85590"
+    - role: "general manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
     - role: "Stage Manager"
       name: "Bethany Russell"
       person_id: "10363"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Press Representative"
+      name: "Scott Braun"
+      person_id: "pbp-scottbraun"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Advertising/Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "DTE Agency"
+      person_id: "pbp-dteagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -562,6 +601,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Barbara Freitag, Brisa Trinchero, Corey Brunish, Debbie Bisno, Hunter Arnold, Jack Thomas, Ken Davenport, LAMS Productions, Inc., Loraine Alterman Boyle, Mark Lee &amp; Ed Filipowski, Paul Boskind, Paula Wagner, Peter Stern, Roberta Pereira, Roy Furman, Sanford Robertson, Susan Dietz, Tom Kirdahy, Tom Smedes |
+| producer | Paula Wagner |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising/Marketing | SpotCo |
 | Casting | The TRC Company |
 | Company Manager | Edward J Nelson |
@@ -569,18 +615,11 @@ No music credits recorded.
 | General Press Representative | DKC/O&amp;M |
 | Marketing | DTE Agency |
 | Press Representative | Andy Snyder, Michael Jorgensen, Rick Miramontez, Scott Braun |
-| Producer | Barbara Freitag, Brisa Trinchero, Corey Brunish, Debbie Bisno, Hunter Arnold, Jack Thomas, Ken Davenport, LAMS Productions, Inc., Loraine Alterman Boyle, Mark Lee &amp; Ed Filipowski, Paul Boskind, Paula Wagner, Peter Stern, Roberta Pereira, Roy Furman, Sanford Robertson, Susan Dietz, Tom Kirdahy, Tom Smedes |
+| Production Stage Manager | James Harker |
+| Stage Manager | Bethany Russell |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
 | press representative | OM Co |
-| producer | Paula Wagner |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | James Harker |
-| Stage Manager | Bethany Russell |
 
 ## Orchestra
 

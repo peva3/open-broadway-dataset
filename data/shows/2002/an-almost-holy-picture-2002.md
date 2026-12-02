@@ -182,18 +182,42 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Jean Haring"
+      person_id: "53582"
     - role: "stage manager"
       name: "Kimberly Russell"
       person_id: "63860"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "roundabout general manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
     - role: "Production Stage Manager"
       name: "Roy Harris"
       person_id: "96547"
     - role: "Stage Manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Jean Haring"
+      person_id: "53582"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -414,25 +438,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Company Manager | Jean Haring |
-| Press Representative | Aperture Public Relations |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Jean Haring |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Roy Gabay |
-| roundabout general manager | Sydney Davolos |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Jean Haring |
+| Press Representative | Aperture Public Relations |
 | Production Stage Manager | Roy Harris |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Kimberly Russell |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Jean Haring |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Roy Harris |
+| roundabout general manager | Sydney Davolos |
 | stage manager | Kimberly Russell |
 
 ## Orchestra

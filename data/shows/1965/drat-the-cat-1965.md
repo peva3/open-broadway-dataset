@@ -395,6 +395,9 @@ people:
     - role: "production stage manager"
       name: "George Thorn"
       person_id: "39476"
+    - role: "press representative"
+      name: "Mike Merrick"
+      person_id: "79616"
     - role: "assistant stage manager"
       name: "Robert Borod"
       person_id: "93788"
@@ -410,6 +413,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "Press Representative"
+      name: "Mike Merrick"
+      person_id: "79616"
+    - role: "Press Representative"
+      name: "Ruth Cage"
+      person_id: "97082"
+    - role: "Press Representative"
+      name: "Barry Kobrin"
+      person_id: "8554"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -627,9 +639,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Barry Kobrin, Mike Merrick, Ruth Cage |
 | Producer | Jerry Adler, Norman Rosemont |
-| press representative | Mike Merrick |
 | producer | Norman Rosemont |
 
 ## Stage Crew
@@ -637,9 +647,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Robert L Borod |
+| Press Representative | Barry Kobrin, Mike Merrick, Ruth Cage |
 | Production Stage Manager | George Thorn |
 | Stage Manager | Tom Porter |
 | assistant stage manager | Robert Borod |
+| press representative | Mike Merrick |
 | production stage manager | George Thorn |
 | stage manager | Tom Porter |
 

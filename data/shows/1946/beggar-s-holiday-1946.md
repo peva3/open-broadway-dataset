@@ -496,6 +496,12 @@ people:
     - role: "stage manager"
       name: "Kevin Smith"
       person_id: "63718"
+    - role: "general manager"
+      name: "Leo Rose"
+      person_id: "66135"
+    - role: "press representative"
+      name: "Lorella Val Mery"
+      person_id: "68534"
     - role: "General Stage Manager"
       name: "Frank Coletti"
       person_id: "35308"
@@ -505,6 +511,12 @@ people:
     - role: "Stage Manager"
       name: "Charles O. Carey"
       person_id: "pbp-charlesocarey"
+    - role: "General Manager"
+      name: "Leo Rose"
+      person_id: "66135"
+    - role: "Press Representative"
+      name: "Lorella Val Mery"
+      person_id: "68534"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -699,20 +711,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Leo Rose |
-| Press Representative | Lorella Val Mery |
 | Producer | John R. Sheppard, Jr., Perry Watkins |
-| general manager | Leo Rose |
-| press representative | Lorella Val Mery |
 | producer | Perry Watkins |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Leo Rose |
 | General Stage Manager | Frank Coletti |
+| Press Representative | Lorella Val Mery |
 | Stage Manager | Charles O. Carey, Kevin Smith |
+| general manager | Leo Rose |
 | general stage manager | Frank Coletti |
+| press representative | Lorella Val Mery |
 | stage manager | Kevin Smith |
 
 ## Orchestra

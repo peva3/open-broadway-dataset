@@ -384,9 +384,24 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "assistant stage manager"
       name: "John Holzman"
       person_id: "57743"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "company manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "general manager"
+      name: "Richard Horner"
+      person_id: "92828"
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -399,6 +414,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joe Hanrahan"
       person_id: "pbp-joehanrahan"
+    - role: "General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Company Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Stage Manager"
       name: "Charles Gray"
       person_id: "16370"
@@ -714,27 +750,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, The Blaine Thompson Agency |
-| Company Manager | Leonard Soloway |
-| General Manager | Richard Horner |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | David Powers |
 | Producer | Bill Freedman, Charles Kasher, Lester Osterman Productions |
-| advertising | Ingram Ash |
-| company manager | Leonard Soloway |
-| general manager | Richard Horner |
-| general press representative | Lee Solters |
-| press representative | David Powers |
 | producer | Charles Kasher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, The Blaine Thompson Agency |
 | Assistant Stage Manager | Joe Hanrahan, John Holzman |
+| Company Manager | Leonard Soloway |
+| General Manager | Richard Horner |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Charles Gray, Wayne Carson |
+| advertising | Ingram Ash |
 | assistant stage manager | John Holzman |
+| company manager | Leonard Soloway |
+| general manager | Richard Horner |
+| general press representative | Lee Solters |
+| press representative | David Powers |
 | production stage manager | Ben Janney |
 | stage manager | Wayne Carson |
 

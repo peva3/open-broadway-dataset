@@ -122,9 +122,15 @@ people:
       name: "Anna Sosenko"
       person_id: "5697"
   crew:
+    - role: "press representative"
+      name: "Bob Ullman"
+      person_id: "12171"
     - role: "assistant stage manager"
       name: "Mark Gerolmo"
       person_id: "74636"
+    - role: "press assistant"
+      name: "Richard Kornberg"
+      person_id: "92887"
     - role: "stage manager"
       name: "Robert Schear"
       person_id: "94783"
@@ -137,6 +143,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mark Gerolmo"
       person_id: "74636"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Press Assistant"
+      name: "Richard Kornberg"
+      person_id: "92887"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -272,11 +287,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Assistant | Richard Kornberg |
-| Press Representative | Bob Ullman, Louise Weiner Ment |
 | Producer | Anna Sosenko, Friends of the Theatre &amp; Music Collection of the Museum of the City of New York |
-| press assistant | Richard Kornberg |
-| press representative | Bob Ullman |
 | producer | Anna Sosenko |
 
 ## Stage Crew
@@ -284,8 +295,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Mark Gerolmo, Paul Diaz |
+| Press Assistant | Richard Kornberg |
+| Press Representative | Bob Ullman, Louise Weiner Ment |
 | Stage Manager | Robert Schear |
 | assistant stage manager | Mark Gerolmo |
+| press assistant | Richard Kornberg |
+| press representative | Bob Ullman |
 | stage manager | Robert Schear |
 
 ## Orchestra

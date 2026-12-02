@@ -1219,6 +1219,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ward Tallmon"
       person_id: "109443"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Press Representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
+    - role: "Assistant Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1514,17 +1523,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Ted Goldsmith |
-| General Manager | Ben A Boyar |
-| Press Representative | Howard S Benedict |
 | Producer | Max Gordon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Ted Goldsmith |
 | Assistant Stage Manager | Bernard Hart, Pat O'Brien, Ward Tallmon, William Torpey |
+| General Manager | Ben A Boyar |
 | General Stage Manager | Frank Hall |
+| Press Representative | Howard S Benedict |
 | Stage Manager | Edward Salpaugh |
 
 ## Orchestra

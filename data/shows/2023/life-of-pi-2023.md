@@ -437,6 +437,9 @@ people:
       name: "Megan Smith"
       person_id: "pbp-megansmith"
   crew:
+    - role: "Casting"
+      name: "StewartWhitley"
+      person_id: "101770"
     - role: "Production Stage Manager"
       name: "Sharika Niles"
       person_id: "99509"
@@ -449,6 +452,48 @@ people:
     - role: "Production Props"
       name: "Dan Brown"
       person_id: "pbp-danbrown"
+    - role: "General Manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Associate General Manager"
+      name: "Maan Singh Tinna"
+      person_id: "pbp-maansinghtinna"
+    - role: "Associate General Manager"
+      name: "Alexandra Wolfe"
+      person_id: "pbp-alexandrawolfe"
+    - role: "Company Manager"
+      name: "Joy Sims"
+      person_id: "pbp-joysims"
+    - role: "Assistant Company Manager"
+      name: "Jordan Nelson"
+      person_id: "pbp-jordannelson"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Lilly Claar"
+      person_id: "pbp-lillyclaar"
+    - role: "Press Representative"
+      name: "Nina Chae-Gordon"
+      person_id: "pbp-ninachaegordon"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Casting"
+      name: "ARC"
+      person_id: "pbp-arc"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1026,26 +1071,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Jordan Nelson |
-| Associate General Manager | Alexandra Wolfe, Maan Singh Tinna |
 | Associate Producer | Kevin Connor, Megan Smith |
-| Casting | ARC, StewartWhitley |
 | Co-Producer | 42nd.Club, American Repertory Theater, Anastasia Muravyeva, Catherine Schreiber, Eilene Davidson, Elizabeth Armstrong, Federman Jenen, Gavin Kalin, Hall Smalberg Winkler, Harriet Newman Leve, Hunter Arnold, Independent Presenters Network, John Gore Organization, Kuhn Dodani, Mary Lu Roffe, Sheffield Theatres, Susan Quint Gallin, TulchinBartner Productions, deRoy Shea Waxman |
-| Company Manager | Joy Sims |
-| Digital Marketing | Situation Interactive |
 | Executive Producer | Aaron Lustbader, Hanna Osmolska |
-| General Manager | Aaron Lustbader |
-| General Press Representative | Polk &amp; Co. |
-| Marketing | SpotCo |
-| Press Representative | Lilly Claar, Matt Polk, Nina Chae-Gordon, Wayne Wolfe |
 | Producer | Daryl Roth, Hal Luftig, Mark Gordon Pictures, Playing Field, Simon Friend |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Jordan Nelson |
 | Assistant Stage Manager | Jonathan Castanien |
+| Associate General Manager | Alexandra Wolfe, Maan Singh Tinna |
+| Casting | ARC, StewartWhitley |
+| Company Manager | Joy Sims |
+| Digital Marketing | Situation Interactive |
+| General Manager | Aaron Lustbader |
+| General Press Representative | Polk &amp; Co. |
+| Marketing | SpotCo |
+| Press Representative | Lilly Claar, Matt Polk, Nina Chae-Gordon, Wayne Wolfe |
 | Production Props | Dan Brown |
 | Production Stage Manager | Sharika Niles |
 | Stage Manager | Luke Anderson |

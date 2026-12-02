@@ -392,7 +392,13 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -433,7 +439,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -575,14 +580,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Barry Hyams |
 | Producer | Lincoln Center Theater |
-| press representative | Barry Hyams |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Barry Hyams |
+| press representative | Barry Hyams |
 
 ## Orchestra
 
@@ -617,7 +623,6 @@ There are two parallel plots. The main plot in Alicante ("Alligant") focuses on 
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

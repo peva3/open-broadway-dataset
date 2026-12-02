@@ -556,6 +556,12 @@ people:
       name: "Sara Skolnick"
       person_id: "98666"
   crew:
+    - role: "general manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "Holly R. Coombs"
       person_id: "pbp-hollyrcoombs"
@@ -565,6 +571,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andrea Saraffian"
       person_id: "4600"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Bethany Knox"
+      person_id: "10359"
+    - role: "Associate General Manager"
+      name: "Jalaina Ross"
+      person_id: "pbp-jalainaross"
+    - role: "Company Manager"
+      name: "Thom Clay"
+      person_id: "104303"
+    - role: "Assistant Company Manager"
+      name: "Jason Haft"
+      person_id: "pbp-jasonhaft"
+    - role: "General Press Representative"
+      name: "Print Shop PR"
+      person_id: "pbp-printshoppr"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Press Representative"
+      name: "Nicole Capatasto"
+      person_id: "pbp-nicolecapatasto"
+    - role: "Press Representative"
+      name: "Nancy Alligood"
+      person_id: "pbp-nancyalligood"
+    - role: "Press Representative"
+      name: "Claire Wojciechowski"
+      person_id: "pbp-clairewojciechowski"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing Direction"
+      name: "Type A Marketing"
+      person_id: "106356"
   orchestra:
     - instrument: "Keyboards"
       performer: "Nils-Petter Ankarblom"
@@ -983,28 +1025,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Jason Haft |
-| Associate General Manager | Jalaina Ross |
-| Casting | Bethany Knox, Telsey + Company |
-| Company Manager | Thom Clay |
 | Executive Producer | Sara Skolnick |
-| General Press Representative | Print Shop PR |
-| Marketing Direction | Type A Marketing |
-| Press Representative | Claire Wojciechowski, Matt Ross, Nancy Alligood, Nicole Capatasto |
 | Producer | Arlene Scanlan &amp; Michael Jackowitz, Barry M Brown, Broadway+Across+America, Fakston Productions/Kyle Fisher, Grove Entertainment, Howard &amp; Janet Kagan, Jack Thomas/Caduceus Productions, Jeffrey A. Sine, Joan Jhett Productions/Gabrielle Hanna &amp; Marcy Feller, Late Life Love Productions/Alexis Fund, Laurie Glodowski/Susan Daniels, Matthew C. Blank, Patti Maurer/Bev Tannenbaum/Sunshine Productions/Karen Humphries Sallick, Rich Entertainment Group/Jeremiah J. Harris/Darren P. Deverna/AC Orange International LLC, Samira Nanda, Warner/Chappell Music/Linda G. Scott |
-| casting | Telsey + Company |
 | executive producer | Sara Skolnick |
-| general manager | Foresight Theatrical |
 | producer | Jack Thomas |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jason Haft |
 | Assistant Stage Manager | Andrea Saraffian |
+| Associate General Manager | Jalaina Ross |
+| Casting | Bethany Knox, Telsey + Company |
+| Company Manager | Thom Clay |
+| General Press Representative | Print Shop PR |
+| Marketing Direction | Type A Marketing |
+| Press Representative | Claire Wojciechowski, Matt Ross, Nancy Alligood, Nicole Capatasto |
 | Production Stage Manager | Holly R. Coombs |
 | Stage Manager | McKenzie Murphy |
+| casting | Telsey + Company |
+| general manager | Foresight Theatrical |
 
 ## Orchestra
 

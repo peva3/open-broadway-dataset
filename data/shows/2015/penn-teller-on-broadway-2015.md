@@ -148,9 +148,33 @@ people:
       name: "Ben McConley"
       person_id: "pbp-benmcconley"
   crew:
+    - role: "general manager"
+      name: "Joe Watson"
+      person_id: "56537"
     - role: "Production Stage Manager"
       name: "Kathleen Burton Boyette"
       person_id: "pbp-kathleenburtonboyette"
+    - role: "Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "Assistant Company Manager"
+      name: "Jaime F. Totti"
+      person_id: "pbp-jaimeftotti"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -314,13 +338,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Jaime F. Totti |
-| Company Manager | Sammy Ledbetter |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
 | Producer | Ben McConley, Jason Van Eman, Marc Routh, Richard Frankel, Steven Baruch, Tom Viertel |
-| general manager | Joe Watson |
 | producer | Tom Viertel |
 | producer (in association with) | Glenn S Alai |
 
@@ -328,7 +346,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jaime F. Totti |
+| Company Manager | Sammy Ledbetter |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
 | Production Stage Manager | Kathleen Burton Boyette |
+| general manager | Joe Watson |
 
 ## Orchestra
 

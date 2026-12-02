@@ -181,18 +181,39 @@ people:
       name: "The Studio Arena Theatre"
       person_id: "pbp-thestudioarenatheatre"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
     - role: "production stage manager"
       name: "Henry Banister"
       person_id: "46002"
     - role: "assistant stage manager"
       name: "K Anna Moore"
       person_id: "61641"
+    - role: "advertising"
+      name: "Norman Weiner"
+      person_id: "85517"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Stage Manager"
       name: "Henry Banister"
       person_id: "46002"
     - role: "Assistant Stage Manager"
       name: "K Anna Moore"
       person_id: "61641"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Advertising"
+      name: "Norman Weiner"
+      person_id: "85517"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -335,14 +356,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates, Norman Weiner |
-| General Manager | C Edwin Knill |
-| General Press Representative | Seymour Krawitz |
 | Original Producer | The Studio Arena Theatre |
 | Producer | Gloria Hope Sher |
-| advertising | Norman Weiner |
-| general manager | C Edwin Knill |
-| general press representative | Seymour Krawitz |
 | producer | Gloria Hope Sher |
 | producer (in association with) | Max W Jacobs |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -351,9 +366,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates, Norman Weiner |
 | Assistant Stage Manager | K Anna Moore |
+| General Manager | C Edwin Knill |
+| General Press Representative | Seymour Krawitz |
 | Stage Manager | Henry Banister |
+| advertising | Norman Weiner |
 | assistant stage manager | K Anna Moore |
+| general manager | C Edwin Knill |
+| general press representative | Seymour Krawitz |
 | production stage manager | Henry Banister |
 
 ## Orchestra

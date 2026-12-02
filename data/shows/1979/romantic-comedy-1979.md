@@ -183,6 +183,18 @@ people:
       name: "Morton Gottlieb"
       person_id: "81933"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "company manager"
+      name: "Martin Cohen"
+      person_id: "75233"
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -192,6 +204,24 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "General Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Company Manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "General Press Representative"
+      name: "Solters &amp; Roskin, Inc."
+      person_id: "pbp-soltersamproskininc"
+    - role: "General Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "General Press Representative"
+      name: "Kevin Patterson"
+      person_id: "pbp-kevinpatterson"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -338,16 +368,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Ben Rosenberg, Warren Crane |
-| Company Manager | Martin Cohen |
-| General Manager | Ben Rosenberg |
-| General Press Representative | Kevin Patterson, Milly Schoenbaum, Solters &amp; Roskin, Inc. |
 | Producer | Morton Gottlieb |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Martin Cohen |
-| general manager | Ben Rosenberg |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Morton Gottlieb |
 | producer (in association with) | Thornhill Productions Inc |
 
@@ -355,8 +377,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Martin Cohen |
+| General Manager | Ben Rosenberg |
+| General Press Representative | Kevin Patterson, Milly Schoenbaum, Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Wayne Carson |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Martin Cohen |
+| general manager | Ben Rosenberg |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Wayne Carson |
 
 ## Orchestra

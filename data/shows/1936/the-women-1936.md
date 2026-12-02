@@ -380,12 +380,21 @@ people:
       name: "Max Gordon"
       person_id: "77337"
   crew:
+    - role: "company manager"
+      name: "Albert A Cohen"
+      person_id: "1990"
+    - role: "general manager"
+      name: "Ben A Boyer"
+      person_id: "9126"
     - role: "assistant stage manager"
       name: "Bernard Hart"
       person_id: "9612"
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "Stage Manager"
       name: "Karl Nielsen"
       person_id: "61921"
@@ -395,6 +404,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Barbara Adams"
       person_id: "8104"
+    - role: "General Manager"
+      name: "Ben A Boyer"
+      person_id: "9126"
+    - role: "Company Manager"
+      name: "Albert A Cohen"
+      person_id: "1990"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -562,12 +577,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Albert A Cohen |
-| General Manager | Ben A Boyer |
 | Producer | Max Gordon |
-| company manager | Albert A Cohen |
-| general manager | Ben A Boyer |
-| press representative | Nat Dorfman |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -575,8 +585,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Barbara Adams, Bernard Hart |
+| Company Manager | Albert A Cohen |
+| General Manager | Ben A Boyer |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Bernard Hart |
+| company manager | Albert A Cohen |
+| general manager | Ben A Boyer |
+| press representative | Nat Dorfman |
 | stage manager | Karl Nielsen |
 
 ## Orchestra

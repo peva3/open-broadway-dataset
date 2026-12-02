@@ -344,6 +344,27 @@ people:
     - role: "production stage manager"
       name: "\"Spook\" Andrea Testani"
       person_id: "4561"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "associate company manager"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "company manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
     - role: "Production Manager"
       name: "Nick Schwartz Hall"
       person_id: "84713"
@@ -356,6 +377,33 @@ people:
     - role: "Stage Manager"
       name: "Dan Shaheen"
       person_id: "20746"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Associate General Manager"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "Company Manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -608,22 +656,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | John E Gendron |
 | Associate Producer | Adam Zotovich, Andrew Asnes, Cindy Tolan, Hal Luftig, Jamie deRoy, Jane Bergère, Lauren Stevens, Marianne Mills, Nicholas Sopkin, Scott Kluge |
-| Company Manager | Kimberly Kelley |
-| General Manager | RichardsCliman Inc |
-| Marketing | Type A Marketing |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jackie Green, Kelly Guiod |
 | Producer | Barbara Freitag, Blue Spruce Productions, Eric Falkenstein, Ostar Productions, Roy Furman, Ruth Hendel, Scott M. Delman, Stephanie P McClelland |
-| advertising | Inc. Spotco |
-| associate company manager | John E Gendron |
 | associate producer | Adam Zotovich |
-| company manager | Kimberly Kelley |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| general press representative | Boneau  Bryan Brown |
-| marketing | Type A Marketing |
 | producer | Ostar Productions |
 | producer (in association with) | Hal Luftig |
 
@@ -631,9 +666,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | John E Gendron |
+| Company Manager | Kimberly Kelley |
+| General Manager | RichardsCliman Inc |
+| Marketing | Type A Marketing |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jackie Green, Kelly Guiod |
 | Production Manager | Nick Schwartz Hall |
 | Production Stage Manager | Andrea J Testani |
 | Stage Manager | Alex Lyu Volckhausen, Dan Shaheen |
+| advertising | Inc. Spotco |
+| associate company manager | John E Gendron |
+| company manager | Kimberly Kelley |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| general press representative | Boneau  Bryan Brown |
+| marketing | Type A Marketing |
 | production stage manager | "Spook" Andrea Testani |
 | stage manager | Alex Lyu Volckhausen |
 

@@ -292,12 +292,18 @@ people:
     - role: "stage manager"
       name: "Edward Stevlingson"
       person_id: "28313"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "Stage Manager"
       name: "Edward Stevlingson"
       person_id: "28313"
     - role: "Stage Manager"
       name: "Ken Mays"
       person_id: "63196"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -490,16 +496,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Nat N Dorfman |
 | Producer | Lawrence Carr, Robert Fryer, The Theatre Guild, W John Herman |
-| press representative | Nat Dorfman |
 | producer | W John Herman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Nat N Dorfman |
 | Stage Manager | Edward Stevlingson, Ken Mays |
+| press representative | Nat Dorfman |
 | stage manager | Edward Stevlingson |
 
 ## Orchestra

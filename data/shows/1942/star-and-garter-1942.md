@@ -746,18 +746,36 @@ people:
       name: "Michael Todd"
       person_id: "79229"
   crew:
+    - role: "general press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "assistant stage manager"
       name: "David Jones"
       person_id: "21893"
     - role: "general stage manager"
       name: "Frank Hall"
       person_id: "35527"
+    - role: "general manager"
+      name: "Joseph B Glick"
+      person_id: "59398"
+    - role: "company press representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
     - role: "General Stage Manager"
       name: "Frank Hall"
       person_id: "35527"
     - role: "Assistant Stage Manager"
       name: "David Jones"
       person_id: "21893"
+    - role: "General Manager"
+      name: "Joseph B Glick"
+      person_id: "59398"
+    - role: "General Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Company Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
   orchestra:
     - instrument: "assistant to mr. horner"
       performer: "Karl Kent"
@@ -1012,13 +1030,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Press Representative | Samuel J Friedman |
-| General Manager | Joseph B Glick |
-| General Press Representative | Bill Doll |
 | Producer | Michael Todd |
-| company press representative | Samuel J Friedman |
-| general manager | Joseph B Glick |
-| general press representative | Bill Doll |
 | producer | Michael Todd |
 
 ## Stage Crew
@@ -1026,8 +1038,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Jones |
+| Company Press Representative | Samuel J Friedman |
+| General Manager | Joseph B Glick |
+| General Press Representative | Bill Doll |
 | General Stage Manager | Frank Hall |
 | assistant stage manager | David Jones |
+| company press representative | Samuel J Friedman |
+| general manager | Joseph B Glick |
+| general press representative | Bill Doll |
 | general stage manager | Frank Hall |
 
 ## Orchestra

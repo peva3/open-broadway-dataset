@@ -109,12 +109,21 @@ people:
       name: "La+Mama Experimental+Theatre+Club"
       person_id: "64444"
   crew:
+    - role: "general manager"
+      name: "Barbara Darwall"
+      person_id: "8195"
     - role: "production stage manager"
       name: "Bruce Lumpkin"
       person_id: "13209"
+    - role: "press representative"
+      name: "Merle Frimark Associates"
+      person_id: "78264"
     - role: "stage manager"
       name: "Meryl Vladimer"
       person_id: "78329"
+    - role: "advertising"
+      name: "The Manhattan Group"
+      person_id: "103830"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -246,10 +255,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | The Manhattan Group |
 | associate producer | Alecia Parker |
-| general manager | Barbara Darwall |
-| press representative | Merle Frimark Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | La+Mama Experimental+Theatre+Club |
 
@@ -257,6 +263,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| advertising | The Manhattan Group |
+| general manager | Barbara Darwall |
+| press representative | Merle Frimark Associates |
 | production stage manager | Bruce Lumpkin |
 | stage manager | Meryl Vladimer |
 

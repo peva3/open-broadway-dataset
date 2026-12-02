@@ -324,6 +324,12 @@ people:
     - role: "Stage Manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "General Press Representative"
+      name: "Saul Richman"
+      person_id: "98874"
+    - role: "General Press Representative"
+      name: "Sara Altshul"
+      person_id: "pbp-saraaltshul"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -487,7 +493,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Sara Altshul, Saul Richman |
 | Producer | Jordan Hott |
 | producer | Jordan Hott |
 | producer (in association with) | Jack Millstein |
@@ -496,6 +501,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Sara Altshul, Saul Richman |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Bonnie Walker, Marnel Sumner |
 

@@ -243,12 +243,30 @@ people:
       name: "Richard Jordan"
       person_id: "92859"
   crew:
+    - role: "company manager"
+      name: "Beverly Edwards"
+      person_id: "10930"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "Frank Lombardi"
       person_id: "35687"
+    - role: "casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - role: "stage manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "general manager"
+      name: "Maggie Brohn"
+      person_id: "71617"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "associate company manager"
+      name: "Steve Dow"
+      person_id: "101508"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -258,6 +276,33 @@ people:
     - role: "Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Company Manager"
+      name: "Beverly Edwards"
+      person_id: "10930"
+    - role: "Associate Company Manager"
+      name: "Steve Dow"
+      person_id: "101508"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Website Design/Online Marketing Strategy"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Guitarist"
       performer: "Brien Brannigan"
@@ -563,22 +608,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Steve Dow |
 | Associate Producer | Erich Jungwirth, Richard Jordan |
-| Casting | Jim Carnahan |
-| Company Manager | Beverly Edwards |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Christine Olver, Susanne Tighe |
 | Producer | Carole Shorenstein Hays, Debra Black, Ostar Productions, Robert Fox, Roger Berlind, Scott Rudin, Stephanie P McClelland, The Shubert Organization |
-| Website Design/Online Marketing Strategy | SpotCo |
-| advertising | Inc. Spotco |
-| associate company manager | Steve Dow |
 | associate producer | Erich Jungwirth |
-| casting | Jim Carnahan |
-| company manager | Beverly Edwards |
-| general manager | Maggie Brohn |
-| general press representative | Boneau  Bryan Brown |
 | producer | Scott Rudin |
 | producer (in association with) | Jamie deRoyRachel Neuburger |
 
@@ -586,9 +618,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Steve Dow |
+| Casting | Jim Carnahan |
+| Company Manager | Beverly Edwards |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Christine Olver, Susanne Tighe |
 | Production Stage Manager | Frank Lombardi |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Lisa Buxbaum |
+| Website Design/Online Marketing Strategy | SpotCo |
+| advertising | Inc. Spotco |
+| associate company manager | Steve Dow |
+| casting | Jim Carnahan |
+| company manager | Beverly Edwards |
+| general manager | Maggie Brohn |
+| general press representative | Boneau  Bryan Brown |
 | production stage manager | Frank Lombardi |
 | stage manager | Lisa Buxbaum |
 

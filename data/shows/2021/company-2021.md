@@ -539,6 +539,12 @@ people:
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
   crew:
+    - role: "Casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "Casting"
+      name: "Nicholas Petrovich"
+      person_id: "pbp-nicholaspetrovich"
     - role: "Production Stage Manager"
       name: "Timothy R Semon"
       person_id: "105093"
@@ -548,6 +554,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Emily Hayes"
       person_id: "pbp-emilyhayes"
+    - role: "Company Manager"
+      name: "Brittany Weber"
+      person_id: "pbp-brittanyweber"
+    - role: "Associate Company Manager"
+      name: "Justin Gleiberman"
+      person_id: "pbp-justingleiberman"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Content & Social Marketing"
+      name: "Super Awesome Friends"
+      person_id: "pbp-superawesomefriends"
     - role: "Assistant Stage Manager"
       name: "Holly R. Coombs"
       person_id: "pbp-hollyrcoombs"
@@ -560,6 +590,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nic Steffes"
       person_id: "pbp-nicsteffes"
+    - role: "Company Manager"
+      name: "Justin Gleiberman"
+      person_id: "pbp-justingleiberman"
+    - role: "Assistant Company Manager"
+      name: "Chandler Jez"
+      person_id: "pbp-chandlerjez"
+    - role: "Associate Company Manager"
+      name: "Chandler Jez"
+      person_id: "pbp-chandlerjez"
+    - role: "Press Representative"
+      name: "Timmy Boyko"
+      person_id: "pbp-timmyboyko"
+    - role: "Press Representative"
+      name: "Kendall Edwards"
+      person_id: "pbp-kendalledwards"
   orchestra:
     - instrument: "Keyboards"
       performer: "Paul Staroba"
@@ -1383,23 +1428,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Chandler Jez |
-| Associate Company Manager | Chandler Jez, Justin Gleiberman |
-| Casting | Cindy Tolan, Nicholas Petrovich |
 | Co-Producer | Aged In Wood/Lee • Sachs, Annapurna Theatre, Armstrong • Ross/Gilad • Rogowsky, Beard • Merrie • Robbins, Benjamin Lowy/Roben Alive, Berinstein • Lane/42nd.Club, Boardman • Koenigsberg/Zell • Seriff, Boyett • Miller/Hodges • Kukielski, Concord Theatricals • Scott Sanders Productions/Abrams • May, Crossroads Live, Daryl Roth/Tom Tuft, Fakston Productions/Sabi • Lerner • Ketner, Finn • DeVito/Independent Presenters Network, Grove • Reg, Hornos • Moellenberg, Hunter Arnold, John Gore Organization, Jon B Platt, Jujamcyn Theaters, LD Entertainment/MWM Live, Levine • Federman • Adler, Levy &amp; Chauviere, Maggio • Abrams/Hopkins • Tackel, Michael Watt, Nederlander Presentations Inc, No Guarantees Productions, Salmira Productions/Caiola Productions, Tim Levy, deRoy • Brunish/Jenen • Rubin |
-| Company Manager | Brittany Weber, Justin Gleiberman |
-| Content & Social Marketing | Super Awesome Friends |
 | Executive Producer | Tim Levy |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Briana Sanchez, Kendall Edwards, Rick Miramontez, Timmy Boyko |
 | Producer | Catherine Schreiber, Elliot &amp; Harper Productions, The Shubert Organization |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Chandler Jez |
 | Assistant Stage Manager | Emily Hayes, Holly R. Coombs, Julie Hurley, Nic Steffes |
+| Associate Company Manager | Chandler Jez, Justin Gleiberman |
+| Casting | Cindy Tolan, Nicholas Petrovich |
+| Company Manager | Brittany Weber, Justin Gleiberman |
+| Content & Social Marketing | Super Awesome Friends |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Briana Sanchez, Kendall Edwards, Rick Miramontez, Timmy Boyko |
 | Production Stage Manager | Timothy R Semon |
 | Stage Manager | Holly R. Coombs, Megan Schneid |
 

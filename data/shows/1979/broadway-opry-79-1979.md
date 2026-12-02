@@ -138,18 +138,48 @@ people:
       name: "Joseph D'Alesandro"
       person_id: "pbp-josephdalesandro"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Becky Flora"
+      person_id: "8977"
     - role: "stage manager"
       name: "Bruce Laffey"
       person_id: "13201"
     - role: "production stage manager"
       name: "Ed Aldridge"
       person_id: "26521"
+    - role: "general manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "company manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
     - role: "Production Stage Manager"
       name: "Edwin Aldridge"
       person_id: "28422"
     - role: "Stage Manager"
       name: "Bruce Laffey"
       person_id: "13201"
+    - role: "General Manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "Company Manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Press Representative"
+      name: "Becky Flora"
+      person_id: "8977"
+    - role: "Advertising"
+      name: "The Entertainment Group of J. W. Thompson"
+      person_id: "pbp-theentertainmentgroupofjwthompson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -280,28 +310,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
 | Associate Producer | Joseph D'Alesandro, Spyros Venduras |
-| Company Manager | Sam Pagliaro |
 | Executive Producer | David S Fitzpatrick, Edward J. Lynch, Jr. |
-| General Manager | Frank Scardino |
-| General Press Representative | The Merlin Group, Ltd. |
-| Press Representative | Becky Flora |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Spyros Venduras |
-| company manager | Sam Pagliaro |
 | executive producer | David S Fitzpatrick |
-| general manager | Frank Scardino |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Becky Flora |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
+| Company Manager | Sam Pagliaro |
+| General Manager | Frank Scardino |
+| General Press Representative | The Merlin Group, Ltd. |
+| Press Representative | Becky Flora |
 | Production Stage Manager | Edwin Aldridge |
 | Stage Manager | Bruce Laffey |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Sam Pagliaro |
+| general manager | Frank Scardino |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Becky Flora |
 | production stage manager | Ed Aldridge |
 | stage manager | Bruce Laffey |
 

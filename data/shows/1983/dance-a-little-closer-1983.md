@@ -463,12 +463,27 @@ people:
       name: "Paul N Temple"
       person_id: "87866"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "assistant stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "company manager"
+      name: "Mitzi Harder"
+      person_id: "81233"
+    - role: "associate to the general manager"
+      name: "Nancy Simmons"
+      person_id: "83590"
+    - role: "general manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
     - role: "stage manager"
       name: "Steven Adler"
       person_id: "101615"
@@ -481,6 +496,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "General Manager"
+      name: "Joseph P. Harris Associates"
+      person_id: "pbp-josephpharrisassociates"
+    - role: "General Manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "General Manager"
+      name: "Steven E Goldstein"
+      person_id: "101640"
+    - role: "Company Manager"
+      name: "Mitzi C Harder"
+      person_id: "81224"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -675,29 +708,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Paul N Temple |
-| Company Manager | Mitzi C Harder |
-| General Manager | Joseph P. Harris Associates, Peter T Kulok, Steven E Goldstein |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Frederick Brisson, James M Nederlander, Jerome Minskoff, The John F. Kennedy Center for the Performing Arts |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Dwight Frye |
 | associate producer | Paul N Temple |
-| associate to the general manager | Nancy Simmons |
-| company manager | Mitzi Harder |
-| general manager | Peter T Kulok |
-| general press representative | Jeffrey Richards Associates |
 | producer | James M Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Dianne Trulock |
+| Company Manager | Mitzi C Harder |
+| General Manager | Joseph P. Harris Associates, Peter T Kulok, Steven E Goldstein |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Steven Adler |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Dianne Trulock |
+| associate to the general manager | Nancy Simmons |
+| company manager | Mitzi Harder |
+| general manager | Peter T Kulok |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Alan Hall |
 | stage manager | Steven Adler |
 

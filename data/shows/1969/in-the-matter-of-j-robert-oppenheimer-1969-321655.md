@@ -404,6 +404,15 @@ people:
     - role: "Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
+    - role: "Press Representative"
+      name: "Linda Gerber"
+      person_id: "67749"
+    - role: "Press Representative"
+      name: "Susan Bloch"
+      person_id: "102039"
+    - role: "Press Representative"
+      name: "Sedgwick Clark"
+      person_id: "pbp-sedgwickclark"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -630,7 +639,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Linda Gerber, Sedgwick Clark, Susan Bloch |
 | Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -638,6 +646,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Linda Gerber, Sedgwick Clark, Susan Bloch |
 | Production Stage Manager | Barbara Mae Phillips |
 | Stage Manager | Frank Bayer, Martin Herzer, Patrick Horrigan |
 

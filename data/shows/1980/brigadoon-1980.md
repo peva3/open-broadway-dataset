@@ -571,15 +571,36 @@ people:
       name: "Craig Hankenson"
       person_id: "pbp-craighankenson"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "associate general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
     - role: "assistant stage manager"
       name: "David Rosenberg"
       person_id: "22213"
+    - role: "general press representative"
+      name: "Fred Nathan"
+      person_id: "36567"
+    - role: "company manager"
+      name: "Hans Hortig"
+      person_id: "43107"
     - role: "stage manager"
       name: "Jack Gianino"
       person_id: "50267"
     - role: "production stage manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "press representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "general manager"
+      name: "Norman E Rothstein"
+      person_id: "85396"
     - role: "Production Stage Manager"
       name: "Joe Lorden"
       person_id: "56387"
@@ -589,6 +610,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Rosenberg"
       person_id: "22213"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "General Manager"
+      name: "William C. Cohen"
+      person_id: "pbp-williamccohen"
+    - role: "General Manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "General Manager"
+      name: "Norman E Rothstein"
+      person_id: "85396"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Associate General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "Company Manager"
+      name: "Hans Hortig"
+      person_id: "43107"
+    - role: "General Press Representative"
+      name: "Fred Nathan"
+      person_id: "36567"
+    - role: "Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -864,23 +921,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Associate General Manager | Charlotte W Wilcox |
-| Casting | Barry Moss, Julie Hughes |
-| Company Manager | Hans Hortig |
 | Executive Producer Representing Wolf Trap | Craig Hankenson |
-| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
-| General Press Representative | Fred Nathan |
 | Original Producer | Wolf Trap |
-| Press Representative | Louise Weiner Ment |
 | Producer | The Shubert Organization, Zev Buffman |
-| advertising | Ash  LeDonne |
-| associate general manager | Charlotte W Wilcox |
-| casting | Barry Moss |
-| company manager | Hans Hortig |
-| general manager | Norman E Rothstein |
-| general press representative | Fred Nathan |
-| press representative | Louise Weiner Ment |
 | producer | The Shubert Organization |
 | producer (original producer) | Wolf Trap |
 
@@ -888,10 +931,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | David Rosenberg |
+| Associate General Manager | Charlotte W Wilcox |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Hans Hortig |
+| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
+| General Press Representative | Fred Nathan |
+| Press Representative | Louise Weiner Ment |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
+| advertising | Ash  LeDonne |
 | assistant stage manager | David Rosenberg |
+| associate general manager | Charlotte W Wilcox |
+| casting | Barry Moss |
+| company manager | Hans Hortig |
+| general manager | Norman E Rothstein |
+| general press representative | Fred Nathan |
+| press representative | Louise Weiner Ment |
 | production stage manager | Joe Lorden |
 | stage manager | Jack Gianino |
 

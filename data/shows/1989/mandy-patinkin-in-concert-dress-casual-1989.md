@@ -57,12 +57,30 @@ people:
       name: "Ron Delsener"
       person_id: "95614"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Brian A Kaufman"
       person_id: "12792"
+    - role: "advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
+    - role: "general press representative"
+      name: "PMK Public Relations"
+      person_id: "86526"
     - role: "Production Stage Manager"
       name: "Brian A Kaufman"
       person_id: "12792"
+    - role: "General Manager"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "General Press Representative"
+      name: "PMK-BNC"
+      person_id: "pbp-pmkbnc"
+    - role: "Advertising"
+      name: "LeDonne &amp; Wilner"
+      person_id: "pbp-ledonneampwilner"
   orchestra:
     - instrument: "piano"
       performer: "Paul Ford"
@@ -247,20 +265,20 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
-| General Manager | David, Strong, Warner, Inc. |
-| General Press Representative | PMK-BNC |
 | Producer | Ron Delsener |
-| advertising | LeDonne  Wilner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | PMK Public Relations |
 | producer | Ron Delsener |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| General Manager | David, Strong, Warner, Inc. |
+| General Press Representative | PMK-BNC |
 | Production Stage Manager | Brian A Kaufman |
+| advertising | LeDonne  Wilner |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | PMK Public Relations |
 | production stage manager | Brian A Kaufman |
 
 ## Orchestra

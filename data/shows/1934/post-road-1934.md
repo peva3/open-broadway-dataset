@@ -188,12 +188,18 @@ people:
       name: "Albert Bannister"
       person_id: "2009"
   crew:
+    - role: "general manager"
+      name: "JA Daly"
+      person_id: "49848"
     - role: "stage manager"
       name: "William Muir"
       person_id: "111213"
     - role: "Stage Manager"
       name: "William Muir"
       person_id: "111213"
+    - role: "General Manager"
+      name: "JA Daly"
+      person_id: "49848"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -358,15 +364,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | JA Daly |
 | Producer | Albert Bannister, George Haight, H C Potter |
-| general manager | JA Daly |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | JA Daly |
 | Stage Manager | William Muir |
+| general manager | JA Daly |
 | stage manager | William Muir |
 
 ## Orchestra

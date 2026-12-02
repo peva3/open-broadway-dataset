@@ -828,6 +828,18 @@ people:
       name: "Anne Quart"
       person_id: "5897"
   crew:
+    - role: "general manager"
+      name: "Randy Meyer"
+      person_id: "91383"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Rachel Hoffman"
+      person_id: "90846"
     - role: "Production Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
@@ -840,6 +852,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew Kurtis Lutz"
       person_id: "pbp-matthewkurtislutz"
+    - role: "General Manager"
+      name: "Randy Meyer"
+      person_id: "91383"
+    - role: "Associate General Manager"
+      name: "Joy Sims"
+      person_id: "pbp-joysims"
+    - role: "Associate General Manager"
+      name: "Kerry McGrath"
+      person_id: "pbp-kerrymcgrath"
+    - role: "Company Manager"
+      name: "Michael Bolgar"
+      person_id: "78479"
+    - role: "Associate Company Manager"
+      name: "Kristin Stewart"
+      person_id: "pbp-kristinstewart"
+    - role: "Press Representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Manager"
       name: "Hunter Chancellor"
       person_id: "47802"
@@ -2153,19 +2186,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Kristin Stewart |
-| Associate General Manager | Joy Sims, Kerry McGrath |
-| Casting | Rachel Hoffman, Telsey + Company |
 | Co-Producer | Anne Quart |
-| Company Manager | Michael Bolgar |
 | Executive Music Producer | Chris Montan |
-| General Manager | Randy Meyer |
-| Press Representative | Dennis Crowley |
 | Producer | Disney Theatrical Productions |
-| casting | Telsey + Company |
 | co-producer | Anne Quart |
-| general manager | Randy Meyer |
 | producer | Disney Theatrical Productions |
 | producer (disney theatrical productions) | Thomas Schumacher |
 
@@ -2173,10 +2197,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Angela F. Kiessel, Kelly Stillwell, Matthew Kurtis Lutz |
+| Associate Company Manager | Kristin Stewart |
+| Associate General Manager | Joy Sims, Kerry McGrath |
+| Casting | Rachel Hoffman, Telsey + Company |
+| Company Manager | Michael Bolgar |
+| General Manager | Randy Meyer |
+| Press Representative | Dennis Crowley |
 | Production Manager | Hunter Chancellor |
 | Production Stage Manager | Charles Underhill, Lisa Dawn Cave |
 | Stage Manager | Charles Underhill, Kelly Stillwell |
+| casting | Telsey + Company |
+| general manager | Randy Meyer |
 
 ## Orchestra
 

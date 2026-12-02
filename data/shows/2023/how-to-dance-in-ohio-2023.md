@@ -484,6 +484,15 @@ people:
       name: "Jeremy Wein"
       person_id: "pbp-jeremywein"
   crew:
+    - role: "Casting"
+      name: "Whitley Theatrical"
+      person_id: "pbp-whitleytheatrical"
+    - role: "Casting"
+      name: "Benton Whitley"
+      person_id: "9517"
+    - role: "Casting"
+      name: "Micah Johnson-Levy"
+      person_id: "pbp-micahjohnsonlevy"
     - role: "Production Manager"
       name: "Bethany Weinstein Stewert"
       person_id: "pbp-bethanyweinsteinstewert"
@@ -499,6 +508,45 @@ people:
     - role: "Production Props Supervisor"
       name: "Matthew Frew"
       person_id: "pbp-matthewfrew"
+    - role: "General Manager"
+      name: "Samuel Dallas"
+      person_id: "pbp-samueldallas"
+    - role: "Associate General Manager"
+      name: "Jessica Morrow"
+      person_id: "pbp-jessicamorrow"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "Associate Company Manager"
+      name: "Andy Lieberman"
+      person_id: "pbp-andylieberman"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Caitlin Brightman"
+      person_id: "pbp-caitlinbrightman"
+    - role: "Press Representative"
+      name: "Caroline Meredith"
+      person_id: "pbp-carolinemeredith"
+    - role: "Press Representative"
+      name: "KC Morse"
+      person_id: "pbp-kcmorse"
+    - role: "Advertising & Marketing"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Direct Marketing & Flyering"
+      name: "Broadway Crew"
+      person_id: "pbp-broadwaycrew"
+    - role: "Influencer Marketing"
+      name: "The Social Team"
+      person_id: "pbp-thesocialteam"
     - role: "Stage Manager"
       name: "Gary Mickelson"
       person_id: "37743"
@@ -874,25 +922,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | RPM |
-| Associate Company Manager | Andy Lieberman |
-| Associate General Manager | Jessica Morrow |
 | Associate Producer | Jeremy Wein |
-| Casting | Benton Whitley, Micah Johnson-Levy, Whitley Theatrical |
 | Co-Producer | Abigail Disney, About Time Entertainment/Couple of Swells Productions, Anne Keating, Beth Rudin DeWoody, Betsy Pitts, Burnt Umber Productions, CR Productions/Axler &amp; Granger, Christen James, Con Limón Productions, DeNovo Initiative/Ryan Duncan-Ayala, Denise &amp; Lon Bevers/Andrew Caravella, Denny Paschall &amp; Ellora DeCarlo, Dina S. Friedler, Elizabeth Zoia, Emily Blavatnik, Freedom Theatricals, Gary &amp; Marlene Cohen/Michael B. Cox, Howard &amp; Nancy Alter, Independent Producers Network/Abby Schreer, Isabel Rose &amp; Jeff Fagen, Jefferson W. Tidwell/Van Dean Productions, Jeffrey Grove-WitzEnd/Paris Keena, Jennifer Soros, John Gore Organization, Jonathan Hogue/Kathryn Cole Feldman, Jonathan Pollard/Michael Feldman, Judith Ann Abrams Productions/The Broadway Investor’s Club, Julie Cohen, Julie Parker Benello, Laurie Tisch &amp; Emily Tisch Sussman, Lindsay &amp; Nick Gates, Lisa &amp; Brian Feldman/Funroe Productions, Lucy Lawless &amp; Rob Tapert, Ludacris, Melissa Jessel, Michael J. Moritz, Jr., Nate Bertone &amp; Roderick Justice, New Vintage Theatricals, PPMF Productions, PROSCENIUM/Theatre Producers of Color, Paul Canaan &amp; Greg Kamp, Paula Abdul, PerlJam Productions/Nancy Poses, Plate Spinner Productions, Quiñones &amp; Das/Sarfarazi Brown Howe, Raymond &amp; Samantha Esposito, ShowTown Productions, Songbird Productions/Jamie Stone O'Brien, Steve Grossman, The David and Lura Lovell Foundation, The Shubert Organization, The Wharton Center/Beth Wishnie/John Yonover, Tom and Michael D’Angora, Tyce-Hill-Steinfast, Vasi Laurence/Nick Padgett, Willette &amp; Manny Klausner/Ladybug Productions |
-| Company Manager | Lizbeth Cone |
-| Direct Marketing & Flyering | Broadway Crew |
-| General Manager | Samuel Dallas |
-| General Press Representative | Vivacity Media Group |
-| Influencer Marketing | The Social Team |
-| Press Representative | Caitlin Brightman, Caroline Meredith, KC Morse, Leslie Papa, Whitney Holden Gore |
 | Producer | Ben Holtzman, Fiona Howe Rudin, Level Forward, P3 Productions, Sammy Lopez |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | RPM |
 | Assistant Stage Manager | Janet Takami |
+| Associate Company Manager | Andy Lieberman |
+| Associate General Manager | Jessica Morrow |
+| Casting | Benton Whitley, Micah Johnson-Levy, Whitley Theatrical |
+| Company Manager | Lizbeth Cone |
+| Direct Marketing & Flyering | Broadway Crew |
+| General Manager | Samuel Dallas |
+| General Press Representative | Vivacity Media Group |
+| Influencer Marketing | The Social Team |
+| Press Representative | Caitlin Brightman, Caroline Meredith, KC Morse, Leslie Papa, Whitney Holden Gore |
 | Production Manager | Bethany Weinstein Stewert |
 | Production Props Supervisor | Matthew Frew |
 | Production Stage Manager | Scott Rowen |

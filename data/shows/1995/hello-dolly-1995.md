@@ -705,9 +705,27 @@ people:
       name: "Jon B Platt"
       person_id: "59009"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "press representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
     - role: "stage manager"
       name: "Jim Semmelman"
       person_id: "55554"
+    - role: "assistant company manager"
+      name: "John Salvatore"
+      person_id: "58496"
+    - role: "casting"
+      name: "Mark Reiner"
+      person_id: "74772"
     - role: "production stage manager"
       name: "Thomas P Carr"
       person_id: "104687"
@@ -720,6 +738,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Salvatore"
       person_id: "58496"
+    - role: "Assistant Company Manager"
+      name: "John Salvatore"
+      person_id: "58496"
+    - role: "Casting"
+      name: "Mark Reiner"
+      person_id: "74772"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Marketing Consultant"
+      name: "McCabes"
+      person_id: "77902"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra:
     - instrument: "violin"
       performer: "Carlos Villa"
@@ -1162,29 +1204,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Assistant Company Manager | John Salvatore |
-| Casting | Mark Reiner |
-| Company Manager | Brig Berney |
-| General Manager | Niko Companies, Ltd. |
-| Marketing Consultant | McCabes |
-| Press Representative | Aperture Public Relations, Dennis Crowley |
 | Producer | Jon B Platt, Magic Promotions and Theatricals, Manny Kladitis, PACE Theatrical Group, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | John Salvatore |
-| casting | Mark Reiner |
-| company manager | Brig Berney |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Dennis Crowley |
 | producer | Jon B Platt |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Assistant Company Manager | John Salvatore |
 | Assistant Stage Manager | John Salvatore |
+| Casting | Mark Reiner |
+| Company Manager | Brig Berney |
+| General Manager | Niko Companies, Ltd. |
+| Marketing Consultant | McCabes |
+| Press Representative | Aperture Public Relations, Dennis Crowley |
 | Production Stage Manager | Thomas P Carr |
 | Stage Manager | Jim Semmelman |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | John Salvatore |
+| casting | Mark Reiner |
+| company manager | Brig Berney |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Dennis Crowley |
 | production stage manager | Thomas P Carr |
 | stage manager | Jim Semmelman |
 

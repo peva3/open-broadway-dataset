@@ -400,6 +400,12 @@ people:
     - role: "Stage Manager"
       name: "Lee Williams"
       person_id: "pbp-leewilliams"
+    - role: "Company Manager"
+      name: "Gilman Haskell"
+      person_id: "40570"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -572,8 +578,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Gilman Haskell |
-| Press Representative | John L Toohey |
 | Producer | New York City Center Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -581,6 +585,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Gilman Haskell |
+| Press Representative | John L Toohey |
 | Production Stage Manager | Lucia Victor |
 | Stage Manager | Hans Sondheimer, Lee Williams |
 | production stage manager | Lucia Victor |

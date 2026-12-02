@@ -339,9 +339,21 @@ people:
       name: "Al Goldin"
       person_id: "1585"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Bill Weston"
       person_id: "11318"
+    - role: "general press representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "press associate"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "press assistant"
+      name: "Louise Weiner"
+      person_id: "69655"
     - role: "assistant stage manager"
       name: "Warren Lyons"
       person_id: "109525"
@@ -354,6 +366,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Warren Lyons"
       person_id: "109525"
+    - role: "General Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Associate"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Associate"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Press Assistant"
+      name: "Louise Weiner"
+      person_id: "69655"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -518,26 +545,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| General Press Representative | James D Proctor |
-| Press Assistant | Louise Weiner |
-| Press Associate | Leo Stern, Walter Alford |
 | Producer | Al Goldin, Hillard Elkins |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | George Platt |
-| general press representative | James D Proctor |
-| press assistant | Louise Weiner |
-| press associate | Leo Stern |
 | producer | Al Goldin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Warren Lyons |
+| General Press Representative | James D Proctor |
 | Miss Baker's Wardrobe | Oleg Cassini |
+| Press Assistant | Louise Weiner |
+| Press Associate | Leo Stern, Walter Alford |
 | Stage Manager | Bill Weston |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Warren Lyons |
+| general press representative | James D Proctor |
+| press assistant | Louise Weiner |
+| press associate | Leo Stern |
 | stage manager | Bill Weston |
 
 ## Orchestra

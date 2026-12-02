@@ -672,6 +672,15 @@ people:
       name: "Larry Poindexter"
       person_id: "pbp-larrypoindexter"
   crew:
+    - role: "general manager"
+      name: "Baseline Theatrical"
+      person_id: "8650"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Patrick Goodwin"
+      person_id: "87184"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -681,6 +690,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tiffany N. Robinson"
       person_id: "pbp-tiffanynrobinson"
+    - role: "Company Manager"
+      name: "Roseanna Sharrow"
+      person_id: "pbp-roseannasharrow"
+    - role: "Assistant Company Manager"
+      name: "Andrew Fick"
+      person_id: "pbp-andrewfick"
+    - role: "General Press Representative"
+      name: "Rubenstein"
+      person_id: "pbp-rubenstein"
+    - role: "Press Representative"
+      name: "Nicole Suder"
+      person_id: "pbp-nicolesuder"
+    - role: "Press Representative"
+      name: "Brady Littlefield"
+      person_id: "pbp-bradylittlefield"
+    - role: "Press Representative"
+      name: "Alexis Reynolds"
+      person_id: "pbp-alexisreynolds"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
     - role: "Production Stage Manager"
       name: "Frank Lombardi"
       person_id: "35687"
@@ -1454,24 +1490,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
-| Assistant Company Manager | Andrew Fick |
-| Casting | Patrick Goodwin, Telsey + Company |
-| Company Manager | Roseanna Sharrow |
 | Executive Producer | Larry Poindexter, Lindsay Scott, Roger Davies |
-| General Press Representative | Rubenstein |
-| Press Representative | Alexis Reynolds, Amy Jacobs, Brady Littlefield, Juliana Hannett, Nicole Suder |
 | Producer | Cher, Flody Suarez, Jeffrey Seller |
-| general manager | Baseline Theatrical |
 | producer | Flody Suarez |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Assistant Company Manager | Andrew Fick |
 | Assistant Stage Manager | Haley Wilson, Tiffany N. Robinson |
+| Casting | Patrick Goodwin, Telsey + Company |
+| Company Manager | Roseanna Sharrow |
+| General Press Representative | Rubenstein |
+| Press Representative | Alexis Reynolds, Amy Jacobs, Brady Littlefield, Juliana Hannett, Nicole Suder |
 | Production Stage Manager | Frank Lombardi, Michael J Passaro |
 | Stage Manager | Michelle Bosch |
+| general manager | Baseline Theatrical |
 
 ## Orchestra
 

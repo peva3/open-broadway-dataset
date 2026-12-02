@@ -129,6 +129,9 @@ people:
     - role: "Stage Manager"
       name: "Douglas Rain"
       person_id: "25735"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -257,7 +260,6 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Arthur Cantor |
 | Producer | Arthur Cantor, E E Fogelson, Santa Fe Productions, Inc. |
 | producer | E E Fogelson |
 
@@ -265,6 +267,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Arthur Cantor |
 | Production Stage Manager | Edward Payson Call |
 | Stage Manager | Douglas Rain |
 | production stage manager | Edward Payson Call |

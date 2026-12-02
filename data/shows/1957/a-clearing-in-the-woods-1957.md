@@ -157,6 +157,9 @@ people:
     - role: "stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
@@ -166,6 +169,21 @@ people:
     - role: "Stage Manager"
       name: "W. Zev Putterman"
       person_id: "pbp-wzevputterman"
+    - role: "Company Manager"
+      name: "Leonard Field"
+      person_id: "66369"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Representative"
+      name: "Mae Lyons"
+      person_id: "71551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -347,18 +365,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Leonard Field |
-| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
 | Producer | Oliver Smith, Roger L Stevens |
-| press representative | William Fields |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Leonard Field |
+| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Leonard Patrick, W. Zev Putterman |
+| press representative | William Fields |
 | production stage manager | Bill Ross |
 | stage manager | Leonard Patrick |
 

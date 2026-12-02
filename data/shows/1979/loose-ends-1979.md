@@ -232,12 +232,27 @@ people:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "circle in the square press representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Production Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
     - role: "Stage Manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Press Representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
+    - role: "General Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -403,13 +418,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William Conn |
-| General Press Representative | Leo Stern |
 | Original Producer | Arena Stage |
-| Press Representative | Tom Trenkle |
 | Producer | Circle in the Square |
-| circle in the square press representative | Tom Trenkle |
-| company manager | William Conn |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -417,8 +427,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William Conn |
+| General Press Representative | Leo Stern |
+| Press Representative | Tom Trenkle |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | James Bernardi |
+| circle in the square press representative | Tom Trenkle |
+| company manager | William Conn |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 

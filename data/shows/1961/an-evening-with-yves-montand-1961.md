@@ -78,9 +78,24 @@ people:
     - role: "stage manager"
       name: "John Effrat"
       person_id: "57372"
+    - role: "press"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "Production Stage Manager"
       name: "John Effrat"
       person_id: "57372"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra:
     - instrument: "drums"
       performer: "Charles Persip"
@@ -248,11 +263,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Roy A Somlyo |
-| Press Representative | Martin Shwartz, Richard Maney |
 | Producer | Norman Granz |
-| general manager | Roy A Somlyo |
-| press | Martin Shwartz |
 | producer | Norman Granz |
 | producer (in association with) | Inc. Salle Productions, Salle Productions |
 
@@ -260,7 +271,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Roy A Somlyo |
+| Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | John Effrat |
+| general manager | Roy A Somlyo |
+| press | Martin Shwartz |
 | stage manager | John Effrat |
 
 ## Orchestra

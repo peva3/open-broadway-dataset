@@ -429,9 +429,21 @@ people:
       name: "Roy A Somlyo"
       person_id: "96474"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "company manager"
+      name: "Charles Willard"
+      person_id: "17160"
     - role: "assistant stage manager"
       name: "Christopher Cohen"
       person_id: "18041"
+    - role: "general press representative"
+      name: "David A Powers"
+      person_id: "21469"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
     - role: "stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
@@ -441,6 +453,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Christopher Cohen"
       person_id: "18041"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Company Manager"
+      name: "Charles Willard"
+      person_id: "82672"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -647,16 +671,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Meg Simon |
 | Co-Producer | Roy A Somlyo |
-| Company Manager | Charles Willard |
-| General Press Representative | David Powers |
 | Producer | Alexander H Cohen, Hildy Parks |
-| advertising | Ash  LeDonne |
-| casting | Meg Simon |
-| company manager | Charles Willard |
-| general press representative | David A Powers |
 | producer | Hildy Parks |
 | producer (co-producer) | Roy A Somlyo |
 
@@ -664,9 +680,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Christopher Cohen |
+| Casting | Meg Simon |
+| Company Manager | Charles Willard |
+| General Press Representative | David Powers |
 | Stage Manager | Robert Bennett |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Christopher Cohen |
+| casting | Meg Simon |
+| company manager | Charles Willard |
+| general press representative | David A Powers |
 | stage manager | "i" Robert Bennett |
 
 ## Orchestra

@@ -405,6 +405,18 @@ people:
       name: "Bea Lawrence"
       person_id: "8715"
   crew:
+    - role: "general press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "business manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "press representative"
+      name: "Lorella Val Mery"
+      person_id: "68534"
     - role: "assistant stage manager"
       name: "Paton Price"
       person_id: "86899"
@@ -420,6 +432,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Paton Price"
       person_id: "86899"
+    - role: "Business Manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "General Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press Representative"
+      name: "Lorella Val Mery"
+      person_id: "68534"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -617,26 +641,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
 | Associate Producer | Bea Lawrence |
-| Business Manager | Edward Choate |
-| General Press Representative | Barry Hyams |
-| Press Representative | Lorella Val Mery |
 | Producer | Oliver Rea, Robert Whitehead |
-| advertising | Lawrence Weiner |
 | associate producer | Bea Lawrence |
-| business manager | Edward Choate |
-| general press representative | Barry Hyams |
-| press representative | Lorella Val Mery |
 | producer | Robert Whitehead |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Jeffrey Potter, Paton Price |
+| Business Manager | Edward Choate |
+| General Press Representative | Barry Hyams |
+| Press Representative | Lorella Val Mery |
 | Stage Manager | Paul Morrison |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Paton Price |
+| business manager | Edward Choate |
+| general press representative | Barry Hyams |
+| press representative | Lorella Val Mery |
 | stage manager | Paul Morrison |
 
 ## Orchestra

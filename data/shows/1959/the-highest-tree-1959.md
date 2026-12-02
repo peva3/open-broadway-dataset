@@ -238,15 +238,39 @@ people:
     - role: "stage manager"
       name: "Arthur Marlowe"
       person_id: "7171"
+    - role: "press representative"
+      name: "Jane Randall"
+      person_id: "52723"
     - role: "production manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "company manager"
+      name: "Jesse Long"
+      person_id: "55119"
+    - role: "general press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "general manager"
+      name: "Peter Davis"
+      person_id: "89097"
     - role: "Production Manager"
       name: "Jean Barrere"
       person_id: "53430"
     - role: "Stage Manager"
       name: "Arthur Marlowe"
       person_id: "7171"
+    - role: "General Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Company Manager"
+      name: "Jesse Long"
+      person_id: "55119"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "Press Representative"
+      name: "Jane Randall"
+      person_id: "52723"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -394,23 +418,23 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Walter Reilly |
-| Company Manager | Jesse Long |
-| General Manager | Peter Davis |
-| Press Representative | Irvin Dorfman, Jane Randall |
 | Producer | Dore Schary, The Theatre Guild |
 | associate producer | Walter Reilly |
-| company manager | Jesse Long |
-| general manager | Peter Davis |
-| general press representative | Nat Dorfman |
-| press representative | Jane Randall |
 | producer | Dore Schary |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jesse Long |
+| General Manager | Peter Davis |
+| Press Representative | Irvin Dorfman, Jane Randall |
 | Production Manager | Jean Barrere |
 | Stage Manager | Arthur Marlowe |
+| company manager | Jesse Long |
+| general manager | Peter Davis |
+| general press representative | Nat Dorfman |
+| press representative | Jane Randall |
 | production manager | Jean Barrere |
 | stage manager | Arthur Marlowe |
 

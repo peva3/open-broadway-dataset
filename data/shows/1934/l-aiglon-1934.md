@@ -387,9 +387,21 @@ people:
       name: "Arch Selwyn"
       person_id: "6442"
   crew:
+    - role: "general manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "press representative"
+      name: "Carolyn Darling"
+      person_id: "14997"
     - role: "assistant stage manager"
       name: "David Turk"
       person_id: "22364"
+    - role: "company manager"
+      name: "J R Williams"
+      person_id: "49718"
+    - role: "general press representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
     - role: "stage manager"
       name: "Thelma Chandler"
       person_id: "104016"
@@ -572,10 +584,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| company manager | J R Williams |
-| general manager | Ben F Stein |
-| general press representative | Nat N Dorfman |
-| press representative | Carolyn Darling |
 | producer | Arch Selwyn |
 
 ## Stage Crew
@@ -583,6 +591,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | assistant stage manager | David Turk |
+| company manager | J R Williams |
+| general manager | Ben F Stein |
+| general press representative | Nat N Dorfman |
+| press representative | Carolyn Darling |
 | stage manager | Thelma Chandler |
 
 ## Orchestra

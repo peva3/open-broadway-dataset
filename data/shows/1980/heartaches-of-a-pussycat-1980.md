@@ -250,9 +250,21 @@ people:
       name: "Group TSE"
       person_id: "pbp-grouptse"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "assistant stage manager"
       name: "Jane E Neufeld"
       person_id: "52548"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "company manager"
+      name: "Larry Goossen"
+      person_id: "64707"
     - role: "production stage manager"
       name: "Robert LoBianco"
       person_id: "94434"
@@ -262,6 +274,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jane E Neufeld"
       person_id: "52548"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "General Manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
+    - role: "Company Manager"
+      name: "Larry Goossen"
+      person_id: "64707"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Press Representative"
+      name: "Bill Miller"
+      person_id: "11213"
+    - role: "Press Representative"
+      name: "Ben Morse"
+      person_id: "9261"
+    - role: "Press Representative"
+      name: "Helen Stern"
+      person_id: "45617"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -430,18 +469,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Jack Schlissel |
-| Company Manager | Larry Goossen |
-| General Manager | Jack Schlissel, Jay Kingwill |
-| General Press Representative | Jeffrey Richards Associates |
 | Original Producer | Group TSE |
-| Press Representative | Ben Morse, Bill Miller, Helen Stern, Robert Ganshaw |
 | Producer | Kim D'Estainville |
-| advertising | Ash  LeDonne |
-| company manager | Larry Goossen |
-| general manager | Jack Schlissel |
-| general press representative | Jeffrey Richards Associates |
 | producer | Kim D'Estainville |
 | producer (original producer) | Tse |
 
@@ -449,9 +479,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Jane E Neufeld |
+| Company Manager | Larry Goossen |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Ben Morse, Bill Miller, Helen Stern, Robert Ganshaw |
 | Production Stage Manager | Robert LoBianco |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Jane E Neufeld |
+| company manager | Larry Goossen |
+| general manager | Jack Schlissel |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Robert LoBianco |
 
 ## Orchestra

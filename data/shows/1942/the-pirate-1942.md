@@ -382,6 +382,15 @@ people:
     - role: "assistant stage manager"
       name: "Guy Moneypenny"
       person_id: "42358"
+    - role: "company manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
+    - role: "press representative"
+      name: "Phil Stevenson"
+      person_id: "89632"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Stage Manager"
       name: "Charva Chester"
       person_id: "17421"
@@ -391,6 +400,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Peter Garey"
       person_id: "89166"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Phil Stevenson"
+      person_id: "89632"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -560,13 +581,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Company Manager | Lawrence Farrell |
-| Press Representative | Phil Stevenson, William Fields |
 | Producer | The Playwrights' Company, The Theatre Guild |
-| business manager | Victor Samrock |
-| company manager | Lawrence Farrell |
-| press representative | Phil Stevenson |
 | producer | Guild |
 
 ## Stage Crew
@@ -574,8 +589,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Guy Moneypenny, Peter Garey |
+| Business Manager | Victor Samrock |
+| Company Manager | Lawrence Farrell |
+| Press Representative | Phil Stevenson, William Fields |
 | Stage Manager | Charva Chester |
 | assistant stage manager | Guy Moneypenny |
+| business manager | Victor Samrock |
+| company manager | Lawrence Farrell |
+| press representative | Phil Stevenson |
 | stage manager | Charva Chester |
 
 ## Orchestra

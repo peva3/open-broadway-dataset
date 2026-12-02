@@ -291,6 +291,9 @@ people:
       name: "John Johnson"
       person_id: "57844"
   crew:
+    - role: "general manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -300,9 +303,42 @@ people:
     - role: "Stage Manager"
       name: "Devin Day"
       person_id: "pbp-devinday"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "Company Manager"
+      name: "Christopher Taggart"
+      person_id: "18160"
+    - role: "Associate Company Manager"
+      name: "Holli Campbell"
+      person_id: "pbp-hollicampbell"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Press Representative"
+      name: "Matthew Troillett"
+      person_id: "pbp-matthewtroillett"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "General Manager, Roundabout Theatre Company"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Production Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "Company Manager"
+      name: "Ashley Berman"
+      person_id: "7467"
+    - role: "Assistant Company Manager"
+      name: "Kendall Booher"
+      person_id: "63254"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -1064,18 +1100,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Kendall Booher |
-| Associate Company Manager | Holli Campbell |
-| Casting | Carrie Gardner |
-| Company Manager | Ashley Berman, Christopher Taggart |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Manager, Roundabout Theatre Company | Sydney Beers |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Andy Snyder, Matthew Troillett, Rick Miramontez |
 | Producer | Amanda Lipitz, Barbara Whitman, Barry Diller, Broadway+Across+America, Daryl Roth, Eli Bush, Fox Theatricals, Jack Lane, James L Nederlander, Jay Alix &amp; Una Jackman, Jon B Platt, Lauren Stein, Peter May, Roundabout Theatre Company, Roy Furman, Scott M. Delman, Scott Rudin, Sonia Friedman, Stephanie P McClelland, Terry Allen Kramer, The Shubert Organization |
 | executive producer | Sue Wagner |
-| general manager | Joey+Parnes+Productions |
 | producer | Barbara Whitman |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 
@@ -1083,9 +1110,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Kendall Booher |
+| Associate Company Manager | Holli Campbell |
+| Casting | Carrie Gardner |
+| Company Manager | Ashley Berman, Christopher Taggart |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Andy Snyder, Matthew Troillett, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Lisa Dawn Cave, William Joseph Barnes |
 | Stage Manager | Devin Day |
+| general manager | Joey+Parnes+Productions |
 
 ## Orchestra
 

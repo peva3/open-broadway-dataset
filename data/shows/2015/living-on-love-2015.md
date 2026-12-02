@@ -260,6 +260,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stephen R Gruse"
       person_id: "101378"
+    - role: "Casting"
+      name: "Calleri Casting"
+      person_id: "14007"
+    - role: "Casting"
+      name: "James Calleri"
+      person_id: "51304"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -466,11 +490,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Casting | Calleri Casting, James Calleri |
-| Company Manager | Lizbeth Cone |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Amy Kass, Chris Boneau, Heath Schwartz |
 | Producer | Alix Ritchie/John Yonover, Glass Half Full Productions, Judith M. Box, Just+For+Laughs+Theatricals, No Soucy Productions, Philip Morgaman, Ryan Chang, Scott Landis, Stephanie P McClelland, The Williamstown Theatre Festival |
 | producer | John Yonover |
 | producer (in association with) | Williamstown Theatre Festival |
@@ -480,7 +499,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
 | Assistant Stage Manager | Stephen R Gruse |
+| Casting | Calleri Casting, James Calleri |
+| Company Manager | Lizbeth Cone |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Amy Kass, Chris Boneau, Heath Schwartz |
 | Production Stage Manager | Beverly Jenkins |
 
 ## Orchestra

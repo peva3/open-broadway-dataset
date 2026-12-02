@@ -266,6 +266,12 @@ people:
     - role: "assistant stage manager"
       name: "Kant"
       person_id: "25904"
+    - role: "general manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "production stage manager"
       name: "Wade Miller"
       person_id: "108754"
@@ -275,6 +281,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Duke Kant"
       person_id: "pbp-dukekant"
+    - role: "General Manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "General Manager"
+      name: "Barry Hoffman"
+      person_id: "8541"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Lisa Lipsky"
+      person_id: "68017"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -433,12 +454,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| General Manager | Barry Hoffman, Helen Richards |
-| Press Representative | David Lipsky, Lisa Lipsky |
 | Producer | Bud Fillippo, Ken Gaston, Leonard J Goldberg |
-| advertising | Lawrence Weiner |
-| general manager | Helen Richards |
 | producer | Leonard J Goldberg |
 | producer (in association with) | Henry R Stern |
 
@@ -446,9 +462,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Duke Kant |
+| General Manager | Barry Hoffman, Helen Richards |
+| Press Representative | David Lipsky, Lisa Lipsky |
 | Production Stage Manager | Wade Miller |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Kant |
+| general manager | Helen Richards |
 | production stage manager | Wade Miller |
 
 ## Orchestra

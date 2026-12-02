@@ -133,6 +133,12 @@ people:
     - role: "Stage Manager"
       name: "Don Hayden"
       person_id: "pbp-donhayden"
+    - role: "General Press Representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
+    - role: "General Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -263,7 +269,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Howard Newman, Reuben Rabinovitch |
 | Producer | Justin Sturm, Richard Horner |
 | producer | Justin Sturm |
 
@@ -271,6 +276,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Howard Newman, Reuben Rabinovitch |
 | Stage Manager | Don Hayden, Jack Woods |
 | stage manager | Jack Woods |
 

@@ -653,12 +653,18 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "production stage manager"
       name: "Beverly Jenkins"
       person_id: "10941"
     - role: "stage manager"
       name: "Mahlon Kruse"
       person_id: "71668"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Wardrobe Supervisor"
       name: "Nanette Golia"
       person_id: "83638"
@@ -677,6 +683,18 @@ people:
     - role: "Stage Manager"
       name: "Mahlon Kruse"
       person_id: "71668"
+    - role: "Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
   orchestra:
     - instrument: "Trombone"
       performer: "Charles Gordon"
@@ -985,26 +1003,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Artistic Producer | Seth Rudetsky |
 | Associate Producer | Andrew Kato, Tim Pinckney |
 | Executive Producer | Catherine Cooke |
 | Original Broadway Producer | Bob Avian, Geffen Records, Michael Peters, The Shubert Organization |
-| Press Representative | Barlow Hartman, John Barlow, Michael Hartman |
 | Producer | The Entertainment Community Fund |
-| advertising | Inc. Serino Coyne |
 | associate producer | Tim Pinckney |
 | executive producer | Catherine Cooke |
-| press representative | Barlow Hartman Public Relations |
 | producer | The Actors'+Fund of+America |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Press Representative | Barlow Hartman, John Barlow, Michael Hartman |
 | Production Stage Manager | Beverly Jenkins |
 | Stage Manager | Evan Ensign, Mahlon Kruse, Marci Glotzer, Stephen R Gruse |
 | Wardrobe Supervisor | Nanette Golia |
+| advertising | Inc. Serino Coyne |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Beverly Jenkins |
 | stage manager | Mahlon Kruse |
 

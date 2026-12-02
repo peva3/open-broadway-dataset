@@ -142,9 +142,24 @@ people:
       name: "American Repertory Theater"
       person_id: "pbp-americanrepertorytheater"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "casting"
+      name: "Mary Colquhoun"
+      person_id: "75677"
+    - role: "company manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
     - role: "production stage manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -154,6 +169,21 @@ people:
     - role: "Stage Manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "Casting"
+      name: "Mary Colquhoun"
+      person_id: "75677"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Company Manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
+    - role: "General Press Representative"
+      name: "Hunt / Pucci Associates"
+      person_id: "pbp-huntpucciassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -417,20 +447,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | William P Suter |
-| Casting | Mary Colquhoun |
-| Company Manager | Sam Pagliaro |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| General Press Representative | Hunt / Pucci Associates |
 | Original Producer | American Repertory Theater |
 | Producer | Dann Byck, Frederick Zollo, Nicholas Paleologos, The Shubert Organization, Wendell Cherry |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | William P Suter |
-| casting | Mary Colquhoun |
-| company manager | Sam Pagliaro |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Frederick M Zollo |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -438,8 +458,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Mary Colquhoun |
+| Company Manager | Sam Pagliaro |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Jack Gianino |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Mary Colquhoun |
+| company manager | Sam Pagliaro |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Steven Beckler |
 | stage manager | Jack Gianino |
 

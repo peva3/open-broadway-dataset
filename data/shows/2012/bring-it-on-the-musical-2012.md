@@ -569,6 +569,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "RL Campbell"
       person_id: "pbp-rlcampbell"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Rachel Hoffman"
+      person_id: "90846"
+    - role: "Company Manager"
+      name: "Michael Bolgar"
+      person_id: "78479"
+    - role: "Assistant Company Manager"
+      name: "Tammie Ward"
+      person_id: "pbp-tammieward"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Nicole Capatasto"
+      person_id: "pbp-nicolecapatasto"
+    - role: "Marketing Direction"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Marketing Direction"
+      name: "Anne Rippey"
+      person_id: "5904"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra:
     - instrument: "Keyboard"
       performer: "Dave Pepin"
@@ -1101,16 +1143,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Tammie Ward |
 | Associate Producer | Megan Larche Dominick |
-| Casting | Rachel Hoffman, Telsey + Company |
-| Company Manager | Michael Bolgar |
-| Digital Marketing | Situation Interactive |
 | Executive Producer | Kristin Caskey, Mike Isaacson |
-| General Press Representative | The Hartman Group |
-| Marketing Direction | Anne Rippey, Type A Marketing |
-| Press Representative | Leslie Papa, Matt Ross, Michael Hartman, Nicole Capatasto, Whitney Holden Gore |
 | Producer | Armyan Bernstein, Beacon Communications, Charlie Lyons, Glenn Ross, Universal Theatrical Group |
 | associate producer | Megan Larche |
 | producer | Glenn Ross |
@@ -1119,7 +1153,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Tammie Ward |
 | Assistant Stage Manager | RL Campbell |
+| Casting | Rachel Hoffman, Telsey + Company |
+| Company Manager | Michael Bolgar |
+| Digital Marketing | Situation Interactive |
+| General Press Representative | The Hartman Group |
+| Marketing Direction | Anne Rippey, Type A Marketing |
+| Press Representative | Leslie Papa, Matt Ross, Michael Hartman, Nicole Capatasto, Whitney Holden Gore |
 | Production Stage Manager | Bonnie Panson |
 | Stage Manager | Ryan J. Bell |
 

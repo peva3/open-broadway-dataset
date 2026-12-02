@@ -681,12 +681,33 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "assistant stage manager"
       name: "Gregory Victor"
       person_id: "42015"
     - role: "stage manager"
       name: "Kim Vernace"
       person_id: "63829"
+    - role: "casting"
+      name: "Sarah Prosser"
+      person_id: "98787"
+    - role: "company manager"
+      name: "Sean Free"
+      person_id: "99131"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "assistant company manager"
+      name: "Shelley Ott"
+      person_id: "99718"
     - role: "production stage manager"
       name: "Tom Bartlett"
       person_id: "105289"
@@ -699,6 +720,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gregory Victor"
       person_id: "42015"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Sarah Prosser"
+      person_id: "98787"
+    - role: "General Manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "Company Manager"
+      name: "Sean Free"
+      person_id: "99131"
+    - role: "Assistant Company Manager"
+      name: "Shelley Ott"
+      person_id: "99718"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "Dance Press Representation"
+      name: "Ellen Jacobs"
+      person_id: "pbp-ellenjacobs"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Assistant Company Manager"
+      name: "Jason Ferguson"
+      person_id: "pbp-jasonferguson"
+    - role: "Press Assistant"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
   orchestra:
     - instrument: "trumpet"
       performer: "Barry Danielian"
@@ -2312,35 +2375,35 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Jason Ferguson, Shelley Ott |
-| Casting | Jay Binder, Sarah Prosser |
-| Company Manager | Sean Free |
-| Dance Press Representation | Ellen Jacobs |
 | Executive Producer | Emanuel Azenberg |
-| General Manager | Abbie M Strassler |
-| General Press Representative | Barlow Hartman |
-| Marketing | TMG - The Marketing Group |
-| Press Assistant | Leslie Papa |
-| Press Representative | Bill Coyle, John Barlow, Michael Hartman |
 | Producer | Clear Channel Entertainment, Hal Luftig, James L Nederlander, Scott Nederlander, Terry Allen Kramer |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Shelley Ott |
-| casting | Sarah Prosser |
-| company manager | Sean Free |
-| general manager | Abbie M Strassler |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Barlow Hartman Public Relations |
 | producer | James L Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jason Ferguson, Shelley Ott |
 | Assistant Stage Manager | Gregory Victor |
+| Casting | Jay Binder, Sarah Prosser |
+| Company Manager | Sean Free |
+| Dance Press Representation | Ellen Jacobs |
+| General Manager | Abbie M Strassler |
+| General Press Representative | Barlow Hartman |
+| Marketing | TMG - The Marketing Group |
+| Press Assistant | Leslie Papa |
+| Press Representative | Bill Coyle, John Barlow, Michael Hartman |
 | Production Stage Manager | Thomas A Bartlett |
 | Stage Manager | Kim Vernace |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Shelley Ott |
 | assistant stage manager | Gregory Victor |
+| casting | Sarah Prosser |
+| company manager | Sean Free |
+| general manager | Abbie M Strassler |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Tom Bartlett |
 | stage manager | Kim Vernace |
 

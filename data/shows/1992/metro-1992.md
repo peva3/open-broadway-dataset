@@ -487,9 +487,21 @@ people:
     - role: "stage manager"
       name: "Dale Kaufman"
       person_id: "20525"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
     - role: "assistant stage manager"
       name: "Michael Pule"
       person_id: "79082"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "company manager"
+      name: "Stanley D Silver"
+      person_id: "100856"
+    - role: "press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
     - role: "Production Stage Manager"
       name: "Beverley Randolph"
       person_id: "10917"
@@ -499,6 +511,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Pule"
       person_id: "79082"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Company Manager"
+      name: "Stanley D Silver"
+      person_id: "100856"
+    - role: "Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -737,27 +764,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Stanley D Silver |
 | Executive Producer | Donald C Farber |
-| General Manager | Leonard Soloway |
-| Press Representative | Bill Evans &amp; Associates, Susan L Schulman |
 | Producer | Wiktor Kubiak |
-| advertising | Inc. Serino Coyne |
-| company manager | Stanley D Silver |
 | executive producer | Donald C Farber |
-| general manager | Leonard Soloway |
-| press representative | Susan L Schulman |
 | producer | Wiktor Kubiak |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Michael Pule |
+| Company Manager | Stanley D Silver |
+| General Manager | Leonard Soloway |
+| Press Representative | Bill Evans &amp; Associates, Susan L Schulman |
 | Production Stage Manager | Beverley Randolph |
 | Stage Manager | Dale Kaufman |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Michael Pule |
+| company manager | Stanley D Silver |
+| general manager | Leonard Soloway |
+| press representative | Susan L Schulman |
 | production stage manager | Beverley Randolph |
 | stage manager | Dale Kaufman |
 

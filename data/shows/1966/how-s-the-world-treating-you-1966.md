@@ -200,6 +200,9 @@ people:
       name: "Charles Hollerith, Jr."
       person_id: "pbp-charleshollerithjr"
   crew:
+    - role: "press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "production stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
@@ -212,6 +215,18 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Midori Tsuji"
+      person_id: "79523"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Press Representative"
+      name: "Virginia Holden"
+      person_id: "107902"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -354,17 +369,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bill Doll, Midori Tsuji, Ted Goldsmith, Virginia Holden |
 | Producer | Charles Hollerith, Jr., Elaine Perry |
-| press representative | Bill Doll |
 | producer | Elaine Perry |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll, Midori Tsuji, Ted Goldsmith, Virginia Holden |
 | Production Stage Manager | John Drew Devereaux |
 | Stage Manager | Wayne Carson |
+| press representative | Bill Doll |
 | production stage manager | John Drew Devereaux |
 | stage manager | Wayne Carson |
 

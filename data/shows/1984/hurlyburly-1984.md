@@ -300,18 +300,51 @@ people:
       name: "The Goodman Theatre"
       person_id: "pbp-thegoodmantheatre"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "company manager"
+      name: "Roger Gindi"
+      person_id: "95384"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
     - role: "Stage Manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "Roger Alan Gindi"
+      person_id: "95340"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -555,20 +588,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | William P Suter |
-| Casting | Fran Kumin, Meg Simon |
-| Company Manager | Roger Alan Gindi |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Bill Evans &amp; Associates |
 | Original Producer | The Goodman Theatre |
 | Producer | Frederick Zollo, Icarus Productions |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | William P Suter |
-| casting | Meg Simon |
-| company manager | Roger Gindi |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Bill Evans +Associates |
 | producer | Frederick M Zollo |
 | producer (in association with) | ERB Productions |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -577,8 +600,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Roger Alan Gindi |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Meg Simon |
+| company manager | Roger Gindi |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Bill Evans +Associates |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
 

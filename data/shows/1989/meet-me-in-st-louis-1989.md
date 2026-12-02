@@ -714,15 +714,27 @@ people:
       name: "L. Everett Chase"
       person_id: "pbp-leverettchase"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "assistant stage manager"
       name: "Jim Semmelman"
       person_id: "55554"
     - role: "production stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
@@ -735,6 +747,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Semmelman"
       person_id: "55554"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Weiler / Miller / Carrellas"
+      person_id: "pbp-weilermillercarrellas"
+    - role: "General Press Representative"
+      name: "The Joshua Ellis Office"
+      person_id: "pbp-thejoshuaellisoffice"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "guitar/banjo"
       performer: "Andrew Schwartz"
@@ -1411,27 +1435,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | L. Everett Chase, Loren Krok, P K Sloman |
-| Casting | Jay Binder |
-| General Manager | Weiler / Miller / Carrellas |
-| General Press Representative | The Joshua Ellis Office |
 | Producer | Brickhill-Burke Productions, Christopher Seabrooke, EPI Products |
-| advertising | Inc. Serino Coyne |
 | associate producer | P K Sloman |
-| casting | Jay Binder |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Christopher Seabrooke |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Jim Semmelman, Robin Rumpf |
+| Casting | Jay Binder |
+| General Manager | Weiler / Miller / Carrellas |
+| General Press Representative | The Joshua Ellis Office |
 | Production Stage Manager | Robert Bennett |
 | Stage Manager | Jay Adler |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Jim Semmelman |
+| casting | Jay Binder |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Jay Adler |
 

@@ -227,9 +227,24 @@ people:
       name: "The Landmark Entertainment Group"
       person_id: "pbp-thelandmarkentertainmentgroup"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "company manager"
+      name: "Jodi Moss"
+      person_id: "56193"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
@@ -239,6 +254,21 @@ people:
     - role: "Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Company Manager"
+      name: "Jodi Moss"
+      person_id: "56193"
+    - role: "General Press Representative"
+      name: "The Joshua Ellis Office"
+      person_id: "pbp-thejoshuaellisoffice"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -476,17 +506,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Hughes / Moss Casting |
-| Company Manager | Jodi Moss |
-| General Manager | Roy A Somlyo |
-| General Press Representative | The Joshua Ellis Office |
 | Producer | Alfie Productions, Ray Larsen, The American National Theatre and Academy, The John F. Kennedy Center for the Performing Arts, The Landmark Entertainment Group |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Jodi Moss |
-| general manager | Roy A Somlyo |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Alfie Productions |
 | producer (by arrangement with) | Gerry Roberts |
 
@@ -494,8 +514,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Jodi Moss |
+| General Manager | Roy A Somlyo |
+| General Press Representative | The Joshua Ellis Office |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Jodi Moss |
+| general manager | Roy A Somlyo |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 

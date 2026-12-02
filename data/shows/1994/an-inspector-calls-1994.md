@@ -444,15 +444,45 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
     - role: "stage manager"
       name: "Judith Binus"
       person_id: "60673"
     - role: "production stage manager"
       name: "Sally Jacobs"
       person_id: "97939"
+    - role: "general press representative"
+      name: "Viator Associates"
+      person_id: "107073"
+    - role: "company manager"
+      name: "Victoria Stevenson"
+      person_id: "107317"
     - role: "Stage Manager"
       name: "Judith Binus"
       person_id: "60673"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Victoria Stevenson"
+      person_id: "107317"
+    - role: "General Press Representative"
+      name: "Viator Associates"
+      person_id: "107073"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra:
     - instrument: "trumpet"
       performer: "Chuck Olsen"
@@ -1212,20 +1242,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Associate Producer | PW Productions Ltd |
-| Casting | Hughes / Moss Casting |
-| Company Manager | Victoria Stevenson |
-| General Manager | Joseph Harris |
-| General Press Representative | Viator Associates |
 | Original Producer | National Theatre |
 | Producer | Capital Cities / ABC Inc., Noel Pearson, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | PW Productions Ltd |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Victoria Stevenson |
-| general manager | Joseph Harris |
-| general press representative | Viator Associates |
 | producer | Noel Pearson |
 | producer (in association with) | Joseph Harris |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1234,7 +1254,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Victoria Stevenson |
+| General Manager | Joseph Harris |
+| General Press Representative | Viator Associates |
 | Stage Manager | Judith Binus |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Victoria Stevenson |
+| general manager | Joseph Harris |
+| general press representative | Viator Associates |
 | production stage manager | Sally Jacobs |
 | stage manager | Judith Binus |
 

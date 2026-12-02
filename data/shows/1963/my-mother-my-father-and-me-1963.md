@@ -356,6 +356,12 @@ people:
     - role: "Stage Manager"
       name: "Don Doherty"
       person_id: "23946"
+    - role: "General Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "General Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -519,7 +525,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Martin Shwartz, Richard Maney |
 | Producer | Kermit Bloomgarden |
 | producer | Kermit Bloomgarden |
 
@@ -527,6 +532,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Kermit Kegley |
 | Stage Manager | Don Doherty |
 | production stage manager | Kermit Kegley |

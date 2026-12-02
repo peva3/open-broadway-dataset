@@ -170,6 +170,9 @@ people:
       name: "Larry Rosen"
       person_id: "64788"
   crew:
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "stage manager"
       name: "Stephen P Pokart"
       person_id: "101360"
@@ -179,6 +182,12 @@ people:
     - role: "Stage Manager"
       name: "Stephen P Pokart"
       person_id: "101360"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -316,10 +325,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Larry Rosen |
-| Press Representative | Martin Shwartz, Seymour Krawitz |
 | Producer | Sandy Farber, Stanley Barnett |
 | associate producer | Larry Rosen |
-| press representative | Martin Shwartz |
 | producer | Sandy Farber |
 | producer (in association with) | Roy Rubin |
 
@@ -327,7 +334,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Martin Shwartz, Seymour Krawitz |
 | Stage Manager | Lee Murray, Stephen P Pokart |
+| press representative | Martin Shwartz |
 | stage manager | Stephen P Pokart |
 
 ## Orchestra

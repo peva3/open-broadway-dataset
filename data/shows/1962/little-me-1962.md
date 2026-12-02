@@ -571,12 +571,18 @@ people:
       name: "Feuer &amp; Martin"
       person_id: "pbp-feuerampmartin"
   crew:
+    - role: "company manager"
+      name: "Arthur Glicksman"
+      person_id: "7018"
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
     - role: "assistant stage manager"
       name: "Robert Merriman"
       person_id: "94536"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "stage manager"
       name: "William Dodds"
       person_id: "110504"
@@ -589,6 +595,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Merriman"
       person_id: "94536"
+    - role: "Company Manager"
+      name: "Marshall Young"
+      person_id: "75011"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -979,11 +994,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Marshall Young |
-| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Producer | Feuer &amp; Martin |
-| company manager | Arthur Glicksman |
-| press representative | Seymour Krawitz |
 | producer | Ernest Martin |
 
 ## Stage Crew
@@ -991,9 +1002,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Robert Merriman |
+| Company Manager | Marshall Young |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | William Dodds |
 | assistant stage manager | Robert Merriman |
+| company manager | Arthur Glicksman |
+| press representative | Seymour Krawitz |
 | production stage manager | Phil Friedman |
 | stage manager | William Dodds |
 

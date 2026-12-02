@@ -718,6 +718,18 @@ people:
       name: "Thomas Swayne"
       person_id: "pbp-thomasswayne"
   crew:
+    - role: "uk casting"
+      name: "Amy Ball"
+      person_id: "4335"
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "us casting"
+      name: "Jillian Cimini"
+      person_id: "55422"
+    - role: "Infant Casting"
+      name: "Andrew Femenella"
+      person_id: "pbp-andrewfemenella"
     - role: "U.K. Production Manager"
       name: "Matt Towell"
       person_id: "pbp-matttowell"
@@ -733,6 +745,30 @@ people:
     - role: "UK Props Supervisor"
       name: "Lisa Buckley"
       person_id: "pbp-lisabuckley"
+    - role: "Company Manager"
+      name: "Deirdre Murphy"
+      person_id: "pbp-deirdremurphy"
+    - role: "Assistant Company Manager"
+      name: "Katie Titley"
+      person_id: "pbp-katietitley"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Assistant Company Manager"
+      name: "Shira Wolf"
+      person_id: "pbp-shirawolf"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1530,28 +1566,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Katie Titley, Shira Wolf |
 | Associate Producer | Thomas Swayne |
-| Company Manager | Deirdre Murphy |
-| General Press Representative | Aperture Public Relations |
-| Infant Casting | Andrew Femenella |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
 | Producer | 1001 Nights Productions, Burnt Umber Productions, Gavin Kalin Productions, Jamie deRoy/Catherine Adler, Kallish Weinstein Creative, Neal Street Productions, Ramin Sabi/Christopher Ketner, Richard Winkler, Ron Kastner, Rona Delves Broughton/Bill Damaschke, Ronald Frankel, Roy Furman/Benjamin Lowy, Rupert Gavin, Sam Levy/Lauren Stevens, Scott Landis, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Starry Night Entertainment, Stephanie P McClelland, Steve Traxler, TulchinBartner Productions |
-| general manager | Bespoke Theatricals |
 | producer | Richard Winkler |
-| uk casting | Amy Ball |
-| us casting | Jillian Cimini |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Katie Titley, Shira Wolf |
 | Assistant Stage Manager | Shelley Miles |
+| Company Manager | Deirdre Murphy |
+| General Press Representative | Aperture Public Relations |
+| Infant Casting | Andrew Femenella |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |
 | U.K. Production Manager | Matt Towell |
 | UK Props Supervisor | Lisa Buckley |
+| general manager | Bespoke Theatricals |
+| uk casting | Amy Ball |
+| us casting | Jillian Cimini |
 
 ## Orchestra
 

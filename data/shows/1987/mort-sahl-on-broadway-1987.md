@@ -66,12 +66,30 @@ people:
       name: "Marvin A Krauss"
       person_id: "75455"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Jane Neufeld"
       person_id: "52705"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "general manager"
+      name: "Peter H Russell"
+      person_id: "89199"
     - role: "Stage Manager"
       name: "Jane E Neufeld"
       person_id: "52548"
+    - role: "General Manager"
+      name: "Peter H Russell"
+      person_id: "89199"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Fisher / LeDonne / Wilner"
+      person_id: "pbp-fisherledonnewilner"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -211,22 +229,22 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher / LeDonne / Wilner |
 | Executive Producer | Marvin A Krauss |
-| General Manager | Peter H Russell |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Arthur Rubin, James L Nederlander |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | executive producer | Marvin A Krauss |
-| general manager | Peter H Russell |
-| general press representative | Jeffrey Richards Associates |
 | producer | Arthur Rubin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / LeDonne / Wilner |
+| General Manager | Peter H Russell |
+| General Press Representative | Jeffrey Richards Associates |
 | Stage Manager | Jane E Neufeld |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Peter H Russell |
+| general press representative | Jeffrey Richards Associates |
 | stage manager | Jane Neufeld |
 
 ## Orchestra

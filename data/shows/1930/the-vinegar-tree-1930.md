@@ -113,7 +113,25 @@ people:
     - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "company manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
+    - role: "general press representative"
+      name: "Robert MacGunigle"
+      person_id: "94475"
+    - role: "General Manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "Company Manager"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
+    - role: "General Press Representative"
+      name: "Robert MacGunigle"
+      person_id: "94475"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -156,7 +174,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -254,18 +271,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John H. Del Bondio |
-| General Manager | Forrest C Haring |
-| General Press Representative | Robert MacGunigle |
 | Producer | Dwight Deere Wiman |
-| company manager | JH Del Bondio |
-| general manager | Forrest C Haring |
-| general press representative | Robert MacGunigle |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | John H. Del Bondio |
+| General Manager | Forrest C Haring |
+| General Press Representative | Robert MacGunigle |
+| company manager | JH Del Bondio |
+| general manager | Forrest C Haring |
+| general press representative | Robert MacGunigle |
 
 ## Orchestra
 
@@ -299,7 +317,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

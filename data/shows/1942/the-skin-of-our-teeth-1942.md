@@ -370,6 +370,12 @@ people:
     - role: "stage manager"
       name: "BD Kranz"
       person_id: "7987"
+    - role: "general manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
     - role: "assistant stage manager"
       name: "Stanley Prager"
       person_id: "100933"
@@ -379,6 +385,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stanley Prager"
       person_id: "100933"
+    - role: "General Manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -596,11 +611,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Ben F Stein |
-| Press Representative | John L Toohey, Richard Maney |
 | Producer | Michael Myerberg |
-| general manager | Ben F Stein |
-| press representative | John L Toohey |
 | producer | Michael Myerberg |
 
 ## Stage Crew
@@ -608,8 +619,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Stanley Prager |
+| General Manager | Ben F Stein |
+| Press Representative | John L Toohey, Richard Maney |
 | Stage Manager | Ben Kranz |
 | assistant stage manager | Stanley Prager |
+| general manager | Ben F Stein |
+| press representative | John L Toohey |
 | stage manager | BD Kranz |
 
 ## Orchestra

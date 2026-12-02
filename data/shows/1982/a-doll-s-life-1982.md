@@ -506,9 +506,21 @@ people:
       name: "Ruth Mitchell"
       person_id: "97326"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Beverley Randolph"
       person_id: "10917"
+    - role: "general manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
     - role: "stage manager"
       name: "Richard Evans"
       person_id: "92697"
@@ -524,6 +536,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Steven Kelley"
       person_id: "101666"
+    - role: "Casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "General Manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "Apprentice Company Manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -800,18 +827,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Apprentice Company Manager | Nina Skriloff |
 | Associate Producer | Howard Haines, Ruth Mitchell |
-| Casting | Joanna Merlin |
-| General Manager | Howard Haines |
-| Press Representative | Mary Bryant |
 | Producer | James M Nederlander, Joseph Harris, Martin Richards, Mary Lea Johnson, Robert Fryer, Sidney Shlenker, Warner Theatre Productions, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Ruth Mitchell |
-| casting | Joanna Merlin |
-| general manager | Howard Haines |
-| press representative | Mary Bryant |
 | producer | Sidney L Shlenker |
 | producer (in association with) | Harold Prince |
 
@@ -819,10 +837,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Apprentice Company Manager | Nina Skriloff |
 | Assistant Stage Manager | Steven Kelley |
+| Casting | Joanna Merlin |
+| General Manager | Howard Haines |
+| Press Representative | Mary Bryant |
 | Production Stage Manager | Beverley Randolph |
 | Stage Manager | Richard Evans |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Steven Kelley |
+| casting | Joanna Merlin |
+| general manager | Howard Haines |
+| press representative | Mary Bryant |
 | production stage manager | Beverley Randolph |
 | stage manager | Richard Evans |
 

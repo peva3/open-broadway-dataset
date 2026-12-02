@@ -190,9 +190,33 @@ people:
     - role: "nysf production manager"
       name: "Andrew Mihok"
       person_id: "4766"
+    - role: "nysf general manager"
+      name: "David Black"
+      person_id: "21550"
+    - role: "advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "company manager"
+      name: "Edmonstone Thompson Jr."
+      person_id: "27270"
+    - role: "general manager"
+      name: "Eugene Wolsk"
+      person_id: "32479"
+    - role: "press representative"
+      name: "Faith Geer"
+      person_id: "33381"
     - role: "assistant stage manager"
       name: "Joseph Kavanaugh"
       person_id: "59718"
+    - role: "nysf general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "casting"
+      name: "Otto  Windsor"
+      person_id: "86337"
+    - role: "nysf resident press representative"
+      name: "Robert Ullman"
+      person_id: "94916"
     - role: "production stage manager"
       name: "Ron Abbott"
       person_id: "95595"
@@ -205,6 +229,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joseph Kavanaugh"
       person_id: "59718"
+    - role: "Casting"
+      name: "Vincent Gugleotti Jr."
+      person_id: "107431"
+    - role: "NYSF General Manager"
+      name: "David Black"
+      person_id: "21551"
+    - role: "General Manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "General Manager"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Company Manager"
+      name: "Edmonstone F. Thompson, Jr."
+      person_id: "pbp-edmonstonefthompsonjr"
+    - role: "NYSF General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "NYSF Resident Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Casting"
+      name: "Otto &amp; Windsor"
+      person_id: "pbp-ottoampwindsor"
+    - role: "Assistant Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -627,39 +687,39 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
-| Assistant Company Manager | Susan Bell |
 | Associate Producer | Bernard Gersten |
-| Casting | Otto &amp; Windsor, Vincent Gugleotti Jr. |
-| Company Manager | Edmonstone F. Thompson, Jr. |
 | Consultant to the Producer | Novella Nelson |
-| General Manager | Emanuel Azenberg, Eugene V Wolsk |
-| NYSF General Manager | David Black |
-| NYSF General Press Representative | Merle Debuskey |
-| NYSF Resident Press Representative | Bob Ullman |
-| Press Representative | Faith Geer |
 | Producer | New York Shakespeare Festival |
-| advertising | Don Josephson |
 | assistant to the producer | Gail Merrifield |
 | associate producer | Bernard Gersten |
-| casting | Otto  Windsor |
-| company manager | Edmonstone Thompson Jr. |
-| general manager | Eugene Wolsk |
-| nysf general manager | David Black |
-| nysf general press representative | Merle Debuskey |
-| nysf resident press representative | Robert Ullman |
-| press representative | Faith Geer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Assistant Company Manager | Susan Bell |
 | Assistant Stage Manager | Joseph Kavanaugh |
+| Casting | Otto &amp; Windsor, Vincent Gugleotti Jr. |
+| Company Manager | Edmonstone F. Thompson, Jr. |
+| General Manager | Emanuel Azenberg, Eugene V Wolsk |
+| NYSF General Manager | David Black |
+| NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| NYSF Resident Press Representative | Bob Ullman |
+| Press Representative | Faith Geer |
 | Production Stage Manager | Ron Abbott |
+| advertising | Don Josephson |
 | assistant stage manager | Joseph Kavanaugh |
+| casting | Otto  Windsor |
+| company manager | Edmonstone Thompson Jr. |
+| general manager | Eugene Wolsk |
+| nysf general manager | David Black |
+| nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
+| nysf resident press representative | Robert Ullman |
+| press representative | Faith Geer |
 | production stage manager | Ron Abbott |
 
 ## Orchestra

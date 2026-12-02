@@ -540,15 +540,33 @@ people:
       name: "Richard Perry"
       person_id: "93039"
   crew:
+    - role: "general manager"
+      name: "Alan Williams"
+      person_id: "1963"
     - role: "assistant stage manager"
       name: "Jason Brouillard"
       person_id: "53109"
     - role: "production stage manager"
       name: "Joshua Halperin"
       person_id: "60355"
+    - role: "assistant company manager"
+      name: "Maia Sutton"
+      person_id: "71681"
+    - role: "company manager"
+      name: "Mathew Sherr"
+      person_id: "76519"
     - role: "stage manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "press representative"
+      name: "The Hartman Group"
+      person_id: "103794"
     - role: "Production Stage Manager"
       name: "Joshua Halperin"
       person_id: "60355"
@@ -558,6 +576,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "General Manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Company Manager"
+      name: "Matthew Sherr"
+      person_id: "pbp-matthewsherr"
+    - role: "Assistant Company Manager"
+      name: "Maia Sutton"
+      person_id: "71681"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Nicole Capatasto"
+      person_id: "pbp-nicolecapatasto"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Marketing"
+      name: "Anne Rippey"
+      person_id: "5904"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Website Design & Internet Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "percussion"
       performer: "Charles Descarfino"
@@ -1012,27 +1072,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Maia Sutton |
 | Associate Producer | Pasadena Playhouse, Universal Music Group |
-| Casting | Telsey + Company |
-| Company Manager | Matthew Sherr |
 | Consulting Producer | Richard Perry |
-| General Manager | Aaron Lustbader, Alan Wasser, Allan Williams |
-| General Press Representative | The Hartman Group |
-| Marketing | Anne Rippey, Type A Marketing |
 | Original Producer | Pasadena Playhouse |
-| Press Representative | Michael Hartman, Nicole Capatasto, Wayne Wolfe |
 | Producer | American Pop Anthology, Warner Brothers Theatre Ventures |
 | Producer for American Pop Anthology | Jonathan Sanger |
-| Website Design & Internet Marketing | SpotCo |
-| advertising | Inc. Spotco |
-| assistant company manager | Maia Sutton |
-| casting | Telsey + Company |
-| company manager | Mathew Sherr |
 | consulting producer | Richard Perry |
-| general manager | Alan Williams |
-| press representative | The Hartman Group |
 | producer | American Pop Anthology |
 | producer (for american pop anthology) | Jonathan Sanger |
 | producer (in association with) | Artistic Directo Pasadena Playhouse (sheldon Epps, Universal Music Group |
@@ -1041,10 +1086,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Maia Sutton |
 | Assistant Stage Manager | Jason Brouillard |
+| Casting | Telsey + Company |
+| Company Manager | Matthew Sherr |
+| General Manager | Aaron Lustbader, Alan Wasser, Allan Williams |
+| General Press Representative | The Hartman Group |
+| Marketing | Anne Rippey, Type A Marketing |
+| Press Representative | Michael Hartman, Nicole Capatasto, Wayne Wolfe |
 | Production Stage Manager | Joshua Halperin |
 | Stage Manager | Matthew Aaron Stern |
+| Website Design & Internet Marketing | SpotCo |
+| advertising | Inc. Spotco |
+| assistant company manager | Maia Sutton |
 | assistant stage manager | Jason Brouillard |
+| casting | Telsey + Company |
+| company manager | Mathew Sherr |
+| general manager | Alan Williams |
+| press representative | The Hartman Group |
 | production stage manager | Joshua Halperin |
 | stage manager | Matthew Aaron Stern |
 

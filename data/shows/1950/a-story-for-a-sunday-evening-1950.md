@@ -127,10 +127,19 @@ people:
     - role: "production stage manager"
       name: "Buford Armitage"
       person_id: "13456"
+    - role: "company manager"
+      name: "Clarence Gray"
+      person_id: "18615"
     - role: "assistant stage manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "press representative"
+      name: "Saul Richman"
+      person_id: "98874"
     - role: "Production Stage Manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "General Manager"
       name: "Buford Armitage"
       person_id: "13456"
     - role: "Assistant Stage Manager"
@@ -139,6 +148,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "Company Manager"
+      name: "Clarence Gray"
+      person_id: "18615"
+    - role: "Press Representative"
+      name: "Saul Richman"
+      person_id: "98874"
   orchestra:
     - instrument: "Organist"
       performer: "Ray O'Brien"
@@ -293,12 +308,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Clarence Gray |
-| General Manager | Buford Armitage |
-| Press Representative | Saul Richman |
 | Producer | Milo Thomas, Trio Productions |
-| company manager | Clarence Gray |
-| press representative | Saul Richman |
 | producer | Milo Thomas |
 
 ## Stage Crew
@@ -306,8 +316,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Marvin A Krauss, Thomas J King |
+| Company Manager | Clarence Gray |
+| General Manager | Buford Armitage |
+| Press Representative | Saul Richman |
 | Production Stage Manager | Buford Armitage |
 | assistant stage manager | Marvin A Krauss |
+| company manager | Clarence Gray |
+| press representative | Saul Richman |
 | production stage manager | Buford Armitage |
 
 ## Orchestra

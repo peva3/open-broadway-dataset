@@ -518,12 +518,27 @@ people:
       name: "Jim Milford"
       person_id: "55518"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "casting"
+      name: "Mary Jo Slater"
+      person_id: "75926"
     - role: "production stage manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
     - role: "assistant stage manager"
       name: "Robert O'Rourke"
       person_id: "94616"
+    - role: "company manager"
+      name: "Stephen Arnold"
+      person_id: "101192"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "stage manager"
       name: "Tony Manzi"
       person_id: "105924"
@@ -536,6 +551,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert O'Rourke"
       person_id: "94616"
+    - role: "Casting"
+      name: "Mary Jo Slater"
+      person_id: "75926"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Stephen H Arnold"
+      person_id: "101284"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -774,29 +804,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Jim Milford |
-| Casting | Mary Jo Slater |
-| Company Manager | Stephen H Arnold |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Producer | L Slade Brown, Lee Guber, Shelly Gross |
-| advertising | Ash  LeDonne |
 | associate producer | Jim Milford |
-| casting | Mary Jo Slater |
-| company manager | Stephen Arnold |
-| general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Lee Guber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Robert O'Rourke |
+| Casting | Mary Jo Slater |
+| Company Manager | Stephen H Arnold |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Nicholas Russiyan |
 | Stage Manager | Tony Manzi |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Robert O'Rourke |
+| casting | Mary Jo Slater |
+| company manager | Stephen Arnold |
+| general manager | Inc. Theatre Now |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Nicholas Russiyan |
 | stage manager | Tony Manzi |
 

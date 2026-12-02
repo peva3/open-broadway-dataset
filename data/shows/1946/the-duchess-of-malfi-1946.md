@@ -274,6 +274,15 @@ people:
     - role: "general stage manager"
       name: "Forrest Taylor"
       person_id: "34449"
+    - role: "general press representative"
+      name: "Jean Dalrymple"
+      person_id: "53503"
+    - role: "company manager"
+      name: "Lester Al Smith"
+      person_id: "66802"
+    - role: "associate press representative"
+      name: "Marian Graham"
+      person_id: "73202"
     - role: "assistant stage manager"
       name: "Robin Morse"
       person_id: "95162"
@@ -286,6 +295,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robin Morse"
       person_id: "95162"
+    - role: "Company Manager"
+      name: "Lester Al Smith"
+      person_id: "66802"
+    - role: "General Press Representative"
+      name: "Jean Dalrymple"
+      person_id: "53503"
+    - role: "Associate Press Representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
+    - role: "Associate Press Representative"
+      name: "Marian Graham"
+      person_id: "73202"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -450,13 +471,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Marian Graham, Phillip Bloom |
-| Company Manager | Lester Al Smith |
-| General Press Representative | Jean Dalrymple |
 | Producer | Paul Czinner |
-| associate press representative | Marian Graham |
-| company manager | Lester Al Smith |
-| general press representative | Jean Dalrymple |
 | producer | Paul Czinner |
 
 ## Stage Crew
@@ -464,8 +479,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jack Cook, Robin Morse |
+| Associate Press Representative | Marian Graham, Phillip Bloom |
+| Company Manager | Lester Al Smith |
+| General Press Representative | Jean Dalrymple |
 | General Stage Manager | Forrest Taylor |
 | assistant stage manager | Robin Morse |
+| associate press representative | Marian Graham |
+| company manager | Lester Al Smith |
+| general press representative | Jean Dalrymple |
 | general stage manager | Forrest Taylor |
 
 ## Orchestra

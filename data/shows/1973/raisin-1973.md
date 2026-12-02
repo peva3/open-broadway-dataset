@@ -358,6 +358,12 @@ people:
     - role: "production stage manager"
       name: "Helaine Head"
       person_id: "44958"
+    - role: "press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "assistant company manager"
+      name: "Sheila R Phillips"
+      person_id: "99651"
     - role: "Production Stage Manager"
       name: "Helaine Head"
       person_id: "44958"
@@ -367,6 +373,15 @@ people:
     - role: "Stage Manager"
       name: "Nate Barnett"
       person_id: "83883"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Maurice Turet"
+      person_id: "77242"
+    - role: "Press Representative"
+      name: "Barbara Eisen"
+      person_id: "pbp-barbaraeisen"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -729,19 +744,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jack Friel, Sydney Lewis |
-| Press Representative | Barbara Eisen, Maurice Turet, Max Eisen |
 | Producer | Robert Nemiroff |
-| assistant company manager | Sheila R Phillips |
 | associate producer | Sydney Lewis |
-| press representative | Max Eisen |
 | producer | Robert Nemiroff |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Barbara Eisen, Maurice Turet, Max Eisen |
 | Production Stage Manager | Helaine Head |
 | Stage Manager | Anthony Neely, Nate Barnett |
+| assistant company manager | Sheila R Phillips |
+| press representative | Max Eisen |
 | production stage manager | Helaine Head |
 
 ## Orchestra

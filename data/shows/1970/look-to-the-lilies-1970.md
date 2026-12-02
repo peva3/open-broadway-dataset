@@ -453,6 +453,12 @@ people:
     - role: "Stage Manager"
       name: "Gigi Cascio"
       person_id: "40430"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "General Press Representative"
+      name: "Warren Pincus"
+      person_id: "109544"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -643,13 +649,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Max Eisen, Warren Pincus |
 | Producer | Edgar Lansbury, Max J. Brown, Ralph Nelson, Richard Lewine |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Max Eisen, Warren Pincus |
 | Production Stage Manager | Wade Miller |
 | Stage Manager | Gigi Cascio |
 

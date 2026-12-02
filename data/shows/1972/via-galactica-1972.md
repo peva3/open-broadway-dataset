@@ -475,6 +475,9 @@ people:
     - role: "stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "press representative"
+      name: "Sandra Manley"
+      person_id: "98497"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
@@ -484,6 +487,12 @@ people:
     - role: "Stage Manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "Press Representative"
+      name: "Solters / Sabinson / Roskin Inc."
+      person_id: "pbp-solterssabinsonroskininc"
+    - role: "Press Representative"
+      name: "Sandra Manley"
+      person_id: "98497"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -682,9 +691,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Nat Shapiro |
-| Press Representative | Sandra Manley, Solters / Sabinson / Roskin Inc. |
 | Producer | Barnard S Straus, George W George |
-| press representative | Sandra Manley |
 | producer | Barnard S Straus |
 | producer (in association with) | Nat Shapiro |
 
@@ -692,8 +699,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Sandra Manley, Solters / Sabinson / Roskin Inc. |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Marnel Sumner |
+| press representative | Sandra Manley |
 | production stage manager | William Dodds |
 | stage manager | Marnel Sumner |
 

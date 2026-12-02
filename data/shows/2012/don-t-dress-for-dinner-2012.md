@@ -223,9 +223,51 @@ people:
     - role: "Stage Manager"
       name: "Kelly Beaulieu"
       person_id: "63071"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "Casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
     - role: "Properties Supervisor"
       name: "Peter Sarafin"
       person_id: "pbp-petersarafin"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Carly DiFulvio Allen"
+      person_id: "pbp-carlydifulvioallen"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Stage Manager"
       name: "Davin De Santis"
       person_id: "pbp-davindesantis"
@@ -520,6 +562,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roundabout Theatre Company |
+| producer | Roundabout Theatre Company |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
 | Casting | Carrie Gardner, Jim Carnahan, Laura Stanczyk, Stephen Kopel |
 | Company Manager | Carly DiFulvio Allen |
@@ -527,16 +576,9 @@ No music credits recorded.
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
-| Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| producer | Roundabout Theatre Company |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
 | Production Stage Manager | Barclay Stiff |
 | Properties Supervisor | Peter Sarafin |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Davin De Santis, Kelly Beaulieu |
 
 ## Orchestra

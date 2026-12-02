@@ -743,6 +743,21 @@ people:
     - role: "stage manager"
       name: "Bert Wood"
       person_id: "9941"
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "press representative"
+      name: "Jack Toohey"
+      person_id: "50710"
+    - role: "casting"
+      name: "Judith Abbott"
+      person_id: "60666"
+    - role: "assistant press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
     - role: "assistant stage manager"
       name: "Paul J Phillips"
       person_id: "87713"
@@ -758,6 +773,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Paul Phillips"
       person_id: "87907"
+    - role: "Casting"
+      name: "Judith Abbott"
+      person_id: "60666"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "Assistant Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Advertising Representative"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1346,27 +1382,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising Representative | Ingram Ash |
-| Assistant Press Representative | Mary Bryant |
-| Casting | Judith Abbott |
-| General Manager | Carl Fisher |
-| Press Representative | John L Toohey, Lewis Harmon, Sol Jacobson |
 | Producer | Harold Prince, Robert E Griffith |
-| advertising | Ingram Ash |
-| assistant press representative | Mary Bryant |
-| casting | Judith Abbott |
-| general manager | Carl Fisher |
-| press representative | Jack Toohey |
 | producer | Harold S Prince |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Ingram Ash |
+| Assistant Press Representative | Mary Bryant |
 | Assistant Stage Manager | Paul Phillips |
+| Casting | Judith Abbott |
+| General Manager | Carl Fisher |
+| Press Representative | John L Toohey, Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | Bert Wood |
+| advertising | Ingram Ash |
+| assistant press representative | Mary Bryant |
 | assistant stage manager | Paul J Phillips |
+| casting | Judith Abbott |
+| general manager | Carl Fisher |
+| press representative | Jack Toohey |
 | production stage manager | Ruth Mitchell |
 | stage manager | Bert Wood |
 

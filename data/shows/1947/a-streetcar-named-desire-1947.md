@@ -245,9 +245,18 @@ people:
       name: "Irving Schneider"
       person_id: "48802"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "company manager"
+      name: "Max Siegel"
+      person_id: "77412"
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
@@ -266,6 +275,18 @@ people:
     - role: "Stage Manager"
       name: "Guy Edward Thomajan"
       person_id: "pbp-guyedwardthomajan"
+    - role: "Company Manager"
+      name: "Max Siegel"
+      person_id: "77412"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Production Stage Manager"
       name: "Karl Nielsen"
       person_id: "61921"
@@ -513,25 +534,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant to the Producer | Irving Schneider |
-| Company Manager | Max Siegel |
-| Press Representative | Ben Kornzweig |
 | Producer | Irene Mayer Selznick |
-| advertising | Fred Golden |
 | assistant to the producer | Irving Schneider |
-| company manager | Max Siegel |
-| press representative | Ben Kornzweig |
 | producer | Irene M Selznick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Barnett Biro, Wright King |
+| Company Manager | Max Siegel |
+| Press Representative | Ben Kornzweig |
 | Production Stage Manager | Karl Nielsen, Robert Downing |
 | Stage Manager | Clinton Wilder, Guy Edward Thomajan, Jean Platt, Joanna Albus, Jose Véga |
+| advertising | Fred Golden |
 | assistant stage manager | Wright King |
+| company manager | Max Siegel |
+| press representative | Ben Kornzweig |
 | production stage manager | Robert Downing |
 | stage manager | Jose Véga |
 

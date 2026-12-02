@@ -273,9 +273,21 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "stage manager"
       name: "Henry Velez"
       person_id: "46426"
+    - role: "company manager"
+      name: "Leslie Butler"
+      person_id: "66662"
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -288,6 +300,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Steven Shaw"
       person_id: "101708"
+    - role: "Casting"
+      name: "Simon &amp; Kumin Casting, Inc."
+      person_id: "pbp-simonampkumincastinginc"
+    - role: "Company Manager"
+      name: "Leslie Butler"
+      person_id: "66662"
+    - role: "General Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -908,24 +932,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Simon &amp; Kumin Casting, Inc. |
-| Company Manager | Leslie Butler |
-| General Press Representative | Bill Evans |
 | Producer | Emanuel Azenberg |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Leslie Butler |
-| general press representative | Bill Evans +Associates |
 | producer | Emanuel Azenberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Steven Shaw |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | Leslie Butler |
+| General Press Representative | Bill Evans |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Henry Velez |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Leslie Butler |
+| general press representative | Bill Evans +Associates |
 | production stage manager | Peter Lawrence |
 | stage manager | Henry Velez |
 

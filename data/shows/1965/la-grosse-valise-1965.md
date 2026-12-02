@@ -407,6 +407,9 @@ people:
       name: "Arthur Lesser"
       person_id: "7143"
   crew:
+    - role: "press representative"
+      name: "Arthur Solomon"
+      person_id: "7311"
     - role: "production stage manager"
       name: "Bob Burland"
       person_id: "11950"
@@ -416,6 +419,18 @@ people:
     - role: "Stage Manager"
       name: "Pierre Billon"
       person_id: "pbp-pierrebillon"
+    - role: "General Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Company Manager"
+      name: "Sam Handelsman"
+      person_id: "98100"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Arthur Solomon"
+      person_id: "7311"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -593,19 +608,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Arthur Cantor |
-| Company Manager | Sam Handelsman |
-| General Manager | Philip Adler |
-| Press Representative | Arthur Cantor, Arthur Solomon |
 | Producer | Arthur Lesser, Joseph Kipness |
-| press representative | Arthur Solomon |
 | producer | Arthur Lesser |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Sam Handelsman |
+| General Manager | Philip Adler |
+| Press Representative | Arthur Cantor, Arthur Solomon |
 | Production Stage Manager | Bob Burland |
 | Stage Manager | Pierre Billon |
+| press representative | Arthur Solomon |
 | production stage manager | Bob Burland |
 
 ## Orchestra

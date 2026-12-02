@@ -165,9 +165,27 @@ people:
     - role: "production stage manager"
       name: "Ben Strobach"
       person_id: "9311"
+    - role: "company manager"
+      name: "David Hedges"
+      person_id: "21831"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "general manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "press representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
     - role: "assistant stage manager"
       name: "Sally Lapiduss"
       person_id: "97949"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "stage manager"
       name: "Valentine Mayer"
       person_id: "106562"
@@ -180,6 +198,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sally Lapiduss"
       person_id: "97949"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "David Hedges"
+      person_id: "21831"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra:
     - instrument: "violin consultant"
       performer: "Louis Gabowitz"
@@ -360,19 +396,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Casting | Terry Fay |
-| Company Manager | David Hedges |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Seymour Krawitz |
-| Press Representative | Patricia Krawitz |
 | Producer | Robert Whitehead, Roger L Stevens |
-| advertising | Lawrence Weiner And Associates |
-| casting | Terry Fay |
-| company manager | David Hedges |
-| general manager | Oscar E Olesen |
-| general press representative | Seymour Krawitz |
-| press representative | Patricia Krawitz |
 | producer | Robert Whitehead |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -380,10 +404,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Sally Lapiduss |
+| Casting | Terry Fay |
+| Company Manager | David Hedges |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Patricia Krawitz |
 | Production Stage Manager | Ben Strobach |
 | Stage Manager | Val Mayer |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Sally Lapiduss |
+| casting | Terry Fay |
+| company manager | David Hedges |
+| general manager | Oscar E Olesen |
+| general press representative | Seymour Krawitz |
+| press representative | Patricia Krawitz |
 | production stage manager | Ben Strobach |
 | stage manager | Valentine Mayer |
 

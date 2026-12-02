@@ -147,12 +147,21 @@ people:
     - role: "assistant stage manager"
       name: "Julia Dorn"
       person_id: "60937"
+    - role: "press representative"
+      name: "Leo Freedman"
+      person_id: "66072"
     - role: "general stage manager"
       name: "Ronald Hammond"
       person_id: "95765"
     - role: "General Stage Manager"
       name: "Ronald Hammond"
       person_id: "95765"
+    - role: "Business Representative"
+      name: "Saul Abraham"
+      person_id: "98861"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -313,18 +322,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Representative | Saul Abraham |
-| Press Representative | Leo Freedman |
 | Producer | Eddie Dowling |
-| press representative | Leo Freedman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Representative | Saul Abraham |
 | General Stage Manager | Ronald Hammond |
+| Press Representative | Leo Freedman |
 | assistant stage manager | Julia Dorn |
 | general stage manager | Ronald Hammond |
+| press representative | Leo Freedman |
 
 ## Orchestra
 

@@ -507,6 +507,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Johnny Milani"
       person_id: "58959"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "General Manager"
+      name: "KL Management"
+      person_id: "61676"
+    - role: "General Manager"
+      name: "Richard Martini"
+      person_id: "92962"
+    - role: "Company Manager"
+      name: "Susan Guszynski"
+      person_id: "102101"
+    - role: "Assistant Company Manager"
+      name: "Anthony McDonald"
+      person_id: "pbp-anthonymcdonald"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising/Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing Outreach Services"
+      name: "Marcia Pendelton"
+      person_id: "72182"
+    - role: "Marketing Outreach Services"
+      name: "Walk Tall Girl Productions"
+      person_id: "108793"
   orchestra:
     - instrument: "Keyboard"
       performer: "Zane Mark"
@@ -783,16 +819,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | AKA |
-| Assistant Company Manager | Anthony McDonald |
 | Associate Producer | The Kaplan Family Limited Partnership |
-| Casting | Caparelliotis Casting |
-| Company Manager | Susan Guszynski |
 | Executive Producer | Richard Martini |
-| General Manager | KL Management, Richard Martini |
-| General Press Representative | Aperture Public Relations |
-| Marketing Outreach Services | Marcia Pendelton, Walk Tall Girl Productions |
-| Press Representative | Adrian Bryan Brown, Christine Olver, Susanne Tighe |
 | Producer | Afeni Shakur, Anita Waxman, Chunsoo Shin, Eric L. Gold, Jessica Green, Marcy Kaplan-Gold |
 | associate producer | Family |
 | general manager/executive producer | Richard Martini |
@@ -802,7 +830,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
+| Assistant Company Manager | Anthony McDonald |
 | Assistant Stage Manager | Johnny Milani |
+| Casting | Caparelliotis Casting |
+| Company Manager | Susan Guszynski |
+| General Manager | KL Management, Richard Martini |
+| General Press Representative | Aperture Public Relations |
+| Marketing Outreach Services | Marcia Pendelton, Walk Tall Girl Productions |
+| Press Representative | Adrian Bryan Brown, Christine Olver, Susanne Tighe |
 | Production Stage Manager | Beverly Jenkins |
 | Stage Manager | Mark Dobrow |
 

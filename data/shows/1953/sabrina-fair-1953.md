@@ -160,18 +160,48 @@ people:
       name: "The Playwrights' Company"
       person_id: "103876"
   crew:
+    - role: "company manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
     - role: "production stage manager"
       name: "David Gray Jr."
       person_id: "21791"
     - role: "assistant stage manager"
       name: "Michael Steele"
       person_id: "79205"
+    - role: "press assistant"
+      name: "Pat Butler"
+      person_id: "86768"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "associate press representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Stage Manager"
       name: "David Gray Jr."
       person_id: "21791"
     - role: "Assistant Stage Manager"
       name: "Michael Steele"
       person_id: "79205"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Associate Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Assistant"
+      name: "Pat Butler"
+      person_id: "86768"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -317,17 +347,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Walter Alford |
-| Business Manager | Victor Samrock |
-| Company Manager | Ben Rosenberg |
-| Press Assistant | Pat Butler |
-| Press Representative | William Fields |
 | Producer | The Playwrights' Company |
-| associate press representative | Walter Alford |
-| business manager | Victor Samrock |
-| company manager | Ben Rosenberg |
-| press assistant | Pat Butler |
-| press representative | William Fields |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -335,8 +355,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Michael Steele |
+| Associate Press Representative | Walter Alford |
+| Business Manager | Victor Samrock |
+| Company Manager | Ben Rosenberg |
+| Press Assistant | Pat Butler |
+| Press Representative | William Fields |
 | Stage Manager | David Gray Jr. |
 | assistant stage manager | Michael Steele |
+| associate press representative | Walter Alford |
+| business manager | Victor Samrock |
+| company manager | Ben Rosenberg |
+| press assistant | Pat Butler |
+| press representative | William Fields |
 | production stage manager | David Gray Jr. |
 
 ## Orchestra

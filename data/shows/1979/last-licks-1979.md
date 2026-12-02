@@ -164,12 +164,51 @@ people:
       name: "Dasha Epstein"
       person_id: "21373"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Bill Evans"
+      person_id: "11120"
     - role: "stage manager"
       name: "Jonathan Weiss"
       person_id: "59220"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "casting"
+      name: "Liz Woodman Casting"
+      person_id: "68148"
+    - role: "company manager"
+      name: "Manny Kladitis"
+      person_id: "71881"
     - role: "Stage Manager"
       name: "Jonathan Weiss"
       person_id: "59220"
+    - role: "Casting"
+      name: "Liz Woodman Casting"
+      person_id: "68148"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Company Manager"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Press Representative"
+      name: "Claudia McAllister"
+      person_id: "18850"
+    - role: "Press Representative"
+      name: "Jim Baldassare"
+      person_id: "55435"
+    - role: "Advertising"
+      name: "The Entertainment Group of J. W. Thompson"
+      person_id: "pbp-theentertainmentgroupofjwthompson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -323,24 +362,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
-| Casting | Liz Woodman Casting |
-| Company Manager | Manny Kladitis |
-| General Manager | Jose Véga |
-| Press Representative | Bill Evans, Claudia McAllister, Howard Atlee, Jim Baldassare |
 | Producer | Dasha Epstein, Emanuel Azenberg, Eugene V Wolsk, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Liz Woodman Casting |
-| company manager | Manny Kladitis |
-| general manager | Jose Véga |
-| press representative | Bill Evans |
 | producer | Eugene V Wolsk |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
+| Casting | Liz Woodman Casting |
+| Company Manager | Manny Kladitis |
+| General Manager | Jose Véga |
+| Press Representative | Bill Evans, Claudia McAllister, Howard Atlee, Jim Baldassare |
 | Stage Manager | Jonathan Weiss |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Liz Woodman Casting |
+| company manager | Manny Kladitis |
+| general manager | Jose Véga |
+| press representative | Bill Evans |
 | stage manager | Jonathan Weiss |
 
 ## Orchestra

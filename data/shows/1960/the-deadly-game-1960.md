@@ -156,9 +156,24 @@ people:
       name: "Barbara Griner"
       person_id: "pbp-barbaragriner"
   crew:
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "production stage manager"
       name: "George Mully"
       person_id: "39164"
+    - role: "general press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "company manager"
+      name: "Max Gendel"
+      person_id: "77334"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
     - role: "assistant stage manager"
       name: "Richard Everhart"
       person_id: "92699"
@@ -171,6 +186,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Everhart"
       person_id: "92699"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Company Manager"
+      name: "Max Gendel"
+      person_id: "77334"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -304,19 +340,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
 | Associate Producer | Barbara Griner, Morton Segal |
-| Company Manager | Max Gendel |
-| General Manager | Morris Jacobs |
-| General Press Representative | Harvey B Sabinson |
-| Press Representative | David Powers, Lila Glaser King, Ted Goldsmith |
 | Producer | Alton Wilkes, Joe Manchester |
-| advertising | Ingram Ash |
 | associate producer | Morton Segal |
-| company manager | Max Gendel |
-| general manager | Morris Jacobs |
-| general press representative | Harvey B Sabinson |
-| press representative | David Powers |
 | producer | Alton Wilkes |
 | producer (in association with) | Emil Coleman |
 
@@ -324,9 +350,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Harvey L. Bilker, Richard Everhart |
+| Company Manager | Max Gendel |
+| General Manager | Morris Jacobs |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | David Powers, Lila Glaser King, Ted Goldsmith |
 | Production Stage Manager | George Mully |
+| advertising | Ingram Ash |
 | assistant stage manager | Richard Everhart |
+| company manager | Max Gendel |
+| general manager | Morris Jacobs |
+| general press representative | Harvey B Sabinson |
+| press representative | David Powers |
 | production stage manager | George Mully |
 
 ## Orchestra

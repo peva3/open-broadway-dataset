@@ -417,12 +417,24 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "company manager"
+      name: "Florie Seery"
+      person_id: "34349"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "production stage manager"
       name: "Leslie Loeb"
       person_id: "66721"
+    - role: "lct general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "stage manager"
       name: "Valerie Lau Kee"
       person_id: "106605"
@@ -438,6 +450,21 @@ people:
     - role: "Stage Manager"
       name: "Robert Castro"
       person_id: "93865"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "LCT Associate General Manager"
+      name: "Patrick Herold"
+      person_id: "pbp-patrickherold"
+    - role: "Company Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "LCT General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra:
     - instrument: "Piano/ Synthesizer"
       performer: "Steve Sandberg"
@@ -875,17 +902,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Company Manager | Florie Seery |
-| LCT Associate General Manager | Patrick Herold |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Representative | Merle Debuskey |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| company manager | Florie Seery |
-| lct general manager | Steven C Callahan |
-| lct general press representative | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -893,9 +911,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Florie Seery |
+| LCT Associate General Manager | Patrick Herold |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Leslie Loeb |
 | Stage Manager | Robert Castro, Valerie Lau Kee |
+| advertising | Russek Advertising |
+| company manager | Florie Seery |
+| lct general manager | Steven C Callahan |
+| lct general press representative | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Leslie Loeb |
 | stage manager | Valerie Lau Kee |

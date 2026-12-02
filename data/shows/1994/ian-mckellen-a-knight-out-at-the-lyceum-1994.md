@@ -70,12 +70,39 @@ people:
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Cromarty and Company"
+      person_id: "20059"
+    - role: "general manager"
+      name: "Joann Swanson"
+      person_id: "56074"
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "company manager"
+      name: "Richard Grayson"
+      person_id: "92775"
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "General Manager"
+      name: "Richard Martini"
+      person_id: "92962"
+    - role: "General Manager"
+      name: "Joann Swanson"
+      person_id: "56074"
+    - role: "Company Manager"
+      name: "Richard Grayson"
+      person_id: "92775"
+    - role: "General Press Representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -204,21 +231,21 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Company Manager | Richard Grayson |
-| General Manager | Joann Swanson, Richard Martini |
-| General Press Representative | Peter Cromarty |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Richard Grayson |
-| general manager | Joann Swanson |
-| general press representative | Cromarty and Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Richard Grayson |
+| General Manager | Joann Swanson, Richard Martini |
+| General Press Representative | Peter Cromarty |
 | Production Stage Manager | Patrick Horrigan |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Richard Grayson |
+| general manager | Joann Swanson |
+| general press representative | Cromarty and Company |
 | production stage manager | Patrick Horrigan |
 
 ## Orchestra

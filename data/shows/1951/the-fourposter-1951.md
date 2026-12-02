@@ -111,12 +111,33 @@ people:
     - role: "stage manager"
       name: "Marjorie Winfield"
       person_id: "74522"
+    - role: "press assistant"
+      name: "Pat Butler"
+      person_id: "86768"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Stage Manager"
       name: "William Weaver"
       person_id: "111687"
     - role: "Stage Manager"
       name: "Marjorie Winfield"
       person_id: "74522"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Assistant"
+      name: "Pat Butler"
+      person_id: "86768"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -517,20 +538,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Press Assistant | Pat Butler |
-| Press Representative | Walter Alford, William Fields |
 | Producer | The Playwrights' Company |
-| business manager | Victor Samrock |
-| press assistant | Pat Butler |
-| press representative | William Fields |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Press Assistant | Pat Butler |
+| Press Representative | Walter Alford, William Fields |
 | Stage Manager | Marjorie Winfield, William Weaver |
+| business manager | Victor Samrock |
+| press assistant | Pat Butler |
+| press representative | William Fields |
 | stage manager | Marjorie Winfield |
 
 ## Orchestra

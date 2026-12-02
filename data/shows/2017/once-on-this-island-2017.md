@@ -572,6 +572,18 @@ people:
       name: "Valerie Novakoff"
       person_id: "106619"
   crew:
+    - role: "casting agent"
+      name: "Craig Burns CSA"
+      person_id: "19956"
+    - role: "general manager"
+      name: "DTE Management"
+      person_id: "20407"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -584,6 +596,36 @@ people:
     - role: "Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "General Manager"
+      name: "DTE Management"
+      person_id: "20407"
+    - role: "General Manager"
+      name: "Ryan Conway"
+      person_id: "pbp-ryanconway"
+    - role: "Associate General Manager"
+      name: "Robert E. Schneider"
+      person_id: "pbp-roberteschneider"
+    - role: "Company Manager"
+      name: "Margaret Skoglund"
+      person_id: "pbp-margaretskoglund"
+    - role: "Associate Company Manager"
+      name: "Frank Wright II"
+      person_id: "36108"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Imani Punch"
+      person_id: "pbp-imanipunch"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising/Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
     - role: "Stage Manager"
       name: "Anne McPherson"
       person_id: "pbp-annemcpherson"
@@ -596,6 +638,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Angela F. Kiessel"
       person_id: "pbp-angelafkiessel"
+    - role: "Company Manager"
+      name: "Jesse White"
+      person_id: "55135"
+    - role: "Associate Company Manager"
+      name: "Weiyi Liang"
+      person_id: "pbp-weiyiliang"
   orchestra:
     - instrument: "Keyboard/Melodica/Hand Percussion"
       performer: "Alvin Hough Jr."
@@ -1659,29 +1707,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | AKA |
-| Associate Company Manager | Frank Wright II, Weiyi Liang |
-| Associate General Manager | Robert E. Schneider |
 | Associate Producer | Kayla Greenspan, Valerie Novakoff |
-| Casting | Craig Burns, Telsey + Company |
-| Company Manager | Jesse White, Margaret Skoglund |
-| General Manager | DTE Management, Ryan Conway |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Imani Punch, Jackie Green |
 | Producer | 42nd.Club/The Yonnone Family/Island Productions, Brian Cromwell Smith, Broadway Strategic Return Fund, Caiola Productions, Carl Daikeler, Conor Bagley/Brendan C. Tetro/Invisible Wall Productions, Deitric Johnson/Steven Mulligan/Reilly Hickey, Diego Kolankowsky, H. Richard Hopper, Hunter Arnold, Jay Alix/Una Jackman/Jeff Wise, Judith Manocherian/Kevin Lyle, Ken Davenport, Mark Ferris/Michelle RIley/Marie Stevenson, Rob Kolson, Ron Kastner, Roy Putrino, Sandi Moran, Silva Theatrical Group/Jesse McKendry/Dr. Mojgan Fajiram, Silverwalport Productions/Tyler Mount/Ushkowitzlatimer Productions, The Harbert Family/Keith Cromwell/Red Mountain Theatre Company, Witzend Productions/Jeff Grove/Wishnie-Strasberg |
 | associate producer | Kayla Greenspan, Valerie Novakoff |
-| casting agent | Craig Burns CSA |
-| general manager | DTE Management |
 | producer | Jeff Wise |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
 | Assistant Stage Manager | Angela F. Kiessel, Anne McPherson, Sarah G. Harris |
+| Associate Company Manager | Frank Wright II, Weiyi Liang |
+| Associate General Manager | Robert E. Schneider |
+| Casting | Craig Burns, Telsey + Company |
+| Company Manager | Jesse White, Margaret Skoglund |
+| General Manager | DTE Management, Ryan Conway |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Imani Punch, Jackie Green |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Justin Scribner |
 | Stage Manager | Anne McPherson, Kenneth J McGee, Mary Kathryn Flynt |
+| casting agent | Craig Burns CSA |
+| general manager | DTE Management |
 
 ## Orchestra
 

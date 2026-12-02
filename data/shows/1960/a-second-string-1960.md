@@ -118,6 +118,9 @@ people:
       name: "Carroll Masterson"
       person_id: "15174"
   crew:
+    - role: "press representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
     - role: "stage manager"
       name: "Bruce Laffey"
       person_id: "13201"
@@ -130,6 +133,9 @@ people:
     - role: "Stage Manager"
       name: "Bruce Laffey"
       person_id: "13201"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -260,17 +266,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Betty Lee Hunt |
 | Producer | Carroll Masterson, Harris Masterson, Leonard Sillman |
-| press representative | Betty Lee Hunt |
 | producer | Leonard Sillman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Betty Lee Hunt |
 | Production Stage Manager | Peter Pell |
 | Stage Manager | Bruce Laffey |
+| press representative | Betty Lee Hunt |
 | production stage manager | Peter Pell |
 | stage manager | Bruce Laffey |
 

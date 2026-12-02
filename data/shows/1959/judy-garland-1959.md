@@ -359,12 +359,24 @@ people:
       name: "Sid Luft"
       person_id: "100033"
   crew:
+    - role: "business manager"
+      name: "Emmett R Callahan"
+      person_id: "30966"
     - role: "stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "Business Manager"
+      name: "Emmett R Callahan"
+      person_id: "30966"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -543,19 +555,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Emmett R Callahan |
-| Press Representative | Richard Maney |
 | Producer | Sid Luft, The Children's Asthma Research Institute and Hospital |
 | associate to the producer | Jack McClendon |
-| business manager | Emmett R Callahan |
-| press representative | Richard Maney |
 | producer | Sidney Luft |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Emmett R Callahan |
+| Press Representative | Richard Maney |
 | Stage Manager | Herman Shapiro |
+| business manager | Emmett R Callahan |
+| press representative | Richard Maney |
 | stage manager | Herman Shapiro |
 
 ## Orchestra

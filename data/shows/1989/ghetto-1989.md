@@ -359,9 +359,27 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "A Robert Scott"
       person_id: "319"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "circle in the square senior press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "company manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
+    - role: "associate company manager"
+      name: "William Schaeffer"
+      person_id: "111456"
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
@@ -371,6 +389,24 @@ people:
     - role: "Stage Manager"
       name: "A Robert Scott"
       person_id: "319"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "Company Manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "Associate Company Manager"
+      name: "Bill Schaeffer"
+      person_id: "pbp-billschaeffer"
+    - role: "Senior Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -600,27 +636,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Golden Group |
-| Associate Company Manager | Bill Schaeffer |
-| Casting | Hughes / Moss Casting |
-| Company Manager | Susan Elrod |
-| Press Representative | Leo Stern |
 | Producer | Circle in the Square |
-| Senior Press Agent | Merle Debuskey |
-| advertising | The Golden Group |
-| associate company manager | William Schaeffer |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| circle in the square senior press agent | Merle Debuskey |
-| company manager | Susan Elrod |
-| press representative | Leo Stern |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Associate Company Manager | Bill Schaeffer |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Susan Elrod |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Wm. Hare |
+| Senior Press Agent | Merle Debuskey |
 | Stage Manager | A Robert Scott |
+| advertising | The Golden Group |
+| associate company manager | William Schaeffer |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| circle in the square senior press agent | Merle Debuskey |
+| company manager | Susan Elrod |
+| press representative | Leo Stern |
 | production stage manager | Hare |
 | stage manager | A Robert Scott |
 

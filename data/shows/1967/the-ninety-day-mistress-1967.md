@@ -218,12 +218,24 @@ people:
     - role: "stage manager"
       name: "Norman Shelly"
       person_id: "85494"
+    - role: "press representative"
+      name: "Violet Welles"
+      person_id: "107733"
     - role: "Production Stage Manager"
       name: "Leonard Auerbach"
       person_id: "66337"
     - role: "Stage Manager"
       name: "Norman Shelly"
       person_id: "85494"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -373,18 +385,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Selma Leichtling |
-| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
 | Producer | David Wilde, George M. Steinbrenner III, James M Nederlander, Philip Rose |
 | associate producer | Selma Leichtling |
-| press representative | Violet Welles |
 | producer | David Wilde |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
 | Production Stage Manager | Leonard Auerbach |
 | Stage Manager | Norman Shelly |
+| press representative | Violet Welles |
 | production stage manager | Leonard Auerbach |
 | stage manager | Norman Shelly |
 

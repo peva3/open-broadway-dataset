@@ -220,6 +220,9 @@ people:
       name: "Cheryl Crawford"
       person_id: "17495"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "stage manager"
       name: "Paul Davis"
       person_id: "87542"
@@ -232,6 +235,12 @@ people:
     - role: "Stage Manager"
       name: "Clarence Stemler"
       person_id: "18656"
+    - role: "General Manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -400,10 +409,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Samuel H Schwartz |
-| Press Representative | Ben Washer |
 | Producer | Cheryl Crawford |
-| press representative | Ben Washer |
 | producer | Cheryl Crawford |
 | producer (by arrangement with) | Ltd. Angus Equities |
 | producer (in association with) | William Myers |
@@ -412,8 +418,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Samuel H Schwartz |
+| Press Representative | Ben Washer |
 | Production Manager | Billy Matthews |
 | Stage Manager | Clarence Stemler, Paul Davis |
+| press representative | Ben Washer |
 | stage manager | Paul Davis |
 
 ## Orchestra

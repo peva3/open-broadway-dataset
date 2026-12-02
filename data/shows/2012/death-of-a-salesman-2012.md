@@ -323,6 +323,30 @@ people:
     - role: "Stage Manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
+    - role: "Casting"
+      name: "Melcap Casting"
+      person_id: "78067"
+    - role: "Casting"
+      name: "Mele Nagler"
+      person_id: "78071"
+    - role: "Company Manager"
+      name: "Jennifer Hindman Kemp"
+      person_id: "54541"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Cello"
       performer: "Sarah Seiver"
@@ -876,10 +900,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
-| Casting | Melcap Casting, Mele Nagler |
-| Company Manager | Jennifer Hindman Kemp |
-| Press Representative | Aperture Public Relations, Chris Boneau, Jim Byk, Kelly Guiod |
 | Producer | Carl Moellenberg, Columbia Pictures, Eli Bush, Jean Doumanian, Jon B Platt, Merritt Forrest Baer, Roger Berlind, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stuart Thompson, Zeilinger Productions |
 | producer | Brian Zeilinger |
 
@@ -887,6 +907,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Casting | Melcap Casting, Mele Nagler |
+| Company Manager | Jennifer Hindman Kemp |
+| Press Representative | Aperture Public Relations, Chris Boneau, Jim Byk, Kelly Guiod |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Matthew Aaron Stern |
 

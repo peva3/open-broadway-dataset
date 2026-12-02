@@ -703,9 +703,21 @@ people:
       name: "The Royal Shakespeare Company"
       person_id: "pbp-theroyalshakespearecompany"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
     - role: "production stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "company manager"
+      name: "Robert H Wallner"
+      person_id: "94194"
     - role: "stage manager"
       name: "Sally Greenhut"
       person_id: "97926"
@@ -727,6 +739,36 @@ people:
     - role: "RSC Stage Manager"
       name: "Hilary Groves"
       person_id: "pbp-hilarygroves"
+    - role: "RSC Casting"
+      name: "Joyce Nettles"
+      person_id: "pbp-joycenettles"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Company Manager"
+      name: "Rob Wallner"
+      person_id: "93631"
+    - role: "RSC Company Manager"
+      name: "Harold Rogers"
+      person_id: "pbp-haroldrogers"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "General Press Representative"
+      name: "Becky Flora"
+      person_id: "8977"
+    - role: "General Press Representative"
+      name: "David LeShay"
+      person_id: "21971"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1120,18 +1162,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Company Manager | Rob Wallner |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| General Press Representative | Becky Flora, David LeShay, Joshua Ellis, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
 | Original Producer | The Royal Shakespeare Company |
 | Producer | Elizabeth I McCann, James M Nederlander, Nelle Nugent, The Shubert Organization |
-| RSC Casting | Joyce Nettles |
-| RSC Company Manager | Harold Rogers |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Robert H Wallner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Louise Weiner Ment |
 | producer | Nelle Nugent |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1140,9 +1172,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Rob Wallner |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Becky Flora, David LeShay, Joshua Ellis, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Robert Bennett |
+| RSC Casting | Joyce Nettles |
+| RSC Company Manager | Harold Rogers |
 | RSC Stage Manager | David Proctor, Hilary Groves, Michael Townsend, Simon Hooper |
 | Stage Manager | Sally Jacobs |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Robert H Wallner |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Louise Weiner Ment |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Sally Greenhut |
 

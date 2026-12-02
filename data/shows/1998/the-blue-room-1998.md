@@ -156,18 +156,48 @@ people:
       name: "The Donmar Warehouse"
       person_id: "103741"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "David Hyslop"
       person_id: "21874"
+    - role: "company manager"
+      name: "James Triner"
+      person_id: "52228"
     - role: "stage manager"
       name: "Sally J Jacobs"
       person_id: "97938"
+    - role: "general manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
     - role: "Production Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
     - role: "Stage Manager"
       name: "Sally Jacobs"
       person_id: "97939"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Company Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Jim Sapp"
+      person_id: "55552"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -407,16 +437,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | James Triner |
-| General Manager | Stuart Thompson Productions |
-| General Press Representative | Aperture Public Relations |
 | Original Producer | The Donmar Warehouse |
-| Press Representative | Adrian Bryan Brown, Jim Sapp, John Barlow |
 | Producer | ABC, Inc., Robert Fox, Roger Berlind, Scott Rudin, The Shubert Organization |
-| company manager | James Triner |
-| general manager | Stuart Thompson |
-| press representative | Boneau  Bryan Brown |
 | producer | Scott Rudin |
 | producer (original producer) | The Donmar Warehouse |
 
@@ -424,8 +446,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | James Triner |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jim Sapp, John Barlow |
 | Production Stage Manager | David Hyslop |
 | Stage Manager | Sally Jacobs |
+| company manager | James Triner |
+| general manager | Stuart Thompson |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | David Hyslop |
 | stage manager | Sally J Jacobs |
 

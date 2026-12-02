@@ -534,9 +534,21 @@ people:
     - role: "production stage manager"
       name: "D W Koehler"
       person_id: "20376"
+    - role: "nysf at lincoln center press representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "nysf press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "stage manager"
       name: "Michael Chambers"
       person_id: "78531"
+    - role: "nysf general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "nysf casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -546,6 +558,18 @@ people:
     - role: "Stage Manager"
       name: "Michael Chambers"
       person_id: "78531"
+    - role: "NYSF Casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "NYSF General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "NYSF Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "NYSF at Lincoln Center Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -748,25 +772,25 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard Gersten |
-| NYSF Casting | Rosemarie Tichler |
-| NYSF General Manager | Robert Kamlot |
-| NYSF Press Representative | Merle Debuskey |
-| NYSF at Lincoln Center Press Representative | Faith Geer |
 | Producer | New York Shakespeare Festival |
 | associate producer | Bernard Gersten |
-| nysf at lincoln center press representative | Faith Geer |
-| nysf casting | Rosemarie Tichler |
-| nysf general manager | Robert Kamlot |
-| nysf press representative | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| NYSF Casting | Rosemarie Tichler |
+| NYSF General Manager | Robert Kamlot |
+| NYSF Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| NYSF at Lincoln Center Press Representative | Faith Geer |
 | Production Stage Manager | D W Koehler |
 | Stage Manager | Michael Chambers |
+| nysf at lincoln center press representative | Faith Geer |
+| nysf casting | Rosemarie Tichler |
+| nysf general manager | Robert Kamlot |
+| nysf press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
 | production stage manager | D W Koehler |
 | stage manager | Michael Chambers |

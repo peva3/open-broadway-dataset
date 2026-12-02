@@ -184,6 +184,15 @@ people:
     - role: "Stage Manager"
       name: "Phillip Price"
       person_id: "pbp-phillipprice"
+    - role: "General Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "General Press Representative"
+      name: "Arlene Wolf"
+      person_id: "6589"
+    - role: "General Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -323,7 +332,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Arlene Wolf, Frank Goodman, Susan L Schulman |
 | Producer | Joseph Kipness, Lawrence Kasha, Orin Lehman |
 | producer | Orin Lehman |
 
@@ -331,6 +339,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Arlene Wolf, Frank Goodman, Susan L Schulman |
 | Production Stage Manager | Lanier Davis |
 | Stage Manager | David Marlow, Phillip Price |
 

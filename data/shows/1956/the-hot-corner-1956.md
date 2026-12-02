@@ -177,6 +177,15 @@ people:
     - role: "Stage Manager"
       name: "David Tucker"
       person_id: "pbp-davidtucker"
+    - role: "General Manager"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
+    - role: "General Press Representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "General Press Representative"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -315,8 +324,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | John H. Del Bondio |
-| General Press Representative | George Ross, Madelin Blitzstein |
 | Producer | Eleanore Saidenberg |
 | producer | Eleanore Saidenberg |
 
@@ -324,6 +331,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | John H. Del Bondio |
+| General Press Representative | George Ross, Madelin Blitzstein |
 | Stage Manager | David Tucker, Leonard Auerbach |
 | stage manager | Leonard Auerbach |
 

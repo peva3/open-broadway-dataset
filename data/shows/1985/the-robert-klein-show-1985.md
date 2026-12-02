@@ -72,12 +72,42 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Don Josephson"
+      person_id: "24001"
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "press representative"
+      name: "William Schelble"
+      person_id: "111459"
     - role: "Production Stage Manager"
       name: "Michael Ritchie"
       person_id: "79112"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Senior Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -201,23 +231,23 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Golden Group |
-| Casting | Hughes / Moss Casting |
-| Company Manager | William Conn |
-| Press Representative | William Schelble |
 | Producer | Circle in the Square |
-| Senior Press Agent | Merle Debuskey |
-| advertising | Don Josephson |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | William Conn |
-| press representative | William Schelble |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Golden Group |
+| Casting | Hughes / Moss Casting |
+| Company Manager | William Conn |
+| Press Representative | William Schelble |
 | Production Stage Manager | Michael Ritchie |
+| Senior Press Agent | Merle Debuskey |
+| advertising | Don Josephson |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | William Conn |
+| press representative | William Schelble |
 | production stage manager | Michael F Ritchie |
 
 ## Orchestra

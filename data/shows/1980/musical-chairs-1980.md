@@ -235,12 +235,51 @@ people:
     - role: "stage manager"
       name: "Douglas Walker"
       person_id: "25761"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "general manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "company manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
+    - role: "casting"
+      name: "Mary Jo Slater"
+      person_id: "75926"
+    - role: "advertising"
+      name: "Inc. William Hofstetter"
+      person_id: "110861"
     - role: "Stage Manager"
       name: "Douglas Walker"
       person_id: "25761"
     - role: "Production Stage Manager"
       name: "Douglas F Goodman"
       person_id: "25659"
+    - role: "Casting"
+      name: "Mary Jo Slater"
+      person_id: "75926"
+    - role: "General Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "Company Manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
+    - role: "Press Representative"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "Press Representative"
+      name: "Ben Morse"
+      person_id: "9261"
+    - role: "Advertising"
+      name: "Bill Hofstetter"
+      person_id: "11158"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -410,26 +449,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Bill Hofstetter |
-| Casting | Mary Jo Slater |
-| Company Manager | Malcolm Allen |
-| General Manager | Leonard A Mulhern |
-| General Press Representative | Jeffrey Richards Associates |
-| Press Representative | Ben Morse, C George Willard, Warren Knowlton |
 | Producer | Bert Stratford, Lesley Savage |
-| advertising | Inc. William Hofstetter |
-| casting | Mary Jo Slater |
-| company manager | Malcolm Allen |
-| general manager | Leonard A Mulhern |
-| general press representative | Jeffrey Richards Associates |
 | producer | Bert Stratford |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Bill Hofstetter |
+| Casting | Mary Jo Slater |
+| Company Manager | Malcolm Allen |
+| General Manager | Leonard A Mulhern |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Ben Morse, C George Willard, Warren Knowlton |
 | Production Stage Manager | Douglas F Goodman |
 | Stage Manager | Douglas Walker |
+| advertising | Inc. William Hofstetter |
+| casting | Mary Jo Slater |
+| company manager | Malcolm Allen |
+| general manager | Leonard A Mulhern |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Douglas F Goodman |
 | stage manager | Douglas Walker |
 

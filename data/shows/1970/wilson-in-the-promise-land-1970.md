@@ -267,9 +267,21 @@ people:
       name: "Trinity Square Repertory Company"
       person_id: "pbp-trinitysquarerepertorycompany"
   crew:
+    - role: "general manager"
+      name: "James Walsh"
+      person_id: "52272"
     - role: "Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "General Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -425,17 +437,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Alfred De Liagre, Jr. |
-| General Manager | James Walsh |
-| General Press Representative | Betty Lee Hunt Associates, Inc., Henry Luhrman |
 | Producer | The American National Theatre and Academy, Trinity Square Repertory Company |
-| general manager | James Walsh |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | James Walsh |
+| General Press Representative | Betty Lee Hunt Associates, Inc., Henry Luhrman |
 | Stage Manager | Franklin Keysar |
+| general manager | James Walsh |
 
 ## Orchestra
 

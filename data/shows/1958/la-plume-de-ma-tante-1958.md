@@ -626,15 +626,24 @@ people:
       name: "Joseph Kipness"
       person_id: "59728"
   crew:
+    - role: "company manager"
+      name: "Ben Boyar"
+      person_id: "9147"
     - role: "assistant stage manager"
       name: "Hal Halvorsen"
       person_id: "42897"
     - role: "stage manager"
       name: "Howard Stone"
       person_id: "47546"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Neil C Hartley"
       person_id: "84107"
@@ -647,6 +656,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Hal Halvorsen"
       person_id: "42897"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ruth Cage"
+      person_id: "97082"
   orchestra:
     - instrument: "bass"
       performer: "Aaron Juvelier"
@@ -1001,22 +1025,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Ben A Boyar |
-| General Manager | Jack Schlissel |
-| Press Representative | Frank Goodman, Ruth Cage, Seymour Krawitz |
 | Producer | David Merrick, Joseph Kipness |
-| company manager | Ben Boyar |
-| general manager | Jack Schlissel |
-| press representative | Seymour Krawitz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Hal Halvorsen |
+| Company Manager | Ben A Boyar |
+| General Manager | Jack Schlissel |
+| Press Representative | Frank Goodman, Ruth Cage, Seymour Krawitz |
 | Production Stage Manager | Neil C Hartley |
 | Stage Manager | Hal Halvorsen, Howard Stone |
 | assistant stage manager | Hal Halvorsen |
+| company manager | Ben Boyar |
+| general manager | Jack Schlissel |
+| press representative | Seymour Krawitz |
 | production stage manager | Neil Hartley |
 | stage manager | Howard Stone |
 

@@ -141,12 +141,21 @@ people:
       name: "Billy Rose"
       person_id: "pbp-billyrose"
   crew:
+    - role: "national press representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "business manager"
+      name: "Irving Cooper"
+      person_id: "48733"
     - role: "stage manager"
       name: "Lucia Victor"
       person_id: "69772"
     - role: "assistant stage manager"
       name: "Richard Grayson"
       person_id: "92775"
+    - role: "associate press representative"
+      name: "Robert Ullman"
+      person_id: "94916"
     - role: "Stage Manager"
       name: "Lucia Victor"
       person_id: "69772"
@@ -156,6 +165,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bob Ullman"
       person_id: "12171"
+    - role: "Business Manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "National Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -320,20 +335,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Irving Cooper |
-| National Press Representative | Bill Doll |
 | Producer | Billy Rose |
-| associate press representative | Robert Ullman |
-| business manager | Irving Cooper |
-| national press representative | Bill Doll |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bob Ullman, Richard Grayson |
+| Business Manager | Irving Cooper |
+| National Press Representative | Bill Doll |
 | Stage Manager | Lucia Victor |
 | assistant stage manager | Richard Grayson |
+| associate press representative | Robert Ullman |
+| business manager | Irving Cooper |
+| national press representative | Bill Doll |
 | stage manager | Lucia Victor |
 
 ## Orchestra

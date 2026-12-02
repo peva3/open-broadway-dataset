@@ -473,9 +473,27 @@ people:
       name: "Jan McArt's Cabaret Theatre"
       person_id: "pbp-janmcartscabarettheatre"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Elissa Meyers"
+      person_id: "29458"
+    - role: "advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
     - role: "assistant stage manager"
       name: "Michael A Clarke"
       person_id: "78401"
+    - role: "company manager"
+      name: "Richard Berg"
+      person_id: "92520"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "production stage manager"
       name: "Steven Ehrenberg"
       person_id: "101643"
@@ -491,6 +509,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael A Clarke"
       person_id: "78401"
+    - role: "Casting"
+      name: "Elissa Meyers"
+      person_id: "29458"
+    - role: "General Manager"
+      name: "George Elmer"
+      person_id: "38675"
+    - role: "Company Manager"
+      name: "Richard Berg"
+      person_id: "92520"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Representative"
+      name: "Robert H. Tompkins Company"
+      person_id: "pbp-roberthtompkinscompany"
+    - role: "Advertising"
+      name: "LeDonne &amp; Wilner"
+      person_id: "pbp-ledonneampwilner"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -700,24 +736,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
 | Associate Producer | Belle M Deitch |
-| Casting | Elissa Meyers |
-| Company Manager | Richard Berg |
 | Executive Producer | Karen Poindexter |
-| General Manager | George Elmer |
-| General Press Representative | Shirley+Herz+Associates |
 | Original Producer | Jan McArt's Cabaret Theatre |
-| Press Representative | Robert H. Tompkins Company |
 | Producer | Abe Hirschfeld, Jan McArt |
-| advertising | LeDonne  Wilner |
 | associate producer | Belle M Deitch |
-| casting | Elissa Meyers |
-| company manager | Richard Berg |
 | executive producer | Karen Poindexter |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Shirley+Herz+Associates |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Jan McArt |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -725,10 +749,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
 | Assistant Stage Manager | Michael A Clarke |
+| Casting | Elissa Meyers |
+| Company Manager | Richard Berg |
+| General Manager | George Elmer |
+| General Press Representative | Shirley+Herz+Associates |
+| Press Representative | Robert H. Tompkins Company |
 | Production Stage Manager | Steven Ehrenberg |
 | Stage Manager | Susan Whelan |
+| advertising | LeDonne  Wilner |
 | assistant stage manager | Michael A Clarke |
+| casting | Elissa Meyers |
+| company manager | Richard Berg |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Shirley+Herz+Associates |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Steven Ehrenberg |
 | stage manager | Susan Whelan |
 

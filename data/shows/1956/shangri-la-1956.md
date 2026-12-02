@@ -401,6 +401,9 @@ people:
       name: "Lawrence Carr"
       person_id: "65265"
   crew:
+    - role: "press representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
     - role: "production manager"
       name: "Robert Linden"
       person_id: "94425"
@@ -416,6 +419,18 @@ people:
     - role: "Stage Manager"
       name: "Duane Camp"
       person_id: "25859"
+    - role: "General Manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Press Representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -620,17 +635,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Ben F Stein |
-| Press Representative | Arthur Cantor, Gertrude Kirschner, Robert Ganshaw |
 | Producer | Lawrence Carr, Robert Fryer |
-| press representative | Robert Ganshaw |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ben F Stein |
+| Press Representative | Arthur Cantor, Gertrude Kirschner, Robert Ganshaw |
 | Production Manager | Robert Linden |
 | Stage Manager | Duane Camp, Ross Bowman |
+| press representative | Robert Ganshaw |
 | production manager | Robert Linden |
 | stage manager | Ross Bowman |
 

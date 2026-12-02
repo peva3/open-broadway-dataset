@@ -509,6 +509,15 @@ people:
       name: "Jillian Robbins"
       person_id: "55428"
   crew:
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Claire Burke"
+      person_id: "18327"
+    - role: "Casting"
+      name: "Kevin Metzger-Timson"
+      person_id: "pbp-kevinmetzgertimson"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
@@ -521,6 +530,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Adriana Guerrero"
       person_id: "pbp-adrianaguerrero"
+    - role: "General Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Company Manager"
+      name: "Kimberly Shaw"
+      person_id: "63863"
+    - role: "Associate Company Manager"
+      name: "Dylan Glen"
+      person_id: "pbp-dylanglen"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Kendall Edwards"
+      person_id: "pbp-kendalledwards"
+    - role: "Press Representative"
+      name: "Bailey Everett"
+      person_id: "pbp-baileyeverett"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Marketing"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Keyboard 2"
       performer: "Rick Hip Flores"
@@ -908,23 +950,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM, SpotCo |
-| Associate Company Manager | Dylan Glen |
-| Casting | Claire Burke, Kevin Metzger-Timson, The TRC Company |
 | Co-Producer | André and France Desmarais, James L Nederlander, Lynda Carter, Peter May, The Shubert Organization, Wendy Bingham Cox |
-| Company Manager | Kimberly Shaw |
 | Executive Producer | Jillian Robbins, John Johnson, Sue Wagner |
-| General Manager | Megan Curren |
-| General Press Representative | DKC/O&amp;M |
-| Marketing | RPM |
-| Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Producer | LW Entertainment, No Guarantees Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM, SpotCo |
 | Assistant Stage Manager | Adriana Guerrero, Alfredo Macias |
+| Associate Company Manager | Dylan Glen |
+| Casting | Claire Burke, Kevin Metzger-Timson, The TRC Company |
+| Company Manager | Kimberly Shaw |
+| General Manager | Megan Curren |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | RPM |
+| Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Production Stage Manager | Bonnie L Becker |
 | Stage Manager | Julie DeVore |
 

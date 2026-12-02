@@ -489,12 +489,24 @@ people:
     - role: "production stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "Production Stage Manager"
       name: "Jose Véga"
       person_id: "59334"
     - role: "Stage Manager"
       name: "Max Evans"
       person_id: "pbp-maxevans"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -693,16 +705,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson, Lee Solters, Leo Stern |
 | Producer | Lester Osterman Jr. |
-| press representative | Leo Stern |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters, Leo Stern |
 | Production Stage Manager | Jose Véga |
 | Stage Manager | Max Evans |
+| press representative | Leo Stern |
 | production stage manager | Jose Véga |
 
 ## Orchestra

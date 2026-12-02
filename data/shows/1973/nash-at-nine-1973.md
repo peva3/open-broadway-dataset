@@ -189,18 +189,45 @@ people:
       name: "Barbara Schwei"
       person_id: "8382"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press associate"
+      name: "Arlene Wolf"
+      person_id: "6589"
+    - role: "press representative"
+      name: "Frank Goodman"
+      person_id: "35496"
     - role: "production stage manager"
       name: "Janet Beroza"
       person_id: "52833"
     - role: "stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "general manager"
+      name: "Sherman Gross"
+      person_id: "99789"
     - role: "Production Stage Manager"
       name: "Janet Beroza"
       person_id: "52833"
     - role: "Stage Manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "General Manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Associate"
+      name: "Arlene Wolf"
+      person_id: "6589"
+    - role: "Press Associate"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -344,15 +371,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| General Manager | Sherman Gross |
-| Press Associate | Arlene Wolf, Susan L Schulman |
-| Press Representative | Frank Goodman |
 | Producer | Barbara Schwei, Les Schecter |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Sherman Gross |
-| press associate | Arlene Wolf |
-| press representative | Frank Goodman |
 | producer | Barbara Schwei |
 | producer (in association with) | Arnold Levy |
 
@@ -360,8 +379,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | Sherman Gross |
+| Press Associate | Arlene Wolf, Susan L Schulman |
+| Press Representative | Frank Goodman |
 | Production Stage Manager | Janet Beroza |
 | Stage Manager | Mary Porter Hall |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Sherman Gross |
+| press associate | Arlene Wolf |
+| press representative | Frank Goodman |
 | production stage manager | Janet Beroza |
 | stage manager | Mary Porter Hall |
 

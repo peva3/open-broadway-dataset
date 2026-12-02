@@ -154,6 +154,9 @@ people:
       name: "Morris Jacobs"
       person_id: "81864"
   crew:
+    - role: "business manager"
+      name: "Maurice Winters"
+      person_id: "77252"
     - role: "stage manager"
       name: "Steven Meyer"
       person_id: "101689"
@@ -163,6 +166,9 @@ people:
     - role: "Stage Manager"
       name: "Steven Meyer"
       person_id: "101689"
+    - role: "Business Manager"
+      name: "Maurice Winters"
+      person_id: "77252"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -307,9 +313,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Maurice Winters |
 | Producer | Morris Jacobs |
-| business manager | Maurice Winters |
 | producer | Morris Jacobs |
 | producer (in association with) | Jerome Whyte |
 
@@ -317,7 +321,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Maurice Winters |
 | Stage Manager | Randall Brooks, Steven Meyer |
+| business manager | Maurice Winters |
 | stage manager | Steven Meyer |
 
 ## Orchestra

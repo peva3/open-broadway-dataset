@@ -465,9 +465,18 @@ people:
     - role: "assistant stage manager"
       name: "James Frasher"
       person_id: "51529"
+    - role: "press representative"
+      name: "Joe Wolhandler Associates"
+      person_id: "56554"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
@@ -480,6 +489,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Frasher"
       person_id: "51529"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Press"
+      name: "Joe Wolhandler"
+      person_id: "56553"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -680,25 +698,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
 | Associate Producer | Merle D King |
-| General Manager | Victor Samrock |
-| Press | Joe Wolhandler |
 | Producer | Jonathan Conrow, The Theatre Guild |
-| advertising | Lawrence Weiner And Associates |
 | associate producer | Merle D King |
-| general manager | Victor Samrock |
-| press representative | Joe Wolhandler Associates |
 | producer | Guild |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | James Frasher |
+| General Manager | Victor Samrock |
+| Press | Joe Wolhandler |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Marnel Sumner |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | James Frasher |
+| general manager | Victor Samrock |
+| press representative | Joe Wolhandler Associates |
 | production stage manager | William Dodds |
 | stage manager | Marnel Sumner |
 

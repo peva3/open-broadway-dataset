@@ -135,12 +135,24 @@ people:
       name: "Joseph Verner Reed"
       person_id: "60079"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "general manager"
+      name: "Nicholas Holde"
+      person_id: "84576"
     - role: "stage manager"
       name: "Richard Menefee"
       person_id: "92982"
     - role: "Stage Manager"
       name: "Richard Menefee"
       person_id: "92982"
+    - role: "General Manager"
+      name: "Nicholas Holde"
+      person_id: "84576"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -273,18 +285,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Nicholas Holde |
-| Press Representative | Bernard Simon |
 | Producer | Joseph Verner Reed, Kenneth MacGowan |
-| general manager | Nicholas Holde |
-| press representative | Bernard Simon |
 | producer | Joseph Verner Reed |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Nicholas Holde |
+| Press Representative | Bernard Simon |
 | Stage Manager | Richard Menefee |
+| general manager | Nicholas Holde |
+| press representative | Bernard Simon |
 | stage manager | Richard Menefee |
 
 ## Orchestra

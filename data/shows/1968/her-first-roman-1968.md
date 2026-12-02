@@ -485,6 +485,9 @@ people:
       name: "Henry Fownes"
       person_id: "46126"
   crew:
+    - role: "press representative"
+      name: "Carl Samrock"
+      person_id: "14373"
     - role: "stage manager"
       name: "Ellen Wittman"
       person_id: "30026"
@@ -500,6 +503,12 @@ people:
     - role: "Stage Manager"
       name: "Ellen Wittman"
       person_id: "30026"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Carl Samrock"
+      person_id: "14373"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -696,9 +705,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Carl Samrock, Max Eisen |
 | Producer | Henry Fownes, Joseph Cates |
-| press representative | Carl Samrock |
 | producer | Henry Fownes |
 | producer (in association with) | Seven Arts Corp |
 
@@ -706,8 +713,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Carl Samrock, Max Eisen |
 | Production Manager | Tom Porter |
 | Stage Manager | Ellen Wittman, George Rondo |
+| press representative | Carl Samrock |
 | production manager | Tom Porter |
 | stage manager | Ellen Wittman |
 

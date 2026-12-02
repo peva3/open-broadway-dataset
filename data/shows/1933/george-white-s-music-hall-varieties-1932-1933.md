@@ -469,6 +469,9 @@ people:
     - role: "Stage Manager"
       name: "Joseph Vitale"
       person_id: "60081"
+    - role: "General Manager"
+      name: "Al Lee"
+      person_id: "pbp-allee"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -779,7 +782,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Al Lee |
 | Producer | George White |
 | producer | George White |
 
@@ -787,6 +789,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Al Lee |
 | Stage Manager | Joseph Vitale |
 
 ## Orchestra

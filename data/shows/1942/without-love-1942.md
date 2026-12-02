@@ -157,9 +157,18 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "press associate"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "company manager"
+      name: "Harry Essex"
+      person_id: "43945"
     - role: "assistant stage manager"
       name: "Hugh Franklin"
       person_id: "47666"
+    - role: "press representative"
+      name: "Joseph Heidt"
+      person_id: "59664"
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
@@ -169,6 +178,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Hugh Franklin"
       person_id: "47666"
+    - role: "Company Manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "Press Representative"
+      name: "Joseph Heidt"
+      person_id: "90523"
+    - role: "Press Associate"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,13 +329,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harry Essex |
-| Press Associate | Ben Kornzweig |
-| Press Representative | Joseph Heidt |
 | Producer | The Theatre Guild |
-| company manager | Harry Essex |
-| press associate | Ben Kornzweig |
-| press representative | Joseph Heidt |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -325,8 +337,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Hugh Franklin |
+| Company Manager | Harry Essex |
+| Press Associate | Ben Kornzweig |
+| Press Representative | Joseph Heidt |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Hugh Franklin |
+| company manager | Harry Essex |
+| press associate | Ben Kornzweig |
+| press representative | Joseph Heidt |
 | stage manager | Karl Nielsen |
 
 ## Orchestra

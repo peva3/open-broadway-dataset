@@ -556,6 +556,12 @@ people:
       name: "New York City Center"
       person_id: "pbp-newyorkcitycenter"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
     - role: "Production Stage Manager"
       name: "Justin Scribner"
       person_id: "61599"
@@ -568,6 +574,42 @@ people:
     - role: "Production Props"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "General Manager"
+      name: "ShowTown Theatricals"
+      person_id: "pbp-showtowntheatricals"
+    - role: "General Manager"
+      name: "Samuel Dallas"
+      person_id: "pbp-samueldallas"
+    - role: "General Manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "Assistant General Manager"
+      name: "Jessica Morrow"
+      person_id: "pbp-jessicamorrow"
+    - role: "Company Manager"
+      name: "Joel Glassman"
+      person_id: "pbp-joelglassman"
+    - role: "Assistant Company Manager"
+      name: "Westin Hicks"
+      person_id: "pbp-westinhicks"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Amanda Meyer"
+      person_id: "pbp-amandameyer"
+    - role: "Press Representative"
+      name: "Ellie Detweiler"
+      person_id: "pbp-elliedetweiler"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Piano"
       performer: "Andrew Resnick"
@@ -1237,22 +1279,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Westin Hicks |
-| Assistant General Manager | Jessica Morrow |
-| Casting | Craig Burns, The Telsey Office |
 | Co-Producer | 42nd.Club, Ahava 72 Productions, Alex Levy, At Rise Creative, Benjamin Simpson, Brian &amp; Nick Ginsberg, Caiola Jenen Productions, Chutzpah Productions, Coles Achilles, Creative Partners Productions, Cynthia Stroum, Eric and Marsi Gardiner, Erica Lynn Schwartz, Fakston Productions, Federman Batchelder, Interscope &amp; Immersive Records, John Gore Organization, Kevin Ryan, Level Forward, Marcia Goldberg, Nathan Vernon, New York City Center, Pencil Factory Productions, Renard Lynch, Robin Merrie, Roth-Manella Productions, Rubin Stuckelman, Runyonland Sussman, Ruth &amp; Stephen Hendel, The Andryc Brothers, The Array, Tom Tuft, deRoy Brunish Productions |
-| Company Manager | Joel Glassman |
-| General Manager | Nathan Gehan, Samuel Dallas, ShowTown Theatricals |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Amanda Meyer, Ellie Detweiler, Rick Miramontez |
 | Producer | ATG Entertainment, Bee Carrozzini, Kristin Caskey, Mike Isaacson, Seaview |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Westin Hicks |
+| Assistant General Manager | Jessica Morrow |
 | Assistant Stage Manager | Anita Shastri |
+| Casting | Craig Burns, The Telsey Office |
+| Company Manager | Joel Glassman |
+| General Manager | Nathan Gehan, Samuel Dallas, ShowTown Theatricals |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Amanda Meyer, Ellie Detweiler, Rick Miramontez |
 | Production Props | Ray Wetmore |
 | Production Stage Manager | Justin Scribner |
 | Stage Manager | Sarah G. Harris |

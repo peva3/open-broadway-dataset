@@ -525,6 +525,12 @@ people:
       name: "We R Broadway Artists Alliance"
       person_id: "pbp-werbroadwayartistsalliance"
   crew:
+    - role: "Casting"
+      name: "Hardt Casting"
+      person_id: "pbp-hardtcasting"
+    - role: "Casting"
+      name: "Paul Hardt"
+      person_id: "pbp-paulhardt"
     - role: "Production Manager"
       name: "Resolution Productions"
       person_id: "pbp-resolutionproductions"
@@ -546,6 +552,42 @@ people:
     - role: "Production Props"
       name: "Dan Brown"
       person_id: "pbp-danbrown"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Associate General Manager"
+      name: "Susie Brant"
+      person_id: "pbp-susiebrant"
+    - role: "Company Manager"
+      name: "Roseanna Sharrow"
+      person_id: "pbp-roseannasharrow"
+    - role: "Assistant Company Manager"
+      name: "Brandon Gloster"
+      person_id: "pbp-brandongloster"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Macy Sullivan"
+      person_id: "pbp-macysullivan"
+    - role: "Press Representative"
+      name: "Maura Consedine"
+      person_id: "pbp-mauraconsedine"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Marketing"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Assistant Company Manager"
+      name: "Weiyi Liang"
+      person_id: "pbp-weiyiliang"
   orchestra:
     - instrument: "Keyboard"
       performer: "Ben Cohn"
@@ -937,23 +979,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
-| Assistant Company Manager | Brandon Gloster, Weiyi Liang |
-| Associate General Manager | Susie Brant |
-| Casting | Hardt Casting, Paul Hardt |
-| Company Manager | Roseanna Sharrow |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Vivacity Media Group |
-| Marketing | RPM |
 | Music Producer | Matt Stine |
-| Press Representative | Leslie Papa, Macy Sullivan, Maura Consedine, Whitney Holden Gore |
 | Producer | Abrams Corr, Adam Cohen, Archer Entertainment, Barbey Girl Productions, Beth W. Newburger, Boardman Cannova Productions, Chunsoo Shin, Cliff Bleszinski, Crossroads Live, Curt Cronin, Gilbert Family, Gleklen Family Productions, Goldman Family, Grove Entertainment, Henry R. Muñoz III, Hunter Arnold, Independent Presenters Network/Albert Nocciolino, James L Nederlander, John Gore Organization, John Joseph, John Paterakis, Kayla Greenspan, LD Entertainment, Levine Wright Haffner, Marla McNally Phillips, Peter May, Randy Pitchford, Rosen Family, Schroeder Shapiro Productions, Stage Entertainment, Stella La Rue, Stewart F. Lane/Bonnie Comley, Tenenbaum Mindlin Manhan, The Shubert Organization, We R Broadway Artists Alliance |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Assistant Company Manager | Brandon Gloster, Weiyi Liang |
 | Assistant Stage Manager | Ana M Garcia, Katie Kennedy |
+| Associate General Manager | Susie Brant |
+| Casting | Hardt Casting, Paul Hardt |
+| Company Manager | Roseanna Sharrow |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Vivacity Media Group |
+| Marketing | RPM |
+| Press Representative | Leslie Papa, Macy Sullivan, Maura Consedine, Whitney Holden Gore |
 | Production Manager | Matt Marsden, Resolution Productions |
 | Production Props | Dan Brown |
 | Production Stage Manager | Jennifer Rae Moore |

@@ -382,6 +382,9 @@ people:
     - role: "assistant stage manager"
       name: "Donald Keyes"
       person_id: "24292"
+    - role: "press representative"
+      name: "Mary Ward"
+      person_id: "76325"
     - role: "stage manager"
       name: "Thelma Chandler"
       person_id: "104016"
@@ -397,6 +400,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cavada Humphrey"
       person_id: "15536"
+    - role: "Press Representative"
+      name: "Mary Ward"
+      person_id: "76325"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -567,9 +573,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Mary Ward |
 | Producer | Civic Repertory Theatre, Inc. |
-| press representative | Mary Ward |
 | producer | Civic Repertory Company |
 
 ## Stage Crew
@@ -577,8 +581,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Cavada Humphrey, Donald Keyes |
+| Press Representative | Mary Ward |
 | Stage Manager | Emery Battis, Thelma Chandler |
 | assistant stage manager | Donald Keyes |
+| press representative | Mary Ward |
 | stage manager | Thelma Chandler |
 
 ## Orchestra

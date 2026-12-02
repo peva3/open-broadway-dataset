@@ -310,12 +310,66 @@ people:
       name: "One Community"
       person_id: "pbp-onecommunity"
   crew:
+    - role: "Casting"
+      name: "Calleri Jensen Davis"
+      person_id: "pbp-callerijensendavis"
+    - role: "Casting"
+      name: "Erica Jensen"
+      person_id: "pbp-ericajensen"
+    - role: "Public Theater Casting"
+      name: "Kate Murray"
+      person_id: "pbp-katemurray"
+    - role: "Public Theater Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
     - role: "Production Stage Manager"
       name: "Bernita Robinson"
       person_id: "9805"
     - role: "Assistant Stage Manager"
       name: "lark hackshaw"
       person_id: "pbp-larkhackshaw"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Associate General Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Lilly Claar"
+      person_id: "pbp-lillyclaar"
+    - role: "Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Nina Chae-Gordon"
+      person_id: "pbp-ninachaegordon"
+    - role: "Cultural Press"
+      name: "Cheryl Duncan &amp; Company"
+      person_id: "pbp-cherylduncanampcompany"
+    - role: "Press Representative"
+      name: "Alimah Boyd"
+      person_id: "pbp-alimahboyd"
+    - role: "Press Representative"
+      name: "Cheryl Duncan"
+      person_id: "pbp-cherylduncan"
+    - role: "Advertising and Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Diversity Marketing"
+      name: "REALEMN Productions"
+      person_id: "pbp-realemnproductions"
   orchestra:
     - instrument: "Electric Keyboard"
       performer: "Noriko Sunamoto"
@@ -829,10 +883,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Co-Producer | Angelina Fiordellisi / Caiola Productions, Audible, Dale Franzen, Dennis Grimaldi, Ellen Ferguson and Vivian Phillips, Grace Nordhoff / Mickalene Thomas, Hunter Arnold, One Community, Terry Nardozzi and Tracey Knight Narang, Valencia Yearwood, Willette &amp; Manny Klausner |
+| Producer | Kenneth Teaton, Nelle Nugent, Ron Simons, The Public Theater |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising and Marketing | AKA |
+| Assistant Stage Manager | lark hackshaw |
 | Associate General Manager | Edward J Nelson |
 | Casting | Calleri Jensen Davis, Erica Jensen |
-| Co-Producer | Angelina Fiordellisi / Caiola Productions, Audible, Dale Franzen, Dennis Grimaldi, Ellen Ferguson and Vivian Phillips, Grace Nordhoff / Mickalene Thomas, Hunter Arnold, One Community, Terry Nardozzi and Tracey Knight Narang, Valencia Yearwood, Willette &amp; Manny Klausner |
 | Company Manager | Lizbeth Cone |
 | Cultural Press | Cheryl Duncan &amp; Company |
 | Digital Marketing | Situation Interactive |
@@ -840,15 +901,8 @@ No guest appearances recorded.
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alimah Boyd, Cheryl Duncan, Kelly Stotmeister, Lilly Claar, Matt Polk, Nina Chae-Gordon |
-| Producer | Kenneth Teaton, Nelle Nugent, Ron Simons, The Public Theater |
-| Public Theater Casting | Heidi Griffiths, Kate Murray |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | lark hackshaw |
 | Production Stage Manager | Bernita Robinson |
+| Public Theater Casting | Heidi Griffiths, Kate Murray |
 
 ## Orchestra
 

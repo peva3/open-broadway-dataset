@@ -201,18 +201,48 @@ people:
       name: "Fred Walker"
       person_id: "36696"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "general manager"
+      name: "James Walsh"
+      person_id: "52272"
     - role: "production stage manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "general press representative"
+      name: "Louise Ment"
+      person_id: "69553"
+    - role: "company manager"
+      name: "Sheila R Phillips"
+      person_id: "99651"
     - role: "Production Stage Manager"
       name: "Joe Lorden"
       person_id: "56387"
     - role: "Stage Manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Company Manager"
+      name: "Sheila R Phillips"
+      person_id: "99651"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra:
     - instrument: "bass - lena's trio"
       performer: "Bob Cranshaw"
@@ -468,15 +498,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Company Manager | Sheila R Phillips |
-| General Manager | James Walsh |
-| General Press Representative | Joshua Ellis, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
 | Producer | Fred Walker, James M Nederlander, Michael Frazier |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Sheila R Phillips |
-| general manager | James Walsh |
-| general press representative | Louise Ment |
 | producer | Fred Walker |
 | producer (in association with) | Sherman Sneed |
 
@@ -484,8 +506,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Sheila R Phillips |
+| General Manager | James Walsh |
+| General Press Representative | Joshua Ellis, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Sheila R Phillips |
+| general manager | James Walsh |
+| general press representative | Louise Ment |
 | production stage manager | Joe Lorden |
 | stage manager | Jack Gianino |
 

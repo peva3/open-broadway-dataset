@@ -651,9 +651,24 @@ people:
       name: "Gary Gunas"
       person_id: "37708"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Dave Clemmons"
+      person_id: "21395"
+    - role: "associate general manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "associate company manager"
+      name: "Elie Landau"
+      person_id: "29318"
     - role: "assistant stage manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "marketing"
+      name: "Norman Zagier"
+      person_id: "85530"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -669,6 +684,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "Casting"
+      name: "Dave Clemmons"
+      person_id: "21395"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "Associate Company Manager"
+      name: "Elie Landau"
+      person_id: "29318"
+    - role: "Press Representative"
+      name: "Norman Zagier"
+      person_id: "85530"
+    - role: "Marketing"
+      name: "Norman Zagier"
+      person_id: "85530"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "trumpet"
       performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1311,33 +1347,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Elie Landau |
 | Associate Producer | Chris Edgecomb, I. W. Marks, Michael Skipper |
-| Casting | Dave Clemmons |
-| Company Manager | David Auster |
 | Executive Producer | Gary Gunas, PACE Theatrical Group, Inc. |
-| General Manager | 101 Productions, Ltd. |
-| Marketing | Norman Zagier |
-| Press Representative | Norman Zagier |
 | Producer | Bomurwil Productions, Clear Channel Entertainment, Jujamcyn Theaters, Kathleen Raitt, PACE Theatrical Group, Inc., Pierre Cossette |
-| associate company manager | Elie Landau |
-| associate general manager | David Auster |
 | associate producer | Michael Skipper |
-| casting | Dave Clemmons |
 | executive producer | Gary Gunas |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Norman Zagier |
 | producer | Kathleen Raitt |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Jason Brouillard |
+| Associate Company Manager | Elie Landau |
+| Casting | Dave Clemmons |
+| Company Manager | David Auster |
+| General Manager | 101 Productions, Ltd. |
+| Marketing | Norman Zagier |
+| Press Representative | Norman Zagier |
 | Production Manager | Peter Fulbright |
 | Stage Manager | Rick Steiger |
 | assistant stage manager | Jason Brouillard |
+| associate company manager | Elie Landau |
+| associate general manager | David Auster |
+| casting | Dave Clemmons |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Norman Zagier |
 | production manager | Peter Fulbright |
 | stage manager | Rick Steiger |
 

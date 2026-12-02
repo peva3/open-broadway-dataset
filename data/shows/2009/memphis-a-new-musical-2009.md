@@ -336,18 +336,39 @@ people:
       name: "Richard Winkler"
       person_id: "93268"
   crew:
+    - role: "general manager"
+      name: "Alchemy Production Group"
+      person_id: "2346"
+    - role: "marketing"
+      name: "Anne Rippey"
+      person_id: "5904"
     - role: "production stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
     - role: "stage manager"
       name: "Gary Mickelson"
       person_id: "37743"
     - role: "assistant stage manager"
       name: "Janet Takami"
       person_id: "52955"
+    - role: "company manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "associate company manager"
+      name: "Tegan Meyer"
+      person_id: "103374"
+    - role: "general press representative"
+      name: "The Hartman Group"
+      person_id: "103794"
   orchestra:
     - instrument: "drums"
       performer: "Clayton Craddock"
@@ -674,14 +695,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Inc. Spotco |
-| associate company manager | Tegan Meyer |
 | associate producer | Matt Murphy |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Jim Brandeberry |
-| general manager | Alchemy Production Group |
-| general press representative | The Hartman Group |
-| marketing | Anne Rippey |
 | producer | Richard Winkler |
 | producer (in association with) | Jocko Productions |
 | producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -690,7 +704,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| advertising | Inc. Spotco |
 | assistant stage manager | Janet Takami |
+| associate company manager | Tegan Meyer |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Jim Brandeberry |
+| general manager | Alchemy Production Group |
+| general press representative | The Hartman Group |
+| marketing | Anne Rippey |
 | production manager | Juniper Street Productions |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Gary Mickelson |

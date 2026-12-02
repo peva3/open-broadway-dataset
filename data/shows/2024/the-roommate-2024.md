@@ -237,6 +237,12 @@ people:
       name: "Andy Drachenberg"
       person_id: "pbp-andydrachenberg"
   crew:
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "Casting"
+      name: "C12 Casting"
+      person_id: "pbp-c12casting"
     - role: "Production Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -246,6 +252,33 @@ people:
     - role: "Production Properties"
       name: "Christopher Kavanah"
       person_id: "pbp-christopherkavanah"
+    - role: "General Manager"
+      name: "Wagner Johnson Productions"
+      person_id: "pbp-wagnerjohnsonproductions"
+    - role: "General Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Associate General Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "Company Manager"
+      name: "Chandler Jez"
+      person_id: "pbp-chandlerjez"
+    - role: "Assistant Company Manager"
+      name: "Beatriz Westby"
+      person_id: "pbp-beatrizwestby"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Ellie Detweiler"
+      person_id: "pbp-elliedetweiler"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -510,22 +543,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Beatriz Westby |
-| Associate General Manager | Celina Lam |
-| Casting | C12 Casting, Stephen Kopel |
 | Co-Producer | At Rise Creative, Bob Boyett, Bruce Robert Harris and Jack W. Batman, Catherine Schreiber, Chuchu Nwagu, Denoff-Slotkin Roomies, George Strus &amp; Adam Cohen, Gina P. Johnson, John Gore Organization, Marc Routh, Margot Astrachan, Mary Whalen, Megan P. Fitzgerald, Michael Graf, Michael Patrick &amp; Paul Gavriani, Nederlander Presentations Inc, Ostar Productions, Reade St. Productions, Richard Frankel, Stephen Gabriel/Ira Pittelman, Steven Baruch, Ted &amp; Richard Liebowitz, The Shubert Organization, Thoelke/Gaspari, Thomas Kranz, Thomas Toce, Tom Viertel, Willette &amp; Manny Klausner |
-| Company Manager | Chandler Jez |
 | Digital Content Producer | And That's Strategy, Andy Drachenberg, Katharine Quinn |
 | Executive Producer | Jillian Robbins, John Johnson, Sue Wagner, Zachary Baer |
-| General Manager | Megan Curren, Wagner Johnson Productions |
-| Press Representative | Ellie Detweiler, Marie Bshara, Rick Miramontez |
 | Producer | Chris Harper, Kenneth Teaton, Nelle Nugent |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Beatriz Westby |
+| Associate General Manager | Celina Lam |
+| Casting | C12 Casting, Stephen Kopel |
+| Company Manager | Chandler Jez |
+| General Manager | Megan Curren, Wagner Johnson Productions |
+| Press Representative | Ellie Detweiler, Marie Bshara, Rick Miramontez |
 | Production Properties | Christopher Kavanah |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Kelly A Martindale |

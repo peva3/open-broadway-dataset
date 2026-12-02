@@ -109,9 +109,24 @@ people:
       person_id: "96954"
   producers: []
   crew:
+    - role: "general manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "company manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "general press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -349,6 +364,10 @@ No guest appearances recorded.
 
 ## Producing and Management
 
+No producing and management credits recorded.
+
+## Stage Crew
+
 | Role | Person |
 | --- | --- |
 | advertising | Inc. Serino Coyne |
@@ -356,11 +375,6 @@ No guest appearances recorded.
 | company manager | Matthew Markoff |
 | general manager | Adam Siegel |
 | general press representative | Philip+Rinaldi+Publicity |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
 | production stage manager | Roy Harris |
 
 ## Orchestra

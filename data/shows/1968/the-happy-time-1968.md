@@ -606,9 +606,27 @@ people:
     - role: "production stage manager"
       name: "Bob Bernard"
       person_id: "11934"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "company manager"
+      name: "Fred Cuneo"
+      person_id: "36365"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "stage manager"
       name: "Jeff Chambers"
       person_id: "54153"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - role: "production manager"
       name: "Michael Thoma"
       person_id: "79226"
@@ -621,6 +639,30 @@ people:
     - role: "Stage Manager"
       name: "Jeff Chambers"
       person_id: "54153"
+    - role: "Casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Fred Cuneo"
+      person_id: "36365"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1025,30 +1067,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Associate Producer | Samuel Liff |
-| Casting | Michael Shurtleff |
-| Company Manager | Fred Cuneo |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | David Powers |
 | Producer | David Merrick |
-| advertising | Fred Golden |
 | associate producer | Samuel Liff |
-| casting | Michael Shurtleff |
-| company manager | Fred Cuneo |
-| general manager | Jack Schlissel |
-| general press representative | Lee Solters |
-| press representative | David Powers |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Casting | Michael Shurtleff |
+| Company Manager | Fred Cuneo |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
 | Production Manager | Michael Thoma |
 | Production Stage Manager | Bob D Bernard |
 | Stage Manager | Jeff Chambers |
+| advertising | Fred Golden |
+| casting | Michael Shurtleff |
+| company manager | Fred Cuneo |
+| general manager | Jack Schlissel |
+| general press representative | Lee Solters |
+| press representative | David Powers |
 | production manager | Michael Thoma |
 | production stage manager | Bob Bernard |
 | stage manager | Jeff Chambers |

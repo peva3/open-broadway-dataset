@@ -260,15 +260,27 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
+    - role: "press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
     - role: "stage manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "assistant stage manager"
       name: "Lesley Hunt"
       person_id: "66623"
+    - role: "general manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -278,6 +290,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lesley Hunt"
       person_id: "66623"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "Assistant Stage Manager"
       name: "Hilary Beckett"
       person_id: "46950"
@@ -596,15 +620,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Casting | Terry Fay |
-| General Manager | Oscar E Olesen |
-| Press Representative | Barry Hyams |
 | Producer | Robert Whitehead, Roger L Stevens |
-| advertising | Lawrence Weiner And Associates |
-| casting | Terry Fay |
-| general manager | Oscar Olesen |
-| press representative | Barry Hyams |
 | producer | Robert Whitehead |
 | producer (by arrangement with) | Ltd. H.m. Tennent |
 
@@ -612,10 +628,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Hilary Beckett, Lesley Hunt |
+| Casting | Terry Fay |
+| General Manager | Oscar E Olesen |
+| Press Representative | Barry Hyams |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Howard Fischer |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Lesley Hunt |
+| casting | Terry Fay |
+| general manager | Oscar Olesen |
+| press representative | Barry Hyams |
 | production stage manager | Frederic de Wilde |
 | stage manager | Howard Fischer |
 

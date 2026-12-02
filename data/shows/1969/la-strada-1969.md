@@ -446,6 +446,12 @@ people:
     - role: "Stage Manager"
       name: "William Callan"
       person_id: "110349"
+    - role: "General Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "General Press Representative"
+      name: "Les Schecter"
+      person_id: "66609"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -635,7 +641,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Frank Goodman, Les Schecter |
 | Producer | Canyon Prods., Charles K. Peck Jr. |
 | producer | Canyon Productions |
 
@@ -643,6 +648,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Frank Goodman, Les Schecter |
 | Production Stage Manager | Terence J. Little |
 | Stage Manager | William Callan |
 

@@ -200,6 +200,9 @@ people:
       name: "Irving Squires"
       person_id: "48807"
   crew:
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "production stage manager"
       name: "Richard Blofson"
       person_id: "92533"
@@ -209,6 +212,9 @@ people:
     - role: "Stage Manager"
       name: "William Woodman"
       person_id: "111725"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -352,17 +358,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson |
 | Producer | Ben Frye, Irving Squires |
-| press representative | Harvey B Sabinson |
 | producer | Irving Squires |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson |
 | Production Stage Manager | Richard Blofson |
 | Stage Manager | William Woodman |
+| press representative | Harvey B Sabinson |
 | production stage manager | Richard Blofson |
 
 ## Orchestra

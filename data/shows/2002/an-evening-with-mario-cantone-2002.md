@@ -88,7 +88,13 @@ people:
     - role: "Producer"
       name: "Jonathan Burkhart"
       person_id: "59105"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Jason P McLaughlin"
+      person_id: "53170"
+    - role: "General Manager"
+      name: "Jason P McLaughlin"
+      person_id: "53170"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -132,7 +138,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -217,14 +222,15 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Jason P McLaughlin |
 | Producer | Jonathan Burkhart |
-| general manager | Jason P McLaughlin |
 | producer | Jonathan Burkhart |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Jason P McLaughlin |
+| general manager | Jason P McLaughlin |
 
 ## Orchestra
 
@@ -264,7 +270,6 @@ An Evening with Mario Cantone played 2 performances May 19-20, 2002 and 2 perfor
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

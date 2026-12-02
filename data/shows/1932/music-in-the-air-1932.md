@@ -928,9 +928,15 @@ people:
     - role: "assistant stage manager"
       name: "Archie Thomson"
       person_id: "6488"
+    - role: "press representative"
+      name: "Charles Washburn"
+      person_id: "17126"
     - role: "stage manager"
       name: "Frank Coletti"
       person_id: "35308"
+    - role: "general manager"
+      name: "Nick Holde"
+      person_id: "84668"
     - role: "Assistant Stage Manager"
       name: "Frank Dobert"
       person_id: "35391"
@@ -940,6 +946,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Archie Thomson"
       person_id: "6488"
+    - role: "General Manager"
+      name: "Nick Holde"
+      person_id: "84668"
+    - role: "Press Representative"
+      name: "Charles Washburn"
+      person_id: "17126"
   orchestra:
     - instrument: "Basso/Choral Society"
       performer: "Frank Dobert"
@@ -1262,19 +1274,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Nick Holde |
-| Press Representative | Charles Washburn |
 | Producer | A C Blumenthal, Peggy Fears |
-| general manager | Nick Holde |
-| press representative | Charles Washburn |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Archie Thomson, Frank Dobert |
+| General Manager | Nick Holde |
+| Press Representative | Charles Washburn |
 | Stage Manager | Frank Coletti |
 | assistant stage manager | Archie Thomson |
+| general manager | Nick Holde |
+| press representative | Charles Washburn |
 | stage manager | Frank Coletti |
 
 ## Orchestra

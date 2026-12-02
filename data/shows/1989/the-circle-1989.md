@@ -184,9 +184,21 @@ people:
     - role: "assistant stage manager"
       name: "Hugh A Rose"
       person_id: "47633"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "stage manager"
       name: "Wally Peterson"
       person_id: "108881"
@@ -199,6 +211,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Hugh A Rose"
       person_id: "47633"
+    - role: "Casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -360,25 +384,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Marjorie Martin |
-| General Manager | Ralph Roseman |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Elliot Martin, Suntory International Corporation, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| casting | Marjorie Martin |
-| general manager | Ralph Roseman |
-| general press representative | Jeffrey Richards Associates |
 | producer | Elliot Martin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Hugh A Rose |
+| Casting | Marjorie Martin |
+| General Manager | Ralph Roseman |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | Wally Peterson |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Hugh A Rose |
+| casting | Marjorie Martin |
+| general manager | Ralph Roseman |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Mitchell Erickson |
 | stage manager | Wally Peterson |
 

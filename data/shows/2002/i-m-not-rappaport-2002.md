@@ -285,12 +285,21 @@ people:
       name: "Sharon Fallon"
       person_id: "99525"
   crew:
+    - role: "casting"
+      name: "Alison Franck"
+      person_id: "3591"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
     - role: "stage manager"
       name: "Marlene Mancini"
       person_id: "74878"
+    - role: "marketing"
+      name: "The Walton Group"
+      person_id: "103955"
+    - role: "company manager"
+      name: "Victoria Stevenson"
+      person_id: "107317"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -303,6 +312,33 @@ people:
     - role: "Stage Manager"
       name: "Marlene Mancini"
       person_id: "74878"
+    - role: "Casting"
+      name: "Alison Franck"
+      person_id: "3591"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Company Manager"
+      name: "Victoria Stevenson"
+      person_id: "107317"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Marketing"
+      name: "The Walton Group"
+      person_id: "103955"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Richard Robertson"
+      person_id: "pbp-richardrobertson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -512,28 +548,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group, Richard Robertson |
 | Associate Producer | Sharon Fallon |
-| Casting | Alison Franck |
-| Company Manager | Victoria Stevenson |
-| General Manager | Leonard Soloway |
-| General Press Representative | Bill Evans &amp; Associates |
-| Marketing | HHC Marketing, The Walton Group |
-| Press Representative | Jim Randolph |
 | Producer | Bud Yorkin, Elliot Martin, James Cushing, Lewis Allen, Mari Nakachi, Ronald Shapiro, Roy Miller, Tommy DeMaio, Zandu Productions |
 | associate producer | Sharon Fallon |
-| casting | Alison Franck |
-| company manager | Victoria Stevenson |
-| marketing | The Walton Group |
 | producer | Bud Yorkin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group, Richard Robertson |
+| Casting | Alison Franck |
+| Company Manager | Victoria Stevenson |
+| General Manager | Leonard Soloway |
+| General Press Representative | Bill Evans &amp; Associates |
+| Marketing | HHC Marketing, The Walton Group |
+| Press Representative | Jim Randolph |
 | Production Manager | Arthur P Siccardi |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Marlene Mancini |
+| casting | Alison Franck |
+| company manager | Victoria Stevenson |
+| marketing | The Walton Group |
 | production manager | Arthur Siccardi |
 | production stage manager | Warren Crane |
 | stage manager | Marlene Mancini |

@@ -636,6 +636,15 @@ people:
       name: "Alecia Parker"
       person_id: "2406"
   crew:
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "company manager"
+      name: "Constance Weinstein"
+      person_id: "19618"
     - role: "stage manager"
       name: "David John O'Brien"
       person_id: "21889"
@@ -645,6 +654,12 @@ people:
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -654,6 +669,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "General Manager"
+      name: "Constance Weinstein"
+      person_id: "19618"
+    - role: "Company Manager"
+      name: "Constance Weinstein"
+      person_id: "19618"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1106,19 +1142,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Alecia Parker |
-| Casting | Amy Schecter, Stuart Howard |
-| Company Manager | Constance Weinstein |
-| General Manager | Charlotte W Wilcox, Constance Weinstein |
-| General Press Representative | Shirley+Herz+Associates |
 | Producer | Barry &amp; Fran Weissler, PACE Theatrical Group, Inc. |
-| advertising | Inc. Serino Coyne |
 | associate producer | Alecia Parker |
-| casting | Amy Schecter |
-| company manager | Constance Weinstein |
-| general manager | Charlotte W Wilcox |
-| general press representative | Shirley+Herz+Associates |
 | producer | Fran Weissler |
 | producer (in association with) | "Pashanel" A. Deshe |
 
@@ -1126,10 +1152,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Gwendolyn M Gilliam |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Constance Weinstein |
+| General Manager | Charlotte W Wilcox, Constance Weinstein |
+| General Press Representative | Shirley+Herz+Associates |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | David O'Brien |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Gwendolyn M Gilliam |
+| casting | Amy Schecter |
+| company manager | Constance Weinstein |
+| general manager | Charlotte W Wilcox |
+| general press representative | Shirley+Herz+Associates |
 | production stage manager | Martin Gold |
 | stage manager | David John O'Brien |
 

@@ -212,6 +212,9 @@ people:
     - role: "assistant stage manager"
       name: "Jack Weston"
       person_id: "50744"
+    - role: "press representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
     - role: "Stage Manager"
       name: "Charles Durand"
       person_id: "16204"
@@ -221,6 +224,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jack Weston"
       person_id: "50744"
+    - role: "Press Representative"
+      name: "Marian Byram"
+      person_id: "pbp-marianbyram"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -501,9 +510,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Marian Byram, Phyllis Perlman |
 | Producer | Courtney Burr, Malcolm L Pearson |
-| press representative | Phyllis Perlman |
 | producer | Malcolm Pearson |
 
 ## Stage Crew
@@ -511,8 +518,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jack Weston, Richard Ewell |
+| Press Representative | Marian Byram, Phyllis Perlman |
 | Stage Manager | Charles Durand |
 | assistant stage manager | Jack Weston |
+| press representative | Phyllis Perlman |
 | stage manager | Charles Durand |
 
 ## Orchestra

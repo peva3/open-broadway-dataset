@@ -156,6 +156,12 @@ people:
     - role: "production stage manager"
       name: "Donald Christy"
       person_id: "24202"
+    - role: "general manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Donald Christy"
       person_id: "24202"
@@ -165,6 +171,21 @@ people:
     - role: "Stage Manager"
       name: "James Weaver"
       person_id: "pbp-jamesweaver"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Press Representative"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "Press Representative"
+      name: "Fred Hoot"
+      person_id: "36455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -316,19 +337,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | James Walsh |
-| Press Representative | Barbara Carroll, Fred Hoot, Patricia Krawitz, Seymour Krawitz |
 | Producer | Charles Bowden, Jim Milford, L Slade Brown |
-| general manager | James Walsh |
-| press representative | Seymour Krawitz |
 | producer | Jim Milford |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | James Walsh |
+| Press Representative | Barbara Carroll, Fred Hoot, Patricia Krawitz, Seymour Krawitz |
 | Production Stage Manager | Donald Christy |
 | Stage Manager | Frank Di Elsi, James Weaver |
+| general manager | James Walsh |
+| press representative | Seymour Krawitz |
 | production stage manager | Donald Christy |
 
 ## Orchestra

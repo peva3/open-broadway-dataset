@@ -276,18 +276,48 @@ people:
       name: "Billie Holiday Theatre"
       person_id: "11381"
   crew:
+    - role: "assistant company manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "David Blackwell"
       person_id: "21552"
     - role: "production stage manager"
       name: "Ed Cambridge"
       person_id: "26539"
+    - role: "general press representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "company manager"
+      name: "Mary Card"
+      person_id: "75647"
+    - role: "general manager"
+      name: "Inc. Theatre Management Associates"
+      person_id: "103986"
     - role: "Production Stage Manager"
       name: "Ed Cambridge"
       person_id: "26539"
     - role: "Stage Manager"
       name: "David Blackwell"
       person_id: "21552"
+    - role: "General Manager"
+      name: "Theatre Management Associates, Inc."
+      person_id: "pbp-theatremanagementassociatesinc"
+    - role: "Company Manager"
+      name: "Mary Card"
+      person_id: "75647"
+    - role: "Assistant Company Manager"
+      name: "Young T. Hughley, Jr."
+      person_id: "pbp-youngthughleyjr"
+    - role: "General Press Representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -441,20 +471,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Assistant Company Manager | Young T. Hughley, Jr. |
-| Company Manager | Mary Card |
 | Executive Producer | Ashton Springer |
-| General Manager | Theatre Management Associates, Inc. |
-| General Press Representative | Jacksina and Freedman |
 | Original Producer | Billie Holiday Theatre |
 | Producer | Gloria Hope Sher, Jay J. Cohen, Marjorie Moon |
-| advertising | Lawrence Weiner And Associates |
-| assistant company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Mary Card |
 | executive producer | Ashton Springer |
-| general manager | Inc. Theatre Management Associates |
-| general press representative | Jacksina and Freedman |
 | producer | Gloria Hope Sher |
 | producer (in association with) | Zaida Coles Edle |
 | producer (original producer) | Billie Holiday Theatre |
@@ -463,8 +483,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Assistant Company Manager | Young T. Hughley, Jr. |
+| Company Manager | Mary Card |
+| General Manager | Theatre Management Associates, Inc. |
+| General Press Representative | Jacksina and Freedman |
 | Production Stage Manager | Ed Cambridge |
 | Stage Manager | David Blackwell |
+| advertising | Lawrence Weiner And Associates |
+| assistant company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Mary Card |
+| general manager | Inc. Theatre Management Associates |
+| general press representative | Jacksina and Freedman |
 | production stage manager | Ed Cambridge |
 | stage manager | David Blackwell |
 

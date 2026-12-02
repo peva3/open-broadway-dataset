@@ -169,12 +169,36 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "company manager"
+      name: "Helen Richards"
+      person_id: "45551"
     - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
     - role: "Stage Manager"
       name: "Arthur Marlowe"
       person_id: "7171"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -312,23 +336,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| Company Manager | Helen Richards |
-| General Manager | C Edwin Knill |
-| Press Representative | Ben Washer |
 | Producer | Alfred De Liagre, Jr. |
-| advertising | Fred Golden |
-| company manager | Helen Richards |
-| general manager | C Edwin Knill |
-| press representative | Ben Washer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Company Manager | Helen Richards |
+| General Manager | C Edwin Knill |
+| Press Representative | Ben Washer |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Arthur Marlowe |
+| advertising | Fred Golden |
+| company manager | Helen Richards |
+| general manager | C Edwin Knill |
+| press representative | Ben Washer |
 | production stage manager | Ben Janney |
 | stage manager | Arthur Marlowe |
 

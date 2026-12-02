@@ -68,15 +68,36 @@ people:
       name: "Music Fair Productions, Inc."
       person_id: "pbp-musicfairproductionsinc"
   crew:
+    - role: "company manager"
+      name: "Dana FX Amendola"
+      person_id: "20787"
+    - role: "general press representative"
+      name: "Daniel JP Kellachan"
+      person_id: "20954"
     - role: "production stage manager"
       name: "Kevin Hickson"
       person_id: "63646"
+    - role: "press associate"
+      name: "Kevin P McAnarney"
+      person_id: "63696"
+    - role: "advertising"
+      name: "Tract Advertising"
+      person_id: "106059"
     - role: "Production Stage Manager"
       name: "Ronald Borge"
       person_id: "pbp-ronaldborge"
     - role: "Production Stage Manager"
       name: "Kevin Hickson"
       person_id: "63646"
+    - role: "Company Manager"
+      name: "Dana FX Amendola"
+      person_id: "20787"
+    - role: "General Press Representative"
+      name: "Daniel JP Kellachan"
+      person_id: "20954"
+    - role: "Advertising"
+      name: "Tract Advertising"
+      person_id: "106059"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -197,22 +218,22 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Tract Advertising |
-| Company Manager | Dana FX Amendola |
-| General Press Representative | Daniel JP Kellachan |
 | Producer | Music Fair Productions, Inc. |
-| advertising | Tract Advertising |
 | assistant to the producer | Barbara Dubbs |
-| company manager | Dana FX Amendola |
-| general press representative | Daniel JP Kellachan |
-| press associate | Kevin P McAnarney |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Tract Advertising |
+| Company Manager | Dana FX Amendola |
+| General Press Representative | Daniel JP Kellachan |
 | Production Stage Manager | Kevin Hickson, Ronald Borge |
+| advertising | Tract Advertising |
+| company manager | Dana FX Amendola |
+| general press representative | Daniel JP Kellachan |
+| press associate | Kevin P McAnarney |
 | production stage manager | Kevin Hickson |
 
 ## Orchestra

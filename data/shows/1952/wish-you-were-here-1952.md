@@ -572,12 +572,33 @@ people:
     - role: "master carpenter"
       name: "Abe Kurnit"
       person_id: "566"
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "press assistant"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "company manager"
+      name: "Carl Fisher"
+      person_id: "14270"
     - role: "stage manager"
       name: "Dan W Sattler"
       person_id: "20764"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "casting"
+      name: "Marshall Jamison"
+      person_id: "74989"
     - role: "production stage manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "Press Assistant"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Casting"
+      name: "Marshall Jamison"
+      person_id: "74989"
     - role: "Assistant Stage Manager"
       name: "Joe Calvan"
       person_id: "56263"
@@ -590,6 +611,18 @@ people:
     - role: "Master Carpenter"
       name: "Abe Kurnit"
       person_id: "566"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1070,27 +1103,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Marshall Jamison |
-| Company Manager | Carl Fisher |
-| General Manager | Herman Bernstein |
-| Press Assistant | Betty Lee Hunt |
-| Press Representative | Abner D Klipstein, Leo Freedman |
 | Producer | Joshua Logan, Leland Hayward |
-| casting | Marshall Jamison |
-| company manager | Carl Fisher |
-| general manager | Herman Bernstein |
-| press assistant | Betty Lee Hunt |
-| press representative | Abner D Klipstein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Joe Calvan |
+| Casting | Marshall Jamison |
+| Company Manager | Carl Fisher |
+| General Manager | Herman Bernstein |
 | Master Carpenter | Abe Kurnit |
+| Press Assistant | Betty Lee Hunt |
+| Press Representative | Abner D Klipstein, Leo Freedman |
 | Production Stage Manager | Robert E Griffith |
 | Stage Manager | Dan W Sattler |
+| casting | Marshall Jamison |
+| company manager | Carl Fisher |
+| general manager | Herman Bernstein |
 | master carpenter | Abe Kurnit |
+| press assistant | Betty Lee Hunt |
+| press representative | Abner D Klipstein |
 | production stage manager | Robert Griffith |
 | stage manager | Dan W Sattler |
 

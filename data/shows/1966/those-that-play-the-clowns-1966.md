@@ -376,6 +376,12 @@ people:
     - role: "Stage Manager"
       name: "Donald Buka"
       person_id: "24186"
+    - role: "General Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "General Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra:
     - instrument: "Percussion"
       performer: "Herbert Harris"
@@ -545,7 +551,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Mary Sharmat |
-| General Press Representative | Frank Goodman, Martin Shwartz |
 | Producer | David Black |
 | producer | David Black |
 | producer (in association with) | Nathan Friedman |
@@ -554,6 +559,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Frank Goodman, Martin Shwartz |
 | Production Manager | Jose Véga |
 | Stage Manager | Donald Buka |
 | production manager | Jose Véga |

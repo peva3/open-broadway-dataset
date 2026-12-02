@@ -104,12 +104,18 @@ people:
       name: "Michael White"
       person_id: "79289"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Nina Seely"
       person_id: "84976"
     - role: "Production Stage Manager"
       name: "Nina Seely"
       person_id: "84976"
+    - role: "Press Representative"
+      name: "Solters / Sabinson / Roskin Inc."
+      person_id: "pbp-solterssabinsonroskininc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -355,16 +361,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Solters / Sabinson / Roskin Inc. |
 | Producer | Bernard Delfont, Hillard Elkins, Lester Osterman Productions, Michael White |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Michael White |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Solters / Sabinson / Roskin Inc. |
 | Production Stage Manager | Nina Seely |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Nina Seely |
 
 ## Orchestra

@@ -262,9 +262,18 @@ people:
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
   crew:
+    - role: "casting"
+      name: "Eric Woodall"
+      person_id: "31289"
     - role: "production stage manager"
       name: "Scott Rollison"
       person_id: "99049"
+    - role: "Casting"
+      name: "Tara Rubin"
+      person_id: "103088"
+    - role: "Casting"
+      name: "Eric Woodall"
+      person_id: "31289"
     - role: "Production Manager"
       name: "Paul Smithyman"
       person_id: "87999"
@@ -286,6 +295,27 @@ people:
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Associate General Manager"
+      name: "Meghan Lantzy"
+      person_id: "77983"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Associate"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Press Assistant"
+      name: "Ashley Downey"
+      person_id: "pbp-ashleydowney"
+    - role: "Advertising, Marketing, Digital"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Piano"
       performer: "Vadim Feichtner"
@@ -746,16 +776,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising, Marketing, Digital | SpotCo |
-| Associate General Manager | Meghan Lantzy |
-| Casting | Eric Woodall, Tara Rubin |
-| Company Manager | Matthew Markoff |
-| General Manager | Jessica Niebanck |
-| General Press Agent | Philip Rinaldi |
-| Press Assistant | Ashley Downey |
-| Press Associate | Amanda Kaus |
 | Producer | Lincoln Center Theater |
-| casting | Eric Woodall |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
 | producer (president emeritus, jujamcyn theaters) | Rocco Landesman |
 | producer (president, jujamcyn theaters) | Jordan Roth |
@@ -767,11 +788,20 @@ No guest appearances recorded.
 | --- | --- |
 | 1st Assistant Stage Manager | Zac Chandler |
 | 2nd Assistant Stage Manager | Samantha Fremer |
+| Advertising, Marketing, Digital | SpotCo |
 | Assistant Production Manager | Polina Minchuk |
+| Associate General Manager | Meghan Lantzy |
 | Associate Production Manager | Kevin Orzechowski |
+| Casting | Eric Woodall, Tara Rubin |
+| Company Manager | Matthew Markoff |
+| General Manager | Jessica Niebanck |
+| General Press Agent | Philip Rinaldi |
+| Press Assistant | Ashley Downey |
+| Press Associate | Amanda Kaus |
 | Production Manager | Paul Smithyman |
 | Production Stage Manager | Scott Taylor Rollison |
 | Props Supervisor | Kathy FabianPropstar |
+| casting | Eric Woodall |
 | production stage manager | Scott Rollison |
 
 ## Orchestra

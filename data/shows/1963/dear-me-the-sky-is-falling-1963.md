@@ -225,6 +225,9 @@ people:
     - role: "Stage Manager"
       name: "Jeb Schary"
       person_id: "54119"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -368,7 +371,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Nat N Dorfman |
 | Producer | The Theatre Guild |
 | producer | Guild |
 
@@ -376,6 +378,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Nat N Dorfman |
 | Production Stage Manager | Michael Thoma |
 | Stage Manager | Jeb Schary |
 | production stage manager | Michael Thoma |

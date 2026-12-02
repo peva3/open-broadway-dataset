@@ -78,9 +78,39 @@ people:
     - role: "production stage manager"
       name: "Bennett Thomson"
       person_id: "9482"
+    - role: "company manager"
+      name: "Clayton Coots"
+      person_id: "18927"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general press representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "press representative"
+      name: "Louise Weiner"
+      person_id: "69655"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "Production Stage Manager"
       name: "Bennett Thomson"
       person_id: "9482"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Company Manager"
+      name: "Clayton Coots"
+      person_id: "18927"
+    - role: "Press"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "Press"
+      name: "Louise Weiner"
+      person_id: "69655"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -204,17 +234,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | Clayton Coots |
-| General Manager | Roy A Somlyo |
 | Original Producer | Nine O'Clock Theatre |
-| Press | John Springer Associates, Louise Weiner |
 | Producer | Alexander H Cohen |
-| advertising | Ingram Ash |
-| company manager | Clayton Coots |
-| general manager | Roy A Somlyo |
-| general press representative | John Springer Associates |
-| press representative | Louise Weiner |
 | producer | Alexander H Cohen |
 | producer (original producer) | Nine O'Clock Theatre |
 
@@ -222,7 +243,16 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Clayton Coots |
+| General Manager | Roy A Somlyo |
+| Press | John Springer Associates, Louise Weiner |
 | Production Stage Manager | Bennett Thomson |
+| advertising | Ingram Ash |
+| company manager | Clayton Coots |
+| general manager | Roy A Somlyo |
+| general press representative | John Springer Associates |
+| press representative | Louise Weiner |
 | production stage manager | Bennett Thomson |
 
 ## Orchestra

@@ -211,18 +211,54 @@ people:
       name: "Leslie Srager"
       person_id: "66769"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "press representative"
+      name: "\"i\" Bruce Cohen"
+      person_id: "13144"
     - role: "assistant stage manager"
       name: "Dan Hild"
       person_id: "20662"
     - role: "stage manager"
       name: "Julia Gillett"
       person_id: "60955"
+    - role: "company manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "general press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "general manager"
+      name: "Soloway  Francis"
+      person_id: "100504"
     - role: "Stage Manager"
       name: "Julia Gillett"
       person_id: "60955"
     - role: "Assistant Stage Manager"
       name: "Dan Hild"
       person_id: "20662"
+    - role: "General Manager"
+      name: "Soloway  Francis"
+      person_id: "100504"
+    - role: "Company Manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "General Press Representative"
+      name: "Jan Greenberg"
+      person_id: "pbp-jangreenberg"
+    - role: "Press Representative"
+      name: "Bruce Cohen"
+      person_id: "pbp-brucecohen"
+    - role: "Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -403,28 +439,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Leslie Srager |
-| Company Manager | Michael Kasdan |
-| General Manager | Soloway  Francis |
-| General Press Representative | Jan Greenberg, Shirley Herz |
-| Press Representative | Bruce Cohen, Sam Rudy |
 | Producer | Hale Matthews, Lester Osterman Jr., Marc Howard, Richard Barr, Roger Berlind, Spencer H Berlin |
-| advertising | Ash  LeDonne |
 | associate producer | Leslie Srager |
-| company manager | Michael Kasdan |
-| general manager | Soloway  Francis |
-| general press representative | Shirley Herz |
-| press representative | "i" Bruce Cohen |
 | producer | Lester Osterman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Dan Hild |
+| Company Manager | Michael Kasdan |
+| General Manager | Soloway  Francis |
+| General Press Representative | Jan Greenberg, Shirley Herz |
+| Press Representative | Bruce Cohen, Sam Rudy |
 | Stage Manager | Julia Gillett |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Dan Hild |
+| company manager | Michael Kasdan |
+| general manager | Soloway  Francis |
+| general press representative | Shirley Herz |
+| press representative | "i" Bruce Cohen |
 | stage manager | Julia Gillett |
 
 ## Orchestra

@@ -806,15 +806,27 @@ people:
     - role: "assistant stage manager"
       name: "Albert Wyart"
       person_id: "2294"
+    - role: "general manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
     - role: "stage manager"
       name: "Frank Hall"
       person_id: "35527"
+    - role: "press representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
     - role: "Stage Manager"
       name: "Frank Hall"
       person_id: "35527"
     - role: "Assistant Stage Manager"
       name: "Albert Wyart"
       person_id: "2294"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Press Representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1057,11 +1069,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Ben A Boyar |
-| Press Representative | Howard S Benedict |
 | Producer | Max Gordon |
-| general manager | Ben A Boyar |
-| press representative | Howard S Benedict |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -1069,8 +1077,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Albert Wyart |
+| General Manager | Ben A Boyar |
+| Press Representative | Howard S Benedict |
 | Stage Manager | Frank Hall |
 | assistant stage manager | Albert Wyart |
+| general manager | Ben A Boyar |
+| press representative | Howard S Benedict |
 | stage manager | Frank Hall |
 
 ## Orchestra

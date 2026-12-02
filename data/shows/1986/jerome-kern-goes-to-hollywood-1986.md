@@ -177,18 +177,42 @@ people:
       name: "Bonnie Nelson Schwartz"
       person_id: "12439"
   crew:
+    - role: "company manager"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "press representative"
+      name: "Ken Mandlebaum"
+      person_id: "63191"
     - role: "stage manager"
       name: "Kenneth L Peck"
       person_id: "63380"
     - role: "production stage manager"
       name: "Robert Schear"
       person_id: "94783"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "Production Stage Manager"
       name: "Robert Schear"
       person_id: "94783"
     - role: "Stage Manager"
       name: "Kenneth L Peck"
       person_id: "63380"
+    - role: "General Manager"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "Company Manager"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "Press Representative"
+      name: "Arthur Cantor Associates"
+      person_id: "6902"
+    - role: "Press Representative"
+      name: "Ken Mandlebaum"
+      person_id: "63191"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -381,15 +405,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Golden Group |
 | Associate Producer | Harvey Elliott |
-| Company Manager | Harvey Elliott |
-| General Manager | Harvey Elliott |
-| Press Representative | Arthur Cantor Associates, Ken Mandlebaum |
 | Producer | Arthur Cantor, Bonnie Nelson Schwartz |
-| advertising | The Golden Group |
-| company manager | Harvey Elliott |
-| press representative | Ken Mandlebaum |
 | producer | Bonnie Nelson Schwartz |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Peter Wilson |
 
@@ -397,8 +414,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Company Manager | Harvey Elliott |
+| General Manager | Harvey Elliott |
+| Press Representative | Arthur Cantor Associates, Ken Mandlebaum |
 | Production Stage Manager | Robert Schear |
 | Stage Manager | Kenneth L Peck |
+| advertising | The Golden Group |
+| company manager | Harvey Elliott |
+| press representative | Ken Mandlebaum |
 | production stage manager | Robert Schear |
 | stage manager | Kenneth L Peck |
 

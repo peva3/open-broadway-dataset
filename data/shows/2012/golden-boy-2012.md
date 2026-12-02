@@ -461,6 +461,9 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "general manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -476,6 +479,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "B. Bales Karlin"
       person_id: "pbp-bbaleskarlin"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "LCT General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "LCT Associate General Manager"
+      name: "Meghan Lantzy"
+      person_id: "77983"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "LCT Press Associate"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "LCT Press Assistant"
+      name: "Michael Sanders"
+      person_id: "79144"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Leadership support provided by The Peter Jay Sharp Foundation's Special Fund for LCT"
       performer: "Peter Jay Sharp"
@@ -1016,27 +1043,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Daniel Swee |
-| Company Manager | Bruce Klinger |
-| LCT Associate General Manager | Meghan Lantzy |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Jessica Niebanck |
-| LCT General Press Agent | Philip Rinaldi |
-| LCT Press Assistant | Michael Sanders |
-| LCT Press Associate | Amanda Kaus |
 | Producer | Lincoln Center Theater |
-| general manager | Jessica Niebanck |
 | producer (executive producer, lincoln center theater) | Bernard Gersten |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | B. Bales Karlin, Lisa Ann Chernoff |
+| Casting | Daniel Swee |
+| Company Manager | Bruce Klinger |
+| LCT Associate General Manager | Meghan Lantzy |
 | LCT Associate Production Manager | Paul Smithyman |
+| LCT General Manager | Jessica Niebanck |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Press Assistant | Michael Sanders |
+| LCT Press Associate | Amanda Kaus |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Jennifer Rae Moore |
+| general manager | Jessica Niebanck |
 
 ## Orchestra
 

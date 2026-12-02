@@ -119,15 +119,51 @@ people:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "company manager"
+      name: "Fred Cuneo"
+      person_id: "36365"
+    - role: "general press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "stage manager"
       name: "James Keach"
       person_id: "51735"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "press representative"
+      name: "Sandra Manley"
+      person_id: "98497"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "Stage Manager"
       name: "James Keach"
       person_id: "51735"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Fred Cuneo"
+      person_id: "36365"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -264,26 +300,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, Mike Mones, The Blaine Thompson Agency |
-| Company Manager | Fred Cuneo |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson |
-| Press Representative | Sandra Manley |
 | Producer | David Merrick Arts Foundation, The John F. Kennedy Center for the Performing Arts |
-| advertising | Mike Mones |
 | assistant to the producer | Helen Nickerson |
-| company manager | Fred Cuneo |
-| general manager | Jack Schlissel |
-| general press representative | Harvey B Sabinson |
-| press representative | Sandra Manley |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, Mike Mones, The Blaine Thompson Agency |
+| Company Manager | Fred Cuneo |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Sandra Manley |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | James Keach |
+| advertising | Mike Mones |
+| company manager | Fred Cuneo |
+| general manager | Jack Schlissel |
+| general press representative | Harvey B Sabinson |
+| press representative | Sandra Manley |
 | production stage manager | Alan Hall |
 | stage manager | James Keach |
 

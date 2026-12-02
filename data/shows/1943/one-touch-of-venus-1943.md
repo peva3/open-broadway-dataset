@@ -649,6 +649,9 @@ people:
     - role: "stage manager"
       name: "Frank Coletti"
       person_id: "35308"
+    - role: "press representative"
+      name: "Jean Dalrymple"
+      person_id: "53503"
     - role: "assistant stage manager"
       name: "Paul Morrison"
       person_id: "87854"
@@ -658,6 +661,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Paul Morrison"
       person_id: "87854"
+    - role: "Press Representative"
+      name: "Jean Dalrymple"
+      person_id: "53503"
+    - role: "Press Representative"
+      name: "Anthony Buttitta"
+      person_id: "6139"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -929,18 +938,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | John J Wildberg |
-| Press Representative | Anthony Buttitta, Jean Dalrymple |
 | Producer | Cheryl Crawford |
 | associate producer | John Wildberg |
-| press representative | Jean Dalrymple |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Paul Morrison |
+| Press Representative | Anthony Buttitta, Jean Dalrymple |
 | Stage Manager | Frank Coletti |
 | assistant stage manager | Paul Morrison |
+| press representative | Jean Dalrymple |
 | stage manager | Frank Coletti |
 
 ## Orchestra

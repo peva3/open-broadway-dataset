@@ -658,12 +658,27 @@ people:
       name: "T. Rick Hayashi"
       person_id: "pbp-trickhayashi"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
+    - role: "company manager"
+      name: "James Lawson"
+      person_id: "51792"
     - role: "production stage manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "press representative"
+      name: "The Hartman Group"
+      person_id: "103794"
     - role: "Production Stage Manager"
       name: "Rolt Smith"
       person_id: "95559"
@@ -673,6 +688,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Ann Chernoff"
       person_id: "pbp-lisaannchernoff"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "James Lawson"
+      person_id: "51792"
+    - role: "Assistant Company Manager"
+      name: "Katrina Elliott"
+      person_id: "pbp-katrinaelliott"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Alyssa Hart"
+      person_id: "pbp-alyssahart"
+    - role: "Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Online Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra:
     - instrument: "trombone"
       performer: "Alan Ferber"
@@ -1464,24 +1512,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Katrina Elliott |
 | Associate Producer | Brian Smith, T. Rick Hayashi |
-| Casting | Telsey + Company |
-| Company Manager | James Lawson |
-| General Manager | The Charlotte Wilcox Company |
-| General Press Representative | The Hartman Group |
-| Marketing | SpotCo |
-| Online Marketing | Situation Interactive |
-| Press Representative | Alyssa Hart, Leslie Papa, Michael Hartman |
 | Producer | Barbara &amp; Buddy Freitag, Elizabeth Williams, Fakston Productions, Hal Luftig, Jay and Cindy Gutterman, Johnny Roscoe Productions, Margo Lion, Michael Watt, Nederlander Presentations Inc, Patty Baker, Pittsburgh CLO, Richard Winkler, Solshay Productions, Stacey Mindich, The Araca Group, The Rialto Group, Van Dean, Warren Trepp, Yasuhiro Kawana, Zeilinger Productions |
 | Producer, The Rialto Group | Carl Moellenberg |
-| advertising | Inc. Spotco |
 | associate producer | Brian Smith |
-| casting | Telsey + Company |
-| company manager | James Lawson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | The Hartman Group |
 | producer | Brian Zeilinger |
 | producer (in association with) | Rodney Rigby |
 | producer (world premiere) | The 5th Avenue Theatre (david Armstrong |
@@ -1490,9 +1524,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Katrina Elliott |
 | Assistant Stage Manager | Lisa Ann Chernoff |
+| Casting | Telsey + Company |
+| Company Manager | James Lawson |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | The Hartman Group |
+| Marketing | SpotCo |
+| Online Marketing | Situation Interactive |
+| Press Representative | Alyssa Hart, Leslie Papa, Michael Hartman |
 | Production Stage Manager | Rolt Smith |
 | Stage Manager | Andrea Saraffian |
+| advertising | Inc. Spotco |
+| casting | Telsey + Company |
+| company manager | James Lawson |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | The Hartman Group |
 | production stage manager | Rolt Smith |
 | stage manager | Andrea O Saraffian |
 

@@ -330,12 +330,21 @@ people:
       name: "Harris Masterson"
       person_id: "43654"
   crew:
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
     - role: "assistant stage manager"
       name: "Edwin Aldridge"
       person_id: "28422"
     - role: "production stage manager"
       name: "Fred Hearn"
       person_id: "36440"
+    - role: "general press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "press representative"
+      name: "Jane Randall"
+      person_id: "52723"
     - role: "stage manager"
       name: "Joseph Olney"
       person_id: "59894"
@@ -345,6 +354,15 @@ people:
     - role: "Stage Manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "General Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "Press Representative"
+      name: "Jane Randall"
+      person_id: "52723"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -518,23 +536,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Al Goldin |
-| General Press Representative | Irvin Dorfman |
-| Press Representative | Jane Randall |
 | Producer | Carroll Masterson, Harris Masterson |
 | assistant to the producer | Irl Mowery |
-| general manager | Al Goldin |
-| general press representative | Irvin Dorfman |
-| press representative | Jane Randall |
 | producer | Carroll Masterson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Al Goldin |
+| General Press Representative | Irvin Dorfman |
+| Press Representative | Jane Randall |
 | Production Stage Manager | Fred Hearn |
 | Stage Manager | Joseph Olney |
 | assistant stage manager | Edwin Aldridge |
+| general manager | Al Goldin |
+| general press representative | Irvin Dorfman |
+| press representative | Jane Randall |
 | production stage manager | Fred Hearn |
 | stage manager | Joseph Olney |
 

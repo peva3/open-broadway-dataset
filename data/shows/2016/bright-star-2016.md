@@ -525,6 +525,12 @@ people:
     - role: "stage manager"
       name: "Anjee Nero"
       person_id: "5177"
+    - role: "casting"
+      name: "Howie Cherpakov"
+      person_id: "47579"
+    - role: "general manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
     - role: "production stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -540,6 +546,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michelle Bosch"
       person_id: "79412"
+    - role: "Casting"
+      name: "Howie Cherpakov"
+      person_id: "47579"
+    - role: "Company Manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
+    - role: "Associate Company Manager"
+      name: "Tegan Meyer"
+      person_id: "103374"
+    - role: "Assistant Company Manager"
+      name: "Kendall Booher"
+      person_id: "63254"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Press Representative"
+      name: "Matthew Troillett"
+      person_id: "pbp-matthewtroillett"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Assistant Stage Manager"
       name: "Michael Ulreich"
       person_id: "pbp-michaelulreich"
@@ -1368,26 +1404,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Kendall Booher |
-| Associate Company Manager | Tegan Meyer |
-| Casting | Howie Cherpakov |
-| Company Manager | Cathy Kwon |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Andy Snyder, Matthew Troillett, Michael Jorgensen, Rick Miramontez |
 | Producer | Balboa Park Productions, James L Nederlander, Jamie deRoy/Catherine Adler/Cricket Jiranek, Jay Alix &amp; Una Jackman, Joey Parnes, John Johnson, Joseph &amp; Carson Gleberman, Len Blavatnik, Sue Wagner, The Shubert Organization, Zebulon LLC |
-| casting | Howie Cherpakov |
-| general manager | Joey+Parnes+Productions |
 | producer | Sue Wagner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Kendall Booher |
 | Assistant Stage Manager | Michael Ulreich, Michelle Bosch |
+| Associate Company Manager | Tegan Meyer |
+| Casting | Howie Cherpakov |
+| Company Manager | Cathy Kwon |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Andy Snyder, Matthew Troillett, Michael Jorgensen, Rick Miramontez |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Anjee Nero |
 | assistant stage manager | Michelle Bosch |
+| casting | Howie Cherpakov |
+| general manager | Joey+Parnes+Productions |
 | production stage manager | Michael J Passaro |
 | stage manager | Anjee Nero |
 

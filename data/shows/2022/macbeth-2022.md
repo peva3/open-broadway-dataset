@@ -335,6 +335,15 @@ people:
       name: "Patrick Daly"
       person_id: "87166"
   crew:
+    - role: "Casting"
+      name: "Joe Gery"
+      person_id: "pbp-joegery"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
     - role: "Production Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
@@ -344,9 +353,39 @@ people:
     - role: "Production Props"
       name: "Peter Sarafin"
       person_id: "pbp-petersarafin"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Christopher Taggart"
+      person_id: "18160"
+    - role: "Assistant Company Manager"
+      name: "Rachel Roberson"
+      person_id: "pbp-rachelroberson"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "Press Representative"
+      name: "Lilly Claar"
+      person_id: "pbp-lillyclaar"
+    - role: "Press Representative"
+      name: "Emma Bird"
+      person_id: "pbp-emmabird"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Assistant Stage Manager"
       name: "Elizabeth Allen"
       person_id: "29481"
+    - role: "Assistant Company Manager"
+      name: "Kevin Gallagher"
+      person_id: "pbp-kevingallagher"
   orchestra:
     - instrument: "Drums"
       performer: "Al Church"
@@ -665,22 +704,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Kevin Gallagher, Rachel Roberson |
-| Casting | Caparelliotis Casting, David Caparelliotis, Joe Gery |
 | Co-Producer | Annapurna Theatre, Berdel Productions, Bob Boyett, Brian Anthony Moreland, Brian Carmody, Caledonia Productions, Christian Anderson, Daryl Roth, Empire Street Productions, James L Nederlander, Jeffrey Finn, John Gore Organization, Keith Anderson, Mini Cooper, No Guarantees Productions, Orin Wolf, Patrick Milling-Smith, RDR Productions |
-| Company Manager | Christopher Taggart |
 | Executive Producer | Patrick Daly |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Emma Bird, Kelly Stotmeister, Lilly Claar, Matt Polk |
 | Producer | Barbara Broccoli, Frederick Zollo, Michael G. Wilson, The Shubert Organization |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Kevin Gallagher, Rachel Roberson |
 | Assistant Stage Manager | Elizabeth Allen, Jhanaë K-C Bonnick |
+| Casting | Caparelliotis Casting, David Caparelliotis, Joe Gery |
+| Company Manager | Christopher Taggart |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Emma Bird, Kelly Stotmeister, Lilly Claar, Matt Polk |
 | Production Props | Peter Sarafin |
 | Production Stage Manager | Kevin Bertolacci |
 

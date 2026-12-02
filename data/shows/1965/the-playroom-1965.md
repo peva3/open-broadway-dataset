@@ -228,12 +228,24 @@ people:
     - role: "production stage manager"
       name: "Don Doherty"
       person_id: "23946"
+    - role: "press representative"
+      name: "Louise Weiner"
+      person_id: "69655"
     - role: "Production Stage Manager"
       name: "Don Doherty"
       person_id: "23946"
     - role: "Stage Manager"
       name: "Jon De Hart"
       person_id: "59023"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Louise Weiner"
+      person_id: "69655"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -378,10 +390,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Max Allentuck |
-| Press Representative | James D Proctor, Louise Weiner |
 | Producer | Kermit Bloomgarden, Trude Heller |
-| press representative | Louise Weiner |
 | producer | Trude Heller |
 | producer (in association with) | Max Youngstein |
 
@@ -389,8 +398,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Max Allentuck |
+| Press Representative | James D Proctor, Louise Weiner |
 | Production Stage Manager | Don Doherty |
 | Stage Manager | Jon De Hart |
+| press representative | Louise Weiner |
 | production stage manager | Don Doherty |
 
 ## Orchestra

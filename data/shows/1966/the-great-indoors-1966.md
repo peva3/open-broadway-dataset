@@ -216,6 +216,9 @@ people:
       name: "George W George"
       person_id: "39546"
   crew:
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "stage manager"
       name: "Nelle Nugent"
       person_id: "84247"
@@ -228,6 +231,15 @@ people:
     - role: "Stage Manager"
       name: "Nelle Nugent"
       person_id: "84247"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -374,17 +386,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson, Lee Solters, Lila Glaser King |
 | Producer | George W George |
-| press representative | Lee Solters |
 | producer | George W George |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters, Lila Glaser King |
 | Production Stage Manager | Robert Downing |
 | Stage Manager | Nelle Nugent |
+| press representative | Lee Solters |
 | production stage manager | Robert Downing |
 | stage manager | Nelle Nugent |
 

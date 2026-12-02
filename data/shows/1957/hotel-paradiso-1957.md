@@ -325,15 +325,27 @@ people:
       name: "Will Lester Productions"
       person_id: "109997"
   crew:
+    - role: "general manager"
+      name: "Charles Mooney"
+      person_id: "16758"
     - role: "production stage manager"
       name: "Edmund Baylies"
       person_id: "27278"
     - role: "stage manager"
       name: "Fred Baker"
       person_id: "36298"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "press assistant"
+      name: "Howard Atlee"
+      person_id: "47351"
     - role: "assistant stage manager"
       name: "Neil Laurence"
       person_id: "84139"
+    - role: "press representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
     - role: "Production Stage Manager"
       name: "Edmund Baylies"
       person_id: "27278"
@@ -343,6 +355,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Neil Laurence"
       person_id: "84139"
+    - role: "General Manager"
+      name: "Charles Mooney"
+      person_id: "16758"
+    - role: "General Manager"
+      name: "Edward A Blatt"
+      person_id: "27635"
+    - role: "Press Representative"
+      name: "Marian Byram"
+      person_id: "pbp-marianbyram"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Press Assistant"
+      name: "Howard Atlee"
+      person_id: "47351"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -526,17 +556,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
 | Associate Producer | Will Lester Productions |
-| General Manager | Charles Mooney, Edward A Blatt |
-| Press Assistant | Howard Atlee |
-| Press Representative | Marian Byram, Phyllis Perlman |
 | Producer | Charles Bowden, H. Ridgely Bullock, Julius Fleischmann, Richard Barr, Richard Meyers |
-| advertising | Fred Golden |
 | associate producer | Will Lester Productions |
-| general manager | Charles Mooney |
-| press assistant | Howard Atlee |
-| press representative | Phyllis Perlman |
 | producer | Richard Meyers |
 | producer (by arrangement with) | Hardy Smith |
 
@@ -544,10 +566,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Neil Laurence |
+| General Manager | Charles Mooney, Edward A Blatt |
+| Press Assistant | Howard Atlee |
+| Press Representative | Marian Byram, Phyllis Perlman |
 | Production Stage Manager | Edmund Baylies |
 | Stage Manager | Fred Baker |
+| advertising | Fred Golden |
 | assistant stage manager | Neil Laurence |
+| general manager | Charles Mooney |
+| press assistant | Howard Atlee |
+| press representative | Phyllis Perlman |
 | production stage manager | Edmund Baylies |
 | stage manager | Fred Baker |
 

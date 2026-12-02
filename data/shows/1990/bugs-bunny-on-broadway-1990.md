@@ -226,9 +226,27 @@ people:
       name: "Peter H Russell"
       person_id: "89199"
   crew:
+    - role: "general press representative"
+      name: "David Lotz"
+      person_id: "22007"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "Production Stage Manager"
       name: "John Larabee"
       person_id: "57947"
+    - role: "General Press Representative"
+      name: "Cromarty and Company"
+      person_id: "20059"
+    - role: "General Press Representative"
+      name: "David Lotz"
+      person_id: "22007"
+    - role: "General Press Representative"
+      name: "David Katz"
+      person_id: "pbp-davidkatz"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -387,21 +405,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
 | Executive Producer | Steven Kent Goldberg |
 | Executive Producer for the Nederlander Corporation | Peter H Russell |
-| General Press Representative | Cromarty and Company, David Katz, David Lotz |
 | Producer | George Daugherty, Warner Brothers Theatre Ventures |
-| advertising | Lawrence Weiner And Associates |
 | executive producer | Steven Goldberg |
-| general press representative | David Lotz |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| General Press Representative | Cromarty and Company, David Katz, David Lotz |
 | Production Stage Manager | John Larabee |
+| advertising | Lawrence Weiner And Associates |
+| general press representative | David Lotz |
 
 ## Orchestra
 

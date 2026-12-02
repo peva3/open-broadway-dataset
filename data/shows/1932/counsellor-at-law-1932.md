@@ -369,6 +369,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Victor Wolfson"
       person_id: "107265"
+    - role: "Business Manager"
+      name: "Francis X Hope"
+      person_id: "35104"
+    - role: "General Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -547,8 +553,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Francis X Hope |
-| General Press Representative | Phyllis Perlman |
 | Producer | Elmer Rice |
 
 ## Stage Crew
@@ -556,6 +560,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Victor Wolfson |
+| Business Manager | Francis X Hope |
+| General Press Representative | Phyllis Perlman |
 | Stage Manager | Elmer Brown |
 
 ## Orchestra

@@ -587,12 +587,18 @@ people:
     - role: "production stage manager"
       name: "Bert Woods"
       person_id: "9942"
+    - role: "press representative"
+      name: "Diane Judge"
+      person_id: "23385"
     - role: "Production Stage Manager"
       name: "Bert Woods"
       person_id: "9942"
     - role: "Production Stage Manager"
       name: "Michael Foley"
       person_id: "78667"
+    - role: "Press Representative"
+      name: "Diane Judge"
+      person_id: "23385"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -817,16 +823,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Diane Judge |
 | Producer | New York City Center Light Opera Company |
-| press representative | Diane Judge |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Diane Judge |
 | Production Stage Manager | Bert Woods, Michael Foley |
+| press representative | Diane Judge |
 | production stage manager | Bert Woods |
 
 ## Orchestra

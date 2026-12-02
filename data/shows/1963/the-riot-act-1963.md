@@ -218,9 +218,24 @@ people:
       name: "Marianne MacKay"
       person_id: "73284"
   crew:
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "press associate"
+      name: "Madi Ross"
+      person_id: "71474"
     - role: "production stage manager"
       name: "Richard Evans"
       person_id: "92697"
+    - role: "company manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "stage manager"
       name: "Wisner Washam"
       person_id: "112058"
@@ -230,6 +245,24 @@ people:
     - role: "Stage Manager"
       name: "Wisner Washam"
       person_id: "112058"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Associate"
+      name: "Madi Ross"
+      person_id: "71474"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -374,19 +407,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
 | Associate Producer | Marianne MacKay |
-| Company Manager | Robert Kamlot |
-| General Manager | Herman Bernstein |
-| Press Associate | Madi Ross |
-| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Producer | Emmett Rogers, Stanley Gordon |
-| advertising | Fred Golden |
 | associate producer | Marianne MacKay |
-| company manager | Robert Kamlot |
-| general manager | Herman Bernstein |
-| press associate | Madi Ross |
-| press representative | Seymour Krawitz |
 | producer | Emmett Rogers |
 | producer (in association with) | W Clement Stone |
 
@@ -394,8 +417,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Company Manager | Robert Kamlot |
+| General Manager | Herman Bernstein |
+| Press Associate | Madi Ross |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Richard Evans |
 | Stage Manager | Wisner Washam |
+| advertising | Fred Golden |
+| company manager | Robert Kamlot |
+| general manager | Herman Bernstein |
+| press associate | Madi Ross |
+| press representative | Seymour Krawitz |
 | production stage manager | Richard Evans |
 | stage manager | Wisner Washam |
 

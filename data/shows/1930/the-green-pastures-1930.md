@@ -816,15 +816,33 @@ people:
       name: "Laurence Rivers, Inc."
       person_id: "pbp-laurenceriversinc"
   crew:
+    - role: "general manager"
+      name: "CG Stewart"
+      person_id: "13903"
     - role: "stage manager"
       name: "Claude E Archer"
       person_id: "18770"
+    - role: "press representative"
+      name: "Ethel Gordon"
+      person_id: "32039"
     - role: "general stage manager"
       name: "JA Curtis"
       person_id: "49847"
+    - role: "general press representative"
+      name: "Joseph Robie"
+      person_id: "59966"
     - role: "Stage Manager"
       name: "Claude E Archer"
       person_id: "18770"
+    - role: "General Manager"
+      name: "CG Stewart"
+      person_id: "13903"
+    - role: "General Press Representative"
+      name: "Joseph Robie"
+      person_id: "59966"
+    - role: "Press Representative"
+      name: "Ethel Gordon"
+      person_id: "32039"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1105,21 +1123,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | CG Stewart |
-| General Press Representative | Joseph Robie |
-| Press Representative | Ethel Gordon |
 | Producer | Laurence Rivers, Inc. |
-| general manager | CG Stewart |
-| general press representative | Joseph Robie |
-| press representative | Ethel Gordon |
 | producer | Inc. Laurence Rivers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | CG Stewart |
+| General Press Representative | Joseph Robie |
+| Press Representative | Ethel Gordon |
 | Stage Manager | Claude E Archer |
+| general manager | CG Stewart |
+| general press representative | Joseph Robie |
 | general stage manager | JA Curtis |
+| press representative | Ethel Gordon |
 | stage manager | Claude E Archer |
 
 ## Orchestra

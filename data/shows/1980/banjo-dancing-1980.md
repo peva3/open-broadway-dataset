@@ -85,9 +85,27 @@ people:
     - role: "production stage manager"
       name: "Annette Jops"
       person_id: "5979"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "general manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "Production Stage Manager"
       name: "Annette Jops"
       person_id: "5979"
+    - role: "General Manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -211,13 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| General Manager | Frank Scardino |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Jason Brett, Stuart Oken, The Klezmer Corp. |
-| advertising | Ash  LeDonne |
-| general manager | Frank Scardino |
-| general press representative | Jeffrey Richards Associates |
 | producer | Stuart Oken |
 | producer (in association with) | Jeffrey Wachtel |
 
@@ -225,7 +237,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| General Manager | Frank Scardino |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Annette Jops |
+| advertising | Ash  LeDonne |
+| general manager | Frank Scardino |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Annette Jops |
 
 ## Orchestra

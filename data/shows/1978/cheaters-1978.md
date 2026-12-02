@@ -183,9 +183,21 @@ people:
       name: "Martin Markinson"
       person_id: "pbp-martinmarkinson"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting consultant"
+      name: "Elizabeth R Woodman"
+      person_id: "29720"
     - role: "production stage manager"
       name: "Larry Forde"
       person_id: "64695"
+    - role: "general press representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "company manager"
+      name: "Robert H Wallner"
+      person_id: "94194"
     - role: "stage manager"
       name: "Steve Scott"
       person_id: "101590"
@@ -198,6 +210,21 @@ people:
     - role: "Stage Manager"
       name: "Steve Scott"
       person_id: "101590"
+    - role: "Casting Consultant"
+      name: "Elizabeth R Woodman"
+      person_id: "29720"
+    - role: "Company Manager"
+      name: "Rob Wallner"
+      person_id: "93631"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "General Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -335,25 +362,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino |
 | Associate Producer | Donald Tick, Martin Markinson |
-| Casting Consultant | Elizabeth R Woodman |
-| Company Manager | Rob Wallner |
-| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Producer | Ken Marsolais, Leonard Soloway, Philip M Getter |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Donald Tick |
-| casting consultant | Elizabeth R Woodman |
-| company manager | Robert H Wallner |
-| general press representative | Maria Cristina Pucci |
 | producer | Leonard Soloway |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino |
+| Casting Consultant | Elizabeth R Woodman |
+| Company Manager | Rob Wallner |
+| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Production Stage Manager | Larry Forde |
 | Stage Manager | Arlene Grayson, Steve Scott |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting consultant | Elizabeth R Woodman |
+| company manager | Robert H Wallner |
+| general press representative | Maria Cristina Pucci |
 | production stage manager | Larry Forde |
 | stage manager | Steve Scott |
 

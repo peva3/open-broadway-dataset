@@ -589,6 +589,12 @@ people:
       name: "Lew Brown"
       person_id: "66922"
   crew:
+    - role: "press representative"
+      name: "Harry Davies"
+      person_id: "43892"
+    - role: "general manager"
+      name: "Leon Spachner"
+      person_id: "66276"
     - role: "assistant stage manager"
       name: "Mortimer O'Brien"
       person_id: "81918"
@@ -604,6 +610,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mortimer O'Brien"
       person_id: "81918"
+    - role: "General Manager"
+      name: "Leon Spachner"
+      person_id: "66276"
+    - role: "Press Representative"
+      name: "Harry Davies"
+      person_id: "43892"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -841,19 +853,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Leon Spachner |
-| Press Representative | Harry Davies |
 | Producer | Lew Brown |
-| general manager | Leon Spachner |
-| press representative | Harry Davies |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jay Conley, Mortimer O'Brien |
+| General Manager | Leon Spachner |
+| Press Representative | Harry Davies |
 | Stage Manager | Robert Calley |
 | assistant stage manager | Mortimer O'Brien |
+| general manager | Leon Spachner |
+| press representative | Harry Davies |
 | stage manager | Robert Calley |
 
 ## Orchestra

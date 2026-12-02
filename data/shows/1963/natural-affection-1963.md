@@ -177,6 +177,9 @@ people:
     - role: "Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "General Press Representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -315,7 +318,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Samuel Lurie |
 | Producer | Oliver Smith |
 | producer | Oliver Smith |
 | producer (in association with) | Manuel Seff |
@@ -324,6 +326,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Samuel Lurie |
 | Production Stage Manager | Robert Downing |
 | Stage Manager | Mitchell Erickson |
 | production stage manager | Robert Downing |

@@ -301,6 +301,18 @@ people:
     - role: "assistant stage manager"
       name: "A Robert Scott"
       person_id: "319"
+    - role: "casting"
+      name: "Judy Henderson"
+      person_id: "60791"
+    - role: "press representative"
+      name: "Maria Somma"
+      person_id: "73151"
+    - role: "company manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
@@ -310,6 +322,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "A Robert Scott"
       person_id: "319"
+    - role: "Casting"
+      name: "Judy Henderson"
+      person_id: "60791"
+    - role: "Casting"
+      name: "Alycia Aumuller"
+      person_id: "pbp-alyciaaumuller"
+    - role: "Company Manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "Press Representative"
+      name: "Maria Somma"
+      person_id: "73151"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -575,24 +602,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Golden Group |
-| Casting | Alycia Aumuller, Judy Henderson |
-| Company Manager | Susan Elrod |
-| Press Representative | Maria Somma |
 | Producer | Circle in the Square |
-| advertising | The Golden Group |
-| casting | Judy Henderson |
-| company manager | Susan Elrod |
-| press representative | Maria Somma |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
 | Assistant Stage Manager | A Robert Scott |
+| Casting | Alycia Aumuller, Judy Henderson |
+| Company Manager | Susan Elrod |
+| Press Representative | Maria Somma |
 | Production Stage Manager | Wm. Hare |
+| advertising | The Golden Group |
 | assistant stage manager | A Robert Scott |
+| casting | Judy Henderson |
+| company manager | Susan Elrod |
+| press representative | Maria Somma |
 | production stage manager | Hare |
 
 ## Orchestra

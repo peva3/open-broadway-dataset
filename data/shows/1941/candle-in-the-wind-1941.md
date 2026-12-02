@@ -233,12 +233,18 @@ people:
       name: "The Playwrights' Company"
       person_id: "103876"
   crew:
+    - role: "company manager"
+      name: "Harry Essex"
+      person_id: "43945"
     - role: "assistant stage manager"
       name: "Jacqueline Paige"
       person_id: "50978"
     - role: "production stage manager"
       name: "John Haggott"
       person_id: "57634"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "John Haggott"
       person_id: "57634"
@@ -248,6 +254,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Guy Moneypenny"
       person_id: "42358"
+    - role: "Company Manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -405,11 +417,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harry Essex |
-| Press Representative | William Fields |
 | Producer | The Playwrights' Company, The Theatre Guild |
-| company manager | Harry Essex |
-| press representative | William Fields |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -417,8 +425,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Guy Moneypenny, Jacqueline Paige |
+| Company Manager | Harry Essex |
+| Press Representative | William Fields |
 | Production Stage Manager | John Haggott |
 | assistant stage manager | Jacqueline Paige |
+| company manager | Harry Essex |
+| press representative | William Fields |
 | production stage manager | John Haggott |
 
 ## Orchestra

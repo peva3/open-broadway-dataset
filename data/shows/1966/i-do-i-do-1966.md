@@ -138,9 +138,30 @@ people:
       name: "David Merrick"
       person_id: "22057"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "casting"
+      name: "Linda Otto"
+      person_id: "67805"
     - role: "assistant stage manager"
       name: "Patricia Drylie"
       person_id: "86970"
+    - role: "company manager"
+      name: "Richard Highley"
+      person_id: "92819"
+    - role: "46th street theatre general manager"
+      name: "Richard Horner"
+      person_id: "92828"
     - role: "stage manager"
       name: "Wade Miller"
       person_id: "108754"
@@ -153,6 +174,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Patricia Drylie"
       person_id: "86970"
+    - role: "Casting"
+      name: "Linda Otto"
+      person_id: "67805"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "46th Street Theatre General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Company Manager"
+      name: "Richard Highley"
+      person_id: "92819"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Press Representative"
+      name: "Jay Russell"
+      person_id: "53347"
   orchestra:
     - instrument: "piano"
       performer: "Albert Mello"
@@ -432,30 +483,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| 46th Street Theatre General Manager | Richard Horner |
-| 46th street theatre general manager | Richard Horner |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Casting | Linda Otto |
-| Company Manager | Richard Highley |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Ben Washer, Jay Russell |
 | Producer | David Merrick |
-| advertising | Fred Golden |
-| casting | Linda Otto |
-| company manager | Richard Highley |
-| general manager | Jack Schlissel |
-| general press representative | Lee Solters |
-| press representative | Ben Washer |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| 46th Street Theatre General Manager | Richard Horner |
+| 46th street theatre general manager | Richard Horner |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Bob Avian, Patricia Drylie |
+| Casting | Linda Otto |
+| Company Manager | Richard Highley |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Ben Washer, Jay Russell |
 | Stage Manager | Wade Miller |
+| advertising | Fred Golden |
 | assistant stage manager | Patricia Drylie |
+| casting | Linda Otto |
+| company manager | Richard Highley |
+| general manager | Jack Schlissel |
+| general press representative | Lee Solters |
+| press representative | Ben Washer |
 | stage manager | Wade Miller |
 
 ## Orchestra

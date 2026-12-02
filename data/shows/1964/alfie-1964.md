@@ -218,12 +218,39 @@ people:
     - role: "assistant stage manager"
       name: "Hugh Alexander"
       person_id: "47634"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "company manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Charles Forsythe"
       person_id: "16294"
     - role: "Assistant Stage Manager"
       name: "Hugh Alexander"
       person_id: "47634"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "Company Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -366,15 +393,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Terry Fay |
-| Company Manager | Ralph Roseman |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Leo Stern |
 | Producer | Frederick Brisson |
-| casting | Terry Fay |
-| company manager | Ralph Roseman |
-| general press representative | Lee Solters |
-| press representative | Leo Stern |
 | producer | Frederick Brisson |
 | producer (by arrangement with) | Mermaid Theatre Trust |
 
@@ -383,8 +402,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Hugh Alexander |
+| Casting | Terry Fay |
+| Company Manager | Ralph Roseman |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Charles Forsythe |
 | assistant stage manager | Hugh Alexander |
+| casting | Terry Fay |
+| company manager | Ralph Roseman |
+| general press representative | Lee Solters |
+| press representative | Leo Stern |
 | production stage manager | Charles Forsythe |
 
 ## Orchestra

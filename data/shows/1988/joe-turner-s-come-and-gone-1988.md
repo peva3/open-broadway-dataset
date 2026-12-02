@@ -256,18 +256,48 @@ people:
       name: "Charles Grantham"
       person_id: "pbp-charlesgrantham"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Elliott Woodruff"
       person_id: "30093"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "production stage manager"
       name: "Karen L Carpenter"
       person_id: "61800"
+    - role: "company manager"
+      name: "Mitchell Brower"
+      person_id: "81187"
     - role: "Production Stage Manager"
       name: "Karen L Carpenter"
       person_id: "61800"
     - role: "Stage Manager"
       name: "Elliott Woodruff"
       person_id: "30093"
+    - role: "Casting"
+      name: "Simon &amp; Kumin Casting, Inc."
+      person_id: "pbp-simonampkumincastinginc"
+    - role: "General Manager"
+      name: "Joseph P. Harris Associates"
+      person_id: "pbp-josephpharrisassociates"
+    - role: "Company Manager"
+      name: "Mitchell Brower"
+      person_id: "81187"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -639,19 +669,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Charles Grantham, Jeffrey Steiner, Kery Davis |
-| Casting | Simon &amp; Kumin Casting, Inc. |
-| Company Manager | Mitchell Brower |
-| General Manager | Joseph P. Harris Associates |
-| General Press Representative | Jeffrey Richards |
 | Producer | Elliot Martin, Ken Wydro, Vy Higginsen |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Jeffrey Steiner |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Mitchell Brower |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Jeffrey Richards Associates |
 | producer | Ken Wydro |
 | producer (in association with) | Yale Repertory Theatre |
 
@@ -659,8 +679,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | Mitchell Brower |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Jeffrey Richards |
 | Production Stage Manager | Karen L Carpenter |
 | Stage Manager | Elliott Woodruff |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Mitchell Brower |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Karen L Carpenter |
 | stage manager | Elliott Woodruff |
 

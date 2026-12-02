@@ -533,12 +533,24 @@ people:
       name: "Brad Bauner"
       person_id: "pbp-bradbauner"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "Bruce Bolton"
       person_id: "13130"
+    - role: "marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "company manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -548,9 +560,45 @@ people:
     - role: "Production Stage Manager"
       name: "Bruce Fossey Bolton"
       person_id: "pbp-brucefosseybolton"
+    - role: "General Manager"
+      name: "Frankel Green Theatrical Management"
+      person_id: "36121"
+    - role: "General Manager"
+      name: "Joe Watson"
+      person_id: "56537"
+    - role: "Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Specialty Press Representative"
+      name: "Act-e Marketing Solutions"
+      person_id: "pbp-actemarketingsolutions"
+    - role: "Online Advertising, Marketing & Design"
+      name: "Art Meets Commerce"
+      person_id: "6792"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Assistant Stage Manager"
       name: "Suzanne Apicella"
       person_id: "pbp-suzanneapicella"
+    - role: "Company Manager"
+      name: "Adam J Miller"
+      person_id: "788"
   orchestra:
     - instrument: "saxophone"
       performer: "David Mann"
@@ -971,21 +1019,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Brad Bauner, Dan Frishwasser, Nic Notley, Peta Roby |
-| Company Manager | Adam J Miller, Sammy Ledbetter |
-| General Manager | Frankel Green Theatrical Management, Joe Watson |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Leanne Schanzer Promotions |
-| Online Advertising, Marketing & Design | Art Meets Commerce |
-| Press Representative | Chris Boneau, Jackie Green, Kelly Guiod |
 | Producer | Bud Martin, Carrie Ann Inaba, Chris Allen, Danzansky Partners, David W. Caldwell, Greg Schaffert, Harley Medcalf, Janet Pailet, Joe Watson, Lauren Stevens, Lawrence S Toppall, Marc Routh, Marianne Mills, Raise the Roof, Richard Frankel, Richard Levi, Sharon A. Carr, Sharon Klein, Steven Baruch, Terry Schnuck, The Production Studio, Tom Viertel, Tom and Angie Benigno |
-| Specialty Press Representative | Act-e Marketing Solutions |
-| advertising | Inc. Serino Coyne |
 | associate producer | Peta Roby |
-| company manager | Sammy Ledbetter |
-| general press representative | Boneau  Bryan Brown |
-| marketing | Leanne Schanzer Promotions |
 | producer | Joe Watson |
 | producer (by special arrangement with) | Dance Partner Inc |
 
@@ -993,9 +1029,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Suzanne Apicella |
+| Company Manager | Adam J Miller, Sammy Ledbetter |
+| General Manager | Frankel Green Theatrical Management, Joe Watson |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Leanne Schanzer Promotions |
+| Online Advertising, Marketing & Design | Art Meets Commerce |
+| Press Representative | Chris Boneau, Jackie Green, Kelly Guiod |
 | Production Manager | Peter Fulbright, Tech Production Services, Inc. |
 | Production Stage Manager | Bruce Fossey Bolton |
+| Specialty Press Representative | Act-e Marketing Solutions |
+| advertising | Inc. Serino Coyne |
+| company manager | Sammy Ledbetter |
+| general press representative | Boneau  Bryan Brown |
+| marketing | Leanne Schanzer Promotions |
 | production manager | Peter Fulbright |
 | production stage manager | Bruce Bolton |
 

@@ -179,12 +179,27 @@ people:
       name: "Theron Bamberger"
       person_id: "104292"
   crew:
+    - role: "business manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
+    - role: "press representative"
+      name: "June Greenwall"
+      person_id: "61430"
     - role: "stage manager"
       name: "Paul Porter"
       person_id: "87919"
     - role: "Stage Manager"
       name: "Paul Porter"
       person_id: "87919"
+    - role: "Business Manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "June Greenwall"
+      person_id: "61430"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -330,18 +345,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Chandos Sweet |
-| Press Representative | June Greenwall, Leo Freedman |
 | Producer | Theron Bamberger |
-| business manager | Chandos Sweet |
-| press representative | June Greenwall |
 | producer | Theron Bamberger |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Chandos Sweet |
+| Press Representative | June Greenwall, Leo Freedman |
 | Stage Manager | Paul Porter |
+| business manager | Chandos Sweet |
+| press representative | June Greenwall |
 | stage manager | Paul Porter |
 
 ## Orchestra

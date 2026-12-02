@@ -143,6 +143,9 @@ people:
       name: "Bonfils-Seawell Enterprises"
       person_id: "pbp-bonfilsseawellenterprises"
   crew:
+    - role: "press representative"
+      name: "Bob Ullman"
+      person_id: "12171"
     - role: "stage manager"
       name: "Heinz Hohenwald"
       person_id: "44951"
@@ -155,6 +158,27 @@ people:
     - role: "Stage Manager"
       name: "Heinz Hohenwald"
       person_id: "44951"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "Company Manager"
+      name: "Richard Osorio"
+      person_id: "93028"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -352,20 +376,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, The Blaine Thompson Agency |
-| Casting | Terry Fay |
-| Company Manager | Richard Osorio |
-| Press Representative | Bob Ullman, Harvey B Sabinson, Lee Solters |
 | Producer | Allen-Hodgdon, Inc., Bonfils-Seawell Enterprises, Hume Cronyn, Stevens Productions, Inc. |
-| press representative | Bob Ullman |
 | producer | Inc. Stevens Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, The Blaine Thompson Agency |
+| Casting | Terry Fay |
+| Company Manager | Richard Osorio |
+| Press Representative | Bob Ullman, Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Heinz Hohenwald |
+| press representative | Bob Ullman |
 | production stage manager | William Ross |
 | stage manager | Heinz Hohenwald |
 

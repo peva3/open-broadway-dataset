@@ -604,9 +604,51 @@ people:
     - role: "Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "Company Manager"
+      name: "James Lawson"
+      person_id: "51792"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Assistant Stage Manager"
       name: "Zac Chandler"
       person_id: "pbp-zacchandler"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Layne McNish"
+      person_id: "pbp-laynemcnish"
+    - role: "Press Representative"
+      name: "Steven Pipps"
+      person_id: "pbp-stevenpipps"
   orchestra:
     - instrument: "Brass"
       performer: "Dominic Derasse"
@@ -1245,12 +1287,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Carrie Gardner, Jim Carnahan, Stephen Kopel |
-| Company Manager | James Lawson |
-| General Press Representative | Aperture Public Relations, Polk &amp; Co. |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Layne McNish, Matt Polk, Steven Pipps |
 | Producer | Roundabout Theatre Company |
 | Roundabout Executive Producer | Sydney Beers |
 | executive producer | Sydney Beers |
@@ -1260,7 +1296,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Zac Chandler |
+| Casting | Carrie Gardner, Jim Carnahan, Stephen Kopel |
+| Company Manager | James Lawson |
+| General Press Representative | Aperture Public Relations, Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Layne McNish, Matt Polk, Steven Pipps |
 | Production Stage Manager | Lori M Doyle |
 | Stage Manager | Scott Taylor Rollison |
 

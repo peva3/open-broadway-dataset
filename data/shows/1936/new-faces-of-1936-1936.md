@@ -336,12 +336,30 @@ people:
       name: "Leonard Sillman"
       person_id: "66451"
   crew:
+    - role: "company manager"
+      name: "A C Mester"
+      person_id: "143"
+    - role: "general manager"
+      name: "Arthur Hanna"
+      person_id: "7050"
     - role: "stage manager"
       name: "D Hallaran"
       person_id: "20327"
+    - role: "press representative"
+      name: "Milton Lazarus"
+      person_id: "80099"
     - role: "Stage Manager"
       name: "D Hallaran"
       person_id: "20327"
+    - role: "General Manager"
+      name: "Arthur Hanna"
+      person_id: "7050"
+    - role: "Company Manager"
+      name: "A C Mester"
+      person_id: "143"
+    - role: "Press Representative"
+      name: "Milton Lazarus"
+      person_id: "80099"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -507,20 +525,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | A C Mester |
-| General Manager | Arthur Hanna |
-| Press Representative | Milton Lazarus |
 | Producer | Leonard Sillman |
-| company manager | A C Mester |
-| general manager | Arthur Hanna |
-| press representative | Milton Lazarus |
 | producer | Leonard Sillman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | A C Mester |
+| General Manager | Arthur Hanna |
+| Press Representative | Milton Lazarus |
 | Stage Manager | D Hallaran |
+| company manager | A C Mester |
+| general manager | Arthur Hanna |
+| press representative | Milton Lazarus |
 | stage manager | D Hallaran |
 
 ## Orchestra

@@ -75,12 +75,21 @@ people:
       name: "Norman Kean"
       person_id: "85425"
   crew:
+    - role: "press representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
     - role: "production stage manager"
       name: "Penelope Ritco"
       person_id: "88757"
     - role: "Stage Manager"
       name: "Penelope Ritco"
       person_id: "88757"
+    - role: "Press Representative"
+      name: "Les Schecter Associates"
+      person_id: "66610"
+    - role: "Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -244,9 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Henry Luhrman, Les Schecter Associates |
 | Producer | Norman Kean |
-| press representative | Henry Luhrman |
 | producer | Norman Kean |
 | producer (in association with) | John C Goodwin |
 
@@ -254,7 +261,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Henry Luhrman, Les Schecter Associates |
 | Stage Manager | Penelope Ritco |
+| press representative | Henry Luhrman |
 | production stage manager | Penelope Ritco |
 
 ## Orchestra

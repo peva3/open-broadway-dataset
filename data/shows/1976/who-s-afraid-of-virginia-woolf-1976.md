@@ -159,9 +159,21 @@ people:
       name: "James Scott Productions, Inc."
       person_id: "pbp-jamesscottproductionsinc"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "company manager"
+      name: "Terry Grossman"
+      person_id: "103542"
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -171,6 +183,21 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "Company Manager"
+      name: "Albert Poland"
+      person_id: "2197"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -409,15 +436,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
-| Company Manager | Albert Poland |
-| General Manager | Leonard Soloway |
-| General Press Representative | Betty Lee Hunt |
 | Producer | James Scott Productions, Inc., Ken Marsolais |
-| advertising | Don Josephson |
-| company manager | Terry Grossman |
-| general manager | Leonard Soloway |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ken Marsolais |
 | producer (by arrangement with) | Clinton Wilder |
 | producer (in association with) | Ltd. Mpl |
@@ -426,8 +445,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Company Manager | Albert Poland |
+| General Manager | Leonard Soloway |
+| General Press Representative | Betty Lee Hunt |
 | Production Stage Manager | Mark Wright |
 | Stage Manager | Wayne Carson |
+| advertising | Don Josephson |
+| company manager | Terry Grossman |
+| general manager | Leonard Soloway |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mark Wright |
 | stage manager | Wayne Carson |
 

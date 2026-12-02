@@ -185,6 +185,9 @@ people:
       name: "Katharine Cornell"
       person_id: "62156"
   crew:
+    - role: "press representative"
+      name: "Gertrude Macy"
+      person_id: "40294"
     - role: "stage manager"
       name: "James Vincent"
       person_id: "52248"
@@ -197,6 +200,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Portia Morrow"
       person_id: "90357"
+    - role: "Press Representative"
+      name: "Gertrude Macy"
+      person_id: "40294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -347,9 +353,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Gertrude Macy |
 | Producer | Katharine Cornell |
-| press representative | Gertrude Macy |
 | producer | Katharine Cornell |
 
 ## Stage Crew
@@ -357,8 +361,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Portia Morrow |
+| Press Representative | Gertrude Macy |
 | Stage Manager | James Vincent |
 | assistant stage manager | Portia Morrow |
+| press representative | Gertrude Macy |
 | stage manager | James Vincent |
 
 ## Orchestra

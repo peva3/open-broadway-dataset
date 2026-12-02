@@ -195,12 +195,36 @@ people:
       name: "Barry Potashnick"
       person_id: "pbp-barrypotashnick"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Andrew Bloch"
       person_id: "4649"
+    - role: "company manager"
+      name: "James Mennen"
+      person_id: "51914"
     - role: "Assistant Stage Manager"
       name: "Andrew Bloch"
       person_id: "4649"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "James Mennen"
+      person_id: "51914"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -341,17 +365,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
 | Associate Producer | Barry Potashnick, Erv Tullman |
-| Company Manager | James Mennen |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Betty Lee Hunt |
 | Producer | Peter Neufeld, R. Tyler Gatchell, Jr. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Erv Tullman |
-| company manager | James Mennen |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Peter Neufeld |
 | producer (in association with) | Barnard S Straus |
 
@@ -359,8 +375,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Andrew Bloch |
+| Company Manager | James Mennen |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Betty Lee Hunt |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Andrew Bloch |
+| company manager | James Mennen |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 

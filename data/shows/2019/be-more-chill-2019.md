@@ -444,6 +444,21 @@ people:
     - role: "production stage manager"
       name: "Amanda Michaels"
       person_id: "4190"
+    - role: "general manager"
+      name: "Lisa Dozier King"
+      person_id: "67976"
+    - role: "casting"
+      name: "Rebecca Scholl"
+      person_id: "91895"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Adam Caldwell"
+      person_id: "760"
+    - role: "Casting"
+      name: "Rebecca Rebecca"
+      person_id: "pbp-rebeccarebecca"
     - role: "Production Stage Manager"
       name: "Amanda Michaels"
       person_id: "4190"
@@ -453,6 +468,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kaleigh Bernier"
       person_id: "pbp-kaleighbernier"
+    - role: "General Manager"
+      name: "LDK Productions"
+      person_id: "pbp-ldkproductions"
+    - role: "General Manager"
+      name: "Lisa Dozier King"
+      person_id: "67976"
+    - role: "Company Manager"
+      name: "Daniel Hoyos"
+      person_id: "20949"
+    - role: "Assistant Company Manager"
+      name: "Andy Lieberman"
+      person_id: "pbp-andylieberman"
+    - role: "General Press Representatives"
+      name: "Keith Sherman &amp; Associates"
+      person_id: "pbp-keithshermanampassociates"
+    - role: "Press Representative"
+      name: "Brett Oberman"
+      person_id: "pbp-brettoberman"
+    - role: "Press Representative"
+      name: "Keith Sherman"
+      person_id: "63021"
+    - role: "Press Representative"
+      name: "Scott Klein"
+      person_id: "pbp-scottklein"
+    - role: "Press Representative"
+      name: "Logan Metzler"
+      person_id: "pbp-loganmetzler"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Press Representative"
+      name: "Imani Punch"
+      person_id: "pbp-imanipunch"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "General Press Representatives"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Emily Marshall"
@@ -1024,26 +1081,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Andy Lieberman |
-| Casting | Adam Caldwell, Rebecca Rebecca, Telsey + Company |
-| Company Manager | Daniel Hoyos |
 | Executive Producer | Gerald Goehring |
-| General Manager | LDK Productions, Lisa Dozier King |
-| General Press Representatives | Aperture Public Relations, Keith Sherman &amp; Associates |
-| Press Representative | Brett Oberman, Chris Boneau, Imani Punch, Keith Sherman, Logan Metzler, Michelle Farabaugh, Scott Klein |
 | Producer | 42nd.Club, Alisa and Charlie Thorne, Ashlee Latimer and Jenna Ushkowitz and Two River Theater, Ben Holtzman and Sammy Lopez, Brad Blume/Gemini Theatrical Investors LLC, Bruce Robert Harris and Jack W. Batman, Chris Blasting/Simpson &amp; Longthorne, Connor Tinglum/Andrew Hendrick, Fred and Randi Sternfeld, Gary &amp; Marlene Cohen, Harold F. Mills, JJ Maley and Cori Stolbun, Jay and Cindy Gutterman/Caiola Productions, Jennifer Ashley Tepper, Jenny Niederhoffer, Joan and Robert Rechnitz, Jonathan Demar/Kim Vasquez, Koenigsberg/Federman/Adler, Kumiko Yoshii, Marc David Levine, Michael F. Mitri, Phil Kenny/Jim Kierstead, The RFBV Group, YesBroadway Productions, deRoy/Winkler/Batchelder |
-| casting | Rebecca Scholl |
-| general manager | Lisa Dozier King |
 | producer | Kumiko Yoshii |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Andy Lieberman |
 | Assistant Stage Manager | Kaleigh Bernier |
+| Casting | Adam Caldwell, Rebecca Rebecca, Telsey + Company |
+| Company Manager | Daniel Hoyos |
+| General Manager | LDK Productions, Lisa Dozier King |
+| General Press Representatives | Aperture Public Relations, Keith Sherman &amp; Associates |
+| Press Representative | Brett Oberman, Chris Boneau, Imani Punch, Keith Sherman, Logan Metzler, Michelle Farabaugh, Scott Klein |
 | Production Stage Manager | Amanda Michaels |
 | Stage Manager | Michael Rico Cohen |
+| casting | Rebecca Scholl |
+| general manager | Lisa Dozier King |
 | production stage manager | Amanda Michaels |
 
 ## Orchestra

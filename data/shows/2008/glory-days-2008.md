@@ -240,12 +240,30 @@ people:
     - role: "stage manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Carl D White"
+      person_id: "14251"
     - role: "production stage manager"
       name: "Gregg N Kirsopp"
       person_id: "41938"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "company manager"
+      name: "Lauren P Yates"
+      person_id: "65087"
+    - role: "marketing"
+      name: "Marcia Pendelton"
+      person_id: "72182"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -255,6 +273,36 @@ people:
     - role: "Stage Manager"
       name: "Jess W. Speaker, III"
       person_id: "pbp-jesswspeakeriii"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "Carl D White"
+      person_id: "14251"
+    - role: "General Manager"
+      name: "Ricky Stevens"
+      person_id: "93387"
+    - role: "Company Manager"
+      name: "Lauren P Yates"
+      person_id: "65087"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Adriana Douzos"
+      person_id: "pbp-adrianadouzos"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "drums/djembe/orchestra bells"
       performer: "Damien Bassman"
@@ -454,28 +502,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | The TRC Company |
-| Company Manager | Lauren P Yates |
-| General Manager | Carl D White, Ricky Stevens |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Adriana Douzos, Jim Byk, Matt Ross |
 | Producer | Alan Mingo Jr., Broadway+Across+America, John O'Boyle, Lizzie Leopold, Max Productions, Richard E. Leopold, Ricky Stevens |
-| advertising | Inc. Serino Coyne |
-| casting | Tara Rubin Casting |
-| company manager | Lauren P Yates |
-| general manager | Carl D White |
-| marketing | Marcia Pendelton |
-| press representative | Boneau  Bryan Brown |
 | producer (in association with) | Signature Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | The TRC Company |
+| Company Manager | Lauren P Yates |
+| General Manager | Carl D White, Ricky Stevens |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Adriana Douzos, Jim Byk, Matt Ross |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Gregg N Kirsopp |
 | Stage Manager | Jess W. Speaker, III |
+| advertising | Inc. Serino Coyne |
+| casting | Tara Rubin Casting |
+| company manager | Lauren P Yates |
+| general manager | Carl D White |
+| marketing | Marcia Pendelton |
+| press representative | Boneau  Bryan Brown |
 | production manager | Juniper Street Productions |
 | production stage manager | Gregg N Kirsopp |
 | stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

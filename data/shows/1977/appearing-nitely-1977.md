@@ -98,12 +98,18 @@ people:
       name: "Ron Delsener"
       person_id: "95614"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Brian Meister"
       person_id: "12913"
     - role: "Production Stage Manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -230,16 +236,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | The Merlin Group, Ltd. |
 | Producer | Ron Delsener |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ron Delsener |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | The Merlin Group, Ltd. |
 | Production Stage Manager | Brian Meister |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Brian Meister |
 
 ## Orchestra

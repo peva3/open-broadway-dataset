@@ -261,6 +261,15 @@ people:
       name: "Harry Rigby"
       person_id: "44342"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting consultant"
+      name: "Elizabeth R Woodman"
+      person_id: "29720"
+    - role: "general press representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
     - role: "assistant stage manager"
       name: "Ron Durbian"
       person_id: "95617"
@@ -276,6 +285,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ron Durbian"
       person_id: "95617"
+    - role: "Casting Consultant"
+      name: "Elizabeth R Woodman"
+      person_id: "29720"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "General Manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
+    - role: "General Press Representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
+    - role: "Press Representative"
+      name: "Bill Miller"
+      person_id: "11213"
+    - role: "Press Representative"
+      name: "Terry M. Lilly"
+      person_id: "pbp-terrymlilly"
+    - role: "Advertising"
+      name: "The Entertainment Group of J. W. Thompson"
+      person_id: "pbp-theentertainmentgroupofjwthompson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -428,27 +458,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
 | Associate Producer | Jack Schlissel |
-| Casting Consultant | Elizabeth R Woodman |
-| General Manager | Jack Schlissel, Jay Kingwill |
-| General Press Representative | Henry Luhrman Associates |
-| Press Representative | Bill Miller, Terry M. Lilly |
 | Producer | Harry Rigby, Terry Allen Kramer |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Jack Schlissel |
-| casting consultant | Elizabeth R Woodman |
-| general press representative | Henry Luhrman Associates |
 | producer | Harry Rigby |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
 | Assistant Stage Manager | Ron Durbian |
+| Casting Consultant | Elizabeth R Woodman |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| General Press Representative | Henry Luhrman Associates |
+| Press Representative | Bill Miller, Terry M. Lilly |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Andy Bew |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Ron Durbian |
+| casting consultant | Elizabeth R Woodman |
+| general press representative | Henry Luhrman Associates |
 | production stage manager | Susie Cordon |
 
 ## Orchestra

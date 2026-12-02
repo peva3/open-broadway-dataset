@@ -54,7 +54,19 @@ people:
     - role: "Producer"
       name: "The Shubert Organization"
       person_id: "103908"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Fred Nathan"
+      person_id: "36567"
+    - role: "Press Representative"
+      name: "Fred Nathan"
+      person_id: "36567"
+    - role: "Press Representative"
+      name: "Anne S. Abrams"
+      person_id: "pbp-annesabrams"
+    - role: "Press Representative"
+      name: "John Howlett"
+      person_id: "pbp-johnhowlett"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -98,7 +110,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -172,15 +183,16 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Anne S. Abrams, Fred Nathan, John Howlett |
 | Producer | Ken Meyers, The Shubert Organization |
-| press representative | Fred Nathan |
 | producer | Ken Meyers |
 | producer (in association with) | Ronald A Wilford |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Anne S. Abrams, Fred Nathan, John Howlett |
+| press representative | Fred Nathan |
 
 ## Orchestra
 
@@ -213,7 +225,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

@@ -619,18 +619,66 @@ people:
       name: "LaJolla Playhouse"
       person_id: "64469"
   crew:
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Diane DiVita"
       person_id: "23367"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "company manager"
+      name: "Marcia Goldberg"
+      person_id: "72150"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "press associate"
+      name: "Susanne Tighe"
+      person_id: "102256"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
     - role: "Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Mary Margiotta"
+      person_id: "pbp-marymargiotta"
+    - role: "Casting"
+      name: "Karen Margiotta"
+      person_id: "pbp-karenmargiotta"
+    - role: "Company Manager"
+      name: "Marcia Goldberg"
+      person_id: "72150"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Associate"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Associate"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Marketing"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Assistant Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
@@ -1549,25 +1597,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Whistlin' Dixie |
-| Casting | Barry Moss, Julie Hughes, Karen Margiotta, Mary Margiotta |
-| Company Manager | Marcia Goldberg |
 | Executive Producer | David, Strong, Warner, Inc. |
-| Marketing | Margery Singer |
 | Original Producer | LaJolla Playhouse |
-| Press Associate | John Barlow, Susanne Tighe |
-| Press Representative | Aperture Public Relations |
 | Producer | Kardana Productions, The John F. Kennedy Center for the Performing Arts, The Nederlander Organization, The+Dodgers |
 | Producer, Kardana Productions | Kardana Productions |
-| advertising | Inc. Serino Coyne |
 | associate producer | Whistlin' Dixie |
-| casting | Barry Moss |
-| company manager | Marcia Goldberg |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing consultant | Margery Singer |
-| press associate | Susanne Tighe |
-| press representative | Boneau  Bryan Brown |
 | producer | Dodger Theatricals |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1575,9 +1611,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Terrence J Witter |
+| Casting | Barry Moss, Julie Hughes, Karen Margiotta, Mary Margiotta |
+| Company Manager | Marcia Goldberg |
+| Marketing | Margery Singer |
+| Press Associate | John Barlow, Susanne Tighe |
+| Press Representative | Aperture Public Relations |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Diane DiVita |
+| advertising | Inc. Serino Coyne |
+| casting | Barry Moss |
+| company manager | Marcia Goldberg |
+| marketing consultant | Margery Singer |
+| press associate | Susanne Tighe |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Frank Hartenstein |
 | stage manager | Diane DiVita |
 

@@ -116,6 +116,9 @@ people:
     - role: "stage manager"
       name: "Arthur Marlowe"
       person_id: "7171"
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "production stage manager"
       name: "William Chambers"
       person_id: "110378"
@@ -125,6 +128,12 @@ people:
     - role: "Stage Manager"
       name: "Arthur Marlowe"
       person_id: "7171"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -254,10 +263,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Don Herbert |
-| Press Representative | Ben Washer, Frank Goodman |
 | Producer | Alfred De Liagre, Jr., Roger L Stevens |
 | associate producer | Don Herbert |
-| press representative | Ben Washer |
 | producer | Roger L Stevens |
 | producer (in association with) | Laurence Oliver |
 
@@ -265,8 +272,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Washer, Frank Goodman |
 | Production Stage Manager | William Chambers |
 | Stage Manager | Arthur Marlowe |
+| press representative | Ben Washer |
 | production stage manager | William Chambers |
 | stage manager | Arthur Marlowe |
 

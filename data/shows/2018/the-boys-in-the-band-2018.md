@@ -197,6 +197,12 @@ people:
       name: "Ryan Murphy"
       person_id: "97550"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
     - role: "Production Stage Manager"
       name: "James FitzSimmons"
       person_id: "51515"
@@ -206,6 +212,27 @@ people:
     - role: "Production Properties"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "Company Manager"
+      name: "Eduardo Castro"
+      person_id: "27618"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Lauren Murphy"
+      person_id: "pbp-laurenmurphy"
+    - role: "Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising/Interactive Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -470,22 +497,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Interactive Marketing | Serino Coyne |
-| Casting | Caparelliotis Casting |
-| Company Manager | Eduardo Castro |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Producer | Aaron Glick, David Stone, Patrick Catullo, Ryan Murphy, Scott Rudin |
-| general manager | Bespoke Theatricals |
 | producer | David Stone |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising/Interactive Marketing | Serino Coyne |
+| Casting | Caparelliotis Casting |
+| Company Manager | Eduardo Castro |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Production Properties | Ray Wetmore |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Morgan R Holbrook |
+| general manager | Bespoke Theatricals |
 
 ## Orchestra
 

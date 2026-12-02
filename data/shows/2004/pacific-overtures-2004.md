@@ -555,12 +555,21 @@ people:
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - role: "stage manager"
       name: "Justin Scribner"
       person_id: "61599"
     - role: "house manager"
       name: "LaConya Robinson"
       person_id: "64466"
+    - role: "company manager"
+      name: "Nichole Larson"
+      person_id: "84633"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -570,9 +579,33 @@ people:
     - role: "Stage Manager"
       name: "Justin Scribner"
       person_id: "61599"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "House Manager"
       name: "LaConya Robinson"
       person_id: "64466"
+    - role: "Company Manager"
+      name: "Nichole Larson"
+      person_id: "84633"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra:
     - instrument: "cello"
       performer: "Deborah Assael Migliore"
@@ -1020,17 +1053,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Company Manager | Nichole Larson |
 | Executive Producer | Sydney Beers |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| casting | Jim Carnahan |
-| company manager | Nichole Larson |
 | executive producer | Sydney Beers |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Gorgeous Entertainment |
 
@@ -1038,10 +1063,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Nichole Larson |
+| General Press Representative | Aperture Public Relations |
 | House Manager | LaConya Robinson |
+| Press Representative | Adrian Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
 | Production Stage Manager | Arthur Gaffin |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Justin Scribner, Kenneth J McGee |
+| casting | Jim Carnahan |
+| company manager | Nichole Larson |
 | house manager | LaConya Robinson |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Arthur Gaffin |
 | stage manager | Justin Scribner |
 

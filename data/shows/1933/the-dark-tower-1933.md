@@ -167,9 +167,15 @@ people:
       name: "Sam H Harris"
       person_id: "98098"
   crew:
+    - role: "general press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
     - role: "stage manager"
       name: "William MacFadden"
       person_id: "111110"
+    - role: "General Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -317,15 +323,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | John Peter Toohey |
 | Producer | Sam H Harris |
-| general press representative | John Peter Toohey |
 | producer | Sam H Harris |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | John Peter Toohey |
+| general press representative | John Peter Toohey |
 | stage manager | William MacFadden |
 
 ## Orchestra

@@ -411,9 +411,48 @@ people:
     - role: "Stage Manager"
       name: "Robert Witherow"
       person_id: "95008"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
     - role: "Production Props"
       name: "Julie Sandy"
       person_id: "pbp-juliesandy"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "<i>Violet</i> General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Carly DiFulvio Allen"
+      person_id: "pbp-carlydifulvioallen"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Michelle Bergmann"
+      person_id: "pbp-michellebergmann"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Layne McNish"
+      person_id: "pbp-laynemcnish"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Production Stage Manager"
       name: "Robert Witherow"
       person_id: "95008"
@@ -950,15 +989,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| <i>Violet</i> General Manager | Denise Cooper |
-| Advertising | SpotCo |
-| Casting | Carrie Gardner, Jim Carnahan, Stephen Kopel |
-| Company Manager | Carly DiFulvio Allen |
-| General Press Representative | Polk &amp; Co. |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
 | producer | Roundabout Theatre Company |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 | producer (in association with) | Barry Weissler |
@@ -967,8 +998,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| <i>Violet</i> General Manager | Denise Cooper |
+| Advertising | SpotCo |
+| Casting | Carrie Gardner, Jim Carnahan, Stephen Kopel |
+| Company Manager | Carly DiFulvio Allen |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann |
 | Production Props | Julie Sandy |
 | Production Stage Manager | Kristen Harris, Robert Witherow |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Robert Witherow, Shelley Miles |
 | production stage manager | Kristen Harris |
 

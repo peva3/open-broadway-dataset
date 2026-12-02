@@ -510,15 +510,27 @@ people:
       name: "Norman Bel Geddes"
       person_id: "85359"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "stage manager"
       name: "Edwin H Morse"
       person_id: "28496"
     - role: "assistant stage manager"
       name: "Frank Waldecker"
       person_id: "36066"
+    - role: "general manager"
+      name: "Nick Holde"
+      person_id: "84668"
     - role: "Stage Manager"
       name: "Edwin H Morse"
       person_id: "28496"
+    - role: "General Manager"
+      name: "Nick Holde"
+      person_id: "84668"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "Stage Manager"
       name: "Edward P Goodnow"
       person_id: "28189"
@@ -889,19 +901,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Nick Holde |
-| Press Representative | Ben Washer |
 | Producer | Norman Bel Geddes |
-| general manager | Nick Holde |
-| press representative | Ben Washer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Frank Waldecker |
+| General Manager | Nick Holde |
+| Press Representative | Ben Washer |
 | Stage Manager | Edward P Goodnow, Edwin H Morse |
 | assistant stage manager | Frank Waldecker |
+| general manager | Nick Holde |
+| press representative | Ben Washer |
 | stage manager | Edwin H Morse |
 
 ## Orchestra

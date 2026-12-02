@@ -316,9 +316,27 @@ people:
       name: "Walter A Hyman"
       person_id: "108905"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant company manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Alan Shayne Associates"
+      person_id: "1931"
+    - role: "company manager"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "general manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "assistant stage manager"
       name: "Robert Jundelin"
       person_id: "94321"
@@ -334,6 +352,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Jundelin"
       person_id: "94321"
+    - role: "Casting"
+      name: "Alan Shayne Associates"
+      person_id: "1931"
+    - role: "General Manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "Company Manager"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Assistant Company Manager"
+      name: "R. Tyler Gatchell, Jr."
+      person_id: "pbp-rtylergatchelljr"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Production Stage Manager"
       name: "Charles Gray"
       person_id: "16370"
@@ -539,29 +578,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Assistant Company Manager | R. Tyler Gatchell, Jr. |
-| Casting | Alan Shayne Associates |
-| Company Manager | Emanuel Azenberg |
-| General Manager | Eugene V Wolsk |
-| Press Representative | Frank Goodman, Martin Shwartz |
 | Producer | David Black, Walter A Hyman |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Alan Shayne Associates |
-| company manager | Emanuel Azenberg |
-| general manager | Eugene V Wolsk |
-| press representative | Martin Shwartz |
 | producer | Walter A Hyman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant Company Manager | R. Tyler Gatchell, Jr. |
 | Assistant Stage Manager | Robert Jundelin |
+| Casting | Alan Shayne Associates |
+| Company Manager | Emanuel Azenberg |
+| General Manager | Eugene V Wolsk |
+| Press Representative | Frank Goodman, Martin Shwartz |
 | Production Stage Manager | Charles Gray, James S Gelb |
 | Stage Manager | Doreen Richards, Robert Schear |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Robert Jundelin |
+| casting | Alan Shayne Associates |
+| company manager | Emanuel Azenberg |
+| general manager | Eugene V Wolsk |
+| press representative | Martin Shwartz |
 | production stage manager | James Gelb |
 | stage manager | Robert Schear |
 

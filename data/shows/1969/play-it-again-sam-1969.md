@@ -232,6 +232,12 @@ people:
       name: "Samuel Liff"
       person_id: "98381"
   crew:
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -244,6 +250,30 @@ people:
     - role: "Stage Manager"
       name: "Ted Tinling"
       person_id: "103297"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Hugh McGauley"
+      person_id: "47708"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Press Assistant"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -450,17 +480,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Associate Producer | Samuel Liff |
-| Company Manager | Hugh McGauley |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Assistant | Sandra Manley |
-| Press Representative | Leo Stern |
 | Producer | David Merrick |
-| advertising | Fred Golden |
 | associate producer | Samuel Liff |
-| press representative | Leo Stern |
 | producer | David Merrick |
 | producer (in association with) | Jack Rollins |
 
@@ -468,8 +490,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Company Manager | Hugh McGauley |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Assistant | Sandra Manley |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | Ted Tinling |
+| advertising | Fred Golden |
+| press representative | Leo Stern |
 | production stage manager | Mitchell Erickson |
 | stage manager | Ted Tinling |
 

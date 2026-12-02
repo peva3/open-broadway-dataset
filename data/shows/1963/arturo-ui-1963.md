@@ -544,12 +544,24 @@ people:
       name: "Neil C Hartley"
       person_id: "84107"
   crew:
+    - role: "company manager"
+      name: "A Gino Giglio"
+      person_id: "198"
     - role: "stage manager"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "assistant stage manager"
       name: "Jim Stark"
       person_id: "55563"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "Stage Manager"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -559,6 +571,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Antony Ponzini"
       person_id: "6393"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Gino Giglio"
+      person_id: "40644"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra:
     - instrument: "cello"
       performer: "Abe Borodkin"
@@ -836,17 +863,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Neil C Hartley |
-| Company Manager | Gino Giglio |
-| General Manager | Jack Schlissel |
-| General Press Representative | Lee Solters |
-| Press | Leo Stern |
-| Press Representative | Harvey B Sabinson |
 | Producer | David Merrick |
 | associate producer | Neil Hartley |
-| company manager | A Gino Giglio |
-| general manager | Jack Schlissel |
-| general press representative | Lee Solters |
-| press representative | Leo Stern |
 | producer | David Merrick |
 
 ## Stage Crew
@@ -854,8 +872,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Antony Ponzini, James Stark |
+| Company Manager | Gino Giglio |
+| General Manager | Jack Schlissel |
+| General Press Representative | Lee Solters |
+| Press | Leo Stern |
+| Press Representative | Harvey B Sabinson |
 | Stage Manager | Bernard Gersten |
 | assistant stage manager | Jim Stark |
+| company manager | A Gino Giglio |
+| general manager | Jack Schlissel |
+| general press representative | Lee Solters |
+| press representative | Leo Stern |
 | stage manager | Bernard Gersten |
 
 ## Orchestra

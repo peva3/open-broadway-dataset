@@ -331,6 +331,9 @@ people:
       name: "Ira Resnick"
       person_id: "48370"
   crew:
+    - role: "press representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
@@ -343,6 +346,15 @@ people:
     - role: "Stage Manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "Press Representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
   orchestra:
     - instrument: "lead guitarist"
       performer: "\"Bootsie\" Henry Normand"
@@ -557,18 +569,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Ira Resnick |
-| Press Representative | Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman |
 | Producer | David Black, David Seltzer |
 | associate producer | Ira Resnick |
-| press representative | Harriett Trachtenberg |
 | producer | David Seltzer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Nicholas Russiyan |
+| press representative | Harriett Trachtenberg |
 | production stage manager | Mortimer Halpern |
 | stage manager | Nicholas Russiyan |
 

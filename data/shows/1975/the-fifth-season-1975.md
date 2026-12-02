@@ -184,12 +184,21 @@ people:
       name: "Harry Rothpearl"
       person_id: "44354"
   crew:
+    - role: "press representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
     - role: "production stage manager"
       name: "Jay S Hoffman"
       person_id: "53348"
     - role: "Production Stage Manager"
       name: "Jay S Hoffman"
       person_id: "53348"
+    - role: "Press Representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -333,16 +342,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Barbara Glenn, Max Eisen |
 | Producer | Harry Rothpearl, Jewish Nostalgic Productions, Inc. |
-| press representative | Barbara Glenn |
 | producer | Harry Rothpearl |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Barbara Glenn, Max Eisen |
 | Production Stage Manager | Jay S Hoffman |
+| press representative | Barbara Glenn |
 | production stage manager | Jay S Hoffman |
 
 ## Orchestra

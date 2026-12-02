@@ -212,6 +212,24 @@ people:
     - role: "Stage Manager"
       name: "Paul Sullivan"
       person_id: "88034"
+    - role: "General Manager"
+      name: "Richard Osorio"
+      person_id: "93028"
+    - role: "Company Manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "General Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "General Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -358,10 +376,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Company Manager | Martin Cohen |
-| General Manager | Richard Osorio |
-| General Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Leonard Sillman |
 | producer | Leonard Sillman |
 
@@ -369,6 +383,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Company Manager | Martin Cohen |
+| General Manager | Richard Osorio |
+| General Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Jack Timmers |
 | Stage Manager | Paul Sullivan |
 | production stage manager | Jack Timmers |

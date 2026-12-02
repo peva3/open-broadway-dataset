@@ -345,7 +345,19 @@ people:
     - role: "Producer"
       name: "Charles Green"
       person_id: "16371"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Isadora Bennett"
+      person_id: "49005"
+    - role: "general manager"
+      name: "Kurt Neumann"
+      person_id: "64227"
+    - role: "General Manager"
+      name: "Kurt Neumann"
+      person_id: "64227"
+    - role: "Press Representative"
+      name: "Isadora Bennett"
+      person_id: "49005"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -389,7 +401,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -515,16 +526,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Kurt Neumann |
-| Press Representative | Isadora Bennett |
 | Producer | Charles Green |
-| general manager | Kurt Neumann |
-| press representative | Isadora Bennett |
 | producer | Charles Green |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Kurt Neumann |
+| Press Representative | Isadora Bennett |
+| general manager | Kurt Neumann |
+| press representative | Isadora Bennett |
 
 ## Orchestra
 
@@ -564,7 +576,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

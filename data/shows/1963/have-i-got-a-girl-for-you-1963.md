@@ -226,6 +226,9 @@ people:
       name: "Richard W Krakauer"
       person_id: "93230"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "production stage manager"
       name: "Richard B Shull"
       person_id: "92483"
@@ -238,6 +241,12 @@ people:
     - role: "Stage Manager"
       name: "Tedd King"
       person_id: "103319"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -383,10 +392,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press | Ben Kornzweig |
-| Press Representative | Karl N Bernstein |
 | Producer | Joseph Kipness, Richard W Krakauer |
-| press representative | Ben Kornzweig |
 | producer | Richard W Krakauer |
 | producer (in association with) | David Kaufman |
 
@@ -394,8 +400,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press | Ben Kornzweig |
+| Press Representative | Karl N Bernstein |
 | Production Stage Manager | Richard B Shull |
 | Stage Manager | Tedd King |
+| press representative | Ben Kornzweig |
 | production stage manager | Richard B Shull |
 | stage manager | Tedd King |
 

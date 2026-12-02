@@ -929,6 +929,21 @@ people:
       name: "Herman Levin"
       person_id: "46811"
   crew:
+    - role: "company manager"
+      name: "Al Jones"
+      person_id: "1610"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "press assistant"
+      name: "Lila Glaser"
+      person_id: "67196"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "general manager"
+      name: "Philip Adler"
+      person_id: "89649"
     - role: "stage manager"
       name: "Rex Partington"
       person_id: "92330"
@@ -944,12 +959,33 @@ people:
     - role: "Stage Manager"
       name: "Bernard Hart"
       person_id: "9612"
+    - role: "General Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
+    - role: "Press Representative"
+      name: "Robert Hector"
+      person_id: "94233"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "Production Stage Manager"
       name: "Jerry Adler"
       person_id: "54877"
     - role: "Stage Manager"
       name: "Rex Partington"
       person_id: "92330"
+    - role: "Company Manager"
+      name: "Al Jones"
+      person_id: "1610"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1845,25 +1881,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Company Manager | Al Jones |
-| General Manager | Philip Adler |
-| Press Representative | Martin Shwartz, Peggy Phillips, Richard Maney, Robert Hector |
 | Producer | Herman Levin |
-| advertising | Lawrence Weiner |
 | assistant to the producer | RT Ingham |
-| company manager | Al Jones |
-| general manager | Philip Adler |
-| press assistant | Lila Glaser |
-| press representative | Martin Shwartz |
 | producer | Herman Levin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Manager | Al Jones |
+| General Manager | Philip Adler |
+| Press Representative | Martin Shwartz, Peggy Phillips, Richard Maney, Robert Hector |
 | Production Stage Manager | Jerry Adler, Samuel Liff |
 | Stage Manager | Bernard Hart, Jerry Adler, Rex Partington |
+| advertising | Lawrence Weiner |
+| company manager | Al Jones |
+| general manager | Philip Adler |
+| press assistant | Lila Glaser |
+| press representative | Martin Shwartz |
 | production stage manager | Samuel Liff |
 | stage manager | Rex Partington |
 

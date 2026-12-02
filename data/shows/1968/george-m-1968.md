@@ -543,9 +543,27 @@ people:
       name: "Lorin E Price"
       person_id: "68667"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press assistant"
+      name: "Abby Quinn Hirsch"
+      person_id: "542"
+    - role: "casting"
+      name: "Carol Capelletti"
+      person_id: "14682"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "assistant stage manager"
       name: "Lee Welling"
       person_id: "65762"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "stage manager"
       name: "Tony Manzi"
       person_id: "105924"
@@ -558,6 +576,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Falkner"
       person_id: "pbp-williamfalkner"
+    - role: "Casting"
+      name: "Carol Capelletti"
+      person_id: "14682"
+    - role: "General Manager"
+      name: "Allentuck Azenberg, and Wolsk"
+      person_id: "pbp-allentuckazenbergandwolsk"
+    - role: "Company Manager"
+      name: "R. Tyler Gatchell, Jr."
+      person_id: "pbp-rtylergatchelljr"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -845,27 +884,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Casting | Carol Capelletti |
-| Company Manager | R. Tyler Gatchell, Jr. |
-| General Manager | Allentuck Azenberg, and Wolsk |
-| Press Representative | Frank Goodman, Martin Shwartz |
 | Producer | David Black, Konrad Matthaei, Lorin E Price |
-| advertising | Fred Golden |
-| casting | Carol Capelletti |
-| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press assistant | Abby Quinn Hirsch |
-| press representative | Martin Shwartz |
 | producer | Lorin E Price |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Lee Welling, William Falkner |
+| Casting | Carol Capelletti |
+| Company Manager | R. Tyler Gatchell, Jr. |
+| General Manager | Allentuck Azenberg, and Wolsk |
+| Press Representative | Frank Goodman, Martin Shwartz |
 | Stage Manager | Tony Manzi |
+| advertising | Fred Golden |
 | assistant stage manager | Lee Welling |
+| casting | Carol Capelletti |
+| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press assistant | Abby Quinn Hirsch |
+| press representative | Martin Shwartz |
 | stage manager | Tony Manzi |
 
 ## Orchestra

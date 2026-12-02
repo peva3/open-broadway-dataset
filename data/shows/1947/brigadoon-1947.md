@@ -622,15 +622,27 @@ people:
       name: "Cheryl Crawford"
       person_id: "17495"
   crew:
+    - role: "casting"
+      name: "Dick Lamarr"
+      person_id: "23490"
     - role: "assistant stage manager"
       name: "John Herman"
       person_id: "57709"
+    - role: "general manager"
+      name: "John Yorke"
+      person_id: "58876"
     - role: "stage manager"
       name: "Jules Racine"
       person_id: "60884"
+    - role: "press representative"
+      name: "Mary Ward"
+      person_id: "76325"
     - role: "production stage manager"
       name: "Ward Bishop"
       person_id: "109429"
+    - role: "company manager"
+      name: "William T Blair"
+      person_id: "111567"
     - role: "Production Stage Manager"
       name: "Ward Bishop"
       person_id: "109429"
@@ -640,6 +652,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Herman"
       person_id: "57709"
+    - role: "Casting"
+      name: "Dick Lamarr"
+      person_id: "23490"
+    - role: "General Manager"
+      name: "John Yorke"
+      person_id: "58876"
+    - role: "Company Manager"
+      name: "William T Blair"
+      person_id: "111567"
+    - role: "Press Representative"
+      name: "Mary Ward"
+      person_id: "76325"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1054,15 +1078,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Dick Lamarr |
-| Company Manager | William T Blair |
-| General Manager | John Yorke |
-| Press Representative | Mary Ward |
 | Producer | Cheryl Crawford |
-| casting | Dick Lamarr |
-| company manager | William T Blair |
-| general manager | John Yorke |
-| press representative | Mary Ward |
 | producer | Cheryl Crawford |
 
 ## Stage Crew
@@ -1070,9 +1086,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Herman |
+| Casting | Dick Lamarr |
+| Company Manager | William T Blair |
+| General Manager | John Yorke |
+| Press Representative | Mary Ward |
 | Production Stage Manager | Ward Bishop |
 | Stage Manager | Jules Racine |
 | assistant stage manager | John Herman |
+| casting | Dick Lamarr |
+| company manager | William T Blair |
+| general manager | John Yorke |
+| press representative | Mary Ward |
 | production stage manager | Ward Bishop |
 | stage manager | Jules Racine |
 

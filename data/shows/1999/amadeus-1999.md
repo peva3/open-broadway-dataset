@@ -451,12 +451,21 @@ people:
       name: "Marc Epstein"
       person_id: "71999"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "assistant stage manager"
       name: "Brian Rardin"
       person_id: "12934"
+    - role: "company manager"
+      name: "LA Glassburn"
+      person_id: "64413"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -475,6 +484,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Brian Rardin"
       person_id: "12934"
+    - role: "UK Casting"
+      name: "Gillian Diamond"
+      person_id: "40555"
+    - role: "US Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "LA Glassburn"
+      person_id: "64413"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Steven Padla"
+      person_id: "pbp-stevenpadla"
+    - role: "UK Marketing"
+      name: "A. K. A. Ltd."
+      person_id: "pbp-akaltd"
+    - role: "US Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -946,21 +988,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Bradley R. Bernstein, Marc Epstein, Old Ivy Productions |
-| Company Manager | LA Glassburn |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Steven Padla |
 | Producer | Adam Epstein, Center Theatre Group, Clear Channel Entertainment, Kim Poster, PW Productions Ltd |
-| UK Casting | Gillian Diamond |
-| UK Marketing | A. K. A. Ltd. |
-| US Casting | Pat McCorkle |
-| US Marketing | The Nancy Richards Group |
 | associate producer | Marc Epstein |
-| company manager | LA Glassburn |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Boneau  Bryan Brown |
 | producer | Kim Poster |
 | producer (in association with) | Old Ivy Productions |
 
@@ -968,11 +998,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Brian Rardin |
+| Company Manager | LA Glassburn |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Steven Padla |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Allison Sommers |
+| UK Casting | Gillian Diamond |
+| UK Marketing | A. K. A. Ltd. |
+| US Casting | Pat McCorkle |
+| US Marketing | The Nancy Richards Group |
 | assistant stage manager | Brian Rardin |
+| company manager | LA Glassburn |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Boneau  Bryan Brown |
 | production manager | Peter Fulbright |
 | production stage manager | Susie Cordon |
 | stage manager | Allison Sommers |

@@ -726,9 +726,21 @@ people:
     - role: "stage manager"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
     - role: "production manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "company manager"
+      name: "John Larson"
+      person_id: "57950"
+    - role: "general press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "general manager"
+      name: "Peter Davis"
+      person_id: "89097"
     - role: "Production Stage Manager"
       name: "Jean Barrere"
       person_id: "53430"
@@ -741,6 +753,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tom Larson"
       person_id: "105478"
+    - role: "General Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Company Manager"
+      name: "John Larson"
+      person_id: "57950"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1199,25 +1223,25 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Walter Reilly |
-| Company Manager | John Larson |
-| General Manager | Peter Davis |
-| General Press Representative | Nat N Dorfman |
-| Press Representative | Irvin Dorfman |
 | Producer | Dore Schary, The Theatre Guild |
 | associate producer | Walter Reilly |
-| company manager | John Larson |
-| general manager | Peter Davis |
-| general press representative | Nat Dorfman |
-| press representative | Irvin Dorfman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Beau Tilden, Tom Larson |
+| Company Manager | John Larson |
+| General Manager | Peter Davis |
+| General Press Representative | Nat N Dorfman |
+| Press Representative | Irvin Dorfman |
 | Production Stage Manager | Jean Barrere |
 | Stage Manager | Elliot Martin |
 | assistant stage manager | Beau Tilden |
+| company manager | John Larson |
+| general manager | Peter Davis |
+| general press representative | Nat Dorfman |
+| press representative | Irvin Dorfman |
 | production manager | Jean Barrere |
 | stage manager | Elliot Martin |
 

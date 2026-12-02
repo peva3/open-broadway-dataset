@@ -173,6 +173,21 @@ people:
     - role: "production stage manager"
       name: "Amy Pell"
       person_id: "4416"
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "company manager"
+      name: "Richard Berg"
+      person_id: "92520"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "stage manager"
       name: "Travis Decastro"
       person_id: "106100"
@@ -182,6 +197,27 @@ people:
     - role: "Stage Manager"
       name: "Travis Decastro"
       person_id: "106100"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Company Manager"
+      name: "Richard Berg"
+      person_id: "92520"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Maria Somma"
+      person_id: "73151"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -366,19 +402,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Amy Schecter, Stuart Howard |
-| Company Manager | Richard Berg |
-| General Manager | Leonard Soloway |
-| General Press Representative | Jeffrey Richards Associates |
 | Original Producer | The Theatre of Comedy Company |
-| Press Representative | Maria Somma |
 | Producer | Donald Taffner, Paul Elliott, Strada Entertainment Trust |
-| advertising | Inc. Serino Coyne |
-| casting | Amy Schecter |
-| company manager | Richard Berg |
-| general manager | Leonard Soloway |
-| general press representative | Jeffrey Richards Associates |
 | producer | Strada Entertainment Trust |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -386,8 +411,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Richard Berg |
+| General Manager | Leonard Soloway |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Maria Somma |
 | Production Stage Manager | Amy Pell |
 | Stage Manager | Travis Decastro |
+| advertising | Inc. Serino Coyne |
+| casting | Amy Schecter |
+| company manager | Richard Berg |
+| general manager | Leonard Soloway |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Amy Pell |
 | stage manager | Travis Decastro |
 

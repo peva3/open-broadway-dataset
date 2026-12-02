@@ -160,18 +160,48 @@ people:
       name: "The Producers Theatre"
       person_id: "103880"
   crew:
+    - role: "general press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "company manager"
+      name: "Clarence Taylor"
+      person_id: "18657"
     - role: "production stage manager"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "stage manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "general manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Elliot Martin"
       person_id: "30057"
     - role: "Stage Manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "Clarence Taylor"
+      person_id: "18657"
+    - role: "General Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra:
     - instrument: "Piano Accompanist"
       performer: "Baldwin Bergersen"
@@ -311,25 +341,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Terry Fay |
-| Company Manager | Clarence Taylor |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Barry Hyams |
-| Press Representative | Martin Shwartz |
 | Producer | Lyn Austin, The Producers Theatre, Thomas Noyes |
-| casting | Terry Fay |
-| company manager | Clarence Taylor |
-| general manager | Oscar Olesen |
-| general press representative | Barry Hyams |
-| press representative | Martin Shwartz |
 | producer | The Producers Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | Clarence Taylor |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Barry Hyams |
+| Press Representative | Martin Shwartz |
 | Production Stage Manager | Elliot Martin |
 | Stage Manager | Michael Thoma |
+| casting | Terry Fay |
+| company manager | Clarence Taylor |
+| general manager | Oscar Olesen |
+| general press representative | Barry Hyams |
+| press representative | Martin Shwartz |
 | production stage manager | Elliot Martin |
 | stage manager | Michael Thoma |
 

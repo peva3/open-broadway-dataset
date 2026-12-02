@@ -179,18 +179,54 @@ people:
       name: "Tommy DeMaio"
       person_id: "105720"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "David LeShay"
+      person_id: "21971"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
     - role: "stage manager"
       name: "Mark Schorr"
       person_id: "74794"
     - role: "production stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "company manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
     - role: "Production Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
     - role: "Stage Manager"
       name: "Mark Schorr"
       person_id: "74794"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Company Manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "David LeShay"
+      person_id: "21971"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -329,27 +365,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Marc Platt, Sander Jacobs, Tommy DeMaio |
-| Casting | Johnson Liff Associates |
-| Company Manager | Susan Gustafson |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Producer | Elizabeth I McCann, John Roach, Nelle Nugent, Patrick S. Brigham, Ray Larsen, William J. Meloche |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Marc E Platt |
-| casting | Johnson Liff Associates |
-| company manager | Susan Gustafson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | David LeShay |
 | producer | John Roach |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| Company Manager | Susan Gustafson |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Ruth E Rinklin |
 | Stage Manager | Mark Schorr |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Johnson Liff Associates |
+| company manager | Susan Gustafson |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | David LeShay |
 | production stage manager | Ruth E Rinklin |
 | stage manager | Mark Schorr |
 

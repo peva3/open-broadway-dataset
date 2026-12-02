@@ -207,9 +207,18 @@ people:
     - role: "assistant stage manager"
       name: "Anne Stevenson"
       person_id: "5921"
+    - role: "company manager"
+      name: "Edward Blatt"
+      person_id: "27707"
     - role: "production stage manager"
       name: "George Desmond"
       person_id: "38601"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "press representative"
+      name: "Robert Ullman"
+      person_id: "94916"
     - role: "stage manager"
       name: "Terence Owen"
       person_id: "103425"
@@ -222,6 +231,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Anne Stevenson"
       person_id: "5921"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Edward A Blatt"
+      person_id: "27635"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -380,13 +404,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward A Blatt |
-| General Manager | Herman Bernstein |
-| Press Representative | Abner D Klipstein, Bob Ullman, Leo Freedman |
 | Producer | Herman Shumlin, Leland Hayward |
-| company manager | Edward Blatt |
-| general manager | Herman Bernstein |
-| press representative | Robert Ullman |
 | producer | Herman Shumlin |
 | producer (in association with) | Laurence Olivier |
 
@@ -395,9 +413,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Anne Stevenson |
+| Company Manager | Edward A Blatt |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, Bob Ullman, Leo Freedman |
 | Production Stage Manager | George Desmond |
 | Stage Manager | Terence Owen |
 | assistant stage manager | Anne Stevenson |
+| company manager | Edward Blatt |
+| general manager | Herman Bernstein |
+| press representative | Robert Ullman |
 | production stage manager | George Desmond |
 | stage manager | Terence Owen |
 

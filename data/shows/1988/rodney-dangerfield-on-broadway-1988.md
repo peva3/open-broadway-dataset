@@ -68,12 +68,36 @@ people:
       name: "James M Nederlander"
       person_id: "51839"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "James Pentecost"
       person_id: "52023"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "general manager"
+      name: "Joey Parnes"
+      person_id: "56665"
     - role: "Stage Manager"
       name: "James Pentecost"
       person_id: "52023"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "General Manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "General Manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Fisher / LeDonne / Wilner"
+      person_id: "pbp-fisherledonnewilner"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -195,20 +219,20 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher / LeDonne / Wilner |
-| General Manager | Gary Gunas, Joey Parnes, Marvin A. Krauss Associates |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | James M Nederlander |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Joey Parnes |
-| general press representative | Jeffrey Richards Associates |
 | producer | James M Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / LeDonne / Wilner |
+| General Manager | Gary Gunas, Joey Parnes, Marvin A. Krauss Associates |
+| General Press Representative | Jeffrey Richards Associates |
 | Stage Manager | James Pentecost |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Joey Parnes |
+| general press representative | Jeffrey Richards Associates |
 | stage manager | James Pentecost |
 
 ## Orchestra

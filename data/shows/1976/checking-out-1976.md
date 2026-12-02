@@ -186,18 +186,39 @@ people:
       name: "Mathias and Myers"
       person_id: "76522"
   crew:
+    - role: "advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
+    - role: "general manager"
+      name: "Ken Myers"
+      person_id: "63203"
     - role: "production stage manager"
       name: "Murray Gitlin"
       person_id: "83035"
     - role: "assistant stage manager"
       name: "Ron Nguvu"
       person_id: "95661"
+    - role: "general press representative"
+      name: "Susan Bloch"
+      person_id: "102039"
     - role: "Production Stage Manager"
       name: "Murray Gitlin"
       person_id: "83035"
     - role: "Assistant Stage Manager"
       name: "Ron Nguvu"
       person_id: "95661"
+    - role: "General Manager"
+      name: "Ken Myers"
+      person_id: "63203"
+    - role: "General Press Representative"
+      name: "Susan Bloch"
+      person_id: "102039"
+    - role: "Advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -345,22 +366,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
-| General Manager | Ken Myers |
-| General Press Representative | Susan Bloch |
 | Producer | Mathias and Myers |
-| advertising | Hy Jacobs |
-| general manager | Ken Myers |
-| general press representative | Susan Bloch |
 | producer | Mathias and Myers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
 | Assistant Stage Manager | Ron Nguvu |
+| General Manager | Ken Myers |
+| General Press Representative | Susan Bloch |
 | Production Stage Manager | Murray Gitlin |
+| advertising | Hy Jacobs |
 | assistant stage manager | Ron Nguvu |
+| general manager | Ken Myers |
+| general press representative | Susan Bloch |
 | production stage manager | Murray Gitlin |
 
 ## Orchestra

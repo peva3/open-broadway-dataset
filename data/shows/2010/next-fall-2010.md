@@ -270,21 +270,63 @@ people:
       name: "Susan Mindell"
       person_id: "102149"
   crew:
+    - role: "marketing, promotional and digital services"
+      name: "Allied Live"
+      person_id: "3854"
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "company manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "Charles Means"
       person_id: "16737"
+    - role: "general manager"
+      name: "\"ii\" David Turner"
+      person_id: "22367"
     - role: "stage manager"
       name: "Elizabeth Moloney"
       person_id: "29683"
+    - role: "casting"
+      name: "Howie Cherpakov C.S.A."
+      person_id: "47580"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Charles Means"
       person_id: "16737"
     - role: "Stage Manager"
       name: "Elizabeth Moloney"
       person_id: "29683"
+    - role: "Casting"
+      name: "Howie Cherpakov"
+      person_id: "47579"
+    - role: "Company Manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Michael Strassheim"
+      person_id: "pbp-michaelstrassheim"
+    - role: "Marketing, Promotional & Digital Services"
+      name: "Allied Live"
+      person_id: "3854"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -655,20 +697,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Howie Cherpakov |
-| Company Manager | Bobby Driggers |
 | Executive Producer | Susan Mindell |
-| Marketing, Promotional & Digital Services | Allied Live |
-| Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Michael Strassheim |
 | Producer | Anthony Barrile, Barbara Manocherian, Bob Boyett, Carole L. Haber, Catherine Schreiber, Chase Mishkin, David Furnish, Elton John, James Spry, Michael Palitz, Ostar Productions, Probo Productions, Richard Willis, Roy Furman, Tom Smedes |
-| advertising | Inc. Spotco |
-| casting | Howie Cherpakov C.S.A. |
-| company manager | Bobby Driggers |
 | executive producer | Susan Mindell |
-| general manager | "ii" David Turner |
-| general press representative | Boneau  Bryan Brown |
-| marketing, promotional and digital services | Allied Live |
 | producer | Richard Willis |
 | producer (in association with) | Naked Angels |
 
@@ -676,8 +707,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Howie Cherpakov |
+| Company Manager | Bobby Driggers |
+| Marketing, Promotional & Digital Services | Allied Live |
+| Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Michael Strassheim |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Elizabeth Moloney |
+| advertising | Inc. Spotco |
+| casting | Howie Cherpakov C.S.A. |
+| company manager | Bobby Driggers |
+| general manager | "ii" David Turner |
+| general press representative | Boneau  Bryan Brown |
+| marketing, promotional and digital services | Allied Live |
 | production manager | Aurora Productions |
 | production stage manager | Charles Means |
 | stage manager | Elizabeth Moloney |

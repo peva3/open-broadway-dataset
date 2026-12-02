@@ -219,9 +219,15 @@ people:
       name: "Elliot Martin"
       person_id: "30057"
   crew:
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
     - role: "stage manager"
       name: "Alfred Hinckley"
       person_id: "2970"
+    - role: "general press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
     - role: "production stage manager"
       name: "William Weaver"
       person_id: "111687"
@@ -231,6 +237,15 @@ people:
     - role: "Stage Manager"
       name: "Alfred Hinckley"
       person_id: "2970"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "General Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -429,11 +444,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Al Goldin |
-| General Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | Elliot Martin |
-| general manager | Al Goldin |
-| general press representative | Irvin Dorfman |
 | producer | Elliot Martin |
 | producer (by arrangement with) | Inc. Quinto Productions |
 
@@ -441,8 +452,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Al Goldin |
+| General Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Production Stage Manager | William Weaver |
 | Stage Manager | Alfred Hinckley |
+| general manager | Al Goldin |
+| general press representative | Irvin Dorfman |
 | production stage manager | William Weaver |
 | stage manager | Alfred Hinckley |
 

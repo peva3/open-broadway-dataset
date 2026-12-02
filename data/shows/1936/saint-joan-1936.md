@@ -351,6 +351,9 @@ people:
     - role: "assistant stage manager"
       name: "John Cornell"
       person_id: "57168"
+    - role: "company manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
     - role: "Stage Manager"
       name: "James Neilson"
       person_id: "51964"
@@ -360,6 +363,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Cornell"
       person_id: "57168"
+    - role: "Company Manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -532,9 +538,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Stanley Gilkey |
 | Producer | Katharine Cornell |
-| company manager | Stanley Gilkey |
 | producer | Katharine Cornell |
 
 ## Stage Crew
@@ -542,8 +546,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Cornell, Robert Champlain |
+| Company Manager | Stanley Gilkey |
 | Stage Manager | James Neilson |
 | assistant stage manager | John Cornell |
+| company manager | Stanley Gilkey |
 | stage manager | James Neilson |
 
 ## Orchestra

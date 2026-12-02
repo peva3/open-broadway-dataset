@@ -257,6 +257,9 @@ people:
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "press representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
@@ -266,6 +269,15 @@ people:
     - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "Press Representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -520,18 +532,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Michael Kasdan |
-| Press Representative | Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman |
 | Producer | The American National Theatre and Academy, Theater 1973 |
 | associate producer | Michael Kasdan |
-| press representative | Harriett Trachtenberg |
 | producer | 1973 |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman |
 | Production Stage Manager | Mark Wright |
 | Stage Manager | Charles Kindl |
+| press representative | Harriett Trachtenberg |
 | production stage manager | Mark Wright |
 | stage manager | Charles Kindl |
 

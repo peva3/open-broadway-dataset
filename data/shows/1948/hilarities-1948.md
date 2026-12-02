@@ -232,6 +232,12 @@ people:
     - role: "Stage Manager"
       name: "David Kanter"
       person_id: "21898"
+    - role: "General Manager"
+      name: "Paul Groll"
+      person_id: "87651"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -384,8 +390,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Paul Groll |
-| Press Representative | George Ross |
 | Producer | Ken Robey, Stan Zucker |
 | producer | Stan Zucker |
 
@@ -393,6 +397,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Paul Groll |
+| Press Representative | George Ross |
 | Stage Manager | David Kanter |
 
 ## Orchestra

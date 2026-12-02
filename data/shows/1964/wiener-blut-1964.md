@@ -467,12 +467,27 @@ people:
       name: "Greek Theatre Association"
       person_id: "pbp-greektheatreassociation"
   crew:
+    - role: "press representative"
+      name: "Maurice Turet"
+      person_id: "77242"
     - role: "production stage manager"
       name: "Pat Chandler"
       person_id: "86773"
     - role: "Production Stage Manager"
       name: "Pat Chandler"
       person_id: "86773"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Robert E Feinberg"
+      person_id: "94021"
+    - role: "Press Representative"
+      name: "Jeannie Gibson Merrick"
+      person_id: "54106"
+    - role: "Press Representative"
+      name: "Maurice Turet"
+      person_id: "77242"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -655,16 +670,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Jeannie Gibson Merrick, Maurice Turet, Max Eisen, Robert E Feinberg |
 | Producer | Felix G Gerstman, Greek Theatre Association, Harald A Hoeller, James A. Doolittle |
-| press representative | Maurice Turet |
 | producer | Harald A Hoeller |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Jeannie Gibson Merrick, Maurice Turet, Max Eisen, Robert E Feinberg |
 | Production Stage Manager | Pat Chandler |
+| press representative | Maurice Turet |
 | production stage manager | Pat Chandler |
 
 ## Orchestra

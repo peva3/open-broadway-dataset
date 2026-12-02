@@ -1321,12 +1321,33 @@ people:
       name: "Anne Quart"
       person_id: "5897"
   crew:
+    - role: "press associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "associate general manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Dave Ehle"
+      person_id: "21401"
     - role: "stage manager"
       name: "Jason Trubitt"
       person_id: "53204"
+    - role: "assistant company manager"
+      name: "Laura Eichholz"
+      person_id: "64897"
     - role: "assistant stage manager"
       name: "Michael Wilhoite"
       person_id: "79293"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
     - role: "production stage manager"
       name: "Tom Capps"
       person_id: "105321"
@@ -1342,6 +1363,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Trubitt"
       person_id: "53204"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Associate General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "Company Manager"
+      name: "Dave Ehle"
+      person_id: "21401"
+    - role: "Assistant Company Manager"
+      name: "Laura Eichholz"
+      person_id: "64897"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Mark Dobrow"
       person_id: "74617"
@@ -1369,6 +1423,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nancy Elizabeth Vest"
       person_id: "83471"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Press Representative"
+      name: "Adriana Douzos"
+      person_id: "pbp-adrianadouzos"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra:
     - instrument: "oboe/english horn"
       performer: "Alexandra Knoll"
@@ -4316,34 +4379,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Laura Eichholz |
-| Associate General Manager | Alan Wasser |
 | Associate Producer | Anne Quart, James Thane |
-| Casting | The TRC Company |
-| Company Manager | Dave Ehle |
-| General Press Representative | Aperture Public Relations |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Aaron Meier, Adriana Douzos, Chris Boneau, Christine Olver, Jackie Green, Matt Polk, Matt Ross |
 | Producer | Cameron Mackintosh, Disney Theatrical Productions |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Laura Eichholz |
-| associate general manager | Alan Wasser |
 | associate producer | James Thane |
-| casting | Tara Rubin Casting |
-| company manager | Dave Ehle |
 | president and producer, disney theatrical group | Thomas Schumacher |
-| press associate | Aaron Meier |
-| press representative | Boneau  Bryan Brown |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Laura Eichholz |
 | Assistant Stage Manager | Alexis R. Prussack, Jason Trubitt, Michael Wilhoite, Nancy Elizabeth Vest, Terence Orleans Alexander, Valerie Lau Kee |
+| Associate General Manager | Alan Wasser |
+| Casting | The TRC Company |
+| Company Manager | Dave Ehle |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Aaron Meier, Adriana Douzos, Chris Boneau, Christine Olver, Jackie Green, Matt Polk, Matt Ross |
 | Production Stage Manager | Clifford Schwartz, Jimmie Lee Smith, Mark Dobrow, Tom Capps |
 | Stage Manager | David Sugarman, Jason Trubitt, Mark Dobrow |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Laura Eichholz |
 | assistant stage manager | Michael Wilhoite |
+| associate general manager | Alan Wasser |
+| casting | Tara Rubin Casting |
+| company manager | Dave Ehle |
+| press associate | Aaron Meier |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Tom Capps |
 | stage manager | Jason Trubitt |
 

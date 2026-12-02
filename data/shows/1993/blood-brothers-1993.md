@@ -404,15 +404,39 @@ people:
       name: "Jon Miller"
       person_id: "59050"
   crew:
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
     - role: "assistant stage manager"
       name: "Douglas Weston"
       person_id: "25764"
+    - role: "press associate"
+      name: "James LL Morrison"
+      person_id: "51774"
     - role: "stage manager"
       name: "John McNamara"
       person_id: "58131"
+    - role: "press assistant"
+      name: "Lotte Stavisky"
+      person_id: "68808"
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "assistant company manager"
+      name: "Nick Kaledin"
+      person_id: "84676"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "general press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
     - role: "Production Stage Manager"
       name: "Mary Porter Hall"
       person_id: "76188"
@@ -422,12 +446,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Douglas Weston"
       person_id: "25764"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Press Associate"
+      name: "James LL Morrison"
+      person_id: "51774"
+    - role: "Press Assistant"
+      name: "Lotte Stavisky"
+      person_id: "68808"
     - role: "Stage Manager"
       name: "John C McNamara"
       person_id: "57037"
     - role: "Assistant Stage Manager"
       name: "Karyn Quackenbush"
       person_id: "61964"
+    - role: "Company Manager"
+      name: "Richard Berg"
+      person_id: "92520"
+    - role: "Assistant Company Manager"
+      name: "Nick Kaledin"
+      person_id: "84676"
+    - role: "Press Associate"
+      name: "Dennis Crowley"
+      person_id: "23021"
   orchestra:
     - instrument: "percussion"
       performer: "Barry Centanni"
@@ -1160,35 +1214,35 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Nick Kaledin |
 | Associate Producer | Jon Miller |
-| Casting | Pat McCorkle |
-| Company Manager | Bruce Klinger, Richard Berg |
-| General Manager | Stuart Thompson Productions |
-| General Press Representative | Philip+Rinaldi+Publicity |
-| Press Assistant | Lotte Stavisky |
-| Press Associate | Dennis Crowley, James LL Morrison |
 | Producer | Bill Kenwright |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Nick Kaledin |
 | associate producer | Jon Miller |
-| casting | Pat McCorkle |
-| company manager | Bruce Klinger |
-| general manager | Stuart Thompson Productions |
-| general press representative | Philip+Rinaldi+Publicity |
-| press assistant | Lotte Stavisky |
-| press associate | James LL Morrison |
 | producer | Bill Kenwright |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Nick Kaledin |
 | Assistant Stage Manager | Douglas Weston, Karyn Quackenbush |
+| Casting | Pat McCorkle |
+| Company Manager | Bruce Klinger, Richard Berg |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Press Assistant | Lotte Stavisky |
+| Press Associate | Dennis Crowley, James LL Morrison |
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | John C McNamara, John Lucas |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Nick Kaledin |
 | assistant stage manager | Douglas Weston |
+| casting | Pat McCorkle |
+| company manager | Bruce Klinger |
+| general manager | Stuart Thompson Productions |
+| general press representative | Philip+Rinaldi+Publicity |
+| press assistant | Lotte Stavisky |
+| press associate | James LL Morrison |
 | production stage manager | Mary Porter Hall |
 | stage manager | John McNamara |
 

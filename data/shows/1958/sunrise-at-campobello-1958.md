@@ -336,6 +336,9 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "press representative"
+      name: "Dick Weaver"
+      person_id: "23542"
     - role: "stage manager"
       name: "Harry Young"
       person_id: "44530"
@@ -345,15 +348,42 @@ people:
     - role: "assistant stage manager"
       name: "Jerry Crews"
       person_id: "54909"
+    - role: "company manager"
+      name: "Jesse Long"
+      person_id: "55119"
+    - role: "general press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "general manager"
+      name: "Peter Davis"
+      person_id: "89097"
     - role: "Production Stage Manager"
       name: "Jean Barrere"
       person_id: "53430"
     - role: "Stage Manager"
       name: "Kenneth Mays"
       person_id: "pbp-kennethmays"
+    - role: "General Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Company Manager"
+      name: "Jesse Long"
+      person_id: "55119"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "Press Representative"
+      name: "Marjorie Barkentin"
+      person_id: "pbp-marjoriebarkentin"
     - role: "Stage Manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "Press Representative"
+      name: "Jane Randall"
+      person_id: "52723"
+    - role: "Press Representative"
+      name: "Dick Weaver"
+      person_id: "23542"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -709,23 +739,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Jesse Long |
-| General Manager | Peter Davis |
-| Press Representative | Dick Weaver, Irvin Dorfman, Jane Randall, Marjorie Barkentin |
 | Producer | Dore Schary, The Theatre Guild |
-| company manager | Jesse Long |
-| general manager | Peter Davis |
-| general press representative | Nat Dorfman |
-| press representative | Dick Weaver |
 | producer | Dore Schary |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jesse Long |
+| General Manager | Peter Davis |
+| Press Representative | Dick Weaver, Irvin Dorfman, Jane Randall, Marjorie Barkentin |
 | Production Stage Manager | Jean Barrere |
 | Stage Manager | Harry Young, Kenneth Mays |
 | assistant stage manager | Jerry Crews |
+| company manager | Jesse Long |
+| general manager | Peter Davis |
+| general press representative | Nat Dorfman |
+| press representative | Dick Weaver |
 | production stage manager | Jean Barrere |
 | stage manager | Harry Young |
 

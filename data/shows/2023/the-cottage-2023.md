@@ -268,6 +268,9 @@ people:
       name: "Second Stage Theater"
       person_id: "99201"
   crew:
+    - role: "Casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
     - role: "Production Manager"
       name: "Brian Lynch"
       person_id: "12898"
@@ -280,6 +283,39 @@ people:
     - role: "Production Properties Supervisor"
       name: "Matthew Frew"
       person_id: "pbp-matthewfrew"
+    - role: "General Manager"
+      name: "Martian Entertainment"
+      person_id: "pbp-martianentertainment"
+    - role: "General Manager"
+      name: "Carl D White"
+      person_id: "14251"
+    - role: "General Manager"
+      name: "Gregory Rae"
+      person_id: "42001"
+    - role: "Associate General Manager"
+      name: "Jim Brady"
+      person_id: "pbp-jimbrady"
+    - role: "Company Manager"
+      name: "Susan Keappock"
+      person_id: "102116"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Faith Maciolek"
+      person_id: "pbp-faithmaciolek"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Social Media & Influencer Marketing"
+      name: "YesBroadway Productions"
+      person_id: "pbp-yesbroadwayproductions"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -555,27 +591,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
-| Associate General Manager | Jim Brady |
 | Associate Producer | Gauri Mangala |
-| Casting | Laura Stanczyk |
 | Co-Producer | 7Sennotts LLC, Cornice Productions Fund 1, Dale &amp; James Young, Gayle Seay/Tony Nation, Jonathan Demar, Malcolm Gosling/Dan Gottfried, Marjorie E. Morrissey, Mark Reardon, Michael Saperstein, Nina Tassler, Paige Price, Paul Jungquist, Rick Costello, Scott H. Mauro, Shapiro Jensen Productions, Tom &amp; Judy Kleinman |
-| Company Manager | Susan Keappock |
 | Executive Producer | Broadway &amp; Beyond Theatricals |
-| General Manager | Carl D White, Gregory Rae, Martian Entertainment |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Faith Maciolek, Jackie Green |
 | Producer | Broadway &amp; Beyond Theatricals, Carl D White, Cornice Productions, Eric Cornell, Gregory Rae, Jack Sennott, Martian Entertainment, Ryan Bogner, Tracey McFarland, Victoria Lang |
 | Producer Consultant | Second Stage Theater |
-| Social Media & Influencer Marketing | YesBroadway Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Associate General Manager | Jim Brady |
+| Casting | Laura Stanczyk |
+| Company Manager | Susan Keappock |
+| General Manager | Carl D White, Gregory Rae, Martian Entertainment |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Faith Maciolek, Jackie Green |
 | Production Manager | Brian Lynch |
 | Production Properties Supervisor | Matthew Frew |
 | Production Stage Manager | lark hackshaw |
+| Social Media & Influencer Marketing | YesBroadway Productions |
 | Stage Manager | Brant Sennett |
 
 ## Orchestra

@@ -540,18 +540,87 @@ people:
       name: "Ben West"
       person_id: "9337"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting (new york)"
+      name: "Amy Schecter"
+      person_id: "4431"
     - role: "stage manager"
       name: "Cambra Overend"
       person_id: "14031"
     - role: "production stage manager"
       name: "Deb Styler"
       person_id: "22624"
+    - role: "casting (original)"
+      name: "Erica Daniels"
+      person_id: "31293"
+    - role: "press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "company manager"
+      name: "Mary Miller"
+      person_id: "76119"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Deb Styer"
       person_id: "pbp-debstyer"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "Casting"
+      name: "Paul Hardt"
+      person_id: "pbp-paulhardt"
+    - role: "Original Casting"
+      name: "Erica Daniels"
+      person_id: "31293"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Mary Miller"
+      person_id: "76119"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Judith Hansen"
+      person_id: "pbp-judithhansen"
+    - role: "Press Representative"
+      name: "Noah Himmelstein"
+      person_id: "85057"
+    - role: "Press Representative"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "Marketing Services"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Website Design/Internet Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Stage Manager"
       name: "Cambra Overend"
       person_id: "14031"
+    - role: "Assistant Company Manager"
+      name: "Erica Ezold"
+      person_id: "31296"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1556,9 +1625,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Producer | Ben West, Mark Barber, Patrick Daly |
+| Producer | Barbara Freitag, Daryl Roth, Debra Black, Jean Doumanian, Jeffrey Richards, Jennifer Manocherian, Jerry Frankel, Marc Frankel, Ostar Productions, Rick Steiner, Ronald Frankel, Staton Bell Group, Steve Traxler, Weinstein Live Entertainment |
+| assistant producer | Ben West |
+| original producer (commissioned by and world premiere production) | Steppenwolf Theatre Company |
+| producer | Steve Traxler |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
 | Assistant Company Manager | Erica Ezold |
-| Assistant Producer | Ben West, Mark Barber, Patrick Daly |
 | Casting | Amy Schecter, Paul Hardt, Stuart Howard |
 | Company Manager | Mary Miller |
 | General Manager | RichardsCliman Inc |
@@ -1566,26 +1644,17 @@ No guest appearances recorded.
 | Marketing Services | TMG - The Marketing Group |
 | Original Casting | Erica Daniels |
 | Press Representative | Elon Rutberg, Irene Gandy, Judith Hansen, Noah Himmelstein |
-| Producer | Barbara Freitag, Daryl Roth, Debra Black, Jean Doumanian, Jeffrey Richards, Jennifer Manocherian, Jerry Frankel, Marc Frankel, Ostar Productions, Rick Steiner, Ronald Frankel, Staton Bell Group, Steve Traxler, Weinstein Live Entertainment |
+| Production Stage Manager | Deb Styer |
+| Stage Manager | Cambra Overend |
 | Website Design/Internet Marketing | Situation Interactive |
 | advertising | Inc. Spotco |
-| assistant producer | Ben West |
 | casting (new york) | Amy Schecter |
 | casting (original) | Erica Daniels |
 | company manager | Mary Miller |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| original producer (commissioned by and world premiere production) | Steppenwolf Theatre Company |
 | press representative | Jeffrey Richards Associates |
-| producer | Steve Traxler |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Deb Styer |
-| Stage Manager | Cambra Overend |
 | production stage manager | Deb Styler |
 | stage manager | Cambra Overend |
 

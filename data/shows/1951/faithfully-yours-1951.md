@@ -158,15 +158,33 @@ people:
       name: "Richard W Krakauer"
       person_id: "93230"
   crew:
+    - role: "press representative"
+      name: "Anne Sloper"
+      person_id: "5916"
+    - role: "company manager"
+      name: "Clarence Taylor"
+      person_id: "18657"
     - role: "assistant stage manager"
       name: "Harry Anderson"
       person_id: "43719"
     - role: "production stage manager"
       name: "Harry Howell"
       person_id: "44065"
+    - role: "general manager"
+      name: "Paul Vroom"
+      person_id: "88067"
     - role: "Production Stage Manager"
       name: "Harry Howell"
       person_id: "44065"
+    - role: "General Manager"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "Company Manager"
+      name: "Clarence Taylor"
+      person_id: "18657"
+    - role: "Press Representative"
+      name: "Anne Sloper"
+      person_id: "5916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -304,21 +322,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Clarence Taylor |
-| General Manager | Paul Vroom |
-| Press Representative | Anne Sloper |
 | Producer | Richard W Krakauer |
-| company manager | Clarence Taylor |
-| general manager | Paul Vroom |
-| press representative | Anne Sloper |
 | producer | Richard W Krakauer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Clarence Taylor |
+| General Manager | Paul Vroom |
+| Press Representative | Anne Sloper |
 | Production Stage Manager | Harry Howell |
 | assistant stage manager | Harry Anderson |
+| company manager | Clarence Taylor |
+| general manager | Paul Vroom |
+| press representative | Anne Sloper |
 | production stage manager | Harry Howell |
 
 ## Orchestra

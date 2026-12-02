@@ -175,12 +175,24 @@ people:
       name: "Ron Delsener"
       person_id: "95614"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Concerts on the Green Advertising"
+      person_id: "19419"
     - role: "stage manager"
       name: "David Baca"
       person_id: "21514"
     - role: "Stage Manager"
       name: "David Baca"
       person_id: "21514"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Advertising"
+      name: "Concerts on the Green Advertising"
+      person_id: "19419"
   orchestra:
     - instrument: "drums"
       performer: "Art Wood"
@@ -393,18 +405,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Concerts on the Green Advertising |
-| General Manager | Marvin A. Krauss Associates |
 | Producer | Ron Delsener |
-| advertising | Concerts on the Green Advertising |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ron Delsener |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Concerts on the Green Advertising |
+| General Manager | Marvin A. Krauss Associates |
 | Stage Manager | David Baca |
+| advertising | Concerts on the Green Advertising |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | David Baca |
 
 ## Orchestra

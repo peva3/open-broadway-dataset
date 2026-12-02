@@ -80,9 +80,18 @@ people:
     - role: "production stage manager"
       name: "Remy Julien"
       person_id: "92112"
+    - role: "press representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
     - role: "Production Stage Manager"
       name: "Remy Julien"
       person_id: "92112"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -220,16 +229,16 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Jeffrey Richards Associates, Robert Ganshaw |
 | Producer | Arthur Shafman |
-| press representative | Robert Ganshaw |
 | producer | Arthur Shafman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Jeffrey Richards Associates, Robert Ganshaw |
 | Production Stage Manager | Remy Julien |
+| press representative | Robert Ganshaw |
 | production stage manager | Remy Julien |
 
 ## Orchestra

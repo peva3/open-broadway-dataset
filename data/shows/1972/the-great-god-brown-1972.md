@@ -250,6 +250,9 @@ people:
       name: "New Phoenix Repertory Co."
       person_id: "pbp-newphoenixrepertoryco"
   crew:
+    - role: "press representative"
+      name: "Dan Langan"
+      person_id: "20680"
     - role: "production stage manager"
       name: "Daniel Freudenberger"
       person_id: "20925"
@@ -259,6 +262,9 @@ people:
     - role: "Production Stage Manager"
       name: "Anne Sullivan"
       person_id: "pbp-annesullivan"
+    - role: "Press Representative"
+      name: "Dan Langan"
+      person_id: "20680"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -481,16 +487,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Dan Langan |
 | Producer | New Phoenix Repertory Co. |
-| press representative | Dan Langan |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Dan Langan |
 | Production Stage Manager | Anne Sullivan, Daniel Freudenberger |
+| press representative | Dan Langan |
 | production stage manager | Daniel Freudenberger |
 
 ## Orchestra

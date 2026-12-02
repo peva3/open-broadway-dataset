@@ -236,6 +236,15 @@ people:
     - role: "Stage Manager"
       name: "William H Batchelder"
       person_id: "110724"
+    - role: "General Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "General Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "General Press Representative"
+      name: "Mary Ward"
+      person_id: "76325"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -419,7 +428,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Lewis Harmon, Mary Ward, Sol Jacobson |
 | Producer | Amy Lynn, Peter Cookson, Walter Schwimmer |
 | producer | Walter Schwimmer |
 
@@ -427,6 +435,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Lewis Harmon, Mary Ward, Sol Jacobson |
 | Production Stage Manager | John Maxtone Graham |
 | Stage Manager | William H Batchelder |
 | production stage manager | John Maxtone Graham |

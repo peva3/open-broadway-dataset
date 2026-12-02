@@ -174,12 +174,21 @@ people:
       name: "Samuel Liff"
       person_id: "98381"
   crew:
+    - role: "press representative"
+      name: "Jay Russell"
+      person_id: "53347"
     - role: "stage manager"
       name: "May Muth"
       person_id: "77741"
     - role: "Stage Manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
+    - role: "Press Representative"
+      name: "Jay Russell"
+      person_id: "53347"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -326,17 +335,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Samuel Liff |
-| Press Representative | Jay Russell, Lila Glaser King |
 | Producer | David Merrick |
 | associate producer | Samuel Liff |
-| press representative | Jay Russell |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Jay Russell, Lila Glaser King |
 | Stage Manager | May Muth |
+| press representative | Jay Russell |
 | stage manager | May Muth |
 
 ## Orchestra

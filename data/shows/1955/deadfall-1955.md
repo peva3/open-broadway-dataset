@@ -145,15 +145,30 @@ people:
       name: "Martin Goodman"
       person_id: "75260"
   crew:
+    - role: "company manager"
+      name: "Leonard Field"
+      person_id: "66369"
     - role: "stage manager"
       name: "Peggy Phillips"
       person_id: "88661"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Stage Manager"
       name: "Howard Adelman"
       person_id: "47346"
     - role: "Stage Manager"
       name: "John Crawford"
       person_id: "57183"
+    - role: "Company Manager"
+      name: "Leonard Field"
+      person_id: "66369"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -307,11 +322,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Leonard Field |
-| Press Representative | Peggy Phillips, Richard Maney |
 | Producer | Martin Goodman |
-| company manager | Leonard Field |
-| press representative | Richard Maney |
 | producer | Martin Goodman |
 | producer (in association with) | Julius M Gordon |
 
@@ -319,7 +330,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Leonard Field |
+| Press Representative | Peggy Phillips, Richard Maney |
 | Stage Manager | Howard Adelman, John Crawford |
+| company manager | Leonard Field |
+| press representative | Richard Maney |
 | stage manager | Peggy Phillips |
 
 ## Orchestra

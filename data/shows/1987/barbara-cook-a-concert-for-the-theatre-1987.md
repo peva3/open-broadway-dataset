@@ -110,9 +110,21 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
+    - role: "advertising"
+      name: "Inc. Attisano Levine"
+      person_id: "7556"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "company manager"
+      name: "Bruce Birkenhead"
+      person_id: "13127"
     - role: "stage manager"
       name: "Jane E Cooper"
       person_id: "52546"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
     - role: "production stage manager"
       name: "Martin Herzer"
       person_id: "75273"
@@ -122,6 +134,18 @@ people:
     - role: "Stage Manager"
       name: "Jane E Cooper"
       person_id: "52546"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Company Manager"
+      name: "Bruce Birkenhead"
+      person_id: "13127"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Attisano Levine, Inc."
+      person_id: "pbp-attisanolevineinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -305,15 +329,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Attisano Levine, Inc. |
-| Company Manager | Bruce Birkenhead |
-| General Manager | Leonard Soloway |
-| General Press Representative | Bill Evans &amp; Associates |
 | Producer | Emanuel Azenberg, Jerry Kravat, The Shubert Organization |
-| advertising | Inc. Attisano Levine |
-| company manager | Bruce Birkenhead |
-| general manager | Leonard Soloway |
-| general press representative | Bill Evans +Associates |
 | producer | Jerry Kravat |
 | producer (in association with) | Perry B Granoff |
 
@@ -321,8 +337,16 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| Company Manager | Bruce Birkenhead |
+| General Manager | Leonard Soloway |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Martin Herzer |
 | Stage Manager | Jane E Cooper |
+| advertising | Inc. Attisano Levine |
+| company manager | Bruce Birkenhead |
+| general manager | Leonard Soloway |
+| general press representative | Bill Evans +Associates |
 | production stage manager | Martin Herzer |
 | stage manager | Jane E Cooper |
 

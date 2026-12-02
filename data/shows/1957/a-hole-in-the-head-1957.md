@@ -176,6 +176,9 @@ people:
       name: "The Producers Theatre"
       person_id: "103880"
   crew:
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "production stage manager"
       name: "Peter Zeisler"
       person_id: "89495"
@@ -191,6 +194,15 @@ people:
     - role: "Stage Manager"
       name: "Louise Erickson"
       person_id: "69433"
+    - role: "Company Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -376,18 +388,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Ben Rosenberg |
-| Press Representative | Abner D Klipstein, Barry Hyams |
 | Producer | Robert Whitehead, The Producers Theatre |
-| press representative | Abner D Klipstein |
 | producer | Robert Whitehead |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ben Rosenberg |
+| Press Representative | Abner D Klipstein, Barry Hyams |
 | Production Stage Manager | Peter Zeisler |
 | Stage Manager | Louise Erickson, Walter Neal |
+| press representative | Abner D Klipstein |
 | production stage manager | Peter Zeisler |
 | stage manager | Walter Neal |
 

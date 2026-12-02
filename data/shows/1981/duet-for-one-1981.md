@@ -161,18 +161,36 @@ people:
       name: "Warner Theatre Productions, Inc."
       person_id: "pbp-warnertheatreproductionsinc"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "stage manager"
       name: "Cathy B Blaser"
       person_id: "15512"
     - role: "production stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
     - role: "Production Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
     - role: "Stage Manager"
       name: "Cathy B Blaser"
       person_id: "15512"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -317,21 +335,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| General Manager | Jose Véga |
-| General Press Representative | Bill Evans &amp; Associates |
 | Producer | Emanuel Azenberg, Ray Cooney, Ron Dante, Tommy Valando, Warner Theatre Productions, Inc., Wayne M Rogers |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Jose Véga |
-| general press representative | Bill Evans +Associates |
 | producer | Tommy Valando |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| General Manager | Jose Véga |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Charles Blackwell |
 | Stage Manager | Cathy B Blaser |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Jose Véga |
+| general press representative | Bill Evans +Associates |
 | production stage manager | Charles Blackwell |
 | stage manager | Cathy B Blaser |
 

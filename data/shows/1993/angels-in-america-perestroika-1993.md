@@ -439,12 +439,27 @@ people:
       name: "Robert Cole"
       person_id: "pbp-robertcole"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
     - role: "production stage manager"
       name: "Mary K Klinger"
       person_id: "75936"
     - role: "stage manager"
       name: "Maximo Torres"
       person_id: "77462"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Stanley Soble"
+      person_id: "100963"
     - role: "Production Stage Manager"
       name: "Mary K Klinger"
       person_id: "75936"
@@ -457,6 +472,27 @@ people:
     - role: "Stage Manager"
       name: "Eric S Osbun"
       person_id: "31240"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Stanley Soble"
+      person_id: "100963"
+    - role: "General Manager"
+      name: "Mordecai / Cole Productions"
+      person_id: "pbp-mordecaicoleproductions"
+    - role: "Company Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Marketing Manager"
+      name: "Phillip K. Matthews"
+      person_id: "pbp-phillipkmatthews"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
@@ -873,22 +909,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | 126 Second Avenue Corporation, Dennis Grimaldi, Marilyn Hall, Ron Kastner, Suki Sandler |
-| Casting | Meg Simon, Stanley Soble |
-| Company Manager | Lisa M Poyer |
 | Executive Producer | Benjamin Mordecai, Robert Cole |
-| General Manager | Mordecai / Cole Productions |
-| Marketing Manager | Phillip K. Matthews |
-| Press Representative | Aperture Public Relations |
 | Producer | Center Theatre Group, Frederick Zollo, Jon B Platt, Jujamcyn Theaters, Margo Lion, Nicholas Paleologos, Susan Quint Gallin, The RFBV Group |
-| advertising | Inc. Serino Coyne |
 | associate producer | Suki Sandler |
-| casting | Stanley Soble |
-| company manager | Lisa M Poyer |
 | executive producer | Benjamin Mordecai |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Boneau  Bryan Brown |
 | producer | Frederick Zollo |
 | producer (in association with) | Herb Alpert |
 
@@ -896,8 +921,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Meg Simon, Stanley Soble |
+| Company Manager | Lisa M Poyer |
+| General Manager | Mordecai / Cole Productions |
+| Marketing Manager | Phillip K. Matthews |
+| Press Representative | Aperture Public Relations |
 | Production Stage Manager | Mary K Klinger |
 | Stage Manager | Eric S Osbun, Maximo Torres, Michael J Passaro, Ruth E Rinklin |
+| advertising | Inc. Serino Coyne |
+| casting | Stanley Soble |
+| company manager | Lisa M Poyer |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Mary K Klinger |
 | stage manager | Maximo Torres |
 

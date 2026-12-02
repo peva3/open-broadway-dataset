@@ -239,6 +239,9 @@ people:
     - role: "production manager"
       name: "Bruce Hoover"
       person_id: "13186"
+    - role: "press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
     - role: "stage manager"
       name: "Richard Foltz"
       person_id: "92725"
@@ -248,6 +251,12 @@ people:
     - role: "Stage Manager"
       name: "Richard Foltz"
       person_id: "92725"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -423,18 +432,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Robert Nemiroff |
-| Press Representative | Max Eisen, Milly Schoenbaum |
 | Producer | Robert Renfield |
 | associate producer | Robert Nemiroff |
-| press representative | Milly Schoenbaum |
 | producer | Robert Renfield |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Max Eisen, Milly Schoenbaum |
 | Production Manager | Bruce A Hoover |
 | Stage Manager | Richard Foltz |
+| press representative | Milly Schoenbaum |
 | production manager | Bruce Hoover |
 | stage manager | Richard Foltz |
 

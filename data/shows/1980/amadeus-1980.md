@@ -570,6 +570,18 @@ people:
       name: "Roger Berlind"
       person_id: "95353"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "assistant stage manager"
       name: "Richard Jay Alexander"
       person_id: "92855"
@@ -579,6 +591,9 @@ people:
     - role: "production stage manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "company manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -588,6 +603,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Jay Alexander"
       person_id: "92855"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Company Manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1167,28 +1200,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Johnson Liff Associates |
-| Company Manager | Susan Gustafson |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| General Press Representative | Merle Debuskey |
-| Press Representative | William Schelble |
 | Producer | Elizabeth I McCann, Nelle Nugent, Roger Berlind, The Shubert Organization |
-| advertising | Ash  LeDonne |
-| casting | Johnson Liff Associates |
-| company manager | Susan Gustafson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Merle Debuskey |
 | producer | Nelle Nugent |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Richard Jay Alexander |
+| Casting | Johnson Liff Associates |
+| Company Manager | Susan Gustafson |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Merle Debuskey |
+| Press Representative | William Schelble |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Robert Charles |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Richard Jay Alexander |
+| casting | Johnson Liff Associates |
+| company manager | Susan Gustafson |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Merle Debuskey |
 | production stage manager | Robert L Borod |
 | stage manager | Robert Charles |
 

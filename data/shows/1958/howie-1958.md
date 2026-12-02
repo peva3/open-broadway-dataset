@@ -244,12 +244,21 @@ people:
       name: "James M Slevin"
       person_id: "51840"
   crew:
+    - role: "company manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
     - role: "stage manager"
       name: "Charles Durand"
       person_id: "16204"
+    - role: "press representative"
+      name: "Mae Lyons"
+      person_id: "71551"
     - role: "assistant stage manager"
       name: "Robert Paschall"
       person_id: "94640"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Production Stage Manager"
       name: "Charles Durand"
       person_id: "16204"
@@ -259,6 +268,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Charles McDaniel"
       person_id: "16719"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Representative"
+      name: "Mae Lyons"
+      person_id: "71551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -407,13 +434,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Company Manager | Ben Rosenberg |
-| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
 | Producer | James M Slevin, John Gerstad, The Playwrights' Company |
-| business manager | Victor Samrock |
-| company manager | Ben Rosenberg |
-| press representative | Mae Lyons |
 | producer | James M Slevin |
 
 ## Stage Crew
@@ -421,9 +442,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Charles McDaniel |
+| Business Manager | Victor Samrock |
+| Company Manager | Ben Rosenberg |
+| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
 | Production Stage Manager | Charles Durand |
 | Stage Manager | Robert Paschall |
 | assistant stage manager | Robert Paschall |
+| business manager | Victor Samrock |
+| company manager | Ben Rosenberg |
+| press representative | Mae Lyons |
 | stage manager | Charles Durand |
 
 ## Orchestra

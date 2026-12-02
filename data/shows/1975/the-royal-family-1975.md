@@ -312,15 +312,24 @@ people:
       name: "The Kennedy Center Xerox American Bicentennial Theatre"
       person_id: "pbp-thekennedycenterxeroxamericanbicentennialtheatre"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Andre Love"
       person_id: "4540"
+    - role: "company manager"
+      name: "David Lawlor"
+      person_id: "21963"
     - role: "production stage manager"
       name: "Helaine Head"
       person_id: "44958"
     - role: "assistant stage manager"
       name: "Pat DeRousie"
       person_id: "86784"
+    - role: "general press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "Production Stage Manager"
       name: "Helaine Head"
       person_id: "44958"
@@ -330,6 +339,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Pat DeRousie"
       person_id: "86784"
+    - role: "General Manager"
+      name: "David Lawlor"
+      person_id: "21963"
+    - role: "Company Manager"
+      name: "David Lawlor"
+      person_id: "21963"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -476,7 +497,7 @@ awards:
     result: "won"
     recipient: "Eva Le Gallienne"
     recipient_type: "person"
-    person_id: "32624"
+    person_id: "32623"
     productions:
       - "The Royal Family"
     production_ids:
@@ -627,15 +648,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Company Manager | David Lawlor |
-| General Manager | David Lawlor |
-| General Press Representative | Shirley Herz |
 | Original Producer | The Kennedy Center Xerox American Bicentennial Theatre |
 | Producer | Barry M Brown, Burry Fredrik, Fritz Holt, Sally Sears |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | David Lawlor |
-| general press representative | Shirley Herz |
 | producer | Sally Sears |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | American Bicentennial Theatre |
@@ -644,10 +658,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Pat DeRousie |
+| Company Manager | David Lawlor |
+| General Manager | David Lawlor |
+| General Press Representative | Shirley Herz |
 | Production Stage Manager | Helaine Head |
 | Stage Manager | Andre Love |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Pat DeRousie |
+| company manager | David Lawlor |
+| general press representative | Shirley Herz |
 | production stage manager | Helaine Head |
 | stage manager | Andre Love |
 

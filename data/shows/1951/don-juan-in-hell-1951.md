@@ -85,12 +85,42 @@ people:
       name: "Paul Gregory"
       person_id: "87649"
   crew:
+    - role: "press representative"
+      name: "Anne Sloper"
+      person_id: "5916"
+    - role: "business manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "company manager"
+      name: "Gerald O'Connell"
+      person_id: "39921"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - role: "stage manager"
       name: "William Cottrell"
       person_id: "110431"
     - role: "Stage Manager"
       name: "William Cottrell"
       person_id: "110431"
+    - role: "Business Manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Company Manager"
+      name: "Gerald O'Connell"
+      person_id: "39921"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Anne Sloper"
+      person_id: "5916"
+    - role: "Press Representative on Tour"
+      name: "Helen Richards"
+      person_id: "45551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -235,23 +265,23 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Edward Choate |
-| Company Manager | Gerald O'Connell |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Anne Sloper, Harvey B Sabinson |
-| Press Representative on Tour | Helen Richards |
 | Producer | Paul Gregory |
-| business manager | Edward Choate |
-| company manager | Gerald O'Connell |
-| general press representative | Karl Bernstein |
-| press representative | Anne Sloper |
 | producer | Paul Gregory |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Edward Choate |
+| Company Manager | Gerald O'Connell |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Anne Sloper, Harvey B Sabinson |
+| Press Representative on Tour | Helen Richards |
 | Stage Manager | William Cottrell |
+| business manager | Edward Choate |
+| company manager | Gerald O'Connell |
+| general press representative | Karl Bernstein |
+| press representative | Anne Sloper |
 | stage manager | William Cottrell |
 
 ## Orchestra

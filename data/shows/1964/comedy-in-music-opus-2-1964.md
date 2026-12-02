@@ -88,18 +88,36 @@ people:
       name: "Nine O'Clock Theatre"
       person_id: "84997"
   crew:
+    - role: "general press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "production stage manager"
       name: "Jean Barrere"
       person_id: "53430"
     - role: "stage manager"
       name: "Ross Miller"
       person_id: "96410"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "company manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
     - role: "Production Stage Manager"
       name: "Jean Barrere"
       person_id: "53430"
     - role: "Stage Manager"
       name: "Ross Miller"
       person_id: "96410"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Company Manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
+    - role: "General Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -222,14 +240,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Seymour Herscher |
-| General Manager | Roy A Somlyo |
-| General Press Representative | James D Proctor |
 | Original Producer | Nine O'Clock Theatre |
 | Producer | Alexander H Cohen |
-| company manager | Seymour Herscher |
-| general manager | Roy A Somlyo |
-| general press representative | James D Proctor |
 | producer | Alexander H Cohen |
 | producer (original producer) | Nine O'Clock Theatre |
 
@@ -237,8 +249,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| General Press Representative | James D Proctor |
 | Production Stage Manager | Jean Barrere |
 | Stage Manager | Ross Miller |
+| company manager | Seymour Herscher |
+| general manager | Roy A Somlyo |
+| general press representative | James D Proctor |
 | production stage manager | Jean Barrere |
 | stage manager | Ross Miller |
 

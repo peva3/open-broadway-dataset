@@ -216,12 +216,27 @@ people:
     - role: "stage manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Chapman Roberts"
+      person_id: "15817"
     - role: "assistant stage manager"
       name: "David Brunetti"
       person_id: "21568"
+    - role: "general press representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
+    - role: "company manager"
+      name: "Paul Matwiow"
+      person_id: "87822"
     - role: "production stage manager"
       name: "Zoya Wyeth"
       person_id: "112642"
+    - role: "Casting"
+      name: "Chapman Roberts"
+      person_id: "15817"
     - role: "Production Stage Manager"
       name: "Zoya Kachadurian"
       person_id: "pbp-zoyakachadurian"
@@ -231,6 +246,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Brunetti"
       person_id: "21568"
+    - role: "Casting"
+      name: "Jim Pitt"
+      person_id: "pbp-jimpitt"
+    - role: "General Manager"
+      name: "M² Entertainment, Inc."
+      person_id: "pbp-m2entertainmentinc"
+    - role: "Company Manager"
+      name: "Paul Matwiow"
+      person_id: "87822"
+    - role: "General Press Representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -404,28 +434,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Joshua Silver |
-| Casting | Chapman Roberts, Jim Pitt |
-| Company Manager | Paul Matwiow |
-| General Manager | M² Entertainment, Inc. |
-| General Press Representative | Jacksina and Freedman |
 | Producer | Alan Schuster, Fred H. Krones, Mitchell Maxwell, M² Entertainment, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Joshua Silver |
-| casting | Chapman Roberts |
-| company manager | Paul Matwiow |
-| general press representative | Jacksina and Freedman |
 | producer | Alan J Schuster |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | David Brunetti |
+| Casting | Chapman Roberts, Jim Pitt |
+| Company Manager | Paul Matwiow |
+| General Manager | M² Entertainment, Inc. |
+| General Press Representative | Jacksina and Freedman |
 | Production Stage Manager | Zoya Kachadurian |
 | Stage Manager | William D. Buxton, Jr. |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | David Brunetti |
+| casting | Chapman Roberts |
+| company manager | Paul Matwiow |
+| general press representative | Jacksina and Freedman |
 | production stage manager | Zoya Wyeth |
 | stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

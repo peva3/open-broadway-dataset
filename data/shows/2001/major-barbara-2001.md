@@ -360,18 +360,51 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "company manager"
+      name: "Jean Haring"
+      person_id: "53582"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "roundabout general manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
     - role: "Production Stage Manager"
       name: "Roy Harris"
       person_id: "96547"
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Jean Haring"
+      person_id: "53582"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Karalee Dawn"
+      person_id: "pbp-karaleedawn"
+    - role: "Press Representative"
+      name: "Cindy Valk"
+      person_id: "18271"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -703,23 +736,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Jean Haring |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Cindy Valk, Jackie Green, Karalee Dawn, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| company manager | Jean Haring |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| roundabout general manager | Sydney Davolos |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jean Haring |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Cindy Valk, Jackie Green, Karalee Dawn, Matt Polk |
 | Production Stage Manager | Roy Harris |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Denise Yaney |
+| company manager | Jean Haring |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Roy Harris |
+| roundabout general manager | Sydney Davolos |
 | stage manager | Denise Yaney |
 
 ## Orchestra

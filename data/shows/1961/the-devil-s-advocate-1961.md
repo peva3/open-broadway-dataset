@@ -261,15 +261,27 @@ people:
       name: "Walter Reilly"
       person_id: "109275"
   crew:
+    - role: "press representative"
+      name: "Anne Woll"
+      person_id: "5946"
     - role: "stage manager"
       name: "Harry Young"
       person_id: "44530"
     - role: "production stage manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "company manager"
+      name: "Jesse Long"
+      person_id: "55119"
+    - role: "general manager"
+      name: "Peter Davis"
+      person_id: "89097"
     - role: "assistant stage manager"
       name: "Steve Karmen"
       person_id: "101531"
+    - role: "casting"
+      name: "Susan Slade"
+      person_id: "102191"
     - role: "Production Stage Manager"
       name: "Jean Barrere"
       person_id: "53430"
@@ -279,6 +291,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Steve Karmen"
       person_id: "101531"
+    - role: "Casting"
+      name: "Susan Slade"
+      person_id: "102191"
+    - role: "General Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Company Manager"
+      name: "Jesse Long"
+      person_id: "55119"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Press Representative"
+      name: "Anne Woll"
+      person_id: "5946"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -522,16 +552,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Walter Reilly |
-| Casting | Susan Slade |
-| Company Manager | Jesse Long |
-| General Manager | Peter Davis |
-| Press Representative | Anne Woll, Martin Shwartz, Richard Maney |
 | Producer | Dore Schary |
 | associate producer | Walter Reilly |
-| casting | Susan Slade |
-| company manager | Jesse Long |
-| general manager | Peter Davis |
-| press representative | Anne Woll |
 | producer | Dore Schary |
 
 ## Stage Crew
@@ -539,9 +561,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Steve Karmen |
+| Casting | Susan Slade |
+| Company Manager | Jesse Long |
+| General Manager | Peter Davis |
+| Press Representative | Anne Woll, Martin Shwartz, Richard Maney |
 | Production Stage Manager | Jean Barrere |
 | Stage Manager | Harry Young |
 | assistant stage manager | Steve Karmen |
+| casting | Susan Slade |
+| company manager | Jesse Long |
+| general manager | Peter Davis |
+| press representative | Anne Woll |
 | production stage manager | Jean Barrere |
 | stage manager | Harry Young |
 

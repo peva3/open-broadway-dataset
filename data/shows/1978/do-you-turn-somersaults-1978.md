@@ -106,12 +106,27 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
+    - role: "company manager"
+      name: "James Awe"
+      person_id: "51166"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "stage manager"
       name: "Marc Schlackman"
       person_id: "72054"
+    - role: "general press representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Paul Foley"
       person_id: "87606"
@@ -121,6 +136,24 @@ people:
     - role: "Stage Manager"
       name: "Marc Schlackman"
       person_id: "72054"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Company Manager"
+      name: "James Awe"
+      person_id: "51166"
+    - role: "General Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "General Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -251,17 +284,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Casting | Terry Fay |
-| Company Manager | James Awe |
-| General Manager | Ralph Roseman |
-| General Press Representative | Marilynn LeVine, Michael Alpert |
 | Producer | The John F. Kennedy Center for the Performing Arts |
-| advertising | Lawrence Weiner And Associates |
-| casting | Terry Fay |
-| company manager | James Awe |
-| general manager | Ralph Roseman |
-| general press representative | Marilynn LeVine |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Cheryl Crawford |
@@ -270,8 +293,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Terry Fay |
+| Company Manager | James Awe |
+| General Manager | Ralph Roseman |
+| General Press Representative | Marilynn LeVine, Michael Alpert |
 | Production Stage Manager | Paul Foley |
 | Stage Manager | Marc Schlackman, Stephen Nasuta |
+| advertising | Lawrence Weiner And Associates |
+| casting | Terry Fay |
+| company manager | James Awe |
+| general manager | Ralph Roseman |
+| general press representative | Marilynn LeVine |
 | production stage manager | Paul A Foley |
 | stage manager | Marc Schlackman |
 

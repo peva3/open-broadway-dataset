@@ -1218,9 +1218,15 @@ people:
       name: "Laurence Rivers, Inc."
       person_id: "pbp-laurenceriversinc"
   crew:
+    - role: "general manager"
+      name: "CG Stewart"
+      person_id: "13903"
     - role: "stage manager"
       name: "Charles Mather"
       person_id: "16705"
+    - role: "press representative"
+      name: "David Tebet"
+      person_id: "22337"
     - role: "assistant stage manager"
       name: "Richard Whale"
       person_id: "93257"
@@ -1239,6 +1245,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Hal Voeth"
       person_id: "42945"
+    - role: "General Manager"
+      name: "CG Stewart"
+      person_id: "13903"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Beverly Kelly"
+      person_id: "pbp-beverlykelly"
+    - role: "Press Representative"
+      name: "David Tebet"
+      person_id: "22337"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1530,11 +1548,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | CG Stewart |
-| Press Representative | Beverly Kelly, David Tebet, William Fields |
 | Producer | Erik Charell, Laurence Rivers, Inc. |
-| general manager | CG Stewart |
-| press representative | David Tebet |
 | producer | Inc. Laurence Rivers |
 
 ## Stage Crew
@@ -1542,8 +1556,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Burton McEvilly, Hal Voeth, Jack Voeth, Richard Whale |
+| General Manager | CG Stewart |
+| Press Representative | Beverly Kelly, David Tebet, William Fields |
 | Stage Manager | Charles Mather |
 | assistant stage manager | Richard Whale |
+| general manager | CG Stewart |
+| press representative | David Tebet |
 | stage manager | Charles Mather |
 
 ## Orchestra

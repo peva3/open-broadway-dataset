@@ -308,9 +308,21 @@ people:
       name: "The Kennedy Center Xerox Corporation"
       person_id: "pbp-thekennedycenterxeroxcorporation"
   crew:
+    - role: "company manager"
+      name: "Albert Poland"
+      person_id: "2197"
     - role: "stage manager"
       name: "Andrea Wilson"
       person_id: "4605"
+    - role: "general press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "advertising"
+      name: "Great Scott Advertising"
+      person_id: "41864"
+    - role: "general manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
@@ -323,6 +335,18 @@ people:
     - role: "Stage Manager"
       name: "Dan Hild"
       person_id: "20662"
+    - role: "General Manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
+    - role: "Company Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Great Scott Advertising"
+      person_id: "41864"
     - role: "Production Stage Manager"
       name: "Andrea Wilson"
       person_id: "4605"
@@ -507,16 +531,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Great Scott Advertising |
-| Company Manager | Albert Poland |
-| General Manager | Jay Kingwill |
-| General Press Representative | David Powers |
 | Original Producer | The Kennedy Center Xerox Corporation |
 | Producer | Harvey Frand, Michael Harvey |
-| advertising | Great Scott Advertising |
-| company manager | Albert Poland |
-| general manager | Jay Kingwill |
-| general press representative | David Powers |
 | producer | Michael Harvey |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -525,8 +541,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Great Scott Advertising |
+| Company Manager | Albert Poland |
+| General Manager | Jay Kingwill |
+| General Press Representative | David Powers |
 | Production Stage Manager | Andrea Wilson |
 | Stage Manager | Andrea Wilson, Dan Hild, Mark Wright |
+| advertising | Great Scott Advertising |
+| company manager | Albert Poland |
+| general manager | Jay Kingwill |
+| general press representative | David Powers |
 | production stage manager | Mark Wright |
 | stage manager | Andrea Wilson |
 

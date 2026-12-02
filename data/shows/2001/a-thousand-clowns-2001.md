@@ -226,12 +226,30 @@ people:
       name: "Irving Welzer"
       person_id: "48814"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
+    - role: "casting"
+      name: "Elizabeth R Woodman"
+      person_id: "29720"
+    - role: "press representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "company manager"
+      name: "Maggie Edelman"
+      person_id: "71623"
     - role: "stage manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -241,6 +259,27 @@ people:
     - role: "Stage Manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "Casting"
+      name: "Liz Woodman Casting"
+      person_id: "68148"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "Company Manager"
+      name: "Maggie Edelman"
+      person_id: "71623"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -456,20 +495,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Liz Woodman Casting |
-| Company Manager | Maggie Edelman |
-| General Manager | Nina Lannan Associates |
-| General Press Representative | Jeffrey Richards Associates |
-| Marketing | The Nancy Richards Group |
-| Press Representative | Irene Gandy |
 | Producer | Irving Welzer, James Fuld Jr., Jeffrey Richards, Norma Langworthy, Raymond J Greenwald |
-| advertising | Inc. Serino Coyne |
-| casting | Elizabeth R Woodman |
-| company manager | Maggie Edelman |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Irene Gandy |
 | producer | Irving Welzer |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Previews At Duke |
 
@@ -477,9 +503,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Liz Woodman Casting |
+| Company Manager | Maggie Edelman |
+| General Manager | Nina Lannan Associates |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing | The Nancy Richards Group |
+| Press Representative | Irene Gandy |
 | Production Manager | Arthur P Siccardi |
 | Production Stage Manager | Jane Grey-Jones |
 | Stage Manager | Robert Kellogg |
+| advertising | Inc. Serino Coyne |
+| casting | Elizabeth R Woodman |
+| company manager | Maggie Edelman |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Irene Gandy |
 | production manager | Arthur Siccardi |
 | stage manager | Robert Kellogg |
 

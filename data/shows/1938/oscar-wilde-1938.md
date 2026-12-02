@@ -196,15 +196,27 @@ people:
     - role: "stage manager"
       name: "Elbert Gruver"
       person_id: "28950"
+    - role: "company manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "assistant stage manager"
       name: "John Fearnley"
       person_id: "57436"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Stage Manager"
       name: "Elbert Gruver"
       person_id: "28950"
     - role: "Assistant Stage Manager"
       name: "John Fearnley"
       person_id: "57436"
+    - role: "Company Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -358,19 +370,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Herman Bernstein |
-| Press Representative | Richard Maney |
 | Producer | Norman Marshall |
-| company manager | Herman Bernstein |
-| press representative | Richard Maney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Fearnley |
+| Company Manager | Herman Bernstein |
+| Press Representative | Richard Maney |
 | Stage Manager | Elbert Gruver |
 | assistant stage manager | John Fearnley |
+| company manager | Herman Bernstein |
+| press representative | Richard Maney |
 | stage manager | Elbert Gruver |
 
 ## Orchestra

@@ -219,12 +219,18 @@ people:
       name: "Sam Crothers"
       person_id: "98065"
   crew:
+    - role: "press representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
     - role: "production stage manager"
       name: "Marc Schlackman"
       person_id: "72054"
     - role: "Production Stage Manager"
       name: "Marc Schlackman"
       person_id: "72054"
+    - role: "Press Representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -442,17 +448,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Sam Crothers |
-| Press Representative | Henry Luhrman Associates |
 | Producer | Jerry Kravat, Martin Richards, Mary Lea Johnson, The New York Music Co. |
 | associate producer | Sam Crothers |
-| press representative | Henry Luhrman Associates |
 | producer | Martin Richards |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Henry Luhrman Associates |
 | Production Stage Manager | Marc Schlackman |
+| press representative | Henry Luhrman Associates |
 | production stage manager | Marc Schlackman |
 
 ## Orchestra

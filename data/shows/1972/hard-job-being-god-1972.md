@@ -156,9 +156,21 @@ people:
       name: "Bob Yde"
       person_id: "12188"
   crew:
+    - role: "press representative"
+      name: "Ruth D Smuckler"
+      person_id: "97115"
     - role: "Stage Manager"
       name: "Ray Wilke"
       person_id: "91649"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "Ruth D Smuckler"
+      person_id: "97115"
   orchestra:
     - instrument: "guitar"
       performer: "Harry Rumpf"
@@ -324,9 +336,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lewis Harmon, Ruth D Smuckler, Sol Jacobson |
 | Producer | Bob Yde |
-| press representative | Ruth D Smuckler |
 | producer | Bob Yde |
 | producer (in association with) | Andy Wiswell |
 
@@ -334,7 +344,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Ruth D Smuckler, Sol Jacobson |
 | Stage Manager | Ray Wilke |
+| press representative | Ruth D Smuckler |
 
 ## Orchestra
 

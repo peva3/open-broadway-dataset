@@ -443,12 +443,27 @@ people:
       name: "Richard Rodgers"
       person_id: "93093"
   crew:
+    - role: "press"
+      name: "Arlene Wolf"
+      person_id: "6589"
     - role: "production stage manager"
       name: "Charles Atkin"
       person_id: "15912"
+    - role: "casting"
+      name: "Edward Blum"
+      person_id: "27709"
     - role: "assistant stage manager"
       name: "\"i\" Harry Clark"
       person_id: "43840"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "company manager"
+      name: "Maurice Winters"
+      person_id: "77252"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
     - role: "Production Stage Manager"
       name: "Charles Atkin"
       person_id: "99413"
@@ -458,6 +473,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Harry Clark"
       person_id: "pbp-harryclark"
+    - role: "Casting"
+      name: "Edward Blum"
+      person_id: "27709"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Company Manager"
+      name: "Maurice Winters"
+      person_id: "77252"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Press Representative"
+      name: "Arlene Wolf"
+      person_id: "6589"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra:
     - instrument: "clarinet"
       performer: "Aaron Sachs"
@@ -894,27 +930,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Casting | Edward Blum |
-| Company Manager | Maurice Winters |
-| General Manager | Morris Jacobs |
-| Press Representative | Arlene Wolf, Ben Washer, Frank Goodman |
 | Producer | Richard Rodgers |
-| advertising | Lawrence Weiner And Associates |
-| casting | Edward Blum |
-| company manager | Maurice Winters |
-| general manager | Morris Jacobs |
-| press | Arlene Wolf |
 | producer (in association with) | Samuel Taylor |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Harry Clark |
+| Casting | Edward Blum |
+| Company Manager | Maurice Winters |
+| General Manager | Morris Jacobs |
+| Press Representative | Arlene Wolf, Ben Washer, Frank Goodman |
 | Production Stage Manager | Charles Atkin |
 | Stage Manager | Fred Smith |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | "i" Harry Clark |
+| casting | Edward Blum |
+| company manager | Maurice Winters |
+| general manager | Morris Jacobs |
+| press | Arlene Wolf |
 | production stage manager | Charles Atkin |
 
 ## Orchestra

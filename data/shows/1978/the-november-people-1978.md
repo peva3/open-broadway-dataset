@@ -151,18 +151,54 @@ people:
       name: "Jim D'Spain"
       person_id: "55466"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "casting"
+      name: "Elizabeth R Woodman"
+      person_id: "29720"
+    - role: "company manager"
+      name: "Gail Galvani Bell"
+      person_id: "37517"
+    - role: "advertising"
+      name: "Inc. Krone-Olim Advertising"
+      person_id: "64194"
     - role: "stage manager"
       name: "Richard Elkow"
       person_id: "92689"
+    - role: "general press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "press representative"
+      name: "William Schelble"
+      person_id: "111459"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "Stage Manager"
       name: "Richard Elkow"
       person_id: "92689"
+    - role: "Casting"
+      name: "Elizabeth R Woodman"
+      person_id: "29720"
+    - role: "General Manager"
+      name: "Dorothy Olim"
+      person_id: "25311"
+    - role: "Company Manager"
+      name: "Gail Bell"
+      person_id: "pbp-gailbell"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
+    - role: "Advertising"
+      name: "Krone-Olim Advertising, Inc"
+      person_id: "pbp-kroneolimadvertisinginc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -297,27 +333,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Krone-Olim Advertising, Inc |
-| Casting | Elizabeth R Woodman |
-| Company Manager | Gail Bell |
-| General Manager | Dorothy Olim |
-| General Press Representative | Shirley Herz |
-| Press Representative | William Schelble |
 | Producer | Jim D'Spain, Shelly Beychok |
-| advertising | Inc. Krone-Olim Advertising |
-| casting | Elizabeth R Woodman |
-| company manager | Gail Galvani Bell |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Shirley Herz |
-| press representative | William Schelble |
 | producer | Jim D'Spain |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Krone-Olim Advertising, Inc |
+| Casting | Elizabeth R Woodman |
+| Company Manager | Gail Bell |
+| General Manager | Dorothy Olim |
+| General Press Representative | Shirley Herz |
+| Press Representative | William Schelble |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Richard Elkow |
+| advertising | Inc. Krone-Olim Advertising |
+| casting | Elizabeth R Woodman |
+| company manager | Gail Galvani Bell |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Shirley Herz |
+| press representative | William Schelble |
 | production stage manager | Alan Hall |
 | stage manager | Richard Elkow |
 

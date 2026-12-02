@@ -323,12 +323,24 @@ people:
       name: "National Actors Theatre"
       person_id: "pbp-nationalactorstheatre"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Bob Borod"
       person_id: "11940"
+    - role: "associate company manager"
+      name: "Brig Berney"
+      person_id: "12997"
     - role: "assistant stage manager"
       name: "David John O'Brien"
       person_id: "21889"
+    - role: "casting"
+      name: "Georgianne Walken"
+      person_id: "39777"
+    - role: "general press representative"
+      name: "Inc. Springer Associates"
+      person_id: "100713"
     - role: "Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -338,6 +350,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
+    - role: "Casting"
+      name: "Georgianne Walken"
+      person_id: "39777"
+    - role: "Casting"
+      name: "Sheila Jaffe"
+      person_id: "pbp-sheilajaffe"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "General Press Representative"
+      name: "Springer Associates PR"
+      person_id: "pbp-springerassociatespr"
+    - role: "National Actors Theatre Advertising"
+      name: "Ziff Marketing"
+      person_id: "112590"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -555,17 +582,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Georgianne Walken, Sheila Jaffe |
 | Executive Producer | Manny Kladitis |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Springer Associates PR |
-| National Actors Theatre Advertising | Ziff Marketing |
 | Producer | National Actors Theatre |
-| associate company manager | Brig Berney |
-| casting | Georgianne Walken |
 | executive producer | Manny Kladitis |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Inc. Springer Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -573,8 +592,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David O'Brien, Glen Gardali |
+| Casting | Georgianne Walken, Sheila Jaffe |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR |
+| National Actors Theatre Advertising | Ziff Marketing |
 | Stage Manager | Robert L Borod |
 | assistant stage manager | David John O'Brien |
+| associate company manager | Brig Berney |
+| casting | Georgianne Walken |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Inc. Springer Associates |
 | stage manager | Bob Borod |
 
 ## Orchestra

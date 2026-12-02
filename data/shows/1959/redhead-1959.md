@@ -526,6 +526,18 @@ people:
       name: "Theatrical Interests Plan, Inc."
       person_id: "pbp-theatricalinterestsplaninc"
   crew:
+    - role: "general manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "company manager"
+      name: "David Lawlor Jr."
+      person_id: "21964"
+    - role: "advertising representative"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "press representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
     - role: "production manager"
       name: "Robert Linden"
       person_id: "94425"
@@ -541,6 +553,24 @@ people:
     - role: "Stage Manager"
       name: "Ross Bowman"
       person_id: "96385"
+    - role: "General Manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "Company Manager"
+      name: "David Lawlor"
+      person_id: "21963"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
+    - role: "Press Representative"
+      name: "Tony Geiss"
+      person_id: "105893"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -948,26 +978,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
 | Associate Producer | Theatrical Interests Plan, Inc. |
-| Company Manager | David Lawlor |
-| General Manager | Ben F Stein |
-| Press Representative | Arthur Cantor, Gertrude Kirschner, Tony Geiss |
 | Producer | Lawrence Carr, Robert Fryer |
-| advertising representative | Fred Golden |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | David Lawlor Jr. |
-| general manager | Ben F Stein |
-| press representative | Gertrude Kirschner |
 | producer | Robert Fryer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Company Manager | David Lawlor |
+| General Manager | Ben F Stein |
+| Press Representative | Arthur Cantor, Gertrude Kirschner, Tony Geiss |
 | Production Manager | Robert Linden |
 | Stage Manager | Ross Bowman |
+| advertising representative | Fred Golden |
 | assistant stage manager | Walter Rinner |
+| company manager | David Lawlor Jr. |
+| general manager | Ben F Stein |
+| press representative | Gertrude Kirschner |
 | production manager | Robert Linden |
 | stage manager | Ross Bowman |
 

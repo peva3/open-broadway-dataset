@@ -195,18 +195,69 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
+    - role: "press representative"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
     - role: "stage manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "company manager"
+      name: "Michael Lonergan"
+      person_id: "78910"
+    - role: "advertising"
+      name: "Norman Weiner"
+      person_id: "85517"
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
     - role: "Stage Manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Michael Lonergan"
+      person_id: "78910"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
+    - role: "Press Representative"
+      name: "Helen Stern"
+      person_id: "45617"
+    - role: "Press Representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
+    - role: "Press Representative"
+      name: "Bruce Lynn"
+      person_id: "13210"
+    - role: "Press Representative"
+      name: "Ken Sherber"
+      person_id: "63231"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Advertising"
+      name: "Norman Weiner"
+      person_id: "85517"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -452,20 +503,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates, Norman Weiner |
-| Casting | Terry Fay |
-| Company Manager | Michael Lonergan |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Jeffrey Richards Associates |
-| Press | Anne Obert Weinberg |
-| Press Representative | Bruce Lynn, Helen Stern, Ken Sherber, Warren Knowlton |
 | Producer | The John F. Kennedy Center for the Performing Arts |
-| advertising | Norman Weiner |
-| casting | Terry Fay |
-| company manager | Michael Lonergan |
-| general manager | Inc. Theatre Now |
-| general press representative | Jeffrey Richards Associates |
-| press representative | Anne Obert Weinberg |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Claus Von Bulow |
 
@@ -473,8 +511,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates, Norman Weiner |
+| Casting | Terry Fay |
+| Company Manager | Michael Lonergan |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Jeffrey Richards Associates |
+| Press | Anne Obert Weinberg |
+| Press Representative | Bruce Lynn, Helen Stern, Ken Sherber, Warren Knowlton |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Brian Meister |
+| advertising | Norman Weiner |
+| casting | Terry Fay |
+| company manager | Michael Lonergan |
+| general manager | Inc. Theatre Now |
+| general press representative | Jeffrey Richards Associates |
+| press representative | Anne Obert Weinberg |
 | production stage manager | Patrick Horrigan |
 | stage manager | Brian Meister |
 

@@ -96,12 +96,30 @@ people:
       name: "Minskoff Organization"
       person_id: "80349"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production manager"
       name: "Shelley Belusar"
       person_id: "99707"
+    - role: "company manager"
+      name: "Stephen Arnold"
+      person_id: "101192"
+    - role: "advertising"
+      name: "Tract Advertising"
+      person_id: "106059"
     - role: "Production Manager"
       name: "Shelley Belusar"
       person_id: "99707"
+    - role: "Company Manager"
+      name: "Stephen H Arnold"
+      person_id: "101284"
+    - role: "General Press Representative"
+      name: "Mark Goldstaub Public Relations"
+      person_id: "pbp-markgoldstaubpublicrelations"
+    - role: "Advertising"
+      name: "Tract Advertising"
+      person_id: "106059"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -227,13 +245,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Tract Advertising |
-| Company Manager | Stephen H Arnold |
-| General Press Representative | Mark Goldstaub Public Relations |
 | Producer | Guber / Gross Productions, Minskoff Organization, The Nederlander Organization |
-| advertising | Tract Advertising |
-| company manager | Stephen Arnold |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | The Nederlander Organization |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -241,7 +253,13 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Tract Advertising |
+| Company Manager | Stephen H Arnold |
+| General Press Representative | Mark Goldstaub Public Relations |
 | Production Manager | Shelley Belusar |
+| advertising | Tract Advertising |
+| company manager | Stephen Arnold |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Shelley Belusar |
 
 ## Orchestra

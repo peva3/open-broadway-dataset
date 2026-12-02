@@ -608,12 +608,30 @@ people:
       name: "Shelly Gross"
       person_id: "99733"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "David Neuman"
       person_id: "22097"
     - role: "stage manager"
       name: "George Boyd"
       person_id: "38409"
+    - role: "advertising"
+      name: "Jim McCormick"
+      person_id: "55515"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "company manager"
+      name: "Milton M Pollack"
+      person_id: "80107"
+    - role: "assistant to general managers"
+      name: "Nancy Simmons"
+      person_id: "83590"
     - role: "production stage manager"
       name: "Tom Porter"
       person_id: "105566"
@@ -629,9 +647,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jamie Haskins"
       person_id: "52346"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Company Manager"
+      name: "Milton Pollack"
+      person_id: "80119"
+    - role: "General Press Representative"
+      name: "Solters / Sabinson / Roskin Inc."
+      person_id: "pbp-solterssabinsonroskininc"
+    - role: "Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "Advertising"
+      name: "Tract Advertising"
+      person_id: "106059"
+    - role: "Advertising"
+      name: "Jim McCormick"
+      person_id: "55515"
     - role: "Production Stage Manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "Company Manager"
+      name: "David Lawlor"
+      person_id: "21963"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -945,18 +987,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Jim McCormick, Tract Advertising |
-| Company Manager | David Lawlor, Milton Pollack |
-| General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | Solters / Sabinson / Roskin Inc. |
-| Press Representative | Milly Schoenbaum |
 | Producer | Lee Guber, Shelly Gross |
-| advertising | Jim McCormick |
-| assistant to general managers | Nancy Simmons |
-| company manager | Milton M Pollack |
-| general manager | Joseph Harris |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Milly Schoenbaum |
 | producer | Lee Guber |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -965,10 +996,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jim McCormick, Tract Advertising |
 | Assistant Stage Manager | David Neuman, Jamie Haskins |
+| Company Manager | David Lawlor, Milton Pollack |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Solters / Sabinson / Roskin Inc. |
+| Press Representative | Milly Schoenbaum |
 | Production Stage Manager | Ben Kranz, Tom Porter |
 | Stage Manager | George Boyd |
+| advertising | Jim McCormick |
 | assistant stage manager | David Neuman |
+| assistant to general managers | Nancy Simmons |
+| company manager | Milton M Pollack |
+| general manager | Joseph Harris |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Milly Schoenbaum |
 | production stage manager | Tom Porter |
 | stage manager | George Boyd |
 

@@ -207,6 +207,18 @@ people:
       name: "Daniel Hollywood"
       person_id: "pbp-danielhollywood"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "company manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
     - role: "stage manager"
       name: "Wallace Engelhardt"
       person_id: "108820"
@@ -219,6 +231,18 @@ people:
     - role: "Stage Manager"
       name: "Wallace Engelhardt"
       person_id: "108820"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -426,23 +450,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | Helen Richards |
-| General Manager | C Edwin Knill |
-| Press Representative | Mary Bryant |
 | Producer | Daniel Hollywood, Elliot Martin |
-| advertising | Ingram Ash |
-| company manager | Helen Richards |
-| general manager | C Edwin Knill |
-| press representative | Mary Bryant |
 | producer | Elliot Martin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Helen Richards |
+| General Manager | C Edwin Knill |
+| Press Representative | Mary Bryant |
 | Production Stage Manager | Wally Peterson |
 | Stage Manager | Wallace Engelhardt |
+| advertising | Ingram Ash |
+| company manager | Helen Richards |
+| general manager | C Edwin Knill |
+| press representative | Mary Bryant |
 | production stage manager | Wally Peterson |
 | stage manager | Wallace Engelhardt |
 

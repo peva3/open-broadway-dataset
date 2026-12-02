@@ -608,15 +608,33 @@ people:
       name: "Barbara Balser"
       person_id: "pbp-barbarabalser"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "casting"
+      name: "Albert Tavares"
+      person_id: "2260"
     - role: "assistant stage manager"
       name: "Betsy Nicholson"
       person_id: "10400"
+    - role: "company manager"
+      name: "Roger Gindi"
+      person_id: "95384"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "Casting"
+      name: "Albert Tavares"
+      person_id: "2260"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -629,6 +647,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Betsy Nicholson"
       person_id: "10400"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "Roger Alan Gindi"
+      person_id: "95340"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Fisher / LeDonne / Wilner"
+      person_id: "pbp-fisherledonnewilner"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -933,29 +963,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher / LeDonne / Wilner |
 | Associate Producer | Barbara Balser, Barbara Livitz, Ronald Balser |
-| Casting | Albert Tavares |
-| Company Manager | Roger Alan Gindi |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | Lawrence Gordon, Richard M Kagan, Sidney Shlenker |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Barbara Livitz |
-| casting | Albert Tavares |
-| company manager | Roger Gindi |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Sidney L Shlenker |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / LeDonne / Wilner |
 | Assistant Stage Manager | Betsy Nicholson, Paul Mills Holmes |
+| Casting | Albert Tavares |
+| Company Manager | Roger Alan Gindi |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Betsy Nicholson |
+| casting | Albert Tavares |
+| company manager | Roger Gindi |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 

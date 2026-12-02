@@ -450,6 +450,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Liz Baltes"
       person_id: "pbp-lizbaltes"
+    - role: "Original UK Casting"
+      name: "Alastair Coomer+CDG"
+      person_id: "1978"
+    - role: "US Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "Company Manager"
+      name: "Elizabeth M Talmadge"
+      person_id: "29663"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Bass"
       performer: "Charlie Rosen"
@@ -987,15 +1014,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Company Manager | Elizabeth M Talmadge |
-| General Manager | James Triner |
 | NT Administrative Producer | Robin Hawkes |
 | NT Technical Producer | Katrina Gilroy |
-| Original UK Casting | Alastair Coomer+CDG |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Christine Olver, Jessica Johnson |
 | Producer | Bob Boyett, Broadway+Across+America, Chris Harper, Daryl Roth, Deborah Barrera, Harriet Newman Leve, Harris Karma Productions, JAM Theatricals, National Angels Limited, National Theatre, Richard Willis, Roger Berlind, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, Tim Levy |
-| US Casting | The TRC Company |
 | producer | Richard Willis |
 | producers | Bob Boyett |
 
@@ -1003,10 +1024,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
 | Assistant Stage Manager | Liz Baltes |
+| Company Manager | Elizabeth M Talmadge |
+| General Manager | James Triner |
+| Original UK Casting | Alastair Coomer+CDG |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Christine Olver, Jessica Johnson |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Chris Zaccardi |
 | UK Production Manager | Anna Anderson |
+| US Casting | The TRC Company |
 
 ## Orchestra
 

@@ -163,12 +163,24 @@ people:
       name: "The Group Theatre Company"
       person_id: "pbp-thegrouptheatrecompany"
   crew:
+    - role: "press representative"
+      name: "Emmanuel Eisenberg"
+      person_id: "30933"
+    - role: "general manager"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
     - role: "production manager"
       name: "Michael Gordon"
       person_id: "78712"
+    - role: "associate press representative"
+      name: "Mort Nathanson"
+      person_id: "81904"
     - role: "stage manager"
       name: "WE Watts"
       person_id: "108670"
+    - role: "company manager"
+      name: "Walter Fried"
+      person_id: "109066"
     - role: "assistant stage manager"
       name: "Wil Washcoe"
       person_id: "109821"
@@ -181,6 +193,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Wil Washcoe"
       person_id: "109821"
+    - role: "General Manager"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Company Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Press Representative"
+      name: "Emmanuel Eisenberg"
+      person_id: "30933"
+    - role: "Associate Press Representative"
+      name: "Mort Nathanson"
+      person_id: "81904"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -317,15 +341,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Mort Nathanson |
-| Company Manager | Walter Fried |
-| General Manager | Kermit Bloomgarden |
-| Press Representative | Emmanuel Eisenberg |
 | Producer | The Group Theatre Company |
-| associate press representative | Mort Nathanson |
-| company manager | Walter Fried |
-| general manager | Kermit Bloomgarden |
-| press representative | Emmanuel Eisenberg |
 | producer | Theatre |
 
 ## Stage Crew
@@ -333,9 +349,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Wil Washcoe |
+| Associate Press Representative | Mort Nathanson |
+| Company Manager | Walter Fried |
+| General Manager | Kermit Bloomgarden |
+| Press Representative | Emmanuel Eisenberg |
 | Production Manager | Michael Gordon |
 | Stage Manager | WE Watts |
 | assistant stage manager | Wil Washcoe |
+| associate press representative | Mort Nathanson |
+| company manager | Walter Fried |
+| general manager | Kermit Bloomgarden |
+| press representative | Emmanuel Eisenberg |
 | production manager | Michael Gordon |
 | stage manager | WE Watts |
 

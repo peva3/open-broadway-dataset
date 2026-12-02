@@ -165,6 +165,12 @@ people:
     - role: "Production Stage Manager"
       name: "Murray Gitlin"
       person_id: "83035"
+    - role: "General Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "General Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,7 +317,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Frank Goodman, Martin Shwartz |
 | Producer | Ed Mirvish, R Mirvish |
 | producer | R Mirvish |
 
@@ -319,6 +324,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Frank Goodman, Martin Shwartz |
 | Production Stage Manager | Murray Gitlin |
 | production stage manager | Murray Gitlin |
 

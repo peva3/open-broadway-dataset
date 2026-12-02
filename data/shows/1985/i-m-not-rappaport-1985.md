@@ -292,9 +292,24 @@ people:
       name: "Martin Heinfling"
       person_id: "pbp-martinheinfling"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "business manager"
+      name: "Ellen Sorrin"
+      person_id: "30006"
+    - role: "press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "company manager"
+      name: "Stanley Silver"
+      person_id: "100952"
     - role: "production stage manager"
       name: "Thomas A Kelly"
       person_id: "104325"
@@ -304,6 +319,24 @@ people:
     - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Business Manager"
+      name: "Ellen Sorrin"
+      person_id: "30006"
+    - role: "Company Manager"
+      name: "Stanley D Silver"
+      person_id: "100856"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1138,25 +1171,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James Walsh, Lewis Allen, Martin Heinfling |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino, Coyne &amp; Nappi |
 | Business Manager | Ellen Sorrin |
 | Casting | Pat McCorkle |
 | Company Manager | Stanley D Silver |
 | General Manager | James Walsh |
 | Press Representative | Jeffrey Richards Associates |
-| Producer | James Walsh, Lewis Allen, Martin Heinfling |
+| Production Stage Manager | Thomas A Kelly |
+| Stage Manager | Charles Kindl |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | business manager | Ellen Sorrin |
 | casting | Pat McCorkle |
 | company manager | Stanley Silver |
 | press representative | Jeffrey Richards Associates |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Thomas A Kelly |
-| Stage Manager | Charles Kindl |
 | production stage manager | Thomas A Kelly |
 | stage manager | Charles Kindl |
 

@@ -140,12 +140,42 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "general manager"
+      name: "Foster Entertainment"
+      person_id: "34464"
+    - role: "company manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "publicity"
+      name: "The Karpel Group"
+      person_id: "103808"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
     - role: "Production Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "General Manager"
+      name: "Foster Entertainment"
+      person_id: "34464"
+    - role: "Company Manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "General Press Representative"
+      name: "The Karpel Group"
+      person_id: "103808"
+    - role: "Publicity and Marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
+    - role: "General Press Representative"
+      name: "Bridget Klapinski"
+      person_id: "pbp-bridgetklapinski"
+    - role: "General Press Representative"
+      name: "Billy Zavelson"
+      person_id: "11641"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -318,26 +348,26 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
 | Associate Producer | Gary Allen, Melvin Honowitz |
-| Company Manager | Josh Lowenthal |
-| General Manager | Foster Entertainment |
-| General Press Representative | Billy Zavelson, Bridget Klapinski, The Karpel Group |
 | Producer | Anne Strickland Squadron, Billy Zavelson, David J Foster, Jamie Cesa, Jared Geller, Jennifer Manocherian, Jonathan Reinis, Ruth Hendel |
-| Publicity and Marketing | The Karpel Group |
-| company manager | Josh Lowenthal |
-| general manager | Foster Entertainment |
 | producer | Billy Zavelson |
 | producer (in association with) | Melvin Honowitz |
-| publicity | The Karpel Group |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Josh Lowenthal |
+| General Manager | Foster Entertainment |
+| General Press Representative | Billy Zavelson, Bridget Klapinski, The Karpel Group |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Peter Hanson |
+| Publicity and Marketing | The Karpel Group |
+| company manager | Josh Lowenthal |
+| general manager | Foster Entertainment |
 | production manager | Aurora Productions |
+| publicity | The Karpel Group |
 
 ## Orchestra
 

@@ -233,12 +233,27 @@ people:
       name: "Roger Berlind"
       person_id: "95353"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "company manager"
+      name: "Mitzi Harder"
+      person_id: "81233"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "assistant stage manager"
       name: "Tyrone Wilson"
       person_id: "106375"
@@ -251,6 +266,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tyrone Wilson"
       person_id: "106375"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "Mitzi C Harder"
+      person_id: "81224"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -739,27 +769,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Johnson Liff Associates |
-| Company Manager | Mitzi C Harder |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | Robert Fox Ltd, Roger Berlind, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| casting | Johnson Liff  Zerman |
-| company manager | Mitzi Harder |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Robert Fox Ltd |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Tyrone Wilson |
+| Casting | Johnson Liff Associates |
+| Company Manager | Mitzi C Harder |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Tyrone Wilson |
+| casting | Johnson Liff  Zerman |
+| company manager | Mitzi Harder |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
 

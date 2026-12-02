@@ -212,6 +212,9 @@ people:
     - role: "stage manager"
       name: "Gene Varrone"
       person_id: "38047"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "production stage manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -221,6 +224,12 @@ people:
     - role: "Stage Manager"
       name: "Gene Varrone"
       person_id: "38047"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Richard Hummler"
+      person_id: "92836"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -365,18 +374,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Roy A Somlyo |
-| Press Representative | James D Proctor, Richard Hummler |
 | Producer | Alexander H Cohen, Rocky A. Aoki |
 | associate producer | Roy Somlyo |
-| press representative | James D Proctor |
 | producer | Alexander H Cohen |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | James D Proctor, Richard Hummler |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Gene Varrone |
+| press representative | James D Proctor |
 | production stage manager | Robert L Borod |
 | stage manager | Gene Varrone |
 

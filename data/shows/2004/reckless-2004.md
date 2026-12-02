@@ -320,6 +320,18 @@ people:
       name: "Second Stage Theater"
       person_id: "99201"
   crew:
+    - role: "press associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "mtc general manager"
+      name: "Harold Wolpert"
+      person_id: "43485"
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
@@ -329,6 +341,9 @@ people:
     - role: "mtc production manager"
       name: "Ryan McMahon"
       person_id: "97548"
+    - role: "casting"
+      name: "Tara Rubin"
+      person_id: "103088"
     - role: "MTC Production Manager"
       name: "Ryan McMahon"
       person_id: "97548"
@@ -341,6 +356,36 @@ people:
     - role: "Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "MTC General Manager"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - role: "MTC Associate General Manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "Company Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Marketing Consultant"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -619,32 +664,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | The TRC Company |
-| Company Manager | Denise Cooper |
-| General Press Representative | Aperture Public Relations |
-| MTC Associate General Manager | Seth Shepsle |
 | MTC Executive Producer | Lynne Meadow |
-| MTC General Manager | Harold Wolpert |
-| Marketing Consultant | TMG - The Marketing Group |
-| Press Representative | Aaron Meier, Chris Boneau, Jim Byk |
 | Producer | Manhattan+Theatre+Club, Second Stage Theater |
-| casting | Tara Rubin |
-| company manager | Denise Cooper |
-| mtc general manager | Harold Wolpert |
-| press associate | Aaron Meier |
-| press representative | Boneau  Bryan Brown |
 | producer | Second Stage Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | The TRC Company |
+| Company Manager | Denise Cooper |
+| General Press Representative | Aperture Public Relations |
+| MTC Associate General Manager | Seth Shepsle |
 | MTC Associate Production Manager | Bridget Markov |
+| MTC General Manager | Harold Wolpert |
 | MTC Production Manager | Ryan McMahon |
+| Marketing Consultant | TMG - The Marketing Group |
+| Press Representative | Aaron Meier, Chris Boneau, Jim Byk |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Jill Cordle |
+| casting | Tara Rubin |
+| company manager | Denise Cooper |
+| mtc general manager | Harold Wolpert |
 | mtc production manager | Ryan McMahon |
+| press associate | Aaron Meier |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | James FitzSimmons |
 | stage manager | Jill Cordle |
 

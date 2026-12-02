@@ -744,12 +744,24 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
+    - role: "casting"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
+    - role: "general press representative"
+      name: "Fred Nathan"
+      person_id: "36567"
     - role: "assistant stage manager"
       name: "Jane E Neufeld"
       person_id: "52548"
+    - role: "company manager"
+      name: "Louise M Bayer"
+      person_id: "69534"
     - role: "production stage manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
@@ -762,6 +774,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jane E Neufeld"
       person_id: "52548"
+    - role: "Casting"
+      name: "Feuer &amp; Ritzer"
+      person_id: "pbp-feuerampritzer"
+    - role: "Company Manager"
+      name: "Louise M Bayer"
+      person_id: "69534"
+    - role: "General Press Representative"
+      name: "Fred Nathan"
+      person_id: "36567"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "General Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Advertising"
+      name: "Interart"
+      person_id: "pbp-interart"
     - role: "Assistant Stage Manager"
       name: "Barry Kearsley"
       person_id: "8549"
@@ -2181,17 +2214,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Interart |
-| Casting | Feuer &amp; Ritzer |
-| Company Manager | Louise M Bayer |
-| General Press Representative | Fred Nathan, Joshua Ellis, Louise Weiner Ment, Milly Schoenbaum |
 | Original Producer | The John F. Kennedy Center for the Performing Arts |
 | Producer | David Merrick |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Jon Maas |
-| casting | Feuer  Ritzer |
-| company manager | Louise M Bayer |
-| general press representative | Fred Nathan |
 | producer | David Merrick |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -2199,10 +2224,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart |
 | Assistant Stage Manager | Barry Kearsley, Jane E Neufeld |
+| Casting | Feuer &amp; Ritzer |
+| Company Manager | Louise M Bayer |
+| General Press Representative | Fred Nathan, Joshua Ellis, Louise Weiner Ment, Milly Schoenbaum |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jane E Neufeld |
+| casting | Feuer  Ritzer |
+| company manager | Louise M Bayer |
+| general press representative | Fred Nathan |
 | production stage manager | Steve Zweigbaum |
 | stage manager | Arturo E Porazzi |
 

@@ -96,12 +96,48 @@ people:
       name: "Amy Nederlander"
       person_id: "pbp-amynederlander"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Manager"
+      name: "Steven M Levy"
+      person_id: "101681"
+    - role: "General Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -292,21 +328,21 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| General Manager | Leonard Soloway, Steven M Levy |
-| General Press Representative | The Pete Sanders Group |
-| Marketing | HHC Marketing |
-| Press Representative | Bill Coyle, Glenna Freedman, Jeremy Shaffer, Pete Sanders |
 | Producer | Amy Nederlander, Eric Falkenstein, Hal Luftig, Leonard Soloway, Mike Nichols, Steven M Levy, Tom Leonardis |
-| advertising | Inc. Serino Coyne |
-| general manager | Leonard Soloway |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| General Manager | Leonard Soloway, Steven M Levy |
+| General Press Representative | The Pete Sanders Group |
+| Marketing | HHC Marketing |
+| Press Representative | Bill Coyle, Glenna Freedman, Jeremy Shaffer, Pete Sanders |
 | Production Stage Manager | Barclay Stiff |
+| advertising | Inc. Serino Coyne |
+| general manager | Leonard Soloway |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Barclay Stiff |
 
 ## Orchestra

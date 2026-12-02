@@ -225,12 +225,27 @@ people:
       name: "Gilbert Cates"
       person_id: "40460"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Earl Sydnor"
       person_id: "26444"
+    - role: "press representative"
+      name: "Harry Nigro"
+      person_id: "44273"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "company manager"
+      name: "Peter Neufeld"
+      person_id: "89354"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
     - role: "stage manager"
       name: "William Callan"
       person_id: "110349"
@@ -243,6 +258,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Earl Sydnor"
       person_id: "26444"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Peter Neufeld"
+      person_id: "89354"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Harry Nigro"
+      person_id: "44273"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -414,17 +447,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Company Manager | Peter Neufeld |
-| General Manager | Robert Kamlot |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Harry Nigro |
 | Producer | Gilbert Cates |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Peter Neufeld |
-| general manager | Robert Kamlot |
-| general press representative | Lee Solters |
-| press representative | Harry Nigro |
 | producer | Gilbert Cates |
 | producer (in association with) | Doris Vidor |
 
@@ -432,10 +455,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Earl Sydnor |
+| Company Manager | Peter Neufeld |
+| General Manager | Robert Kamlot |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Harry Nigro |
 | Production Stage Manager | Paul Foley |
 | Stage Manager | William Callan |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Earl Sydnor |
+| company manager | Peter Neufeld |
+| general manager | Robert Kamlot |
+| general press representative | Lee Solters |
+| press representative | Harry Nigro |
 | production stage manager | Paul A Foley |
 | stage manager | William Callan |
 

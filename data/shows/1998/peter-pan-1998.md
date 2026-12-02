@@ -613,15 +613,36 @@ people:
       name: "J Lynn Singleton"
       person_id: "49608"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "national press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate general manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "marketing"
+      name: "Inc. Fourfront"
+      person_id: "34472"
     - role: "assistant stage manager"
       name: "Gina Farina"
       person_id: "40582"
+    - role: "casting"
+      name: "Julia Flores"
+      person_id: "60944"
+    - role: "assistant company manager"
+      name: "Matthew Lambert"
+      person_id: "76723"
     - role: "production stage manager"
       name: "Michael McEowen"
       person_id: "78964"
     - role: "stage manager"
       name: "Nevin Hedley"
       person_id: "84482"
+    - role: "company manager"
+      name: "Robert Tevyaw"
+      person_id: "94889"
     - role: "Production Manager"
       name: "David Benken"
       person_id: "21536"
@@ -634,6 +655,51 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gina Farina"
       person_id: "40582"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "General Manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "Associate General Manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "Company Manager"
+      name: "Robert Tevyaw"
+      person_id: "94889"
+    - role: "Assistant Company Manager"
+      name: "Matthew Lambert"
+      person_id: "76723"
+    - role: "General Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Press Representative"
+      name: "Clint Bond Jr."
+      person_id: "19141"
+    - role: "Press Representative"
+      name: "Miguel Tuason"
+      person_id: "pbp-migueltuason"
+    - role: "National Press Representative"
+      name: "David Balsom &amp; Associates"
+      person_id: "pbp-davidbalsomampassociates"
+    - role: "NY Marketing"
+      name: "FourFront, Inc."
+      person_id: "pbp-fourfrontinc"
+    - role: "NY Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Boston Advertising"
+      name: "Stevens Advertising"
+      person_id: "pbp-stevensadvertising"
   orchestra:
     - instrument: "trombone"
       performer: "Bill Whitaker"
@@ -1065,27 +1131,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Company Manager | Matthew Lambert |
-| Associate General Manager | David Auster |
 | Associate Producer | Al Nocciolino, J Lynn Singleton, Larry Payton |
-| Boston Advertising | Stevens Advertising |
-| Company Manager | Robert Tevyaw |
 | Executive Producer | McCoy Rigby Entertainment |
-| General Manager | 101 Productions, Ltd., Frank Scardino |
-| General Press Representative | The Pete Sanders Group |
-| NY Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| NY Marketing | FourFront, Inc. |
-| National Press Representative | David Balsom &amp; Associates |
-| Press Associate | Glenna Freedman |
-| Press Representative | Clint Bond Jr., Glenna Freedman, Miguel Tuason, Pete Sanders |
 | Producer | La Mirada Theatre for the Performing Arts, The Nederlander Organization |
-| assistant company manager | Matthew Lambert |
-| associate general manager | David Auster |
-| casting | Julia Flores |
-| company manager | Robert Tevyaw |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Inc. Fourfront |
-| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Nederlander Organization |
 | producer (in association with) | J Lynn Singleton |
 
@@ -1093,11 +1141,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Company Manager | Matthew Lambert |
 | Assistant Stage Manager | Gina Farina |
+| Associate General Manager | David Auster |
+| Boston Advertising | Stevens Advertising |
+| Company Manager | Robert Tevyaw |
+| General Manager | 101 Productions, Ltd., Frank Scardino |
+| General Press Representative | The Pete Sanders Group |
+| NY Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| NY Marketing | FourFront, Inc. |
+| National Press Representative | David Balsom &amp; Associates |
+| Press Associate | Glenna Freedman |
+| Press Representative | Clint Bond Jr., Glenna Freedman, Miguel Tuason, Pete Sanders |
 | Production Manager | David Benken |
 | Production Stage Manager | Michael McEowen |
 | Stage Manager | Nevin Hedley |
+| assistant company manager | Matthew Lambert |
 | assistant stage manager | Gina Farina |
+| associate general manager | David Auster |
+| casting | Julia Flores |
+| company manager | Robert Tevyaw |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Inc. Fourfront |
+| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Michael McEowen |
 | stage manager | Nevin Hedley |
 

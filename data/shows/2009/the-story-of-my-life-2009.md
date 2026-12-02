@@ -188,12 +188,48 @@ people:
       name: "Chunsoo Shin"
       person_id: "18242"
   crew:
+    - role: "general press representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
     - role: "Production Stage Manager"
       name: "Bess Marie Glorioso"
       person_id: "10148"
     - role: "Stage Manager"
       name: "Ana M Garcia"
       person_id: "4466"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Sara Schatz"
+      person_id: "pbp-saraschatz"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Company Manager"
+      name: "Judith Drasner"
+      person_id: "60687"
+    - role: "General Press Representative"
+      name: "Keith Sherman &amp; Associates"
+      person_id: "pbp-keithshermanampassociates"
+    - role: "General Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "General Press Representative"
+      name: "Scott Klein"
+      person_id: "pbp-scottklein"
+    - role: "General Press Representative"
+      name: "Brett Oberman"
+      person_id: "pbp-brettoberman"
+    - role: "General Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra:
     - instrument: "Piano"
       performer: "David Holcenberg"
@@ -459,23 +495,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
 | Associate Producer | Chunsoo Shin |
-| Casting | Jay Binder, Sara Schatz |
-| Company Manager | Judith Drasner |
-| General Manager | Leonard Soloway |
-| General Press Representative | Brett Oberman, Glenna Freedman, Keith Sherman &amp; Associates, Matt Ross, Scott Klein |
-| Marketing | Type A Marketing |
 | Producer | Bud Martin, Carole L. Haber, Chase Mishkin, Jack M. Dalgleish |
-| general press representative | Glenna Freedman |
 | producer | Chunsoo Shin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Jay Binder, Sara Schatz |
+| Company Manager | Judith Drasner |
+| General Manager | Leonard Soloway |
+| General Press Representative | Brett Oberman, Glenna Freedman, Keith Sherman &amp; Associates, Matt Ross, Scott Klein |
+| Marketing | Type A Marketing |
 | Production Stage Manager | Bess Marie Glorioso |
 | Stage Manager | Ana M Garcia |
+| general press representative | Glenna Freedman |
 
 ## Orchestra
 

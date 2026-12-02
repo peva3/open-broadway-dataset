@@ -913,9 +913,18 @@ people:
       name: "Herman Levin"
       person_id: "46811"
   crew:
+    - role: "company manager"
+      name: "Alex Cohen"
+      person_id: "2468"
     - role: "general stage manager"
       name: "Frank Coletti"
       person_id: "35308"
+    - role: "press representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
+    - role: "general manager"
+      name: "Philip Adler"
+      person_id: "89649"
     - role: "assistant stage manager"
       name: "Richard Smith"
       person_id: "93159"
@@ -931,6 +940,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Smith"
       person_id: "93159"
+    - role: "General Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1480,22 +1501,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Philip Adler |
-| Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
 | Producer | Herman Levin, Oliver Smith |
-| company manager | Alex Cohen |
-| general manager | Philip Adler |
-| press representative | Peggy Phillips |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Richard Smith |
+| General Manager | Philip Adler |
 | General Stage Manager | Frank Coletti |
+| Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
 | Stage Manager | Samuel Liff |
 | assistant stage manager | Richard Smith |
+| company manager | Alex Cohen |
+| general manager | Philip Adler |
 | general stage manager | Frank Coletti |
+| press representative | Peggy Phillips |
 | stage manager | Samuel Liff |
 
 ## Orchestra

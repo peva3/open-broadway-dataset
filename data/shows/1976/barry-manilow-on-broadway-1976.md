@@ -127,7 +127,31 @@ people:
     - role: "Producer"
       name: "Miles Lourie"
       person_id: "79937"
-  crew: []
+  crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "David Lawlor"
+      person_id: "21963"
+    - role: "press representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "advertising"
+      name: "Tract Advertising"
+      person_id: "106059"
+    - role: "Company Manager"
+      name: "David Lawlor"
+      person_id: "21963"
+    - role: "General Press Representative"
+      name: "Solters &amp; Roskin, Inc."
+      person_id: "pbp-soltersamproskininc"
+    - role: "Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "Advertising"
+      name: "Tract Advertising"
+      person_id: "106059"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -171,7 +195,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -259,20 +282,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Tract Advertising |
-| Company Manager | David Lawlor |
-| General Press Representative | Solters &amp; Roskin, Inc. |
-| Press Representative | Joshua Ellis |
 | Producer | Lee Guber, Miles Lourie, Shelly Gross |
-| advertising | Tract Advertising |
-| company manager | David Lawlor |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Joshua Ellis |
 | producer | Miles Lourie |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Tract Advertising |
+| Company Manager | David Lawlor |
+| General Press Representative | Solters &amp; Roskin, Inc. |
+| Press Representative | Joshua Ellis |
+| advertising | Tract Advertising |
+| company manager | David Lawlor |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Joshua Ellis |
 
 ## Orchestra
 
@@ -314,7 +338,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

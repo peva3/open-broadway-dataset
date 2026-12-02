@@ -175,6 +175,18 @@ people:
       name: "Figaro Inc."
       person_id: "pbp-figaroinc"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "company manager"
+      name: "George Oshrin"
+      person_id: "39211"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "assistant stage manager"
       name: "John Connolly"
       person_id: "57156"
@@ -193,6 +205,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Connolly"
       person_id: "57156"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "George Oshrin"
+      person_id: "39211"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -357,25 +381,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | George Oshrin |
-| General Manager | C Edwin Knill |
-| Press Representative | Dorothy Ross |
 | Producer | Arnold Saint Subber, Figaro Inc. |
-| advertising | Ingram Ash |
-| company manager | George Oshrin |
-| general manager | C Edwin Knill |
-| press representative | Dorothy Ross |
 | producer | Subber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | John Connolly |
+| Company Manager | George Oshrin |
+| General Manager | C Edwin Knill |
+| Press Representative | Dorothy Ross |
 | Production Manager | Selma Tamber |
 | Stage Manager | John Maxtone Graham |
+| advertising | Ingram Ash |
 | assistant stage manager | John Connolly |
+| company manager | George Oshrin |
+| general manager | C Edwin Knill |
+| press representative | Dorothy Ross |
 | production manager | Selma Tamber |
 | stage manager | John Maxtone Graham |
 

@@ -93,12 +93,39 @@ people:
       name: "John C Wilson"
       person_id: "57054"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
     - role: "stage manager"
       name: "Charles Bowden"
       person_id: "15994"
+    - role: "company manager"
+      name: "Charles Mulligan"
+      person_id: "16769"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "general press representative"
+      name: "Willard Keefe"
+      person_id: "110103"
     - role: "Stage Manager"
       name: "Charles Bowden"
       person_id: "15994"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "Charles Mulligan"
+      person_id: "16769"
+    - role: "General Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -315,22 +342,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Charles Mulligan |
-| General Manager | C Edwin Knill |
-| General Press Representative | Willard Keefe |
-| Press Representative | Frank Goodman, Richard Maney |
 | Producer | John C Wilson |
-| company manager | Charles Mulligan |
-| general manager | C Edwin Knill |
-| general press representative | Willard Keefe |
-| press representative | Richard Maney |
 | producer | John C Wilson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Charles Mulligan |
+| General Manager | C Edwin Knill |
+| General Press Representative | Willard Keefe |
+| Press Representative | Frank Goodman, Richard Maney |
 | Stage Manager | Charles Bowden |
+| company manager | Charles Mulligan |
+| general manager | C Edwin Knill |
+| general press representative | Willard Keefe |
+| press representative | Richard Maney |
 | stage manager | Charles Bowden |
 
 ## Orchestra

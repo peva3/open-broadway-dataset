@@ -123,6 +123,9 @@ people:
     - role: "production manager"
       name: "Charles Maryan"
       person_id: "16701"
+    - role: "press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
     - role: "stage manager"
       name: "Ed Cambridge"
       person_id: "26539"
@@ -132,6 +135,15 @@ people:
     - role: "Stage Manager"
       name: "Ed Cambridge"
       person_id: "26539"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Press Representative"
+      name: "Richard O'Brien"
+      person_id: "93015"
+    - role: "Press Representative"
+      name: "Michael Gershman"
+      person_id: "pbp-michaelgershman"
   orchestra:
     - instrument: "bass"
       performer: "Bill Lee"
@@ -325,18 +337,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Stephen Aaron |
-| Press Representative | Dorothy Ross, Michael Gershman, Richard O'Brien |
 | Producer | Ivor David Balding |
 | associate producer | Stephen Aaron |
-| press representative | Dorothy Ross |
 | producer | Ivor David Balding |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Dorothy Ross, Michael Gershman, Richard O'Brien |
 | Production Manager | Charles Maryan |
 | Stage Manager | Ed Cambridge |
+| press representative | Dorothy Ross |
 | production manager | Charles Maryan |
 | stage manager | Ed Cambridge |
 

@@ -319,15 +319,60 @@ people:
     - role: "production stage manager"
       name: "David Hyslop"
       person_id: "21874"
+    - role: "marketing"
+      name: "Inc. Fourfront"
+      person_id: "34472"
     - role: "stage manager"
       name: "Greg Schanuel"
       person_id: "41908"
+    - role: "casting"
+      name: "Ilene Starger"
+      person_id: "48133"
+    - role: "company manager"
+      name: "Marcia Goldberg"
+      person_id: "72150"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
     - role: "Stage Manager"
       name: "Gregory Schanuel"
       person_id: "42008"
+    - role: "Casting"
+      name: "Ilene Starger"
+      person_id: "48133"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Company Manager"
+      name: "Marcia Goldberg"
+      person_id: "72150"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Marketing"
+      name: "FourFront, Inc."
+      person_id: "pbp-fourfrontinc"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -786,31 +831,31 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Harriet Newman Leve, James D Stern |
-| Casting | Ilene Starger |
-| Company Manager | Marcia Goldberg |
-| General Manager | Stuart Thompson Productions |
-| General Press Representative | The Publicity Office |
-| Marketing | FourFront, Inc. |
-| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski |
 | Producer | Amy Nederlander, David Stone, Hal Luftig, Jon B Platt, Jujamcyn Theaters |
-| advertising | Inc. Spotco |
 | assistant to the producer | Jeff Klein |
-| casting | Ilene Starger |
-| company manager | Marcia Goldberg |
-| general manager | Stuart Thompson |
-| marketing | Inc. Fourfront |
-| press representative | The Publicity Office |
 | producer (in association with) | James D Stern |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Ilene Starger |
+| Company Manager | Marcia Goldberg |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | The Publicity Office |
+| Marketing | FourFront, Inc. |
+| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski |
 | Production Stage Manager | David Hyslop |
 | Stage Manager | Gregory Schanuel |
+| advertising | Inc. Spotco |
 | assistant stage manager | Bart Kahn |
+| casting | Ilene Starger |
+| company manager | Marcia Goldberg |
+| general manager | Stuart Thompson |
+| marketing | Inc. Fourfront |
+| press representative | The Publicity Office |
 | production stage manager | David Hyslop |
 | stage manager | Greg Schanuel |
 

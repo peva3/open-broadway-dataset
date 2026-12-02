@@ -256,9 +256,24 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
     - role: "stage manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "general manager"
+      name: "Rebecca Habel"
+      person_id: "91870"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Properties Coordinator"
       name: "Denise J. Grillo"
       person_id: "pbp-denisejgrillo"
@@ -271,6 +286,39 @@ people:
     - role: "Stage Manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "General Manager"
+      name: "Rebecca Habel"
+      person_id: "91870"
+    - role: "General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Carly DiFulvio Allen"
+      person_id: "pbp-carlydifulvioallen"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -498,28 +546,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Carrie Gardner |
-| Company Manager | Carly DiFulvio Allen |
-| General Manager | Rebecca Habel, Sydney Beers |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| advertising | Inc. Spotco |
-| casting | Carrie Gardner |
-| company manager | Carly DiFulvio |
-| general manager | Rebecca Habel |
-| general press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Carrie Gardner |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Rebecca Habel, Sydney Beers |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Arthur Gaffin |
 | Properties Coordinator | Denise J. Grillo |
 | Stage Manager | Jamie Greathouse |
+| advertising | Inc. Spotco |
+| casting | Carrie Gardner |
+| company manager | Carly DiFulvio |
+| general manager | Rebecca Habel |
+| general press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Arthur Gaffin |
 | stage manager | Jamie Greathouse |

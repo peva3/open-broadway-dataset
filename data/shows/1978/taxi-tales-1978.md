@@ -192,6 +192,9 @@ people:
       name: "Joe Regan"
       person_id: "56481"
   crew:
+    - role: "press representative"
+      name: "Ellen Levene"
+      person_id: "29959"
     - role: "production stage manager"
       name: "Ellen Raphael"
       person_id: "29991"
@@ -204,6 +207,15 @@ people:
     - role: "Stage Manager"
       name: "Paul Diaz"
       person_id: "87556"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "Press Representative"
+      name: "Victoria Heslin"
+      person_id: "107290"
+    - role: "Press Representative"
+      name: "Tina Clarke"
+      person_id: "pbp-tinaclarke"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -345,17 +357,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ellen Levene, Tina Clarke, Victoria Heslin |
 | Producer | Joe Regan |
-| press representative | Ellen Levene |
 | producer | Joe Regan |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ellen Levene, Tina Clarke, Victoria Heslin |
 | Production Stage Manager | Ellen Raphael |
 | Stage Manager | Paul Diaz |
+| press representative | Ellen Levene |
 | production stage manager | Ellen Raphael |
 | stage manager | Paul Diaz |
 

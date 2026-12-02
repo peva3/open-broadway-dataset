@@ -169,6 +169,39 @@ people:
     - role: "Production Stage Manager"
       name: "Julia P Jones"
       person_id: "61008"
+    - role: "General Manager"
+      name: "MagicSpace Entertainment"
+      person_id: "71662"
+    - role: "Company Manager"
+      name: "Jenny Peek"
+      person_id: "pbp-jennypeek"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Angela Yamarone"
+      person_id: "pbp-angelayamarone"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "National Publicity Representation"
+      name: "DKC"
+      person_id: "pbp-dkc"
+    - role: "Asian PR & Marketing"
+      name: "Weiber Consulting"
+      person_id: "pbp-weiberconsulting"
+    - role: "Advertising/Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing Consultant"
+      name: "Marketing Entertainment Group of America, Inc."
+      person_id: "pbp-marketingentertainmentgroupofamericainc"
+    - role: "Tour Marketing"
+      name: "Kristy Maple"
+      person_id: "pbp-kristymaple"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -336,19 +369,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | AKA |
-| Asian PR & Marketing | Weiber Consulting |
 | Associate Producer | Jacob Harvey |
-| Company Manager | Jenny Peek |
 | Executive Producer | Tim Lawson |
 | Executive/Creative Producer | Simon Painter |
-| General Manager | MagicSpace Entertainment |
-| General Press Representative | Aperture Public Relations |
-| Marketing Consultant | Marketing Entertainment Group of America, Inc. |
-| National Publicity Representation | DKC |
-| Press Representative | Adrian Bryan Brown, Angela Yamarone, Michelle Farabaugh |
 | Producer | MagicSpace Entertainment, The Works Entertainment |
-| Tour Marketing | Kristy Maple |
 | U.K. Producer | Illusionists Live |
 | creative producer | Simon Painter |
 | executive producer | Tim Lawson |
@@ -357,8 +381,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
+| Asian PR & Marketing | Weiber Consulting |
+| Company Manager | Jenny Peek |
+| General Manager | MagicSpace Entertainment |
+| General Press Representative | Aperture Public Relations |
+| Marketing Consultant | Marketing Entertainment Group of America, Inc. |
+| National Publicity Representation | DKC |
+| Press Representative | Adrian Bryan Brown, Angela Yamarone, Michelle Farabaugh |
 | Production Manager | Joshua Scherr |
 | Production Stage Manager | Julia P Jones |
+| Tour Marketing | Kristy Maple |
 
 ## Orchestra
 

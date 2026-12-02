@@ -135,12 +135,30 @@ people:
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
     - role: "Stage Manager"
       name: "Christopher Cary"
       person_id: "pbp-christophercary"
+    - role: "Company Manager"
+      name: "Thomas V Bodkin"
+      person_id: "104784"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Representative"
+      name: "Mae Lyons"
+      person_id: "71551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -281,10 +299,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Thomas V Bodkin |
-| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
 | Producer | Don Herbert, The Playwrights' Company |
-| press representative | William Fields |
 | producer | Don Herbert |
 | producer (by arrangement with) | Ltd. H.m. Tennent |
 | producer (in association with) | Don Sharpe Enterprises |
@@ -293,8 +308,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Thomas V Bodkin |
+| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Christopher Cary |
+| press representative | William Fields |
 | production stage manager | James Gelb |
 
 ## Orchestra

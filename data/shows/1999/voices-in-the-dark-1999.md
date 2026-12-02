@@ -238,12 +238,36 @@ people:
     - role: "stage manager"
       name: "Kate Broderick"
       person_id: "61996"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "general manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
     - role: "Production Stage Manager"
       name: "John M Galo"
       person_id: "58017"
     - role: "Stage Manager"
       name: "Kate Broderick"
       person_id: "61996"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Caral Craig"
+      person_id: "pbp-caralcraig"
+    - role: "Press Representative"
+      name: "Brett Kristofferson"
+      person_id: "pbp-brettkristofferson"
+    - role: "Advertising"
+      name: "Wilner Advertising"
+      person_id: "111871"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -446,16 +470,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Wilner Advertising |
 | Associate Producer | Donald L. Olesen, Frank Valenza, George Forbes, Tana Kommer |
-| Casting | Pat McCorkle |
-| General Manager | Peter Bogyo |
-| General Press Representative | Jeffrey Richards Associates |
-| Press Representative | Brett Kristofferson, Caral Craig |
 | Producer | Aaron Levy, Ben Sprecher, Neil Hirsch, William P. Miller |
 | associate producer | Frank Valenza |
-| casting | Pat McCorkle |
-| general manager | Peter Bogyo |
 | producer | Ben Sprecher |
 | producer (in association with) | Mindy Utay |
 
@@ -463,8 +480,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Wilner Advertising |
+| Casting | Pat McCorkle |
+| General Manager | Peter Bogyo |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Brett Kristofferson, Caral Craig |
 | Production Stage Manager | John M Galo |
 | Stage Manager | Kate Broderick |
+| casting | Pat McCorkle |
+| general manager | Peter Bogyo |
 | production stage manager | John M Galo |
 | stage manager | Kate Broderick |
 

@@ -131,9 +131,27 @@ people:
     - role: "stage manager"
       name: "Buford Armitage"
       person_id: "13456"
+    - role: "company manager"
+      name: "Edward G Cooke"
+      person_id: "27899"
+    - role: "press representative"
+      name: "Emmanuel Eisenberg"
+      person_id: "30933"
+    - role: "general manager"
+      name: "Richard E French"
+      person_id: "92682"
     - role: "Stage Manager"
       name: "Buford Armitage"
       person_id: "13456"
+    - role: "General Manager"
+      name: "Richard E French"
+      person_id: "92682"
+    - role: "Company Manager"
+      name: "Edward G Cooke"
+      person_id: "27899"
+    - role: "Press Representative"
+      name: "Emmanuel Eisenberg"
+      person_id: "30933"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -265,20 +283,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward G Cooke |
-| General Manager | Richard E French |
-| Press Representative | Emmanuel Eisenberg |
 | Producer | John Golden |
-| company manager | Edward G Cooke |
-| general manager | Richard E French |
-| press representative | Emmanuel Eisenberg |
 | producer | John Golden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward G Cooke |
+| General Manager | Richard E French |
+| Press Representative | Emmanuel Eisenberg |
 | Stage Manager | Buford Armitage |
+| company manager | Edward G Cooke |
+| general manager | Richard E French |
+| press representative | Emmanuel Eisenberg |
 | stage manager | Buford Armitage |
 
 ## Orchestra

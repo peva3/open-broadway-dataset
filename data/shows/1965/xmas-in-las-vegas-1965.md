@@ -200,6 +200,9 @@ people:
     - role: "Stage Manager"
       name: "Ellen Wittman"
       person_id: "30026"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -339,7 +342,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Karl N Bernstein |
 | Producer | David Karr, Fred Coe |
 | producer | David Karr |
 
@@ -347,6 +349,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Karl N Bernstein |
 | Production Stage Manager | Porter Van Zandt |
 | Stage Manager | Ellen Wittman |
 | production stage manager | Porter Van Zandt |

@@ -234,9 +234,21 @@ people:
       name: "Ray Larsen"
       person_id: "pbp-raylarsen"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Bonnie Panson"
       person_id: "12441"
+    - role: "general manager"
+      name: "McCann  Nugent"
+      person_id: "77903"
+    - role: "general press representative"
+      name: "Solters  Roskin"
+      person_id: "100506"
+    - role: "company manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
     - role: "production stage manager"
       name: "William Chance"
       person_id: "110379"
@@ -246,6 +258,24 @@ people:
     - role: "Stage Manager"
       name: "Bonnie Panson"
       person_id: "12441"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Company Manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -404,23 +434,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Company Manager | Susan Gustafson |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| General Press Representative | Joshua Ellis, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
 | Producer | Elizabeth I McCann, Lois F Rosenfield, Maurice Rosenfield, Nelle Nugent, Ray Larsen |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Susan Gustafson |
-| general manager | McCann  Nugent |
-| general press representative | Solters  Roskin |
 | producer | Maurice Rosenfield |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Susan Gustafson |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Joshua Ellis, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | William Chance |
 | Stage Manager | Bonnie Panson |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Susan Gustafson |
+| general manager | McCann  Nugent |
+| general press representative | Solters  Roskin |
 | production stage manager | William Chance |
 | stage manager | Bonnie Panson |
 

@@ -305,6 +305,9 @@ people:
     - role: "Stage Manager"
       name: "Emily Hayes"
       person_id: "pbp-emilyhayes"
+    - role: "Casting"
+      name: "Taylor Williams"
+      person_id: "103146"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -317,6 +320,45 @@ people:
     - role: "Production Props"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "General Manager"
+      name: "Christopher Taggart"
+      person_id: "18160"
+    - role: "Company Manager"
+      name: "Tyler Siems"
+      person_id: "pbp-tylersiems"
+    - role: "Associate Company Manager"
+      name: "Bria Woodyard"
+      person_id: "pbp-briawoodyard"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Alex Seeley"
+      person_id: "pbp-alexseeley"
+    - role: "Press Representative"
+      name: "Nicolette Carcaldi"
+      person_id: "pbp-nicolettecarcaldi"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
+    - role: "Company Manager"
+      name: "James Viggiano"
+      person_id: "52246"
+    - role: "Assistant General Manager"
+      name: "Tyler Siems"
+      person_id: "pbp-tylersiems"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -669,8 +711,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alexander-Taylor Deignan, Atekwana Hutton, Bensmihen Mann Productions, Chutzpah Productions, Corets Gough Willman Productions, DJD Productions, Dave Johnson Productions, Dennis Trunfio, Eric and Marsi Gardiner, Fourth Wall Theatricals, Harbor Entertainment, Hornos • Moellenberg, J+J Productions, Julie Boardman, Kate Cannova, Kevin Ryan, Level Forward, Mark Gordon Pictures, No Guarantees Productions, Nothing Ventured Productions, Oren Michels, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Patrick Catullo, Roth-Manella Productions, Seaview, Soto Productions, Stephen C. Byrd, Strus Lynch, Sunset Cruz Productions, Willette &amp; Manny Klausner |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | AKA |
 | Assistant General Manager | Tyler Siems |
+| Assistant Stage Manager | Janette Braggs |
 | Associate Company Manager | Bria Woodyard |
 | Casting | Taylor Williams |
 | Company Manager | James Viggiano, Tyler Siems |
@@ -678,13 +727,6 @@ No music credits recorded.
 | General Manager | 101 Productions, Ltd., Christopher Taggart |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alex Seeley, Colgan McNeil, Matt Polk, Nicolette Carcaldi |
-| Producer | Alexander-Taylor Deignan, Atekwana Hutton, Bensmihen Mann Productions, Chutzpah Productions, Corets Gough Willman Productions, DJD Productions, Dave Johnson Productions, Dennis Trunfio, Eric and Marsi Gardiner, Fourth Wall Theatricals, Harbor Entertainment, Hornos • Moellenberg, J+J Productions, Julie Boardman, Kate Cannova, Kevin Ryan, Level Forward, Mark Gordon Pictures, No Guarantees Productions, Nothing Ventured Productions, Oren Michels, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Patrick Catullo, Roth-Manella Productions, Seaview, Soto Productions, Stephen C. Byrd, Strus Lynch, Sunset Cruz Productions, Willette &amp; Manny Klausner |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Janette Braggs |
 | Production Manager | Juniper Street Productions |
 | Production Props | Andrew Diaz |
 | Production Stage Manager | Rachel Bauder |

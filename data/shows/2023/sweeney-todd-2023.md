@@ -523,6 +523,15 @@ people:
       name: "Maggie Brohn"
       person_id: "71617"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "Casting"
+      name: "Geoff Josselson"
+      person_id: "38170"
     - role: "Production Stage Manager"
       name: "Cody Renard Richard"
       person_id: "19253"
@@ -538,6 +547,39 @@ people:
     - role: "Production Props"
       name: "Denise J. Grillo"
       person_id: "pbp-denisejgrillo"
+    - role: "Associate General Manager"
+      name: "James Hickey"
+      person_id: "pbp-jameshickey"
+    - role: "Company Manager"
+      name: "Jessica Fried"
+      person_id: "55162"
+    - role: "Associate Company Manager"
+      name: "Ryan Sweeney"
+      person_id: "pbp-ryansweeney"
+    - role: "General Press Representative"
+      name: "Print Shop PR"
+      person_id: "pbp-printshoppr"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Press Representative"
+      name: "Claire Wojciechowski"
+      person_id: "pbp-clairewojciechowski"
+    - role: "Press Representative"
+      name: "Nicole Capatasto"
+      person_id: "pbp-nicolecapatasto"
+    - role: "Press Representative"
+      name: "Liz Lombardi"
+      person_id: "pbp-lizlombardi"
+    - role: "Press Representative"
+      name: "Sarah Sgro"
+      person_id: "pbp-sarahsgro"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Marketing"
+      name: "RPM"
+      person_id: "pbp-rpm"
     - role: "Assistant Stage Manager"
       name: "Jillian M Oliver"
       person_id: "55426"
@@ -556,6 +598,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nic Steffes"
       person_id: "pbp-nicsteffes"
+    - role: "Assistant Company Manager"
+      name: "Kelley Ho"
+      person_id: "pbp-kelleyho"
   orchestra:
     - instrument: "Organ"
       performer: "Fred Lassen"
@@ -1571,23 +1616,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
-| Assistant Company Manager | Kelley Ho |
-| Associate Company Manager | Ryan Sweeney |
-| Associate General Manager | James Hickey |
-| Casting | Bernard Telsey, Geoff Josselson, The Telsey Office |
-| Company Manager | Jessica Fried |
 | Executive Producer | Maggie Brohn |
-| General Press Representative | Print Shop PR |
-| Marketing | RPM |
-| Press Representative | Claire Wojciechowski, Liz Lombardi, Matt Ross, Nicole Capatasto, Sarah Sgro |
 | Producer | Bob Boyett, Diana DiMenna &amp; Plate Spinner Productions/Aaron Glick, Eastern Standard Time, Jeffrey Seller, Jim Kierstead/Benjamin Leon IV, Roy Furman, Thomas Kail, TourDForce Theatrical |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Assistant Company Manager | Kelley Ho |
 | Assistant Stage Manager | Jhanaë K-C Bonnick, Jillian M Oliver, John C. Moore, Nic Steffes, Plato Seto, Shana Ferguson |
+| Associate Company Manager | Ryan Sweeney |
+| Associate General Manager | James Hickey |
+| Casting | Bernard Telsey, Geoff Josselson, The Telsey Office |
+| Company Manager | Jessica Fried |
+| General Press Representative | Print Shop PR |
+| Marketing | RPM |
+| Press Representative | Claire Wojciechowski, Liz Lombardi, Matt Ross, Nicole Capatasto, Sarah Sgro |
 | Production Props | Denise J. Grillo |
 | Production Stage Manager | Cody Renard Richard, Johnny Milani |
 | Stage Manager | Aaron Elgart, Jillian M Oliver |

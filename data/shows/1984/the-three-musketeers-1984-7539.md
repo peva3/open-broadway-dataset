@@ -614,12 +614,24 @@ people:
       name: "Jerome Minskoff"
       person_id: "54828"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Amy Pell"
       person_id: "4416"
     - role: "stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
+    - role: "general press representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
+    - role: "company manager"
+      name: "Steven H David"
+      person_id: "101655"
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -635,6 +647,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Todd Lester"
       person_id: "105241"
+    - role: "Casting"
+      name: "Slater-Wilson"
+      person_id: "pbp-slaterwilson"
+    - role: "General Manager"
+      name: "Joseph P. Harris Associates"
+      person_id: "pbp-josephpharrisassociates"
+    - role: "Company Manager"
+      name: "Steven H David"
+      person_id: "101655"
+    - role: "General Press Representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -869,15 +893,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Slater-Wilson |
-| Company Manager | Steven H David |
-| General Manager | Joseph P. Harris Associates |
-| General Press Representative | Jacksina and Freedman |
 | Producer | Ina Lea Meibach, Irvin Feld, Jerome Minskoff, Kenneth Feld |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Steven H David |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Jacksina and Freedman |
 | producer | Jerome Minskoff |
 
 ## Stage Crew
@@ -885,9 +901,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Amy Pell, Todd Lester |
+| Casting | Slater-Wilson |
+| Company Manager | Steven H David |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Jacksina and Freedman |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
 | assistant stage manager | Amy Pell |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Steven H David |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Jacksina and Freedman |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Arturo E Porazzi |
 

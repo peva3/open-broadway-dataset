@@ -65,12 +65,36 @@ people:
       name: "Jyll Rosenfeld"
       person_id: "61634"
   crew:
+    - role: "company manager"
+      name: "Beth Riedmann"
+      person_id: "10337"
     - role: "production stage manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "press representative"
+      name: "Inc. Zarem"
+      person_id: "112526"
     - role: "Production Stage Manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Beth Riedmann"
+      person_id: "10337"
+    - role: "Press Representative"
+      name: "Zarem Inc."
+      person_id: "pbp-zareminc"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -487,22 +511,22 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Beth Riedmann |
-| General Manager | Joseph Harris |
-| Press Representative | Zarem Inc. |
 | Producer | Jyll Rosenfeld |
-| advertising | Inc. Serino Coyne |
-| company manager | Beth Riedmann |
-| general manager | Joseph Harris |
-| press representative | Inc. Zarem |
 | producer | Jyll Rosenfeld |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Beth Riedmann |
+| General Manager | Joseph Harris |
+| Press Representative | Zarem Inc. |
 | Production Stage Manager | Don Myers |
+| advertising | Inc. Serino Coyne |
+| company manager | Beth Riedmann |
+| general manager | Joseph Harris |
+| press representative | Inc. Zarem |
 | production stage manager | Don Myers |
 
 ## Orchestra

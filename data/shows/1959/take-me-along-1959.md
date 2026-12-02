@@ -675,18 +675,66 @@ people:
     - role: "stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "press representative"
+      name: "Maurice Turet"
+      person_id: "77242"
+    - role: "casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "company manager"
+      name: "Vince McKnight"
+      person_id: "107382"
     - role: "Production Stage Manager"
       name: "Lucia Victor"
       person_id: "69772"
     - role: "Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
+    - role: "Casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Vince McKnight"
+      person_id: "107382"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Stage Manager"
       name: "Frank Dudley"
       person_id: "35402"
+    - role: "Company Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "Press Representative"
+      name: "Maurice Turet"
+      person_id: "77242"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1138,25 +1186,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Casting | Michael Shurtleff |
-| Company Manager | Richard Horner, Vince McKnight |
-| General Manager | Jack Schlissel |
-| Press Representative | David Powers, Harvey B Sabinson, Maurice Turet, Samuel J Friedman, Ted Goldsmith |
 | Producer | David Merrick |
-| advertising | Fred Golden |
-| casting | Michael Shurtleff |
-| company manager | Vince McKnight |
-| general manager | Jack Schlissel |
-| press representative | Maurice Turet |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Casting | Michael Shurtleff |
+| Company Manager | Richard Horner, Vince McKnight |
+| General Manager | Jack Schlissel |
+| Press Representative | David Powers, Harvey B Sabinson, Maurice Turet, Samuel J Friedman, Ted Goldsmith |
 | Production Stage Manager | Lucia Victor |
 | Stage Manager | Charles Blackwell, Frank Dudley |
+| advertising | Fred Golden |
+| casting | Michael Shurtleff |
+| company manager | Vince McKnight |
+| general manager | Jack Schlissel |
+| press representative | Maurice Turet |
 | production stage manager | Lucia Victor |
 | stage manager | Charles Blackwell |
 

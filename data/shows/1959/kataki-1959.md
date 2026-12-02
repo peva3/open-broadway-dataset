@@ -115,9 +115,18 @@ people:
       name: "Bob Sokoler"
       person_id: "12153"
   crew:
+    - role: "company manager"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "press representative"
+      name: "Madi Blitzstein"
+      person_id: "71472"
     - role: "stage manager"
       name: "Nelson Case Jr."
       person_id: "84387"
+    - role: "general manager"
+      name: "Norman Maibaum"
+      person_id: "85446"
     - role: "Stage Manager"
       name: "William Callan"
       person_id: "110349"
@@ -127,6 +136,15 @@ people:
     - role: "Stage Manager"
       name: "Nelson Case Jr."
       person_id: "84387"
+    - role: "General Manager"
+      name: "Norman Maibaum"
+      person_id: "85446"
+    - role: "Company Manager"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Press Representative"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -275,21 +293,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | George Ross |
-| General Manager | Norman Maibaum |
-| Press Representative | Madelin Blitzstein |
 | Producer | Bob Sokoler, Jay Garon |
 | associate producer | Richard Randall |
-| company manager | George Ross |
-| general manager | Norman Maibaum |
-| press representative | Madi Blitzstein |
 | producer | Bob Sokoler |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | George Ross |
+| General Manager | Norman Maibaum |
+| Press Representative | Madelin Blitzstein |
 | Stage Manager | Christine Edwards, Nelson Case Jr., William Callan |
+| company manager | George Ross |
+| general manager | Norman Maibaum |
+| press representative | Madi Blitzstein |
 | stage manager | Nelson Case Jr. |
 
 ## Orchestra

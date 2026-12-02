@@ -525,6 +525,45 @@ people:
     - role: "Production Properties"
       name: "Dan Brown"
       person_id: "pbp-danbrown"
+    - role: "General Manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "Associate General Manager"
+      name: "Mattea Cogliano-Benedict"
+      person_id: "pbp-matteacoglianobenedict"
+    - role: "Associate General Manager"
+      name: "Michael Demniak"
+      person_id: "pbp-michaeldemniak"
+    - role: "Company Manager"
+      name: "Eduardo Castro"
+      person_id: "27618"
+    - role: "Associate Company Manager"
+      name: "Anabel Franklin"
+      person_id: "pbp-anabelfranklin"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Alex Seeley"
+      person_id: "pbp-alexseeley"
+    - role: "Press Representative"
+      name: "Nicolette Carcaldi"
+      person_id: "pbp-nicolettecarcaldi"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
     - role: "Assistant Stage Manager"
       name: "Joe Bowerman"
       person_id: "56246"
@@ -552,6 +591,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jamie Salinger"
       person_id: "pbp-jamiesalinger"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra:
     - instrument: "Keyboard"
       performer: "Ted Arthur"
@@ -1458,27 +1500,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
 | Assistant Producer | Phoebe Fairbrother |
-| Associate Company Manager | Anabel Franklin |
-| Associate General Manager | Mattea Cogliano-Benedict, Michael Demniak |
 | Associate Producer | Broadway Licensing/Abrams Corr, Gavin Kalin, Joseph Kaminkow/Barbara Chiodo, Nederlander Presentations Inc, Neil Gooding Productions, Ricardo Marques |
 | Co-Executive Producers | Tom Viertel/Steven Baruch/Marc Routh/Richard Frankel |
 | Co-Producer | Augury, Bob Gale, Bob McLynn, Crush Music, Hunter Arnold, Ivy Herman/Hallee Adelman, Kimberly Magarro, Playing Field, Robert L. Hutt, Robert Zemeckis, Sony Music Masterworks, Teresa Tsai, Universal Theatrical Group |
-| Company Manager | Eduardo Castro |
-| Digital Marketing | SINE Digital, Situation Interactive |
 | Executive Producer | Colin Ingram |
-| General Manager | Devin Keudell |
-| General Press Representative | Polk &amp; Co. |
 | Lead Producer | Colin Ingram |
-| Press Representative | Alex Seeley, Colgan McNeil, Matt Polk, Nicolette Carcaldi, Wayne Wolfe |
 | Producer | Donovan Mannato/Deborah Dutcher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
 | Assistant Stage Manager | Brandon Allmon-Jackson, Elizabeth Rublein, Jamie Salinger, Jason DePinto, Jereme Kyle Lewis, Joe Bowerman, Rayne O'Bryant |
+| Associate Company Manager | Anabel Franklin |
+| Associate General Manager | Mattea Cogliano-Benedict, Michael Demniak |
+| Company Manager | Eduardo Castro |
+| Digital Marketing | SINE Digital, Situation Interactive |
+| General Manager | Devin Keudell |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alex Seeley, Colgan McNeil, Matt Polk, Nicolette Carcaldi, Wayne Wolfe |
 | Production Properties | Dan Brown |
 | Production Stage Manager | Jason DePinto, Julia P Jones, Mary Macleod |
 | Stage Manager | Christopher Munnell, Mary Macleod, Rick Steiger |

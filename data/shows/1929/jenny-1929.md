@@ -131,9 +131,27 @@ people:
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew:
+    - role: "general manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "company manager"
+      name: "Howard Smith"
+      person_id: "47541"
+    - role: "press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
     - role: "stage manager"
       name: "John Sola"
       person_id: "58574"
+    - role: "General Manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "Company Manager"
+      name: "Howard Smith"
+      person_id: "47541"
+    - role: "Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -265,19 +283,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Howard Smith |
-| General Manager | Forrest C Haring |
-| Press Representative | John Peter Toohey |
 | Producer | Dwight Deere Wiman, William A. Brady, Jr. |
-| company manager | Howard Smith |
-| general manager | Forrest C Haring |
-| press representative | John Peter Toohey |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Howard Smith |
+| General Manager | Forrest C Haring |
+| Press Representative | John Peter Toohey |
+| company manager | Howard Smith |
+| general manager | Forrest C Haring |
+| press representative | John Peter Toohey |
 | stage manager | John Sola |
 
 ## Orchestra

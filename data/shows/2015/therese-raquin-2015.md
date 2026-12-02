@@ -317,6 +317,39 @@ people:
     - role: "Stage Manager"
       name: "Jeffrey Rodriguez"
       person_id: "pbp-jeffreyrodriguez"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "Company Manager"
+      name: "Roseanna Sharrow"
+      person_id: "pbp-roseannasharrow"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Alexandra Cutler"
+      person_id: "pbp-alexandracutler"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "General Manager, Roundabout Theatre Company"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Production Stage Manager"
       name: "Jeffrey Rodriguez"
       person_id: "pbp-jeffreyrodriguez"
@@ -629,13 +662,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Carrie Gardner, Jim Carnahan |
-| Company Manager | Roseanna Sharrow |
-| General Manager, Roundabout Theatre Company | Sydney Beers |
-| General Press Representative | Polk &amp; Co. |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Producer | Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
@@ -644,6 +670,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Carrie Gardner, Jim Carnahan |
+| Company Manager | Roseanna Sharrow |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Jeffrey Rodriguez, Peter Hanson |
 | Properties Supervisor | Buist Bickley |
 | Stage Manager | Amanda Michaels, Jeffrey Rodriguez |

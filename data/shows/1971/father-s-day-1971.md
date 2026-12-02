@@ -174,18 +174,45 @@ people:
       name: "Lawrence Kasha"
       person_id: "65327"
   crew:
+    - role: "press associate"
+      name: "Dick Williams"
+      person_id: "23544"
     - role: "stage manager"
       name: "Gene Tyburn"
       person_id: "38045"
+    - role: "company manager"
+      name: "Joseph M Grossman"
+      person_id: "59792"
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "general manager"
+      name: "Philip Adler"
+      person_id: "89649"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
     - role: "Stage Manager"
       name: "Gene Tyburn"
       person_id: "38045"
+    - role: "General Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Company Manager"
+      name: "Joseph M Grossman"
+      person_id: "59792"
+    - role: "Press Associate"
+      name: "Bill Doll &amp; Company, Inc."
+      person_id: "pbp-billdollampcompanyinc"
+    - role: "Press Associate"
+      name: "Dick Williams"
+      person_id: "23544"
+    - role: "Press Associate"
+      name: "Virginia Holden"
+      person_id: "107902"
+    - role: "Press Associate"
+      name: "Susan L Schulman"
+      person_id: "102126"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -398,21 +425,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Joseph M Grossman |
-| General Manager | Philip Adler |
-| Press Associate | Bill Doll &amp; Company, Inc., Dick Williams, Susan L Schulman, Virginia Holden |
 | Producer | Joseph Kipness, Lawrence Kasha |
-| company manager | Joseph M Grossman |
-| general manager | Philip Adler |
-| press associate | Dick Williams |
 | producer | Joseph Kipness |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph M Grossman |
+| General Manager | Philip Adler |
+| Press Associate | Bill Doll &amp; Company, Inc., Dick Williams, Susan L Schulman, Virginia Holden |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Gene Tyburn |
+| company manager | Joseph M Grossman |
+| general manager | Philip Adler |
+| press associate | Dick Williams |
 | production stage manager | Phil Friedman |
 | stage manager | Gene Tyburn |
 

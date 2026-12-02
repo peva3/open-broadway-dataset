@@ -1261,6 +1261,12 @@ people:
     - role: "production stage manager"
       name: "BD Kranz"
       person_id: "7987"
+    - role: "casting"
+      name: "John Hammond Jr."
+      person_id: "57649"
+    - role: "general manager"
+      name: "Robert Milford"
+      person_id: "94544"
     - role: "assistant stage manager"
       name: "Wilson Williams"
       person_id: "111901"
@@ -1273,6 +1279,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Wilson Williams"
       person_id: "111901"
+    - role: "Casting"
+      name: "John Hammond Jr."
+      person_id: "57649"
+    - role: "General Manager"
+      name: "Robert Milford"
+      person_id: "94544"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1583,19 +1595,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | John Hammond Jr. |
-| General Manager | Robert Milford |
 | Producer | Billy Rose |
-| casting | John Hammond Jr. |
-| general manager | Robert Milford |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Morton, Wilson Williams |
+| Casting | John Hammond Jr. |
+| General Manager | Robert Milford |
 | Production Stage Manager | Ben Kranz |
 | assistant stage manager | Wilson Williams |
+| casting | John Hammond Jr. |
+| general manager | Robert Milford |
 | production stage manager | BD Kranz |
 
 ## Orchestra

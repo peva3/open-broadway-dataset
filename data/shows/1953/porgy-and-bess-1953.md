@@ -595,12 +595,24 @@ people:
       name: "Blevins Davis"
       person_id: "11894"
   crew:
+    - role: "general manager"
+      name: "Ben Boyar"
+      person_id: "9147"
+    - role: "national press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "stage manager"
       name: "George Quick"
       person_id: "39271"
     - role: "master carpenter"
       name: "Lawrence Bland"
       person_id: "65252"
+    - role: "assistant to general manager"
+      name: "Robert Dustin"
+      person_id: "94016"
+    - role: "associate press representative"
+      name: "Robert Ullman"
+      person_id: "94916"
     - role: "assistant stage manager"
       name: "Walter Riemer"
       person_id: "109280"
@@ -619,6 +631,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jerry Laws"
       person_id: "54963"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "National Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Associate Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "West Coast Press Representative"
+      name: "Bill Watters"
+      person_id: "pbp-billwatters"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -833,15 +857,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Bob Ullman |
-| General Manager | Ben A Boyar |
-| National Press Representative | Bill Doll |
 | Producer | Blevins Davis, Robert Breen |
-| West Coast Press Representative | Bill Watters |
-| assistant to general manager | Robert Dustin |
-| associate press representative | Robert Ullman |
-| general manager | Ben Boyar |
-| national press representative | Bill Doll |
 | producer | Blevins Davis |
 
 ## Stage Crew
@@ -849,10 +865,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jerry Laws, Walter Riemer, Willis Daily |
+| Associate Press Representative | Bob Ullman |
+| General Manager | Ben A Boyar |
 | Master Carpenter | Larry Bland |
+| National Press Representative | Bill Doll |
 | Stage Manager | George Quick |
+| West Coast Press Representative | Bill Watters |
 | assistant stage manager | Walter Riemer |
+| assistant to general manager | Robert Dustin |
+| associate press representative | Robert Ullman |
+| general manager | Ben Boyar |
 | master carpenter | Lawrence Bland |
+| national press representative | Bill Doll |
 | stage manager | George Quick |
 
 ## Orchestra

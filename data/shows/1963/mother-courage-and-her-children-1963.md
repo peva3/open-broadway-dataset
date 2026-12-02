@@ -311,6 +311,9 @@ people:
     - role: "stage manager"
       name: "George Thorn"
       person_id: "39476"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "production stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
@@ -320,6 +323,12 @@ people:
     - role: "Stage Manager"
       name: "George Thorn"
       person_id: "39476"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -549,16 +558,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Powers, Harvey B Sabinson |
 | Producer | Cheryl Crawford, Jerome Robbins |
-| press representative | Harvey B Sabinson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Powers, Harvey B Sabinson |
 | Production Stage Manager | Porter Van Zandt |
 | Stage Manager | George Thorn |
+| press representative | Harvey B Sabinson |
 | production stage manager | Porter Van Zandt |
 | stage manager | George Thorn |
 

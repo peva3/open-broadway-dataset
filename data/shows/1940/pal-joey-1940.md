@@ -586,12 +586,18 @@ people:
     - role: "stage manager"
       name: "Jerome Whyte"
       person_id: "54862"
+    - role: "company manager"
+      name: "Sidney A Harris"
+      person_id: "100054"
     - role: "Stage Manager"
       name: "Jerome Whyte"
       person_id: "90515"
     - role: "Assistant Stage Manager"
       name: "Edison Rice"
       person_id: "26983"
+    - role: "Company Manager"
+      name: "Sidney A Harris"
+      person_id: "100054"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -821,9 +827,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Sidney A Harris |
 | Producer | George Abbott |
-| company manager | Sidney A Harris |
 | producer | George Abbott |
 
 ## Stage Crew
@@ -831,7 +835,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edison Rice |
+| Company Manager | Sidney A Harris |
 | Stage Manager | Jerome Whyte |
+| company manager | Sidney A Harris |
 | stage manager | Jerome Whyte |
 
 ## Orchestra

@@ -71,12 +71,30 @@ people:
       name: "Nine O'Clock Theatre"
       person_id: "84997"
   crew:
+    - role: "company manager"
+      name: "Clayton Cootes"
+      person_id: "18926"
     - role: "stage manager"
       name: "Daniel Broun"
       person_id: "20871"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general press representative"
+      name: "John Springer Associates"
+      person_id: "58589"
     - role: "house manager"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "casting"
+      name: "Linda Otto"
+      person_id: "67805"
+    - role: "press representative"
+      name: "Louise Weiner"
+      person_id: "69655"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "production stage manager"
       name: "Tony Chardet"
       person_id: "105860"
@@ -86,9 +104,33 @@ people:
     - role: "Stage Manager"
       name: "Daniel Broun"
       person_id: "20871"
+    - role: "Casting"
+      name: "Linda Otto"
+      person_id: "67805"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Lunt-Fontanne Theatre General Manager"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "Company Manager"
+      name: "Clayton Cootes"
+      person_id: "18926"
+    - role: "General Press Representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "Press Representative"
+      name: "Louise Weiner"
+      person_id: "69655"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "Production Stage Manager"
       name: "Bennett Thomson"
       person_id: "9482"
+    - role: "Mark Hellinger Theatre General Manager"
+      name: "Arthur Rubin"
+      person_id: "7274"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -211,22 +253,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Casting | Linda Otto |
-| Company Manager | Clayton Cootes |
-| General Manager | Roy A Somlyo |
-| General Press Representative | John Springer Associates |
-| Lunt-Fontanne Theatre General Manager | Arthur Rubin |
-| Mark Hellinger Theatre General Manager | Arthur Rubin |
 | Original Producer | Nine O'Clock Theatre |
-| Press Representative | Louise Weiner |
 | Producer | Alexander H Cohen |
-| advertising | Ingram Ash |
-| casting | Linda Otto |
-| company manager | Clayton Cootes |
-| general manager | Roy A Somlyo |
-| general press representative | John Springer Associates |
-| press representative | Louise Weiner |
 | producer | Alexander H Cohen |
 | producer (original producer) | Nine O'Clock Theatre |
 
@@ -234,9 +262,23 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Linda Otto |
+| Company Manager | Clayton Cootes |
+| General Manager | Roy A Somlyo |
+| General Press Representative | John Springer Associates |
+| Lunt-Fontanne Theatre General Manager | Arthur Rubin |
+| Mark Hellinger Theatre General Manager | Arthur Rubin |
+| Press Representative | Louise Weiner |
 | Production Stage Manager | Anthony Chardet, Bennett Thomson |
 | Stage Manager | Daniel Broun |
+| advertising | Ingram Ash |
+| casting | Linda Otto |
+| company manager | Clayton Cootes |
+| general manager | Roy A Somlyo |
+| general press representative | John Springer Associates |
 | house manager | Leonard Soloway |
+| press representative | Louise Weiner |
 | production stage manager | Tony Chardet |
 | stage manager | Daniel Broun |
 

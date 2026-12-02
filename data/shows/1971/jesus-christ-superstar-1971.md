@@ -798,6 +798,24 @@ people:
       name: "Robert Stigwood"
       person_id: "94850"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "John Corkill"
+      person_id: "57167"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "assistant company manager"
+      name: "Maribeth Gilbert"
+      person_id: "73300"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - role: "assistant stage manager"
       name: "Robert W Pitman"
       person_id: "94947"
@@ -810,12 +828,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
+    - role: "Casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "John Corkill"
+      person_id: "57167"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Assistant Stage Manager"
       name: "Robert W Pitman"
       person_id: "94947"
     - role: "Stage Manager"
       name: "William Schill"
       person_id: "111460"
+    - role: "Assistant Company Manager"
+      name: "Maribeth Gilbert"
+      person_id: "73300"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1348,22 +1387,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Assistant Company Manager | Maribeth Gilbert |
 | Associate Producer | Gatchell &amp; Neufeld, Ltd. |
-| Casting | Michael Shurtleff |
-| Company Manager | John Corkill |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Leo Stern |
 | Producer | Robert Stigwood |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | Maribeth Gilbert |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Michael Shurtleff |
-| company manager | John Corkill |
-| general press representative | Merle Debuskey |
-| press representative | Leo Stern |
 | producer | Robert Stigwood |
 | producer (by arrangement with) | David Land |
 | producer (in association with) | Inc. Mca |
@@ -1372,9 +1398,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant Company Manager | Maribeth Gilbert |
 | Assistant Stage Manager | Frank Marino, Robert W Pitman |
+| Casting | Michael Shurtleff |
+| Company Manager | John Corkill |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
 | Stage Manager | Galen McKinley, William Schill |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | Maribeth Gilbert |
 | assistant stage manager | Robert W Pitman |
+| casting | Michael Shurtleff |
+| company manager | John Corkill |
+| general press representative | Merle Debuskey |
+| press representative | Leo Stern |
 | stage manager | William Schill |
 
 ## Orchestra

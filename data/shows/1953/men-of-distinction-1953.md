@@ -201,12 +201,30 @@ people:
     - role: "production stage manager"
       name: "Peter Zeisler"
       person_id: "89495"
+    - role: "general manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Stage Manager"
       name: "Peter Zeisler"
       person_id: "89495"
     - role: "Stage Manager"
       name: "Mort Marshall"
       person_id: "81903"
+    - role: "General Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -348,17 +366,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Philip Adler |
-| Press Representative | Ben Kornzweig, Frank Goodman, Richard Maney |
 | Producer | Chandler Cowles, Martin Gabel |
-| general manager | Philip Adler |
-| press representative | Richard Maney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Philip Adler |
+| Press Representative | Ben Kornzweig, Frank Goodman, Richard Maney |
 | Stage Manager | Mort Marshall, Peter Zeisler |
+| general manager | Philip Adler |
+| press representative | Richard Maney |
 | production stage manager | Peter Zeisler |
 | stage manager | Mort Marshall |
 

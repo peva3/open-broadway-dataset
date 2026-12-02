@@ -251,12 +251,21 @@ people:
       name: "Max Gordon"
       person_id: "77337"
   crew:
+    - role: "company manager"
+      name: "Albert A Cohen"
+      person_id: "1990"
+    - role: "general manager"
+      name: "Ben A Boyer"
+      person_id: "9126"
     - role: "assistant stage manager"
       name: "Don Wayne"
       person_id: "24136"
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "press representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
     - role: "Stage Manager"
       name: "Karl Nielsen"
       person_id: "61921"
@@ -266,6 +275,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Don Wayne"
       person_id: "24136"
+    - role: "General Manager"
+      name: "Ben A Boyer"
+      person_id: "9126"
+    - role: "Company Manager"
+      name: "Albert A Cohen"
+      person_id: "1990"
+    - role: "Press Representative"
+      name: "Max Gendel"
+      person_id: "77334"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -415,13 +436,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Albert A Cohen |
-| General Manager | Ben A Boyer |
-| Press Representative | Max Gendel, Ted Goldsmith |
 | Producer | Max Gordon |
-| company manager | Albert A Cohen |
-| general manager | Ben A Boyer |
-| press representative | Ted Goldsmith |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -429,8 +444,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Don Wayne, George Djimos |
+| Company Manager | Albert A Cohen |
+| General Manager | Ben A Boyer |
+| Press Representative | Max Gendel, Ted Goldsmith |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Don Wayne |
+| company manager | Albert A Cohen |
+| general manager | Ben A Boyer |
+| press representative | Ted Goldsmith |
 | stage manager | Karl Nielsen |
 
 ## Orchestra

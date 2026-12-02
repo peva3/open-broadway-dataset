@@ -750,6 +750,9 @@ people:
       name: "Julie Oh"
       person_id: "61226"
   crew:
+    - role: "general manager"
+      name: "BJ Holt"
+      person_id: "8000"
     - role: "production stage manager"
       name: "C Randall White"
       person_id: "13826"
@@ -759,6 +762,9 @@ people:
     - role: "assistant stage manager"
       name: "Sharika Niles"
       person_id: "99509"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Head Props"
       name: "Lonnie Goertz"
       person_id: "pbp-lonniegoertz"
@@ -774,6 +780,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sharika Niles"
       person_id: "99509"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Patrick Goodwin"
+      person_id: "87184"
+    - role: "General Manager"
+      name: "BJ Holt"
+      person_id: "8000"
+    - role: "Associate General Manager"
+      name: "Amanda Murray"
+      person_id: "pbp-amandamurray"
+    - role: "Company Manager"
+      name: "Daniel Hoyos"
+      person_id: "20949"
+    - role: "Assistant Company Manager"
+      name: "Tyler Forrest"
+      person_id: "pbp-tylerforrest"
+    - role: "Press Representative"
+      name: "Billy Zavelson"
+      person_id: "11641"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Production Stage Manager"
       name: "Linda Marvel"
       person_id: "67791"
@@ -801,6 +834,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Hindelang"
       person_id: "53129"
+    - role: "Company Manager"
+      name: "Bill Schaeffer"
+      person_id: "pbp-billschaeffer"
+    - role: "Company Manager"
+      name: "Marion Taylor"
+      person_id: "74219"
+    - role: "Company Manager"
+      name: "Dave Harris"
+      person_id: "21407"
   orchestra:
     - instrument: "Keyboard"
       performer: "Mary Mitchell Campbell"
@@ -1684,34 +1726,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Tyler Forrest |
-| Associate General Manager | Amanda Murray |
 | Associate Producer | Julie Oh |
-| Casting | Patrick Goodwin, Telsey + Company |
-| Company Manager | Bill Schaeffer, Daniel Hoyos, Dave Harris, Marion Taylor |
 | Executive Producer, National Artists Management Company | Alecia Parker, Barry &amp; Fran Weissler |
 | Executive Producer, Weinstein Live Entertainment | Victoria Parker |
-| General Manager | BJ Holt |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Billy Zavelson |
 | Producer | Bryan Cranston, Harvey Weinstein, Len Blavatnik, Madison Square Garden Company, Radenko Milakovic, Ron Burkle, Weinstein Live Entertainment |
 | associate producer | Julie Oh |
-| casting | Telsey + Company |
 | executive producer | Fran Weissler |
-| general manager | BJ Holt |
 | producer | Sh. Mohammed Y. El Khereiji |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Tyler Forrest |
 | Assistant Props | Christopher DeLuise |
 | Assistant Stage Manager | Genevieve Kersh, Jason Hindelang, Michael Wilhoite, Sharika Niles |
+| Associate General Manager | Amanda Murray |
+| Casting | Patrick Goodwin, Telsey + Company |
+| Company Manager | Bill Schaeffer, Daniel Hoyos, Dave Harris, Marion Taylor |
+| General Manager | BJ Holt |
 | Head Props | Lonnie Goertz |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Billy Zavelson |
 | Production Stage Manager | C Randall White, Kathleen E Purvis, Linda Marvel, Tripp Phillips |
 | Stage Manager | Kathleen E Purvis, Matthew Aaron Stern, Matthew Leiner, Michael Wilhoite |
 | assistant stage manager | Sharika Niles |
+| casting | Telsey + Company |
+| general manager | BJ Holt |
 | production stage manager | C Randall White |
 | stage manager | Kathleen E Purvis |
 

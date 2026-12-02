@@ -419,6 +419,12 @@ people:
       name: "CHK Productions/Louise H. Beard &amp; Seriff Productions"
       person_id: "pbp-chkproductionslouisehbeardampseriffproductions"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Jillian Cimini"
+      person_id: "55422"
     - role: "Production Stage Manager"
       name: "David Lober"
       person_id: "22000"
@@ -428,6 +434,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joan Wyatt"
       person_id: "pbp-joanwyatt"
+    - role: "Assistant General Manager"
+      name: "Samuel Dallas"
+      person_id: "pbp-samueldallas"
+    - role: "Company Manager"
+      name: "Deirdre Murphy"
+      person_id: "pbp-deirdremurphy"
+    - role: "General Press Representative"
+      name: "Rubenstein"
+      person_id: "pbp-rubenstein"
+    - role: "Press Representative"
+      name: "Nicole Suder"
+      person_id: "pbp-nicolesuder"
+    - role: "Press Representative"
+      name: "Alexis Reynolds"
+      person_id: "pbp-alexisreynolds"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Keyboard"
       performer: "Michael Gacetta"
@@ -804,21 +834,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant General Manager | Samuel Dallas |
 | Associate Producer | Chase Thomas |
-| Casting | Jillian Cimini, Jim Carnahan |
 | Co-Producer | Alexandra Weinstein &amp; Tobi Pilavin Weinstein, Beth Lenke/Wolfstone Productions, Brian Mutert &amp; Derek Perrigo/Gary &amp; Reenie Heath, CHK Productions/Louise H. Beard &amp; Seriff Productions, CHKL Productions/Louise H. Beard &amp; Seriff Productions, Cornice Productions, David Lambert/Shawn Arani, Fiona Howe Rudin/Sammy Lopez, InStone Productions, J. Scott &amp; Sylvia G. Bechtel, Jack Lane, Mark Lippman, Mark Lonow &amp; JoAnne Astrow, Nancy Gibbs/Joseph Longthorne, Peter Stern, Propaganda Productions/42nd.Club, Walport Productions, Xin Wen |
-| Company Manager | Deirdre Murphy |
-| General Press Representative | Rubenstein |
-| Press Representative | Alexis Reynolds, Amy Jacobs, Juliana Hannett, Nicole Suder |
 | Producer | Catherine Schreiber, Heather Shields, Jamison Scott, Nathan Gehan, The Old Vic Theatre, Tom Smedes |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant General Manager | Samuel Dallas |
 | Assistant Stage Manager | Joan Wyatt |
+| Casting | Jillian Cimini, Jim Carnahan |
+| Company Manager | Deirdre Murphy |
+| General Press Representative | Rubenstein |
+| Press Representative | Alexis Reynolds, Amy Jacobs, Juliana Hannett, Nicole Suder |
 | Production Stage Manager | David Lober |
 | Stage Manager | Melissa M Spengler |
 

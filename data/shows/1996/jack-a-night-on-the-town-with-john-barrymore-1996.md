@@ -84,9 +84,21 @@ people:
       name: "John Heyman"
       person_id: "57716"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Joann Swanson"
+      person_id: "56074"
     - role: "stage manager"
       name: "Newton Cole"
       person_id: "84499"
+    - role: "general manager"
+      name: "Richard Martini"
+      person_id: "92962"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
     - role: "production stage manager"
       name: "Thomas P Carr"
       person_id: "104687"
@@ -96,6 +108,21 @@ people:
     - role: "Stage Manager"
       name: "Newton Cole"
       person_id: "84499"
+    - role: "General Manager"
+      name: "Richard Martini"
+      person_id: "92962"
+    - role: "Company Manager"
+      name: "Joann Swanson"
+      person_id: "56074"
+    - role: "General Press Representative"
+      name: "Cromarty and Company"
+      person_id: "20059"
+    - role: "General Press Representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -237,15 +264,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Company Manager | Joann Swanson |
-| General Manager | Richard Martini |
-| General Press Representative | Cromarty and Company, Peter Cromarty |
 | Producer | John Heyman |
-| advertising | Russek Advertising |
-| company manager | Joann Swanson |
-| general manager | Richard Martini |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | John Heyman |
 | producer (in association with) | Geffen Playhouse |
 
@@ -253,8 +272,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Joann Swanson |
+| General Manager | Richard Martini |
+| General Press Representative | Cromarty and Company, Peter Cromarty |
 | Production Stage Manager | Thomas P Carr |
 | Stage Manager | Newton Cole |
+| advertising | Russek Advertising |
+| company manager | Joann Swanson |
+| general manager | Richard Martini |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Thomas P Carr |
 | stage manager | Newton Cole |
 

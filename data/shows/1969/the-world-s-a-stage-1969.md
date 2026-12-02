@@ -56,7 +56,13 @@ people:
     - role: "Producer"
       name: "Richard M Kagan"
       person_id: "92938"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -100,7 +106,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -177,14 +182,15 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ben Kornzweig |
 | Producer | Richard M Kagan |
-| press representative | Ben Kornzweig |
 | producer | Richard M Kagan |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Ben Kornzweig |
+| press representative | Ben Kornzweig |
 
 ## Orchestra
 
@@ -215,7 +221,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

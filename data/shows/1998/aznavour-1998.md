@@ -63,12 +63,33 @@ people:
       name: "Clear Channel Entertainment"
       person_id: "18943"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "general manager"
+      name: "Inc. Maria Productions"
+      person_id: "73140"
     - role: "production manager"
       name: "Michel Quesnel"
       person_id: "79360"
     - role: "Production Manager"
       name: "Michel Quesnel"
       person_id: "79360"
+    - role: "General Manager"
+      name: "Maria Productions, Inc."
+      person_id: "pbp-mariaproductionsinc"
+    - role: "General Press Representative"
+      name: "Dan Klores Associates, Inc."
+      person_id: "pbp-dankloresassociatesinc"
+    - role: "General Press Representative"
+      name: "Diana Kashan"
+      person_id: "pbp-dianakashan"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -208,13 +229,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| General Manager | Maria Productions, Inc. |
-| General Press Representative | Dan Klores Associates, Inc., Diana Kashan |
 | Producer | Clear Channel Entertainment, Delsener/Slater Enterprises |
-| advertising | Grey Entertainment & Media |
-| general manager | Inc. Maria Productions |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Inc. Sfx Entertainment |
 | producer (by arrangement with) | Lévon Sayan |
 
@@ -222,7 +237,13 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| General Manager | Maria Productions, Inc. |
+| General Press Representative | Dan Klores Associates, Inc., Diana Kashan |
 | Production Manager | Michel Quesnel |
+| advertising | Grey Entertainment & Media |
+| general manager | Inc. Maria Productions |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Michel Quesnel |
 
 ## Orchestra

@@ -235,18 +235,48 @@ people:
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
     - role: "stage manager"
       name: "Glen Gardali"
       person_id: "40919"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "general press representative"
+      name: "Inc. Springer Associates"
+      person_id: "100713"
+    - role: "company manager"
+      name: "Wendy Orshan"
+      person_id: "109704"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
     - role: "Stage Manager"
       name: "Glen Gardali"
       person_id: "40919"
+    - role: "Casting"
+      name: "Simon &amp; Kumin Casting, Inc."
+      person_id: "pbp-simonampkumincastinginc"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "Wendy Orshan"
+      person_id: "109704"
+    - role: "General Press Representative"
+      name: "Springer Associates PR"
+      person_id: "pbp-springerassociatespr"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -627,25 +657,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Casting | Simon &amp; Kumin Casting, Inc. |
-| Company Manager | Wendy Orshan |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Springer Associates PR |
 | Producer | Andrew Lloyd+Webber, Stuart Ostrow |
-| advertising | Grey Entertainment & Media |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Wendy Orshan |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Inc. Springer Associates |
 | producer | Stuart Ostrow |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | Wendy Orshan |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Springer Associates PR |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Glen Gardali |
+| advertising | Grey Entertainment & Media |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Wendy Orshan |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Inc. Springer Associates |
 | production stage manager | Bob Borod |
 | stage manager | Glen Gardali |
 

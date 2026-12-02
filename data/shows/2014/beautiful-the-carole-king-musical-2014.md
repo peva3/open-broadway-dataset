@@ -545,18 +545,42 @@ people:
       name: "Christine Russell"
       person_id: "17972"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant company manager"
+      name: "Claire Trempe"
+      person_id: "18418"
     - role: "stage manager"
       name: "Jon Krause"
       person_id: "59039"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "press representative"
+      name: "OM Co"
+      person_id: "85590"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "company manager"
+      name: "Scott M Ellis"
+      person_id: "99016"
+    - role: "interactive marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "assistant stage manager"
       name: "Stacey Zaloga"
       person_id: "100752"
+    - role: "casting"
+      name: "Stephen Kopel C.S.A."
+      person_id: "101316"
     - role: "Stage Manager"
       name: "Douglas Lyons"
       person_id: "25706"
@@ -572,6 +596,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stacey Zaloga"
       person_id: "100752"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "Scott M Ellis"
+      person_id: "99016"
+    - role: "Associate Company Manager"
+      name: "Claire Trempe"
+      person_id: "18418"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Press Representative"
+      name: "Chelsea Nachman"
+      person_id: "pbp-chelseanachman"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
@@ -581,6 +635,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Company Manager"
+      name: "Claire Trempe"
+      person_id: "18418"
+    - role: "Associate Company Manager"
+      name: "Andrew Lieberman"
+      person_id: "4748"
+    - role: "Associate Company Manager"
+      name: "Heather Losey"
+      person_id: "pbp-heatherlosey"
+    - role: "Assistant Company Manager"
+      name: "Allison Dufford"
+      person_id: "pbp-allisondufford"
+    - role: "Associate Company Manager"
+      name: "Todd Piskin"
+      person_id: "pbp-toddpiskin"
+    - role: "Assistant Company Manager"
+      name: "Todd Piskin"
+      person_id: "pbp-toddpiskin"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Sammy Wolfin"
+      person_id: "pbp-sammywolfin"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
   orchestra:
     - instrument: "drums"
       performer: "Clint DeGanon"
@@ -3003,37 +3084,37 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Allison Dufford, Todd Piskin |
-| Associate Company Manager | Andrew Lieberman, Claire Trempe, Heather Losey, Todd Piskin |
-| Casting | Stephen Kopel |
-| Company Manager | Claire Trempe, Scott M Ellis |
 | Executive Producer | Christine Russell, Sherry Kondor |
-| General Manager | The Charlotte Wilcox Company |
-| General Press Representative | DKC/O&amp;M |
-| Marketing | Serino Coyne |
-| Press Representative | Aaron Meier, Chelsea Nachman, Molly Barnett, Pete Sanders, Rick Miramontez, Sammy Wolfin |
 | Producer | Barbara Freitag, Brisa Trinchero, Corey Brunish, Elaine Krauss, Fakston Productions, Harriet Newman Leve, Jeffrey A. Sine, Jeremiah J Harris, Joel Hyatt, John Gore, Kit Seidel, Larry Magid, Lawrence S Toppall, Loraine Alterman Boyle, Marianne Mills, Mary Solomon, Matthew C. Blank, Michael J. Moritz, Jr., Mike Bosner, Orin Wolf, Patty Baker, Paul Blake, Richard A Smith, Roger Faxon, SonyATV+Music+Publishing, StylesFour Productions, Terry Schnuck, Tim Hogue, William C. Cohen |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | Claire Trempe |
-| casting | Stephen Kopel C.S.A. |
-| company manager | Scott M Ellis |
 | executive producer | Christine Russell |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| interactive marketing | Situation Interactive |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | OM Co |
 | producer | Orin Wolf |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Allison Dufford, Todd Piskin |
 | Assistant Stage Manager | Lisa Buxbaum, Stacey Zaloga |
+| Associate Company Manager | Andrew Lieberman, Claire Trempe, Heather Losey, Todd Piskin |
+| Casting | Stephen Kopel |
+| Company Manager | Claire Trempe, Scott M Ellis |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | Serino Coyne |
+| Press Representative | Aaron Meier, Chelsea Nachman, Molly Barnett, Pete Sanders, Rick Miramontez, Sammy Wolfin |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Jon Krause, Peter Hanson |
 | Stage Manager | Douglas Lyons, Jon Krause, Stacey Zaloga |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | Claire Trempe |
 | assistant stage manager | Stacey Zaloga |
+| casting | Stephen Kopel C.S.A. |
+| company manager | Scott M Ellis |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| interactive marketing | Situation Interactive |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | OM Co |
 | production manager | Juniper Street Productions |
 | production stage manager | Peter Hanson |
 | stage manager | Jon Krause |

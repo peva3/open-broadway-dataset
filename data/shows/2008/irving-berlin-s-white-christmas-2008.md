@@ -659,6 +659,9 @@ people:
       name: "James D Stern"
       person_id: "51385"
   crew:
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "stage manager"
       name: "Jay McLeod"
       person_id: "53322"
@@ -671,6 +674,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Athens"
       person_id: "pbp-jimathens"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Nikole Vallins"
+      person_id: "84877"
+    - role: "General Manager"
+      name: "John S Corker"
+      person_id: "58481"
+    - role: "General Manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "Company Manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "Associate Company Manager"
+      name: "Andy Jones"
+      person_id: "pbp-andyjones"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Marketing"
+      name: "Scott A Moore"
+      person_id: "98924"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Keyboard"
       performer: "David Gursky"
@@ -1020,17 +1059,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Andy Jones |
 | Associate Producer | Douglas L. Meyer, James D Stern, Richard A Smith |
-| Casting | Jay Binder, Nikole Vallins |
 | Co-Producer | Dan Markley, Sonny Everett |
-| Company Manager | Barbara Crompton |
-| General Manager | Barbara Crompton, John S Corker |
-| Marketing | Scott A Moore |
-| Press Representative | Aperture Public Relations, Chris Boneau, Joe Perrotta, Kelly Guiod |
 | Producer | Broadway+Across+America, John Gore, Kevin McCollum, Paul Blake, The Producing Office, Thomas B. McGrath |
-| casting | Jay Binder |
 | producer | The Producing Office |
 | producer (in association with) | Paramount Pictures Corporation |
 
@@ -1038,9 +1069,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Jim Athens |
+| Associate Company Manager | Andy Jones |
+| Casting | Jay Binder, Nikole Vallins |
+| Company Manager | Barbara Crompton |
+| General Manager | Barbara Crompton, John S Corker |
+| Marketing | Scott A Moore |
+| Press Representative | Aperture Public Relations, Chris Boneau, Joe Perrotta, Kelly Guiod |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Jack McLeod |
+| casting | Jay Binder |
 | stage manager | Jay McLeod |
 
 ## Orchestra

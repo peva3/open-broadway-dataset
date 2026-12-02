@@ -199,6 +199,9 @@ people:
     - role: "Production Stage Manager"
       name: "Bette Howard"
       person_id: "pbp-bettehoward"
+    - role: "General Press Representative"
+      name: "Les Schecter"
+      person_id: "66609"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -372,7 +375,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Les Schecter |
 | Producer | Chesmark Prods, Jay J. Cohen, Myra L. Burns |
 | producer | Chesmark Prods |
 
@@ -380,6 +382,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Les Schecter |
 | Production Stage Manager | Bette Howard |
 
 ## Orchestra

@@ -276,6 +276,15 @@ people:
     - role: "Stage Manager"
       name: "Lin Hua-ming"
       person_id: "pbp-linhuaming"
+    - role: "Company Manager"
+      name: "John H. Wilson"
+      person_id: "pbp-johnhwilson"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press Representative"
+      name: "Robert Larkin"
+      person_id: "94390"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -425,8 +434,6 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John H. Wilson |
-| Press Representative | Barry Hyams, Robert Larkin |
 | Producer | China Institute of America, Wang Chen tsu |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -434,6 +441,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John H. Wilson |
+| Press Representative | Barry Hyams, Robert Larkin |
 | Stage Manager | Dan Butt, Lin Hua-ming |
 
 ## Orchestra

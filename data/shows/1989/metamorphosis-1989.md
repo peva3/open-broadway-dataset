@@ -175,15 +175,51 @@ people:
     - role: "stage manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "general press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "associate press representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "company manager"
+      name: "Michael Lonergan"
+      person_id: "78910"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
     - role: "Stage Manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Company Manager"
+      name: "Michael Lonergan"
+      person_id: "78910"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Associate Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -469,27 +505,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Press Representative | David Roggensack |
-| Casting | Pat McCorkle |
-| Company Manager | Michael Lonergan |
-| General Manager | Ralph Roseman |
-| General Press Representative | David Powers |
 | Producer | Lars Schmidt, Roger L Stevens |
-| advertising | Inc. Serino Coyne |
-| associate press representative | David Roggensack |
-| casting | Pat McCorkle |
-| company manager | Michael Lonergan |
-| general manager | Ralph Roseman |
-| general press representative | David Powers |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Press Representative | David Roggensack |
+| Casting | Pat McCorkle |
+| Company Manager | Michael Lonergan |
+| General Manager | Ralph Roseman |
+| General Press Representative | David Powers |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Brian Meister |
+| advertising | Inc. Serino Coyne |
+| associate press representative | David Roggensack |
+| casting | Pat McCorkle |
+| company manager | Michael Lonergan |
+| general manager | Ralph Roseman |
+| general press representative | David Powers |
 | production stage manager | Patrick Horrigan |
 | stage manager | Brian Meister |
 

@@ -217,15 +217,54 @@ people:
     - role: "production stage manager"
       name: "David Eidenberg"
       person_id: "21696"
+    - role: "advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "general manager"
+      name: "Eugene Wolsk"
+      person_id: "32479"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "company manager"
+      name: "Michael Brandman"
+      person_id: "78487"
     - role: "assistant stage manager"
       name: "Tom Gardner"
       person_id: "105398"
+    - role: "casting"
+      name: "Vincent Gugleotti Jr."
+      person_id: "107431"
     - role: "Production Stage Manager"
       name: "David Eidenberg"
       person_id: "21696"
     - role: "Assistant Stage Manager"
       name: "Tom Gardner"
       person_id: "105398"
+    - role: "Casting"
+      name: "Vincent Gugleotti Jr."
+      person_id: "107431"
+    - role: "General Manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "General Manager"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Company Manager"
+      name: "Michael Brandman"
+      person_id: "78487"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -543,28 +582,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
-| Casting | Vincent Gugleotti Jr. |
-| Company Manager | Michael Brandman |
-| General Manager | Emanuel Azenberg, Eugene V Wolsk |
-| Press Representative | Leo Stern, Merle Debuskey |
 | Producer | The Joseph Papp Public Theater / New York Shakespeare Festival |
 | The New York Shakespeare Festival Producer | Joseph Papp |
-| advertising | Don Josephson |
 | associate producer | Bernard Gersten |
-| casting | Vincent Gugleotti Jr. |
-| company manager | Michael Brandman |
-| general manager | Eugene Wolsk |
-| press representative | Leo Stern |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
 | Assistant Stage Manager | Tom Gardner |
+| Casting | Vincent Gugleotti Jr. |
+| Company Manager | Michael Brandman |
+| General Manager | Emanuel Azenberg, Eugene V Wolsk |
+| Press Representative | Leo Stern, Merle Debuskey |
 | Production Stage Manager | David Eidenberg |
+| advertising | Don Josephson |
 | assistant stage manager | Tom Gardner |
+| casting | Vincent Gugleotti Jr. |
+| company manager | Michael Brandman |
+| general manager | Eugene Wolsk |
+| press representative | Leo Stern |
 | production stage manager | David Eidenberg |
 
 ## Orchestra

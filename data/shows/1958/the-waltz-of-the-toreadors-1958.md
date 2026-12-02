@@ -163,18 +163,42 @@ people:
       name: "The Producers Theatre"
       person_id: "103880"
   crew:
+    - role: "general press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "company manager"
+      name: "Harold Kusell"
+      person_id: "43339"
     - role: "stage manager"
       name: "Norman Kean"
       person_id: "85425"
+    - role: "general manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Paul Foley"
       person_id: "87606"
     - role: "Stage Manager"
       name: "Norman Kean"
       person_id: "85425"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "General Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -319,23 +343,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Terry Fay |
-| Company Manager | Harold Kusell |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Barry Hyams |
 | Producer | Robert Whitehead, The Producers Theatre |
-| casting | Terry Fay |
-| company manager | Harold Kusell |
-| general manager | Oscar Olesen |
-| general press representative | Barry Hyams |
 | producer | Robert Whitehead |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | Harold Kusell |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Barry Hyams |
 | Production Stage Manager | Paul Foley |
 | Stage Manager | Norman Kean |
+| casting | Terry Fay |
+| company manager | Harold Kusell |
+| general manager | Oscar Olesen |
+| general press representative | Barry Hyams |
 | production stage manager | Paul A Foley |
 | stage manager | Norman Kean |
 

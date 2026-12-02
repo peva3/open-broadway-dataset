@@ -733,6 +733,12 @@ people:
       name: "Tom Ishizuka"
       person_id: "pbp-tomishizuka"
   crew:
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -745,6 +751,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kathryn L McKee"
       person_id: "62646"
+    - role: "Company Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Associate Company Manager"
+      name: "Mike McLinden"
+      person_id: "pbp-mikemclinden"
+    - role: "Assistant Company Manager"
+      name: "Brad Broman"
+      person_id: "pbp-bradbroman"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Scott Braun"
+      person_id: "pbp-scottbraun"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
     - role: "Production Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
@@ -754,6 +787,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Danny Maly"
       person_id: "21190"
+    - role: "Assistant Company Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Matthew Troillett"
+      person_id: "pbp-matthewtroillett"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
   orchestra:
     - instrument: "Keyboards"
       performer: "Justin Hornback"
@@ -2121,27 +2169,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
-| Assistant Company Manager | Brad Broman, Celina Lam |
-| Associate Company Manager | Mike McLinden |
 | Associate Producer | Jillian Robbins, Tom Ishizuka |
-| Casting | Telsey + Company |
-| Company Manager | Megan Curren |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Andy Snyder, Bill Coyle, Marie Bshara, Matthew Troillett, Rick Miramontez, Scott Braun |
 | Producer | Al Nocciolino, Anita Waxman, Barbara Freitag, Daryl Roth, Eli Bush, Eric Falkenstein, Heni Koenigsberg, Independent Presenters Network, James L Nederlander, Jane Bergère, Jay Alix &amp; Una Jackman, John Gore Organization, John Mara, Jr. &amp; Benjamin Simpson, Len Blavatnik, Peter May, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Seth A. Goldstein, Spring Sirkin, Stephanie P McClelland, Terry Allen Kramer, The Araca Group, Universal Theatrical Group, Wendy Federman, William Berlind |
-| casting | Telsey + Company |
 | producer | Anita Waxman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Brad Broman, Celina Lam |
 | Assistant Stage Manager | Danny Maly, Kathryn L McKee, Pamela Remler |
+| Associate Company Manager | Mike McLinden |
+| Casting | Telsey + Company |
+| Company Manager | Megan Curren |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Andy Snyder, Bill Coyle, Marie Bshara, Matthew Troillett, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Laurie Goldfeder, William Joseph Barnes |
 | Stage Manager | Chris Zaccardi |
+| casting | Telsey + Company |
 
 ## Orchestra
 

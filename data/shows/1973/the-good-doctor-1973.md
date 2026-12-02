@@ -131,6 +131,9 @@ people:
     - role: "stage manager"
       name: "Lani Sundsten"
       person_id: "64597"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "production stage manager"
       name: "Tom Porter"
       person_id: "105566"
@@ -140,6 +143,12 @@ people:
     - role: "Stage Manager"
       name: "George Rondo"
       person_id: "39327"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "Production Stage Manager"
       name: "Philip Cusack"
       person_id: "89695"
@@ -355,17 +364,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Leo Stern, Merle Debuskey |
 | Producer | Emanuel Azenberg, Eugene V Wolsk |
-| press representative | Leo Stern |
 | producer | Eugene V Wolsk |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Leo Stern, Merle Debuskey |
 | Production Stage Manager | Philip Cusack, Tom Porter |
 | Stage Manager | George Rondo, Lani Sundsten |
+| press representative | Leo Stern |
 | production stage manager | Tom Porter |
 | stage manager | Lani Sundsten |
 

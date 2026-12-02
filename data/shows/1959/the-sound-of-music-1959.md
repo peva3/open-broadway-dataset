@@ -569,6 +569,21 @@ people:
       name: "Richard Halliday"
       person_id: "92791"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "assistant company manager"
+      name: "Clayton Cootes"
+      person_id: "18926"
+    - role: "casting"
+      name: "Edward Blum"
+      person_id: "27709"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "production stage manager"
       name: "Peter Zeisler"
       person_id: "89495"
@@ -578,6 +593,9 @@ people:
     - role: "assistant stage manager"
       name: "Richard Via"
       person_id: "93220"
+    - role: "company manager"
+      name: "Warren O'Hara"
+      person_id: "109539"
     - role: "Production Stage Manager"
       name: "Peter Zeisler"
       person_id: "89495"
@@ -590,9 +608,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tom Millott"
       person_id: "pbp-tommillott"
+    - role: "Casting"
+      name: "Edward Blum"
+      person_id: "27709"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Warren O'Hara"
+      person_id: "109539"
+    - role: "Assistant Company Manager"
+      name: "Clayton Cootes"
+      person_id: "18926"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "Assistant Stage Manager"
       name: "Richard Via"
       person_id: "93220"
+    - role: "General Manager"
+      name: "Marshall Young"
+      person_id: "75011"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1153,29 +1195,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Assistant Company Manager | Clayton Cootes |
-| Casting | Edward Blum |
-| Company Manager | Warren O'Hara |
-| General Manager | Herman Bernstein, Marshall Young |
-| Press Representative | Ben Washer, Frank Goodman |
 | Producer | Leland Hayward, Oscar Hammerstein II, Richard Halliday, Richard Rodgers |
-| advertising | Lawrence Weiner |
-| assistant company manager | Clayton Cootes |
-| casting | Edward Blum |
-| company manager | Warren O'Hara |
-| general manager | Herman Bernstein |
-| press representative | Ben Washer |
 | producer | Richard Rodgers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Assistant Company Manager | Clayton Cootes |
 | Assistant Stage Manager | Richard Via, Steven Meyer, Tom Millott |
+| Casting | Edward Blum |
+| Company Manager | Warren O'Hara |
+| General Manager | Herman Bernstein, Marshall Young |
+| Press Representative | Ben Washer, Frank Goodman |
 | Production Stage Manager | Peter Zeisler |
 | Stage Manager | Randall Brooks |
+| advertising | Lawrence Weiner |
+| assistant company manager | Clayton Cootes |
 | assistant stage manager | Richard Via |
+| casting | Edward Blum |
+| company manager | Warren O'Hara |
+| general manager | Herman Bernstein |
+| press representative | Ben Washer |
 | production stage manager | Peter Zeisler |
 | stage manager | Randall Brooks |
 

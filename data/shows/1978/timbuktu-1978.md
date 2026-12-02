@@ -587,6 +587,18 @@ people:
       name: "Alan Eichler"
       person_id: "1808"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Drew Murphy"
+      person_id: "25829"
+    - role: "general press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
     - role: "stage manager"
       name: "Pat Trott"
       person_id: "86876"
@@ -599,6 +611,21 @@ people:
     - role: "Stage Manager"
       name: "Pat Trott"
       person_id: "86876"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "General Press Representative"
+      name: "Solters &amp; Roskin, Inc."
+      person_id: "pbp-soltersamproskininc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "Advertising"
+      name: "Matthew Serino &amp; Associates"
+      person_id: "pbp-matthewserinoampassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -907,16 +934,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino &amp; Associates |
 | Associate Producer | Alan Eichler |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Joshua Ellis, Milly Schoenbaum, Solters &amp; Roskin, Inc. |
 | Producer | Luther Davis |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Alan Eichler |
-| company manager | Drew Murphy |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Milly Schoenbaum |
 | producer | Luther Davis |
 | producer (in association with) | Sarnoff International Enterprises |
 
@@ -924,8 +944,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino &amp; Associates |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Joshua Ellis, Milly Schoenbaum, Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Donald Christy |
 | Stage Manager | Jeanna Belkin, Pat Trott |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Drew Murphy |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Milly Schoenbaum |
 | stage manager | Pat Trott |
 
 ## Orchestra

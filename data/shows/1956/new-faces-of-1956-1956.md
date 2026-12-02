@@ -529,15 +529,27 @@ people:
       name: "John Roberts"
       person_id: "58446"
   crew:
+    - role: "national press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "assistant stage manager"
       name: "Bill O'Brien"
       person_id: "11231"
+    - role: "general manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
     - role: "stage manager"
       name: "Leonard Auerbach"
       person_id: "66337"
     - role: "production stage manager"
       name: "Morty Halpern"
       person_id: "81961"
+    - role: "associate press representative"
+      name: "Robert Ullman"
+      person_id: "94916"
+    - role: "press assistant"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -547,6 +559,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bill O'Brien"
       person_id: "11231"
+    - role: "General Manager"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
+    - role: "National Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Associate Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Press Assistant"
+      name: "Seymour Krawitz"
+      person_id: "99379"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -738,15 +762,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Bob Ullman |
-| General Manager | John H. Del Bondio |
-| National Press Representative | Bill Doll |
-| Press Assistant | Seymour Krawitz |
 | Producer | John Roberts, Leonard Sillman |
-| associate press representative | Robert Ullman |
-| general manager | JH Del Bondio |
-| national press representative | Bill Doll |
-| press assistant | Seymour Krawitz |
 | producer | Leonard Sillman |
 | producer (in association with) | Yvette Schumer |
 
@@ -755,9 +771,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bill O'Brien |
+| Associate Press Representative | Bob Ullman |
+| General Manager | John H. Del Bondio |
+| National Press Representative | Bill Doll |
+| Press Assistant | Seymour Krawitz |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Leonard Auerbach |
 | assistant stage manager | Bill O'Brien |
+| associate press representative | Robert Ullman |
+| general manager | JH Del Bondio |
+| national press representative | Bill Doll |
+| press assistant | Seymour Krawitz |
 | production stage manager | Morty Halpern |
 | stage manager | Leonard Auerbach |
 

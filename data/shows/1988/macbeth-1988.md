@@ -439,18 +439,51 @@ people:
       name: "Melinda Howard"
       person_id: "78077"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Alecia Parker"
+      person_id: "2406"
     - role: "stage manager"
       name: "Amy Pell"
       person_id: "4416"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "company manager"
+      name: "Michael Gill"
+      person_id: "78698"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
     - role: "Stage Manager"
       name: "Amy Pell"
       person_id: "4416"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Manager"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "General Manager"
+      name: "Kevmar Productions, Inc."
+      person_id: "pbp-kevmarproductionsinc"
+    - role: "Company Manager"
+      name: "Michael Gill"
+      person_id: "78698"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -719,19 +752,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Melinda Howard |
-| Casting | Pat McCorkle |
-| Company Manager | Michael Gill |
-| General Manager | Alecia Parker, Kevmar Productions, Inc. |
-| General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Producer | Barry &amp; Fran Weissler, Garth Drabinsky |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Melinda Howard |
-| casting | Pat McCorkle |
-| company manager | Michael Gill |
-| general manager | Alecia Parker |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Garth H Drabinsky |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -739,8 +762,18 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Pat McCorkle |
+| Company Manager | Michael Gill |
+| General Manager | Alecia Parker, Kevmar Productions, Inc. |
+| General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | James Harker |
 | Stage Manager | Amy Pell |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Pat McCorkle |
+| company manager | Michael Gill |
+| general manager | Alecia Parker |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | James Harker |
 | stage manager | Amy Pell |
 

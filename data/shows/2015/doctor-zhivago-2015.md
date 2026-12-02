@@ -800,6 +800,9 @@ people:
       name: "Andy Tavel/Shelley-Quagline"
       person_id: "pbp-andytavelshelleyquagline"
   crew:
+    - role: "general manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
@@ -815,6 +818,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Company Manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "Assistant Company Manager"
+      name: "Deirdre Murphy"
+      person_id: "pbp-deirdremurphy"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Strategic Marketing"
+      name: "On the Rialto"
+      person_id: "86069"
+    - role: "Digital Advertising & Marketing"
+      name: "87AM"
+      person_id: "pbp-87am"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -1207,19 +1240,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Deirdre Murphy |
-| Casting | The TRC Company |
 | Co-Producer | Broadway+Across+America, Dark Style Agency, David T. Loudermilk/Cheryl Lachowicz, Denise Rich, Grove Entertainment, Halloran Entertainment/Lyubov' Productions, Itai Shoffman &amp; Sar Inbar, Jim &amp; Judy Harpel, Joan &amp; Irwin Jacobs, John &amp; Bonnie Hegeman, John Frost, Kelvingrove Ventures, Lois Weiner &amp; Dr. Robert Weiner/Carl Pate, Rao Makineni/Jessica Green, Robert &amp; Debra Gottlieb/Sharon Azrieli, Stage Entertainment, Stephanie Torreno/Eugenie &amp; Keith Goggin, Susan Polis Schutz, The Revolution Group/Samajaca Productions, The Shubert Organization, The Stanford Group, Tilted Windmills, Tom McInerney |
-| Company Manager | Barbara Crompton |
-| Digital Advertising & Marketing | 87AM |
 | Executive Producer | Junkyard+Dog+Productions |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
 | Producer | Adam Silberman, Ahmos Hassan, Andy Tavel/Shelley-Quagline, Anita Waxman, Bruce D. Long, Carl-Henric, Louise &amp; Johan Svanberg, Chase Mishkin, Chunsoo Shin, Conrad Prebys &amp; Debbie Turner, Corcoran Productions, Federman Ryan/Samajaca Productions, J. Todd Harris, LaJolla Playhouse, Latitude Link, Margo &amp; Roger Coleman, Parrothead Productions, Ted Hartley/RKO Stage, The Goldiner Group/Caroline Lieberman, The Pelican Group, Tom Dokton, Wasserman Shaw |
-| Strategic Marketing | On the Rialto |
 | executive producer | Junkyard+Dog+Productions |
-| general manager | Abbie M Strassler |
 | producer | Anita Waxman |
 | producer (in association with) | Robert Weiner |
 
@@ -1227,9 +1251,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Deirdre Murphy |
 | Assistant Stage Manager | Bethany Russell, Matthew Aaron Stern |
+| Casting | The TRC Company |
+| Company Manager | Barbara Crompton |
+| Digital Advertising & Marketing | 87AM |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
 | Production Stage Manager | James Harker |
 | Stage Manager | Gary Mickelson, Kelly A Martindale |
+| Strategic Marketing | On the Rialto |
+| general manager | Abbie M Strassler |
 
 ## Orchestra
 

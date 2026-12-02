@@ -445,18 +445,39 @@ people:
       name: "Thomas Glaser"
       person_id: "pbp-thomasglaser"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "Kenneth Hanson"
       person_id: "63352"
+    - role: "company manager"
+      name: "Laura Green"
+      person_id: "64914"
+    - role: "marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
     - role: "assistant stage manager"
       name: "\"i\" Mary Macleod"
       person_id: "76036"
     - role: "stage manager"
       name: "Maximo Torres"
       person_id: "77462"
+    - role: "associate company manager"
+      name: "Nina Essman"
+      person_id: "84921"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "general manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -469,6 +490,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mary Macleod"
       person_id: "76042"
+    - role: "Casting"
+      name: "Peter Wise"
+      person_id: "pbp-peterwise"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "Company Manager"
+      name: "Laura Green"
+      person_id: "64914"
+    - role: "Associate Company Manager"
+      name: "Nina Essman"
+      person_id: "84921"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
@@ -2192,34 +2234,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Nina Essman |
 | Associate Producer | Marc Routh, Rhoda Mayerson, Thomas Glaser |
-| Casting | Peter Wise |
-| Company Manager | Laura Green |
-| General Manager | Richard Frankel Productions |
-| Marketing | Leanne Schanzer Promotions |
-| Press Representative | Aperture Public Relations |
 | Producer | Center Theatre Group, Frederic H Mayerson, Jujamcyn Theaters, Richard Frankel, Rick Steiner, Steven Baruch, Tom Viertel |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Nina Essman |
 | associate producer | Marc Routh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Laura Green |
-| general manager | Richard Frankel Productions |
-| marketing | Leanne Schanzer Promotions |
-| press representative | Boneau  Bryan Brown |
 | producer | Thomas Viertel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Marisha Ploski, Mary Macleod |
+| Associate Company Manager | Nina Essman |
+| Casting | Peter Wise |
+| Company Manager | Laura Green |
+| General Manager | Richard Frankel Productions |
+| Marketing | Leanne Schanzer Promotions |
+| Press Representative | Aperture Public Relations |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Kenneth Hanson |
 | Stage Manager | Lisa Dawn Cave, Maximo Torres |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | "i" Mary Macleod |
+| associate company manager | Nina Essman |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Laura Green |
+| general manager | Richard Frankel Productions |
+| marketing | Leanne Schanzer Promotions |
+| press representative | Boneau  Bryan Brown |
 | production manager | Peter Fulbright |
 | production stage manager | Kenneth Hanson |
 | stage manager | Maximo Torres |

@@ -262,18 +262,36 @@ people:
       name: "Negro Ensemble Company"
       person_id: "pbp-negroensemblecompany"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Horacena J Taylor"
       person_id: "47311"
+    - role: "general press representative"
+      name: "Howard Atlee"
+      person_id: "47351"
     - role: "assistant stage manager"
       name: "Jerry Cleveland"
       person_id: "54904"
+    - role: "advertising"
+      name: "Inc. Krone-Olim Advertising"
+      person_id: "64194"
     - role: "Production Stage Manager"
       name: "Horacena J Taylor"
       person_id: "47311"
     - role: "Assistant Stage Manager"
       name: "Jerry Cleveland"
       person_id: "54904"
+    - role: "General Manager"
+      name: "Dorothy Olim Associates, Inc."
+      person_id: "pbp-dorothyolimassociatesinc"
+    - role: "General Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Advertising"
+      name: "Krone-Olim Advertising, Inc"
+      person_id: "pbp-kroneolimadvertisinginc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -460,22 +478,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Krone-Olim Advertising, Inc |
-| General Manager | Dorothy Olim Associates, Inc. |
-| General Press Representative | Howard Atlee |
 | Producer | Negro Ensemble Company |
-| advertising | Inc. Krone-Olim Advertising |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Howard Atlee |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Krone-Olim Advertising, Inc |
 | Assistant Stage Manager | Jerry Cleveland |
+| General Manager | Dorothy Olim Associates, Inc. |
+| General Press Representative | Howard Atlee |
 | Production Stage Manager | Horacena J Taylor |
+| advertising | Inc. Krone-Olim Advertising |
 | assistant stage manager | Jerry Cleveland |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Howard Atlee |
 | production stage manager | Horacena J Taylor |
 
 ## Orchestra

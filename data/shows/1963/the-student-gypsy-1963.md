@@ -349,6 +349,9 @@ people:
     - role: "production stage manager"
       name: "Duane Camp"
       person_id: "25859"
+    - role: "press representative"
+      name: "Robert Larkin"
+      person_id: "94390"
     - role: "stage manager"
       name: "Tony Manzi"
       person_id: "105924"
@@ -358,6 +361,9 @@ people:
     - role: "Stage Manager"
       name: "Tony Manzi"
       person_id: "105924"
+    - role: "Press Representative"
+      name: "Robert Larkin"
+      person_id: "94390"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -541,17 +547,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Robert Larkin |
 | Producer | Sandy Farber |
-| press representative | Robert Larkin |
 | producer | Sandy Farber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Robert Larkin |
 | Production Stage Manager | Duane Camp |
 | Stage Manager | Tony Manzi |
+| press representative | Robert Larkin |
 | production stage manager | Duane Camp |
 | stage manager | Tony Manzi |
 

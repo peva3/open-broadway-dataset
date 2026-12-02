@@ -327,12 +327,24 @@ people:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "company manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "lct general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -342,6 +354,18 @@ people:
     - role: "Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "LCT General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -787,26 +811,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Company Manager | Edward J Nelson |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Representative | Merle Debuskey |
 | Original Producer | National Theatre |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| company manager | Edward J Nelson |
-| lct general manager | Steven C Callahan |
-| lct general press representative | Merle Debuskey |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Edward J Nelson |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
+| advertising | Russek Advertising |
+| company manager | Edward J Nelson |
+| lct general manager | Steven C Callahan |
+| lct general press representative | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |

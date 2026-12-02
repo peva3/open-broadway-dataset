@@ -162,12 +162,30 @@ people:
     - role: "stage manager"
       name: "Charles Durand"
       person_id: "16204"
+    - role: "press representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
     - role: "Stage Manager"
       name: "Robert Paschall"
       person_id: "94640"
     - role: "Stage Manager"
       name: "Charles Durand"
       person_id: "16204"
+    - role: "General Manager"
+      name: "Richard E French"
+      person_id: "92682"
+    - role: "Company Manager"
+      name: "John H Potter"
+      person_id: "57625"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
+    - role: "Press Representative"
+      name: "Marian Byram"
+      person_id: "pbp-marianbyram"
+    - role: "Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,18 +329,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John H Potter |
-| General Manager | Richard E French |
-| Press Representative | Howard Atlee, Marian Byram, Phyllis Perlman |
 | Producer | Burgess Meredith, Courtney Burr |
-| press representative | Phyllis Perlman |
 | producer | Meredith |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John H Potter |
+| General Manager | Richard E French |
+| Press Representative | Howard Atlee, Marian Byram, Phyllis Perlman |
 | Stage Manager | Charles Durand, Robert Paschall |
+| press representative | Phyllis Perlman |
 | stage manager | Charles Durand |
 
 ## Orchestra

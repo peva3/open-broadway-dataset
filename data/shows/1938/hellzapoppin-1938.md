@@ -379,6 +379,12 @@ people:
       name: "Messrs Shubert"
       person_id: "78339"
   crew:
+    - role: "company manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "C P Greneker"
+      person_id: "13812"
     - role: "assistant stage manager"
       name: "Fuzzy Lentz"
       person_id: "37246"
@@ -391,6 +397,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Fuzzy Lentz"
       person_id: "37246"
+    - role: "Company Manager"
+      name: "Lawrence Shubert Lawrence, Jr."
+      person_id: "pbp-lawrenceshubertlawrencejr"
+    - role: "General Press Representative"
+      name: "Claude Greneker"
+      person_id: "pbp-claudegreneker"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -842,11 +854,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | (Uncredited) Producer | Messrs Shubert |
-| Company Manager | Lawrence Shubert Lawrence, Jr. |
-| General Press Representative | Claude Greneker |
 | Producer | Olsen &amp; Johnson |
-| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | C P Greneker |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -854,8 +862,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Fuzzy Lentz |
+| Company Manager | Lawrence Shubert Lawrence, Jr. |
+| General Press Representative | Claude Greneker |
 | Stage Manager | Milton Stern |
 | assistant stage manager | Fuzzy Lentz |
+| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | C P Greneker |
 | stage manager | Milton Stern |
 
 ## Orchestra

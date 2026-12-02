@@ -413,12 +413,30 @@ people:
       name: "Gil Gerard"
       person_id: "pbp-gilgerard"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "company manager"
+      name: "Helen V Meier"
+      person_id: "45663"
+    - role: "casting"
+      name: "Lynda Watson"
+      person_id: "70383"
     - role: "production manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
     - role: "stage manager"
       name: "Sherry Lambert"
       person_id: "99822"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -428,6 +446,24 @@ people:
     - role: "Stage Manager"
       name: "Sherry Lambert"
       person_id: "99822"
+    - role: "Casting"
+      name: "Lynda Watson"
+      person_id: "70383"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Associate General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "Company Manager"
+      name: "Helen V Meier"
+      person_id: "45663"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -631,28 +667,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Associate General Manager | Charlotte W Wilcox |
 | Associate Producer | Philip Rose |
-| Casting | Lynda Watson |
-| Company Manager | Helen V Meier |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | Edward Mann, Gil Gerard, Joel Goldstein, Judith Henry, Prudhomme Productions, Ltd. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| associate general manager | Charlotte W Wilcox |
 | associate producer | Philip Rose |
-| casting | Lynda Watson |
-| company manager | Helen V Meier |
-| general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate General Manager | Charlotte W Wilcox |
+| Casting | Lynda Watson |
+| Company Manager | Helen V Meier |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Manager | Mortimer V Halpern |
 | Stage Manager | Dwight R. B. Cook, Sherry Lambert |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| associate general manager | Charlotte W Wilcox |
+| casting | Lynda Watson |
+| company manager | Helen V Meier |
+| general manager | Inc. Theatre Now |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Mortimer V Halpern |
 | stage manager | Sherry Lambert |
 

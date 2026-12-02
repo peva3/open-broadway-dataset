@@ -68,15 +68,39 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "stage manager"
       name: "Lisa Hogarty"
       person_id: "67994"
+    - role: "company manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
     - role: "Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
     - role: "Stage Manager"
       name: "Lisa Hogarty"
       person_id: "67994"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -258,21 +282,21 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Company Manager | Max Allentuck |
-| General Manager | Robert Kamlot |
-| General Press Representative | Bill Evans &amp; Associates |
 | Producer | Emanuel Azenberg, Mike Nichols, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Max Allentuck |
-| general manager | Robert Kamlot |
-| general press representative | Bill Evans +Associates |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Max Allentuck |
+| General Manager | Robert Kamlot |
+| General Press Representative | Bill Evans &amp; Associates |
 | Stage Manager | Lisa Hogarty, Martin Herzer |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Max Allentuck |
+| general manager | Robert Kamlot |
+| general press representative | Bill Evans +Associates |
 | stage manager | Lisa Hogarty |
 
 ## Orchestra

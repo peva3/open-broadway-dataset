@@ -345,6 +345,18 @@ people:
       name: "The Peter Hall Company"
       person_id: "pbp-thepeterhallcompany"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Barbara Darwall"
+      person_id: "8195"
+    - role: "casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "stage manager"
       name: "Steven Shaw"
       person_id: "101708"
@@ -357,6 +369,18 @@ people:
     - role: "Stage Manager"
       name: "Steven Shaw"
       person_id: "101708"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Barbara Darwall"
+      person_id: "8195"
+    - role: "General Press Representative"
+      name: "The Joshua Ellis Office"
+      person_id: "pbp-thejoshuaellisoffice"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -634,19 +658,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Nicki Frei |
-| Casting | Johnson Liff Associates |
-| General Manager | Barbara Darwall |
-| General Press Representative | The Joshua Ellis Office |
 | Original Producer | The Peter Hall Company |
 | Producer | Elizabeth I McCann, James M Nederlander |
-| advertising | Inc. Serino Coyne |
 | assistant to the producer | Thom Schilling |
 | associate producer | Nicki Frei |
-| casting | Johnson Liff  Zerman |
-| general manager | Barbara Darwall |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | James M Nederlander |
 | producer (by arrangement with) | Duncan C Weldon |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -655,8 +671,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Johnson Liff Associates |
+| General Manager | Barbara Darwall |
+| General Press Representative | The Joshua Ellis Office |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Steven Shaw |
+| advertising | Inc. Serino Coyne |
+| casting | Johnson Liff  Zerman |
+| general manager | Barbara Darwall |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | William Dodds |
 | stage manager | Steven Shaw |
 

@@ -438,9 +438,15 @@ people:
       name: "Lyle D Andrews"
       person_id: "70338"
   crew:
+    - role: "company manager"
+      name: "Harry B Nelmes"
+      person_id: "43736"
     - role: "assistant stage manager"
       name: "John Creighton"
       person_id: "57185"
+    - role: "press representative"
+      name: "Lew Levenson"
+      person_id: "66956"
     - role: "stage manager"
       name: "Murray Jay Queen"
       person_id: "83041"
@@ -450,6 +456,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Creighton"
       person_id: "57185"
+    - role: "Company Manager"
+      name: "Harry B Nelmes"
+      person_id: "43736"
+    - role: "Press Representative"
+      name: "Lew Levenson"
+      person_id: "66956"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -637,11 +649,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harry B Nelmes |
-| Press Representative | Lew Levenson |
 | Producer | Lew M Fields, Lyle D Andrews |
-| company manager | Harry B Nelmes |
-| press representative | Lew Levenson |
 | producer | Lew M Fields |
 
 ## Stage Crew
@@ -649,8 +657,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Creighton |
+| Company Manager | Harry B Nelmes |
+| Press Representative | Lew Levenson |
 | Stage Manager | Murray Jay Queen |
 | assistant stage manager | John Creighton |
+| company manager | Harry B Nelmes |
+| press representative | Lew Levenson |
 | stage manager | Murray Jay Queen |
 
 ## Orchestra

@@ -615,6 +615,15 @@ people:
     - role: "stage manager"
       name: "David Turnbull"
       person_id: "22365"
+    - role: "business manager"
+      name: "Douglas Morris"
+      person_id: "25719"
+    - role: "company manager"
+      name: "Edward Haas"
+      person_id: "27946"
+    - role: "general press representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
     - role: "assistant stage manager"
       name: "Michael Bell"
       person_id: "78458"
@@ -627,6 +636,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Bell"
       person_id: "78458"
+    - role: "Business Manager"
+      name: "Douglas Morris"
+      person_id: "25719"
+    - role: "Company Manager"
+      name: "Edward A Haas"
+      person_id: "27641"
+    - role: "General Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
+    - role: "Publicity Manager for Old Vic"
+      name: "Patrick Ide"
+      person_id: "pbp-patrickide"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -838,14 +859,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Douglas Morris |
-| Company Manager | Edward A Haas |
-| General Press Representative | Martin Feinstein |
 | Original Producer | The Old Vic Theatre |
-| Publicity Manager for Old Vic | Patrick Ide |
-| business manager | Douglas Morris |
-| company manager | Edward Haas |
-| general press representative | Martin Feinstein |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Old Vic |
 
@@ -854,9 +868,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Michael Bell |
+| Business Manager | Douglas Morris |
+| Company Manager | Edward A Haas |
+| General Press Representative | Martin Feinstein |
 | Production Manager for The Old Vic, London | J.A. Titcombe |
+| Publicity Manager for Old Vic | Patrick Ide |
 | Stage Manager | David Turnbull |
 | assistant stage manager | Michael Bell |
+| business manager | Douglas Morris |
+| company manager | Edward Haas |
+| general press representative | Martin Feinstein |
 | stage manager | David Turnbull |
 
 ## Orchestra

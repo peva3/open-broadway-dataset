@@ -222,6 +222,15 @@ people:
     - role: "Stage Manager"
       name: "Kenneth Mays"
       person_id: "pbp-kennethmays"
+    - role: "Company Manager"
+      name: "Sam Handelsman"
+      person_id: "98100"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "General Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -366,8 +375,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Sam Handelsman |
-| General Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | The Theatre Guild |
 | producer | Guild |
 | producer (in association with) | Inc. Theatre 200 |
@@ -376,6 +383,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Sam Handelsman |
+| General Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Stage Manager | Charles Durand, Kenneth Mays |
 | stage manager | Charles Durand |
 

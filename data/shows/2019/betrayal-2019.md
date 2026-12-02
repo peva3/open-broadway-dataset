@@ -202,6 +202,18 @@ people:
       name: "Richard Winkler/Alan Shorr"
       person_id: "pbp-richardwinkleralanshorr"
   crew:
+    - role: "casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Stuart Burt"
+      person_id: "pbp-stuartburt"
+    - role: "Casting"
+      name: "Alexandre Bleau"
+      person_id: "pbp-alexandrebleau"
     - role: "U.K. Production Manager"
       name: "Lloyd Thomas"
       person_id: "pbp-lloydthomas"
@@ -211,6 +223,33 @@ people:
     - role: "Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "U.K. General Manager"
+      name: "Ambassador Theatre Group Productions U.K."
+      person_id: "pbp-ambassadortheatregroupproductionsuk"
+    - role: "Associate General Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Kendall Edwards"
+      person_id: "pbp-kendalledwards"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -539,26 +578,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Associate General Manager | Edward J Nelson |
-| Casting | Alexandre Bleau, Jim Carnahan, Stuart Burt |
 | Co-Producer | Annapurna Theatre, Antonio Marion, Burnt Umber Productions, Dominick LaRuffa, Jr., Eilene Davidson Productions, Hunter Arnold, KFF Productions, Rashad V. Chambers, Richard Winkler/Alan Shorr, Smith &amp; Brant Theatricals, Stephanie P McClelland |
-| Company Manager | Bruce Klinger |
 | Executive Producer | ATG Entertainment |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Kendall Edwards, Michael Jorgensen, Rick Miramontez |
 | Producer | Benjamin Lowy Productions, Gavin Kalin Productions, Glass Half Full Productions, The Jamie Lloyd Company |
-| U.K. General Manager | Ambassador Theatre Group Productions U.K. |
-| casting | Jim Carnahan |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Associate General Manager | Edward J Nelson |
+| Casting | Alexandre Bleau, Jim Carnahan, Stuart Burt |
+| Company Manager | Bruce Klinger |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Kendall Edwards, Michael Jorgensen, Rick Miramontez |
 | Production Stage Manager | Frank Lombardi |
 | Stage Manager | Diane DiVita |
+| U.K. General Manager | Ambassador Theatre Group Productions U.K. |
 | U.K. Production Manager | Lloyd Thomas |
+| casting | Jim Carnahan |
 
 ## Orchestra
 

@@ -61,6 +61,21 @@ people:
     - role: "production stage manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "advertising"
+      name: "Echo Advertising"
+      person_id: "26516"
+    - role: "company manager"
+      name: "G Eric Muratalla"
+      person_id: "37297"
+    - role: "marketing"
+      name: "Keith Hurd"
+      person_id: "62987"
+    - role: "general press representative"
+      name: "Larry Weinberg"
+      person_id: "64822"
+    - role: "general manager"
+      name: "Production Group"
+      person_id: "103990"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -313,17 +328,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Echo Advertising |
-| company manager | G Eric Muratalla |
-| general manager | Production Group |
-| general press representative | Larry Weinberg |
-| marketing | Keith Hurd |
 | producer | Jon Stoll |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| advertising | Echo Advertising |
+| company manager | G Eric Muratalla |
+| general manager | Production Group |
+| general press representative | Larry Weinberg |
+| marketing | Keith Hurd |
 | production stage manager | Don Myers |
 
 ## Orchestra

@@ -214,18 +214,36 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "circle in the square press representative"
+      name: "David Roggensack"
+      person_id: "22206"
     - role: "stage manager"
       name: "Duncan Scott"
       person_id: "25937"
+    - role: "casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
     - role: "production stage manager"
       name: "Michael Ritchie"
       person_id: "79112"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Production Stage Manager"
       name: "Michael Ritchie"
       person_id: "79112"
     - role: "Stage Manager"
       name: "Duncan Scott"
       person_id: "25937"
+    - role: "Casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
   orchestra:
     - instrument: "Entr'acte music performed on the piano"
       performer: "Don Josephson"
@@ -461,21 +479,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Lynn Kressel |
-| Company Manager | William Conn |
-| Press Representative | David Roggensack |
 | Producer | Circle in the Square |
-| casting | Lynn Kressel |
-| circle in the square press representative | David Roggensack |
-| company manager | William Conn |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
 | Production Stage Manager | Michael Ritchie |
 | Stage Manager | Duncan Scott |
+| casting | Lynn Kressel |
+| circle in the square press representative | David Roggensack |
+| company manager | William Conn |
 | production stage manager | Michael Ritchie |
 | stage manager | Duncan Scott |
 

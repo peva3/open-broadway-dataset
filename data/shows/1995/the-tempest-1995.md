@@ -445,9 +445,21 @@ people:
     - role: "stage manager"
       name: "Buzz Cohen"
       person_id: "13614"
+    - role: "nysf general press representative"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "company manager"
+      name: "Jeffrey M Wilson"
+      person_id: "54328"
+    - role: "nysf casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
     - role: "nysf production manager"
       name: "Rik Kaye"
       person_id: "93404"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "NYSF Production Manager"
       name: "Rik Kaye"
       person_id: "93404"
@@ -463,6 +475,24 @@ people:
     - role: "Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "NYSF Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "NYSF Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "Company Manager"
+      name: "Jeffrey M Wilson"
+      person_id: "54328"
+    - role: "Associate Company Manager"
+      name: "Michael Hurst"
+      person_id: "78782"
+    - role: "NYSF General Press Representative"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "viola da gamba / recorder"
       performer: "Curtis Woodside"
@@ -801,33 +831,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Michael Hurst |
-| Company Manager | Jeffrey M Wilson |
 | NYSF Artistic Producer | Rosemarie Tichler |
 | NYSF Associate Producer | Kevin Kline, Morgan Jenness, Wiley Hausam |
-| NYSF Casting | Heidi Griffiths, Jordan Thaler |
 | NYSF Executive Producer | Joey Parnes |
-| NYSF General Press Representative | Carol R Fineman |
 | NYSF Producer | George C Wolfe |
 | Producer | The Joseph Papp Public Theater / New York Shakespeare Festival |
-| advertising | Inc. Serino Coyne |
-| company manager | Jeffrey M Wilson |
 | nysf artistic producer | Rosemarie Tichler |
 | nysf associate producer | Kevin Kline |
-| nysf casting | Jordan Thaler |
 | nysf executive producer | Joey Parnes |
-| nysf general press representative | Carol R Fineman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Michael Hurst |
+| Company Manager | Jeffrey M Wilson |
 | NYSF Associate Production Manager | Bonnie Metzgar |
+| NYSF Casting | Heidi Griffiths, Jordan Thaler |
+| NYSF General Press Representative | Carol R Fineman |
 | NYSF Production Manager | Rik Kaye |
 | Production Stage Manager | Bonnie Panson |
 | Stage Manager | Buzz Cohen, Lisa Buxbaum |
+| advertising | Inc. Serino Coyne |
+| company manager | Jeffrey M Wilson |
+| nysf casting | Jordan Thaler |
+| nysf general press representative | Carol R Fineman |
 | nysf production manager | Rik Kaye |
 | production stage manager | Bonnie Panson |
 | stage manager | Buzz Cohen |

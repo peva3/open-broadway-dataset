@@ -312,18 +312,72 @@ people:
       name: "Sue Wagner"
       person_id: "101953"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Elizabeth Miller"
       person_id: "29680"
+    - role: "casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "company manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "assistant company manager"
+      name: "Kit Ingui"
+      person_id: "63958"
     - role: "production stage manager"
       name: "Michael McGoff"
       person_id: "78968"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Michael McGoff"
       person_id: "78968"
     - role: "Assistant Stage Manager"
       name: "Elizabeth Miller"
       person_id: "29680"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "General Manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Assistant General Manager"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Company Manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "Assistant Company Manager"
+      name: "Kit Ingui"
+      person_id: "63958"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "General Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "General Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -583,33 +637,33 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Kit Ingui |
-| Assistant General Manager | John Johnson |
 | Assistant Producer | Sue Wagner |
 | Associate Producer | Tommy DeMaio |
-| Casting | Jack Bowdan, Jay Binder |
-| Company Manager | Kim Sellon |
 | Executive Producer | Joey Parnes |
-| General Manager | Joey Parnes |
-| General Press Representative | Aperture Public Relations, Chris Boneau, Jackie Green, Matt Ross |
-| Marketing | TMG - The Marketing Group |
 | Producer | Barbara Freitag, Barbara Manocherian, Chase Mishkin, Debra Black, Elizabeth I McCann, Eric Falkenstein, Frederick Zollo, Huntington Theatre Company, Jeffrey A. Sine, Larry Hirschhorn, Stephanie P McClelland |
-| advertising | Inc. Spotco |
-| assistant company manager | Kit Ingui |
-| casting | Jack Bowdan |
-| company manager | Kim Sellon |
 | executive producer | Joey Parnes |
-| general press representative | Boneau  Bryan Brown |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Frederick Zollo |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Kit Ingui |
+| Assistant General Manager | John Johnson |
 | Assistant Stage Manager | Elizabeth Miller |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Kim Sellon |
+| General Manager | Joey Parnes |
+| General Press Representative | Aperture Public Relations, Chris Boneau, Jackie Green, Matt Ross |
+| Marketing | TMG - The Marketing Group |
 | Production Stage Manager | Michael McGoff |
+| advertising | Inc. Spotco |
+| assistant company manager | Kit Ingui |
+| casting | Jack Bowdan |
+| company manager | Kim Sellon |
+| general press representative | Boneau  Bryan Brown |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Michael McGoff |
 | stage manager | Elizabeth Miller |
 

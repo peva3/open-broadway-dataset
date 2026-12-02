@@ -397,18 +397,42 @@ people:
     - role: "stage manager"
       name: "Daniel S Broun"
       person_id: "21054"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "business manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
     - role: "assistant stage manager"
       name: "Michael Wettach"
       person_id: "79287"
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "general manager"
+      name: "Sylvia Herscher"
+      person_id: "102660"
     - role: "Production Stage Manager"
       name: "Robert Downing"
       person_id: "93998"
     - role: "Stage Manager"
       name: "Daniel Broun"
       person_id: "20871"
+    - role: "General Manager"
+      name: "Sylvia Herscher"
+      person_id: "102660"
+    - role: "Business Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra:
     - instrument: "At the pianos"
       performer: "Colin Romoff"
@@ -665,24 +689,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Business Manager | Michael Goldreyer |
-| General Manager | Sylvia Herscher |
-| Press Representative | John L Toohey |
 | Producer | Jule Styne, Lester Osterman Jr. |
-| advertising | Lawrence Weiner |
 | associate producer | George Gilbert |
-| business manager | Michael Goldreyer |
-| general manager | Sylvia Herscher |
-| press representative | John L Toohey |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Business Manager | Michael Goldreyer |
+| General Manager | Sylvia Herscher |
+| Press Representative | John L Toohey |
 | Production Stage Manager | Robert Downing |
 | Stage Manager | Daniel Broun |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Michael Wettach |
+| business manager | Michael Goldreyer |
+| general manager | Sylvia Herscher |
+| press representative | John L Toohey |
 | production stage manager | Robert Downing |
 | stage manager | Daniel S Broun |
 

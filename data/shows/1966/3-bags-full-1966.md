@@ -232,6 +232,9 @@ people:
     - role: "Stage Manager"
       name: "John Hallow"
       person_id: "57641"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -393,7 +396,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Abner D Klipstein |
 | Producer | Leonard S Field |
 | producer | Leonard S Field |
 
@@ -401,6 +403,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Abner D Klipstein |
 | Production Stage Manager | John Drew Devereaux |
 | Stage Manager | John Hallow |
 | production stage manager | John Drew Devereaux |

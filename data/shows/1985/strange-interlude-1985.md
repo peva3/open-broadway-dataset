@@ -252,9 +252,27 @@ people:
       name: "James M Nederlander"
       person_id: "51839"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Jane E Neufeld"
       person_id: "52548"
+    - role: "company manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "assistant general manager"
+      name: "Lora Wiley"
+      person_id: "68511"
+    - role: "general press representative"
+      name: "PR Partners"
+      person_id: "86519"
     - role: "stage manager"
       name: "Hare"
       person_id: "112063"
@@ -264,6 +282,30 @@ people:
     - role: "Stage Manager"
       name: "Wm. Hare"
       person_id: "pbp-wmhare"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Kingwill &amp; Goossen, Inc."
+      person_id: "pbp-kingwillampgoosseninc"
+    - role: "Company Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "General Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "General Press Representative"
+      name: "PR Partners"
+      person_id: "86519"
+    - role: "General Press Representative"
+      name: "Merle Frimark"
+      person_id: "pbp-merlefrimark"
+    - role: "General Press Representative"
+      name: "Meg Gordean"
+      person_id: "77942"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -550,18 +592,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Hughes / Moss Casting |
-| Company Manager | Leonard A Mulhern |
-| General Manager | Kingwill &amp; Goossen, Inc. |
-| General Press Representative | Marilynn LeVine, Meg Gordean, Merle Frimark, PR Partners |
 | Producer | Douglas Urbanski, James M Nederlander, John Roberdeau, Robert Michael Geisler |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant general manager | Lora Wiley |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Leonard A Mulhern |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | PR Partners |
 | producer | Douglas Urbanski |
 | producer (in association with) | Duncan C Weldon |
 
@@ -569,8 +600,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Leonard A Mulhern |
+| General Manager | Kingwill &amp; Goossen, Inc. |
+| General Press Representative | Marilynn LeVine, Meg Gordean, Merle Frimark, PR Partners |
 | Production Stage Manager | Jane E Neufeld |
 | Stage Manager | Wm. Hare |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant general manager | Lora Wiley |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Leonard A Mulhern |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | PR Partners |
 | production stage manager | Jane E Neufeld |
 | stage manager | Hare |
 

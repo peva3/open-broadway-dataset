@@ -173,18 +173,45 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
+    - role: "company manager"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "stage manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
     - role: "production stage manager"
       name: "Sally J Jacobs"
       person_id: "97938"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Sally Jacobs"
       person_id: "97939"
     - role: "Stage Manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "Casting"
+      name: "Stanley Soble"
+      person_id: "100963"
+    - role: "Casting"
+      name: "Jason La Padura"
+      person_id: "53147"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -412,23 +439,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Jason La Padura, Stanley Soble |
-| Company Manager | Max Allentuck |
-| General Manager | Robert Kamlot |
-| General Press Representative | Bill Evans &amp; Associates |
 | Producer | Emanuel Azenberg, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| company manager | Max Allentuck |
-| general manager | Robert Kamlot |
 | producer | The Shubert Organization |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Jason La Padura, Stanley Soble |
+| Company Manager | Max Allentuck |
+| General Manager | Robert Kamlot |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Sally Jacobs |
 | Stage Manager | Philip Cusack |
+| advertising | Inc. Serino Coyne |
+| company manager | Max Allentuck |
+| general manager | Robert Kamlot |
 | production stage manager | Sally J Jacobs |
 | stage manager | Philip Cusack |
 

@@ -238,6 +238,12 @@ people:
       name: "Aaron Glick"
       person_id: "pbp-aaronglick"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
     - role: "Production Stage Manager"
       name: "Arabella Powell"
       person_id: "6431"
@@ -250,12 +256,48 @@ people:
     - role: "Production Props Supervisor"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "Associate General Manager"
+      name: "Rachel Kaufman"
+      person_id: "pbp-rachelkaufman"
+    - role: "Company Manager"
+      name: "Tyler Siems"
+      person_id: "pbp-tylersiems"
+    - role: "Assistant Company Manager"
+      name: "Anna Elisabeth Wheeler"
+      person_id: "pbp-annaelisabethwheeler"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Emma Bird"
+      person_id: "pbp-emmabird"
+    - role: "Press Representative"
+      name: "Lauren Duffy"
+      person_id: "pbp-laurenduffy"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Online Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Stage Manager"
       name: "Dana Williams"
       person_id: "20823"
     - role: "Stage Manager"
       name: "Benjamin E.C. Pfister"
       person_id: "pbp-benjaminecpfister"
+    - role: "Press Representative"
+      name: "Kathryn Weakland"
+      person_id: "pbp-kathrynweakland"
+    - role: "Assistant Company Manager"
+      name: "Bria Woodyard"
+      person_id: "pbp-briawoodyard"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Chris Fenwick"
@@ -995,21 +1037,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
-| Assistant Company Manager | Anna Elisabeth Wheeler, Bria Woodyard |
-| Associate General Manager | Rachel Kaufman |
-| Casting | Craig Burns, The Telsey Office |
-| Company Manager | Tyler Siems |
-| General Press Representative | Polk &amp; Co. |
-| Online Marketing | Situation Interactive |
-| Press Representative | Emma Bird, Kathryn Weakland, Lauren Duffy, Matt Polk, Tom D'Ambrosio |
 | Producer | Aaron Glick, Atlantic Theater Company, David Stone, James L Nederlander, John Gore, LaChanze, Patrick Catullo |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Assistant Company Manager | Anna Elisabeth Wheeler, Bria Woodyard |
 | Assistant Stage Manager | Kate Wellhofer |
+| Associate General Manager | Rachel Kaufman |
+| Casting | Craig Burns, The Telsey Office |
+| Company Manager | Tyler Siems |
+| General Press Representative | Polk &amp; Co. |
+| Online Marketing | Situation Interactive |
+| Press Representative | Emma Bird, Kathryn Weakland, Lauren Duffy, Matt Polk, Tom D'Ambrosio |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | Arabella Powell |
 | Stage Manager | Benjamin E.C. Pfister, Dana Williams, Mario-Mars Wolfe |

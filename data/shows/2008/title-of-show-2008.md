@@ -224,9 +224,27 @@ people:
       name: "Tom Smedes"
       person_id: "105618"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Alexandra Gushin Agosta"
+      person_id: "2749"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
     - role: "production stage manager"
       name: "Martha Donaldson"
       person_id: "75062"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "press representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "marketing"
+      name: "Scott A Moore"
+      person_id: "98924"
     - role: "stage manager"
       name: "Tom Reynolds"
       person_id: "105576"
@@ -236,6 +254,33 @@ people:
     - role: "Stage Manager"
       name: "Tom Reynolds"
       person_id: "105576"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "Alexandra Agosta"
+      person_id: "pbp-alexandraagosta"
+    - role: "General Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Press Representative"
+      name: "Dale R. Heller"
+      person_id: "pbp-dalerheller"
+    - role: "Press Representative"
+      name: "Robert Lasko"
+      person_id: "pbp-robertlasko"
+    - role: "Marketing"
+      name: "Scott A Moore"
+      person_id: "98924"
+    - role: "Advertising/Website Design"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Piano"
       performer: "Larry Pressgrove"
@@ -477,30 +522,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Website Design | SpotCo |
 | Associate Producer | Heather Provost, Jaimie Mayer, LAMS Productions, Inc., Rachel Helson, Sara Mercer, Tom Smedes |
-| Casting | Telsey + Company |
-| Company Manager | Alexandra Agosta |
-| General Manager | The Charlotte Wilcox Company |
-| General Press Representative | Sam+Rudy+Media+Relations |
-| Marketing | Scott A Moore |
-| Press Representative | Dale R. Heller, Robert Lasko, Sam Rudy |
 | Producer | Jeffrey Seller, Kevin McCollum, Kris Stewart, Laura Camien, Roy Miller, Vineyard Theatre |
-| advertising | Inc. Spotco |
 | associate producer | Tom Smedes |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Alexandra Gushin Agosta |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Scott A Moore |
-| press representative | Sam+Rudy+Media+Relations |
 | producer | Vineyard Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising/Website Design | SpotCo |
+| Casting | Telsey + Company |
+| Company Manager | Alexandra Agosta |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Marketing | Scott A Moore |
+| Press Representative | Dale R. Heller, Robert Lasko, Sam Rudy |
 | Production Stage Manager | Martha Donaldson |
 | Stage Manager | Tom Reynolds |
+| advertising | Inc. Spotco |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Alexandra Gushin Agosta |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Scott A Moore |
+| press representative | Sam+Rudy+Media+Relations |
 | production stage manager | Martha Donaldson |
 | stage manager | Tom Reynolds |
 

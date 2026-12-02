@@ -169,6 +169,9 @@ people:
     - role: "Stage Manager"
       name: "Randy Post"
       person_id: "91388"
+    - role: "General Press Representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
   orchestra:
     - instrument: "violin"
       performer: "Ildefonso Moya"
@@ -363,7 +366,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Peter Cromarty |
 | Producer | Asher / Krost Management |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -372,6 +374,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Production Manager | Roy Snyder |
+| General Press Representative | Peter Cromarty |
 | Production Manager | Lonnie McKenzie |
 | Stage Manager | Randy Post |
 | production manager | Lonnie McKenzie |

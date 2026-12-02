@@ -158,12 +158,24 @@ people:
       name: "Barry Singer"
       person_id: "8591"
   crew:
+    - role: "general manager"
+      name: "Ashton Springer"
+      person_id: "7500"
+    - role: "press representative"
+      name: "Carl Samrock"
+      person_id: "14373"
     - role: "stage manager"
       name: "Gary Stein"
       person_id: "37772"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "production stage manager"
       name: "Paul Austin"
       person_id: "87437"
+    - role: "assistant general manager"
+      name: "Susan Chase"
+      person_id: "102056"
     - role: "Production Stage Manager"
       name: "Paul Austin"
       person_id: "87437"
@@ -173,6 +185,18 @@ people:
     - role: "Stage Manager"
       name: "Gary Stein"
       person_id: "37772"
+    - role: "General Manager"
+      name: "Ashton Springer"
+      person_id: "7500"
+    - role: "Assistant General Manager"
+      name: "Susan Chase"
+      person_id: "102056"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Carl Samrock"
+      person_id: "14373"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -419,25 +443,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant General Manager | Susan Chase |
 | Associate Producer | Barry Singer |
-| General Manager | Ashton Springer |
-| General Press Representative | Max Eisen |
-| Press Representative | Carl Samrock |
 | Producer | Joe Garofalo |
-| assistant general manager | Susan Chase |
 | associate producer | Barry Singer |
-| general manager | Ashton Springer |
-| general press representative | Max Eisen |
-| press representative | Carl Samrock |
 | producer | Joe Garofalo |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant General Manager | Susan Chase |
+| General Manager | Ashton Springer |
+| General Press Representative | Max Eisen |
+| Press Representative | Carl Samrock |
 | Production Stage Manager | Paul Austin |
 | Stage Manager | Gary Stein, Richard Lalli |
+| assistant general manager | Susan Chase |
+| general manager | Ashton Springer |
+| general press representative | Max Eisen |
+| press representative | Carl Samrock |
 | production stage manager | Paul Austin |
 | stage manager | Gary Stein |
 

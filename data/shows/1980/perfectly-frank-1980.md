@@ -261,12 +261,30 @@ people:
       name: "Fred Levinson"
       person_id: "pbp-fredlevinson"
   crew:
+    - role: "casting"
+      name: "Amos Abrams"
+      person_id: "4319"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
     - role: "production stage manager"
       name: "Lani Ball"
       person_id: "64594"
     - role: "assistant stage manager"
       name: "Michael Byers"
       person_id: "78511"
+    - role: "company manager"
+      name: "Michael O'Rand"
+      person_id: "79025"
+    - role: "press associate"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "general manager"
+      name: "Soloway  Francis"
+      person_id: "100504"
     - role: "stage manager"
       name: "TL Boston"
       person_id: "102893"
@@ -279,6 +297,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Byers"
       person_id: "78511"
+    - role: "Casting"
+      name: "Amos Abrams"
+      person_id: "4319"
+    - role: "General Manager"
+      name: "Soloway  Francis"
+      person_id: "100504"
+    - role: "Company Manager"
+      name: "Michael O'Rand"
+      person_id: "79025"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Associate"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
     - role: "Production Stage Manager"
       name: "A. Robert Altshuler"
       person_id: "pbp-arobertaltshuler"
@@ -455,19 +494,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner |
-| Casting | Amos Abrams |
-| Company Manager | Michael O'Rand |
-| General Manager | Soloway  Francis |
-| General Press Representative | Shirley+Herz+Associates |
-| Press Associate | Sam Rudy |
 | Producer | Fred Levinson, Gladys Nederlander |
-| advertising | Jon Wilner |
-| casting | Amos Abrams |
-| company manager | Michael O'Rand |
-| general manager | Soloway  Francis |
-| general press representative | Shirley+Herz+Associates |
-| press associate | Sam Rudy |
 | producer | Gladys Rackmil |
 | producer (in association with) | Inc. Emhan |
 
@@ -475,10 +502,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
 | Assistant Stage Manager | Michael Byers |
+| Casting | Amos Abrams |
+| Company Manager | Michael O'Rand |
+| General Manager | Soloway  Francis |
+| General Press Representative | Shirley+Herz+Associates |
+| Press Associate | Sam Rudy |
 | Production Stage Manager | A. Robert Altshuler, Lani Ball |
 | Stage Manager | TL Boston |
+| advertising | Jon Wilner |
 | assistant stage manager | Michael Byers |
+| casting | Amos Abrams |
+| company manager | Michael O'Rand |
+| general manager | Soloway  Francis |
+| general press representative | Shirley+Herz+Associates |
+| press associate | Sam Rudy |
 | production stage manager | Lani Ball |
 | stage manager | TL Boston |
 

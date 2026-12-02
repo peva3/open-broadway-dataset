@@ -212,18 +212,51 @@ people:
       name: "Ginger Montel"
       person_id: "40619"
   crew:
+    - role: "general manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "production stage manager"
       name: "Bonnie Panson"
       person_id: "12441"
     - role: "stage manager"
       name: "Fredric H Orner"
       person_id: "37120"
+    - role: "company manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Bonnie Panson"
       person_id: "12441"
     - role: "Stage Manager"
       name: "Fredric H Orner"
       person_id: "37120"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "Associate General Manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "Company Manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -715,28 +748,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | Jim Brandeberry |
 | Associate Producer | Ginger Montel |
-| Casting | Jay Binder |
-| Company Manager | Jim Brandeberry |
-| General Manager | Abbie M Strassler |
-| General Press Representative | Bill Evans &amp; Associates |
-| Press Representative | Jim Randolph |
 | Producer | Dana Broccoli, Duncan C Weldon, Emanuel Azenberg, Frederick Zollo, Ira Pittelman, James L Nederlander, James M Nederlander, Jeffrey A. Sine, Jeffrey Seller, Kevin McCollum, Nicholas Paleologos, Paul Elliott, Scott Nederlander, Triumph Entertainment Ltd. |
-| advertising | Inc. Serino Coyne |
 | associate producer | Ginger Montel |
-| company manager | Jim Brandeberry |
-| general manager | Abbie M Strassler |
-| press representative | Bill Evans +Associates |
 | producer | Frederick Zollo |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Jim Brandeberry |
+| Casting | Jay Binder |
+| Company Manager | Jim Brandeberry |
+| General Manager | Abbie M Strassler |
+| General Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Jim Randolph |
 | Production Stage Manager | Bonnie Panson |
 | Stage Manager | Fredric H Orner |
+| advertising | Inc. Serino Coyne |
+| company manager | Jim Brandeberry |
+| general manager | Abbie M Strassler |
+| press representative | Bill Evans +Associates |
 | production stage manager | Bonnie Panson |
 | stage manager | Fredric H Orner |
 

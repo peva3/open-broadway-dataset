@@ -270,9 +270,15 @@ people:
     - role: "stage manager"
       name: "Elia Kazan"
       person_id: "29305"
+    - role: "press representative"
+      name: "Emmanuel Eisenberg"
+      person_id: "30933"
     - role: "assistant stage manager"
       name: "Gerrit Kraber"
       person_id: "40092"
+    - role: "company manager"
+      name: "Philip Adler"
+      person_id: "89649"
     - role: "Assistant Production Manager"
       name: "Arnold L. Schauer, Jr."
       person_id: "pbp-arnoldlschauerjr"
@@ -285,6 +291,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Harper"
       person_id: "94213"
+    - role: "Company Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Press Representative"
+      name: "Emmanuel Eisenberg"
+      person_id: "30933"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -510,11 +522,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Philip Adler |
-| Press Representative | Emmanuel Eisenberg |
 | Producer | James R Ullman, Sidney Harmon, The Group Theatre Company |
-| company manager | Philip Adler |
-| press representative | Emmanuel Eisenberg |
 | producer | James R Ullman |
 
 ## Stage Crew
@@ -523,8 +531,12 @@ No music credits recorded.
 | --- | --- |
 | Assistant Production Manager | Arnold L. Schauer, Jr. |
 | Assistant Stage Manager | Gerrit Kraber, Robert Harper |
+| Company Manager | Philip Adler |
+| Press Representative | Emmanuel Eisenberg |
 | Stage Manager | Elia Kazan |
 | assistant stage manager | Gerrit Kraber |
+| company manager | Philip Adler |
+| press representative | Emmanuel Eisenberg |
 | stage manager | Elia Kazan |
 
 ## Orchestra

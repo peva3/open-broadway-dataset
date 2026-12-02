@@ -207,6 +207,15 @@ people:
     - role: "Stage Manager"
       name: "Robert Carrington"
       person_id: "93857"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -398,14 +407,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Max Allentuck |
-| Press Representative | James D Proctor, Merle Debuskey |
 | Producer | Kermit Bloomgarden, Robert Whitehead, Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Max Allentuck |
+| Press Representative | James D Proctor, Merle Debuskey |
 | Stage Manager | Harry Young, Milton Carney, Robert Carrington |
 
 ## Orchestra

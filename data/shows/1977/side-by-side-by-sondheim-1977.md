@@ -288,15 +288,39 @@ people:
     - role: "assistant stage manager"
       name: "Artie Masella"
       person_id: "7424"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "general manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
     - role: "stage manager"
       name: "John Grigas"
       person_id: "57594"
+    - role: "press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
     - role: "Stage Manager"
       name: "John Grigas"
       person_id: "57594"
     - role: "Assistant Stage Manager"
       name: "Arthur Masella"
       person_id: "7174"
+    - role: "Casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "General Manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -573,15 +597,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Joanna Merlin |
-| General Manager | Howard Haines |
-| Press Representative | Mary Bryant |
 | Producer | Harold Prince |
-| advertising | Ash  LeDonne |
-| casting | Joanna Merlin |
-| general manager | Howard Haines |
-| press representative | Mary Bryant |
 | producer | Harold Prince |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Ltd. Incomes Company |
 | producer (in association with) | Ruth Mitchell |
@@ -590,9 +606,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Arthur Masella |
+| Casting | Joanna Merlin |
+| General Manager | Howard Haines |
+| Press Representative | Mary Bryant |
 | Stage Manager | John Grigas |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Artie Masella |
+| casting | Joanna Merlin |
+| general manager | Howard Haines |
+| press representative | Mary Bryant |
 | stage manager | John Grigas |
 
 ## Orchestra

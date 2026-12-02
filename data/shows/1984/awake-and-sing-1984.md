@@ -213,18 +213,42 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "circle in the square press representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "circle in the square senior press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
     - role: "stage manager"
       name: "Ted William Sowa"
       person_id: "103310"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Production Stage Manager"
       name: "Michael Ritchie"
       person_id: "79112"
     - role: "Stage Manager"
       name: "Ted William Sowa"
       person_id: "103310"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Senior Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -378,23 +402,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Hughes / Moss Casting |
-| Company Manager | William Conn |
-| Press Representative | David Roggensack |
 | Producer | Circle in the Square |
-| Senior Press Agent | Merle Debuskey |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| circle in the square press representative | David Roggensack |
-| circle in the square senior press agent | Merle Debuskey |
-| company manager | William Conn |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Hughes / Moss Casting |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
 | Production Stage Manager | Michael Ritchie |
+| Senior Press Agent | Merle Debuskey |
 | Stage Manager | Ted William Sowa |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| circle in the square press representative | David Roggensack |
+| circle in the square senior press agent | Merle Debuskey |
+| company manager | William Conn |
 | production stage manager | Michael F Ritchie |
 | stage manager | Ted William Sowa |
 

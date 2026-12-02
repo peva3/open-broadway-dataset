@@ -230,12 +230,24 @@ people:
     - role: "nysf production manager"
       name: "Andrew Mihok"
       person_id: "4766"
+    - role: "nysf at lincoln center press representative"
+      name: "Faith Geer"
+      person_id: "33381"
     - role: "production stage manager"
       name: "Louis Rackoff"
       person_id: "69234"
+    - role: "nysf general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "stage manager"
       name: "Richard S Viola"
       person_id: "93113"
+    - role: "nysf general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "nysf casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -384,16 +396,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | associate producer | Bernard Gersten |
-| nysf at lincoln center press representative | Faith Geer |
-| nysf casting | Rosemarie Tichler |
-| nysf general manager | Robert Kamlot |
-| nysf general press representative | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| nysf at lincoln center press representative | Faith Geer |
+| nysf casting | Rosemarie Tichler |
+| nysf general manager | Robert Kamlot |
+| nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
 | production stage manager | Louis Rackoff |
 | stage manager | Richard S Viola |

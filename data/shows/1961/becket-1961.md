@@ -384,9 +384,18 @@ people:
     - role: "stage manager"
       name: "Frank Dudley"
       person_id: "35402"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "company manager"
+      name: "Oliver W Nicoll"
+      person_id: "86000"
     - role: "assistant stage manager"
       name: "Val Wrenne"
       person_id: "106543"
@@ -399,6 +408,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Val Wrenne"
       person_id: "106543"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Oliver W Nicoll"
+      person_id: "86000"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -669,13 +687,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Oliver W Nicoll |
-| General Manager | Jack Schlissel |
-| Press Representative | James D Proctor |
 | Producer | David Merrick |
-| company manager | Oliver W Nicoll |
-| general manager | Jack Schlissel |
-| press representative | James D Proctor |
 | producer | David Merrick |
 
 ## Stage Crew
@@ -683,9 +695,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Val Wrenne |
+| Company Manager | Oliver W Nicoll |
+| General Manager | Jack Schlissel |
+| Press Representative | James D Proctor |
 | Production Stage Manager | Lucia Victor |
 | Stage Manager | Frank Dudley |
 | assistant stage manager | Val Wrenne |
+| company manager | Oliver W Nicoll |
+| general manager | Jack Schlissel |
+| press representative | James D Proctor |
 | production stage manager | Lucia Victor |
 | stage manager | Frank Dudley |
 

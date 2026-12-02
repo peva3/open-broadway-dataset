@@ -321,12 +321,24 @@ people:
     - role: "stage manager"
       name: "Craig Anderson"
       person_id: "19949"
+    - role: "press representative"
+      name: "William Schelble"
+      person_id: "111459"
     - role: "Production Stage Manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
     - role: "Stage Manager"
       name: "Craig Anderson"
       person_id: "19949"
+    - role: "Press Representative"
+      name: "Susan Bloch"
+      person_id: "102039"
+    - role: "Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
+    - role: "Press Representative"
+      name: "Sedgwick Clark"
+      person_id: "pbp-sedgwickclark"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -487,17 +499,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Sedgwick Clark, Susan Bloch, William Schelble |
 | Producer | Lincoln Center Theater |
-| press representative | William Schelble |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Sedgwick Clark, Susan Bloch, William Schelble |
 | Production Stage Manager | Barbara Mae Phillips |
 | Stage Manager | Craig Anderson |
+| press representative | William Schelble |
 | production stage manager | Barbara Mae Phillips |
 | stage manager | Craig Anderson |
 

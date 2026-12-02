@@ -252,12 +252,27 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Cambra Overend"
       person_id: "14031"
+    - role: "casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "general manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -267,6 +282,27 @@ people:
     - role: "Stage Manager"
       name: "Cambra Overend"
       person_id: "14031"
+    - role: "Company Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -506,26 +542,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Lisa M Poyer |
-| General Press Representative | Aperture Public Relations |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Amy Kass, Chris Boneau, Matt Polk |
 | Producer | Brannon Wiles, Frederick Zollo, James P. MacGilvray, Lucky VIII, Orin Wolf, Robert Cole, Scott M. Delman, Second Chance Productions, Shelter Island Enterprises, The Shubert Organization, Weinstein Live Entertainment |
-| advertising | Inc. Spotco |
-| casting | Cindy Tolan |
-| general manager | Lisa M Poyer |
-| general press representative | Boneau  Bryan Brown |
-| marketing | Situation Interactive |
 | producer | Frederick Zollo |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Lisa M Poyer |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Amy Kass, Chris Boneau, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Jane Grey-Jones |
 | Stage Manager | Cambra Overend |
+| advertising | Inc. Spotco |
+| casting | Cindy Tolan |
+| general manager | Lisa M Poyer |
+| general press representative | Boneau  Bryan Brown |
+| marketing | Situation Interactive |
 | production manager | Aurora Productions |
 | production stage manager | Jane Grey |
 | stage manager | Cambra Overend |

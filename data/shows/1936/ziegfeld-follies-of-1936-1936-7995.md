@@ -1138,15 +1138,33 @@ people:
     - role: "stage manager"
       name: "Archie Thomson"
       person_id: "6488"
+    - role: "press representative"
+      name: "C P Greneker"
+      person_id: "13812"
     - role: "assistant stage manager"
       name: "Dave Weinstein"
       person_id: "21458"
+    - role: "company manager"
+      name: "JM Johnstone"
+      person_id: "49959"
+    - role: "general manager"
+      name: "John Shubert"
+      person_id: "58555"
     - role: "Stage Manager"
       name: "Archie Thomson"
       person_id: "6488"
     - role: "Assistant Stage Manager"
       name: "Dave Weinstein"
       person_id: "21458"
+    - role: "General Manager"
+      name: "John Shubert"
+      person_id: "58555"
+    - role: "Company Manager"
+      name: "JM Johnstone"
+      person_id: "49959"
+    - role: "Press Representative"
+      name: "Claude Greneker"
+      person_id: "pbp-claudegreneker"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1722,13 +1740,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | JM Johnstone |
-| General Manager | John Shubert |
-| Press Representative | Claude Greneker |
 | Producer | Billie Burke, JJ Shubert, Lee Shubert |
-| company manager | JM Johnstone |
-| general manager | John Shubert |
-| press representative | C P Greneker |
 | producer | Billie Burke Ziegfeld |
 
 ## Stage Crew
@@ -1736,8 +1748,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Dave Weinstein |
+| Company Manager | JM Johnstone |
+| General Manager | John Shubert |
+| Press Representative | Claude Greneker |
 | Stage Manager | Archie Thomson |
 | assistant stage manager | Dave Weinstein |
+| company manager | JM Johnstone |
+| general manager | John Shubert |
+| press representative | C P Greneker |
 | stage manager | Archie Thomson |
 
 ## Orchestra

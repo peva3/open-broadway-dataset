@@ -223,9 +223,51 @@ people:
       name: "Jonathan Sanford"
       person_id: "59189"
   crew:
+    - role: "company manager"
+      name: "Adam Jackson"
+      person_id: "789"
     - role: "Production Stage Manager"
       name: "Mark Dobrow"
       person_id: "74617"
+    - role: "General Manager"
+      name: "MagicSpace Entertainment"
+      person_id: "71662"
+    - role: "Company Manager"
+      name: "Adam Jackson"
+      person_id: "789"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "National Publicity"
+      name: "DKC"
+      person_id: "pbp-dkc"
+    - role: "National Publicity Representative"
+      name: "Laura Marvin"
+      person_id: "pbp-lauramarvin"
+    - role: "National Publicity Representative"
+      name: "Emily McGill"
+      person_id: "pbp-emilymcgill"
+    - role: "National Publicity Representative"
+      name: "Brett Gold"
+      person_id: "pbp-brettgold"
+    - role: "National Publicity Representative"
+      name: "Jeff Klein"
+      person_id: "54190"
+    - role: "Advertising/Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing Consultant"
+      name: "Marketing Entertainment Group of America, Inc."
+      person_id: "pbp-marketingentertainmentgroupofamericainc"
   orchestra:
     - instrument: "Drums"
       performer: "Brian Radock"
@@ -412,19 +454,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | AKA |
-| Company Manager | Adam Jackson |
 | Creative Producer | Neil Dorward |
 | Executive Producer | Andrew Spencer, Tim Lawson |
 | Executive/Creative Producer | Simon Painter |
-| General Manager | MagicSpace Entertainment |
-| General Press Representative | Aperture Public Relations |
-| Marketing Consultant | Marketing Entertainment Group of America, Inc. |
-| National Publicity | DKC |
-| National Publicity Representative | Brett Gold, Emily McGill, Jeff Klein, Laura Marvin |
-| Press Representative | Adrian Bryan Brown, Joe Perrotta, Michelle Farabaugh |
 | Producer | Asia Live Network, Jonathan Sanford, Kilburn Live, MagicSpace Entertainment |
-| company manager | Adam Jackson |
 | executive producer | Andrew Spencer |
 | producer | Jonathan Sanford |
 
@@ -432,7 +465,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
+| Company Manager | Adam Jackson |
+| General Manager | MagicSpace Entertainment |
+| General Press Representative | Aperture Public Relations |
+| Marketing Consultant | Marketing Entertainment Group of America, Inc. |
+| National Publicity | DKC |
+| National Publicity Representative | Brett Gold, Emily McGill, Jeff Klein, Laura Marvin |
+| Press Representative | Adrian Bryan Brown, Joe Perrotta, Michelle Farabaugh |
 | Production Stage Manager | Mark Dobrow |
+| company manager | Adam Jackson |
 
 ## Orchestra
 

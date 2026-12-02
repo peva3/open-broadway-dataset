@@ -469,15 +469,57 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "general manager"
+      name: "Denise Cooper"
+      person_id: "22954"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
     - role: "Stage Manager"
       name: "Mark Dobrow"
       person_id: "74617"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
     - role: "Props Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "<i>Machinal</i> General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Associate General Manager"
+      name: "Maggie Cantrick"
+      person_id: "pbp-maggiecantrick"
+    - role: "Company Manager"
+      name: "Carly DiFulvio Allen"
+      person_id: "pbp-carlydifulvioallen"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Michelle Bergmann"
+      person_id: "pbp-michellebergmann"
+    - role: "Press Representative"
+      name: "Layne McNish"
+      person_id: "pbp-laynemcnish"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -901,6 +943,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roundabout Theatre Company |
+| producer | Roundabout Theatre Company |
+| producer (general manager, roundabout theatre company) | Sydney Beers |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | <i>Machinal</i> General Manager | Denise Cooper |
 | Advertising | SpotCo |
 | Associate General Manager | Maggie Cantrick |
@@ -909,19 +959,11 @@ No music credits recorded.
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann |
-| Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| general manager | Denise Cooper |
-| producer | Roundabout Theatre Company |
-| producer (general manager, roundabout theatre company) | Sydney Beers |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
 | Production Stage Manager | Beverly Jenkins |
 | Props Supervisor | Buist Bickley |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Mark Dobrow |
+| general manager | Denise Cooper |
 
 ## Orchestra
 

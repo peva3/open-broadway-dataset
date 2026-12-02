@@ -449,6 +449,21 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "lct company manager"
+      name: "Lynn Landis"
+      person_id: "70447"
+    - role: "lct general press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "marketing"
+      name: "Ziff Marketing"
+      person_id: "112590"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -458,6 +473,21 @@ people:
     - role: "Stage Manager"
       name: "Bonnie Panson"
       person_id: "12441"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "LCT Company Manager"
+      name: "Lynn Landis"
+      person_id: "70447"
+    - role: "LCT General Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Marketing"
+      name: "Ziff Marketing"
+      person_id: "112590"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -683,27 +713,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| LCT Company Manager | Lynn Landis |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Merle Debuskey |
-| Marketing | Ziff Marketing |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| lct company manager | Lynn Landis |
-| lct general manager | Steven C Callahan |
-| lct general press agent | Merle Debuskey |
-| marketing | Ziff Marketing |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| LCT Company Manager | Lynn Landis |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
+| Marketing | Ziff Marketing |
 | Production Stage Manager | Clinton Turner Davis |
 | Stage Manager | Bonnie Panson |
+| advertising | Russek Advertising |
+| lct company manager | Lynn Landis |
+| lct general manager | Steven C Callahan |
+| lct general press agent | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
+| marketing | Ziff Marketing |
 | production stage manager | Clinton Turner Davis |
 | stage manager | Bonnie Panson |
 

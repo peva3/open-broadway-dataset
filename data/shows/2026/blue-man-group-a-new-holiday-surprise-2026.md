@@ -132,6 +132,33 @@ people:
     - role: "Production Props"
       name: "Jacob Normandeau"
       person_id: "pbp-jacobnormandeau"
+    - role: "General Manager, Blue Man Group"
+      name: "Jonathan Screnci"
+      person_id: "pbp-jonathanscrenci"
+    - role: "Company Manager"
+      name: "Chandler Jez"
+      person_id: "pbp-chandlerjez"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Press Representative"
+      name: "Abby Kelley"
+      person_id: "pbp-abbykelley"
+    - role: "Advertising and Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Head of Marketing and Sales, Blue Man Group"
+      name: "Lindsay Sanna"
+      person_id: "pbp-lindsaysanna"
+    - role: "Marketing Manager, Blue Man Group"
+      name: "Brett Fanning"
+      person_id: "pbp-brettfanning"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -276,20 +303,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising and Marketing | AKA |
-| Company Manager | Chandler Jez |
 | Executive Creative Producer, Blue Man Group | Elin Eggertsdottir |
-| General Manager, Blue Man Group | Jonathan Screnci |
-| Head of Marketing and Sales, Blue Man Group | Lindsay Sanna |
-| Marketing Manager, Blue Man Group | Brett Fanning |
-| Press Representative | Abby Kelley, Briana Sanchez, Michael Jorgensen, Rick Miramontez |
 | Producer | Blue Man Group |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | AKA |
 | Assistant Stage Manager | Stephanie Matthews |
+| Company Manager | Chandler Jez |
+| General Manager, Blue Man Group | Jonathan Screnci |
+| Head of Marketing and Sales, Blue Man Group | Lindsay Sanna |
+| Marketing Manager, Blue Man Group | Brett Fanning |
+| Press Representative | Abby Kelley, Briana Sanchez, Michael Jorgensen, Rick Miramontez |
 | Production Props | Jacob Normandeau |
 | Production Stage Manager | Erin Gioia Albrecht |
 

@@ -559,12 +559,24 @@ people:
     - role: "production stage manager"
       name: "Frank Coletti"
       person_id: "35308"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Production Stage Manager"
       name: "Frank Coletti"
       person_id: "35308"
     - role: "Stage Manager"
       name: "Dan Brennan"
       person_id: "20602"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "Maxine Keith"
+      person_id: "77487"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -769,17 +781,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lewis Harmon, Maxine Keith, Sol Jacobson |
 | Producer | David Kapp, Fred Hebert |
-| press representative | Sol Jacobson |
 | producer | David Kapp |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Maxine Keith, Sol Jacobson |
 | Production Stage Manager | Frank Coletti |
 | Stage Manager | Dan Brennan |
+| press representative | Sol Jacobson |
 | production stage manager | Frank Coletti |
 | stage manager | Dan Brennan |
 

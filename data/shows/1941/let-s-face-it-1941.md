@@ -797,12 +797,30 @@ people:
       name: "W Horace Schmidlapp"
       person_id: "108480"
   crew:
+    - role: "general press representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "business manager"
+      name: "Ralph Kravette"
+      person_id: "91102"
+    - role: "associate press representative"
+      name: "Thomas Barrows"
+      person_id: "104351"
     - role: "stage manager"
       name: "William Lilling"
       person_id: "111077"
     - role: "Stage Manager"
       name: "William Lilling"
       person_id: "111077"
+    - role: "Business Manager"
+      name: "Ralph Kravette"
+      person_id: "91102"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Associate Press Representative"
+      name: "Thomas Barrows"
+      person_id: "104351"
   orchestra:
     - instrument: "assistant to mr. horner"
       performer: "Carl Kent"
@@ -1132,20 +1150,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Thomas Barrows |
-| Business Manager | Ralph Kravette |
-| Press Representative | Karl N Bernstein |
 | Producer | Richard W Krakauer, Vinton Freedley, W Horace Schmidlapp |
-| associate press representative | Thomas Barrows |
 | associate producer | W Horace Schmidlapp |
-| business manager | Ralph Kravette |
-| general press representative | Karl N Bernstein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Thomas Barrows |
+| Business Manager | Ralph Kravette |
+| Press Representative | Karl N Bernstein |
 | Stage Manager | William Lilling |
+| associate press representative | Thomas Barrows |
+| business manager | Ralph Kravette |
+| general press representative | Karl N Bernstein |
 | stage manager | William Lilling |
 
 ## Orchestra

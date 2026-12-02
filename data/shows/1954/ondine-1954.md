@@ -272,18 +272,42 @@ people:
       name: "The Playwrights' Company"
       person_id: "103876"
   crew:
+    - role: "company manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
+    - role: "associate press representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
     - role: "assistant stage manager"
       name: "Robert Crawley"
       person_id: "93930"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "stage manager"
       name: "William Chambers"
       person_id: "110378"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Stage Manager"
       name: "William Chambers"
       person_id: "110378"
     - role: "Assistant Stage Manager"
       name: "Robert Crawley"
       person_id: "93930"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Associate Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -547,15 +571,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Reginald Denenholz |
-| Business Manager | Victor Samrock |
-| Company Manager | Lawrence Farrell |
-| Press Representative | William Fields |
 | Producer | The Playwrights' Company |
-| associate press representative | Reginald Denenholz |
-| business manager | Victor Samrock |
-| company manager | Lawrence Farrell |
-| press representative | William Fields |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Schuyler Watts |
 
@@ -564,8 +580,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Robert Crawley |
+| Associate Press Representative | Reginald Denenholz |
+| Business Manager | Victor Samrock |
+| Company Manager | Lawrence Farrell |
+| Press Representative | William Fields |
 | Stage Manager | William Chambers |
 | assistant stage manager | Robert Crawley |
+| associate press representative | Reginald Denenholz |
+| business manager | Victor Samrock |
+| company manager | Lawrence Farrell |
+| press representative | William Fields |
 | stage manager | William Chambers |
 
 ## Orchestra

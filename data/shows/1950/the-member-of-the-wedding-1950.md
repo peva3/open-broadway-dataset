@@ -190,18 +190,42 @@ people:
       name: "Stanley Martineau"
       person_id: "pbp-stanleymartineau"
   crew:
+    - role: "press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
     - role: "stage manager"
       name: "Jus Addiss"
       person_id: "61551"
     - role: "assistant stage manager"
       name: "Louis Peterson"
       person_id: "69224"
+    - role: "associate press representative"
+      name: "Robert Hector"
+      person_id: "94233"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "company manager"
+      name: "Thomas Bodkin"
+      person_id: "104362"
     - role: "Stage Manager"
       name: "Jus Addiss"
       person_id: "61551"
     - role: "Assistant Stage Manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "Company Manager"
+      name: "Thomas V Bodkin"
+      person_id: "104784"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Associate Press Representative"
+      name: "Robert Hector"
+      person_id: "94233"
     - role: "Stage Manager"
       name: "Lester Polakov"
       person_id: "66863"
@@ -501,15 +525,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Robert Hector |
-| Casting | Terry Fay |
-| Company Manager | Thomas V Bodkin |
-| Press Representative | Barry Hyams |
 | Producer | Oliver Rea, Robert Whitehead, Stanley Martineau |
-| associate press representative | Robert Hector |
-| casting | Terry Fay |
-| company manager | Thomas Bodkin |
-| press representative | Barry Hyams |
 | producer | Robert Whitehead |
 
 ## Stage Crew
@@ -517,8 +533,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Howard Fischer, Louis Peterson |
+| Associate Press Representative | Robert Hector |
+| Casting | Terry Fay |
+| Company Manager | Thomas V Bodkin |
+| Press Representative | Barry Hyams |
 | Stage Manager | Howard Fischer, Jus Addiss, Lester Polakov |
 | assistant stage manager | Louis Peterson |
+| associate press representative | Robert Hector |
+| casting | Terry Fay |
+| company manager | Thomas Bodkin |
+| press representative | Barry Hyams |
 | stage manager | Jus Addiss |
 
 ## Orchestra

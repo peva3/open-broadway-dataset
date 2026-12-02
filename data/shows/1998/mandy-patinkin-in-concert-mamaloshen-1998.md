@@ -72,7 +72,40 @@ people:
     - role: "Producer"
       name: "Endemol Theatre Productions"
       person_id: "pbp-endemoltheatreproductions"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "company manager"
+      name: "Staci Levine"
+      person_id: "100754"
+    - role: "Company Manager"
+      name: "Staci Levine"
+      person_id: "100754"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Marketing"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "piano"
       performer: "Lawrence Yurman"
@@ -158,7 +191,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -242,21 +274,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Endemol Theatre Productions |
+| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
 | Company Manager | Staci Levine |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Margery Singer |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Susanne Tighe |
-| Producer | Endemol Theatre Productions |
 | advertising | Inc. Serino Coyne |
 | company manager | Staci Levine |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Boneau  Bryan Brown |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-
-## Stage Crew
-
-No stage crew credits recorded.
 
 ## Orchestra
 
@@ -311,7 +344,6 @@ Tony Award winner Mandy Patinkin performs Yiddish and Yiddish-American songs lov
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.

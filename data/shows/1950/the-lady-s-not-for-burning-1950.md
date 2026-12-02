@@ -161,6 +161,18 @@ people:
     - role: "stage manager"
       name: "Alison Colvil"
       person_id: "3587"
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "company manager"
+      name: "Charles Mulligan"
+      person_id: "16769"
+    - role: "press representative"
+      name: "David Tebet"
+      person_id: "22337"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "Stage Manager"
       name: "Alison Colvil"
       person_id: "3587"
@@ -170,6 +182,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Trader Faulkner"
       person_id: "pbp-traderfaulkner"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "Charles Mulligan"
+      person_id: "16769"
+    - role: "Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - role: "Press Representative"
+      name: "David Tebet"
+      person_id: "22337"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -370,24 +397,24 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | Charles Mulligan |
-| General Manager | C Edwin Knill |
-| Press Representative | David Tebet, Willard Keefe |
 | Producer | Atlantis Productions |
-| advertising | Ingram Ash |
-| company manager | Charles Mulligan |
-| general manager | C Edwin Knill |
-| press representative | David Tebet |
 | producer (in association with) | John C Wilson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Alan Haines, Trader Faulkner |
+| Company Manager | Charles Mulligan |
+| General Manager | C Edwin Knill |
+| Press Representative | David Tebet, Willard Keefe |
 | Stage Manager | Alison Colvil |
+| advertising | Ingram Ash |
 | assistant stage manager | Alan Haines |
+| company manager | Charles Mulligan |
+| general manager | C Edwin Knill |
+| press representative | David Tebet |
 | stage manager | Alison Colvil |
 
 ## Orchestra

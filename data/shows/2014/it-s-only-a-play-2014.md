@@ -324,6 +324,12 @@ people:
       name: "Brian Cromwell Smith"
       person_id: "12826"
   crew:
+    - role: "general manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Props Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
@@ -333,6 +339,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Chris De+Camillis"
       person_id: "17695"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Doug Gaeta"
+      person_id: "25579"
+    - role: "Assistant Company Manager"
+      name: "Kendall Booher"
+      person_id: "63254"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Scott Braun"
+      person_id: "pbp-scottbraun"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Advertising & Promotions"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "DTE Agency"
+      person_id: "pbp-dteagency"
+    - role: "Company Manager"
+      name: "Alexandra Agosta"
+      person_id: "pbp-alexandraagosta"
+    - role: "Press Representative"
+      name: "Lily Robinson"
+      person_id: "pbp-lilyrobinson"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -769,26 +811,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Promotions | AKA |
-| Assistant Company Manager | Kendall Booher |
-| Casting | Caparelliotis Casting |
-| Company Manager | Alexandra Agosta, Doug Gaeta |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | DKC/O&amp;M |
-| Marketing | DTE Agency |
-| Press Representative | Lily Robinson, Michael Jorgensen, Rick Miramontez, Scott Braun |
 | Producer | Barbara Freitag, Brian Cromwell Smith, Caiola Productions, Carl Daikeler, Hal Newman, Hugh Hayes, Hunter Arnold, James Fantaci, Jim Herbert, Ken Davenport, LAMS Productions, Inc., Loraine Alterman Boyle, Mark Lee &amp; Ed Filipowski, Morris Berchard, Peter Stern, Ricardo Hornos, Roy Furman, Roy Putrino, Sanford Robertson, Scott Landis, Stephanie Kramer, Susan Dietz, Tom Kirdahy, Tom Smedes, Wendy Federman |
-| general manager | RichardsCliman Inc |
-| general manager richards / climan, inc. | Tamar Climan |
 | producer | Peter Stern |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Promotions | AKA |
+| Assistant Company Manager | Kendall Booher |
 | Assistant Stage Manager | Chris De+Camillis |
+| Casting | Caparelliotis Casting |
+| Company Manager | Alexandra Agosta, Doug Gaeta |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | DTE Agency |
+| Press Representative | Lily Robinson, Michael Jorgensen, Rick Miramontez, Scott Braun |
 | Production Stage Manager | Jane Grey-Jones |
 | Props Supervisor | Buist Bickley |
+| general manager | RichardsCliman Inc |
+| general manager richards / climan, inc. | Tamar Climan |
 
 ## Orchestra
 

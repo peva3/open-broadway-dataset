@@ -340,6 +340,9 @@ people:
       name: "Sidney Kingsley"
       person_id: "100116"
   crew:
+    - role: "general manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
     - role: "assistant stage manager"
       name: "Guy Cimbalo"
       person_id: "42317"
@@ -349,6 +352,9 @@ people:
     - role: "stage manager"
       name: "Joseph Kapfer"
       person_id: "59714"
+    - role: "general press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "Production Manager"
       name: "Jose Véga"
       person_id: "59334"
@@ -358,6 +364,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Guy Cimbalo"
       person_id: "42317"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "General Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -521,21 +536,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Ben A Boyar |
-| General Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | Sidney Kingsley |
 | associate producer | M Kirshner |
-| general manager | Ben A Boyar |
-| general press representative | Nat Dorfman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Guy Cimbalo |
+| General Manager | Ben A Boyar |
+| General Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Production Manager | Jose Véga |
 | Stage Manager | Joseph Kapfer |
 | assistant stage manager | Guy Cimbalo |
+| general manager | Ben A Boyar |
+| general press representative | Nat Dorfman |
 | production manager | Jose Véga |
 | stage manager | Joseph Kapfer |
 

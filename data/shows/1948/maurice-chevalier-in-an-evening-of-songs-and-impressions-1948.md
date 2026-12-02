@@ -52,7 +52,22 @@ people:
     - role: "Producer"
       name: "Arthur Lesser"
       person_id: "7143"
-  crew: []
+  crew:
+    - role: "business manager"
+      name: "Eddie Lewis"
+      person_id: "26775"
+    - role: "press representative"
+      name: "Lenny Traube"
+      person_id: "65982"
+    - role: "Business Manager"
+      name: "Eddie Lewis"
+      person_id: "26775"
+    - role: "Press Representative"
+      name: "Lenny Traube"
+      person_id: "65982"
+    - role: "Personal Press Representative For Maurice Chevalier"
+      name: "Max Ruppa"
+      person_id: "pbp-maxruppa"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -96,7 +111,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -172,17 +186,18 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Eddie Lewis |
-| Personal Press Representative For Maurice Chevalier | Max Ruppa |
-| Press Representative | Lenny Traube |
 | Producer | Arthur Lesser |
-| business manager | Eddie Lewis |
-| press representative | Lenny Traube |
 | producer | Arthur Lesser |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Business Manager | Eddie Lewis |
+| Personal Press Representative For Maurice Chevalier | Max Ruppa |
+| Press Representative | Lenny Traube |
+| business manager | Eddie Lewis |
+| press representative | Lenny Traube |
 
 ## Orchestra
 
@@ -220,7 +235,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

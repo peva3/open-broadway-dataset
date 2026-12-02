@@ -737,18 +737,30 @@ people:
       name: "David Merrick"
       person_id: "22057"
   crew:
+    - role: "casting consultant"
+      name: "Abe Newborn"
+      person_id: "568"
     - role: "assistant stage manager"
       name: "Beau Tilden"
       person_id: "8943"
     - role: "production stage manager"
       name: "David Kanter"
       person_id: "21898"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "production manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "advertising"
+      name: "John Golden"
+      person_id: "57569"
     - role: "stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
+    - role: "press representative"
+      name: "Robert Hector"
+      person_id: "94233"
     - role: "Production Manager"
       name: "Jean Barrere"
       person_id: "53430"
@@ -758,6 +770,24 @@ people:
     - role: "Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
+    - role: "Casting Consultant"
+      name: "Martin Baum"
+      person_id: "pbp-martinbaum"
+    - role: "Casting Consultant"
+      name: "Abe Newborn"
+      person_id: "568"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Press Representative"
+      name: "Robert Hector"
+      person_id: "94233"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "John Golden"
+      person_id: "57569"
     - role: "Production Stage Manager"
       name: "David Kanter"
       person_id: "21898"
@@ -1149,26 +1179,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, John Golden |
-| Casting Consultant | Abe Newborn, Martin Baum |
-| General Manager | Jack Schlissel |
-| Press Representative | Robert Hector |
 | Producer | David Merrick, Joshua Logan |
-| advertising | John Golden |
-| casting consultant | Abe Newborn |
-| general manager | Jack Schlissel |
-| press representative | Robert Hector |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, John Golden |
 | Assistant Stage Manager | Beau Tilden, Kevin Scott |
+| Casting Consultant | Abe Newborn, Martin Baum |
+| General Manager | Jack Schlissel |
+| Press Representative | Robert Hector |
 | Production Manager | Jean Barrere |
 | Production Stage Manager | David Kanter |
 | Stage Manager | Charles Blackwell, Kermit Kegley |
+| advertising | John Golden |
 | assistant stage manager | Beau Tilden |
+| casting consultant | Abe Newborn |
+| general manager | Jack Schlissel |
+| press representative | Robert Hector |
 | production manager | Jean Barrere |
 | production stage manager | David Kanter |
 | stage manager | Kermit Kegley |

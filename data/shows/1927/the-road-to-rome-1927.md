@@ -266,9 +266,15 @@ people:
     - role: "stage manager"
       name: "Robert McGroarty"
       person_id: "94521"
+    - role: "press representative"
+      name: "Tom Weatherly"
+      person_id: "105669"
     - role: "Stage Manager"
       name: "Robert McGroarty"
       person_id: "94521"
+    - role: "Press Representative"
+      name: "Tom Weatherly"
+      person_id: "105669"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -435,16 +441,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Tom Weatherly |
 | Producer | Dwight Deere Wiman, William A Brady |
-| press representative | Tom Weatherly |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Tom Weatherly |
 | Stage Manager | Robert McGroarty |
+| press representative | Tom Weatherly |
 | stage manager | Robert McGroarty |
 
 ## Orchestra

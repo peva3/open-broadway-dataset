@@ -147,6 +147,9 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
+    - role: "press representative"
+      name: "Howard Newman"
+      person_id: "47494"
     - role: "stage manager"
       name: "Irving Buchman"
       person_id: "48726"
@@ -156,6 +159,12 @@ people:
     - role: "Stage Manager"
       name: "James McGillicuddy"
       person_id: "51895"
+    - role: "Company Manager"
+      name: "Milton Baron"
+      person_id: "80052"
+    - role: "Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -291,17 +300,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Milton Baron |
-| Press Representative | Howard Newman |
 | Producer | Richard Adler, Roger L Stevens |
-| press representative | Howard Newman |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Milton Baron |
+| Press Representative | Howard Newman |
 | Stage Manager | Irving Buchman, James McGillicuddy |
+| press representative | Howard Newman |
 | stage manager | Irving Buchman |
 
 ## Orchestra

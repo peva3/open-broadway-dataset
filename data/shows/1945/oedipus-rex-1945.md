@@ -138,7 +138,13 @@ people:
     - role: "Producer"
       name: "Joel Schenker"
       person_id: "56611"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "M Eleanor Fitzgerald"
+      person_id: "70634"
+    - role: "Press"
+      name: "Marjorie Barkentin"
+      person_id: "pbp-marjoriebarkentin"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -181,7 +187,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -278,14 +283,15 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | M Eleanor Fitzgerald |
-| Press | Marjorie Barkentin |
 | Producer | Harry G. Alsberg, James Light, Joel Schenker, Readers Theater Inc |
 | producer | Joel W Schenker |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | M Eleanor Fitzgerald |
+| Press | Marjorie Barkentin |
 
 ## Orchestra
 
@@ -328,7 +334,6 @@ When the shepherd …
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

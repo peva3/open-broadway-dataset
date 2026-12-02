@@ -599,6 +599,9 @@ people:
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
+    - role: "lct general manager"
+      name: "Adam Siegel"
+      person_id: "824"
     - role: "1st assistant stage manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
@@ -608,9 +611,24 @@ people:
     - role: "2nd assistant stage manager"
       name: "Jennifer Rae Moore"
       person_id: "54587"
+    - role: "associate company manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "company manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "general press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
     - role: "production stage manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -626,6 +644,30 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Jennifer Rae Moore"
       person_id: "54587"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Associate Company Manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "LCT Press Associate"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "LCT Press Associate"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "cello"
       performer: "Anik Oulianine"
@@ -1231,22 +1273,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Josh Lowenthal |
-| Casting | Telsey + Company |
-| Company Manager | Matthew Markoff |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi |
 | LCT Musical Theater Associate Producer | Ira Weitzman |
-| LCT Press Associate | Amanda Kaus, Barbara Carroll |
 | Producer | Lincoln Center Theater |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Josh Lowenthal |
-| casting | Telsey + Company |
-| company manager | Matthew Markoff |
-| general press representative | Philip+Rinaldi+Publicity |
-| lct general manager | Adam Siegel |
 | lct musical theatre associate producer | Ira Weitzman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Bob Boyett |
@@ -1259,9 +1288,22 @@ No guest appearances recorded.
 | 1st assistant stage manager | Andrea O Saraffian |
 | 2nd Assistant Stage Manager | Jennifer Rae Moore |
 | 2nd assistant stage manager | Jennifer Rae Moore |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Josh Lowenthal |
+| Casting | Telsey + Company |
+| Company Manager | Matthew Markoff |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Press Associate | Amanda Kaus, Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Rolt Smith |
 | Properties Coordinator | Kathy FabianPropstar |
+| advertising | Inc. Serino Coyne |
+| associate company manager | Josh Lowenthal |
+| casting | Telsey + Company |
+| company manager | Matthew Markoff |
+| general press representative | Philip+Rinaldi+Publicity |
+| lct general manager | Adam Siegel |
 | production manager | Jeff Hamlin |
 | production stage manager | Rolt Smith |
 

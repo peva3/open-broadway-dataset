@@ -309,9 +309,24 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "company manager"
+      name: "Leslie A Glassburn"
+      person_id: "66634"
+    - role: "associate general manager"
+      name: "Maggie Edelman"
+      person_id: "71623"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "assistant stage manager"
       name: "Thea Bradshaw Gillies"
       person_id: "103964"
@@ -324,6 +339,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Thea Bradshaw Scott"
       person_id: "103965"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "Nina Lannan"
+      person_id: "84947"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -898,17 +928,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Jim Carnahan |
-| General Manager | Nina Lannan |
-| General Press Representative | Barlow Hartman |
-| Marketing | HHC Marketing |
 | Producer | Arielle Tepper, Bob Boyett, Debra Black, Dede Harris, Jon Avnet, Joyce Schweickert, Morton Swinsky, National Theatre, Ostar Productions, Robert Fox, Roy Furman, Stephanie P McClelland |
-| advertising | Inc. Spotco |
-| associate general manager | Maggie Edelman |
-| company manager | Leslie A Glassburn |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Barlow Hartman Public Relations |
 | producer | Morton Swinsky |
 | producer (in association with) | Joyce Schweickert |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -918,10 +938,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Thea Bradshaw Scott |
+| Casting | Jim Carnahan |
+| General Manager | Nina Lannan |
+| General Press Representative | Barlow Hartman |
+| Marketing | HHC Marketing |
 | Production Manager | Arthur P Siccardi |
 | Production Stage Manager | James Harker |
+| advertising | Inc. Spotco |
 | assistant stage manager | Thea Bradshaw Gillies |
+| associate general manager | Maggie Edelman |
+| company manager | Leslie A Glassburn |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Barlow Hartman Public Relations |
 | production manager | Arthur Siccardi |
 
 ## Orchestra

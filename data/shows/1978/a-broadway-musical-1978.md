@@ -399,6 +399,15 @@ people:
       name: "Maria Di Dia"
       person_id: "73078"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
     - role: "production stage manager"
       name: "David Rubenstein"
       person_id: "22224"
@@ -408,6 +417,9 @@ people:
     - role: "assistant stage manager"
       name: "Sherry Cohen"
       person_id: "99814"
+    - role: "general press representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
     - role: "Production Stage Manager"
       name: "David Rubenstein"
       person_id: "22224"
@@ -417,6 +429,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Weiler / Miller Associates"
+      person_id: "pbp-weilermillerassociates"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "General Press Representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra:
     - instrument: "Assistant Conductor & Keyboards"
       performer: "Tim Stella"
@@ -609,27 +639,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Maria Di Dia |
-| Casting | Barry Moss, Julie Hughes |
-| General Manager | Weiler / Miller Associates |
-| General Press Representative | Jeffrey Richards Associates, Warren Knowlton |
 | Producer | Garth Drabinsky, Norman Kean |
-| advertising | Ash  LeDonne |
 | associate producer | Maria Di Dia |
-| casting | Barry Moss |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Warren Knowlton |
 | producer | Norman Kean |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Sherry Cohen |
+| Casting | Barry Moss, Julie Hughes |
+| General Manager | Weiler / Miller Associates |
+| General Press Representative | Jeffrey Richards Associates, Warren Knowlton |
 | Production Stage Manager | David Rubenstein |
 | Stage Manager | Judith Binus |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Sherry Cohen |
+| casting | Barry Moss |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Warren Knowlton |
 | production stage manager | David Rubenstein |
 | stage manager | Judy Binus |
 

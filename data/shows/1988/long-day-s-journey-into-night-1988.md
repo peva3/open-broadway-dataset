@@ -184,15 +184,45 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
+    - role: "advertising"
+      name: "Inc. Attisano Levine"
+      person_id: "7556"
+    - role: "general manager"
+      name: "Barbara Carrellas"
+      person_id: "8165"
     - role: "production stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "press representative"
+      name: "Owen Levy"
+      person_id: "86420"
     - role: "Production Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "Production Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Barbara Carrellas"
+      person_id: "8165"
+    - role: "Press Representative"
+      name: "Burnham Callaghan Associates"
+      person_id: "13515"
+    - role: "Press Representative"
+      name: "Owen Levy"
+      person_id: "86420"
+    - role: "Advertising"
+      name: "Attisano Levine, Inc."
+      person_id: "pbp-attisanolevineinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -436,15 +466,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Attisano Levine, Inc. |
-| Casting | Fran Kumin, Meg Simon |
-| General Manager | Barbara Carrellas |
-| Press Representative | Burnham Callaghan Associates, Owen Levy |
 | Producer | Alexander H Cohen, Ken Marsolais, The John F. Kennedy Center for the Performing Arts |
-| advertising | Inc. Attisano Levine |
-| casting | Meg Simon |
-| general manager | Barbara Carrellas |
-| press representative | Owen Levy |
 | producer | Ken Marsolais |
 | producer (in association with) | Elizabeth D White |
 
@@ -452,7 +474,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| Casting | Fran Kumin, Meg Simon |
+| General Manager | Barbara Carrellas |
+| Press Representative | Burnham Callaghan Associates, Owen Levy |
 | Production Stage Manager | John Handy, Mitchell Erickson |
+| advertising | Inc. Attisano Levine |
+| casting | Meg Simon |
+| general manager | Barbara Carrellas |
+| press representative | Owen Levy |
 | production stage manager | John Handy |
 
 ## Orchestra

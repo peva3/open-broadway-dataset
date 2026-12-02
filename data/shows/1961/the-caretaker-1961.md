@@ -106,12 +106,18 @@ people:
     - role: "production stage manager"
       name: "Fred Hebert"
       person_id: "36442"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "Production Stage Manager"
       name: "Fred Hebert"
       person_id: "36442"
     - role: "Stage Manager"
       name: "Charles Forsythe"
       person_id: "16294"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -293,17 +299,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson |
 | Producer | Frederick Brisson, Gilbert Miller, Roger L Stevens |
-| press representative | Harvey B Sabinson |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson |
 | Production Stage Manager | Fred Hebert |
 | Stage Manager | Charles Forsythe |
+| press representative | Harvey B Sabinson |
 | production stage manager | Fred Hebert |
 | stage manager | Charles Forsythe |
 

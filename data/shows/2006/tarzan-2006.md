@@ -676,9 +676,24 @@ people:
     - role: "assistant stage manager"
       name: "Allison A Lee"
       person_id: "3856"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "associate company manager"
+      name: "Eduardo Castro"
+      person_id: "27618"
     - role: "stage manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "company manager"
+      name: "Randy Meyer"
+      person_id: "91383"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Clifford Schwartz"
       person_id: "19112"
@@ -694,6 +709,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert M Armitage"
       person_id: "94464"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "Company Manager"
+      name: "Randy Meyer"
+      person_id: "91383"
+    - role: "Associate Company Manager"
+      name: "Eduardo Castro"
+      person_id: "27618"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Assistant"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Frank Lombardi"
       person_id: "35687"
@@ -1516,33 +1561,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Eduardo Castro |
 | Associate Producer | Marshall B Purdy |
-| Casting | Bernard Telsey |
-| Company Manager | Randy Meyer |
-| General Press Representative | Aperture Public Relations |
 | Music Producer | Paul Bogaev |
-| Press Assistant | Matt Ross |
-| Press Representative | Chris Boneau, Jim Byk, Juliana Hannett, Matt Polk |
 | Producer | Disney Theatrical Productions |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Eduardo Castro |
 | associate producer | Marshall B Purdy |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Randy Meyer |
 | music producer | Paul Bogaev |
-| press representative | Boneau  Bryan Brown |
 | producer and president, disney theatrical group | Thomas Schumacher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Allison A Lee, Julia P Jones, Robert M Armitage, Tanya Gillette |
+| Associate Company Manager | Eduardo Castro |
+| Casting | Bernard Telsey |
+| Company Manager | Randy Meyer |
+| General Press Representative | Aperture Public Relations |
+| Press Assistant | Matt Ross |
+| Press Representative | Chris Boneau, Jim Byk, Juliana Hannett, Matt Polk |
 | Production Stage Manager | Clifford Schwartz, Frank Lombardi |
 | Stage Manager | Frank Lombardi, Kenneth J McGee |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Allison A Lee |
+| associate company manager | Eduardo Castro |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Randy Meyer |
+| press representative | Boneau  Bryan Brown |
 | stage manager | Kenneth J McGee |
 
 ## Orchestra

@@ -269,15 +269,24 @@ people:
       name: "Zev Buffman"
       person_id: "pbp-zevbuffman"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "stage manager"
       name: "Carol Raymont"
       person_id: "14807"
     - role: "assistant stage manager"
       name: "Johnny Evans"
       person_id: "58929"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
     - role: "production stage manager"
       name: "William Krot"
       person_id: "111014"
+    - role: "company manager"
+      name: "William Orton"
+      person_id: "111272"
     - role: "Production Stage Manager"
       name: "William Krot"
       person_id: "111014"
@@ -287,6 +296,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Johnny Evans"
       person_id: "58929"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "William Orton"
+      person_id: "111272"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -296,6 +317,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Irwin Marcus"
       person_id: "pbp-irwinmarcus"
+    - role: "General Manager"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -475,13 +499,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William Orton |
-| General Manager | Elizabeth I McCann, Robert Kamlot |
-| Press Representative | Ben Kornzweig, Reginald Denenholz |
 | Producer | Claire Nichtern, Zev Buffman |
-| company manager | William Orton |
-| general manager | Robert Kamlot |
-| press representative | Ben Kornzweig |
 | producer | Claire Nichtern |
 
 ## Stage Crew
@@ -489,9 +507,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Irwin Marcus, Johnny Evans |
+| Company Manager | William Orton |
+| General Manager | Elizabeth I McCann, Robert Kamlot |
+| Press Representative | Ben Kornzweig, Reginald Denenholz |
 | Production Stage Manager | Martin Gold, William Krot |
 | Stage Manager | Carol Raymont, William Callan |
 | assistant stage manager | Johnny Evans |
+| company manager | William Orton |
+| general manager | Robert Kamlot |
+| press representative | Ben Kornzweig |
 | production stage manager | William Krot |
 | stage manager | Carol Raymont |
 

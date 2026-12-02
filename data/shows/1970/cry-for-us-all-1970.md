@@ -338,12 +338,24 @@ people:
     - role: "production stage manager"
       name: "James S Gelb"
       person_id: "52116"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
     - role: "Stage Manager"
       name: "Bob Burland"
       person_id: "11950"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -550,9 +562,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson, Lee Solters, Ted Goldsmith |
 | Producer | Mitch Leigh |
-| press representative | Lee Solters |
 | producer | Mitch Leigh |
 | producer (in association with) | Gerald Goldsmith |
 
@@ -560,8 +570,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters, Ted Goldsmith |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Bob Burland |
+| press representative | Lee Solters |
 | production stage manager | James S Gelb |
 | stage manager | Bob Burland |
 

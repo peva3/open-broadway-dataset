@@ -60,12 +60,36 @@ people:
       name: "Greer Garson"
       person_id: "41871"
   crew:
+    - role: "press representative"
+      name: "Arthur Solomon"
+      person_id: "7311"
+    - role: "general manager"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
     - role: "production stage manager"
       name: "Larry Bussard"
       person_id: "64660"
     - role: "Production Stage Manager"
       name: "Larry Bussard"
       person_id: "64660"
+    - role: "General Manager"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "Company Manager"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Arthur Cantor Associates"
+      person_id: "6902"
+    - role: "Press Representative"
+      name: "Arthur Solomon"
+      person_id: "7311"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -185,21 +209,21 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Company Manager | Arthur Cantor |
-| General Manager | Harvey Elliott |
-| Press Representative | Arthur Cantor Associates, Arthur Solomon |
 | Producer | Arthur Cantor, Greer Garson |
-| advertising | Jon Wilner |
-| general manager | Harvey Elliott |
-| press representative | Arthur Solomon |
 | producer | Greer Garson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Company Manager | Arthur Cantor |
+| General Manager | Harvey Elliott |
+| Press Representative | Arthur Cantor Associates, Arthur Solomon |
 | Production Stage Manager | Larry Bussard |
+| advertising | Jon Wilner |
+| general manager | Harvey Elliott |
+| press representative | Arthur Solomon |
 | production stage manager | Larry Bussard |
 
 ## Orchestra

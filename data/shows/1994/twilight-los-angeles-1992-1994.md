@@ -168,18 +168,51 @@ people:
       name: "Freddy Bienstock"
       person_id: "pbp-freddybienstock"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Caroline F Turner"
+      person_id: "14910"
     - role: "production stage manager"
       name: "Jane E Neufeld"
       person_id: "52548"
     - role: "stage manager"
       name: "Jane Gorey"
       person_id: "52585"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "company manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
     - role: "Production Stage Manager"
       name: "Jane E Neufeld"
       person_id: "52548"
     - role: "Stage Manager"
       name: "Jane Gorey"
       person_id: "52585"
+    - role: "General Manager"
+      name: "Caroline F Turner"
+      person_id: "14910"
+    - role: "General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "General Manager"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
+    - role: "Company Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Elisabeth Ford"
+      person_id: "pbp-elisabethford"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -505,16 +538,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Daryl Roth, Freddy Bienstock, Harriet Newman Leve, James D Stern, Jeanne Rizzo, Jo Lynne Worley, Ronald A. Pizzuti, The Booking Office, Inc |
-| Company Manager | Susan Sampliner |
-| General Manager | Benjamin Mordecai, Caroline F Turner, Elisabeth Ford, James Triner |
-| Press Representative | Aperture Public Relations |
 | Producer | Benjamin Mordecai, Center Theatre Group, George C Wolfe, Laura Rafaty, Mark Taper Forum, New York Shakespeare Festival, Ric Wanetik, The Joseph Papp Public Theater |
-| advertising | Inc. Serino Coyne |
-| company manager | Susan Sampliner |
-| general manager | Caroline F Turner |
-| press representative | Boneau  Bryan Brown |
 | producer | Ric Wanetik |
 | producer (in association with) | Jo Lynne Worley |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -523,8 +548,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Susan Sampliner |
+| General Manager | Benjamin Mordecai, Caroline F Turner, Elisabeth Ford, James Triner |
+| Press Representative | Aperture Public Relations |
 | Production Stage Manager | Jane E Neufeld |
 | Stage Manager | Jane Gorey |
+| advertising | Inc. Serino Coyne |
+| company manager | Susan Sampliner |
+| general manager | Caroline F Turner |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Jane E Neufeld |
 | stage manager | Jane Gorey |
 

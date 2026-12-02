@@ -141,18 +141,39 @@ people:
       name: "The Theatre Group, University Extension, UCLA"
       person_id: "pbp-thetheatregroupuniversityextensionucla"
   crew:
+    - role: "general manager"
+      name: "Marshall Young"
+      person_id: "75011"
     - role: "stage manager"
       name: "Robert Darnell"
       person_id: "93960"
     - role: "assistant stage manager"
       name: "Robert Doyle"
       person_id: "93999"
+    - role: "company manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
+    - role: "press representative"
+      name: "Violet Welles"
+      person_id: "107733"
     - role: "Stage Manager"
       name: "Robert Darnell"
       person_id: "93960"
     - role: "Assistant Stage Manager"
       name: "Robert Doyle"
       person_id: "93999"
+    - role: "General Manager"
+      name: "Marshall Young"
+      person_id: "75011"
+    - role: "Company Manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
+    - role: "Press Representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -285,13 +306,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Sam Pagliaro |
-| General Manager | Marshall Young |
-| Press Representative | Gertrude Kirschner, Violet Welles |
 | Producer | Joseph Cates, The Theatre Group, University Extension, UCLA |
-| company manager | Sam Pagliaro |
-| general manager | Marshall Young |
-| press representative | Violet Welles |
 | producer | Joseph Cates |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -300,8 +315,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Robert Doyle |
+| Company Manager | Sam Pagliaro |
+| General Manager | Marshall Young |
+| Press Representative | Gertrude Kirschner, Violet Welles |
 | Stage Manager | Robert Darnell |
 | assistant stage manager | Robert Doyle |
+| company manager | Sam Pagliaro |
+| general manager | Marshall Young |
+| press representative | Violet Welles |
 | stage manager | Robert Darnell |
 
 ## Orchestra

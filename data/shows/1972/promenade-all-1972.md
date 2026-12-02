@@ -187,6 +187,9 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "press representative"
+      name: "Fred Weterick"
+      person_id: "36711"
     - role: "stage manager"
       name: "James Staley"
       person_id: "52172"
@@ -196,6 +199,12 @@ people:
     - role: "Stage Manager"
       name: "James Staley"
       person_id: "52172"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Fred Weterick"
+      person_id: "36711"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -351,10 +360,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Producer | Rose Teed |
-| Press Representative | Arthur Cantor, Fred Weterick |
 | Producer | Arthur Cantor, Charles Taubman, Fred Coe |
 | assistant to the producer | Rose Teed |
-| press representative | Fred Weterick |
 | producer | Charles Taubman |
 | producer (in association with) | Inc. Larc |
 
@@ -362,8 +369,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Arthur Cantor, Fred Weterick |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | James Staley |
+| press representative | Fred Weterick |
 | production stage manager | Ben Janney |
 | stage manager | James Staley |
 

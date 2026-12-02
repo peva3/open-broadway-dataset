@@ -182,9 +182,24 @@ people:
     - role: "stage manager"
       name: "Felix Jacoves"
       person_id: "33622"
+    - role: "general manager"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Stage Manager"
       name: "Felix Jacoves"
       person_id: "33622"
+    - role: "General Manager"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -350,17 +365,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Kermit Bloomgarden |
-| Press Representative | Richard Maney, Sol Jacobson |
 | Producer | Herman Shumlin |
-| general manager | Kermit Bloomgarden |
-| press representative | Richard Maney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Kermit Bloomgarden |
+| Press Representative | Richard Maney, Sol Jacobson |
 | Stage Manager | Felix Jacoves |
+| general manager | Kermit Bloomgarden |
+| press representative | Richard Maney |
 | stage manager | Felix Jacoves |
 
 ## Orchestra

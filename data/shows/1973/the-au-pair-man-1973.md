@@ -139,9 +139,18 @@ people:
     - role: "production stage manager"
       name: "Dean Compton"
       person_id: "22561"
+    - role: "advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "press representative"
+      name: "Faith Geer"
+      person_id: "33381"
     - role: "stage manager"
       name: "John Beven"
       person_id: "56904"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "Production Manager for NY Shakespeare Festival at Lincoln Center"
       name: "Ron Abbott"
       person_id: "95595"
@@ -154,6 +163,27 @@ people:
     - role: "Stage Manager"
       name: "John Beven"
       person_id: "56904"
+    - role: "General Manager for NY Shakespeare Festival at Lincoln Center"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "General Manager for NY Shakespeare Festival"
+      name: "David Black"
+      person_id: "21551"
+    - role: "Company Manager for NY Shakespeare Festival at Lincoln Center"
+      name: "Charles Willard"
+      person_id: "82672"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -349,28 +379,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
-| Company Manager for NY Shakespeare Festival at Lincoln Center | Charles Willard |
 | Consultant to the Producer | Novella Nelson |
-| General Manager for NY Shakespeare Festival | David Black |
-| General Manager for NY Shakespeare Festival at Lincoln Center | Robert Kamlot |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Faith Geer |
 | Producer | New York Shakespeare Festival |
-| advertising | Don Josephson |
 | associate producer | Bernard Gersten |
-| general press representative | Merle Debuskey |
-| press representative | Faith Geer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Company Manager for NY Shakespeare Festival at Lincoln Center | Charles Willard |
+| General Manager for NY Shakespeare Festival | David Black |
+| General Manager for NY Shakespeare Festival at Lincoln Center | Robert Kamlot |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Faith Geer |
 | Production Manager for NY Shakespeare Festival | Andrew Mihok |
 | Production Manager for NY Shakespeare Festival at Lincoln Center | Ron Abbott |
 | Production Stage Manager | Dean Compton |
 | Stage Manager | John Beven |
+| advertising | Don Josephson |
+| general press representative | Merle Debuskey |
+| press representative | Faith Geer |
 | production stage manager | Dean Compton |
 | stage manager | John Beven |
 

@@ -535,18 +535,51 @@ people:
     - role: "assistant stage manager"
       name: "Anthony Whitehouse"
       person_id: "6284"
+    - role: "general manager"
+      name: "Ashton Springer"
+      person_id: "7500"
+    - role: "company manager"
+      name: "Carolyne A Jones"
+      person_id: "15073"
+    - role: "press representative"
+      name: "Fred Hoot"
+      person_id: "36455"
     - role: "stage manager"
       name: "Kenneth Hanson"
       person_id: "63352"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "production stage manager"
       name: "Michael Maurer"
       person_id: "78948"
+    - role: "assistant general manager"
+      name: "Susan Chase"
+      person_id: "102056"
     - role: "Production Stage Manager"
       name: "Sam Ellis"
       person_id: "98076"
     - role: "Assistant Stage Manager"
       name: "E Lynn Nickerson"
       person_id: "26162"
+    - role: "General Manager"
+      name: "Ashton Springer"
+      person_id: "7500"
+    - role: "Assistant General Manager"
+      name: "Susan Chase"
+      person_id: "102056"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "Press Representative"
+      name: "Fred Hoot"
+      person_id: "36455"
     - role: "Production Stage Manager"
       name: "Michael Maurer"
       person_id: "78948"
@@ -556,6 +589,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Anthony Whitehouse"
       person_id: "6284"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra:
     - instrument: "guitar and flute"
       performer: "Rudy Stevenson"
@@ -942,19 +978,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Assistant General Manager | Susan Chase |
-| General Manager | Ashton Springer |
-| General Press Representative | Max Eisen |
 | Original Producer | Media House |
-| Press Representative | Barbara Glenn, Fred Hoot |
 | Producer | Ashton Springer, J. Lloyd Grant, Richard Bell, Robert M Cooper |
-| advertising | Lawrence Weiner And Associates |
-| assistant general manager | Susan Chase |
-| company manager | Carolyne A Jones |
-| general manager | Ashton Springer |
-| general press representative | Max Eisen |
-| press representative | Fred Hoot |
 | producer (in association with) | Moe Septee Inc |
 | producer (original producer) | Media House |
 
@@ -962,10 +987,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Assistant General Manager | Susan Chase |
 | Assistant Stage Manager | Anthony Whitehouse, E Lynn Nickerson |
+| General Manager | Ashton Springer |
+| General Press Representative | Max Eisen |
+| Press Representative | Barbara Glenn, Fred Hoot |
 | Production Stage Manager | Michael Maurer, Sam Ellis |
 | Stage Manager | Kenneth Hanson |
+| advertising | Lawrence Weiner And Associates |
+| assistant general manager | Susan Chase |
 | assistant stage manager | Anthony Whitehouse |
+| company manager | Carolyne A Jones |
+| general manager | Ashton Springer |
+| general press representative | Max Eisen |
+| press representative | Fred Hoot |
 | production stage manager | Michael Maurer |
 | stage manager | Kenneth Hanson |
 

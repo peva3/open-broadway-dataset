@@ -240,18 +240,51 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "circle in the square press representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "circle in the square senior press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
     - role: "stage manager"
       name: "Ted William Sowa"
       person_id: "103310"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Production Stage Manager"
       name: "Michael Ritchie"
       person_id: "79112"
     - role: "Stage Manager"
       name: "Ted William Sowa"
       person_id: "103310"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Circle in the Square Senior Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Circle in the Square Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Advertising"
+      name: "Ash / LeDonne / Fisher"
+      person_id: "pbp-ashledonnefisher"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra:
     - instrument: "Entre'acte music performed at the piano"
       performer: "Don Josephson"
@@ -431,25 +464,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash / LeDonne / Fisher, The Golden Group |
-| Casting | Hughes / Moss Casting |
-| Circle in the Square Press Representative | David Roggensack |
-| Circle in the Square Senior Press Agent | Merle Debuskey |
-| Company Manager | William Conn |
 | Producer | Circle in the Square |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| circle in the square press representative | David Roggensack |
-| circle in the square senior press agent | Merle Debuskey |
-| company manager | William Conn |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash / LeDonne / Fisher, The Golden Group |
+| Casting | Hughes / Moss Casting |
+| Circle in the Square Press Representative | David Roggensack |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
+| Company Manager | William Conn |
 | Production Stage Manager | Michael Ritchie |
 | Stage Manager | Ted William Sowa |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| circle in the square press representative | David Roggensack |
+| circle in the square senior press agent | Merle Debuskey |
+| company manager | William Conn |
 | production stage manager | Michael F Ritchie |
 | stage manager | Ted William Sowa |
 

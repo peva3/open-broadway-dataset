@@ -69,7 +69,16 @@ people:
     - role: "Producer"
       name: "Hal Zeiger"
       person_id: "42949"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Lisa Lipsky"
+      person_id: "68017"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -113,7 +122,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -190,14 +198,15 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Lipsky, Lisa Lipsky |
 | Producer | Hal Zeiger |
-| press representative | David Lipsky |
 | producer | Hal Zeiger |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | David Lipsky, Lisa Lipsky |
+| press representative | David Lipsky |
 
 ## Orchestra
 
@@ -228,7 +237,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

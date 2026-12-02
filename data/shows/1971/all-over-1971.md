@@ -201,12 +201,39 @@ people:
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "press representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "general manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "company manager"
+      name: "Oscar Abraham"
+      person_id: "86198"
     - role: "Production Stage Manager"
       name: "Bruce A Hoover"
       person_id: "13111"
     - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "General Manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "Company Manager"
+      name: "Oscar Abraham"
+      person_id: "86198"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Press Representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -389,22 +416,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Oscar Abraham |
-| General Manager | Michael Kasdan |
-| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
 | Producer | Theater 1971 |
 | assistant to the producer | Jack Custer |
-| company manager | Oscar Abraham |
-| general manager | Michael Kasdan |
-| press representative | Harriett Trachtenberg |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Oscar Abraham |
+| General Manager | Michael Kasdan |
+| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
 | Production Stage Manager | Bruce A Hoover |
 | Stage Manager | Charles Kindl |
+| company manager | Oscar Abraham |
+| general manager | Michael Kasdan |
+| press representative | Harriett Trachtenberg |
 | production stage manager | Bruce A Hoover |
 | stage manager | Charles Kindl |
 

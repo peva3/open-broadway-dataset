@@ -142,12 +142,24 @@ people:
     - role: "production stage manager"
       name: "Daniel S Broun"
       person_id: "21054"
+    - role: "press representative"
+      name: "Jay Russell"
+      person_id: "53347"
     - role: "Production Stage Manager"
       name: "Daniel Broun"
       person_id: "20871"
     - role: "Stage Manager"
       name: "Brooks Clift"
       person_id: "13091"
+    - role: "General Manager"
+      name: "Clifford Hayman"
+      person_id: "19081"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Jay Russell"
+      person_id: "53347"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -281,18 +293,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Clifford Hayman |
-| Press Representative | David Lipsky, Jay Russell |
 | Producer | Anthony Parella |
-| press representative | Jay Russell |
 | producer | Anthony Parella |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Clifford Hayman |
+| Press Representative | David Lipsky, Jay Russell |
 | Production Stage Manager | Daniel Broun |
 | Stage Manager | Brooks Clift |
+| press representative | Jay Russell |
 | production stage manager | Daniel S Broun |
 | stage manager | Brooks Clift |
 

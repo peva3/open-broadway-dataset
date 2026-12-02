@@ -226,12 +226,21 @@ people:
     - role: "production stage manager"
       name: "Bess Marie Glorioso"
       person_id: "10148"
+    - role: "general manager"
+      name: "Denise Cooper"
+      person_id: "22954"
     - role: "props supervisor"
       name: "Kate Lundell"
       person_id: "62075"
     - role: "assistant stage manager"
       name: "Katherine Shea"
       person_id: "62381"
+    - role: "company manager"
+      name: "Lee Poulin"
+      person_id: "65707"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - role: "Production Stage Manager"
       name: "Bess Marie Glorioso"
       person_id: "10148"
@@ -241,6 +250,30 @@ people:
     - role: "Props Supervisor"
       name: "Kate Lundell"
       person_id: "62075"
+    - role: "The Price General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Lee Poulin"
+      person_id: "65707"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Alexandra Cutler"
+      person_id: "pbp-alexandracutler"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "General Manager, Roundabout Theatre Company"
+      name: "Sydney Beers"
+      person_id: "102516"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -534,15 +567,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Jim Carnahan |
-| Company Manager | Lee Poulin |
-| General Manager, Roundabout Theatre Company | Sydney Beers |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| The Price General Manager | Denise Cooper |
-| company manager | Lee Poulin |
-| general manager | Denise Cooper |
 | producer | Roundabout Theatre Company |
 | producer (chief administrative officer, roundabout theatre company) | Steve Dow |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
@@ -552,9 +577,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Katherine Shea |
+| Casting | Jim Carnahan |
+| Company Manager | Lee Poulin |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Bess Marie Glorioso |
 | Props Supervisor | Kate Lundell |
+| The Price General Manager | Denise Cooper |
 | assistant stage manager | Katherine Shea |
+| company manager | Lee Poulin |
+| general manager | Denise Cooper |
 | production stage manager | Bess Marie Glorioso |
 | props supervisor | Kate Lundell |
 

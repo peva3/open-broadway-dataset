@@ -568,6 +568,9 @@ people:
       name: "Stage Ventures"
       person_id: "pbp-stageventures"
   crew:
+    - role: "press representative"
+      name: "The Hartman Group"
+      person_id: "103794"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -580,6 +583,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Steve Henry"
       person_id: "pbp-stevehenry"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "James Lawson"
+      person_id: "51792"
+    - role: "Assistant Company Manager"
+      name: "Franki De La Vega"
+      person_id: "36123"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Marketing"
+      name: "Anne Rippey"
+      person_id: "5904"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Keyboards"
       performer: "David J. Hahn"
@@ -970,28 +1009,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Franki De La Vega |
 | Associate Producer | Stage Ventures |
-| Casting | Jim Carnahan, Stephen Kopel |
-| Company Manager | James Lawson |
-| General Manager | The Charlotte Wilcox Company |
-| General Press Representative | The Hartman Group |
-| Marketing | Anne Rippey, Type A Marketing |
-| Press Representative | Leslie Papa, Michael Hartman, Whitney Holden Gore |
 | Producer | Adam Blanshay, Alexandra Jupin, Bernard Abrams, Brannon Wiles, Broadway+Across+America, Carlos Arana, Christopher Maring, Ira Pittelman, Jacki Barlia Florin, Joseph Smith, Liza Lerner, Margot Astrachan, Martian Entertainment, Michael McCabe, Michael Speyer, Michael Watt, Paul Boskind, Paul Chau, Richard Speciale, Takonkiet Viravan, Tom Hulce |
 | associate producer | Stageventures 2010 Limited Partnership |
-| press representative | The Hartman Group |
 | producer | Brannon Wiles |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Franki De La Vega |
 | Assistant Stage Manager | Steve Henry |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | James Lawson |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | The Hartman Group |
+| Marketing | Anne Rippey, Type A Marketing |
+| Press Representative | Leslie Papa, Michael Hartman, Whitney Holden Gore |
 | Production Stage Manager | Lisa Iacucci |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Rachel Wolff |
+| press representative | The Hartman Group |
 
 ## Orchestra
 

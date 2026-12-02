@@ -230,6 +230,9 @@ people:
       name: "Civic Repertory Theatre, Inc."
       person_id: "pbp-civicrepertorytheatreinc"
   crew:
+    - role: "business manager"
+      name: "Caroline King Drum"
+      person_id: "14925"
     - role: "assistant stage manager"
       name: "Francoise Du Moulin"
       person_id: "35150"
@@ -245,6 +248,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Landon Herrick"
       person_id: "64569"
+    - role: "Business Manager"
+      name: "Caroline King Drum"
+      person_id: "14925"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -407,9 +413,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Caroline King Drum |
 | Producer | Civic Repertory Theatre, Inc. |
-| business manager | Caroline King Drum |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -417,8 +421,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Francoise Du Moulin, Landon Herrick |
+| Business Manager | Caroline King Drum |
 | Stage Manager | Walter Tupper Jones |
 | assistant stage manager | Francoise Du Moulin |
+| business manager | Caroline King Drum |
 | stage manager | Walter Tupper Jones |
 
 ## Orchestra

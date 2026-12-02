@@ -413,12 +413,27 @@ people:
     - role: "general stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "stage manager"
       name: "David Clive"
       person_id: "21622"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "assistant stage manager"
       name: "John Ray"
       person_id: "58410"
+    - role: "casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "company manager"
+      name: "Vince McKnight"
+      person_id: "107382"
     - role: "General Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
@@ -431,6 +446,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Angelo Mango"
       person_id: "5026"
+    - role: "Casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "Casting Assistant"
+      name: "Robert Schear"
+      person_id: "94783"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Vince McKnight"
+      person_id: "107382"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Stage Manager"
       name: "Harold Stone"
       person_id: "43444"
@@ -734,18 +773,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Casting | Michael Shurtleff |
-| Casting Assistant | Robert Schear |
-| Company Manager | Vince McKnight |
-| General Manager | Jack Schlissel |
-| Press Representative | Ben Washer, Frank Goodman |
 | Producer | David Merrick |
-| advertising | Fred Golden |
-| casting | Michael Shurtleff |
-| company manager | Vince McKnight |
-| general manager | Jack Schlissel |
-| press representative | Ben Washer |
 | producer | David Merrick |
 | producer (by arrangement with) | Henry Hall |
 | producer (in association with) | Ltd. H.m. Tennent |
@@ -754,11 +782,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Angelo Mango, John Ray |
+| Casting | Michael Shurtleff |
+| Casting Assistant | Robert Schear |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
 | General Stage Manager | Ben Janney |
+| Press Representative | Ben Washer, Frank Goodman |
 | Stage Manager | David Clive, Harold Stone |
+| advertising | Fred Golden |
 | assistant stage manager | John Ray |
+| casting | Michael Shurtleff |
+| company manager | Vince McKnight |
+| general manager | Jack Schlissel |
 | general stage manager | Ben Janney |
+| press representative | Ben Washer |
 | stage manager | David Clive |
 
 ## Orchestra

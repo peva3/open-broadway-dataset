@@ -128,12 +128,30 @@ people:
       name: "The Playhouse Company"
       person_id: "103873"
   crew:
+    - role: "casting"
+      name: "Briscoe  Goldsmith"
+      person_id: "13012"
+    - role: "company manager"
+      name: "M Healy"
+      person_id: "70678"
     - role: "stage manager"
       name: "May Marshall"
       person_id: "77718"
+    - role: "press representative"
+      name: "Thomas Barrows"
+      person_id: "104351"
+    - role: "Casting"
+      name: "Briscoe &amp; Goldsmith"
+      person_id: "pbp-briscoeampgoldsmith"
     - role: "Stage Manager"
       name: "May Marshall"
       person_id: "77718"
+    - role: "Company Manager"
+      name: "M Healy"
+      person_id: "70678"
+    - role: "Press Representative"
+      name: "Thomas Barrows"
+      person_id: "104351"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -293,20 +311,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Briscoe &amp; Goldsmith |
-| Company Manager | M Healy |
-| Press Representative | Thomas Barrows |
 | Producer | The Playhouse Company |
-| casting | Briscoe  Goldsmith |
-| company manager | M Healy |
-| press representative | Thomas Barrows |
 | producer | The Playhouse Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Briscoe &amp; Goldsmith |
+| Company Manager | M Healy |
+| Press Representative | Thomas Barrows |
 | Stage Manager | May Marshall |
+| casting | Briscoe  Goldsmith |
+| company manager | M Healy |
+| press representative | Thomas Barrows |
 | stage manager | May Marshall |
 
 ## Orchestra

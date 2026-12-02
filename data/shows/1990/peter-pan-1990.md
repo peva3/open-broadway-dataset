@@ -509,12 +509,27 @@ people:
     - role: "stage manager"
       name: "Eric Insko"
       person_id: "31169"
+    - role: "casting consultant"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "production stage manager"
       name: "John M Galo"
       person_id: "58017"
+    - role: "advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
     - role: "assistant stage manager"
       name: "Lewis Wilkenfeld"
       person_id: "67072"
+    - role: "general manager"
+      name: "Ltd. Lonn Entertainment"
+      person_id: "68480"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "company manager"
+      name: "Stephen Arnold"
+      person_id: "101192"
     - role: "Production Stage Manager"
       name: "John M Galo"
       person_id: "58017"
@@ -524,6 +539,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lewis Wilkenfeld"
       person_id: "67072"
+    - role: "Casting Consultant"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Lonn Entertainment, Ltd."
+      person_id: "pbp-lonnentertainmentltd"
+    - role: "National Press Representative"
+      name: "Lonn Entertainment, Ltd."
+      person_id: "pbp-lonnentertainmentltd"
+    - role: "Company Manager"
+      name: "Stephen H Arnold"
+      person_id: "101284"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Advertising"
+      name: "LeDonne &amp; Wilner"
+      person_id: "pbp-ledonneampwilner"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -788,19 +821,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
-| Casting Consultant | Jay Binder |
-| Company Manager | Stephen H Arnold |
-| General Manager | Lonn Entertainment, Ltd. |
-| General Press Representative | Shirley+Herz+Associates |
-| National Press Representative | Lonn Entertainment, Ltd. |
 | Original Producer | McCoy Rigby Entertainment |
 | Producer | Keith Stava, Thomas P. McCoy |
-| advertising | LeDonne  Wilner |
-| casting consultant | Jay Binder |
-| company manager | Stephen Arnold |
-| general manager | Ltd. Lonn Entertainment |
-| general press representative | Shirley+Herz+Associates |
 | producer | Keith Stava |
 | producer (in association with) | Jon B Platt, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | McCoy Rigby Entertainment |
@@ -809,10 +831,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
 | Assistant Stage Manager | Lewis Wilkenfeld |
+| Casting Consultant | Jay Binder |
+| Company Manager | Stephen H Arnold |
+| General Manager | Lonn Entertainment, Ltd. |
+| General Press Representative | Shirley+Herz+Associates |
+| National Press Representative | Lonn Entertainment, Ltd. |
 | Production Stage Manager | John M Galo |
 | Stage Manager | Eric Insko |
+| advertising | LeDonne  Wilner |
 | assistant stage manager | Lewis Wilkenfeld |
+| casting consultant | Jay Binder |
+| company manager | Stephen Arnold |
+| general manager | Ltd. Lonn Entertainment |
+| general press representative | Shirley+Herz+Associates |
 | production stage manager | John M Galo |
 | stage manager | Eric Insko |
 

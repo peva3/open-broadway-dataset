@@ -271,9 +271,27 @@ people:
     - role: "stage manager"
       name: "Bernard Sauer"
       person_id: "9683"
+    - role: "general manager"
+      name: "Lawrence Rothman"
+      person_id: "65377"
+    - role: "press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
     - role: "Stage Manager"
       name: "Bernard Sauer"
       person_id: "9683"
+    - role: "General Manager"
+      name: "Lawrence Rothman"
+      person_id: "65377"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Sol Dickstein"
+      person_id: "100461"
+    - role: "Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -428,18 +446,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Lawrence Rothman |
-| Press Representative | Max Eisen, Milly Schoenbaum, Sol Dickstein |
 | Producer | Sol Dickstein |
-| general manager | Lawrence Rothman |
-| press representative | Milly Schoenbaum |
 | producer | Sol Dickstein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Lawrence Rothman |
+| Press Representative | Max Eisen, Milly Schoenbaum, Sol Dickstein |
 | Stage Manager | Bernard Sauer |
+| general manager | Lawrence Rothman |
+| press representative | Milly Schoenbaum |
 | stage manager | Bernard Sauer |
 
 ## Orchestra

@@ -180,9 +180,15 @@ people:
     - role: "stage manager"
       name: "George Wright Jr."
       person_id: "39628"
+    - role: "press representative"
+      name: "Martin Mooney"
+      person_id: "75324"
     - role: "Stage Manager"
       name: "George Wright Jr."
       person_id: "39628"
+    - role: "Press Representative"
+      name: "Martin Mooney"
+      person_id: "75324"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -328,16 +334,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Martin Mooney |
 | Producer | John Golden |
-| press representative | Martin Mooney |
 | producer | John Golden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Martin Mooney |
 | Stage Manager | George Wright Jr. |
+| press representative | Martin Mooney |
 | stage manager | George Wright Jr. |
 
 ## Orchestra

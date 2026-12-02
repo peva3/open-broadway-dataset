@@ -407,12 +407,30 @@ people:
       name: "Woodie King"
       person_id: "112102"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Breeha Clarke"
       person_id: "12697"
+    - role: "press representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "company manager"
+      name: "Dennis Purcell"
+      person_id: "23073"
+    - role: "general manager"
+      name: "Ken Myers"
+      person_id: "63203"
     - role: "stage manager"
       name: "Lee Murray"
       person_id: "65687"
+    - role: "casting"
+      name: "Mae Washington"
+      person_id: "71592"
     - role: "production stage manager"
       name: "Robert D Currie"
       person_id: "93951"
@@ -425,6 +443,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Breeha Clarke"
       person_id: "12697"
+    - role: "Casting"
+      name: "Mae Washington"
+      person_id: "71592"
+    - role: "General Manager"
+      name: "Ken Myers"
+      person_id: "63203"
+    - role: "Company Manager"
+      name: "Dennis Purcell"
+      person_id: "23073"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Press Representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "Press Representative"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "Press Representative"
+      name: "Marguerite Wolfe"
+      person_id: "73031"
+    - role: "Advertising"
+      name: "The Entertainment Group of J. W. Thompson"
+      person_id: "pbp-theentertainmentgroupofjwthompson"
   orchestra:
     - instrument: "Keyboards"
       performer: "Jackie Mittoo"
@@ -608,31 +650,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
-| Casting | Mae Washington |
-| Company Manager | Dennis Purcell |
 | Executive Producer | Woodie King |
-| General Manager | Ken Myers |
-| General Press Representative | The Merlin Group, Ltd. |
-| Press Representative | Cheryl Sue Dolby, Marguerite Wolfe, Sandra Manley |
 | Producer | David J Cogan, Eric Nezhad, Michael Butler |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Mae Washington |
-| company manager | Dennis Purcell |
 | executive producer | Woodie King Jr. |
-| general manager | Ken Myers |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Cheryl Sue Dolby |
 | producer | Eric Nezhad |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
 | Assistant Stage Manager | Breeha Clarke |
+| Casting | Mae Washington |
+| Company Manager | Dennis Purcell |
+| General Manager | Ken Myers |
+| General Press Representative | The Merlin Group, Ltd. |
+| Press Representative | Cheryl Sue Dolby, Marguerite Wolfe, Sandra Manley |
 | Production Stage Manager | Robert D Currie |
 | Stage Manager | Lee Murray |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Breeha Clarke |
+| casting | Mae Washington |
+| company manager | Dennis Purcell |
+| general manager | Ken Myers |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Cheryl Sue Dolby |
 | production stage manager | Robert D Currie |
 | stage manager | Lee Murray |
 

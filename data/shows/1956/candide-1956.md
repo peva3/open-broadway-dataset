@@ -642,6 +642,9 @@ people:
       name: "Lester Osterman Jr."
       person_id: "66858"
   crew:
+    - role: "press representative"
+      name: "Howard Newman"
+      person_id: "47494"
     - role: "stage manager"
       name: "Jack Merigold"
       person_id: "50499"
@@ -657,6 +660,15 @@ people:
     - role: "Stage Manager"
       name: "Joseph Bernard"
       person_id: "59422"
+    - role: "Company Manager"
+      name: "Josseph Moss"
+      person_id: "pbp-jossephmoss"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -967,18 +979,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Josseph Moss |
-| Press Representative | Ben Washer, Howard Newman |
 | Producer | Ethel Reiner, Lester Osterman Jr. |
-| press representative | Howard Newman |
 | producer | Ethel Linder Reiner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Josseph Moss |
+| Press Representative | Ben Washer, Howard Newman |
 | Production Stage Manager | Peter Zeisler |
 | Stage Manager | Jack Merigold, Joseph Bernard |
+| press representative | Howard Newman |
 | production stage manager | Peter Zeisler |
 | stage manager | Jack Merigold |
 

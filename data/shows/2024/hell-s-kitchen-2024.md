@@ -616,6 +616,12 @@ people:
       name: "Ana Lara"
       person_id: "pbp-analara"
   crew:
+    - role: "Casting"
+      name: "Kate Murray"
+      person_id: "pbp-katemurray"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
     - role: "Production Stage Manager"
       name: "Danny Maly"
       person_id: "21190"
@@ -634,6 +640,42 @@ people:
     - role: "Production Props"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "Company Manager"
+      name: "Steve Greer"
+      person_id: "101522"
+    - role: "Associate Company Manager"
+      name: "Ariana Z. Garcia"
+      person_id: "pbp-arianazgarcia"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "Press Representative"
+      name: "Chaliece Dillon"
+      person_id: "pbp-chaliecedillon"
+    - role: "Press Representative"
+      name: "Nina Chae-Gordon"
+      person_id: "pbp-ninachaegordon"
+    - role: "Cultural Press/Media Representative"
+      name: "Fifteen East Media Group"
+      person_id: "pbp-fifteeneastmediagroup"
+    - role: "Cultural Press/Media Representative"
+      name: "Gianni Spradley"
+      person_id: "pbp-giannispradley"
+    - role: "Cultural Press/Media Representative"
+      name: "Loren Simon"
+      person_id: "pbp-lorensimon"
+    - role: "Advertising/Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Advertising"
+      name: "ttg:digital"
+      person_id: "pbp-ttgdigital"
     - role: "Production Stage Manager"
       name: "Mary Macleod"
       person_id: "76042"
@@ -643,6 +685,39 @@ people:
     - role: "Stage Manager"
       name: "Becky Fleming"
       person_id: "8976"
+    - role: "Company Manager"
+      name: "Miguel Ortiz"
+      person_id: "pbp-miguelortiz"
+    - role: "Company Manager"
+      name: "Justin Gleiberman"
+      person_id: "pbp-justingleiberman"
+    - role: "Associate Company Manager"
+      name: "Anabel Franklin"
+      person_id: "pbp-anabelfranklin"
+    - role: "Assistant Company Manager"
+      name: "Abri Berg"
+      person_id: "pbp-abriberg"
+    - role: "Assistant Company Manager"
+      name: "Clarissa Po"
+      person_id: "pbp-clarissapo"
+    - role: "Press Representative"
+      name: "Meredith Foster"
+      person_id: "pbp-meredithfoster"
+    - role: "Press Representative"
+      name: "Hannah Wallace"
+      person_id: "pbp-hannahwallace"
+    - role: "Cultural Press/Media Representative"
+      name: "Ragini Subramanian"
+      person_id: "pbp-raginisubramanian"
+    - role: "Digital Advertising"
+      name: "ARTHOUSE"
+      person_id: "pbp-arthouse"
+    - role: "Marketing Supervision"
+      name: "Brand Nexus"
+      person_id: "pbp-brandnexus"
+    - role: "Marketing Supervision"
+      name: "Michele Groner"
+      person_id: "pbp-michelegroner"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Lily Ling"
@@ -1968,26 +2043,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | AKA |
-| Assistant Company Manager | Abri Berg, Clarissa Po |
-| Associate Company Manager | Anabel Franklin, Ariana Z. Garcia |
 | Associate Producer | Ana Lara |
-| Casting | Heidi Griffiths, Kate Murray |
 | Co-Producer | Andy Nahas, Candy Spelling, Clara Wu Tsai, DML Productions, Della Pietra Spark Theatricals, Front Row Productions, Grove Entertainment, Independent Presenters Network, James L Nederlander, John Gore Organization, Julie Yorn, Mandy Hackett, No Guarantees Productions, Roc Nation, Score 3 Partners, Sharpton Swindal Productions, Terria Joseph, The Jacobs Family, The Jaime Family, The Public Theater, The Sunshine Group, TodayTix ARGU, Universal Music Publishing Group |
-| Company Manager | Justin Gleiberman, Miguel Ortiz, Steve Greer |
-| Cultural Press/Media Representative | Fifteen East Media Group, Gianni Spradley, Loren Simon, Ragini Subramanian |
-| Digital Advertising | ARTHOUSE, ttg:digital |
 | Executive Producer | Aaron Lustbader |
-| General Press Representative | Polk &amp; Co. |
-| Marketing Supervision | Brand Nexus, Michele Groner |
-| Press Representative | Chaliece Dillon, Hannah Wallace, Kelly Stotmeister, Matt Polk, Meredith Foster, Nina Chae-Gordon |
 | Producer | AK Worldwide Media |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
+| Assistant Company Manager | Abri Berg, Clarissa Po |
 | Assistant Stage Manager | Anthony Rigaglia, Luisa Sánchez Colón |
+| Associate Company Manager | Anabel Franklin, Ariana Z. Garcia |
+| Casting | Heidi Griffiths, Kate Murray |
+| Company Manager | Justin Gleiberman, Miguel Ortiz, Steve Greer |
+| Cultural Press/Media Representative | Fifteen East Media Group, Gianni Spradley, Loren Simon, Ragini Subramanian |
+| Digital Advertising | ARTHOUSE, ttg:digital |
+| General Press Representative | Polk &amp; Co. |
+| Marketing Supervision | Brand Nexus, Michele Groner |
+| Press Representative | Chaliece Dillon, Hannah Wallace, Kelly Stotmeister, Matt Polk, Meredith Foster, Nina Chae-Gordon |
 | Production Props | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Danny Maly, Mary Macleod |
 | Stage Manager | Becky Fleming, Roxana Khan, Tiffany N. Robinson |

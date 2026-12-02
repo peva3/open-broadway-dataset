@@ -114,12 +114,24 @@ people:
       name: "William Harris, Jr."
       person_id: "pbp-williamharrisjr"
   crew:
+    - role: "press representative"
+      name: "Charles Washburn"
+      person_id: "17126"
+    - role: "general manager"
+      name: "Howard Schnebbe"
+      person_id: "47530"
     - role: "stage manager"
       name: "Lucien Self"
       person_id: "69806"
     - role: "Stage Manager"
       name: "Lucien Self"
       person_id: "69806"
+    - role: "General Manager"
+      name: "Howard Schnebbe"
+      person_id: "47530"
+    - role: "Press Representative"
+      name: "Charles Washburn"
+      person_id: "17126"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -255,18 +267,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Howard Schnebbe |
-| Press Representative | Charles Washburn |
 | Producer | William Harris, Jr. |
-| general manager | Howard Schnebbe |
-| press representative | Charles Washburn |
 | producer | William H. Harris Jr. |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Howard Schnebbe |
+| Press Representative | Charles Washburn |
 | Stage Manager | Lucien Self |
+| general manager | Howard Schnebbe |
+| press representative | Charles Washburn |
 | stage manager | Lucien Self |
 
 ## Orchestra

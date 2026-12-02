@@ -522,6 +522,15 @@ people:
     - role: "stage manager"
       name: "Felix Jacoves"
       person_id: "33622"
+    - role: "company manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "general manager"
+      name: "Harry Fleischman"
+      person_id: "43965"
+    - role: "press representative"
+      name: "Helen Deutsch"
+      person_id: "45129"
     - role: "assistant stage manager"
       name: "Tom Woods"
       person_id: "105681"
@@ -534,6 +543,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Willis Duncan"
       person_id: "111799"
+    - role: "General Manager"
+      name: "Harry Fleischman"
+      person_id: "43965"
+    - role: "Company Manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "Press Representative"
+      name: "Helen Deutsch"
+      person_id: "45129"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -773,21 +791,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harry Essex |
-| General Manager | Harry Fleischman |
-| Press Representative | Helen Deutsch |
 | Producer | Gilbert Miller |
-| company manager | Harry Essex |
-| general manager | Harry Fleischman |
-| press representative | Helen Deutsch |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Tom Woods, Willis Duncan |
+| Company Manager | Harry Essex |
+| General Manager | Harry Fleischman |
+| Press Representative | Helen Deutsch |
 | Stage Manager | Felix Jacoves |
 | assistant stage manager | Tom Woods |
+| company manager | Harry Essex |
+| general manager | Harry Fleischman |
+| press representative | Helen Deutsch |
 | stage manager | Felix Jacoves |
 
 ## Orchestra

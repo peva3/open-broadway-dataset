@@ -243,9 +243,27 @@ people:
     - role: "stage manager"
       name: "Brian Rardin"
       person_id: "12934"
+    - role: "company manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
+    - role: "casting"
+      name: "Jason Styres"
+      person_id: "53197"
+    - role: "general manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "associate company manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "press representative"
+      name: "OM Co"
+      person_id: "85590"
     - role: "assistant stage manager"
       name: "Rachel Zack"
       person_id: "90888"
+    - role: "interactive marketing"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
@@ -597,12 +615,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| associate company manager | Kim Sellon |
-| casting | Jason Styres |
-| company manager | Cathy Kwon |
-| general manager | Joey+Parnes+Productions |
-| interactive marketing | Inc. Spotco |
-| press representative | OM Co |
 | producer | SD Wagner |
 | producer (in association with) | Old Globe Theatre |
 
@@ -611,6 +623,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | assistant stage manager | Rachel Zack |
+| associate company manager | Kim Sellon |
+| casting | Jason Styres |
+| company manager | Cathy Kwon |
+| general manager | Joey+Parnes+Productions |
+| interactive marketing | Inc. Spotco |
+| press representative | OM Co |
 | production stage manager | Susie Cordon |
 | stage manager | Brian Rardin |
 

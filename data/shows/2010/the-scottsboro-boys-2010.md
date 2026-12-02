@@ -544,12 +544,27 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "Joshua Halperin"
       person_id: "60355"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
     - role: "assistant stage manager"
       name: "Robin S Walker"
       person_id: "95176"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -562,6 +577,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cherene Snow"
       person_id: "17465"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "Associate Company Manager"
+      name: "Elizabeth M Talmadge"
+      person_id: "29663"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Michael Strassheim"
+      person_id: "pbp-michaelstrassheim"
+    - role: "Website Design/Online Marketing Strategy"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Assistant Stage Manager"
       name: "Robin S Walker"
       person_id: "95176"
@@ -1113,24 +1161,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Elizabeth M Talmadge |
 | Associate Producer | Brett England, Carlos Arana, Ruth Eckerd Hall, Inc. |
-| Casting | Jim Carnahan, Stephen Kopel |
-| Company Manager | Kathy Lowe |
 | Executive Producer | Alecia Parker |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Jim Byk, Michael Strassheim |
 | Producer | Adam Blanshay, Allen Spivak, Bard Theatricals, Barry &amp; Fran Weissler, Barry Tatelman, Beechwood Entertainment, Broadway+Across+America, Bruce Robert Harris, Catherine Schreiber, Jack W. Batman, Jacki Barlia Florin, Janet Pailet, Jerry Frankel, Mark Zimmerman, Michael Palitz, Nederlander Presentations Inc, Patricia R. Klausner, Patti Laskawy, Probo Productions, R2D2 Productions, Randy Donaldson, Rick Danzansky, Sharon A. Carr, The Shubert Organization, Vineyard Theatre |
-| Website Design/Online Marketing Strategy | SpotCo |
-| advertising | Inc. Spotco |
 | associate producer | Brett England |
-| casting | Stephen Kopel |
 | executive producer | Alecia Parker |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| general press representative | Boneau  Bryan Brown |
 | producer | Mark Zimmerman |
 | producer (further development) | Tyrone+Guthrie+Theater |
 | producer (original) | Vineyard Playhouse |
@@ -1139,11 +1174,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Cherene Snow, Robin S Walker |
+| Associate Company Manager | Elizabeth M Talmadge |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | Kathy Lowe |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Jim Byk, Michael Strassheim |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Joshua Halperin |
 | Stage Manager | Alex Lyu Volckhausen |
+| Website Design/Online Marketing Strategy | SpotCo |
+| advertising | Inc. Spotco |
 | assistant stage manager | Robin S Walker |
+| casting | Stephen Kopel |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| general press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Joshua Halperin |
 | stage manager | Alex Lyu Volckhausen |

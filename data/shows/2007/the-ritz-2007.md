@@ -518,12 +518,24 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denise Cooper"
+      person_id: "22954"
     - role: "assistant stage manager"
       name: "Jason Hindelang"
       person_id: "53129"
     - role: "production properties supervisor"
       name: "Peter Safarin"
       person_id: "89409"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "roundabout general manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "production stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -539,6 +551,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Hindelang"
       person_id: "53129"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -846,29 +873,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Denise Cooper |
-| General Press Representative | Aperture Public Relations |
-| Marketing | TMG - The Marketing Group |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| advertising | Inc. Spotco |
-| company manager | Denise Cooper |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| roundabout general manager | Sydney Beers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Jason Hindelang |
+| Company Manager | Denise Cooper |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
 | Production Properties Supervisor | Peter Sarafin |
 | Production Stage Manager | Tripp Phillips |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Jason Hindelang |
+| advertising | Inc. Spotco |
 | assistant stage manager | Jason Hindelang |
+| company manager | Denise Cooper |
+| press representative | Boneau  Bryan Brown |
 | production properties supervisor | Peter Safarin |
 | production stage manager | Tripp Phillips |
+| roundabout general manager | Sydney Beers |
 
 ## Orchestra
 

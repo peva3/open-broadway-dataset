@@ -309,6 +309,15 @@ people:
       name: "John Houseman"
       person_id: "57753"
   crew:
+    - role: "general manager"
+      name: "George Zorn"
+      person_id: "39640"
+    - role: "company manager"
+      name: "Harry Kaufman"
+      person_id: "44110"
+    - role: "press representative"
+      name: "Henry Senber"
+      person_id: "46372"
     - role: "production manager"
       name: "Jean Rosenthal"
       person_id: "53730"
@@ -324,6 +333,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Alland"
       person_id: "110173"
+    - role: "General Manager"
+      name: "George Zorn"
+      person_id: "39640"
+    - role: "Company Manager"
+      name: "Harry Kaufman"
+      person_id: "44110"
+    - role: "Press Representative"
+      name: "Henry Senber"
+      person_id: "46372"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -490,21 +508,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harry Kaufman |
-| General Manager | George Zorn |
-| Press Representative | Henry Senber |
 | Producer | John Houseman, Orson Welles |
-| company manager | Harry Kaufman |
-| general manager | George Zorn |
-| press representative | Henry Senber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Alland |
+| Company Manager | Harry Kaufman |
+| General Manager | George Zorn |
+| Press Representative | Henry Senber |
 | Production Manager | Jean Rosenthal |
 | assistant stage manager | William Alland |
+| company manager | Harry Kaufman |
+| general manager | George Zorn |
+| press representative | Henry Senber |
 | production manager | Jean Rosenthal |
 | stage manager | Walter Ash |
 

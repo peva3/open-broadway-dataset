@@ -421,12 +421,42 @@ people:
       name: "Barry Grove"
       person_id: "8536"
   crew:
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Casting"
+      name: "Kelly Gillespie"
+      person_id: "pbp-kellygillespie"
     - role: "Production Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
     - role: "Stage Manager"
       name: "Howard Tilkin"
       person_id: "pbp-howardtilkin"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Company Manager"
+      name: "Robert Carroll"
+      person_id: "93858"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adriana Douzos"
+      person_id: "pbp-adrianadouzos"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Melissa Cohen"
+      person_id: "pbp-melissacohen"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -734,14 +764,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Caparelliotis Casting, Kelly Gillespie |
-| Company Manager | Robert Carroll |
 | Executive Producer, Manhattan Theatre Club | Barry Grove |
-| General Manager | Florie Seery |
-| General Press Representative | Aperture Public Relations |
 | Line Producer, Manhattan Theatre Club | Nicki Hunter |
-| Press Representative | Adriana Douzos, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Producer | Manhattan+Theatre+Club |
 | producer | Manhattan+Theatre+Club |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
@@ -751,6 +775,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Caparelliotis Casting, Kelly Gillespie |
+| Company Manager | Robert Carroll |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adriana Douzos, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Stage Manager | Jane Grey-Jones |
 | Stage Manager | Howard Tilkin |
 

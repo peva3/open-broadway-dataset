@@ -314,12 +314,48 @@ people:
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
   crew:
+    - role: "general manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "associate general manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "company manager"
+      name: "Robert Carroll"
+      person_id: "93858"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
     - role: "Production Stage Manager"
       name: "Roy Harris"
       person_id: "96547"
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Company Manager"
+      name: "Robert Carroll"
+      person_id: "93858"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Melissa Cohen"
+      person_id: "pbp-melissacohen"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Piano Instructor"
       performer: "David Gardos"
@@ -812,17 +848,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Caparelliotis Casting |
-| Company Manager | Robert Carroll |
-| General Manager | Florie Seery |
-| General Press Representative | Aperture Public Relations |
 | Line Producer, Manhattan Theatre Club | Nicki Hunter |
-| Press Representative | Aaron Meier, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Producer | Manhattan+Theatre+Club |
-| associate general manager | Lindsey Sag |
-| company manager | Robert Carroll |
-| general manager | Florie Seery |
 | producer | Manhattan+Theatre+Club |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
 
@@ -830,8 +857,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Caparelliotis Casting |
+| Company Manager | Robert Carroll |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Aaron Meier, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
+| associate general manager | Lindsey Sag |
+| company manager | Robert Carroll |
+| general manager | Florie Seery |
 
 ## Orchestra
 

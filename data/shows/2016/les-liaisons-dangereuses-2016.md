@@ -333,15 +333,51 @@ people:
       name: "Kate Pakenham"
       person_id: "62102"
   crew:
+    - role: "casting"
+      name: "Alastair Coomer+CDG"
+      person_id: "1978"
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Casting, Original Donmar Production"
+      name: "Alastair Coomer+CDG"
+      person_id: "1978"
     - role: "Production Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
     - role: "Assistant Stage Manager"
       name: "Chris De+Camillis"
       person_id: "17695"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Associate General Manager"
+      name: "Ron Gubin"
+      person_id: "95629"
+    - role: "Company Manager"
+      name: "Thom Clay"
+      person_id: "104303"
+    - role: "Associate Company Manager"
+      name: "Holly Sutton"
+      person_id: "47160"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -588,21 +624,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Holly Sutton |
-| Associate General Manager | Ron Gubin |
 | Associate Producer | Holly Ferguson |
-| Casting | Caparelliotis Casting |
-| Casting, Original Donmar Production | Alastair Coomer+CDG |
-| Company Manager | Thom Clay |
 | Executive Producer, Donmar | Kate Pakenham |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
 | Original Producer | The Donmar Warehouse |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Heath Schwartz |
 | Producer | Arielle Tepper, Big Beach, Bob Boyett, Darren P. Deverna, Eric and Marsi Gardiner, Jay &amp; Cindy Gutterman/Caiola Productions, Jenna Segal, Marc David Levine/Anita Waxman, Once Upon a Time Productions, Patty Baker, Scott M. Delman/Kenneth Wirth, Starry Night Entertainment, Susan Edelstein/Eric Falkenstein, The Shubert Organization |
 | associate producer | Holly Ferguson |
-| casting | Alastair Coomer+CDG |
 | donmar executive producer | Kate Pakenham |
 | producer | Kenneth Wirth |
 | producer (originally produced by) | The Donmar Warehouse |
@@ -611,8 +637,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Chris De+Camillis |
+| Associate Company Manager | Holly Sutton |
+| Associate General Manager | Ron Gubin |
+| Casting | Caparelliotis Casting |
+| Casting, Original Donmar Production | Alastair Coomer+CDG |
+| Company Manager | Thom Clay |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Heath Schwartz |
 | Production Stage Manager | Jane Grey-Jones |
+| casting | Alastair Coomer+CDG |
 | production stage manager | Jane Grey |
 
 ## Orchestra

@@ -305,7 +305,10 @@ people:
     - role: "Producer"
       name: "Michael Todd"
       person_id: "79229"
-  crew: []
+  crew:
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -348,7 +351,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -476,13 +478,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Merle Debuskey |
 | Producer | Michael Todd |
 | producer | Michael Todd |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Merle Debuskey |
 
 ## Orchestra
 
@@ -518,7 +521,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

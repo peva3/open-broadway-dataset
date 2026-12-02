@@ -602,15 +602,36 @@ people:
       name: "Judith Marinoff"
       person_id: "pbp-judithmarinoff"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Donna A Drake"
       person_id: "24428"
+    - role: "press representative"
+      name: "Helene Davis Publicity"
+      person_id: "45777"
+    - role: "general manager"
+      name: "Joe Watson"
+      person_id: "56537"
+    - role: "casting consultant"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "company manager"
+      name: "Kim Sellon"
+      person_id: "63820"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "marketing"
+      name: "The Walton Group"
+      person_id: "103955"
     - role: "stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -626,9 +647,60 @@ people:
     - role: "Assistant Stage Manager"
       name: "Donna A Drake"
       person_id: "24428"
+    - role: "Casting"
+      name: "Carol Hanzel"
+      person_id: "14734"
+    - role: "Casting Consultants"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "General Manager"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "General Manager"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "General Manager"
+      name: "Joe Watson"
+      person_id: "56537"
+    - role: "General Manager"
+      name: "David W. Caldwell"
+      person_id: "pbp-davidwcaldwell"
+    - role: "General Manager"
+      name: "Laura Green"
+      person_id: "64914"
+    - role: "General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "Assistant Company Manager"
+      name: "Adriana Sanchez"
+      person_id: "pbp-adrianasanchez"
+    - role: "General Press Representative"
+      name: "Helene Davis Publicity"
+      person_id: "45777"
+    - role: "Press Representative"
+      name: "Helene Davis"
+      person_id: "45776"
+    - role: "Press Representative"
+      name: "Ash Curtis"
+      person_id: "pbp-ashcurtis"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Assistant Stage Manager"
       name: "Adam John Hunter"
       person_id: "794"
+    - role: "Marketing"
+      name: "The Walton Group"
+      person_id: "103955"
   orchestra:
     - instrument: "bass"
       performer: "Conrad Korsch"
@@ -1474,25 +1546,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Adriana Sanchez |
 | Associate Producer | Hankyu Group, Judith Marinoff, Mars Theatrical Productions, TV Asahi |
-| Casting | Carol Hanzel |
-| Casting Consultants | Johnson Liff Associates |
-| Company Manager | Kim Sellon |
-| General Manager | David W. Caldwell, Denise Cooper, Joe Watson, Laura Green, Marc Routh, Richard Frankel, Richard Frankel Productions |
-| General Press Representative | Helene Davis Publicity |
-| Marketing | TMG - The Marketing Group, The Walton Group |
-| Press Representative | Ash Curtis, Helene Davis |
 | Producer | Jujamcyn Theaters, Lorie Cowen Levy, Marc Routh, Richard Frankel, Stanley Shopkorn, Steven Baruch, Tom Viertel |
-| advertising | Inc. Serino Coyne |
 | associate producer | Mars Theatrical Productions |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting consultant | Johnson Liff Associates |
-| company manager | Kim Sellon |
-| general manager | Joe Watson |
-| marketing | The Walton Group |
-| press representative | Helene Davis Publicity |
 | producer | Thomas Viertel |
 | producer (in association with) | James D Stern, PACE Theatrical Group |
 
@@ -1500,11 +1556,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Adriana Sanchez |
 | Assistant Stage Manager | Adam John Hunter, Donna A Drake |
+| Casting | Carol Hanzel |
+| Casting Consultants | Johnson Liff Associates |
+| Company Manager | Kim Sellon |
+| General Manager | David W. Caldwell, Denise Cooper, Joe Watson, Laura Green, Marc Routh, Richard Frankel, Richard Frankel Productions |
+| General Press Representative | Helene Davis Publicity |
+| Marketing | TMG - The Marketing Group, The Walton Group |
+| Press Representative | Ash Curtis, Helene Davis |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Karen Armstrong |
 | Stage Manager | Tripp Phillips |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Donna A Drake |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting consultant | Johnson Liff Associates |
+| company manager | Kim Sellon |
+| general manager | Joe Watson |
+| marketing | The Walton Group |
+| press representative | Helene Davis Publicity |
 | production manager | Peter Fulbright |
 | production stage manager | Karen Armstrong |
 | stage manager | Tripp Phillips |

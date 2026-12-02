@@ -674,12 +674,21 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "general press representative"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
     - role: "general stage manager"
       name: "Andy Anderson"
       person_id: "4854"
+    - role: "press representative"
+      name: "Dick Weaver"
+      person_id: "23542"
     - role: "stage manager"
       name: "John Fearnley"
       person_id: "57436"
+    - role: "company manager"
+      name: "John H Potter"
+      person_id: "57625"
     - role: "assistant stage manager"
       name: "Verlyn Webb"
       person_id: "106959"
@@ -695,6 +704,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "Company Manager"
+      name: "John H Potter"
+      person_id: "57625"
+    - role: "General Press Representative"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
+    - role: "Press Representative"
+      name: "Dick Weaver"
+      person_id: "23542"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1027,13 +1045,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John H Potter |
-| General Press Representative | Alfred H Tamarin |
-| Press Representative | Dick Weaver |
 | Producer | The Theatre Guild |
-| company manager | John H Potter |
-| general press representative | Alfred H Tamarin |
-| press representative | Dick Weaver |
 | producer | Guild |
 
 ## Stage Crew
@@ -1041,10 +1053,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Herman Magidson, Verlyn Webb |
+| Company Manager | John H Potter |
+| General Press Representative | Alfred H Tamarin |
 | General Stage Manager | Andy Anderson |
+| Press Representative | Dick Weaver |
 | Stage Manager | John Fearnley |
 | assistant stage manager | Verlyn Webb |
+| company manager | John H Potter |
+| general press representative | Alfred H Tamarin |
 | general stage manager | Andy Anderson |
+| press representative | Dick Weaver |
 | stage manager | John Fearnley |
 
 ## Orchestra

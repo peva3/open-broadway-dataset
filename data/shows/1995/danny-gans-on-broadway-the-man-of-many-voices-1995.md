@@ -76,7 +76,40 @@ people:
     - role: "Producer"
       name: "The Nederlander Organization"
       person_id: "103852"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
+    - role: "company manager"
+      name: "Steven M Levy"
+      person_id: "101681"
+    - role: "General Manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
+    - role: "Company Manager"
+      name: "Steven M Levy"
+      person_id: "101681"
+    - role: "General Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra:
     - instrument: "keyboards, vocals"
       performer: "Pat Caddick"
@@ -151,7 +184,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -232,21 +264,22 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Nederlander Organization |
+| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Company Manager | Steven M Levy |
 | General Manager | Leo K Cohen |
 | General Press Representative | The Pete Sanders Group |
 | Press Representative | Glenna Freedman, Michael Hartman, Pete Sanders |
-| Producer | The Nederlander Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Steven M Levy |
 | general manager | Leo K Cohen |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-
-## Stage Crew
-
-No stage crew credits recorded.
 
 ## Orchestra
 
@@ -300,7 +333,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

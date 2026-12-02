@@ -214,18 +214,39 @@ people:
       name: "Arnold Saint Subber"
       person_id: "6740"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "BD Kranz"
       person_id: "7987"
+    - role: "press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
     - role: "assistant stage manager"
       name: "Jules Racine"
       person_id: "60884"
+    - role: "press associate"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
     - role: "Production Stage Manager"
       name: "Ben Kranz"
       person_id: "9237"
     - role: "Assistant Stage Manager"
       name: "Jules Racine"
       person_id: "60884"
+    - role: "General Manager"
+      name: "Warren P. Munsell, Jr."
+      person_id: "pbp-warrenpmunselljr"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Press Associate"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -380,14 +401,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Warren P. Munsell, Jr. |
-| Press Associate | Madelin Blitzstein |
-| Press Representative | Dorothy Ross, George Ross |
 | Producer | Arnold Saint Subber |
 | assistant to the producer | Ellen Newald |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press associate | Madelin Blitzstein |
-| press representative | Dorothy Ross |
 | producer | Subber |
 | producer (in association with) | Rita Allen |
 
@@ -396,8 +411,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jules Racine |
+| General Manager | Warren P. Munsell, Jr. |
+| Press Associate | Madelin Blitzstein |
+| Press Representative | Dorothy Ross, George Ross |
 | Production Stage Manager | Ben Kranz |
 | assistant stage manager | Jules Racine |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press associate | Madelin Blitzstein |
+| press representative | Dorothy Ross |
 | production stage manager | BD Kranz |
 
 ## Orchestra

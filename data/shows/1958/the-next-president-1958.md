@@ -150,12 +150,30 @@ people:
       name: "Frank B Nichols"
       person_id: "35191"
   crew:
+    - role: "press representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
     - role: "production stage manager"
       name: "Robert Livingston"
       person_id: "94432"
     - role: "Production Stage Manager"
       name: "Robert Livingston"
       person_id: "94432"
+    - role: "General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Company Manager"
+      name: "Norman Maibaum"
+      person_id: "85446"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Press Representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -291,17 +309,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Norman Maibaum |
-| General Manager | Richard Horner |
-| Press Representative | Arthur Cantor, Gertrude Kirschner, Ted Goldsmith |
 | Producer | Frank B Nichols |
-| press representative | Arthur Cantor |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Norman Maibaum |
+| General Manager | Richard Horner |
+| Press Representative | Arthur Cantor, Gertrude Kirschner, Ted Goldsmith |
 | Production Stage Manager | Robert Livingston |
+| press representative | Arthur Cantor |
 | production stage manager | Robert Livingston |
 
 ## Orchestra

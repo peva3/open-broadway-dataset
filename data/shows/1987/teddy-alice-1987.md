@@ -558,6 +558,15 @@ people:
       name: "Wilmor Four"
       person_id: "111867"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "assistant stage manager"
       name: "John C McNamara"
       person_id: "57037"
@@ -567,6 +576,12 @@ people:
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "casting"
+      name: "Myers  Teschner"
+      person_id: "83096"
+    - role: "general manager"
+      name: "Sylrich Management"
+      person_id: "102590"
     - role: "Production Stage Manager"
       name: "Mary Porter Hall"
       person_id: "76188"
@@ -576,6 +591,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "John C McNamara"
       person_id: "57037"
+    - role: "Casting"
+      name: "Myers  Teschner"
+      person_id: "83096"
+    - role: "General Manager"
+      name: "Sylrich Management"
+      person_id: "102590"
+    - role: "Company Manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra:
     - instrument: "Bass"
       performer: "Bill Ellison"
@@ -795,19 +825,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Clarice Swan Fitzgerald, Glen Cross, Wilmor Four |
-| Casting | Myers  Teschner |
-| Company Manager | G Warren McClane |
-| General Manager | Sylrich Management |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Hinks Shimberg |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Wilmor Four |
-| casting | Myers  Teschner |
-| company manager | G Warren McClane |
-| general manager | Sylrich Management |
-| general press representative | Jeffrey Richards Associates |
 | producer | Hinks Shimberg |
 | producer (in association with) | Jon Cutler |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -816,10 +836,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | John C McNamara |
+| Casting | Myers  Teschner |
+| Company Manager | G Warren McClane |
+| General Manager | Sylrich Management |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | Marc Schlackman |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | John C McNamara |
+| casting | Myers  Teschner |
+| company manager | G Warren McClane |
+| general manager | Sylrich Management |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Mary Porter Hall |
 | stage manager | Marc Schlackman |
 

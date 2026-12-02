@@ -452,15 +452,42 @@ people:
       name: "Arthur Spitz"
       person_id: "7318"
   crew:
+    - role: "company manager"
+      name: "Charles Stewart"
+      person_id: "17009"
     - role: "assistant stage manager"
       name: "Edward Groag"
       person_id: "27931"
+    - role: "business manager"
+      name: "Felix G Gerstman"
+      person_id: "33614"
+    - role: "general manager"
+      name: "Jacob L Steisel"
+      person_id: "50884"
+    - role: "press representative"
+      name: "Martha Dreiblatt"
+      person_id: "75065"
     - role: "stage manager"
       name: "Monroe Manning"
       person_id: "81694"
     - role: "Stage Manager"
       name: "Monroe Manning"
       person_id: "81694"
+    - role: "General Manager"
+      name: "Jacob L Steisel"
+      person_id: "50884"
+    - role: "Business Manager"
+      name: "Felix G Gerstman"
+      person_id: "33614"
+    - role: "Company Manager"
+      name: "Charles Stewart"
+      person_id: "17009"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Martha Dreiblatt"
+      person_id: "75065"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -643,23 +670,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Felix G Gerstman |
-| Company Manager | Charles Stewart |
-| General Manager | Jacob L Steisel |
-| Press Representative | Karl N Bernstein, Martha Dreiblatt |
 | Producer | Arthur Spitz |
-| business manager | Felix G Gerstman |
-| company manager | Charles Stewart |
-| general manager | Jacob L Steisel |
-| press representative | Martha Dreiblatt |
 | producer | Arthur Spitz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Felix G Gerstman |
+| Company Manager | Charles Stewart |
+| General Manager | Jacob L Steisel |
+| Press Representative | Karl N Bernstein, Martha Dreiblatt |
 | Stage Manager | Monroe Manning |
 | assistant stage manager | Edward Groag |
+| business manager | Felix G Gerstman |
+| company manager | Charles Stewart |
+| general manager | Jacob L Steisel |
+| press representative | Martha Dreiblatt |
 | stage manager | Monroe Manning |
 
 ## Orchestra

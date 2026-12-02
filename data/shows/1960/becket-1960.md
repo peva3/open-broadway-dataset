@@ -359,6 +359,18 @@ people:
     - role: "stage manager"
       name: "Alan Shayne"
       person_id: "1930"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "press assistant"
+      name: "Judith S Davidson"
+      person_id: "60734"
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
@@ -380,6 +392,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Val Wrenne"
       person_id: "106543"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Assistant"
+      name: "Judith S Davidson"
+      person_id: "60734"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -554,25 +581,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| General Manager | Jack Schlissel |
-| Press Assistant | Judith S Davidson |
-| Press Representative | James D Proctor |
 | Producer | David Merrick |
-| advertising | Fred Golden |
-| general manager | Jack Schlissel |
-| press assistant | Judith S Davidson |
-| press representative | James D Proctor |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Julian Miller, Tom Leith, Val Wrenne |
+| General Manager | Jack Schlissel |
+| Press Assistant | Judith S Davidson |
+| Press Representative | James D Proctor |
 | Production Stage Manager | Lucia Victor |
 | Stage Manager | Alan Shayne |
+| advertising | Fred Golden |
 | assistant stage manager | Val Wrenne |
+| general manager | Jack Schlissel |
+| press assistant | Judith S Davidson |
+| press representative | James D Proctor |
 | production stage manager | Lucia Victor |
 | stage manager | Alan Shayne |
 

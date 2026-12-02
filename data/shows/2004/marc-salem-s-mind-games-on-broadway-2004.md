@@ -52,7 +52,10 @@ people:
     - role: "Producer"
       name: "Delphi Productions"
       person_id: "22899"
-  crew: []
+  crew:
+    - role: "Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -214,7 +217,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -292,13 +294,14 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Richard Kornberg &amp; Associates |
 | Producer | Delphi Productions |
 | producer | Delphi Productions |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Richard Kornberg &amp; Associates |
 
 ## Orchestra
 
@@ -344,7 +347,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

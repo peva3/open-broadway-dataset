@@ -633,9 +633,24 @@ people:
       name: "Livent, Inc."
       person_id: "pbp-liventinc"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Beth Russell"
+      person_id: "10340"
     - role: "stage manager"
       name: "Bonnie Panson"
       person_id: "12441"
+    - role: "general manager"
+      name: "Frank P Scardino"
+      person_id: "35829"
+    - role: "company manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "general press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
     - role: "assistant stage manager"
       name: "Robbie Young"
       person_id: "93648"
@@ -648,6 +663,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew Aibel"
       person_id: "76653"
+    - role: "Casting"
+      name: "Beth Russell"
+      person_id: "10340"
+    - role: "Casting"
+      name: "Arnold J. Mungioli"
+      person_id: "pbp-arnoldjmungioli"
+    - role: "General Manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "Company Manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "Associate Company Manager"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "General Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Associate Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
     - role: "Stage Manager"
       name: "Andrew Fenton"
       person_id: "4696"
@@ -1284,28 +1323,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Associate Company Manager | Ken Davenport |
-| Associate Press Representative | Wayne Wolfe |
-| Casting | Arnold J. Mungioli, Beth Russell |
-| Company Manager | Jim Brandeberry |
-| General Manager | Frank Scardino |
-| General Press Representative | Mary Bryant |
 | Producer | Livent, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Beth Russell |
-| company manager | Jim Brandeberry |
-| general manager | Frank P Scardino |
-| general press representative | Mary Bryant |
 | producer | Inc. Livent |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant Stage Manager | Matthew Aibel, Robbie Young |
+| Associate Company Manager | Ken Davenport |
+| Associate Press Representative | Wayne Wolfe |
+| Casting | Arnold J. Mungioli, Beth Russell |
+| Company Manager | Jim Brandeberry |
+| General Manager | Frank Scardino |
+| General Press Representative | Mary Bryant |
 | Stage Manager | Andrew Fenton, Bonnie Panson |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Robbie Young |
+| casting | Beth Russell |
+| company manager | Jim Brandeberry |
+| general manager | Frank P Scardino |
+| general press representative | Mary Bryant |
 | stage manager | Bonnie Panson |
 
 ## Orchestra

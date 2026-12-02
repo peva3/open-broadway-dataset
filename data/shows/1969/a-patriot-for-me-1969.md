@@ -589,12 +589,27 @@ people:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "stage manager"
       name: "Geoffrey Johnson"
       person_id: "38203"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "assistant stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "company manager"
+      name: "Richard Highley"
+      person_id: "92819"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -604,6 +619,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Richard Highley"
+      person_id: "92819"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra:
     - instrument: "violin"
       performer: "Eric Lewis"
@@ -891,30 +924,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
 | Associate Producer | Samuel Liff |
-| Company Manager | Richard Highley |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | David Powers |
 | Producer | David Merrick Arts Foundation |
-| advertising | Fred Golden |
 | assistant to the producer | Helen Nickerson |
 | associate producer | Samuel Liff |
-| company manager | Richard Highley |
-| general manager | Jack Schlissel |
-| general press representative | Lee Solters |
-| press representative | David Powers |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | John Handy |
+| Company Manager | Richard Highley |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Geoffrey Johnson |
+| advertising | Fred Golden |
 | assistant stage manager | John Handy |
+| company manager | Richard Highley |
+| general manager | Jack Schlissel |
+| general press representative | Lee Solters |
+| press representative | David Powers |
 | production stage manager | Alan Hall |
 | stage manager | Geoffrey Johnson |
 

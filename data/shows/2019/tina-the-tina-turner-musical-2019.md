@@ -582,6 +582,12 @@ people:
     - role: "Carpenter"
       name: "Robert Lenzi"
       person_id: "94408"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Patrick Goodwin"
+      person_id: "87184"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -591,6 +597,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sharika Niles"
       person_id: "99509"
+    - role: "Assistant General Manager"
+      name: "Lisa Jaeger"
+      person_id: "pbp-lisajaeger"
+    - role: "Company Manager"
+      name: "Eduardo Castro"
+      person_id: "27618"
+    - role: "Assistant Company Manager"
+      name: "Erin Mahoney"
+      person_id: "pbp-erinmahoney"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "General Press Representative"
+      name: "Lauren Duffy"
+      person_id: "pbp-laurenduffy"
+    - role: "General Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "General Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "General Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
     - role: "Assistant Stage Manager"
       name: "Luke Anderson"
       person_id: "pbp-lukeanderson"
@@ -612,6 +651,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Adriana Guerrero"
       person_id: "pbp-adrianaguerrero"
+    - role: "General Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "Associate General Manager"
+      name: "Lisa Jaeger"
+      person_id: "pbp-lisajaeger"
+    - role: "Assistant Company Manager"
+      name: "Joshua Grace"
+      person_id: "pbp-joshuagrace"
+    - role: "Press Representative"
+      name: "Nina Chae-Gordon"
+      person_id: "pbp-ninachaegordon"
+    - role: "General Press Representative"
+      name: "Saidu Sinlah"
+      person_id: "pbp-saidusinlah"
   orchestra:
     - instrument: "Keyboards"
       performer: "Nicholas Skilbeck"
@@ -1633,27 +1687,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Erin Mahoney, Joshua Grace |
-| Assistant General Manager | Lisa Jaeger |
-| Associate General Manager | Lisa Jaeger |
-| Casting | Patrick Goodwin, Telsey + Company, The Telsey Office |
 | Co-Producer | Al Nocciolino, Anita Waxman, Caiola Productions, Candy Spelling, Carl Moellenberg, Catherine Adler, Daryl Roth, David Mirvish, Eva Price, Feste Investments B.V., Independent Presenters Network, Iris Smith, Jamie deRoy, John Gore Organization, Katori Hall, Marc David Levine, Mark Rubinstein LTD., Nattering Way, No Guarantees Productions, Peter May, Roy Furman, SonyATV+Music+Publishing, TEG Dainty, Thomas S. Perakos, Universal Music Group, Warner / Chappell Music, Inc., Wendy Federman |
-| Company Manager | Eduardo Castro |
-| Digital Marketing | Situation Interactive |
 | Executive Producer | Erwin Bach, Tina Turner |
-| General Manager | Kate Egan |
-| General Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Matt Polk, Polk &amp; Co., Saidu Sinlah |
 | International Executive Producer | James Triner |
-| Press Representative | Nina Chae-Gordon |
 | Producer | James L Nederlander, Stage Entertainment, Tali Pelman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Erin Mahoney, Joshua Grace |
+| Assistant General Manager | Lisa Jaeger |
 | Assistant Stage Manager | Adriana Guerrero, Imani Champion, Luke Anderson, Sharika Niles |
+| Associate General Manager | Lisa Jaeger |
 | Carpenter | Robert Lenzi |
+| Casting | Patrick Goodwin, Telsey + Company, The Telsey Office |
+| Company Manager | Eduardo Castro |
+| Digital Marketing | Situation Interactive |
+| General Manager | Kate Egan |
+| General Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Matt Polk, Polk &amp; Co., Saidu Sinlah |
+| Press Representative | Nina Chae-Gordon |
 | Production Stage Manager | Glynn David Turner, Kristen Harris, Sharika Niles |
 | Stage Manager | Glynn David Turner, Luke Anderson, Sharika Niles |
 

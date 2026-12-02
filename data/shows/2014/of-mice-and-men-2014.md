@@ -325,6 +325,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sara J. Grady"
       person_id: "pbp-sarajgrady"
+    - role: "Casting"
+      name: "James Calleri"
+      person_id: "51304"
+    - role: "Company Manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
+    - role: "Assistant Company Manager"
+      name: "Katie Pope"
+      person_id: "62773"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Sasha Pensanti"
+      person_id: "pbp-sashapensanti"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Sara J. Grady"
       person_id: "pbp-sarajgrady"
@@ -688,15 +718,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Katie Pope |
 | Associate Producer | Eric Schnall, Mark Berger, Matthew Masten |
-| Casting | James Calleri |
-| Company Manager | Bobby Driggers |
 | Executive Producer | 101 Productions, Ltd. |
-| General Press Representative | Polk &amp; Co. |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Colgan McNeil, Matt Polk, Sasha Pensanti, Wayne Wolfe |
 | Producer | Adam Zotovich, Barbara Whitman, Darren Bagert, David Binder, Jayne Baron Sherman, Judy Kent, Kate Lear, Kevin Niu, Latitude Link, Marc Turtletaub, Marianne Mills, Martin Massman, Michael Watt, Paula Marie Black, Piedmont Productions, Raise the Roof, Ruth Hendel, The Shubert Organization, Wendy Knudsen |
 | associate producer | Eric Schnall |
 | executive producer | Ltd. 101 Productions |
@@ -706,7 +729,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Katie Pope |
 | Assistant Stage Manager | Howard Tilkin, Sara J. Grady |
+| Casting | James Calleri |
+| Company Manager | Bobby Driggers |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Colgan McNeil, Matt Polk, Sasha Pensanti, Wayne Wolfe |
 | Production Stage Manager | Jane Grey-Jones |
 | Stage Manager | Cambra Overend, Sara J. Grady |
 

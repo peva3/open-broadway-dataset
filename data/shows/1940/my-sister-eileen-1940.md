@@ -378,24 +378,60 @@ people:
       name: "Max Gordon"
       person_id: "77337"
   crew:
+    - role: "company manager"
+      name: "Albert A Cohen"
+      person_id: "1990"
+    - role: "general manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
     - role: "stage manager"
       name: "David Pardoll"
       person_id: "22121"
     - role: "general stage manager"
       name: "Franklin Heller"
       person_id: "36174"
+    - role: "associate press representative"
+      name: "Jack Charash"
+      person_id: "50134"
+    - role: "advertising"
+      name: "Kevin Gray"
+      person_id: "63640"
     - role: "assistant stage manager"
       name: "Kurt Steinbart"
       person_id: "64237"
+    - role: "casting"
+      name: "Myra Hampton Streger"
+      person_id: "83130"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "Stage Manager"
       name: "Franklin Heller"
       person_id: "36174"
     - role: "Stage Manager"
       name: "Jack Charash"
       person_id: "50134"
+    - role: "Press Representative"
+      name: "Jack Charash"
+      person_id: "50134"
     - role: "Assistant Stage Manager"
       name: "Kurt Steinbart"
       person_id: "64237"
+    - role: "Casting"
+      name: "Myra Hampton Streger"
+      person_id: "83130"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Company Manager"
+      name: "Albert A Cohen"
+      person_id: "1990"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Advertising"
+      name: "Kevin Gray"
+      person_id: "63640"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -575,28 +611,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Kevin Gray |
-| Casting | Myra Hampton Streger |
-| Company Manager | Albert A Cohen |
-| General Manager | Ben A Boyar |
-| Press Representative | Jack Charash, Nat N Dorfman |
 | Producer | Max Gordon |
-| advertising | Kevin Gray |
-| associate press representative | Jack Charash |
-| casting | Myra Hampton Streger |
-| company manager | Albert A Cohen |
-| general manager | Ben A Boyar |
-| press representative | Nat Dorfman |
 | producer | Max Gordon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Kevin Gray |
 | Assistant Stage Manager | Kurt Steinbart |
+| Casting | Myra Hampton Streger |
+| Company Manager | Albert A Cohen |
+| General Manager | Ben A Boyar |
+| Press Representative | Jack Charash, Nat N Dorfman |
 | Stage Manager | Franklin Heller, Jack Charash |
+| advertising | Kevin Gray |
 | assistant stage manager | Kurt Steinbart |
+| associate press representative | Jack Charash |
+| casting | Myra Hampton Streger |
+| company manager | Albert A Cohen |
+| general manager | Ben A Boyar |
 | general stage manager | Franklin Heller |
+| press representative | Nat Dorfman |
 | stage manager | David Pardoll |
 
 ## Orchestra

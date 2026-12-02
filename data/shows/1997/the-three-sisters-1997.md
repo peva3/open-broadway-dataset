@@ -385,9 +385,21 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Alex Lyu Volckhausen"
       person_id: "2514"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "general manager"
+      name: "Ellen Richard"
+      person_id: "29995"
     - role: "production stage manager"
       name: "Lori M Doyle"
       person_id: "68648"
@@ -397,6 +409,27 @@ people:
     - role: "Stage Manager"
       name: "Alex Lyu Volckhausen"
       person_id: "2514"
+    - role: "Roundabout General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "Company Manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Erin Dunn"
+      person_id: "pbp-erindunn"
+    - role: "Press Representative"
+      name: "Paula Mallino"
+      person_id: "pbp-paulamallino"
+    - role: "Advertising"
+      name: "Nappi / Eliran / Murphy, Ltd."
+      person_id: "pbp-nappieliranmurphyltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -645,23 +678,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran / Murphy, Ltd. |
-| Company Manager | Denys Baker |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Erin Dunn, Paula Mallino |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Ellen Richard |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Denys Baker |
-| general manager | Ellen Richard |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Company Manager | Denys Baker |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Erin Dunn, Paula Mallino |
 | Production Stage Manager | Lori M Doyle |
+| Roundabout General Manager | Ellen Richard |
 | Stage Manager | Alex Lyu Volckhausen |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Denys Baker |
+| general manager | Ellen Richard |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Lori M Doyle |
 | stage manager | Alex Lyu Volckhausen |
 

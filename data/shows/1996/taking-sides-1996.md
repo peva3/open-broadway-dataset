@@ -199,18 +199,54 @@ people:
       name: "Hildy Parks"
       person_id: "47057"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
+    - role: "press representative"
+      name: "David Gersten"
+      person_id: "21766"
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
     - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Janet Foster"
+      person_id: "52858"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
+    - role: "Press Representative"
+      name: "David Gersten"
+      person_id: "21766"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -472,17 +508,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc., Jon Bierman |
-| Casting | Janet Foster, Meg Simon |
 | Co-Producer | Hildy Parks |
-| General Manager | Marvin A. Krauss Associates |
-| Marketing | Leanne Schanzer Promotions |
-| Press Representative | David Gersten, David P Rothenberg |
 | Producer | Alexander H Cohen, Duncan C Weldon, Max Cooper |
-| advertising | Grey Entertainment & Media |
-| casting | Meg Simon |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | David Gersten |
 | producer | Duncan C Weldon |
 | producer (co-producer) | Hildy Parks |
 
@@ -490,8 +517,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
+| Casting | Janet Foster, Meg Simon |
+| General Manager | Marvin A. Krauss Associates |
+| Marketing | Leanne Schanzer Promotions |
+| Press Representative | David Gersten, David P Rothenberg |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | David Sugarman |
+| advertising | Grey Entertainment & Media |
+| casting | Meg Simon |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | David Gersten |
 | production stage manager | Bob Borod |
 | stage manager | David Sugarman |
 

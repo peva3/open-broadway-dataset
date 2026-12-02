@@ -526,15 +526,36 @@ people:
       name: "Robert Whitehead"
       person_id: "94992"
   crew:
+    - role: "press associate"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Beau Tilden"
       person_id: "8943"
+    - role: "press representative"
+      name: "Bob Ullman"
+      person_id: "12171"
     - role: "stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "associate press representative"
+      name: "Lila Glaser"
+      person_id: "67196"
+    - role: "general manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "company manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
@@ -550,6 +571,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press Associate"
+      name: "Theatrical Interests Plan, Inc."
+      person_id: "pbp-theatricalinterestsplaninc"
+    - role: "Associate Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
+    - role: "Press Secretary"
+      name: "Edith L. Kean"
+      person_id: "pbp-edithlkean"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -847,7 +895,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Robert Whitehead, The Producers Theatre |
+| producer | Robert Whitehead |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Lawrence Weiner |
+| Assistant Stage Manager | Beau Tilden, Howard Fischer |
 | Associate Press Representative | Lila Glaser King |
 | Casting | Terry Fay |
 | Company Manager | Richard Horner |
@@ -855,24 +911,16 @@ No guest appearances recorded.
 | Press Associate | Theatrical Interests Plan, Inc. |
 | Press Representative | Barry Hyams, Bob Ullman |
 | Press Secretary | Edith L. Kean |
-| Producer | Robert Whitehead, The Producers Theatre |
+| Production Stage Manager | Frederic de Wilde, James S Gelb |
+| Stage Manager | Frederic de Wilde, Jonathan Anderson |
 | advertising | Lawrence Weiner |
+| assistant stage manager | Beau Tilden |
 | associate press representative | Lila Glaser |
 | casting | Terry Fay |
 | company manager | Richard Horner |
 | general manager | Oscar Olesen |
 | press associate | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Bob Ullman |
-| producer | Robert Whitehead |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Beau Tilden, Howard Fischer |
-| Production Stage Manager | Frederic de Wilde, James S Gelb |
-| Stage Manager | Frederic de Wilde, Jonathan Anderson |
-| assistant stage manager | Beau Tilden |
 | production stage manager | James Gelb |
 | stage manager | Frederic de Wilde |
 

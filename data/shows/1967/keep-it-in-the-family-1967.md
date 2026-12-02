@@ -199,6 +199,9 @@ people:
     - role: "production stage manager"
       name: "Gerald O'Brien"
       person_id: "39920"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "stage manager"
       name: "William Chambers"
       person_id: "110378"
@@ -208,6 +211,15 @@ people:
     - role: "Stage Manager"
       name: "William Chambers"
       person_id: "110378"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -348,10 +360,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Samuel Liff |
-| Press Representative | Harvey B Sabinson, Lee Solters, Leo Stern |
 | Producer | David Merrick |
 | associate producer | Samuel Liff |
-| press representative | Leo Stern |
 | producer | David Merrick |
 | producer (by arrangement with) | Michael Medwin |
 
@@ -359,8 +369,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters, Leo Stern |
 | Production Stage Manager | Gerald O'Brien |
 | Stage Manager | William Chambers |
+| press representative | Leo Stern |
 | production stage manager | Gerald O'Brien |
 | stage manager | William Chambers |
 

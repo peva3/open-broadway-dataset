@@ -562,6 +562,15 @@ people:
       name: "Ginger Montel"
       person_id: "40619"
   crew:
+    - role: "general manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
     - role: "stage manager"
       name: "Maximo Torres"
       person_id: "77462"
@@ -571,6 +580,12 @@ people:
     - role: "assistant stage manager"
       name: "Rebecca C Monroe"
       person_id: "91855"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "assistant company manager"
+      name: "Tim Hudson"
+      person_id: "104956"
     - role: "Production Stage Manager"
       name: "Perry Cline"
       person_id: "88933"
@@ -580,6 +595,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rebecca C Monroe"
       person_id: "91855"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "General Manager"
+      name: "John S Corker"
+      person_id: "58481"
+    - role: "Assistant Company Manager"
+      name: "Tim Hudson"
+      person_id: "104956"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "trumpet"
       performer: "Bob Millikan"
@@ -1108,29 +1141,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Tim Hudson |
 | Associate Producer | Ginger Montel |
-| Casting | Johnson Liff Associates |
-| General Manager | Abbie M Strassler, John S Corker |
-| General Press Representative | Bill Evans &amp; Associates |
 | Producer | Emanuel Azenberg, Herschel Waxman, Janice McKenna, Joseph Z. Nederlander, Scott Nederlander |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Tim Hudson |
 | associate producer | Ginger Montel |
-| casting | Johnson Liff Associates |
-| general manager | Abbie M Strassler |
-| press representative | Bill Evans +Associates |
 | producer | Herschel Waxman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Tim Hudson |
 | Assistant Stage Manager | Rebecca C Monroe |
+| Casting | Johnson Liff Associates |
+| General Manager | Abbie M Strassler, John S Corker |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Perry Cline |
 | Stage Manager | Maximo Torres |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Tim Hudson |
 | assistant stage manager | Rebecca C Monroe |
+| casting | Johnson Liff Associates |
+| general manager | Abbie M Strassler |
+| press representative | Bill Evans +Associates |
 | production stage manager | Perry Cline |
 | stage manager | Maximo Torres |
 

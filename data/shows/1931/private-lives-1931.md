@@ -139,9 +139,21 @@ people:
     - role: "assistant stage manager"
       name: "Audrey Pointing"
       person_id: "7640"
+    - role: "press representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
+    - role: "general manager"
+      name: "John C Wilson"
+      person_id: "57054"
     - role: "Assistant Stage Manager"
       name: "Audrey Pointing"
       person_id: "7640"
+    - role: "General Manager"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Press Representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -283,11 +295,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | John C Wilson |
-| Press Representative | Howard S Benedict |
 | Producer | Charles B Cochran |
-| general manager | John C Wilson |
-| press representative | Howard S Benedict |
 | producer | Charles B Cochran |
 
 ## Stage Crew
@@ -295,7 +303,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Audrey Pointing |
+| General Manager | John C Wilson |
+| Press Representative | Howard S Benedict |
 | assistant stage manager | Audrey Pointing |
+| general manager | John C Wilson |
+| press representative | Howard S Benedict |
 
 ## Orchestra
 

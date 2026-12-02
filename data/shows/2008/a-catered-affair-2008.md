@@ -446,18 +446,42 @@ people:
       name: "Rhoda Mayerson"
       person_id: "92386"
   crew:
+    - role: "associate general manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
     - role: "production stage manager"
       name: "Adam John Hunter"
       person_id: "794"
+    - role: "general manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "assistant company manager"
+      name: "Ashley Berman"
+      person_id: "7467"
     - role: "stage manager"
       name: "Claudia Lynch"
       person_id: "18849"
     - role: "assistant stage manager"
       name: "Heather Weiss"
       person_id: "44891"
+    - role: "assistant general manager"
+      name: "Jake Hirzel"
+      person_id: "51094"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "company manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "general press representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
     - role: "Production Stage Manager"
       name: "Adam John Hunter"
       person_id: "794"
@@ -470,6 +494,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Heather Weiss"
       person_id: "44891"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "Associate General Manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Assistant General Manager"
+      name: "Jake Hirzel"
+      person_id: "51094"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "Assistant Company Manager"
+      name: "Ashley Berman"
+      person_id: "7467"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Jon Dimond"
+      person_id: "pbp-jondimond"
+    - role: "Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Press Representative"
+      name: "Jaron Caldwell"
+      person_id: "pbp-jaroncaldwell"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "violin 1/concertmaster"
       performer: "Dale Stuckenbruck"
@@ -1112,27 +1175,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Ashley Berman |
-| Assistant General Manager | Jake Hirzel |
-| Associate General Manager | Aaron Lustbader |
 | Associate Producer | Rhoda Mayerson, Stacey Mindich |
-| Casting | Telsey + Company |
-| Company Manager | Penelope Daulton |
-| General Manager | Alan Wasser Associates |
-| General Press Representative | DKC/O&amp;M |
-| Marketing | Type A Marketing |
-| Press Representative | Jaron Caldwell, Jon Dimond, Molly Barnett, Rick Miramontez |
 | Producer | Barbra Russell, Daryl Roth, Davis-Tolentino, Harvey Entertainment, John O'Boyle, Jordan Roth, Jujamcyn Theaters, Richie Jackson, Ricky Stevens, Ron Fierstein, Ron Sharpe |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Ashley Berman |
-| assistant general manager | Jake Hirzel |
-| associate general manager | Aaron Lustbader |
 | associate producer | Stacey Mindich |
-| company manager | Penelope Daulton |
-| general manager | Allan Williams |
-| general press representative | Rick Miramontez |
-| marketing | Type A Marketing |
 | producer | Ricky Stevens |
 | producer (in association with) | Rick Steiner |
 
@@ -1140,11 +1185,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Ashley Berman |
+| Assistant General Manager | Jake Hirzel |
 | Assistant Stage Manager | Heather Weiss |
+| Associate General Manager | Aaron Lustbader |
+| Casting | Telsey + Company |
+| Company Manager | Penelope Daulton |
+| General Manager | Alan Wasser Associates |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | Type A Marketing |
+| Press Representative | Jaron Caldwell, Jon Dimond, Molly Barnett, Rick Miramontez |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Adam John Hunter |
 | Stage Manager | Claudia Lynch |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Ashley Berman |
+| assistant general manager | Jake Hirzel |
 | assistant stage manager | Heather Weiss |
+| associate general manager | Aaron Lustbader |
+| company manager | Penelope Daulton |
+| general manager | Allan Williams |
+| general press representative | Rick Miramontez |
+| marketing | Type A Marketing |
 | production manager | Juniper Street Productions |
 | production stage manager | Adam John Hunter |
 | stage manager | Claudia Lynch |

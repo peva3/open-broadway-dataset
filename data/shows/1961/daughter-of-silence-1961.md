@@ -324,6 +324,9 @@ people:
       name: "Richard Halliday"
       person_id: "92791"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "stage manager"
       name: "Paul Bertelsen"
       person_id: "87459"
@@ -336,6 +339,12 @@ people:
     - role: "Stage Manager"
       name: "Paul Bertelsen"
       person_id: "87459"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -539,17 +548,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ben Washer, Frank Goodman |
 | Producer | Richard Halliday |
-| press representative | Ben Washer |
 | producer | Richard Halliday |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Washer, Frank Goodman |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | Paul Bertelsen |
+| press representative | Ben Washer |
 | production stage manager | Randall Brooks |
 | stage manager | Paul Bertelsen |
 

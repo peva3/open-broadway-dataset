@@ -190,18 +190,45 @@ people:
       name: "Spofford J. Beadle"
       person_id: "pbp-spoffordjbeadle"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Bill McIntyre"
       person_id: "11208"
+    - role: "advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
     - role: "stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "press representative"
+      name: "Sandra Manley"
+      person_id: "98497"
     - role: "Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
     - role: "Assistant Stage Manager"
       name: "Bill McIntyre"
       person_id: "11208"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "General Press Representative"
+      name: "Solters / Sabinson / Roskin Inc."
+      person_id: "pbp-solterssabinsonroskininc"
+    - role: "Press Representative"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -342,25 +369,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
-| General Manager | Ralph Roseman |
-| General Press Representative | Solters / Sabinson / Roskin Inc. |
-| Press Representative | Sandra Manley |
 | Producer | James B McKenzie, Spofford J. Beadle |
-| advertising | Blaine Thompson |
 | assistant to the producer | Linda Ford |
-| general manager | Ralph Roseman |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Sandra Manley |
 | producer | James B McKenzie |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Bill McIntyre |
+| General Manager | Ralph Roseman |
+| General Press Representative | Solters / Sabinson / Roskin Inc. |
+| Press Representative | Sandra Manley |
 | Stage Manager | Frank Hartenstein |
+| advertising | Blaine Thompson |
 | assistant stage manager | Bill McIntyre |
+| general manager | Ralph Roseman |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Sandra Manley |
 | stage manager | Frank Hartenstein |
 
 ## Orchestra

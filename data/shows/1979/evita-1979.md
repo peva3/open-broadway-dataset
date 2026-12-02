@@ -629,9 +629,27 @@ people:
     - role: "production stage manager"
       name: "George Martin"
       person_id: "39096"
+    - role: "general manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "company manager"
+      name: "John Caruso"
+      person_id: "57095"
     - role: "assistant stage manager"
       name: "John David Wilder"
       person_id: "58885"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "general press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "press assistant"
+      name: "Philip Rinaldi"
+      person_id: "89826"
     - role: "Production Stage Manager"
       name: "George Martin"
       person_id: "39096"
@@ -644,6 +662,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andrew Cadiff"
       person_id: "4666"
+    - role: "Casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "General Manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "Company Manager"
+      name: "John Caruso"
+      person_id: "57095"
+    - role: "General Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "General Press Representative"
+      name: "Patt Dale"
+      person_id: "87326"
+    - role: "Press Assistant"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
     - role: "Production Stage Manager"
       name: "John Grigas"
       person_id: "57594"
@@ -659,6 +698,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "John David Wilder"
       person_id: "58885"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1409,21 +1454,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner, Serino, Coyne &amp; Nappi |
-| Casting | Joanna Merlin |
-| Company Manager | John Caruso |
 | Executive Producer | Peter Neufeld, R. Tyler Gatchell, Jr. |
-| General Manager | Howard Haines |
-| General Press Representative | Mary Bryant, Patt Dale |
-| Press Assistant | Philip Rinaldi |
 | Producer | Robert Stigwood |
-| advertising | Jon Wilner |
-| casting | Joanna Merlin |
-| company manager | John Caruso |
 | executive producer | Peter Neufeld |
-| general manager | Howard Haines |
-| general press representative | Mary Bryant |
-| press assistant | Philip Rinaldi |
 | producer | Robert Stigwood |
 | producer (in association with) | David Land |
 
@@ -1431,10 +1464,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Andrew Cadiff, Carlos Gorbea, John David Wilder, Kenneth Urmston |
+| Casting | Joanna Merlin |
+| Company Manager | John Caruso |
+| General Manager | Howard Haines |
+| General Press Representative | Mary Bryant, Patt Dale |
+| Press Assistant | Philip Rinaldi |
 | Production Stage Manager | George Martin, John Grigas |
 | Stage Manager | Beverley Randolph, Brenna Krupa, John Grigas |
+| advertising | Jon Wilner |
 | assistant stage manager | John David Wilder |
+| casting | Joanna Merlin |
+| company manager | John Caruso |
+| general manager | Howard Haines |
+| general press representative | Mary Bryant |
+| press assistant | Philip Rinaldi |
 | production stage manager | George Martin |
 | stage manager | Beverley Randolph |
 

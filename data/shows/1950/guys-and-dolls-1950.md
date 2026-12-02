@@ -545,15 +545,24 @@ people:
       name: "Feuer &amp; Martin"
       person_id: "pbp-feuerampmartin"
   crew:
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "production stage manager"
       name: "Henri Caubisens"
       person_id: "45897"
     - role: "stage manager"
       name: "James Wicker"
       person_id: "52299"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - role: "assistant stage manager"
       name: "Marge Ellis"
       person_id: "72751"
+    - role: "general manager"
+      name: "Otto Hartman"
+      person_id: "86351"
     - role: "Production Stage Manager"
       name: "Henri Caubisens"
       person_id: "45897"
@@ -563,6 +572,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marge Ellis"
       person_id: "72751"
+    - role: "Casting"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "General Manager"
+      name: "Otto Hartman"
+      person_id: "86351"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Anne Sloper"
+      person_id: "5916"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1150,15 +1174,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Producer | Ira Bernstein |
-| Casting | Ira Bernstein |
-| General Manager | Otto Hartman |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Anne Sloper, Harvey B Sabinson |
 | Producer | Feuer &amp; Martin |
 | assistant to the producer | Ira Bernstein |
-| general manager | Otto Hartman |
-| general press representative | Karl Bernstein |
-| press representative | Harvey B Sabinson |
 | producer | Feuer  Martin |
 
 ## Stage Crew
@@ -1166,9 +1183,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Marge Ellis |
+| Casting | Ira Bernstein |
+| General Manager | Otto Hartman |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Anne Sloper, Harvey B Sabinson |
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | James Wicker |
 | assistant stage manager | Marge Ellis |
+| general manager | Otto Hartman |
+| general press representative | Karl Bernstein |
+| press representative | Harvey B Sabinson |
 | production stage manager | Henri Caubisens |
 | stage manager | James Wicker |
 

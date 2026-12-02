@@ -495,6 +495,9 @@ people:
       name: "Aaron Glick"
       person_id: "pbp-aaronglick"
   crew:
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -504,6 +507,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rachel Zack"
       person_id: "90888"
+    - role: "Company Manager"
+      name: "Tracy Geltman"
+      person_id: "106071"
+    - role: "Company Manager"
+      name: "Adam Jackson"
+      person_id: "789"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Lauren Murphy"
+      person_id: "pbp-laurenmurphy"
+    - role: "Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising/Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Company Manager"
+      name: "Rina L Saltzman"
+      person_id: "93420"
+    - role: "Assistant Company Manager"
+      name: "Tyler Siems"
+      person_id: "pbp-tylersiems"
   orchestra:
     - instrument: "Keyboard 2"
       performer: "Paul Staroba"
@@ -1183,14 +1219,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | Serino Coyne |
-| Assistant Company Manager | Tyler Siems |
 | Associate Producer | Aaron Glick |
-| Casting | Telsey + Company |
-| Company Manager | Adam Jackson, Rina L Saltzman, Tracy Geltman |
-| Digital Marketing | Situation Interactive |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Producer | Barbara Whitman, David Stone, Independent Presenters Network, James L Nederlander, Marc Platt, Marcia Goldberg, Patrick Catullo, The Goodman Theatre, Universal Theatrical Group |
 | producer | Barbara Whitman |
 | producers | Theatre |
@@ -1199,7 +1228,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | Serino Coyne |
+| Assistant Company Manager | Tyler Siems |
 | Assistant Stage Manager | Rachel Zack |
+| Casting | Telsey + Company |
+| Company Manager | Adam Jackson, Rina L Saltzman, Tracy Geltman |
+| Digital Marketing | Situation Interactive |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Jason Hindelang |
 

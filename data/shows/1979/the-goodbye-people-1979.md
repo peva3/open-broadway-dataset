@@ -134,12 +134,45 @@ people:
       name: "Solari Theatre Ensemble"
       person_id: "pbp-solaritheatreensemble"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "press representative"
+      name: "Becky Flora"
+      person_id: "8977"
     - role: "stage manager"
       name: "Fritz Holt"
       person_id: "37199"
+    - role: "company manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
     - role: "Stage Manager"
       name: "Fritz Holt"
       person_id: "37199"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Press Representative"
+      name: "Becky Flora"
+      person_id: "8977"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -277,20 +310,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Fred Golden |
 | Associate Producer | Charlotte Dicker, Jamie Rosenfield |
-| Company Manager | Gary Gunas |
-| General Manager | Marvin A Krauss |
-| General Press Representative | The Merlin Group, Ltd. |
 | Original Producer | Solari Theatre Ensemble |
-| Press Representative | Becky Flora |
 | Producer | Joseph Kipness, Maurice Rosenfield |
-| advertising | Ash  LeDonne |
 | associate producer | Jamie Rosenfield |
-| company manager | Gary Gunas |
-| general manager | Marvin A Krauss |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Becky Flora |
 | producer | Maurice Rosenfield |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -298,7 +321,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Fred Golden |
+| Company Manager | Gary Gunas |
+| General Manager | Marvin A Krauss |
+| General Press Representative | The Merlin Group, Ltd. |
+| Press Representative | Becky Flora |
 | Stage Manager | Fritz Holt |
+| advertising | Ash  LeDonne |
+| company manager | Gary Gunas |
+| general manager | Marvin A Krauss |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Becky Flora |
 | stage manager | Fritz Holt |
 
 ## Orchestra

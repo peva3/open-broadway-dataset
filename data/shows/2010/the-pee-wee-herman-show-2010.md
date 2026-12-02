@@ -422,18 +422,69 @@ people:
       name: "Anne Caruso"
       person_id: "pbp-annecaruso"
   crew:
+    - role: "casting (ny)"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "company manager"
+      name: "Doug Gaeta"
+      person_id: "25579"
     - role: "stage manager"
       name: "James D Latus"
       person_id: "51382"
     - role: "production stage manager"
       name: "Lois L Griffing"
       person_id: "68347"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "marketing and promotions"
+      name: "TEAM Services"
+      person_id: "102912"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "general press representative"
+      name: "The Hartman Group"
+      person_id: "103794"
     - role: "Production Stage Manager"
       name: "Lois Griffing"
       person_id: "68329"
     - role: "Stage Manager"
       name: "James Latus"
       person_id: "51788"
+    - role: "NY Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Doug Gaeta"
+      person_id: "25579"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Michelle Bergmann"
+      person_id: "pbp-michellebergmann"
+    - role: "General Press Representative"
+      name: "ID"
+      person_id: "pbp-id"
+    - role: "Marketing/Promotions"
+      name: "TEAM Services"
+      person_id: "102912"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -667,32 +718,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Anne Caruso, David J Foster, Jared Geller, Kelly Bush |
-| Company Manager | Doug Gaeta |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | ID, The Hartman Group |
 | Lead Producer | Scott Sanders |
-| Marketing/Promotions | TEAM Services |
-| NY Casting | Carrie Gardner |
-| Press Representative | Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Producer | Adam S. Gordon, Allan S. Gordon, Carol R Fineman, Elan McAllister, Radio Mouse Entertainment, Randy Donaldson, Roy Miller, StylesFour Productions, Timothy Laczynski, Zeilinger Productions |
-| advertising | Inc. Spotco |
 | associate producer | Jared Geller |
-| casting (ny) | Carrie Gardner C.S.A. |
-| company manager | Doug Gaeta |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| general press representative | The Hartman Group |
-| marketing and promotions | TEAM Services |
 | producer | Brian Zeilinger |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Doug Gaeta |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | ID, The Hartman Group |
+| Marketing/Promotions | TEAM Services |
+| NY Casting | Carrie Gardner |
+| Press Representative | Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Production Stage Manager | Lois Griffing |
 | Stage Manager | James Latus |
+| advertising | Inc. Spotco |
+| casting (ny) | Carrie Gardner C.S.A. |
+| company manager | Doug Gaeta |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| general press representative | The Hartman Group |
+| marketing and promotions | TEAM Services |
 | production stage manager | Lois L Griffing |
 | stage manager | James D Latus |
 

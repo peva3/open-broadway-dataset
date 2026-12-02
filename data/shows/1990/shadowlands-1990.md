@@ -250,6 +250,18 @@ people:
     - role: "production stage manager"
       name: "Elliott Woodruff"
       person_id: "30093"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
+    - role: "casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
     - role: "stage manager"
       name: "Wally Peterson"
       person_id: "108881"
@@ -259,6 +271,18 @@ people:
     - role: "Stage Manager"
       name: "Wally Peterson"
       person_id: "108881"
+    - role: "Casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "LeDonne &amp; Wilner"
+      person_id: "pbp-ledonneampwilner"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -593,15 +617,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
-| Casting | Marjorie Martin |
-| General Manager | Ralph Roseman |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Brian Eastman, Elliot Martin, James M Nederlander, Roger L Stevens, Terry Allen Kramer |
-| advertising | LeDonne  Wilner |
-| casting | Marjorie Martin |
-| general manager | Ralph Roseman |
-| general press representative | Jeffrey Richards Associates |
 | producer | Roger L Stevens |
 | producer (by arrangement with) | Armada Productions Limited |
 
@@ -609,8 +625,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| Casting | Marjorie Martin |
+| General Manager | Ralph Roseman |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Elliott Woodruff |
 | Stage Manager | Wally Peterson |
+| advertising | LeDonne  Wilner |
+| casting | Marjorie Martin |
+| general manager | Ralph Roseman |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Elliott Woodruff |
 | stage manager | Wally Peterson |
 

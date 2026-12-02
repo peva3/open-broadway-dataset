@@ -462,6 +462,15 @@ people:
       name: "Tanninger Entertainment"
       person_id: "pbp-tanningerentertainment"
   crew:
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "Casting"
+      name: "Adam Caldwell"
+      person_id: "760"
     - role: "Production Stage Manager"
       name: "James Latus"
       person_id: "51788"
@@ -471,6 +480,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Veronica Lee"
       person_id: "pbp-veronicalee"
+    - role: "General Manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "Company Manager"
+      name: "Jason Haft"
+      person_id: "pbp-jasonhaft"
+    - role: "Assistant Company Manager"
+      name: "Christine O'Connell"
+      person_id: "pbp-christineoconnell"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "General Manager, Circle in the Square"
+      name: "Susan Frankel"
+      person_id: "pbp-susanfrankel"
   orchestra:
     - instrument: "Accordian/Drums"
       performer: "Nathan Koci"
@@ -1240,17 +1279,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
-| Assistant Company Manager | Christine O'Connell |
 | Associate Producer | Tanninger Entertainment |
-| Casting | Adam Caldwell, Telsey + Company, William Cantler |
-| Company Manager | Jason Haft |
 | Consulting Producer | Tamar Climan |
-| General Manager | RCI Theatricals |
-| General Manager, Circle in the Square | Susan Frankel |
-| General Press Representative | DKC/O&amp;M |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Alana Karpoff, Pete Sanders, Rick Miramontez |
 | Producer | Abigail Disney, Araca/IPN, BSL Enterprises &amp; Magicspace Entertainment, Barbara Manocherian &amp; Carl Moellenberg, Bard Fisher/R. Gold, Berlind Productions, Cornice Productions, David Mirvish, Eva Price, James L Nederlander, John Gore Organization, LAMF/J. Geller, Level Forward, Mickey Liddell &amp; Robert Ahrens, St. Ann's Warehouse, T. Narang &amp; ZKM Media, The RFBV Group |
 | associate producer | Square+1+Theatrics |
 | producer | Summerscape |
@@ -1259,7 +1289,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Assistant Company Manager | Christine O'Connell |
 | Assistant Stage Manager | Veronica Lee |
+| Casting | Adam Caldwell, Telsey + Company, William Cantler |
+| Company Manager | Jason Haft |
+| General Manager | RCI Theatricals |
+| General Manager, Circle in the Square | Susan Frankel |
+| General Press Representative | DKC/O&amp;M |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Alana Karpoff, Pete Sanders, Rick Miramontez |
 | Production Stage Manager | James Latus |
 | Stage Manager | Jason Kaiser |
 

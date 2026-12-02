@@ -236,9 +236,18 @@ people:
       name: "Russel Crouse"
       person_id: "96912"
   crew:
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "production stage manager"
       name: "David Gray Jr."
       person_id: "21791"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "company manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
     - role: "stage manager"
       name: "Peter Gumeny"
       person_id: "89195"
@@ -254,6 +263,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sheppard Kerman"
       person_id: "99754"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -436,22 +457,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Lawrence Farrell |
-| General Manager | Herman Bernstein |
-| Press Representative | Abner D Klipstein, Leo Freedman |
 | Producer | Howard Lindsay, Russel Crouse |
-| company manager | Lawrence Farrell |
-| general manager | Herman Bernstein |
-| press representative | Abner D Klipstein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Sheppard Kerman |
+| Company Manager | Lawrence Farrell |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, Leo Freedman |
 | Production Stage Manager | David Gray Jr. |
 | Stage Manager | Peter Gumeny |
 | assistant stage manager | Sheppard Kerman |
+| company manager | Lawrence Farrell |
+| general manager | Herman Bernstein |
+| press representative | Abner D Klipstein |
 | production stage manager | David Gray Jr. |
 | stage manager | Peter Gumeny |
 

@@ -180,6 +180,18 @@ people:
     - role: "Production Stage Manager"
       name: "Burry Fredrik"
       person_id: "13535"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - role: "Press Representative"
+      name: "David Tebet"
+      person_id: "22337"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -324,15 +336,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| General Manager | Al Goldin |
-| Press Representative | David Tebet, Willard Keefe |
 | Producer | Terese Hayden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| General Manager | Al Goldin |
+| Press Representative | David Tebet, Willard Keefe |
 | Production Stage Manager | Burry Fredrik |
 | production stage manager | Burry Fredrik |
 

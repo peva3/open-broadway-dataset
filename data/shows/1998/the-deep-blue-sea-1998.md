@@ -235,12 +235,27 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Ellen Richard"
+      person_id: "29995"
     - role: "production manager"
       name: "Glenn Merwede"
       person_id: "40983"
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "roundabout direcotr of casting and artistic associate"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "company manager"
+      name: "Peilin Choy"
+      person_id: "88736"
     - role: "Production Manager"
       name: "Glenn Merwede"
       person_id: "40983"
@@ -250,6 +265,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lori Lundquist"
       person_id: "68646"
+    - role: "Business Manager"
+      name: "Laurie F Stone"
+      person_id: "65182"
+    - role: "Roundabout General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "Assistant General Manager"
+      name: "Jason P McLaughlin"
+      person_id: "53170"
+    - role: "Company Manager"
+      name: "Peilin Choy"
+      person_id: "88736"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Erin Dunn"
+      person_id: "pbp-erindunn"
+    - role: "Advertising"
+      name: "Nappi / Eliran / Murphy, Ltd."
+      person_id: "pbp-nappieliranmurphyltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -470,30 +509,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran / Murphy, Ltd. |
-| Assistant General Manager | Jason P McLaughlin |
-| Business Manager | Laurie F Stone |
-| Company Manager | Peilin Choy |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Erin Dunn |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Ellen Richard |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Peilin Choy |
-| general manager | Ellen Richard |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| roundabout direcotr of casting and artistic associate | Jim Carnahan |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Assistant General Manager | Jason P McLaughlin |
 | Assistant Stage Manager | Lori Lundquist |
+| Business Manager | Laurie F Stone |
+| Company Manager | Peilin Choy |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Erin Dunn |
 | Production Manager | Glenn Merwede |
 | Production Stage Manager | Jay Adler |
+| Roundabout General Manager | Ellen Richard |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Peilin Choy |
+| general manager | Ellen Richard |
+| press representative | Boneau  Bryan Brown |
 | production manager | Glenn Merwede |
 | production stage manager | Jay Adler |
+| roundabout direcotr of casting and artistic associate | Jim Carnahan |
 
 ## Orchestra
 

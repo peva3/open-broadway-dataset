@@ -563,9 +563,21 @@ people:
       name: "Jonathan Farkas"
       person_id: "59125"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Betty Lynd"
       person_id: "10712"
+    - role: "general press representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
     - role: "production stage manager"
       name: "Peter Von Mayrhauser"
       person_id: "89459"
@@ -581,6 +593,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Betty Lynd"
       person_id: "10712"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Joseph P. Harris Associates"
+      person_id: "pbp-josephpharrisassociates"
+    - role: "General Press Representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1185,17 +1209,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Jonathan Farkas |
-| Casting | Hughes / Moss Casting |
-| General Manager | Joseph P. Harris Associates |
-| General Press Representative | Jacksina and Freedman |
 | Producer | Francine LeFrak, Kenneth-Mark Productions, King Street Productions, Lewis Allen, Paramount Theatre Productions |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Jonathan Farkas |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Jacksina and Freedman |
 | producer | Paramount Theatre Productions |
 | producer (in association with) | Lewis Allen |
 
@@ -1203,10 +1219,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Betty Lynd |
+| Casting | Hughes / Moss Casting |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Jacksina and Freedman |
 | Production Stage Manager | Peter von+Mayrhauser |
 | Stage Manager | Robert Kellogg |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Betty Lynd |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Jacksina and Freedman |
 | production stage manager | Peter Von Mayrhauser |
 | stage manager | Robert Kellogg |
 

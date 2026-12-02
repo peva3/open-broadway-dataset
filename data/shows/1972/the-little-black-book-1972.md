@@ -114,12 +114,21 @@ people:
       name: "Arthur Cantor"
       person_id: "6901"
   crew:
+    - role: "press representative"
+      name: "Ellen Levene"
+      person_id: "29959"
     - role: "stage manager"
       name: "Robert L Borod"
       person_id: "94362"
     - role: "Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -249,16 +258,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Arthur Cantor, Ellen Levene |
 | Producer | Arthur Cantor |
-| press representative | Ellen Levene |
 | producer | Arthur Cantor |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Arthur Cantor, Ellen Levene |
 | Stage Manager | Robert L Borod |
+| press representative | Ellen Levene |
 | stage manager | Robert L Borod |
 
 ## Orchestra

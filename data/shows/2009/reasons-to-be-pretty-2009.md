@@ -222,15 +222,54 @@ people:
     - role: "production stage manager"
       name: "Christine Lemme"
       person_id: "17939"
+    - role: "general manager"
+      name: "Daniel Kuney"
+      person_id: "20974"
     - role: "stage manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "general press representative"
+      name: "OM Co"
+      person_id: "85590"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "Christine Lemme"
       person_id: "17939"
     - role: "Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "Daniel Kuney"
+      person_id: "20974"
+    - role: "Company Manager"
+      name: "Christopher D'Angelo"
+      person_id: "18053"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "General Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "General Press Representative"
+      name: "Jon Dimond"
+      person_id: "pbp-jondimond"
+    - role: "General Press Representative"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -571,18 +610,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Telsey + Company |
-| Company Manager | Christopher D'Angelo |
-| General Manager | Daniel Kuney |
-| General Press Representative | Amanda Kaus, DKC/O&amp;M, Jon Dimond, Rick Miramontez |
-| Interactive Marketing | Situation Interactive |
 | Producer | Bat-Barry Productions, Doug Nevin/Erica Lynn Schwartz, Gary Goddard Entertainment, Heather Provost, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Kelpie Arts, Kit Seidel, Rachel Helson, Ronald Frankel, Ted Snowdon |
 | World Premiere Producer | MCC Theater |
-| advertising | Inc. Spotco |
-| casting | Telsey + Company |
-| general manager | Daniel Kuney |
-| general press representative | OM Co |
 | producer | JAM Theatricals |
 | producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -590,8 +619,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Telsey + Company |
+| Company Manager | Christopher D'Angelo |
+| General Manager | Daniel Kuney |
+| General Press Representative | Amanda Kaus, DKC/O&amp;M, Jon Dimond, Rick Miramontez |
+| Interactive Marketing | Situation Interactive |
 | Production Stage Manager | Christine Lemme |
 | Stage Manager | Matthew Farrell |
+| advertising | Inc. Spotco |
+| casting | Telsey + Company |
+| general manager | Daniel Kuney |
+| general press representative | OM Co |
 | production stage manager | Christine Lemme |
 | stage manager | Matthew Farrell |
 

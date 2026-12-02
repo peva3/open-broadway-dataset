@@ -225,6 +225,9 @@ people:
       name: "David J Cogan"
       person_id: "21877"
   crew:
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "stage manager"
       name: "Otis Young"
       person_id: "86329"
@@ -237,6 +240,15 @@ people:
     - role: "Stage Manager"
       name: "Otis Young"
       person_id: "86329"
+    - role: "General Manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -382,18 +394,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Arthur Waxman |
-| Press Representative | Harvey B Sabinson, Lee Solters |
 | Producer | David J Cogan |
-| press representative | Lee Solters |
 | producer | David J Cogan |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Arthur Waxman |
+| Press Representative | Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Richard Blofson |
 | Stage Manager | Otis Young |
+| press representative | Lee Solters |
 | production stage manager | Richard Blofson |
 | stage manager | Otis Young |
 

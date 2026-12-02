@@ -299,6 +299,18 @@ people:
       name: "Daniel A. Golman"
       person_id: "pbp-danielagolman"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Alan Coleridge"
+      person_id: "1787"
+    - role: "company manager"
+      name: "Bruce Birkenhead"
+      person_id: "13127"
     - role: "assistant stage manager"
       name: "Carol Estey"
       person_id: "14713"
@@ -308,6 +320,9 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "advertising"
+      name: "Scott Mauro"
+      person_id: "99021"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -317,6 +332,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Carol Estey"
       person_id: "14713"
+    - role: "Casting"
+      name: "Professional Casting Associates"
+      person_id: "pbp-professionalcastingassociates"
+    - role: "Casting"
+      name: "Alan Coleridge"
+      person_id: "1787"
+    - role: "General Manager"
+      name: "Richard Horner Associates, Ltd."
+      person_id: "pbp-richardhornerassociatesltd"
+    - role: "Company Manager"
+      name: "Bruce Birkenhead"
+      person_id: "13127"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Scott H. Mauro"
+      person_id: "pbp-scotthmauro"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -487,27 +523,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Scott H. Mauro |
-| Casting | Alan Coleridge, Professional Casting Associates |
-| Company Manager | Bruce Birkenhead |
-| General Manager | Richard Horner Associates, Ltd. |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | Daniel A. Golman, Libby Adler Mages, Mavin Productions, Inc. |
-| advertising | Scott Mauro |
-| casting | Alan Coleridge |
-| company manager | Bruce Birkenhead |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Libby Adler Mages |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Scott H. Mauro |
 | Assistant Stage Manager | Carol Estey |
+| Casting | Alan Coleridge, Professional Casting Associates |
+| Company Manager | Bruce Birkenhead |
+| General Manager | Richard Horner Associates, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Mitchell Lemsky |
+| advertising | Scott Mauro |
 | assistant stage manager | Carol Estey |
+| casting | Alan Coleridge |
+| company manager | Bruce Birkenhead |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mortimer Halpern |
 | stage manager | Mitchell Lemsky |
 

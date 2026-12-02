@@ -311,9 +311,27 @@ people:
       name: "Joseph S Steinberg"
       person_id: "59988"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Debora F Porazzi"
       person_id: "22654"
+    - role: "company manager"
+      name: "Ellen Rusconi"
+      person_id: "29999"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
     - role: "production stage manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
@@ -323,6 +341,30 @@ people:
     - role: "Stage Manager"
       name: "Debora F Porazzi"
       person_id: "22654"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Robert V Straus"
+      person_id: "94920"
+    - role: "Company Manager"
+      name: "Ellen Rusconi"
+      person_id: "29999"
+    - role: "General Press Representative"
+      name: "James LL Morrison"
+      person_id: "51774"
+    - role: "Press Representative"
+      name: "James Morrison"
+      person_id: "51943"
+    - role: "Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Marketing"
+      name: "Pro-Marketing"
+      person_id: "pbp-promarketing"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra:
     - instrument: "Keyboard Arrangements"
       performer: "Robert Wolinsky"
@@ -506,23 +548,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
 | Associate Producer | Geoffrey Shearing, Gilford/Freeley, Joseph S Steinberg, Kathleen O'Grady, Marsha Dubrow |
-| Casting | Johnson Liff Associates |
-| Company Manager | Ellen Rusconi |
-| General Manager | Robert V Straus |
-| General Press Representative | James LL Morrison |
-| Marketing | Pro-Marketing |
 | Originating Producer | American Music Theater Festival, Arts+at+St+Ann's |
-| Press Representative | Candi Adams, James Morrison |
 | Producer | DLT Entertainment, Gayle Francis, Jeffrey Ash, Marcia Roberts, Randall L Wreghitt, Robert V Straus, ZDF Enterprises |
-| advertising | Jon Bierman |
 | associate producer | Joseph S Steinberg |
-| casting | Johnson Liff Associates |
-| company manager | Ellen Rusconi |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Randall L Wreghitt |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement) | Arts+at+St+Ann's |
@@ -532,8 +561,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Casting | Johnson Liff Associates |
+| Company Manager | Ellen Rusconi |
+| General Manager | Robert V Straus |
+| General Press Representative | James LL Morrison |
+| Marketing | Pro-Marketing |
+| Press Representative | Candi Adams, James Morrison |
 | Production Stage Manager | Robert Mark Kalfin |
 | Stage Manager | Debora F Porazzi |
+| advertising | Jon Bierman |
+| casting | Johnson Liff Associates |
+| company manager | Ellen Rusconi |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Robert Mark Kalfin |
 | stage manager | Debora F Porazzi |
 

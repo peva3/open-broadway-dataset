@@ -493,6 +493,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew Lacey"
       person_id: "76722"
+    - role: "Associate General Manager"
+      name: "Steve Dow"
+      person_id: "101508"
+    - role: "Company Manager"
+      name: "Shaun Moorman"
+      person_id: "pbp-shaunmoorman"
+    - role: "Associate Company Manager"
+      name: "Roseanna Sharrow"
+      person_id: "pbp-roseannasharrow"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Emily McGill"
+      person_id: "pbp-emilymcgill"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Assistant Stage Manager"
       name: "Kate Croasdale"
       person_id: "pbp-katecroasdale"
@@ -1019,14 +1043,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Associate Company Manager | Roseanna Sharrow |
-| Associate General Manager | Steve Dow |
-| Company Manager | Shaun Moorman |
 | Executive Producer | Adam Silberman |
-| General Press Representative | The Hartman Group |
 | Lead Producer | Colin Ingram, Hello Entertainment |
-| Press Representative | Emily McGill, Juliana Hannett, Michael Hartman |
 | Producer | Donovan Mannato, MJE Productions, Patricia Lambrecht |
 | producer | Adam Silberman |
 | producer (in association with) | Tony Marion |
@@ -1035,7 +1053,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
 | Assistant Stage Manager | Kate Croasdale, Matthew Lacey |
+| Associate Company Manager | Roseanna Sharrow |
+| Associate General Manager | Steve Dow |
+| Company Manager | Shaun Moorman |
+| General Press Representative | The Hartman Group |
+| Press Representative | Emily McGill, Juliana Hannett, Michael Hartman |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Julia P Jones |
 

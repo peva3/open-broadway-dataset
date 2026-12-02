@@ -193,15 +193,27 @@ people:
       name: "Norman Twain"
       person_id: "85512"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
     - role: "stage manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "assistant stage manager"
       name: "Michael Gleason"
       person_id: "78701"
+    - role: "associate press representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "company manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -211,6 +223,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Gleason"
       person_id: "78701"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Company Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -356,24 +383,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | Roy A Somlyo |
-| General Manager | Roy A Somlyo |
-| Press Representative | Ben Kornzweig, Karl N Bernstein |
 | Producer | Norman Twain |
-| advertising | Ingram Ash |
-| associate press representative | Robert Ganshaw |
-| company manager | Roy A Somlyo |
-| press representative | Ben Kornzweig |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Michael Gleason |
+| Company Manager | Roy A Somlyo |
+| General Manager | Roy A Somlyo |
+| Press Representative | Ben Kornzweig, Karl N Bernstein |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Howard Fischer |
+| advertising | Ingram Ash |
 | assistant stage manager | Michael Gleason |
+| associate press representative | Robert Ganshaw |
+| company manager | Roy A Somlyo |
+| press representative | Ben Kornzweig |
 | production stage manager | Frederic de Wilde |
 | stage manager | Howard Fischer |
 

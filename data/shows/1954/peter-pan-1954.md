@@ -574,9 +574,18 @@ people:
     - role: "assistant stage manager"
       name: "Frank Roberts"
       person_id: "35903"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "production manager"
       name: "Michael Jeffrey"
       person_id: "78814"
+    - role: "press representative"
+      name: "Michel Mok"
+      person_id: "79358"
     - role: "production stage manager"
       name: "Robert Linden"
       person_id: "94425"
@@ -595,6 +604,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frank Roberts"
       person_id: "35903"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -909,14 +927,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| General Manager | Herman Bernstein |
 | Original Producer | Edwin Lester |
-| Press Representative | Michel Mok |
 | Producer | Richard Halliday |
-| advertising | Lawrence Weiner |
-| general manager | Herman Bernstein |
-| press representative | Michel Mok |
 | producer | Richard Halliday |
 | producer (original producer) | Edwin Lester |
 
@@ -924,11 +936,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Frank Roberts |
+| General Manager | Herman Bernstein |
+| Press Representative | Michel Mok |
 | Production Manager | Michael Jeffrey |
 | Production Stage Manager | Robert Linden |
 | Stage Manager | Walter Neal |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Frank Roberts |
+| general manager | Herman Bernstein |
+| press representative | Michel Mok |
 | production manager | Michael Jeffrey |
 | production stage manager | Robert Linden |
 | stage manager | Walter Neal |

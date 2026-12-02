@@ -347,6 +347,9 @@ people:
       name: "Jillian Robbins"
       person_id: "55428"
   crew:
+    - role: "Casting"
+      name: "Taylor Williams"
+      person_id: "103146"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -356,6 +359,39 @@ people:
     - role: "Stage Manager"
       name: "Sheryl Polancos"
       person_id: "pbp-sherylpolancos"
+    - role: "General Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "Company Manager"
+      name: "Nicole Parlamas"
+      person_id: "pbp-nicoleparlamas"
+    - role: "Assistant Company Manager"
+      name: "Kelley Ho"
+      person_id: "pbp-kelleyho"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Imani Punch"
+      person_id: "pbp-imanipunch"
+    - role: "Press Representative"
+      name: "Maddy Regrut"
+      person_id: "pbp-maddyregrut"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
   orchestra:
     - instrument: "Keyboard"
       performer: "Clyde Lawrence"
@@ -675,23 +711,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Kelley Ho |
-| Casting | Taylor Williams |
 | Co-Producer | Alexander Donnelly, Bad Robot Live, Eric and Marsi Gardiner, FJK Productions, JMB Collective, Jane Bergère, Jenny Steingart, John Gore Organization, Jonathan Reinis, Mandy Hackett, Michael Patrick, Nelson &amp; Tao, No Guarantees Productions, Roth-Manella Productions &amp; Blume Passmore, Sean Nyberg, Sunset Cruz &amp; The Broadway Investor's Club, The New Yorker |
-| Company Manager | Nicole Parlamas |
-| Digital Marketing | SINE Digital |
 | Executive Producer | Jillian Robbins, John Johnson |
-| General Manager | Celina Lam |
-| General Press Representative | DKC/O&amp;M |
-| Marketing | SpotCo |
-| Press Representative | Imani Punch, Maddy Regrut, Marie Bshara, Rick Miramontez |
 | Producer | Caroline Maroney, Lorne Michaels, Micah Frank, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Seaview |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Kelley Ho |
+| Casting | Taylor Williams |
+| Company Manager | Nicole Parlamas |
+| Digital Marketing | SINE Digital |
+| General Manager | Celina Lam |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | SpotCo |
+| Press Representative | Imani Punch, Maddy Regrut, Marie Bshara, Rick Miramontez |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Stephen Milosevich |
 | Stage Manager | Sheryl Polancos |

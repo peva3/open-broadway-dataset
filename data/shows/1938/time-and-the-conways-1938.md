@@ -142,6 +142,12 @@ people:
       name: "Crosby Gaige"
       person_id: "20060"
   crew:
+    - role: "press representative"
+      name: "Bernard Sobel"
+      person_id: "9689"
+    - role: "business manager"
+      name: "Mack Hilliard"
+      person_id: "71190"
     - role: "stage manager"
       name: "Osmund Willson"
       person_id: "86288"
@@ -154,6 +160,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stuart Warrington"
       person_id: "101881"
+    - role: "Business Manager"
+      name: "Mack Hilliard"
+      person_id: "71190"
+    - role: "Press Representative"
+      name: "Bernard Sobel"
+      person_id: "9689"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -296,11 +308,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Mack Hilliard |
-| Press Representative | Bernard Sobel |
 | Producer | Crosby Gaige |
-| business manager | Mack Hilliard |
-| press representative | Bernard Sobel |
 | producer (crosby gaige, inc.) | Crosby Gaige |
 | producer (in association with) | Jean V Grombach |
 
@@ -309,8 +317,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Stuart Warrington |
+| Business Manager | Mack Hilliard |
+| Press Representative | Bernard Sobel |
 | Stage Manager | Osmund Willson |
 | assistant stage manager | Stuart Warrington |
+| business manager | Mack Hilliard |
+| press representative | Bernard Sobel |
 | stage manager | Osmund Willson |
 
 ## Orchestra

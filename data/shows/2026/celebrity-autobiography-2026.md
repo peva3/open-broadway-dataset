@@ -449,6 +449,12 @@ people:
       name: "Tisha Fein"
       person_id: "pbp-tishafein"
   crew:
+    - role: "Casting"
+      name: "ARC"
+      person_id: "pbp-arc"
+    - role: "Casting"
+      name: "Duncan Stewart"
+      person_id: "25939"
     - role: "Production Stage Manager"
       name: "James FitzSimmons"
       person_id: "51515"
@@ -458,6 +464,18 @@ people:
     - role: "Production Properties"
       name: "Avara Hebert"
       person_id: "pbp-avarahebert"
+    - role: "Company Manager"
+      name: "Michael Quadrino"
+      person_id: "pbp-michaelquadrino"
+    - role: "Associate Company Manager"
+      name: "Elycia Bickham"
+      person_id: "pbp-elyciabickham"
+    - role: "Advertising & Marketing"
+      name: "ARTHOUSE"
+      person_id: "pbp-arthouse"
+    - role: "Marketing Direction & Partnerships"
+      name: "Table 7 Strategy"
+      person_id: "pbp-table7strategy"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -658,19 +676,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | ARTHOUSE |
-| Associate Company Manager | Elycia Bickham |
-| Casting | ARC, Duncan Stewart |
 | Co-Producer | Alexander “Sandy” Marshall &amp; Susan Palmer Marshall/The Broadway Investors Club, Barry Kohn, Ben Frimmer, Bruce Robert Harris, Catherine Adler, Chris Bolan, David Moore/Strictly Business Entertainment, EP Productions, Jordan Scott Gilbert, Julianne Hoffenberg, Ken Schur, Leah Lane, Mark F. Kaplan, Matt Finkelstein, Meister Leonard Addiss Hirschhorn/Jamie deRoy, Michael Cuomo/Vic Cairl, Peter Martin, Playhouse Capital/Beth Rudin DeWoody, Robert Zimmerman, Roni Jacobson/Jeffrey Bank, Tisha Fein, Willette Murphy Klausner |
-| Company Manager | Michael Quadrino |
-| Marketing Direction & Partnerships | Table 7 Strategy |
 | Producer | Angelo Fraboni, Douglas Denoff, Eric Falkenstein, Rita Wilson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | ARTHOUSE |
 | Assistant Stage Manager | Jenn McNeil |
+| Associate Company Manager | Elycia Bickham |
+| Casting | ARC, Duncan Stewart |
+| Company Manager | Michael Quadrino |
+| Marketing Direction & Partnerships | Table 7 Strategy |
 | Production Properties | Avara Hebert |
 | Production Stage Manager | James FitzSimmons |
 

@@ -321,6 +321,9 @@ people:
       name: "Alecia Parker"
       person_id: "2406"
   crew:
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
     - role: "Production Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -336,6 +339,39 @@ people:
     - role: "Production Props"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "General Manager"
+      name: "BJ Holt"
+      person_id: "8000"
+    - role: "General Manager"
+      name: "National Artists Management Company"
+      person_id: "pbp-nationalartistsmanagementcompany"
+    - role: "Company Manager"
+      name: "Michael Altbaum"
+      person_id: "78412"
+    - role: "Assistant Company Manager"
+      name: "Carol Seungwon Lee"
+      person_id: "pbp-carolseungwonlee"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Lauren Duffy"
+      person_id: "pbp-laurenduffy"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Dave Harris"
+      person_id: "21407"
+    - role: "Assistant Company Manager"
+      name: "Sergio Manriquez"
+      person_id: "pbp-sergiomanriquez"
   orchestra:
     - instrument: "Piano"
       performer: "David O"
@@ -916,23 +952,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
-| Assistant Company Manager | Carol Seungwon Lee, Sergio Manriquez |
-| Casting | The TRC Company |
 | Co-Producer | Al Nocciolino, Arny Granat, Beth W. Newburger, Caiola Productions, Candy Spelling, Carl Moellenberg, Crossroads Live, Eva Price, Face Productions, Grove Entertainment, Howard Tenenbaum, Hunter Arnold, Iris Smith, Jamie deRoy, John Gore Organization, Larry Magid, Marc David Levine, Michael Cohl, Peter May, Roy Furman, Steve Traxler, TEG Dainty, The Shubert Organization, Van Kaplan, Wolf Gutterman |
 | Co-Producers | Barry &amp; Fran Weissler |
-| Company Manager | Dave Harris, Michael Altbaum |
 | Executive Producer | Alecia Parker, National Artists Management Company |
-| General Manager | BJ Holt, National Artists Management Company |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Lauren Duffy, Matt Polk, Tom D'Ambrosio |
 | Producer | James L Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Assistant Company Manager | Carol Seungwon Lee, Sergio Manriquez |
 | Assistant Stage Manager | Monét Thibou |
+| Casting | The TRC Company |
+| Company Manager | Dave Harris, Michael Altbaum |
+| General Manager | BJ Holt, National Artists Management Company |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Lauren Duffy, Matt Polk, Tom D'Ambrosio |
 | Production Props | Ray Wetmore |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Michael Wilhoite, Rebecca Azenberg |

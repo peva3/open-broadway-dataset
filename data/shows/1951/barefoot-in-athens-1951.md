@@ -211,18 +211,39 @@ people:
       name: "The Playwrights' Company"
       person_id: "103876"
   crew:
+    - role: "company manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
     - role: "stage manager"
       name: "John Armstrong"
       person_id: "56787"
+    - role: "press representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
     - role: "production stage manager"
       name: "Scott Jackson"
       person_id: "98998"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Production Stage Manager"
       name: "Scott Jackson"
       person_id: "98998"
     - role: "Stage Manager"
       name: "John Armstrong"
       person_id: "56787"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -368,21 +389,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Ben Rosenberg |
-| General Manager | Victor Samrock |
-| Press Representative | Peggy Phillips, William Fields |
 | Producer | The Playwrights' Company |
-| company manager | Ben Rosenberg |
-| general manager | Victor Samrock |
-| press representative | Peggy Phillips |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ben Rosenberg |
+| General Manager | Victor Samrock |
+| Press Representative | Peggy Phillips, William Fields |
 | Production Stage Manager | Scott Jackson |
 | Stage Manager | John Armstrong |
+| company manager | Ben Rosenberg |
+| general manager | Victor Samrock |
+| press representative | Peggy Phillips |
 | production stage manager | Scott Jackson |
 | stage manager | John Armstrong |
 

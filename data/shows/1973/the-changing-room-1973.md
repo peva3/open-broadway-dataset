@@ -299,12 +299,45 @@ people:
     - role: "production stage manager"
       name: "Anne Keefe"
       person_id: "5847"
+    - role: "general manager"
+      name: "Diana Shumlin"
+      person_id: "23320"
     - role: "assistant stage manager"
       name: "Edwin J McDonough"
       person_id: "28512"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "press associate"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "company manager"
+      name: "Robert I Goldberg"
+      person_id: "94279"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "General Manager"
+      name: "Diana Shumlin"
+      person_id: "23320"
     - role: "Production Stage Manager"
       name: "Anne Keefe"
       person_id: "5847"
+    - role: "Morosco Theatre General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Company Manager"
+      name: "Robert I Goldberg"
+      person_id: "94279"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Associate"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -612,18 +645,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Company Manager | Robert I Goldberg |
-| General Manager | Diana Shumlin |
-| General Press Representative | Seymour Krawitz |
-| Morosco Theatre General Manager | Richard Horner |
-| Press Associate | Patricia Krawitz |
 | Producer | Charles Bowden, Isobel Robins, Lee Reynolds |
-| advertising | Lawrence Weiner And Associates |
-| company manager | Robert I Goldberg |
-| general manager | Diana Shumlin |
-| general press representative | Seymour Krawitz |
-| press associate | Patricia Krawitz |
 | producer | Isobel Robins |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -631,8 +653,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Manager | Robert I Goldberg |
+| General Manager | Diana Shumlin |
+| General Press Representative | Seymour Krawitz |
+| Morosco Theatre General Manager | Richard Horner |
+| Press Associate | Patricia Krawitz |
 | Production Stage Manager | Anne Keefe |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Edwin J McDonough |
+| company manager | Robert I Goldberg |
+| general manager | Diana Shumlin |
+| general press representative | Seymour Krawitz |
+| press associate | Patricia Krawitz |
 | production stage manager | Anne Keefe |
 
 ## Orchestra

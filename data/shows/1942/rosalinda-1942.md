@@ -599,6 +599,12 @@ people:
       name: "The New Opera Company"
       person_id: "pbp-thenewoperacompany"
   crew:
+    - role: "company manager"
+      name: "Alan Attwater"
+      person_id: "1752"
+    - role: "press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - role: "stage manager"
       name: "Larry Bolton"
       person_id: "64652"
@@ -611,6 +617,15 @@ people:
     - role: "Associate Stage Manager"
       name: "Paul Feigay"
       person_id: "87600"
+    - role: "Company Manager"
+      name: "Alan Attwater"
+      person_id: "1752"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Thomas Barrows"
+      person_id: "104351"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -824,12 +839,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Alan Attwater |
 | Original Producer | The New Opera Company |
-| Press Representative | Karl N Bernstein, Thomas Barrows |
 | Producer | Lodewick Vroom |
-| company manager | Alan Attwater |
-| press representative | Karl Bernstein |
 | producer | Lodewick Vroom |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -838,8 +849,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Stage Manager | Paul Feigay |
+| Company Manager | Alan Attwater |
+| Press Representative | Karl N Bernstein, Thomas Barrows |
 | Stage Manager | Lawrence Bolton |
 | associate stage manager | Paul Feigay |
+| company manager | Alan Attwater |
+| press representative | Karl Bernstein |
 | stage manager | Larry Bolton |
 
 ## Orchestra

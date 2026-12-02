@@ -420,12 +420,27 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "lct casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "advertising"
+      name: "Frank Verlizzo"
+      person_id: "36044"
+    - role: "company manager"
+      name: "Gillian Roth"
+      person_id: "40563"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "assistant stage manager"
       name: "Jennifer N Rogers"
       person_id: "54574"
+    - role: "lct general press agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "stage manager"
       name: "Susie Cordon"
       person_id: "102263"
@@ -444,6 +459,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jennifer N Rogers"
       person_id: "54574"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "LCT Associate General Manager"
+      name: "Mala Yee Mosher"
+      person_id: "pbp-malayeemosher"
+    - role: "Company Manager"
+      name: "Gillian Roth"
+      person_id: "40563"
+    - role: "Assistant Company Manager"
+      name: "Anthony LaTorella"
+      person_id: "6200"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "James Russek"
+      person_id: "52107"
+    - role: "Advertising"
+      name: "Frank Verlizzo"
+      person_id: "36044"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1001,30 +1037,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Frank Verlizzo, James Russek |
-| Assistant Company Manager | Anthony LaTorella |
-| Company Manager | Gillian Roth |
-| LCT Associate General Manager | Mala Yee Mosher |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Philip Rinaldi |
 | Producer | Lincoln Center Theater |
-| advertising | Frank Verlizzo |
-| company manager | Gillian Roth |
-| lct casting | Daniel Swee |
-| lct general manager | Steven C Callahan |
-| lct general press agent | Philip Rinaldi |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Frank Verlizzo, James Russek |
+| Assistant Company Manager | Anthony LaTorella |
 | Assistant Stage Manager | Jennifer N Rogers, John J Harmon |
+| Company Manager | Gillian Roth |
 | LCT Assistant Production Manager | Paul Smithyman |
+| LCT Associate General Manager | Mala Yee Mosher |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Susie Cordon |
+| advertising | Frank Verlizzo |
 | assistant stage manager | Jennifer N Rogers |
+| company manager | Gillian Roth |
+| lct casting | Daniel Swee |
+| lct general manager | Steven C Callahan |
+| lct general press agent | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
 | stage manager | Susie Cordon |
 

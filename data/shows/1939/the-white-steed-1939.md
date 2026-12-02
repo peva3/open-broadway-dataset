@@ -153,9 +153,15 @@ people:
       name: "Eddie Dowling"
       person_id: "pbp-eddiedowling"
   crew:
+    - role: "press representative"
+      name: "Leo Freedman"
+      person_id: "66072"
     - role: "assistant stage manager"
       name: "Patrick Henry"
       person_id: "87195"
+    - role: "general manager"
+      name: "Saul Abraham"
+      person_id: "98861"
     - role: "stage manager"
       name: "Tom Bate"
       person_id: "105290"
@@ -165,6 +171,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Patrick Henry"
       person_id: "87195"
+    - role: "General Manager"
+      name: "Saul Abraham"
+      person_id: "98861"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -325,19 +337,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Saul Abraham |
-| Press Representative | Leo Freedman |
 | Producer | Eddie Dowling |
-| general manager | Saul Abraham |
-| press representative | Leo Freedman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Patrick Henry |
+| General Manager | Saul Abraham |
+| Press Representative | Leo Freedman |
 | Stage Manager | Tom Bate |
 | assistant stage manager | Patrick Henry |
+| general manager | Saul Abraham |
+| press representative | Leo Freedman |
 | stage manager | Tom Bate |
 
 ## Orchestra

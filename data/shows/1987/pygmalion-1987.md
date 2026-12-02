@@ -261,9 +261,21 @@ people:
       name: "Duncan C Weldon"
       person_id: "25925"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "John Vivian"
       person_id: "58740"
+    - role: "company manager"
+      name: "Kathleen Lowe"
+      person_id: "62509"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -273,6 +285,21 @@ people:
     - role: "Stage Manager"
       name: "John Vivian"
       person_id: "58740"
+    - role: "American Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Joseph P. Harris Associates"
+      person_id: "pbp-josephpharrisassociates"
+    - role: "Company Manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -539,24 +566,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| American Casting | Hughes / Moss Casting |
-| Company Manager | Kathy Lowe |
-| General Manager | Joseph P. Harris Associates |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | Duncan C Weldon, Jerome Minskoff, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Kathleen Lowe |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Duncan C Weldon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| American Casting | Hughes / Moss Casting |
+| Company Manager | Kathy Lowe |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | John Vivian |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Kathleen Lowe |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Martin Gold |
 | stage manager | John Vivian |
 

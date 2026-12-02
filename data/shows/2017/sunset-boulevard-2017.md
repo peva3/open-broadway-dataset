@@ -526,6 +526,21 @@ people:
       name: "Johnny Hon"
       person_id: "58938"
   crew:
+    - role: "general manager"
+      name: "Matthew W Krawiec"
+      person_id: "76787"
+    - role: "company manager"
+      name: "Penny Daulton"
+      person_id: "88773"
+    - role: "Casting"
+      name: "David Grindrod"
+      person_id: "21798"
+    - role: "Casting"
+      name: "Tara Rubin"
+      person_id: "103088"
+    - role: "Casting"
+      name: "Eric Woodall"
+      person_id: "31289"
     - role: "Production Stage Manager"
       name: "Timothy R Semon"
       person_id: "105093"
@@ -535,6 +550,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "McKenzie Murphy"
       person_id: "pbp-mckenziemurphy"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "General Manager"
+      name: "Matthew W Krawiec"
+      person_id: "76787"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "Assistant Company Manager"
+      name: "Justin Gleiberman"
+      person_id: "pbp-justingleiberman"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Brendan Charles"
+      person_id: "pbp-brendancharles"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising, Marketing, Insights and Content and Community"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Keyboard 2"
       performer: "Dale Rieling"
@@ -1097,18 +1139,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising, Marketing, Insights and Content and Community | Serino Coyne |
-| Assistant Company Manager | Justin Gleiberman |
-| Casting | David Grindrod, Eric Woodall, Tara Rubin |
-| Company Manager | Penelope Daulton |
 | Executive Producer | Johnny Hon |
-| General Manager | Matthew W Krawiec, The Charlotte Wilcox Company |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Brendan Charles, Rick Miramontez, Ryan Ratelle |
 | Producer | 42nd.Club/Marc Levine, A.C. Orange International, Daryl Roth, Gate Ventures PLC, James L Nederlander, Jeffrey A. Sine, Len Blavatnik, Matthew C. Blank, Michael Grade, Michael Linnit, Paul Blake &amp; Mike Bosner, Richard A Smith, Shorenstein Hays Nederlander, Stewart F. Lane/Bonnie Comley, Terry Schnuck, Tim Hogue / Walter Schmidt |
-| company manager | Penny Daulton |
 | executive producer | Johnny Hon |
-| general manager | Matthew W Krawiec |
 | producer | Richard A Smith |
 | producer (originally produced by) | Opera |
 | producer (produced by arrangement with) | Ltd. Really Useful Group |
@@ -1117,9 +1150,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising, Marketing, Insights and Content and Community | Serino Coyne |
+| Assistant Company Manager | Justin Gleiberman |
 | Assistant Stage Manager | McKenzie Murphy |
+| Casting | David Grindrod, Eric Woodall, Tara Rubin |
+| Company Manager | Penelope Daulton |
+| General Manager | Matthew W Krawiec, The Charlotte Wilcox Company |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Brendan Charles, Rick Miramontez, Ryan Ratelle |
 | Production Stage Manager | Timothy R Semon |
 | Stage Manager | Matthew Lacey |
+| company manager | Penny Daulton |
+| general manager | Matthew W Krawiec |
 
 ## Orchestra
 

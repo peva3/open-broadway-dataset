@@ -135,18 +135,45 @@ people:
       name: "Theatrical Interests Plan, Inc."
       person_id: "pbp-theatricalinterestsplaninc"
   crew:
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "production stage manager"
       name: "David Pardoll"
       person_id: "22121"
     - role: "stage manager"
       name: "Fred Baker"
       person_id: "36298"
+    - role: "advertising"
+      name: "Monroe Greenthal Co"
+      person_id: "81692"
     - role: "Production Stage Manager"
       name: "David M Pardoll"
       person_id: "22017"
     - role: "Stage Manager"
       name: "Fred Baker"
       person_id: "36298"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Press Representative"
+      name: "Diane Judge"
+      person_id: "23385"
+    - role: "Advertising"
+      name: "Monroe Greenthal Co"
+      person_id: "81692"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -287,23 +314,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Monroe Greenthal Co |
 | Associate Producer | Theatrical Interests Plan, Inc. |
-| General Manager | Al Goldin |
-| Press Representative | Ben Washer, Diane Judge, Frank Goodman, Leo Stern |
 | Producer | Otto Preminger |
-| advertising | Monroe Greenthal Co |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Al Goldin |
-| press representative | Ben Washer |
 | producer | Otto Preminger |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Monroe Greenthal Co |
+| General Manager | Al Goldin |
+| Press Representative | Ben Washer, Diane Judge, Frank Goodman, Leo Stern |
 | Production Stage Manager | David M Pardoll |
 | Stage Manager | Fred Baker |
+| advertising | Monroe Greenthal Co |
+| general manager | Al Goldin |
+| press representative | Ben Washer |
 | production stage manager | David Pardoll |
 | stage manager | Fred Baker |
 

@@ -925,12 +925,24 @@ people:
     - role: "assistant stage manager"
       name: "C DeBeaver"
       person_id: "13715"
+    - role: "general manager"
+      name: "George LeMaire"
+      person_id: "39016"
+    - role: "company manager"
+      name: "Thomas Bodkin"
+      person_id: "104362"
     - role: "Stage Manager"
       name: "N. M. Appel"
       person_id: "pbp-nmappel"
     - role: "Assistant Stage Manager"
       name: "C DeBeaver"
       person_id: "13715"
+    - role: "General Manager"
+      name: "George LeMaire"
+      person_id: "39016"
+    - role: "Company Manager"
+      name: "Thomas V Bodkin"
+      person_id: "104784"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1182,11 +1194,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Thomas V Bodkin |
-| General Manager | George LeMaire |
 | Producer | Rufus LeMaire |
-| company manager | Thomas Bodkin |
-| general manager | George LeMaire |
 | producer | Rufus LeMaire |
 
 ## Stage Crew
@@ -1194,8 +1202,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | C DeBeaver |
+| Company Manager | Thomas V Bodkin |
+| General Manager | George LeMaire |
 | Stage Manager | N. M. Appel |
 | assistant stage manager | C DeBeaver |
+| company manager | Thomas Bodkin |
+| general manager | George LeMaire |
 | stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra

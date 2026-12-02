@@ -157,12 +157,27 @@ people:
     - role: "assistant stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "master electrician"
       name: "Richard Raven"
       person_id: "93075"
     - role: "Assistant Stage Manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -323,11 +338,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Max Allentuck |
-| Press Representative | Richard Maney, Sol Jacobson |
 | Producer | Kermit Bloomgarden |
-| general manager | Max Allentuck |
-| press representative | Richard Maney |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
@@ -335,8 +346,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Leonard Patrick |
+| General Manager | Max Allentuck |
+| Press Representative | Richard Maney, Sol Jacobson |
 | assistant stage manager | Leonard Patrick |
+| general manager | Max Allentuck |
 | master electrician | Richard Raven |
+| press representative | Richard Maney |
 
 ## Orchestra
 

@@ -156,6 +156,15 @@ people:
     - role: "assistant stage manager"
       name: "Jeff Warren"
       person_id: "54238"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "general manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "company manager"
+      name: "Paul Groll"
+      person_id: "87651"
     - role: "Production Stage Manager"
       name: "Frank Coletti"
       person_id: "35308"
@@ -165,6 +174,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jeff Warren"
       person_id: "54238"
+    - role: "General Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "Company Manager"
+      name: "Paul Groll"
+      person_id: "87651"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -321,22 +342,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Paul Groll |
-| General Manager | Michael Goldreyer |
-| Press Representative | Martin Shwartz, Richard Maney |
 | Producer | Charles Lowe, James A. Doolittle, Oliver Smith |
-| company manager | Paul Groll |
-| general manager | Michael Goldreyer |
-| press representative | Martin Shwartz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jeff Warren |
+| Company Manager | Paul Groll |
+| General Manager | Michael Goldreyer |
+| Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Frank Coletti |
 | Stage Manager | Ed Loessin |
 | assistant stage manager | Jeff Warren |
+| company manager | Paul Groll |
+| general manager | Michael Goldreyer |
+| press representative | Martin Shwartz |
 | production stage manager | Frank Coletti |
 | stage manager | Ed Loessin |
 

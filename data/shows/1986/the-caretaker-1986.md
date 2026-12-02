@@ -127,15 +127,27 @@ people:
       name: "Steppenwolf Theatre Company"
       person_id: "101445"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Carol Klein"
       person_id: "14755"
+    - role: "circle in the square senior press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "company manager"
+      name: "Susan Elrod"
+      person_id: "102082"
     - role: "production stage manager"
       name: "Teri McClure"
       person_id: "103476"
+    - role: "circle in the square press representative"
+      name: "William Schelble"
+      person_id: "111459"
     - role: "Production Manager"
       name: "Michael Ritchie"
       person_id: "79112"
@@ -145,6 +157,18 @@ people:
     - role: "Stage Manager"
       name: "Carol Klein"
       person_id: "14755"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "Company Manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "Circle in the Square Senior Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Circle in the Square Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -288,16 +312,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Hughes / Moss Casting |
-| Circle in the Square Press Representative | William Schelble |
-| Circle in the Square Senior Press Agent | Merle Debuskey |
-| Company Manager | Susan Elrod |
 | Original Producer | Steppenwolf Theatre Company |
 | Producer | Circle in the Square |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| circle in the square press representative | William Schelble |
-| circle in the square senior press agent | Merle Debuskey |
-| company manager | Susan Elrod |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -305,9 +321,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Hughes / Moss Casting |
+| Circle in the Square Press Representative | William Schelble |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
+| Company Manager | Susan Elrod |
 | Production Manager | Michael Ritchie |
 | Production Stage Manager | Teri McClure |
 | Stage Manager | Carol Klein |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| circle in the square press representative | William Schelble |
+| circle in the square senior press agent | Merle Debuskey |
+| company manager | Susan Elrod |
 | production manager | Michael F Ritchie |
 | production stage manager | Teri McClure |
 | stage manager | Carol Klein |

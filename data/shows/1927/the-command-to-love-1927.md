@@ -126,12 +126,18 @@ people:
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew:
+    - role: "press representative"
+      name: "Tom Weatherly"
+      person_id: "105669"
     - role: "stage manager"
       name: "Walter Colligan"
       person_id: "108988"
     - role: "Stage Manager"
       name: "Walter Colligan"
       person_id: "108988"
+    - role: "Press Representative"
+      name: "Tom Weatherly"
+      person_id: "105669"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -260,9 +266,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Tom Weatherly |
 | Producer | Dwight Deere Wiman, William A Brady |
-| press representative | Tom Weatherly |
 | producer | Dwight Deere Wiman |
 | producer (in association with) | John Tuerk |
 
@@ -270,7 +274,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Tom Weatherly |
 | Stage Manager | Walter Colligan |
+| press representative | Tom Weatherly |
 | stage manager | Walter Colligan |
 
 ## Orchestra

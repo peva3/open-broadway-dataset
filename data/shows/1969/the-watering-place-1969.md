@@ -145,12 +145,24 @@ people:
     - role: "stage manager"
       name: "John Actman"
       person_id: "56735"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
     - role: "Stage Manager"
       name: "John Actman"
       person_id: "56735"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Harry Nigro"
+      person_id: "44273"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -298,18 +310,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Rick Hobard |
-| Press Representative | Harry Nigro, Harvey B Sabinson, Lee Solters |
 | Producer | Gene Persson, James Walsh |
 | associate producer | Rick Hobard |
-| press representative | Lee Solters |
 | producer | Jim Walsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harry Nigro, Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | John Actman |
+| press representative | Lee Solters |
 | production stage manager | Frederic de Wilde |
 | stage manager | John Actman |
 

@@ -545,12 +545,24 @@ people:
       name: "Joe Medjuck"
       person_id: "56426"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "B J Allen"
       person_id: "7929"
     - role: "stage manager"
       name: "Bonnie Panson"
       person_id: "12441"
+    - role: "general manager"
+      name: "Gary Gunas"
+      person_id: "37708"
     - role: "production stage manager"
       name: "Jeff Lee"
       person_id: "54195"
@@ -563,6 +575,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "B J Allen"
       person_id: "7929"
+    - role: "Casting"
+      name: "Pulvino &amp; Howard, Ltd."
+      person_id: "pbp-pulvinoamphowardltd"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "General Manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "General Manager"
+      name: "Eric M. Angelson"
+      person_id: "pbp-ericmangelson"
+    - role: "General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Marketing"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Advertising"
+      name: "Diener / Hauser / Bates &amp; Co., Inc."
+      person_id: "pbp-dienerhauserbatesampcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -952,28 +988,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Diener / Hauser / Bates &amp; Co., Inc. |
 | Associate Producer | Joe Medjuck |
-| Casting | Pulvino &amp; Howard, Ltd. |
-| General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
-| General Press Representative | The Merlin Group, Ltd. |
-| Marketing | The Merlin Group, Ltd. |
 | Producer | Columbia Pictures Stage Productions, Inc., Ivan Reitman, James M Nederlander, Marvin A Krauss |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Joe Medjuck |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Gary Gunas |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ivan Reitman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Diener / Hauser / Bates &amp; Co., Inc. |
 | Assistant Stage Manager | B J Allen |
+| Casting | Pulvino &amp; Howard, Ltd. |
+| General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
+| General Press Representative | The Merlin Group, Ltd. |
+| Marketing | The Merlin Group, Ltd. |
 | Production Stage Manager | Jeff Lee |
 | Stage Manager | Bonnie Panson |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | B J Allen |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Gary Gunas |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Jeff Lee |
 | stage manager | Bonnie Panson |
 

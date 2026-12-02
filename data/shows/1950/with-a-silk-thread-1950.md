@@ -135,12 +135,24 @@ people:
     - role: "stage manager"
       name: "Joseph Leon"
       person_id: "59762"
+    - role: "company manager"
+      name: "Joseph Moss"
+      person_id: "59869"
+    - role: "press representative"
+      name: "Maurice Turet"
+      person_id: "77242"
     - role: "Stage Manager"
       name: "Joseph Leon"
       person_id: "59762"
     - role: "Assistant Stage Manager"
       name: "Edwin Mills"
       person_id: "76450"
+    - role: "Company Manager"
+      name: "Joseph Moss"
+      person_id: "59869"
+    - role: "Press Representative"
+      name: "Maurice Turet"
+      person_id: "77242"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -296,11 +308,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Joseph Moss |
-| Press Representative | Maurice Turet |
 | Producer | Irving Kaye Davis |
-| company manager | Joseph Moss |
-| press representative | Maurice Turet |
 | producer | Irving Kaye Davis |
 
 ## Stage Crew
@@ -308,8 +316,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edwin Mills |
+| Company Manager | Joseph Moss |
+| Press Representative | Maurice Turet |
 | Stage Manager | Joseph Leon |
 | assistant stage manager | Edwin Mills |
+| company manager | Joseph Moss |
+| press representative | Maurice Turet |
 | stage manager | Joseph Leon |
 
 ## Orchestra

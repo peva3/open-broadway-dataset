@@ -495,6 +495,12 @@ people:
       name: "D.S. Moynihan"
       person_id: "pbp-dsmoynihan"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Bethany Knox"
+      person_id: "10359"
     - role: "Production Stage Manager"
       name: "Karen Moore"
       person_id: "61815"
@@ -510,6 +516,42 @@ people:
     - role: "Production Properties Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "General Manager"
+      name: "Jeff Klein"
+      person_id: "54190"
+    - role: "Company Manager"
+      name: "Jenny Peek"
+      person_id: "pbp-jennypeek"
+    - role: "Associate Company Manager"
+      name: "Andy Lieberman"
+      person_id: "pbp-andylieberman"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "Press Representative"
+      name: "Lilly Claar"
+      person_id: "pbp-lillyclaar"
+    - role: "Press Representative"
+      name: "Nina Chae-Gordon"
+      person_id: "pbp-ninachaegordon"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Assistant Company Manager"
+      name: "Thomas Bertron"
+      person_id: "pbp-thomasbertron"
   orchestra:
     - instrument: "Trumpet 1"
       performer: "Liesl Whitaker"
@@ -1807,24 +1849,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
-| Assistant Company Manager | Thomas Bertron |
-| Associate Company Manager | Andy Lieberman |
-| Casting | Bethany Knox, The Telsey Office |
 | Co-Producer | Ambassador Theatre Group Productions U.K., Bob Boyett, Concord Theatricals, Cue to Cue Productions, Henry R. Muñoz III, Hunter Arnold, Independent Presenters Network, James L Nederlander, Janet and Marvin Rosen, John Gore Organization, Juanita Jordan, Jujamcyn Theaters, Kenny Leon, MGM On Stage, Marc Howard, Mariah Carey, Ostar Productions, Robert Greenblatt, Roy Furman, Sheboygan Conservatory Partners, The Araca Group, The Dalgleish Library Company Group |
-| Company Manager | Jenny Peek |
-| Digital Marketing | Situation Interactive |
 | Executive Producer | D.S. Moynihan |
-| General Manager | 101 Productions, Ltd., Jeff Klein |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Kelly Stotmeister, Lilly Claar, Matt Polk, Nina Chae-Gordon |
 | Producer | Neil Meron, The Shubert Organization |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Assistant Company Manager | Thomas Bertron |
 | Assistant Stage Manager | Beau Lettieri, Danielle Teague-Daniels |
+| Associate Company Manager | Andy Lieberman |
+| Casting | Bethany Knox, The Telsey Office |
+| Company Manager | Jenny Peek |
+| Digital Marketing | Situation Interactive |
+| General Manager | 101 Productions, Ltd., Jeff Klein |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Kelly Stotmeister, Lilly Claar, Matt Polk, Nina Chae-Gordon |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Karen Moore |
 | Stage Manager | Matthew Kurtis Lutz |

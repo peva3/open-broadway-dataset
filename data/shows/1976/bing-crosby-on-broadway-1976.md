@@ -134,12 +134,33 @@ people:
       name: "William Loeb"
       person_id: "pbp-williamloeb"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
     - role: "production stage manager"
       name: "Robert V Straus"
       person_id: "94920"
     - role: "Production Stage Manager"
       name: "Robert V Straus"
       person_id: "94920"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "General Press Representative"
+      name: "Michael Alpert Public Relations"
+      person_id: "pbp-michaelalpertpublicrelations"
+    - role: "General Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -271,20 +292,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| General Manager | Marvin A. Krauss Associates |
-| General Press Representative | Marilynn LeVine, Michael Alpert Public Relations |
 | Producer | Robert Paterson, William Loeb |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Marilynn LeVine |
 | producer | Robert Paterson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Marilynn LeVine, Michael Alpert Public Relations |
 | Production Stage Manager | Robert V Straus |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Marilynn LeVine |
 | production stage manager | Robert V Straus |
 
 ## Orchestra

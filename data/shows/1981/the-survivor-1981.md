@@ -337,6 +337,21 @@ people:
       name: "Buddy Bloom"
       person_id: "13405"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "company manager"
+      name: "Harold Sogard"
+      person_id: "43436"
+    - role: "general manager"
+      name: "Harris Goldman"
+      person_id: "43648"
     - role: "production stage manager"
       name: "Louis D Pietig"
       person_id: "69034"
@@ -349,6 +364,24 @@ people:
     - role: "Stage Manager"
       name: "Shari Genser"
       person_id: "99505"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Harris Goldman"
+      person_id: "43648"
+    - role: "Company Manager"
+      name: "Harold Sogard"
+      person_id: "43436"
+    - role: "General Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "General Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -513,27 +546,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Buddy Bloom |
-| Casting | Hughes / Moss Casting |
-| Company Manager | Harold Sogard |
-| General Manager | Harris Goldman |
-| General Press Representative | Bill Evans, Howard Atlee |
 | Producer | Craig Anderson, Stafford Productions |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Buddy Bloom |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Harold Sogard |
-| general manager | Harris Goldman |
-| general press representative | Bill Evans |
 | producer | Stafford Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Harold Sogard |
+| General Manager | Harris Goldman |
+| General Press Representative | Bill Evans, Howard Atlee |
 | Production Stage Manager | Louis D Pietig |
 | Stage Manager | Shari Genser |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Harold Sogard |
+| general manager | Harris Goldman |
+| general press representative | Bill Evans |
 | production stage manager | Louis D Pietig |
 | stage manager | Shari Genser |
 

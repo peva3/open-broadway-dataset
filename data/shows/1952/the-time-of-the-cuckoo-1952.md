@@ -248,18 +248,48 @@ people:
       name: "Walter Fried"
       person_id: "109066"
   crew:
+    - role: "press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
     - role: "assistant stage manager"
       name: "Howard H Fischer"
       person_id: "47422"
     - role: "stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "associate press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "general manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "company manager"
+      name: "Thomas Bodkin"
+      person_id: "104362"
     - role: "Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
     - role: "Assistant Stage Manager"
       name: "Howard H Fischer"
       person_id: "47422"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "Thomas V Bodkin"
+      person_id: "104784"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Associate Press Representative"
+      name: "Martin Schwartz"
+      person_id: "75354"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -467,17 +497,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Martin Schwartz |
-| Casting | Terry Fay |
-| Company Manager | Thomas V Bodkin |
-| General Manager | Oscar E Olesen |
-| Press Representative | Barry Hyams |
 | Producer | Robert Whitehead, Walter Fried |
-| associate press representative | Martin Shwartz |
-| casting | Terry Fay |
-| company manager | Thomas Bodkin |
-| general manager | Oscar E Olesen |
-| press representative | Barry Hyams |
 | producer | Robert Whitehead |
 
 ## Stage Crew
@@ -485,8 +505,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Howard H Fischer |
+| Associate Press Representative | Martin Schwartz |
+| Casting | Terry Fay |
+| Company Manager | Thomas V Bodkin |
+| General Manager | Oscar E Olesen |
+| Press Representative | Barry Hyams |
 | Stage Manager | James S Gelb |
 | assistant stage manager | Howard H Fischer |
+| associate press representative | Martin Shwartz |
+| casting | Terry Fay |
+| company manager | Thomas Bodkin |
+| general manager | Oscar E Olesen |
+| press representative | Barry Hyams |
 | stage manager | James Gelb |
 
 ## Orchestra

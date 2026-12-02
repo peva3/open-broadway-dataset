@@ -299,6 +299,12 @@ people:
     - role: "Stage Manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "General Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "General Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -452,7 +458,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 | producer (in association with) | Inc. Stevens Productions |
@@ -461,6 +466,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Eugene Stuckmann |
 | Stage Manager | Warren Crane |
 | production stage manager | Eugene Stuckmann |

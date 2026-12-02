@@ -241,12 +241,24 @@ people:
     - role: "stage manager"
       name: "Bert Wood"
       person_id: "9941"
+    - role: "general manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
+    - role: "press representative"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
     - role: "Production Stage Manager"
       name: "Bert Wood"
       person_id: "9941"
     - role: "Stage Manager"
       name: "John Allen"
       person_id: "56762"
+    - role: "General Manager"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
+    - role: "Press Representative"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -394,11 +406,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | John H. Del Bondio |
-| Press Representative | Madelin Blitzstein |
 | Producer | George Ross |
-| general manager | JH Del Bondio |
-| press representative | Madelin Blitzstein |
 | producer | George Ross |
 | producer (in association with) | John Robert Lloyd |
 
@@ -406,8 +414,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | John H. Del Bondio |
+| Press Representative | Madelin Blitzstein |
 | Production Stage Manager | Bert Wood |
 | Stage Manager | John Allen |
+| general manager | JH Del Bondio |
+| press representative | Madelin Blitzstein |
 | stage manager | Bert Wood |
 
 ## Orchestra

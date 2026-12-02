@@ -285,9 +285,15 @@ people:
     - role: "production stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "press representative"
+      name: "Michael Alpert"
+      person_id: "78411"
     - role: "Production Stage Manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -531,9 +537,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Michael Alpert |
 | Producer | Edward M. Meyers, Ivor David Balding &amp; Associates, Ltd., Leslie Ogden |
-| press representative | Michael Alpert |
 | producer | Leslie Ogden |
 | producer (in association with) | Glasshouse Productions |
 
@@ -541,7 +545,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Michael Alpert |
 | Production Stage Manager | John Drew Devereaux |
+| press representative | Michael Alpert |
 | production stage manager | John Drew Devereaux |
 
 ## Orchestra

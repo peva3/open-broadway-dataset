@@ -104,7 +104,22 @@ people:
       name: "David Bines"
       person_id: "21548"
   producers: []
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "general manager"
+      name: "Herbert Bonis"
+      person_id: "46534"
+    - role: "General Manager"
+      name: "Herbert Bonis"
+      person_id: "46534"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
   orchestra:
     - instrument: "Drums"
       performer: "Sidney Kaye"
@@ -155,7 +170,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -240,16 +254,16 @@ No direction and choreography credits recorded.
 
 ## Producing and Management
 
+No producing and management credits recorded.
+
+## Stage Crew
+
 | Role | Person |
 | --- | --- |
 | General Manager | Herbert Bonis |
 | Press Representative | Ben Washer, Frank Goodman |
 | general manager | Herbert Bonis |
 | press representative | Ben Washer |
-
-## Stage Crew
-
-No stage crew credits recorded.
 
 ## Orchestra
 
@@ -287,7 +301,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

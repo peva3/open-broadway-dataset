@@ -547,15 +547,39 @@ people:
       name: "East Egg Entertainment"
       person_id: "pbp-easteggentertainment"
   crew:
+    - role: "general manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "associate company manager"
+      name: "Connie Yung"
+      person_id: "19481"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "marketing"
+      name: "Keith Hurd"
+      person_id: "62987"
+    - role: "company manager"
+      name: "Lane Marsh"
+      person_id: "64572"
+    - role: "casting"
+      name: "Mark Simon Casting C.S.A."
+      person_id: "74805"
     - role: "assistant stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
     - role: "stage manager"
       name: "Richard Hester"
       person_id: "92816"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general manager associate"
+      name: "Thom Mitchell"
+      person_id: "104311"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -568,6 +592,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michelle Bosch"
       person_id: "79412"
+    - role: "Casting"
+      name: "Mark Simon"
+      person_id: "74804"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Company Manager"
+      name: "Lane Marsh"
+      person_id: "64572"
+    - role: "Associate Company Manager"
+      name: "Connie Yung"
+      person_id: "19481"
+    - role: "Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Marketing"
+      name: "Keith Hurd"
+      person_id: "62987"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "percussion"
       performer: "\"ii\" Bill Hayes"
@@ -1329,24 +1389,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Connie Yung |
-| Casting | Mark Simon |
-| Company Manager | Lane Marsh |
 | Executive Producer | Beth Williams, East Egg Entertainment |
-| General Manager | Alan Wasser Associates, Allan Williams |
-| Marketing | Keith Hurd, TMG - The Marketing Group |
-| Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Wayne Wolfe |
 | Producer | Bob Boyett, Bob Weinstein, Clear Channel Entertainment, David Brown, East of Doheny, Ernest Lehman, Harvey Weinstein, Joan Cullman, Martin Richards, Marty Bell, Roy Furman |
-| advertising | Inc. Spotco |
-| associate company manager | Connie Yung |
-| casting | Mark Simon Casting C.S.A. |
-| company manager | Lane Marsh |
 | executive producer | Beth Williams |
-| general manager | Allan Williams |
-| general manager associate | Thom Mitchell |
-| marketing | Keith Hurd |
-| press representative | Barlow Hartman Public Relations |
 | producer | Harvey Weinstein |
 | producer (in association with) | Allen Spivak |
 
@@ -1354,10 +1399,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Michael J Passaro, Michelle Bosch |
+| Associate Company Manager | Connie Yung |
+| Casting | Mark Simon |
+| Company Manager | Lane Marsh |
+| General Manager | Alan Wasser Associates, Allan Williams |
+| Marketing | Keith Hurd, TMG - The Marketing Group |
+| Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Stage Manager | Richard Hester |
+| advertising | Inc. Spotco |
 | assistant stage manager | Michael J Passaro |
+| associate company manager | Connie Yung |
+| casting | Mark Simon Casting C.S.A. |
+| company manager | Lane Marsh |
+| general manager | Allan Williams |
+| general manager associate | Thom Mitchell |
+| marketing | Keith Hurd |
+| press representative | Barlow Hartman Public Relations |
 | production manager | Juniper Street Productions |
 | stage manager | Richard Hester |
 

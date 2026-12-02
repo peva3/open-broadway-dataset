@@ -480,9 +480,21 @@ people:
     - role: "assistant stage manager"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "production stage manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "casting"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "company manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - role: "stage manager"
       name: "Terence Little"
       person_id: "103420"
@@ -501,9 +513,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "Casting"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Company Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "Production Stage Manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -819,16 +846,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Arthur Lewis, Monty Shaff |
-| Casting | Ira Bernstein |
-| Company Manager | Joseph Harris |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Harvey B Sabinson, Robert Ganshaw |
 | Producer | Feuer &amp; Martin |
 | associate producer | Monty Shaff |
-| casting | Ira Bernstein |
-| company manager | Joseph Harris |
-| general press representative | Karl Bernstein |
-| press representative | Harvey B Sabinson |
 | producer | Ernest Martin |
 
 ## Stage Crew
@@ -836,9 +855,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Arthur Rubin, Marvin Goodis |
+| Casting | Ira Bernstein |
+| Company Manager | Joseph Harris |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson, Robert Ganshaw |
 | Production Stage Manager | Henri Caubisens, Herman Magidson |
 | Stage Manager | Lawrence Kasha, Terence J. Little |
 | assistant stage manager | Arthur Rubin |
+| casting | Ira Bernstein |
+| company manager | Joseph Harris |
+| general press representative | Karl Bernstein |
+| press representative | Harvey B Sabinson |
 | production stage manager | Herman Magidson |
 | stage manager | Terence Little |
 

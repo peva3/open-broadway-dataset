@@ -177,18 +177,33 @@ people:
       name: "Richard Meyers"
       person_id: "92984"
   crew:
+    - role: "general manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
     - role: "stage manager"
       name: "Charles Vocalis"
       person_id: "17083"
     - role: "production stage manager"
       name: "\"ii\" Nick Mayo"
       person_id: "84691"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Production Stage Manager"
       name: "Nick Mayo"
       person_id: "84690"
     - role: "Stage Manager"
       name: "Charles Vocalis"
       person_id: "17083"
+    - role: "General Manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -327,11 +342,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Chandos Sweet |
-| Press Representative | Frank Goodman, Richard Maney |
 | Producer | Richard Aldrich, Richard Meyers |
-| general manager | Chandos Sweet |
-| press representative | Richard Maney |
 | producer | Richard Meyers |
 | producer (in association with) | Julius Fleischmann |
 
@@ -339,8 +350,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Chandos Sweet |
+| Press Representative | Frank Goodman, Richard Maney |
 | Production Stage Manager | Nick Mayo |
 | Stage Manager | Charles Vocalis |
+| general manager | Chandos Sweet |
+| press representative | Richard Maney |
 | production stage manager | "ii" Nick Mayo |
 | stage manager | Charles Vocalis |
 

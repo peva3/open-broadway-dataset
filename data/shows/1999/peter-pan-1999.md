@@ -460,15 +460,51 @@ people:
       name: "McCoy Rigby Entertainment"
       person_id: "77911"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "national press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate general manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "marketing"
+      name: "Inc. Fourfront"
+      person_id: "34472"
     - role: "assistant stage manager"
       name: "Gina Farina"
       person_id: "40582"
+    - role: "casting"
+      name: "Julia Flores"
+      person_id: "60944"
     - role: "production stage manager"
       name: "Michael McEowen"
       person_id: "78964"
+    - role: "company manager"
+      name: "Robert Tevyaw"
+      person_id: "94889"
+    - role: "Press"
+      name: "Glenna Freedman"
+      person_id: "41009"
     - role: "Stage Manager"
       name: "Michael McEowen"
       person_id: "78964"
+    - role: "Casting"
+      name: "Julia Flores"
+      person_id: "60944"
+    - role: "Company Manager"
+      name: "Robert Tevyaw"
+      person_id: "94889"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Marketing"
+      name: "FourFront, Inc."
+      person_id: "pbp-fourfrontinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -835,18 +871,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Julia Flores |
-| Company Manager | Robert Tevyaw |
-| Marketing | FourFront, Inc. |
-| Press | Glenna Freedman |
-| Press Representative | Pete Sanders |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| associate general manager | David Auster |
-| casting | Julia Flores |
-| company manager | Robert Tevyaw |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Inc. Fourfront |
-| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | McCoy Rigby Entertainment |
 | producer (in association with) | J Lynn Singleton |
 
@@ -854,8 +878,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Julia Flores |
+| Company Manager | Robert Tevyaw |
+| Marketing | FourFront, Inc. |
+| Press | Glenna Freedman |
+| Press Representative | Pete Sanders |
 | Stage Manager | Michael McEowen |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Gina Farina |
+| associate general manager | David Auster |
+| casting | Julia Flores |
+| company manager | Robert Tevyaw |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Inc. Fourfront |
+| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Michael McEowen |
 
 ## Orchestra

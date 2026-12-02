@@ -233,9 +233,18 @@ people:
       name: "Sam H Harris"
       person_id: "98098"
   crew:
+    - role: "assistant press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "stage manager"
       name: "Franklin Heller"
       person_id: "36174"
+    - role: "press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "company manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
     - role: "general stage manager"
       name: "William McFadden"
       person_id: "111148"
@@ -245,6 +254,15 @@ people:
     - role: "Stage Manager"
       name: "Franklin Heller"
       person_id: "36174"
+    - role: "Company Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "Assistant Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -432,22 +450,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Ben Kornzweig |
-| Company Manager | Morris Jacobs |
-| Press Representative | John Peter Toohey |
 | Producer | Sam H Harris |
-| assistant press representative | Ben Kornzweig |
-| company manager | Morris Jacobs |
-| press representative | John Peter Toohey |
 | producer | Sam H Harris |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Ben Kornzweig |
+| Company Manager | Morris Jacobs |
 | General Stage Manager | William McFadden |
+| Press Representative | John Peter Toohey |
 | Stage Manager | Franklin Heller |
+| assistant press representative | Ben Kornzweig |
+| company manager | Morris Jacobs |
 | general stage manager | William McFadden |
+| press representative | John Peter Toohey |
 | stage manager | Franklin Heller |
 
 ## Orchestra

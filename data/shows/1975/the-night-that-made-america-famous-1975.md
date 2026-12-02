@@ -224,6 +224,9 @@ people:
       name: "Joseph Beruh"
       person_id: "59423"
   crew:
+    - role: "general press representative"
+      name: "Inc. Gifford / Wallace"
+      person_id: "40427"
     - role: "production stage manager"
       name: "Herb Vogler"
       person_id: "46505"
@@ -516,7 +519,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Edgar Lansbury, Joseph Beruh |
-| general press representative | Inc. Gifford / Wallace |
 | producer | Edgar Lansbury |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -525,6 +527,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Herb Vogler |
+| general press representative | Inc. Gifford / Wallace |
 | production stage manager | Herb Vogler |
 
 ## Orchestra

@@ -158,9 +158,21 @@ people:
       name: "The Playwrights' Company"
       person_id: "103876"
   crew:
+    - role: "casting"
+      name: "Karl Malden"
+      person_id: "61916"
     - role: "production stage manager"
       name: "Seymour Milbert"
       person_id: "99384"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "associate press representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "assistant stage manager"
       name: "Yale Wexler"
       person_id: "112216"
@@ -170,6 +182,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Yale Wexler"
       person_id: "112216"
+    - role: "Casting"
+      name: "Karl Malden"
+      person_id: "90527"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Associate Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -382,15 +406,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Walter Alford |
-| Business Manager | Victor Samrock |
-| Casting | Karl Malden |
-| Press Representative | William Fields |
 | Producer | The Playwrights' Company |
-| associate press representative | Walter Alford |
-| business manager | Victor Samrock |
-| casting | Karl Malden |
-| press representative | William Fields |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Mary K Frank |
 
@@ -399,8 +415,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Yale Wexler |
+| Associate Press Representative | Walter Alford |
+| Business Manager | Victor Samrock |
+| Casting | Karl Malden |
+| Press Representative | William Fields |
 | Production Stage Manager | Seymour Milbert |
 | assistant stage manager | Yale Wexler |
+| associate press representative | Walter Alford |
+| business manager | Victor Samrock |
+| casting | Karl Malden |
+| press representative | William Fields |
 | production stage manager | Seymour Milbert |
 
 ## Orchestra

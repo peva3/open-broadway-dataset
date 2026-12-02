@@ -290,6 +290,15 @@ people:
       name: "Seecharan Melvin"
       person_id: "pbp-seecharanmelvin"
   crew:
+    - role: "Casting"
+      name: "Stuart Burt"
+      person_id: "pbp-stuartburt"
+    - role: "U.S. Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "U.S. Casting"
+      name: "Alexandre Bleau"
+      person_id: "pbp-alexandrebleau"
     - role: "U.K. Production Manager"
       name: "Lloyd Thomas"
       person_id: "pbp-lloydthomas"
@@ -302,6 +311,18 @@ people:
     - role: "Production Props"
       name: "Matthew Frew"
       person_id: "pbp-matthewfrew"
+    - role: "General Manager"
+      name: "Jeff Klein"
+      person_id: "54190"
+    - role: "Company Manager"
+      name: "Tyler Siems"
+      person_id: "pbp-tylersiems"
+    - role: "Assistant Company Manager"
+      name: "Danielle Kaigler"
+      person_id: "pbp-daniellekaigler"
+    - role: "Advertising/Marketing/Digital"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -473,27 +494,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing/Digital | AKA |
-| Assistant Company Manager | Danielle Kaigler |
 | Business & Financing, The Jamie Lloyd Producer | Jon Bath |
 | CEO & Producer, The Jamie Lloyd Producer | Jamie Lloyd |
-| Casting | Stuart Burt |
 | Co-Producer | Argyle Productions, Catullo Koski, Evolution Productions, Jeremy Wein, John Gore Organization, Larry Lelli, Marc David Levine, Melissa Chamberlain &amp; Michael McCartney, Olympus Theatricals, Page Lamon, Play On Shakespeare, Rande &amp; Ken Greiner, Ruth Hendel, Sari Stifelman, Seecharan Melvin, Sharon Karmazin, Stephanie P McClelland, Tilted, Tom Tuft, Weinstein Federman Jenen, Yasuhiro Kawana |
-| Company Manager | Tyler Siems |
 | Executive Producer | The Jamie Lloyd Company |
 | Executive Producer, The Jamie Lloyd Producer | Katy Eynon |
-| General Manager | Jeff Klein |
 | Producer | The Jamie Lloyd Company |
-| U.S. Casting | Alexandre Bleau, Jim Carnahan |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing/Digital | AKA |
+| Assistant Company Manager | Danielle Kaigler |
+| Casting | Stuart Burt |
+| Company Manager | Tyler Siems |
+| General Manager | Jeff Klein |
 | Production Props | Matthew Frew |
 | Production Stage Manager | Johnny Milani |
 | Stage Manager | Veronica Lee |
 | U.K. Production Manager | Lloyd Thomas |
+| U.S. Casting | Alexandre Bleau, Jim Carnahan |
 
 ## Orchestra
 

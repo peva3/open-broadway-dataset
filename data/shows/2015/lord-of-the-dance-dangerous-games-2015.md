@@ -116,7 +116,22 @@ people:
     - role: "Producer"
       name: "Michael Flatley"
       person_id: "78665"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Giles Baxendale"
+      person_id: "40537"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Press Representative"
+      name: "Scott Braun"
+      person_id: "pbp-scottbraun"
+    - role: "Press Representative"
+      name: "Philip Carrubba"
+      person_id: "89683"
   orchestra:
     - instrument: "Flutes"
       performer: "Michael Flatley"
@@ -238,7 +253,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -327,14 +341,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Andy Snyder, Philip Carrubba, Rick Miramontez, Scott Braun |
 | Producer | Michael Flatley |
-| general manager | Giles Baxendale |
 | producer | Michael Flatley |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Andy Snyder, Philip Carrubba, Rick Miramontez, Scott Braun |
+| general manager | Giles Baxendale |
 
 ## Orchestra
 
@@ -395,7 +410,6 @@ This new entry from the popular Lord of the Dance franchise features exciting an
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.

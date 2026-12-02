@@ -355,12 +355,18 @@ people:
     - role: "stage manager"
       name: "Perry Bruskin"
       person_id: "88929"
+    - role: "press representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
     - role: "Production Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
     - role: "Stage Manager"
       name: "Perry Bruskin"
       person_id: "88929"
+    - role: "Press Representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -522,18 +528,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lyn Austin, Victor Samrock |
-| Press Representative | Samuel Lurie |
 | Producer | Bonfils-Seawell Enterprises, David Oppenheim, Stevens Productions, Inc. |
 | associate producer | Victor Samrock |
-| press representative | Samuel Lurie |
 | producer | Inc. Stevens Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Samuel Lurie |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Perry Bruskin |
+| press representative | Samuel Lurie |
 | production stage manager | Bill Ross |
 | stage manager | Perry Bruskin |
 

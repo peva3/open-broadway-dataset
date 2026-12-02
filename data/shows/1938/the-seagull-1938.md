@@ -173,12 +173,18 @@ people:
     - role: "assistant stage manager"
       name: "Jacqueline Paige"
       person_id: "50978"
+    - role: "company manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
     - role: "Stage Manager"
       name: "George Greenberg"
       person_id: "38809"
     - role: "Assistant Stage Manager"
       name: "Jacqueline Paige"
       person_id: "50978"
+    - role: "Company Manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -325,9 +331,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Lawrence Farrell |
 | Producer | The Theatre Guild |
-| company manager | Lawrence Farrell |
 | producer | Guild |
 
 ## Stage Crew
@@ -335,8 +339,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jacqueline Paige |
+| Company Manager | Lawrence Farrell |
 | Stage Manager | George Greenberg |
 | assistant stage manager | Jacqueline Paige |
+| company manager | Lawrence Farrell |
 | stage manager | George Greenberg |
 
 ## Orchestra

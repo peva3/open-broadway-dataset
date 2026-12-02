@@ -195,12 +195,33 @@ people:
       name: "John Golden"
       person_id: "57569"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "general manager"
+      name: "Charles Stewart"
+      person_id: "17009"
     - role: "stage manager"
       name: "Earl McDonald"
       person_id: "26415"
+    - role: "press assistant"
+      name: "Robert Ganshaw"
+      person_id: "94139"
     - role: "Stage Manager"
       name: "Earl McDonald"
       person_id: "26415"
+    - role: "General Manager"
+      name: "Charles Stewart"
+      person_id: "17009"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "Press Representative"
+      name: "Marjorie Barkentin"
+      person_id: "pbp-marjoriebarkentin"
+    - role: "Press Assistant"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -366,20 +387,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Charles Stewart |
-| Press Assistant | Robert Ganshaw |
-| Press Representative | Bernard Simon, Marjorie Barkentin |
 | Producer | John Golden |
-| general manager | Charles Stewart |
-| press assistant | Robert Ganshaw |
-| press representative | Bernard Simon |
 | producer | John Golden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Charles Stewart |
+| Press Assistant | Robert Ganshaw |
+| Press Representative | Bernard Simon, Marjorie Barkentin |
 | Stage Manager | Earl McDonald |
+| general manager | Charles Stewart |
+| press assistant | Robert Ganshaw |
+| press representative | Bernard Simon |
 | stage manager | Earl McDonald |
 
 ## Orchestra

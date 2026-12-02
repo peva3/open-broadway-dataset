@@ -241,6 +241,36 @@ people:
     - role: "Stage Manager"
       name: "Kathryn L McKee"
       person_id: "62646"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "Company Manager"
+      name: "Kit Ingui"
+      person_id: "63958"
+    - role: "Assistant Company Manager"
+      name: "Mike McLinden"
+      person_id: "pbp-mikemclinden"
+    - role: "Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Press Representative"
+      name: "Emily McGill"
+      person_id: "pbp-emilymcgill"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -531,12 +561,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
-| Assistant Company Manager | Mike McLinden |
-| Casting | Telsey + Company, William Cantler |
-| Company Manager | Kit Ingui |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Press Representative | Amanda Kaus, Emily McGill, Philip Rinaldi, Philip+Rinaldi+Publicity |
 | Producer | Catherine Adler, Daryl Roth, Eli Bush, Frederick R. Adler, Heni Koenigsberg, Joan Raffe &amp; Jhett Tolentino, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, The Araca Group, The Shubert Organization, TulchinBartner Productions, William Berlind |
 | executive producer | Sue Wagner |
 | producer | Norman Tulchin |
@@ -545,6 +570,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Mike McLinden |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Kit Ingui |
+| Press Representative | Amanda Kaus, Emily McGill, Philip Rinaldi, Philip+Rinaldi+Publicity |
 | Production Stage Manager | Cambra Overend |
 | Stage Manager | Kathryn L McKee |
 

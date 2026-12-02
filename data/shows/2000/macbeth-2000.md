@@ -322,6 +322,15 @@ people:
       name: "Lynn Landis"
       person_id: "70447"
   crew:
+    - role: "general manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "company manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "stage manager"
       name: "Jenny Dewar"
       person_id: "54645"
@@ -334,6 +343,30 @@ people:
     - role: "Stage Manager"
       name: "Jenny Dewar"
       person_id: "54645"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -508,27 +541,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Ginger Montel |
-| Casting | Jay Binder |
-| Company Manager | Edward J Nelson |
 | Executive Producer | Clear Channel Entertainment, Lynn Landis |
-| General Manager | Abbie M Strassler |
-| General Press Representative | Barlow Hartman |
-| Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
 | Producer | Clear Channel Entertainment, Emanuel Azenberg |
 | associate producer | Ginger Chodorov Montel |
-| casting | Jay Binder |
-| company manager | Edward J Nelson |
 | executive producer | Lynn Landis |
-| general manager | Abbie M Strassler |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jay Binder |
+| Company Manager | Edward J Nelson |
+| General Manager | Abbie M Strassler |
+| General Press Representative | Barlow Hartman |
+| Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Stage Manager | John M Galo |
 | Stage Manager | Jenny Dewar |
+| casting | Jay Binder |
+| company manager | Edward J Nelson |
+| general manager | Abbie M Strassler |
 | production stage manager | John M Galo |
 | stage manager | Jenny Dewar |
 

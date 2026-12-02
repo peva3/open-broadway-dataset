@@ -234,9 +234,18 @@ people:
     - role: "stage manager"
       name: "Kenneth Geist"
       person_id: "63344"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "casting"
+      name: "Shirley Rich"
+      person_id: "99948"
     - role: "production stage manager"
       name: "Stephen Gardner"
       person_id: "101271"
+    - role: "press representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
     - role: "Production Stage Manager"
       name: "Stephen Gardner"
       person_id: "101271"
@@ -246,6 +255,24 @@ people:
     - role: "Stage Manager"
       name: "David Geist"
       person_id: "21763"
+    - role: "Casting"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "General Manager"
+      name: "Norman Maibaum"
+      person_id: "85446"
+    - role: "Company Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -416,24 +443,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Shirley Rich |
-| Company Manager | Michael Goldreyer |
-| General Manager | Norman Maibaum |
-| General Press Representative | Merle Debuskey, Seymour Krawitz |
-| Press Representative | Ted Goldsmith |
 | Producer | Burton C. D'Lugoff, J. I. Jahre, Robert Nemiroff |
 | assistant to the producer | Beverley Landau |
-| casting | Shirley Rich |
-| general press representative | Seymour Krawitz |
-| press representative | Ted Goldsmith |
 | producer | Robert Nemiroff |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Shirley Rich |
+| Company Manager | Michael Goldreyer |
+| General Manager | Norman Maibaum |
+| General Press Representative | Merle Debuskey, Seymour Krawitz |
+| Press Representative | Ted Goldsmith |
 | Production Stage Manager | Stephen Gardner |
 | Stage Manager | David Geist, Kenneth Geist |
+| casting | Shirley Rich |
+| general press representative | Seymour Krawitz |
+| press representative | Ted Goldsmith |
 | production stage manager | Stephen Gardner |
 | stage manager | Kenneth Geist |
 

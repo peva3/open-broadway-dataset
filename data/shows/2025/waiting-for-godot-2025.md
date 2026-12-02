@@ -240,6 +240,42 @@ people:
     - role: "Production Props"
       name: "Matthew Frew"
       person_id: "pbp-matthewfrew"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "General Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "Company Manager"
+      name: "Tyler Siems"
+      person_id: "pbp-tylersiems"
+    - role: "Assistant Company Manager"
+      name: "Danielle Kaigler"
+      person_id: "pbp-daniellekaigler"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Press Representative"
+      name: "Imani Punch"
+      person_id: "pbp-imanipunch"
+    - role: "Press Representative"
+      name: "Elda Kahssay"
+      person_id: "pbp-eldakahssay"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -512,20 +548,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Danielle Kaigler |
 | Co-Producer | 42nd.Club, Adam Zell &amp; Company, Aleri Entertainment, An 11:11 Experience, Boardman Cannova Productions, Bob Boyett, Christopher Ketner, Federman Jenen/Jim Kierstead, Grace Street Creative Group, Larry Lelli, Lloyd Tichio Productions, Luftig Co. Reade St. Kawana, Melissa Chamberlain &amp; Michael McCartney, Nicole Eisenberg, No Guarantees Productions, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Randy &amp; Steve Toll/Lisa Wolofsky, Regian Davison/Mary Maggio, Ruth Hendel, Sand &amp; Snow Entertainment, Sharon Karmazin, Steve Traxler, Susan Edelstein |
-| Company Manager | Tyler Siems |
-| General Manager | 101 Productions, Ltd., Chris Morey |
-| General Press Representative | DKC/O&amp;M |
-| Marketing | AKA |
-| Press Representative | Aaron Meier, Briana Sanchez, Elda Kahssay, Imani Punch, Rick Miramontez |
 | Producer | ATG Entertainment, Bad Robot Live, Gavin Kalin Productions, The Jamie Lloyd Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Danielle Kaigler |
+| Company Manager | Tyler Siems |
+| General Manager | 101 Productions, Ltd., Chris Morey |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | AKA |
+| Press Representative | Aaron Meier, Briana Sanchez, Elda Kahssay, Imani Punch, Rick Miramontez |
 | Production Props | Matthew Frew |
 | Production Stage Manager | Johnny Milani |
 | Stage Manager | Veronica Lee |

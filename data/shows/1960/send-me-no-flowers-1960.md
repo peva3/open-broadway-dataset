@@ -157,6 +157,9 @@ people:
       name: "Edward Specter Productions, Inc."
       person_id: "pbp-edwardspecterproductionsinc"
   crew:
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
     - role: "stage manager"
       name: "Robert Paschall"
       person_id: "94640"
@@ -166,6 +169,12 @@ people:
     - role: "Stage Manager"
       name: "Robert Paschall"
       person_id: "94640"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,16 +320,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Abner D Klipstein, John L Toohey |
 | Producer | Courtney Burr, Edward Specter Productions, Inc. |
-| press representative | John L Toohey |
 | producer | Courtney Burr |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Abner D Klipstein, John L Toohey |
 | Stage Manager | Charles Durand, Robert Paschall |
+| press representative | John L Toohey |
 | stage manager | Robert Paschall |
 
 ## Orchestra

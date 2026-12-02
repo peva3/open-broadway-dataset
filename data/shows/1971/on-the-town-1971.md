@@ -581,12 +581,30 @@ people:
       name: "Allen Litke"
       person_id: "3788"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "George Thorn"
+      person_id: "39476"
+    - role: "press assistant"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "associate press representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
     - role: "stage manager"
       name: "Lee Murray"
       person_id: "65687"
     - role: "assistant stage manager"
       name: "Martin Di Martino"
       person_id: "75245"
+    - role: "assistant general manager"
+      name: "Nancy Van+Rijn"
+      person_id: "83608"
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
@@ -599,6 +617,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Martin Di Martino"
       person_id: "75245"
+    - role: "General Manager"
+      name: "George Thorn"
+      person_id: "39476"
+    - role: "General Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "Assistant General Manager"
+      name: "Nancy Van+Rijn"
+      person_id: "83608"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Associate Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "Press Assistant"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "Press Assistant"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Stage Manager"
       name: "Robert Corpora"
       person_id: "93913"
@@ -855,31 +897,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Assistant General Manager | Nancy Van+Rijn |
-| Associate Press Representative | Henry Luhrman |
 | Associate Producer | Allen Litke, Rick Mandell |
-| General Manager | George Thorn, Leonard A Mulhern |
-| General Press Representative | Betty Lee Hunt |
-| Press Assistant | Harriett Trachtenberg, Maria Cristina Pucci |
 | Producer | Jerry Schlossberg, Vista Productions |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant general manager | Nancy Van+Rijn |
-| associate press representative | Henry Luhrman |
 | associate producer | Rick Mandell |
-| general manager | George Thorn |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press assistant | Harriett Trachtenberg |
 | producer | Jerry Schlossberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant General Manager | Nancy Van+Rijn |
 | Assistant Stage Manager | Martin Di Martino |
+| Associate Press Representative | Henry Luhrman |
+| General Manager | George Thorn, Leonard A Mulhern |
+| General Press Representative | Betty Lee Hunt |
+| Press Assistant | Harriett Trachtenberg, Maria Cristina Pucci |
 | Production Stage Manager | Terence J. Little |
 | Stage Manager | Lee Murray, Robert Corpora |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant general manager | Nancy Van+Rijn |
 | assistant stage manager | Martin Di Martino |
+| associate press representative | Henry Luhrman |
+| general manager | George Thorn |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press assistant | Harriett Trachtenberg |
 | production stage manager | Terence Little |
 | stage manager | Lee Murray |
 

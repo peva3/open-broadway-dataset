@@ -206,9 +206,24 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant company manager"
+      name: "Brian Dunbar"
+      person_id: "12843"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "company manager"
+      name: "Noel Gilmore"
+      person_id: "85094"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
     - role: "stage manager"
       name: "Steven Shaw"
       person_id: "101708"
@@ -218,6 +233,24 @@ people:
     - role: "Stage Manager"
       name: "Bonnie Panson"
       person_id: "12441"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Noel Gilmore"
+      person_id: "85094"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
     - role: "Stage Manager"
       name: "Steven Shaw"
       person_id: "101708"
@@ -561,25 +594,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Fran Kumin, Meg Simon |
-| Company Manager | Noel Gilmore |
-| General Manager | Robert Kamlot |
-| General Press Representative | Bill Evans &amp; Associates |
 | Producer | Emanuel Azenberg, The Shubert Organization, Wayne M Rogers |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | Brian Dunbar |
-| casting | Meg Simon |
-| company manager | Noel Gilmore |
-| general manager | Robert Kamlot |
 | producer | Wayne M Rogers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Noel Gilmore |
+| General Manager | Robert Kamlot |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Bonnie Panson, Steven Shaw |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | Brian Dunbar |
+| casting | Meg Simon |
+| company manager | Noel Gilmore |
+| general manager | Robert Kamlot |
 | production stage manager | Martin Gold |
 | stage manager | Steven Shaw |
 

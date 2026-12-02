@@ -88,7 +88,16 @@ people:
     - role: "Associated Producer"
       name: "Arts Theatre"
       person_id: "pbp-artstheatre"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Frank J Wilstach"
+      person_id: "35604"
+    - role: "General Manager"
+      name: "Charles Hopkins"
+      person_id: "82668"
+    - role: "Press Representative"
+      name: "Frank J Wilstach"
+      person_id: "35604"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -132,7 +141,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -216,15 +224,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Arts Theatre |
-| General Manager | Charles Hopkins |
-| Press Representative | Frank J Wilstach |
 | Producer | Charles Hopkins |
-| press representative | Frank J Wilstach |
 | producer (by arrangement with) | "i" Arts Theatre |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Charles Hopkins |
+| Press Representative | Frank J Wilstach |
+| press representative | Frank J Wilstach |
 
 ## Orchestra
 
@@ -262,7 +271,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

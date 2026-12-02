@@ -344,24 +344,78 @@ people:
       name: "Joan Stein"
       person_id: "56028"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Alan R Markinson"
+      person_id: "1911"
     - role: "production stage manager"
       name: "Andrea J Testani"
       person_id: "4585"
     - role: "stage manager"
       name: "Brendan Smith"
       person_id: "12744"
+    - role: "casting"
+      name: "Matt Messinger"
+      person_id: "76612"
     - role: "production manager"
       name: "Michael Curry"
       person_id: "78568"
+    - role: "general manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "press representative"
+      name: "SpringerChicoine Public Relations"
+      person_id: "100714"
+    - role: "marketing"
+      name: "The Richards Group"
+      person_id: "103895"
     - role: "Production Manager"
       name: "Michael Curry"
       person_id: "78569"
     - role: "Production Stage Manager"
       name: "Andrea J Testani"
       person_id: "4585"
+    - role: "Casting"
+      name: "Matt Messinger"
+      person_id: "76612"
+    - role: "Roundabout Business Manager"
+      name: "Laurie F Stone"
+      person_id: "65182"
+    - role: "Company Manager"
+      name: "Peilin Chou"
+      person_id: "88735"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Erin Dunn"
+      person_id: "pbp-erindunn"
+    - role: "Advertising"
+      name: "Nappi / Eliran / Murphy, Ltd."
+      person_id: "pbp-nappieliranmurphyltd"
+    - role: "Roundabout General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
     - role: "Stage Manager"
       name: "Brendan Smith"
       person_id: "12744"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Company Manager"
+      name: "Alan R Markinson"
+      person_id: "1911"
+    - role: "Press Representative"
+      name: "SpringerChicoine Public Relations"
+      person_id: "100714"
+    - role: "Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -973,24 +1027,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran / Murphy, Ltd. |
-| Casting | Matt Messinger |
-| Company Manager | Alan R Markinson, Peilin Chou |
-| General Manager | Roy Gabay |
-| General Press Representative | Aperture Public Relations |
-| Marketing | The Nancy Richards Group |
 | Original Producer | New York Stage and Film Company, Powerhouse Theater |
-| Press Representative | Adrian Bryan Brown, Erin Dunn, SpringerChicoine Public Relations |
 | Producer | James Cushing, Joan Stein, Peter Manning, Ron Kastner, Roundabout Theatre Company, Weissberger Theater Group |
-| Roundabout Business Manager | Laurie F Stone |
-| Roundabout General Manager | Ellen Richard |
 | Weissberger Theater Group Founder and Producer | Jay S. Harris |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Matt Messinger |
-| company manager | Alan R Markinson |
-| general manager | Roy Gabay |
-| marketing | The Richards Group |
-| press representative | SpringerChicoine Public Relations |
 | producer | Joan Stein |
 | producer (original producer) | Powerhouse Theatre |
 
@@ -998,9 +1037,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Casting | Matt Messinger |
+| Company Manager | Alan R Markinson, Peilin Chou |
+| General Manager | Roy Gabay |
+| General Press Representative | Aperture Public Relations |
+| Marketing | The Nancy Richards Group |
+| Press Representative | Adrian Bryan Brown, Erin Dunn, SpringerChicoine Public Relations |
 | Production Manager | Michael Curry |
 | Production Stage Manager | Andrea J Testani |
+| Roundabout Business Manager | Laurie F Stone |
+| Roundabout General Manager | Ellen Richard |
 | Stage Manager | Brendan Smith |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Matt Messinger |
+| company manager | Alan R Markinson |
+| general manager | Roy Gabay |
+| marketing | The Richards Group |
+| press representative | SpringerChicoine Public Relations |
 | production manager | Michael Curry |
 | production stage manager | Andrea J Testani |
 | stage manager | Brendan Smith |

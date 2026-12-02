@@ -247,6 +247,15 @@ people:
     - role: "Production Stage Manager"
       name: "Wally Peterson"
       person_id: "108881"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Press Representative"
+      name: "Fred Weterick"
+      person_id: "36711"
+    - role: "Press Representative"
+      name: "Bob Pasoli"
+      person_id: "12113"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -413,7 +422,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bob Pasoli, Fred Weterick, Mary Bryant |
 | Producer | Elliot Martin |
 | producer | Elliot Martin |
 
@@ -421,6 +429,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bob Pasoli, Fred Weterick, Mary Bryant |
 | Production Stage Manager | Wally Peterson |
 | production stage manager | Wally Peterson |
 

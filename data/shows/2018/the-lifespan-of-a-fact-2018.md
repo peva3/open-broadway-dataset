@@ -236,15 +236,45 @@ people:
       name: "Jacob Soroken Porter"
       person_id: "50904"
   crew:
+    - role: "general manager"
+      name: "Alan Williams"
+      person_id: "1963"
+    - role: "Additional Casting by"
+      name: "Stephen Kopel"
+      person_id: "101315"
     - role: "Production Stage Manager"
       name: "Martha Donaldson"
       person_id: "75062"
     - role: "Stage Manager"
       name: "Brian Rardin"
       person_id: "12934"
+    - role: "Company Manager"
+      name: "Jason Haft"
+      person_id: "pbp-jasonhaft"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Alexander Kaufman"
+      person_id: "pbp-alexanderkaufman"
+    - role: "Press Representative"
+      name: "Lauren Murphy"
+      person_id: "pbp-laurenmurphy"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
     - role: "Production Stage Manager"
       name: "Cynthia Cahill"
       person_id: "20184"
+    - role: "Press Representative"
+      name: "Alex Seeley"
+      person_id: "pbp-alexseeley"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -520,23 +550,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting by | Stephen Kopel |
-| Advertising | AKA |
 | Associate Producer | Jacob Soroken Porter |
-| Company Manager | Jason Haft |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alex Seeley, Alexander Kaufman, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Producer | Barbara Freitag, Barbara Manocherian, Caiola Productions, Dominick LaRuffa, Jr., Eric Falkenstein/Moreland Mott, Federman-Moellenberg, Gold-Ross Productions, Jamie deRoy, Jayne Baron Sherman, Jeffrey Richards, Jennifer Manocherian, Ken Greiner, ManGol Productions, Marc David Levine, Norman &amp; Deanna Twain, Remmel T. Dickinson, Suzanne Grant, Van Kaplan, Will Trice, Witzend Productions |
 | associate producer | Jacob S Porter |
-| general manager | Alan Williams |
 | producer | Norman Twain |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Additional Casting by | Stephen Kopel |
+| Advertising | AKA |
+| Company Manager | Jason Haft |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alex Seeley, Alexander Kaufman, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Production Stage Manager | Cynthia Cahill, Martha Donaldson |
 | Stage Manager | Brian Rardin |
+| general manager | Alan Williams |
 
 ## Orchestra
 

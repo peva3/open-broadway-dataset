@@ -757,6 +757,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marisha Ploski"
       person_id: "74269"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Associate General Manager"
+      name: "Joshua A. Saletnik"
+      person_id: "pbp-joshuaasaletnik"
+    - role: "Company Manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "Associate Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Piano/Synthesizer"
       performer: "Jason Michael Webb"
@@ -1285,14 +1312,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Sammy Ledbetter |
-| Associate General Manager | Joshua A. Saletnik |
 | Associate Producer | Broadway+Across+America, Rebecca Falcon |
-| Casting | Telsey + Company |
-| Company Manager | Kathy Lowe |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Jackie Green, Kelly Guiod |
 | Producer | Annette Niemtzow, Center Theatre Group, Dancap Productions, Inc., Daryl Roth, Debi Coleman, Douglas L. Meyer, Endgame Entertainment, James D Stern, Marc Routh, Michael Manheim, Patricia Monaco, Relativity Media, LLC, Rich/Caudwell, Richard Frankel, Robert G Bartner, Steve Kaplan, Steven Baruch, Steven and Shanna Silva, Tom Viertel |
 | associate producer | Rebecca Falcon |
 | producer | Tom Viertel |
@@ -1302,7 +1322,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Marisha Ploski |
+| Associate Company Manager | Sammy Ledbetter |
+| Associate General Manager | Joshua A. Saletnik |
+| Casting | Telsey + Company |
+| Company Manager | Kathy Lowe |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Jackie Green, Kelly Guiod |
 | Stage Manager | Joseph Sheridan |
 
 ## Orchestra

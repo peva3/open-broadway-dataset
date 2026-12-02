@@ -804,12 +804,27 @@ people:
       name: "The Houston Grand Opera"
       person_id: "pbp-thehoustongrandopera"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Amy Pell"
       person_id: "4416"
+    - role: "general manager"
+      name: "Buckley  Urbanski"
+      person_id: "13363"
     - role: "assistant stage manager"
       name: "Fred Tyson"
       person_id: "36676"
+    - role: "company manager"
+      name: "Martin Cohen"
+      person_id: "75233"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -822,6 +837,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Fred Tyson"
       person_id: "36676"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Buckley &amp; Urbanski"
+      person_id: "pbp-buckleyampurbanski"
+    - role: "Company Manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "General Press Representative"
+      name: "Marilynn LeVine Public Relations"
+      person_id: "pbp-marilynnlevinepublicrelations"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra:
     - instrument: "Bass"
       performer: "Bill Ellison"
@@ -1148,20 +1178,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Hughes / Moss Casting |
-| Company Manager | Martin Cohen |
 | Executive Producer | Douglas Urbanski, Robert A Buckley |
-| General Manager | Buckley &amp; Urbanski |
-| General Press Representative | Marilynn LeVine Public Relations |
 | Original Producer | The Houston Grand Opera |
 | Producer | James M Nederlander, The Denver Center for the Performing Arts, The John F. Kennedy Center for the Performing Arts |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Martin Cohen |
 | executive producer | Douglas Urbanski |
-| general manager | Buckley  Urbanski |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | James M Nederlander |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1169,10 +1189,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Fred Tyson |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Martin Cohen |
+| General Manager | Buckley &amp; Urbanski |
+| General Press Representative | Marilynn LeVine Public Relations |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Amy Pell |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Fred Tyson |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Martin Cohen |
+| general manager | Buckley  Urbanski |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Warren Crane |
 | stage manager | Amy Pell |
 

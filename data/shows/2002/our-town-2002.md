@@ -384,18 +384,45 @@ people:
       name: "Westport Country Playhouse"
       person_id: "109777"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Deborah Brown Casting"
+      person_id: "22666"
     - role: "stage manager"
       name: "Jenny Dewar"
       person_id: "54645"
     - role: "production stage manager"
       name: "Katherine Lee Boyer"
       person_id: "62313"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
     - role: "Production Stage Manager"
       name: "Katherine Lee Boyer"
       person_id: "62313"
     - role: "Stage Manager"
       name: "Jenny Dewar"
       person_id: "54645"
+    - role: "Casting"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Manager"
+      name: "Steven M Levy"
+      person_id: "101681"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra:
     - instrument: "organist"
       performer: "Ceasar Starlazzi"
@@ -672,23 +699,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Casting | Deborah Brown |
-| General Manager | Leonard Soloway, Steven M Levy |
-| General Press Representative | Bill Evans &amp; Associates |
-| Press Representative | Jim Randolph |
 | Producer | Westport Country Playhouse |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Deborah Brown Casting |
-| general manager | Leonard Soloway |
 | producer | Westport Country Playhouse |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Deborah Brown |
+| General Manager | Leonard Soloway, Steven M Levy |
+| General Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Jim Randolph |
 | Production Stage Manager | Katherine Lee Boyer |
 | Stage Manager | Jenny Dewar |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Deborah Brown Casting |
+| general manager | Leonard Soloway |
 | production stage manager | Katherine Lee Boyer |
 | stage manager | Jenny Dewar |
 

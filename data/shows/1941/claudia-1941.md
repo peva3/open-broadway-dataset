@@ -128,12 +128,27 @@ people:
       name: "John Golden"
       person_id: "57569"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
     - role: "stage manager"
       name: "Buford Armitage"
       person_id: "13456"
+    - role: "company manager"
+      name: "Edward O'Keefe"
+      person_id: "28181"
     - role: "Stage Manager"
       name: "Buford Armitage"
       person_id: "13456"
+    - role: "Company Manager"
+      name: "Edward O'Keefe"
+      person_id: "28181"
+    - role: "Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -273,18 +288,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward O'Keefe |
-| Press Representative | Bernard Simon, Howard Newman |
 | Producer | John Golden |
-| company manager | Edward O'Keefe |
-| press representative | Bernard Simon |
 | producer | John Golden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward O'Keefe |
+| Press Representative | Bernard Simon, Howard Newman |
 | Stage Manager | Buford Armitage |
+| company manager | Edward O'Keefe |
+| press representative | Bernard Simon |
 | stage manager | Buford Armitage |
 
 ## Orchestra

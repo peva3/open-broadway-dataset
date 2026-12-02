@@ -203,9 +203,18 @@ people:
       name: "Walter Fried"
       person_id: "109066"
   crew:
+    - role: "general press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
     - role: "stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "associate press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "assistant stage manager"
       name: "Norma Hayes"
       person_id: "85301"
@@ -218,6 +227,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Norma Hayes"
       person_id: "85301"
+    - role: "General Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Associate Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -361,22 +379,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Associate Press Representative | Martin Shwartz |
-| General Press Representative | Barry Hyams |
 | Producer | Walter Fried |
-| advertising | Lawrence Weiner And Associates |
-| associate press representative | Martin Shwartz |
-| general press representative | Barry Hyams |
 | producer | Walter Fried |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Louis Criss, Norma Hayes |
+| Associate Press Representative | Martin Shwartz |
+| General Press Representative | Barry Hyams |
 | Stage Manager | James S Gelb |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Norma Hayes |
+| associate press representative | Martin Shwartz |
+| general press representative | Barry Hyams |
 | stage manager | James Gelb |
 
 ## Orchestra

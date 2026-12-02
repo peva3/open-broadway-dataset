@@ -260,18 +260,57 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "stage manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "marketing"
+      name: "Evan Shapiro"
+      person_id: "32726"
+    - role: "casting"
+      name: "Pat DiStefano"
+      person_id: "86785"
     - role: "production stage manager"
       name: "R Wade Jackson"
       person_id: "90763"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "R Wade Jackson"
       person_id: "90763"
     - role: "Stage Manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "Casting"
+      name: "Hopkins, Smith &amp; Barden"
+      person_id: "pbp-hopkinssmithampbarden"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Press Representative"
+      name: "Terry M. Lilly"
+      person_id: "pbp-terrymlilly"
+    - role: "Marketing"
+      name: "FourFront, Inc."
+      person_id: "pbp-fourfrontinc"
+    - role: "Marketing"
+      name: "Evan Shapiro"
+      person_id: "32726"
+    - role: "Marketing"
+      name: "Liz Barhydt"
+      person_id: "pbp-lizbarhydt"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Pianist / Keyboards"
       performer: "Andrew Lippa"
@@ -625,18 +664,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Hopkins, Smith &amp; Barden |
 | Circle in the Square Executive Producer | M. Edgar Rosenblum |
-| General Press Representative | Bill Evans &amp; Associates |
-| Marketing | Evan Shapiro, FourFront, Inc., Liz Barhydt |
 | Original Producer | National Theatre |
-| Press Representative | Jim Randolph, Michael S Borowski, Terry M. Lilly |
 | Producer | Circle in the Square |
-| advertising | Inc. Serino Coyne |
-| casting | Pat DiStefano |
-| marketing | Evan Shapiro |
-| press representative | Bill Evans +Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -644,8 +674,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Hopkins, Smith &amp; Barden |
+| General Press Representative | Bill Evans &amp; Associates |
+| Marketing | Evan Shapiro, FourFront, Inc., Liz Barhydt |
+| Press Representative | Jim Randolph, Michael S Borowski, Terry M. Lilly |
 | Production Stage Manager | R Wade Jackson |
 | Stage Manager | Deirdre McCrane |
+| advertising | Inc. Serino Coyne |
+| casting | Pat DiStefano |
+| marketing | Evan Shapiro |
+| press representative | Bill Evans +Associates |
 | production stage manager | R Wade Jackson |
 | stage manager | Deirdre McCrane |
 

@@ -289,12 +289,33 @@ people:
       name: "Lester Osterman Productions"
       person_id: "66857"
   crew:
+    - role: "press assistant"
+      name: "Barbara Carroll"
+      person_id: "8167"
     - role: "stage manager"
       name: "Bryan Young"
       person_id: "13320"
+    - role: "casting"
+      name: "Howard Feuer"
+      person_id: "47405"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
     - role: "production manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "press associate"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Assistant"
+      name: "Barbara Carroll"
+      person_id: "8167"
     - role: "Production Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -307,6 +328,24 @@ people:
     - role: "Stage Manager"
       name: "Kevin Daly"
       person_id: "63624"
+    - role: "Casting"
+      name: "Howard Feuer"
+      person_id: "47405"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Associate"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra:
     - instrument: "Drums"
       performer: "Ted Sommer"
@@ -486,19 +525,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
-| Casting | Howard Feuer |
-| General Manager | Leonard Soloway |
-| General Press Representative | Seymour Krawitz |
-| Press Assistant | Barbara Carroll |
-| Press Associate | Patricia Krawitz |
 | Producer | Lester Osterman Productions |
-| advertising | Mike Mones |
-| casting | Howard Feuer |
-| general manager | Leonard Soloway |
-| general press representative | Seymour Krawitz |
-| press assistant | Barbara Carroll |
-| press associate | Patricia McLean Krawitz |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Inc. Worldvision Enterprises |
 
@@ -506,9 +533,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Casting | Howard Feuer |
+| General Manager | Leonard Soloway |
+| General Press Representative | Seymour Krawitz |
+| Press Assistant | Barbara Carroll |
+| Press Associate | Patricia Krawitz |
 | Production Manager | Mortimer V Halpern |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Bryan Young, Kevin Daly |
+| advertising | Mike Mones |
+| casting | Howard Feuer |
+| general manager | Leonard Soloway |
+| general press representative | Seymour Krawitz |
+| press assistant | Barbara Carroll |
+| press associate | Patricia McLean Krawitz |
 | production manager | Mortimer Halpern |
 | stage manager | Bryan Young |
 

@@ -60,9 +60,18 @@ people:
       name: "Greer Garson"
       person_id: "41871"
   crew:
+    - role: "company manager"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "press representative"
+      name: "C George Willard"
+      person_id: "13742"
     - role: "house manager"
       name: "Daniel Melnick"
       person_id: "21007"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
     - role: "production manager"
       name: "Keith Waggoner"
       person_id: "63032"
@@ -72,6 +81,18 @@ people:
     - role: "House Manager"
       name: "Daniel Melnick"
       person_id: "21007"
+    - role: "Company Manager"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -208,22 +229,22 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner |
-| Company Manager | Arthur Cantor |
-| Press Representative | C George Willard |
 | Producer | Arthur Cantor, Greer Garson |
-| advertising | Jon Wilner |
-| company manager | Arthur Cantor |
-| press representative | C George Willard |
 | producer | Greer Garson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Company Manager | Arthur Cantor |
 | House Manager | Daniel Melnick |
+| Press Representative | C George Willard |
 | Production Manager | Keith Waggoner |
+| advertising | Jon Wilner |
+| company manager | Arthur Cantor |
 | house manager | Daniel Melnick |
+| press representative | C George Willard |
 | production manager | Keith Waggoner |
 
 ## Orchestra

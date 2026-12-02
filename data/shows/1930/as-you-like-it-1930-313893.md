@@ -39,6 +39,9 @@ people:
       name: "Fritz Leiber"
       person_id: "37203"
     - role: "Producer"
+      name: "Fritz Leiber"
+      person_id: "37203"
+    - role: "Producer"
       name: "Chicago Civic Shakespeare Society"
       person_id: "pbp-chicagocivicshakespearesociety"
   crew: []
@@ -157,7 +160,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Chicago Civic Shakespeare Society |
+| Producer | Chicago Civic Shakespeare Society, Fritz Leiber |
 | producer | Fritz Leiber |
 
 ## Stage Crew

@@ -253,6 +253,12 @@ people:
     - role: "production stage manager"
       name: "Gene Perlowin"
       person_id: "38015"
+    - role: "general manager"
+      name: "Irving Squires"
+      person_id: "48807"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "stage manager"
       name: "Rex Partington"
       person_id: "92330"
@@ -262,6 +268,15 @@ people:
     - role: "Stage Manager"
       name: "Rex Partington"
       person_id: "92330"
+    - role: "General Manager"
+      name: "Irving Squires"
+      person_id: "48807"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -412,19 +427,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Irving Squires |
-| Press Representative | Martin Shwartz, Richard Maney |
 | Producer | Jerry Adler, Samuel Liff |
-| general manager | Irving Squires |
-| press representative | Martin Shwartz |
 | producer | Samuel Liff |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Irving Squires |
+| Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Gene Perlowin |
 | Stage Manager | Rex Partington |
+| general manager | Irving Squires |
+| press representative | Martin Shwartz |
 | production stage manager | Gene Perlowin |
 | stage manager | Rex Partington |
 

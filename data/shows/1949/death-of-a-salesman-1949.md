@@ -204,15 +204,24 @@ people:
       name: "Walter Fried"
       person_id: "109066"
   crew:
+    - role: "assistant press representative"
+      name: "Anne Sloper"
+      person_id: "5916"
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "assistant stage manager"
       name: "James Gregory"
       person_id: "51581"
     - role: "stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "Production Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
@@ -225,6 +234,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gene Lyons"
       person_id: "37984"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Assistant Press Representative"
+      name: "Anne Sloper"
+      person_id: "5916"
   orchestra:
     - instrument: "cello"
       performer: "Abe Kessler"
@@ -778,23 +796,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Anne Sloper |
-| General Manager | Max Allentuck |
-| Press Representative | James D Proctor |
 | Producer | Kermit Bloomgarden, Walter Fried |
-| assistant press representative | Anne Sloper |
-| general manager | Max Allentuck |
-| press representative | James D Proctor |
 | producer | Walter Fried |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Anne Sloper |
 | Assistant Stage Manager | Gene Lyons, James Gregory |
+| General Manager | Max Allentuck |
+| Press Representative | James D Proctor |
 | Production Stage Manager | Del Hughes |
 | Stage Manager | Leonard Patrick |
+| assistant press representative | Anne Sloper |
 | assistant stage manager | James Gregory |
+| general manager | Max Allentuck |
+| press representative | James D Proctor |
 | production stage manager | Del Hughes |
 | stage manager | Leonard Patrick |
 

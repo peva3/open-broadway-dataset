@@ -185,18 +185,51 @@ people:
       name: "David Young"
       person_id: "22448"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "casting"
+      name: "Carol Hanzel"
+      person_id: "14734"
     - role: "stage manager"
       name: "Kenneth J Davis"
       person_id: "63363"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "company manager"
+      name: "Steven H David"
+      person_id: "101655"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
     - role: "Stage Manager"
       name: "Kenneth J Davis"
       person_id: "63363"
+    - role: "Casting"
+      name: "Carol Hanzel"
+      person_id: "14734"
+    - role: "General Manager"
+      name: "Robert Cole Productions, Inc."
+      person_id: "pbp-robertcoleproductionsinc"
+    - role: "Company Manager"
+      name: "Steven H David"
+      person_id: "101655"
+    - role: "Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Marketing"
+      name: "Brad Suter"
+      person_id: "pbp-bradsuter"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "reeds"
       performer: "Aaron Heick"
@@ -449,28 +482,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | David Young, Joel Brykman, Kevin Duncan, Randy Finch, Sandra B. Greenblatt |
-| Casting | Carol Hanzel |
-| Company Manager | Steven H David |
-| General Manager | Robert Cole Productions, Inc. |
-| Marketing | Brad Suter |
-| Press Representative | Bill Evans &amp; Associates |
 | Producer | 44 Productions, Dennis Grimaldi, Kenneth D. Greenblatt, Martin Richards, Robert Cole, Ron Kastner, Sam Crothers |
-| advertising | Inc. Serino Coyne |
 | associate producer | David Young |
-| casting | Carol Hanzel |
-| company manager | Steven H David |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Bill Evans +Associates |
 | producer | Martin Richards |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Carol Hanzel |
+| Company Manager | Steven H David |
+| General Manager | Robert Cole Productions, Inc. |
+| Marketing | Brad Suter |
+| Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Kenneth J Davis |
+| advertising | Inc. Serino Coyne |
+| casting | Carol Hanzel |
+| company manager | Steven H David |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Bill Evans +Associates |
 | production stage manager | Martin Gold |
 | stage manager | Kenneth J Davis |
 

@@ -65,12 +65,24 @@ people:
       name: "Radio City Music Hall Productions"
       person_id: "pbp-radiocitymusichallproductions"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Roskin Friedman Associates"
+      person_id: "96359"
     - role: "production manager"
       name: "Vance Anderson"
       person_id: "106693"
     - role: "Production Manager"
       name: "Vance Anderson"
       person_id: "106693"
+    - role: "General Manager"
+      name: "RPM Music Productions, Inc."
+      person_id: "pbp-rpmmusicproductionsinc"
+    - role: "Press Representative"
+      name: "Roskin Friedman Associates"
+      person_id: "96359"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -193,18 +205,18 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | RPM Music Productions, Inc. |
-| Press Representative | Roskin Friedman Associates |
 | Producer | Radio City Music Hall Productions |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Roskin Friedman Associates |
 | producer | City Entertainment |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | RPM Music Productions, Inc. |
+| Press Representative | Roskin Friedman Associates |
 | Production Manager | Vance Anderson |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Roskin Friedman Associates |
 | production manager | Vance Anderson |
 
 ## Orchestra

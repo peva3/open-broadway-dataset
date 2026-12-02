@@ -323,18 +323,39 @@ people:
       name: "Efrem Zimbalist Jr."
       person_id: "28702"
   crew:
+    - role: "general manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
     - role: "stage manager"
       name: "Charles Pratt Jr."
       person_id: "16849"
     - role: "general stage manager"
       name: "David Kanter"
       person_id: "21898"
+    - role: "press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "press assistant"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
     - role: "Stage Manager"
       name: "Charles Pratt Jr."
       person_id: "16849"
     - role: "General Stage Manager"
       name: "David Kanter"
       person_id: "21898"
+    - role: "General Manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Press Assistant"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -677,22 +698,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Chandos Sweet |
-| Press Assistant | Madelin Blitzstein |
-| Press Representative | Dorothy Ross, George Ross |
 | Producer | Chandler Cowles, Efrem Zimbalist Jr. |
-| general manager | Chandos Sweet |
-| press assistant | Madelin Blitzstein |
-| press representative | Dorothy Ross |
 | producer | Efrem Zimbalist Jr. |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Chandos Sweet |
 | General Stage Manager | David Kanter |
+| Press Assistant | Madelin Blitzstein |
+| Press Representative | Dorothy Ross, George Ross |
 | Stage Manager | Charles Pratt Jr. |
+| general manager | Chandos Sweet |
 | general stage manager | David Kanter |
+| press assistant | Madelin Blitzstein |
+| press representative | Dorothy Ross |
 | stage manager | Charles Pratt Jr. |
 
 ## Orchestra

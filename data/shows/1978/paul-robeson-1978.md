@@ -103,18 +103,51 @@ people:
       name: "Don Gregory"
       person_id: "23978"
   crew:
+    - role: "company manager"
+      name: "L Liberatore"
+      person_id: "64359"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "general manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
     - role: "stage manager"
       name: "Louis Mascolo"
       person_id: "69188"
+    - role: "press representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
     - role: "production stage manager"
       name: "Phil Stein"
       person_id: "89631"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Phil Stein"
       person_id: "89631"
     - role: "Stage Manager"
       name: "Louis Mascolo"
       person_id: "69188"
+    - role: "General Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "Company Manager"
+      name: "L Liberatore"
+      person_id: "64359"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Press"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -272,18 +305,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Company Manager | L Liberatore |
-| General Manager | Leonard A Mulhern |
-| General Press Representative | Seymour Krawitz |
-| Press | Louise Weiner Ment |
-| Press Representative | Patricia Krawitz |
 | Producer | Don Gregory |
-| advertising | Lawrence Weiner And Associates |
-| company manager | L Liberatore |
-| general manager | Leonard A Mulhern |
-| general press representative | Seymour Krawitz |
-| press representative | Louise Weiner Ment |
 | producer | Don Gregory |
 | producer (by arrangement with) | Carmen F Zollo |
 
@@ -291,8 +313,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Company Manager | L Liberatore |
+| General Manager | Leonard A Mulhern |
+| General Press Representative | Seymour Krawitz |
+| Press | Louise Weiner Ment |
+| Press Representative | Patricia Krawitz |
 | Production Stage Manager | Phil Stein |
 | Stage Manager | Louis Mascolo |
+| advertising | Lawrence Weiner And Associates |
+| company manager | L Liberatore |
+| general manager | Leonard A Mulhern |
+| general press representative | Seymour Krawitz |
+| press representative | Louise Weiner Ment |
 | production stage manager | Phil Stein |
 | stage manager | Louis Mascolo |
 

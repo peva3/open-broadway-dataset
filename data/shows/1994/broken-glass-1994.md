@@ -168,18 +168,51 @@ people:
       name: "Herbert Goldsmith"
       person_id: "pbp-herbertgoldsmith"
   crew:
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "stage manager"
       name: "Diane DiVita"
       person_id: "23367"
     - role: "production stage manager"
       name: "Pamela Singer"
       person_id: "86685"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "company manager"
+      name: "Tom Santopietro"
+      person_id: "105598"
     - role: "Production Stage Manager"
       name: "Pamela Singer"
       person_id: "86685"
     - role: "Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Company Manager"
+      name: "Tom Santopietro"
+      person_id: "105598"
+    - role: "Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -416,19 +449,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Herbert Goldsmith |
-| Casting | Jay Binder, Terry Fay |
-| Company Manager | Tom Santopietro |
-| General Manager | Stuart Thompson |
-| Press Representative | Bill Evans |
 | Producer | Lars Schmidt, Robert Whitehead, Roger L Stevens, Spring Sirkin, Terri B. Childs, Timothy Childs |
-| advertising | Inc. Serino Coyne |
 | associate producer | Herb Goldsmith |
-| casting | Terry Fay |
-| company manager | Tom Santopietro |
-| general manager | Stuart Thompson |
-| press representative | Bill Evans +Associates |
 | producer | Robert Whitehead |
 | producer (in association with) | Herb Alpert |
 
@@ -436,8 +459,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Jay Binder, Terry Fay |
+| Company Manager | Tom Santopietro |
+| General Manager | Stuart Thompson |
+| Press Representative | Bill Evans |
 | Production Stage Manager | Pamela Singer |
 | Stage Manager | Diane DiVita |
+| advertising | Inc. Serino Coyne |
+| casting | Terry Fay |
+| company manager | Tom Santopietro |
+| general manager | Stuart Thompson |
+| press representative | Bill Evans +Associates |
 | production stage manager | Pamela Singer |
 | stage manager | Diane DiVita |
 

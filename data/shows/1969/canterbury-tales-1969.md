@@ -625,9 +625,21 @@ people:
       name: "Frank Productions, Inc."
       person_id: "pbp-frankproductionsinc"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Elizabeth Caldwell"
       person_id: "29513"
+    - role: "casting consultant"
+      name: "Esther Feinerman"
+      person_id: "31844"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
     - role: "assistant stage manager"
       name: "Roger Franklin"
       person_id: "95380"
@@ -643,6 +655,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Roger Franklin"
       person_id: "95380"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -956,14 +980,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| General Manager | Ralph Roseman |
-| Press Representative | Harvey B Sabinson, Lee Solters |
 | Producer | Frank Productions, Inc., Management Three Productions, Ltd. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting consultant | Esther Feinerman |
-| general manager | Ralph Roseman |
-| press representative | Lee Solters |
 | producer | Inc. Frank Productions |
 | producer (by arrangement with) | Classic Presentations Limited |
 
@@ -971,10 +988,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Roger Franklin |
+| General Manager | Ralph Roseman |
+| Press Representative | Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Elizabeth Caldwell |
 | Stage Manager | Wade Miller |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Roger Franklin |
+| casting consultant | Esther Feinerman |
+| general manager | Ralph Roseman |
+| press representative | Lee Solters |
 | production stage manager | Elizabeth Caldwell |
 | stage manager | Wade Miller |
 

@@ -187,9 +187,21 @@ people:
       name: "Compass Productions, Inc."
       person_id: "pbp-compassproductionsinc"
   crew:
+    - role: "advertising"
+      name: "Clifford Strohl Assoc"
+      person_id: "19120"
+    - role: "company manager"
+      name: "James Awe"
+      person_id: "51166"
+    - role: "assistant press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
     - role: "stage manager"
       name: "Robert Milli"
       person_id: "94547"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
@@ -199,6 +211,21 @@ people:
     - role: "Stage Manager"
       name: "Robert Milli"
       person_id: "94547"
+    - role: "Company Manager"
+      name: "James Awe"
+      person_id: "51166"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Assistant Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Advertising"
+      name: "Clifford Strohl Associates"
+      person_id: "pbp-cliffordstrohlassociates"
     - role: "Assistant Stage Manager"
       name: "Julian Barry"
       person_id: "61052"
@@ -348,24 +375,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Clifford Strohl Associates |
-| Assistant Press Representative | Mary Bryant |
-| Company Manager | James Awe |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Compass Productions, Inc. |
-| advertising | Clifford Strohl Assoc |
-| assistant press representative | Mary Bryant |
-| company manager | James Awe |
-| press representative | Sol Jacobson |
 | producer | Inc. Compass Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Clifford Strohl Associates |
+| Assistant Press Representative | Mary Bryant |
 | Assistant Stage Manager | Julian Barry |
+| Company Manager | James Awe |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Robert Milli |
+| advertising | Clifford Strohl Assoc |
+| assistant press representative | Mary Bryant |
+| company manager | James Awe |
+| press representative | Sol Jacobson |
 | production stage manager | William Dodds |
 | stage manager | Robert Milli |
 

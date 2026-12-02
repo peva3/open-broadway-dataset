@@ -136,6 +136,12 @@ people:
     - role: "stage manager"
       name: "Edmund Baylies"
       person_id: "27278"
+    - role: "press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "company manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
     - role: "assistant stage manager"
       name: "Tom Avera"
       person_id: "105283"
@@ -148,6 +154,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tom Avera"
       person_id: "105283"
+    - role: "Casting Department"
+      name: "Bettina Cerf"
+      person_id: "10439"
+    - role: "Company Manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -297,12 +315,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting Department | Bettina Cerf |
-| Company Manager | Lawrence Farrell |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | The Theatre Guild |
-| company manager | Lawrence Farrell |
-| press representative | Irvin Dorfman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -310,9 +323,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Tom Avera |
+| Casting Department | Bettina Cerf |
+| Company Manager | Lawrence Farrell |
 | Musical Production Manager | Jerome Whyte |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Stage Manager | Edmund Baylies |
 | assistant stage manager | Tom Avera |
+| company manager | Lawrence Farrell |
+| press representative | Irvin Dorfman |
 | stage manager | Edmund Baylies |
 
 ## Orchestra

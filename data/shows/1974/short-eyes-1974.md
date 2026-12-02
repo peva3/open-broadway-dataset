@@ -249,9 +249,24 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "press representative"
+      name: "Faith Geer"
+      person_id: "33381"
     - role: "assistant stage manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "company manager"
+      name: "Patricia Carney"
+      person_id: "86942"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
     - role: "production stage manager"
       name: "Robert Kellogg"
       person_id: "94342"
@@ -270,6 +285,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alan Chilly"
       person_id: "1783"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Patricia Carney"
+      person_id: "86942"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -506,29 +539,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
 | Associate Producer | Bernard Gersten |
-| Company Manager | Patricia Carney |
-| General Manager | Robert Kamlot |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Faith Geer |
 | Producer | New York Shakespeare Festival |
-| advertising | Don Josephson |
 | associate producer | Bernard Gersten |
-| company manager | Patricia Carney |
-| general manager | Robert Kamlot |
-| general press representative | Merle Debuskey |
-| press representative | Faith Geer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
 | Assistant Stage Manager | Alan Chilly, Jeff Hamlin |
+| Company Manager | Patricia Carney |
+| General Manager | Robert Kamlot |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Faith Geer |
 | Production Manager | Ron Abbott |
 | Production Stage Manager | Robert Kellogg |
+| advertising | Don Josephson |
 | assistant stage manager | Jeff Hamlin |
+| company manager | Patricia Carney |
+| general manager | Robert Kamlot |
+| general press representative | Merle Debuskey |
+| press representative | Faith Geer |
 | production manager | Ron Abbott |
 | production stage manager | Robert Kellogg |
 

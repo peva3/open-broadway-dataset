@@ -163,6 +163,15 @@ people:
     - role: "Stage Manager"
       name: "Gene Williams"
       person_id: "pbp-genewilliams"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "General Press Representative"
+      name: "Harry Nigro"
+      person_id: "44273"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -297,7 +306,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Harry Nigro, Harvey B Sabinson, Lee Solters |
 | Producer | Cora Gay Carr, Gene Persson, Jay Harnick, Orin Lehman |
 | producer | Gene Persson |
 
@@ -305,6 +313,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Harry Nigro, Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Jack Leigh |
 | Stage Manager | Gene Williams, Jack Leigh |
 | stage manager | Jack Leigh |

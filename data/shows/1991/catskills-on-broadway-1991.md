@@ -149,21 +149,51 @@ people:
       name: "Sandra B. Greenblatt"
       person_id: "pbp-sandrabgreenblatt"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "David O'Brien"
       person_id: "22110"
+    - role: "company manager"
+      name: "Kathleen Lowe"
+      person_id: "62509"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
     - role: "Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
+    - role: "General Manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "Company Manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "General Manager"
+      name: "Fremont Associates"
+      person_id: "pbp-fremontassociates"
+    - role: "Company Manager"
+      name: "Daniel F Kearns"
+      person_id: "20913"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -619,25 +649,25 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Associate Producer | Sandra B. Greenblatt |
-| Company Manager | Daniel F Kearns, Kathy Lowe |
-| General Manager | Fremont Associates, Peter T Kulok |
-| General Press Representative | Shirley Herz |
 | Producer | 44 Productions, Kenneth D. Greenblatt, Stephen D. Fish |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Sandra Greenblatt |
-| company manager | Kathleen Lowe |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Shirley+Herz+Associates |
 | producer | 44 Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Daniel F Kearns, Kathy Lowe |
+| General Manager | Fremont Associates, Peter T Kulok |
+| General Press Representative | Shirley Herz |
 | Production Stage Manager | Martin Gold, Robert L Borod |
 | Stage Manager | David O'Brien |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Kathleen Lowe |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Shirley+Herz+Associates |
 | production stage manager | Martin Gold |
 | stage manager | David O'Brien |
 

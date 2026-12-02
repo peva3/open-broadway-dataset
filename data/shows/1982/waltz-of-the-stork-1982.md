@@ -158,12 +158,36 @@ people:
     - role: "stage manager"
       name: "John N Concannon"
       person_id: "58219"
+    - role: "advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
+    - role: "company manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "general press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
+    - role: "Company Manager"
+      name: "Robb Lady"
+      person_id: "93637"
     - role: "Stage Manager"
       name: "Nate Barnett"
       person_id: "83883"
     - role: "Stage Manager"
       name: "John N Concannon"
       person_id: "58219"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Press Representative"
+      name: "Bruce Lynn"
+      person_id: "13210"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -314,20 +338,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Robb Lady |
-| General Manager | Theatre Now, Inc. |
-| Press Representative | Bruce Lynn, Susan L Schulman |
-| advertising | Michael DeLuise |
-| company manager | Robb Lady |
-| general manager | Inc. Theatre Now |
-| general press representative | Susan L Schulman |
 | producer | Melvin Van Peebles |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Robb Lady |
+| General Manager | Theatre Now, Inc. |
+| Press Representative | Bruce Lynn, Susan L Schulman |
 | Stage Manager | John N Concannon, Nate Barnett |
+| advertising | Michael DeLuise |
+| company manager | Robb Lady |
+| general manager | Inc. Theatre Now |
+| general press representative | Susan L Schulman |
 | stage manager | John N Concannon |
 
 ## Orchestra

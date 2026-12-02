@@ -163,12 +163,39 @@ people:
       name: "Government of the French Republic"
       person_id: "pbp-governmentofthefrenchrepublic"
   crew:
+    - role: "company manager"
+      name: "James S Miller"
+      person_id: "52119"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "general press representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
     - role: "production stage manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "associate press representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
     - role: "Stage Manager for Compagnie Renaud - Barrault"
       name: "Jean Salerno"
       person_id: "pbp-jeansalerno"
+    - role: "General Manager for Compagnie Renaud - Barrault"
+      name: "C. Leonard"
+      person_id: "pbp-cleonard"
+    - role: "Company Manager"
+      name: "James S Miller"
+      person_id: "52119"
+    - role: "General Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
+    - role: "Associate Press Representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -305,16 +332,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Associate Press Representative | Michael Sweeley |
-| Company Manager | James S Miller |
-| General Manager for Compagnie Renaud - Barrault | C. Leonard |
-| General Press Representative | Martin Feinstein |
 | Producer | Government of the French Republic, S Hurok |
-| advertising | Lawrence Weiner |
-| associate press representative | Michael Sweeley |
-| company manager | James S Miller |
-| general press representative | Martin Feinstein |
 | producer | S Hurok |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -322,7 +340,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Associate Press Representative | Michael Sweeley |
+| Company Manager | James S Miller |
+| General Manager for Compagnie Renaud - Barrault | C. Leonard |
+| General Press Representative | Martin Feinstein |
 | Stage Manager for Compagnie Renaud - Barrault | Jean Salerno |
+| advertising | Lawrence Weiner |
+| associate press representative | Michael Sweeley |
+| company manager | James S Miller |
+| general press representative | Martin Feinstein |
 | production stage manager | Marvin A Krauss |
 
 ## Orchestra

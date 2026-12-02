@@ -209,12 +209,45 @@ people:
       name: "Nicki Hunter"
       person_id: "pbp-nickihunter"
   crew:
+    - role: "general manager"
+      name: "Florie Seery"
+      person_id: "34349"
     - role: "Production Stage Manager"
       name: "James FitzSimmons"
       person_id: "51515"
     - role: "Stage Manager"
       name: "Katherine Wallace"
       person_id: "pbp-katherinewallace"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Company Manager"
+      name: "Erin Moeller"
+      person_id: "31384"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "General Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "General Press Representative"
+      name: "Melissa Cohen"
+      person_id: "pbp-melissacohen"
+    - role: "General Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -521,16 +554,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Caparelliotis Casting, Nancy Piccione |
-| Company Manager | Erin Moeller |
-| General Manager | Florie Seery |
-| General Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | MTC Associate Artistic Producer | Stephen M Kaus |
 | MTC Executive Producer | Barry Grove |
 | MTC Line Producer | Nicki Hunter |
 | Producer | Manhattan+Theatre+Club |
-| general manager | Florie Seery |
 | producer | Bath Productions |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
 
@@ -538,8 +565,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Caparelliotis Casting, Nancy Piccione |
+| Company Manager | Erin Moeller |
+| General Manager | Florie Seery |
+| General Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Katherine Wallace |
+| general manager | Florie Seery |
 
 ## Orchestra
 

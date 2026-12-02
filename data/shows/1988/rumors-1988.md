@@ -287,9 +287,21 @@ people:
       name: "The Old Globe Theatre"
       person_id: "pbp-theoldglobetheatre"
   crew:
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "company manager"
+      name: "Leslie Butler"
+      person_id: "66662"
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -299,6 +311,18 @@ people:
     - role: "Stage Manager"
       name: "John Brigleb"
       person_id: "56967"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Company Manager"
+      name: "Leslie Butler"
+      person_id: "66662"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -842,16 +866,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Jay Binder |
-| Company Manager | Leslie Butler |
-| General Press Representative | Bill Evans &amp; Associates |
 | Original Producer | The Old Globe Theatre |
 | Producer | Emanuel Azenberg |
-| advertising | Inc. Serino Coyne |
-| casting | Jay Binder |
-| company manager | Leslie Butler |
-| general press representative | Bill Evans +Associates |
 | producer | Emanuel Azenberg |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -859,8 +875,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Jay Binder |
+| Company Manager | Leslie Butler |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | John Brigleb, Peter Lawrence |
+| advertising | Inc. Serino Coyne |
+| casting | Jay Binder |
+| company manager | Leslie Butler |
+| general press representative | Bill Evans +Associates |
 | production stage manager | Peter Lawrence |
 
 ## Orchestra

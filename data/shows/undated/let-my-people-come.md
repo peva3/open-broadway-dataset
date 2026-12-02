@@ -254,15 +254,30 @@ people:
     - role: "production stage manager"
       name: "Duane F Mazey"
       person_id: "25862"
+    - role: "advertising"
+      name: "Great Scott Advertising"
+      person_id: "41864"
+    - role: "general manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
     - role: "stage manager"
       name: "Robert Walter"
       person_id: "94959"
+    - role: "general press representative"
+      name: "Saul Richman"
+      person_id: "98874"
     - role: "Production Stage Manager"
       name: "Duane F Mazey"
       person_id: "25862"
     - role: "Stage Manager"
       name: "Robert Walter"
       person_id: "94959"
+    - role: "General Manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
+    - role: "Press"
+      name: "Saul Richman"
+      person_id: "98874"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -426,21 +441,20 @@ No guest appearances recorded.
 
 ## Producing and Management
 
-| Role | Person |
-| --- | --- |
-| General Manager | Jay Kingwill |
-| Press | Saul Richman |
-| advertising | Great Scott Advertising |
-| general manager | Jay Kingwill |
-| general press representative | Saul Richman |
+No producing and management credits recorded.
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Jay Kingwill |
+| Press | Saul Richman |
 | Production Stage Manager | Duane F Mazey |
 | Stage Manager | Robert Walter |
+| advertising | Great Scott Advertising |
 | assistant stage manager | Bob Blume |
+| general manager | Jay Kingwill |
+| general press representative | Saul Richman |
 | production stage manager | Duane F Mazey |
 | stage manager | Robert Walter |
 

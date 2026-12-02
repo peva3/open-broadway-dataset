@@ -117,12 +117,21 @@ people:
     - role: "production stage manager"
       name: "Fred Hebert"
       person_id: "36442"
+    - role: "press associate"
+      name: "Mae Lyons"
+      person_id: "71551"
+    - role: "company manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
     - role: "assistant stage manager"
       name: "William Bruce"
       person_id: "110311"
     - role: "stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Fred Hebert"
       person_id: "36442"
@@ -132,6 +141,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Bruce"
       person_id: "110311"
+    - role: "Company Manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Associate"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Associate"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Associate"
+      name: "Mae Lyons"
+      person_id: "71551"
+    - role: "Press Secretary"
+      name: "Jane Tupper"
+      person_id: "pbp-janetupper"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -324,14 +351,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Morton Gottlieb |
-| Press Associate | Mae Lyons, Reginald Denenholz, Walter Alford |
-| Press Representative | William Fields |
-| Press Secretary | Jane Tupper |
 | Producer | Frederick Brisson, The Playwrights' Company |
-| company manager | Morton Gottlieb |
-| press associate | Mae Lyons |
-| press representative | William Fields |
 | producer | Frederick Brisson |
 | producer (by arrangement with) | Ltd. H.m. Tennent |
 
@@ -340,9 +360,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Bruce |
+| Company Manager | Morton Gottlieb |
+| Press Associate | Mae Lyons, Reginald Denenholz, Walter Alford |
+| Press Representative | William Fields |
+| Press Secretary | Jane Tupper |
 | Production Stage Manager | Fred Hebert |
 | Stage Manager | William Dodds |
 | assistant stage manager | William Bruce |
+| company manager | Morton Gottlieb |
+| press associate | Mae Lyons |
+| press representative | William Fields |
 | production stage manager | Fred Hebert |
 | stage manager | William Dodds |
 

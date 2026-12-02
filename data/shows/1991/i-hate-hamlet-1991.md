@@ -179,18 +179,51 @@ people:
       name: "William P Wingate"
       person_id: "111284"
   crew:
+    - role: "general press representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
     - role: "stage manager"
       name: "Eric S Osbun"
       person_id: "31240"
+    - role: "general manager"
+      name: "Inc. Fremont Associates"
+      person_id: "37144"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "casting"
+      name: "John Lyons"
+      person_id: "58013"
     - role: "production stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "company manager"
+      name: "Sally Campbell Morse"
+      person_id: "97900"
     - role: "Production Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
     - role: "Stage Manager"
       name: "Eric S Osbun"
       person_id: "31240"
+    - role: "Casting"
+      name: "John Lyons"
+      person_id: "58013"
+    - role: "Casting"
+      name: "Randy Carrig"
+      person_id: "91353"
+    - role: "General Manager"
+      name: "Fremont Associates"
+      person_id: "pbp-fremontassociates"
+    - role: "Company Manager"
+      name: "Sally Campbell Morse"
+      person_id: "97900"
+    - role: "General Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -504,27 +537,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
 | Associate Producer | 126 Second Avenue Corporation, William P Wingate |
-| Casting | John Lyons, Randy Carrig |
-| Company Manager | Sally Campbell Morse |
-| General Manager | Fremont Associates |
-| General Press Representative | Adrian Bryan Brown |
 | Producer | James B Freydberg, Jujamcyn Theaters, Margo Lion, Robert G Perkins |
-| advertising | Grey Entertainment & Media |
 | associate producer | William P Wingate |
-| casting | John Lyons |
-| company manager | Sally Campbell Morse |
-| general manager | Inc. Fremont Associates |
-| general press representative | Adrian Bryan Brown |
 | producer | Robert G Perkins |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Casting | John Lyons, Randy Carrig |
+| Company Manager | Sally Campbell Morse |
+| General Manager | Fremont Associates |
+| General Press Representative | Adrian Bryan Brown |
 | Production Stage Manager | Pat Sosnow |
 | Stage Manager | Eric S Osbun |
+| advertising | Grey Entertainment & Media |
+| casting | John Lyons |
+| company manager | Sally Campbell Morse |
+| general manager | Inc. Fremont Associates |
+| general press representative | Adrian Bryan Brown |
 | production stage manager | Pat Sosnow |
 | stage manager | Eric S Osbun |
 

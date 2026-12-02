@@ -381,15 +381,36 @@ people:
       name: "The Actors Studio"
       person_id: "103662"
   crew:
+    - role: "general manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
+    - role: "company manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "production stage manager"
       name: "John Strasberg"
       person_id: "58617"
+    - role: "press representative"
+      name: "Judith S Davidson"
+      person_id: "60734"
     - role: "stage manager"
       name: "Martin Gold"
       person_id: "75259"
     - role: "assistant stage manager"
       name: "Otis Young"
       person_id: "86329"
+    - role: "assistant company manager"
+      name: "Ronald Bruguiere"
+      person_id: "95730"
+    - role: "general press representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
+    - role: "press assistant"
+      name: "Stanley F Kamkinsky"
+      person_id: "100866"
     - role: "Production Stage Manager"
       name: "John Strasberg"
       person_id: "58617"
@@ -402,6 +423,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Wayne Grice"
       person_id: "109602"
+    - role: "General Manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
+    - role: "Company Manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "Assistant Company Manager"
+      name: "Ronald Bruguiere"
+      person_id: "95730"
+    - role: "General Press Representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
+    - role: "Press Representative"
+      name: "Judith S Davidson"
+      person_id: "60734"
+    - role: "Press Assistant"
+      name: "Stanley F Kamkinsky"
+      person_id: "100866"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -594,22 +636,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| Assistant Company Manager | Ronald Bruguiere |
-| Company Manager | Eugene V Wolsk |
-| General Manager | Arthur Waxman |
-| General Press Representative | Samuel Lurie |
 | Original Producer | The Actors Studio |
-| Press Assistant | Stanley F Kamkinsky |
-| Press Representative | Judith S Davidson |
 | Producer | The Actors Studio |
-| advertising | Fred Golden |
-| assistant company manager | Ronald Bruguiere |
-| company manager | Eugene V Wolsk |
-| general manager | Arthur Waxman |
-| general press representative | Samuel Lurie |
-| press assistant | Stanley F Kamkinsky |
-| press representative | Judith S Davidson |
 | producer | The Actors Studio |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -617,10 +645,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Assistant Company Manager | Ronald Bruguiere |
 | Assistant Stage Manager | Otis Young, Wayne Grice |
+| Company Manager | Eugene V Wolsk |
+| General Manager | Arthur Waxman |
+| General Press Representative | Samuel Lurie |
+| Press Assistant | Stanley F Kamkinsky |
+| Press Representative | Judith S Davidson |
 | Production Stage Manager | John Strasberg |
 | Stage Manager | Martin Gold |
+| advertising | Fred Golden |
+| assistant company manager | Ronald Bruguiere |
 | assistant stage manager | Otis Young |
+| company manager | Eugene V Wolsk |
+| general manager | Arthur Waxman |
+| general press representative | Samuel Lurie |
+| press assistant | Stanley F Kamkinsky |
+| press representative | Judith S Davidson |
 | production stage manager | John Strasberg |
 | stage manager | Martin Gold |
 

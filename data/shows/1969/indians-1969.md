@@ -573,12 +573,24 @@ people:
     - role: "stage manager"
       name: "Fritz Holt"
       person_id: "37199"
+    - role: "company manager"
+      name: "James Walsh"
+      person_id: "52272"
     - role: "production stage manager"
       name: "Kathleen A Sullivan"
       person_id: "62431"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "assistant stage manager"
       name: "Moose Peting"
       person_id: "81770"
+    - role: "general manager"
+      name: "Oscar Olsen"
+      person_id: "86253"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Kathleen A Sullivan"
       person_id: "62431"
@@ -588,6 +600,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Moose Peting"
       person_id: "81770"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -875,17 +902,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Steve Sinn |
-| Casting | Terry Fay |
-| Company Manager | James Walsh |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
 | Producer | Joel Schenker, Lyn Austin, Oliver Smith, Roger L Stevens |
 | assistant to the producer | Lisa Stamm |
 | associate producer | Steve Sinn |
-| casting | Terry Fay |
-| company manager | James Walsh |
-| general manager | Oscar Olsen |
-| general press representative | Lee Solters |
 | producer | Roger L Stevens |
 
 ## Stage Crew
@@ -893,9 +912,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Moose Peting |
+| Casting | Terry Fay |
+| Company Manager | James Walsh |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Kathleen A Sullivan |
 | Stage Manager | Fritz Holt |
 | assistant stage manager | Moose Peting |
+| casting | Terry Fay |
+| company manager | James Walsh |
+| general manager | Oscar Olsen |
+| general press representative | Lee Solters |
 | production stage manager | Kathleen A Sullivan |
 | stage manager | Fritz Holt |
 

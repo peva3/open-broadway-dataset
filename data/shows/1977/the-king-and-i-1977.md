@@ -814,12 +814,36 @@ people:
     - role: "production stage manager"
       name: "Ed Preston"
       person_id: "26617"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "general press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "company manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "casting"
+      name: "TNI Casting"
+      person_id: "102898"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "stage manager"
       name: "Thomas J Rees"
       person_id: "104564"
     - role: "Stage Manager"
       name: "Thomas J Rees"
       person_id: "104564"
+    - role: "General Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1175,22 +1199,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino |
-| General Press Representative | Joshua Ellis, Milly Schoenbaum |
 | Producer | Lee Guber, Shelly Gross |
-| advertising | Matthew Serino |
 | associate producer | Fred Walker |
-| casting | TNI Casting |
-| company manager | Robb Lady |
-| general manager | Inc. Theatre Now |
-| general press representative | Milly Schoenbaum |
 | producer | Lee Guber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino |
+| General Press Representative | Joshua Ellis, Milly Schoenbaum |
 | Stage Manager | Thomas J Rees |
+| advertising | Matthew Serino |
+| casting | TNI Casting |
+| company manager | Robb Lady |
+| general manager | Inc. Theatre Now |
+| general press representative | Milly Schoenbaum |
 | production stage manager | Ed Preston |
 | stage manager | Thomas J Rees |
 

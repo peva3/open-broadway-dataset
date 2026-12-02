@@ -592,12 +592,30 @@ people:
       name: "Sam Crothers"
       person_id: "98065"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "company manager"
+      name: "Drew Murphy"
+      person_id: "25829"
+    - role: "casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
     - role: "assistant stage manager"
       name: "Larry Mengden"
       person_id: "64752"
+    - role: "press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "press assistant"
+      name: "Philip Rinaldi"
+      person_id: "89826"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
@@ -610,9 +628,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Arthur Masella"
       person_id: "7174"
+    - role: "Casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "General Manager"
+      name: "R. Tyler Gatchell, Jr."
+      person_id: "pbp-rtylergatchelljr"
+    - role: "General Manager"
+      name: "Peter Neufeld"
+      person_id: "89354"
+    - role: "Company Manager"
+      name: "Drew Murphy"
+      person_id: "25829"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Press Associate"
+      name: "Ruth V. Pivirotto"
+      person_id: "pbp-ruthvpivirotto"
+    - role: "Advertising"
+      name: "The Entertainment Group of J. W. Thompson"
+      person_id: "pbp-theentertainmentgroupofjwthompson"
     - role: "Assistant Stage Manager"
       name: "Larry Mengden"
       person_id: "64752"
+    - role: "Company Manager"
+      name: "James Mennen"
+      person_id: "51914"
+    - role: "Press Associate"
+      name: "Patt Dale"
+      person_id: "87326"
+    - role: "Press Assistant"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1275,24 +1329,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi, The Entertainment Group of J. W. Thompson |
 | Assistant to the Producers | Jerry Sirchia, Sam Crothers |
 | Associate Producer | Marc Howard |
-| Casting | Joanna Merlin |
-| Company Manager | Drew Murphy, James Mennen |
-| General Manager | Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
-| Press Assistant | Philip Rinaldi |
-| Press Associate | Patt Dale, Ruth V. Pivirotto |
-| Press Representative | Mary Bryant |
 | Producer | Charles Woodward, Martin Richards, Mary Lea Johnson, Richard Barr, Robert Fryer |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producers | Jerry Sirchia |
 | associate producer | Marc Howard |
-| casting | Joanna Merlin |
-| company manager | Drew Murphy |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press assistant | Philip Rinaldi |
-| press representative | Mary Bryant |
 | producer | Charles Woodward |
 | producer (in association with) | Judy Manos |
 
@@ -1300,10 +1341,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi, The Entertainment Group of J. W. Thompson |
 | Assistant Stage Manager | Arthur Masella, Larry Mengden |
+| Casting | Joanna Merlin |
+| Company Manager | Drew Murphy, James Mennen |
+| General Manager | Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
+| Press Assistant | Philip Rinaldi |
+| Press Associate | Patt Dale, Ruth V. Pivirotto |
+| Press Representative | Mary Bryant |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Larry Mengden |
+| casting | Joanna Merlin |
+| company manager | Drew Murphy |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press assistant | Philip Rinaldi |
+| press representative | Mary Bryant |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 

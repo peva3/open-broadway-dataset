@@ -156,12 +156,27 @@ people:
       name: "Randolph Hale"
       person_id: "91326"
   crew:
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "general manager"
+      name: "Paul Vroom"
+      person_id: "88067"
     - role: "Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "General Manager"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -305,11 +320,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Paul Vroom |
-| Press Representative | Harvey B Sabinson, Karl N Bernstein |
 | Producer | Randolph Hale, Richard W Krakauer |
-| general manager | Paul Vroom |
-| press representative | Harvey B Sabinson |
 | producer | Richard W Krakauer |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -317,7 +328,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Paul Vroom |
+| Press Representative | Harvey B Sabinson, Karl N Bernstein |
 | Stage Manager | Herman Shapiro |
+| general manager | Paul Vroom |
+| press representative | Harvey B Sabinson |
 | stage manager | Herman Shapiro |
 
 ## Orchestra

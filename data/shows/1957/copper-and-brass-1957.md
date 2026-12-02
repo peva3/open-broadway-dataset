@@ -630,6 +630,9 @@ people:
       name: "Thomas Noyes"
       person_id: "104679"
   crew:
+    - role: "press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
     - role: "stage manager"
       name: "Harry Young"
       person_id: "44530"
@@ -645,6 +648,15 @@ people:
     - role: "Stage Manager"
       name: "Beau Tilden"
       person_id: "8943"
+    - role: "General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Company Manager"
+      name: "Norman Maibaum"
+      person_id: "85446"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -851,11 +863,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Norman Maibaum |
-| General Manager | Richard Horner |
-| Press Representative | Barry Hyams |
 | Producer | Lyn Austin, Thomas Noyes |
-| press representative | Barry Hyams |
 | producer | Thomas Noyes |
 | producer (in association with) | Anderson Lawler |
 
@@ -863,8 +871,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Norman Maibaum |
+| General Manager | Richard Horner |
+| Press Representative | Barry Hyams |
 | Production Stage Manager | Jean Barrere |
 | Stage Manager | Beau Tilden, Harry Young |
+| press representative | Barry Hyams |
 | production stage manager | Jean Barrere |
 | stage manager | Harry Young |
 

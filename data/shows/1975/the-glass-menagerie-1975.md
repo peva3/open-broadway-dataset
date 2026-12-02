@@ -157,18 +157,45 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "advertising"
+      name: "Don Josephson"
+      person_id: "24001"
     - role: "stage manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "circle in the square general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "circle in the square press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Production Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
     - role: "Stage Manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Circle in the Square General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -315,23 +342,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
-| Circle in the Square General Press Representative | Merle Debuskey |
-| Company Manager | William Conn |
-| Press | Susan L Schulman |
 | Producer | Circle in the Square |
-| advertising | Don Josephson |
-| circle in the square general press representative | Merle Debuskey |
-| circle in the square press representative | Susan L Schulman |
-| company manager | William Conn |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Circle in the Square General Press Representative | Merle Debuskey |
+| Company Manager | William Conn |
+| Press | Susan L Schulman |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | James Bernardi |
+| advertising | Don Josephson |
+| circle in the square general press representative | Merle Debuskey |
+| circle in the square press representative | Susan L Schulman |
+| company manager | William Conn |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 

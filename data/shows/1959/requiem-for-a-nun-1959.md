@@ -182,12 +182,33 @@ people:
     - role: "stage manager"
       name: "Alan North"
       person_id: "1900"
+    - role: "press representative"
+      name: "Anne Sloper"
+      person_id: "5916"
+    - role: "general manager"
+      name: "Charles Mooney"
+      person_id: "16758"
     - role: "Stage Manager"
       name: "John Cornell"
       person_id: "57168"
     - role: "Stage Manager"
       name: "Alan North"
       person_id: "1900"
+    - role: "General Manager"
+      name: "Charles Mooney"
+      person_id: "16758"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "Press Representative"
+      name: "Jane Randall"
+      person_id: "52723"
+    - role: "Press Representative"
+      name: "Anne Sloper"
+      person_id: "5916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -354,18 +375,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Charles Mooney |
-| Press Representative | Anne Sloper, Irvin Dorfman, Jane Randall, Nat N Dorfman |
 | Producer | Julius Fleischmann, Richard Meyers, The Theatre Guild |
-| general manager | Charles Mooney |
-| press representative | Anne Sloper |
 | producer | Richard Meyers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Charles Mooney |
+| Press Representative | Anne Sloper, Irvin Dorfman, Jane Randall, Nat N Dorfman |
 | Stage Manager | Alan North, John Cornell |
+| general manager | Charles Mooney |
+| press representative | Anne Sloper |
 | stage manager | Alan North |
 
 ## Orchestra

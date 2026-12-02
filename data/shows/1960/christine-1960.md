@@ -609,6 +609,9 @@ people:
       name: "Ben Frye"
       person_id: "9183"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "production stage manager"
       name: "Charles Atkin"
       person_id: "15912"
@@ -621,6 +624,15 @@ people:
     - role: "Stage Manager"
       name: "Fred Smith"
       person_id: "36639"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Press"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -834,11 +846,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Ben Frye |
-| Press | Ben Washer, Leo Stern |
-| Press Representative | Frank Goodman |
 | Producer | Martin B. Cohen, Oscar S Lerman |
 | associate producer | Ben Frye |
-| press representative | Ben Washer |
 | producer | Oscar S Lerman |
 | producer (in association with) | Walter Cohen |
 
@@ -846,8 +855,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press | Ben Washer, Leo Stern |
+| Press Representative | Frank Goodman |
 | Production Stage Manager | Charles Atkin |
 | Stage Manager | Fred Smith |
+| press representative | Ben Washer |
 | production stage manager | Charles Atkin |
 | stage manager | Fred Smith |
 

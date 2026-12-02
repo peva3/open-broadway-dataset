@@ -196,18 +196,57 @@ people:
       name: "Orrin Christy Jr."
       person_id: "86167"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "business manager"
+      name: "Alexander Holt"
+      person_id: "2640"
     - role: "stage manager"
       name: "Donald Bumgardner"
       person_id: "24187"
+    - role: "general manager"
+      name: "George Banyai"
+      person_id: "38339"
+    - role: "general press representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "company manager"
+      name: "Richard Grayson"
+      person_id: "92775"
     - role: "production stage manager"
       name: "Wade Miller"
       person_id: "108754"
+    - role: "press representative"
+      name: "Walter Alford"
+      person_id: "108912"
     - role: "Production Stage Manager"
       name: "Wade Miller"
       person_id: "108754"
     - role: "Stage Manager"
       name: "Donald Bumgardner"
       person_id: "24187"
+    - role: "General Manager"
+      name: "George Banyai"
+      person_id: "38339"
+    - role: "Business Manager"
+      name: "Alexander Holt"
+      person_id: "2640"
+    - role: "Company Manager"
+      name: "Richard Grayson"
+      person_id: "92775"
+    - role: "General Press Representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Associate"
+      name: "Mary Ward"
+      person_id: "76325"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -363,6 +402,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Claude Giroux, Orrin Christy Jr. |
+| assistant to the producers | Angelo Del Rossi |
+| producer | Orrin Christy Jr. |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | The Blaine Thompson Agency |
 | Business Manager | Alexander Holt |
 | Company Manager | Richard Grayson |
@@ -370,22 +417,14 @@ No guest appearances recorded.
 | General Press Representative | John Springer Associates |
 | Press Associate | Mary Ward |
 | Press Representative | Walter Alford |
-| Producer | Claude Giroux, Orrin Christy Jr. |
+| Production Stage Manager | Wade Miller |
+| Stage Manager | Donald Bumgardner |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant to the producers | Angelo Del Rossi |
 | business manager | Alexander Holt |
 | company manager | Richard Grayson |
 | general manager | George Banyai |
 | general press representative | John Springer Associates |
 | press representative | Walter Alford |
-| producer | Orrin Christy Jr. |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Wade Miller |
-| Stage Manager | Donald Bumgardner |
 | production stage manager | Wade Miller |
 | stage manager | Donald Bumgardner |
 

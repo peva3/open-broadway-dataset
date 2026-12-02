@@ -209,12 +209,21 @@ people:
       name: "Catherine Ellis"
       person_id: "15364"
   crew:
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "production stage manager"
       name: "Susan Chase"
       person_id: "102056"
     - role: "Production Stage Manager"
       name: "Susan Chase"
       person_id: "102056"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -361,16 +370,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lee Solters, Milly Schoenbaum |
 | Producer | Catherine Ellis |
-| press representative | Lee Solters |
 | producer | Catherine Ellis |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lee Solters, Milly Schoenbaum |
 | Production Stage Manager | Susan Chase |
+| press representative | Lee Solters |
 | production stage manager | Susan Chase |
 
 ## Orchestra

@@ -194,9 +194,18 @@ people:
       name: "Guthrie McClintic"
       person_id: "42299"
   crew:
+    - role: "assistant press representative"
+      name: "Eleanor Flexner"
+      person_id: "29042"
+    - role: "press representative"
+      name: "Helen Deutsch"
+      person_id: "45129"
     - role: "assistant stage manager"
       name: "Jock Munro"
       person_id: "56179"
+    - role: "general manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
     - role: "stage manager"
       name: "William Richardson"
       person_id: "111392"
@@ -206,6 +215,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jock Munro"
       person_id: "56179"
+    - role: "General Manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
+    - role: "Press Representative"
+      name: "Helen Deutsch"
+      person_id: "45129"
+    - role: "Assistant Press Representative"
+      name: "Eleanor Flexner"
+      person_id: "29042"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -376,22 +394,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Eleanor Flexner |
-| General Manager | Stanley Gilkey |
-| Press Representative | Helen Deutsch |
 | Producer | Guthrie McClintic |
-| assistant press representative | Eleanor Flexner |
-| general manager | Stanley Gilkey |
-| press representative | Helen Deutsch |
 | producer | Guthrie McClintic |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Eleanor Flexner |
 | Assistant Stage Manager | Jock Munro |
+| General Manager | Stanley Gilkey |
+| Press Representative | Helen Deutsch |
 | Stage Manager | William Richardson |
+| assistant press representative | Eleanor Flexner |
 | assistant stage manager | Jock Munro |
+| general manager | Stanley Gilkey |
+| press representative | Helen Deutsch |
 | stage manager | William Richardson |
 
 ## Orchestra

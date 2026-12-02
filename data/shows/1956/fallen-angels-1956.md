@@ -133,18 +133,39 @@ people:
       name: "Richard Barr"
       person_id: "92496"
   crew:
+    - role: "press representative"
+      name: "David Lipsky"
+      person_id: "21997"
     - role: "stage manager"
       name: "Edmund Baylies"
       person_id: "27278"
+    - role: "company manager"
+      name: "Edward A Blatt"
+      person_id: "27635"
     - role: "assistant stage manager"
       name: "Jed Horner"
       person_id: "54128"
+    - role: "general press representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
     - role: "Stage Manager"
       name: "Edmund Baylies"
       person_id: "27278"
     - role: "Assistant Stage Manager"
       name: "Jed Horner"
       person_id: "54128"
+    - role: "Company Manager"
+      name: "Edward A Blatt"
+      person_id: "27635"
+    - role: "General Press Representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "David Shearer"
+      person_id: "pbp-davidshearer"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -302,14 +323,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward A Blatt |
-| General Press Representative | Phillip Bloom |
-| Press Representative | David Lipsky, David Shearer |
 | Producer | Charles Bowden, Richard Barr |
 | assistant to the producer | Melvin Parks |
-| company manager | Edward A Blatt |
-| general press representative | Phillip Bloom |
-| press representative | David Lipsky |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -317,8 +332,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jed Horner |
+| Company Manager | Edward A Blatt |
+| General Press Representative | Phillip Bloom |
+| Press Representative | David Lipsky, David Shearer |
 | Stage Manager | Edmund Baylies |
 | assistant stage manager | Jed Horner |
+| company manager | Edward A Blatt |
+| general press representative | Phillip Bloom |
+| press representative | David Lipsky |
 | stage manager | Edmund Baylies |
 
 ## Orchestra

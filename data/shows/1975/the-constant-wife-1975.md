@@ -206,12 +206,21 @@ people:
       name: "Arthur Cantor"
       person_id: "6901"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "David Taylor"
       person_id: "22335"
+    - role: "press representative"
+      name: "Gertrude Bromberg"
+      person_id: "40184"
     - role: "stage manager"
       name: "Joe Hill"
       person_id: "56345"
+    - role: "company manager"
+      name: "Marshall Young"
+      person_id: "75011"
     - role: "production manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -230,6 +239,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sigourney Weaver"
       person_id: "100233"
+    - role: "Company Manager"
+      name: "Marshall Young"
+      person_id: "75011"
+    - role: "Press Representative"
+      name: "Gertrude Bromberg"
+      person_id: "40184"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -399,13 +417,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Company Manager | Marshall Young |
-| Press Representative | Gertrude Bromberg |
 | Producer | Arthur Cantor |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Marshall Young |
-| press representative | Gertrude Bromberg |
 | producer | Arthur Cantor |
 | producer (by arrangement with) | Ltd. H.m. Tennent |
 
@@ -413,11 +425,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Sigourney Weaver |
+| Company Manager | Marshall Young |
+| Press Representative | Gertrude Bromberg |
 | Production Manager | Mitchell Erickson |
 | Production Stage Manager | David Taylor |
 | Stage Manager | Joe Hill |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Sigourney Weaver |
+| company manager | Marshall Young |
+| press representative | Gertrude Bromberg |
 | production manager | Mitchell Erickson |
 | production stage manager | David Taylor |
 | stage manager | Joe Hill |

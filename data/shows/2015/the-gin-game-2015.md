@@ -179,6 +179,9 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
     - role: "Props & Set Dressing"
       name: "Faye Armon-Troncoso"
       person_id: "pbp-fayearmontroncoso"
@@ -188,6 +191,27 @@ people:
     - role: "Stage Manager"
       name: "Morgan R Holbrook"
       person_id: "81807"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Company Manager"
+      name: "Jeff Klein"
+      person_id: "54190"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -435,13 +459,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
-| Company Manager | Jeff Klein |
-| General Manager | Bespoke Theatricals |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jim Byk, Kelly Guiod |
 | Producer | Bob Boyett, Eric Falkenstein, Ira Pittelman, Jamie deRoy, Jon Bierman, Marianne Mills, Ostar Productions, Philip Geier, Roy Furman, Ruth Hendel, Sanford Robertson, The Shubert Organization, Wendy Federman |
-| general manager | Bespoke Theatricals |
 | producer | Sanford Robertson |
 | producer (in association with) | Ron Simons |
 
@@ -449,9 +467,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Company Manager | Jeff Klein |
+| General Manager | Bespoke Theatricals |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jim Byk, Kelly Guiod |
 | Production Stage Manager | Jill Cordle |
 | Props & Set Dressing | Faye Armon-Troncoso |
 | Stage Manager | Morgan R Holbrook |
+| general manager | Bespoke Theatricals |
 
 ## Orchestra
 

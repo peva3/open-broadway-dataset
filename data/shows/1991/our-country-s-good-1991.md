@@ -290,18 +290,48 @@ people:
       name: "The Royal Court Theatre"
       person_id: "pbp-theroyalcourttheatre"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Barbara Reo"
       person_id: "8362"
     - role: "production stage manager"
       name: "Fredric H Orner"
       person_id: "37120"
+    - role: "general manager"
+      name: "Gindi Theatrical Management"
+      person_id: "40609"
+    - role: "casting"
+      name: "Julie Mossberg"
+      person_id: "61221"
     - role: "Production Stage Manager"
       name: "Fredric H Orner"
       person_id: "37120"
     - role: "Stage Manager"
       name: "Barbara Reo"
       person_id: "8362"
+    - role: "Casting"
+      name: "Julie Mossberg"
+      person_id: "61221"
+    - role: "Casting"
+      name: "Brian Chavanne"
+      person_id: "pbp-brianchavanne"
+    - role: "General Manager"
+      name: "Gindi Theatrical Management"
+      person_id: "40609"
+    - role: "Press Representative"
+      name: "Chris Boneau and Associates"
+      person_id: "pbp-chrisboneauandassociates"
+    - role: "Press Consultant"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -629,17 +659,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Casting | Brian Chavanne, Julie Mossberg |
-| General Manager | Gindi Theatrical Management |
 | Original Producer | Hartford Stage, The Royal Court Theatre |
-| Press Consultant | Adrian Bryan Brown |
-| Press Representative | Chris Boneau and Associates |
 | Producer | Diana Bliss, Frank Gero, Frederick Zollo, Karl Sydow, Ray Gaspard, Woji Gero |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Julie Mossberg |
-| general manager | Gindi Theatrical Management |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Frederick Zollo |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -647,8 +668,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Brian Chavanne, Julie Mossberg |
+| General Manager | Gindi Theatrical Management |
+| Press Consultant | Adrian Bryan Brown |
+| Press Representative | Chris Boneau and Associates |
 | Production Stage Manager | Fredric H Orner |
 | Stage Manager | Barbara Reo |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Julie Mossberg |
+| general manager | Gindi Theatrical Management |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Fredric H Orner |
 | stage manager | Barbara Reo |
 

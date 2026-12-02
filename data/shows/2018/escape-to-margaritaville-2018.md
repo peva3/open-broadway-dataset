@@ -577,6 +577,15 @@ people:
       name: "LaJolla Playhouse"
       person_id: "64469"
   crew:
+    - role: "casting"
+      name: "Rachel Hoffman CSA"
+      person_id: "90847"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Rachel Hoffman"
+      person_id: "90846"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -589,6 +598,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Janet Takami"
       person_id: "52955"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Manager"
+      name: "Lane Marsh"
+      person_id: "64572"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Company Manager"
+      name: "Katie Pope"
+      person_id: "62773"
+    - role: "Assistant Company Manager"
+      name: "Andrew Joy"
+      person_id: "pbp-andrewjoy"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Sammy Wolfin"
+      person_id: "pbp-sammywolfin"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing Direction"
+      name: "Bond Theatrical Group"
+      person_id: "pbp-bondtheatricalgroup"
     - role: "Production Stage Manager"
       name: "Megan Schneid"
       person_id: "77973"
@@ -982,27 +1027,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Andrew Joy |
-| Casting | Rachel Hoffman, Telsey + Company |
-| Company Manager | Katie Pope |
 | Executive Producer | Grove Entertainment |
-| General Manager | Allan Williams, Foresight Theatrical, Lane Marsh |
-| General Press Representative | DKC/O&amp;M |
-| Marketing Direction | Bond Theatrical Group |
-| Press Representative | Aaron Meier, Michael Jorgensen, Rick Miramontez, Sammy Wolfin |
 | Producer | A.C. Orange International, Anita Waxman, Arlene Scanlan &amp; Witzend Productions, Frank Marshall, Grove Entertainment, Independent Presenters Network/Albert Nocciolino, JAM Theatricals, James L Nederlander, Jeffrey A. Sine, Jeremiah J. Harris &amp; Darren P. Deverna, John H. Tyson, John Morgan, Kevin Kinsella, LaJolla Playhouse, Latitude Link, Linda G. Scott, Rich Entertainment Group, Roy Furman, Seahenry Productions &amp; Skolnick•Dagen, Terry Allen Kramer, The Shubert Organization, Universal Music Group &amp; Scott Landis |
-| casting | Rachel Hoffman CSA |
 | producer | Beth Williams |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Andrew Joy |
 | Assistant Stage Manager | Janet Takami |
+| Casting | Rachel Hoffman, Telsey + Company |
+| Company Manager | Katie Pope |
+| General Manager | Allan Williams, Foresight Theatrical, Lane Marsh |
+| General Press Representative | DKC/O&amp;M |
+| Marketing Direction | Bond Theatrical Group |
+| Press Representative | Aaron Meier, Michael Jorgensen, Rick Miramontez, Sammy Wolfin |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Kim Vernace, Megan Schneid |
 | Stage Manager | Martha Donaldson, Megan Schneid |
+| casting | Rachel Hoffman CSA |
 
 ## Orchestra
 

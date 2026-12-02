@@ -121,15 +121,33 @@ people:
     - role: "stage manager"
       name: "Elmer Brown"
       person_id: "30147"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "production stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "general manager"
+      name: "Paul Vroom"
+      person_id: "88067"
     - role: "Production Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
     - role: "Stage Manager"
       name: "Elmer Brown"
       person_id: "30147"
+    - role: "General Manager"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -281,21 +299,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Paul Vroom |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Harvey B Sabinson |
 | Producer | Fred F Finklehoffe, Richard W Krakauer |
-| general manager | Paul Vroom |
-| general press representative | Karl Bernstein |
-| press representative | Harvey B Sabinson |
 | producer | Richard W Krakauer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Paul Vroom |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson |
 | Production Stage Manager | Herman Shapiro |
 | Stage Manager | Elmer Brown |
+| general manager | Paul Vroom |
+| general press representative | Karl Bernstein |
+| press representative | Harvey B Sabinson |
 | production stage manager | Herman Shapiro |
 | stage manager | Elmer Brown |
 

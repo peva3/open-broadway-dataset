@@ -331,9 +331,21 @@ people:
     - role: "assistant stage manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "company manager"
+      name: "Mala Mosher"
+      person_id: "71736"
+    - role: "press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
     - role: "stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -343,6 +355,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "Casting Associate"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Company Manager"
+      name: "Mala Yee Mosher"
+      person_id: "pbp-malayeemosher"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -670,27 +697,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Casting Associate | Cindy Tolan |
-| Company Manager | Mala Yee Mosher |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Philip Rinaldi |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| company manager | Mala Mosher |
-| lct general manager | Steven C Callahan |
-| press representative | Philip Rinaldi |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
 | Assistant Stage Manager | Lisa Iacucci |
+| Casting Associate | Cindy Tolan |
+| Company Manager | Mala Yee Mosher |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Roy Harris |
+| advertising | Russek Advertising |
 | assistant stage manager | Lisa Iacucci |
+| company manager | Mala Mosher |
+| lct general manager | Steven C Callahan |
 | lct production manager | Jeff Hamlin |
+| press representative | Philip Rinaldi |
 | stage manager | Roy Harris |
 
 ## Orchestra

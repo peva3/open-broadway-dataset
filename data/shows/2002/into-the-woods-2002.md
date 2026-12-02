@@ -606,18 +606,81 @@ people:
       name: "Lauren Mitchell"
       person_id: "65083"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "company manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
     - role: "stage manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "assistant company manager"
+      name: "Matthew Aibel"
+      person_id: "76653"
+    - role: "general manager"
+      name: "Robert C Strickstein"
+      person_id: "93838"
     - role: "assistant stage manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "press associate"
+      name: "Susanne Tighe"
+      person_id: "102256"
     - role: "Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
     - role: "Assistant Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "Robert C Strickstein"
+      person_id: "93838"
+    - role: "General Manager"
+      name: "Sally Campbell Morse"
+      person_id: "97900"
+    - role: "Company Manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "Assistant Company Manager"
+      name: "Matthew Aibel"
+      person_id: "76653"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Associate"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Associate"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
@@ -1167,7 +1230,7 @@ awards:
     result: "nominated"
     recipient: "Vanessa Williams"
     recipient_type: "person"
-    person_id: "106717"
+    person_id: "106718"
     productions:
       - "Into the Woods"
     production_ids:
@@ -1526,38 +1589,38 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Matthew Aibel |
 | Associate Producer | Lauren Mitchell |
-| Casting | Jim Carnahan |
-| Company Manager | Kimberly Kelley |
 | Executive Producer | Dodger Management Group |
-| General Manager | Robert C Strickstein, Sally Campbell Morse |
-| Marketing | Dodger Marketing |
-| Marketing Consultant | Margery Singer |
-| Press Associate | Amy Jacobs, Juliana Hannett, Susanne Tighe |
-| Press Representative | Aperture Public Relations |
 | Producer | Joop Van+Den+Ende, Stage Holding, The+Dodgers, TheatreDreams, Inc. |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Matthew Aibel |
 | associate producer | Lauren Mitchell |
-| casting | Jim Carnahan |
-| company manager | Kimberly Kelley |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Robert C Strickstein |
-| marketing | Dodger Marketing |
-| marketing consultant | Margery Singer |
-| press associate | Susanne Tighe |
-| press representative | Boneau  Bryan Brown |
 | producer | Joop Van+Den+Ende |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Matthew Aibel |
 | Assistant Stage Manager | Scott Taylor Rollison |
+| Casting | Jim Carnahan |
+| Company Manager | Kimberly Kelley |
+| General Manager | Robert C Strickstein, Sally Campbell Morse |
+| Marketing | Dodger Marketing |
+| Marketing Consultant | Margery Singer |
+| Press Associate | Amy Jacobs, Juliana Hannett, Susanne Tighe |
+| Press Representative | Aperture Public Relations |
 | Stage Manager | David Hyslop, Lisa Dawn Cave |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Matthew Aibel |
 | assistant stage manager | Scott Taylor Rollison |
+| casting | Jim Carnahan |
+| company manager | Kimberly Kelley |
+| general manager | Robert C Strickstein |
+| marketing | Dodger Marketing |
+| marketing consultant | Margery Singer |
+| press associate | Susanne Tighe |
+| press representative | Boneau  Bryan Brown |
 | stage manager | Lisa Dawn Cave |
 
 ## Orchestra

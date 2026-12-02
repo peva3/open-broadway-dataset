@@ -349,9 +349,15 @@ people:
     - role: "stage manager"
       name: "Archie Thomson"
       person_id: "6488"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Stage Manager"
       name: "Archie Thomson"
       person_id: "6488"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -519,9 +525,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Richard Maney |
 | Producer | Gertrude Macy, Stanley Gilkey |
-| press representative | Richard Maney |
 | producer | Gertrude Macy |
 | producer (by arrangement with) | Robert F Cutler |
 
@@ -529,7 +533,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Richard Maney |
 | Stage Manager | Archie Thomson |
+| press representative | Richard Maney |
 | stage manager | Archie Thomson |
 
 ## Orchestra

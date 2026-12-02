@@ -282,18 +282,63 @@ people:
       name: "Jayne Baron Sherman"
       person_id: "pbp-jaynebaronsherman"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
     - role: "stage manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "press representative"
+      name: "OM Co"
+      person_id: "85590"
+    - role: "company manager"
+      name: "Ron Gubin"
+      person_id: "95629"
+    - role: "marketing"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
     - role: "Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Ron Gubin"
+      person_id: "95629"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Press Representative"
+      name: "Sam Corbett"
+      person_id: "pbp-samcorbett"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Advertising & New Media Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -764,20 +809,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & New Media Marketing | Serino Coyne |
-| Casting | Telsey + Company |
 | Co-Producer | Alexander Fraser, Gregory Rae, Jayne Baron Sherman |
-| Company Manager | Ron Gubin |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | DKC/O&amp;M |
-| Marketing | Serino Coyne |
-| Press Representative | Andy Snyder, Molly Barnett, Rick Miramontez, Sam Corbett |
 | Producer | Daryl Roth, Martian Entertainment, Paul Boskind |
-| casting | Telsey + Company |
-| company manager | Ron Gubin |
-| general manager | Ltd. 101 Productions |
-| marketing | Inc. Serino Coyne |
-| press representative | OM Co |
 | producer | Daryl Roth |
 | producer (in association with) | Gregory Rae |
 
@@ -785,8 +818,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & New Media Marketing | Serino Coyne |
+| Casting | Telsey + Company |
+| Company Manager | Ron Gubin |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | Serino Coyne |
+| Press Representative | Andy Snyder, Molly Barnett, Rick Miramontez, Sam Corbett |
 | Production Stage Manager | Karen Armstrong |
 | Stage Manager | Matthew Farrell |
+| casting | Telsey + Company |
+| company manager | Ron Gubin |
+| general manager | Ltd. 101 Productions |
+| marketing | Inc. Serino Coyne |
+| press representative | OM Co |
 | production stage manager | Karen Armstrong |
 | stage manager | Matthew Farrell |
 

@@ -364,12 +364,18 @@ people:
       name: "The Chekhov Theater Players"
       person_id: "pbp-thechekhovtheaterplayers"
   crew:
+    - role: "company manager"
+      name: "Harry Essex"
+      person_id: "43945"
     - role: "assistant stage manager"
       name: "Jacqueline Paige"
       person_id: "50978"
     - role: "stage manager"
       name: "John Cornell"
       person_id: "57168"
+    - role: "press representative"
+      name: "Joseph Heidt"
+      person_id: "59664"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -545,8 +551,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Michael Chekhov, The Chekhov Theater Players |
-| company manager | Harry Essex |
-| press representative | Joseph Heidt |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -554,6 +558,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | assistant stage manager | Jacqueline Paige |
+| company manager | Harry Essex |
+| press representative | Joseph Heidt |
 | stage manager | John Cornell |
 
 ## Orchestra

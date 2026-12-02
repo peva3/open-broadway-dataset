@@ -152,6 +152,9 @@ people:
       name: "Carol Molus"
       person_id: "14784"
   crew:
+    - role: "general manager"
+      name: "Niko Companies"
+      person_id: "84857"
     - role: "Wardrobe Stylist"
       name: "James Brown III"
       person_id: "51260"
@@ -164,6 +167,27 @@ people:
     - role: "Stage Manager"
       name: "Joel Andrew Cote"
       person_id: "pbp-joelandrewcote"
+    - role: "General Manager"
+      name: "Jeffrey Chrzczon"
+      person_id: "54282"
+    - role: "Company Manager"
+      name: "Jesse White"
+      person_id: "55135"
+    - role: "General Press Representative"
+      name: "David Gersten &amp; Associates"
+      person_id: "pbp-davidgerstenampassociates"
+    - role: "Press Representative"
+      name: "Daniel DeMello"
+      person_id: "pbp-danieldemello"
+    - role: "Press Representative"
+      name: "David Gersten"
+      person_id: "21766"
+    - role: "Advertising"
+      name: "DR Advertising"
+      person_id: "pbp-dradvertising"
+    - role: "Marketing"
+      name: "Blue Vista 725"
+      person_id: "pbp-bluevista725"
   orchestra:
     - instrument: "Piano"
       performer: "Jonathan Tessero"
@@ -360,26 +384,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | DR Advertising |
 | Associate Producer | Carol Molus, Mike Molus |
-| Company Manager | Jesse White |
-| General Manager | Jeffrey Chrzczon |
-| General Press Representative | David Gersten &amp; Associates |
-| Marketing | Blue Vista 725 |
-| Press Representative | Daniel DeMello, David Gersten |
 | Producer | Chart Breakers Live!, Jeffrey Chrzczon, Michael J. Guccione |
 | associate producer | Carol Molus |
-| general manager | Niko Companies |
 | producer | Chart Breakers Live! |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | DR Advertising |
+| Company Manager | Jesse White |
+| General Manager | Jeffrey Chrzczon |
+| General Press Representative | David Gersten &amp; Associates |
+| Marketing | Blue Vista 725 |
+| Press Representative | Daniel DeMello, David Gersten |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | C Randall White |
 | Stage Manager | Joel Andrew Cote |
 | Wardrobe Stylist | James Brown III |
+| general manager | Niko Companies |
 
 ## Orchestra
 

@@ -91,7 +91,8 @@ def test_department_classification():
     assert department("orchestrator") == "music"
     assert department("violin i") == "orchestra"
     assert department("director (staging)") == "direction"
-    assert department("press representative") == "production"
+    assert department("press representative") == "crew"
+    assert department("producer") == "production"
     assert department("production stage manager") in {"crew", "production"}
     assert department("swing keyboards") == "understudies"
     assert department("something nobody has seen") == "other"

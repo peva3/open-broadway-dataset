@@ -244,15 +244,66 @@ people:
       name: "ABC, Inc."
       person_id: "pbp-abcinc"
   crew:
+    - role: "general manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "casting (additional casting)"
+      name: "Ilene Starger"
+      person_id: "48133"
+    - role: "press representative"
+      name: "John Wimbs"
+      person_id: "58846"
     - role: "production stage manager"
       name: "Leila Knox"
       person_id: "65846"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Leila Knox"
       person_id: "65846"
     - role: "Assistant Stage Manager"
       name: "Anthony Detrano"
       person_id: "pbp-anthonydetrano"
+    - role: "Additional Casting"
+      name: "Ilene Starger"
+      person_id: "48133"
+    - role: "General Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "John Wimbs"
+      person_id: "58846"
+    - role: "Marketing"
+      name: "Nancy Richards"
+      person_id: "83579"
+    - role: "Marketing"
+      name: "Ari David Ackerman"
+      person_id: "pbp-aridavidackerman"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Shubert Organization Creative Projects Director"
       performer: "D.S. Moynihan"
@@ -822,27 +873,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | Ilene Starger |
-| Advertising | SpotCo |
-| Company Manager | Bruce Klinger |
-| General Manager | Albert Poland |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Marketing | Ari David Ackerman, Nancy Richards |
-| Press Representative | Don Summa, Jim Byk, John Wimbs, Richard Kornberg, Tom D'Ambrosio |
 | Producer | ABC, Inc., Chase Mishkin, Ostar Productions, The Shubert Organization |
-| advertising | Inc. Spotco |
-| casting (additional casting) | Ilene Starger |
-| company manager | Bruce Klinger |
-| general manager | Albert Poland |
-| press representative | John Wimbs |
 | producer | The Shubert Organization |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Ilene Starger |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Anthony Detrano |
+| Company Manager | Bruce Klinger |
+| General Manager | Albert Poland |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | Ari David Ackerman, Nancy Richards |
+| Press Representative | Don Summa, Jim Byk, John Wimbs, Richard Kornberg, Tom D'Ambrosio |
 | Production Stage Manager | Leila Knox |
+| advertising | Inc. Spotco |
+| casting (additional casting) | Ilene Starger |
+| company manager | Bruce Klinger |
+| general manager | Albert Poland |
+| press representative | John Wimbs |
 | production stage manager | Leila Knox |
 
 ## Orchestra

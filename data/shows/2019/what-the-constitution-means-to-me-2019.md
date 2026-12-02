@@ -217,12 +217,42 @@ people:
       name: "Daniel Rakowski"
       person_id: "21048"
   crew:
+    - role: "Casting"
+      name: "Taylor Williams"
+      person_id: "103146"
     - role: "Production Stage Manager"
       name: "Arabella Powell"
       person_id: "6431"
     - role: "Stage Manager"
       name: "Terri K. Kohler"
       person_id: "pbp-terrikkohler"
+    - role: "General Manager - Second Stage"
+      name: "Sara Danielsen"
+      person_id: "pbp-saradanielsen"
+    - role: "Associate General Manager"
+      name: "Danielle Karliner Naish"
+      person_id: "pbp-daniellekarlinernaish"
+    - role: "Company Manager"
+      name: "Margaret Skoglund"
+      person_id: "pbp-margaretskoglund"
+    - role: "General Press Representative"
+      name: "Print Shop PR"
+      person_id: "pbp-printshoppr"
+    - role: "Press Representative"
+      name: "Liz Lombardi"
+      person_id: "pbp-lizlombardi"
+    - role: "Press Representative"
+      name: "Sarah Sgro"
+      person_id: "pbp-sarahsgro"
+    - role: "Press Representative"
+      name: "Claire Wojciechowski"
+      person_id: "pbp-clairewojciechowski"
+    - role: "Press Representative"
+      name: "Nicole Capatasto"
+      person_id: "pbp-nicolecapatasto"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
     - role: "Production Stage Manager"
       name: "Terri K. Kohler"
       person_id: "pbp-terrikkohler"
@@ -623,13 +653,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate General Manager | Danielle Karliner Naish |
 | Associate Producer | Daniel Rakowski, SL Theatricals |
-| Casting | Taylor Williams |
-| Company Manager | Margaret Skoglund |
-| General Manager - Second Stage | Sara Danielsen |
-| General Press Representative | Print Shop PR |
-| Press Representative | Claire Wojciechowski, Liz Lombardi, Matt Ross, Nicole Capatasto, Sarah Sgro |
 | Producer | Aaron Glick, Clubbed Thumb, Cornice Productions, Diana DiMenna, Jana Shea/Maley-Stolbun-Sussman, Jenna Segal/Catherine Markowitz, Lassen Wyse Balsam, Level Forward, Madeleine Foster Bersin, Matt Ross, Myla Lerner/Jon Bierman, Nederlander Presentations/Kate Lear, New York Theatre Workshop, Rebecca Gold/Jose Antonio Vargas, True Love Productions |
 | associate producer | SL Theatricals |
 | producer | Jose Antonio Vargas |
@@ -638,6 +662,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate General Manager | Danielle Karliner Naish |
+| Casting | Taylor Williams |
+| Company Manager | Margaret Skoglund |
+| General Manager - Second Stage | Sara Danielsen |
+| General Press Representative | Print Shop PR |
+| Press Representative | Claire Wojciechowski, Liz Lombardi, Matt Ross, Nicole Capatasto, Sarah Sgro |
 | Production Stage Manager | Arabella Powell, Terri K. Kohler |
 | Stage Manager | Noah Silva, Terri K. Kohler |
 

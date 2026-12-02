@@ -382,12 +382,36 @@ people:
       name: "Kevin Emrick"
       person_id: "63635"
   crew:
+    - role: "general manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
     - role: "Production Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
     - role: "Stage Manager"
       name: "Paul J Smith"
       person_id: "87714"
+    - role: "Company Manager"
+      name: "Carol M. Oune"
+      person_id: "pbp-carolmoune"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Website Design & Online Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Alto Sax, Clarinet, Bass Clarinet"
       performer: "Hideaki Aomori"
@@ -657,23 +681,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Kevin Emrick |
-| Company Manager | Carol M. Oune |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Christine Olver, Susanne Tighe |
 | Producer | Carl Moellenberg, Jon B Platt, Nederlander Presentations Inc, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Stuart Thompson, The Araca Group, TulchinBartner Productions, Zeilinger Productions |
-| Website Design & Online Marketing | SpotCo |
 | associate producer | Kevin Emrick |
-| general manager | Stuart Thompson Productions |
 | producer | Scott Zeilinger |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Carol M. Oune |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Christine Olver, Susanne Tighe |
 | Production Stage Manager | Lisa Dawn Cave |
 | Stage Manager | Paul J Smith |
+| Website Design & Online Marketing | SpotCo |
+| general manager | Stuart Thompson Productions |
 
 ## Orchestra
 

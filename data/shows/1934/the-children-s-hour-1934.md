@@ -163,12 +163,24 @@ people:
     - role: "assistant stage manager"
       name: "Jack Tyler"
       person_id: "50714"
+    - role: "business manager"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Stage Manager"
       name: "Harry Cooke"
       person_id: "43856"
     - role: "Assistant Stage Manager"
       name: "Jack Tyler"
       person_id: "50714"
+    - role: "Business Manager"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -313,19 +325,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Kermit Bloomgarden |
-| Press Representative | Richard Maney |
 | Producer | Herman Shumlin |
-| business manager | Kermit Bloomgarden |
-| press representative | Richard Maney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jack Tyler |
+| Business Manager | Kermit Bloomgarden |
+| Press Representative | Richard Maney |
 | Stage Manager | Harry Cooke |
 | assistant stage manager | Jack Tyler |
+| business manager | Kermit Bloomgarden |
+| press representative | Richard Maney |
 | stage manager | Harry M Cooke |
 
 ## Orchestra

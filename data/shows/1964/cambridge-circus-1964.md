@@ -135,12 +135,21 @@ people:
       name: "David Black"
       person_id: "21551"
   crew:
+    - role: "press representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
     - role: "production stage manager"
       name: "Robert Linden"
       person_id: "94425"
     - role: "Production Stage Manager"
       name: "Robert Linden"
       person_id: "94425"
+    - role: "Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
+    - role: "Press Representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -284,9 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Martin Feinstein, Michael Sweeley |
 | Producer | David Black, S Hurok |
-| press representative | Michael Sweeley |
 | producer | S Hurok |
 | producer (in association with) | Jay Julien |
 
@@ -294,7 +301,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Martin Feinstein, Michael Sweeley |
 | Production Stage Manager | Robert Linden |
+| press representative | Michael Sweeley |
 | production stage manager | Robert Linden |
 
 ## Orchestra

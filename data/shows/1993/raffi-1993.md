@@ -233,7 +233,13 @@ people:
     - role: "Producer"
       name: "Lee Moskof"
       person_id: "65686"
-  crew: []
+  crew:
+    - role: "Broadway General Manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "General Manager, Troubadour Records"
+      name: "Lynne Partridge"
+      person_id: "pbp-lynnepartridge"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -277,7 +283,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -381,15 +386,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Broadway General Manager | Peter T Kulok |
 | Executive Producer, Video and Album | Phil Ramone |
-| General Manager, Troubadour Records | Lynne Partridge |
 | Producer | John Love, Lee Moskof, New Vision Communications |
 | producer | Lee Moskof |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Broadway General Manager | Peter T Kulok |
+| General Manager, Troubadour Records | Lynne Partridge |
 
 ## Orchestra
 
@@ -427,7 +433,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

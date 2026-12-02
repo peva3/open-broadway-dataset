@@ -196,18 +196,33 @@ people:
       name: "Robert M Newsom"
       person_id: "94472"
   crew:
+    - role: "press representative"
+      name: "Fred Weterick"
+      person_id: "36711"
     - role: "stage manager"
       name: "Ian Cadenhead"
       person_id: "47901"
     - role: "production stage manager"
       name: "James S Gelb"
       person_id: "52116"
+    - role: "general manager"
+      name: "Paul Vroom"
+      person_id: "88067"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
     - role: "Stage Manager"
       name: "Ian Cadenhead"
       person_id: "47901"
+    - role: "General Manager"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Fred Weterick"
+      person_id: "36711"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -374,19 +389,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Robert M Newsom |
-| General Manager | Paul Vroom |
-| Press Representative | David Lipsky, Fred Weterick |
 | Producer | Buff Cobb, Burry Fredrik, Paul Vroom |
 | associate producer | Robert M Newsom |
-| general manager | Paul Vroom |
-| press representative | Fred Weterick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Paul Vroom |
+| Press Representative | David Lipsky, Fred Weterick |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Ian Cadenhead |
+| general manager | Paul Vroom |
+| press representative | Fred Weterick |
 | production stage manager | James S Gelb |
 | stage manager | Ian Cadenhead |
 

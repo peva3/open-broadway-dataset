@@ -291,6 +291,9 @@ people:
       name: "New York Theatre Workshop"
       person_id: "pbp-newyorktheatreworkshop"
   crew:
+    - role: "Casting"
+      name: "Taylor Williams"
+      person_id: "103146"
     - role: "Production Stage Manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
@@ -300,6 +303,36 @@ people:
     - role: "Production Properties"
       name: "Samantha Shoffner"
       person_id: "pbp-samanthashoffner"
+    - role: "Associate General Manager"
+      name: "Andrew Joy"
+      person_id: "pbp-andrewjoy"
+    - role: "Associate General Manager"
+      name: "Lisa Guzman"
+      person_id: "pbp-lisaguzman"
+    - role: "Company Manager"
+      name: "Brian Tucker"
+      person_id: "pbp-briantucker"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Public Relations and Strategic Marketing"
+      name: "The Chamber Group"
+      person_id: "pbp-thechambergroup"
+    - role: "Marketing Consultant"
+      name: "Damien Hewitt"
+      person_id: "pbp-damienhewitt"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -818,24 +851,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
-| Associate General Manager | Andrew Joy, Lisa Guzman |
-| Casting | Taylor Williams |
 | Co-Producer | Blair Russell, Carlin Katler Productions, Cohen Hopkins Productions, Jeremy O Harris, Roth-Manella Productions, Salman Al-Rashid, Shooting Star Productions, Sing Out, Louise! Productions, Thomas Laub, WEB Productions |
-| Company Manager | Brian Tucker |
 | Executive Producer | Mark Shacket, New York Theatre Workshop |
-| General Press Representative | DKC/O&amp;M |
-| Marketing Consultant | Damien Hewitt |
-| Press Representative | Aaron Meier, Briana Sanchez, Rick Miramontez |
 | Producer | Level Forward, Nine Stories, Seaview, Troy Carter |
-| Public Relations and Strategic Marketing | The Chamber Group |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Associate General Manager | Andrew Joy, Lisa Guzman |
+| Casting | Taylor Williams |
+| Company Manager | Brian Tucker |
+| General Press Representative | DKC/O&amp;M |
+| Marketing Consultant | Damien Hewitt |
+| Press Representative | Aaron Meier, Briana Sanchez, Rick Miramontez |
 | Production Properties | Samantha Shoffner |
 | Production Stage Manager | Gwendolyn M Gilliam |
+| Public Relations and Strategic Marketing | The Chamber Group |
 | Stage Manager | Jhanaë K-C Bonnick |
 
 ## Orchestra

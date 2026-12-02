@@ -163,18 +163,48 @@ people:
       name: "Seattle Repertory Theatre"
       person_id: "99181"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "press representative"
+      name: "David Roggensack"
+      person_id: "22206"
     - role: "production stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
     - role: "stage manager"
       name: "Tammy Taylor"
       person_id: "103023"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "Production Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
     - role: "Stage Manager"
       name: "Tammy Taylor"
       person_id: "103023"
+    - role: "Casting"
+      name: "Lyons/ Isaacson"
+      person_id: "pbp-lyonsisaacson"
+    - role: "General Manager"
+      name: "Kingwill &amp; Goossen, Inc."
+      person_id: "pbp-kingwillampgoosseninc"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -459,18 +489,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Golden Group |
-| Casting | Lyons/ Isaacson |
-| General Manager | Kingwill &amp; Goossen, Inc. |
-| General Press Representative | David Powers |
 | Original Producer | Manhattan+Theatre+Club, Seattle Repertory Theatre |
-| Press Representative | David Roggensack |
 | Producer | Jessica Levy |
-| advertising | The Golden Group |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | David Powers |
-| press representative | David Roggensack |
 | producer | Jessica Levy |
 | producer (original producer) | Seattle Repertory Theatre |
 
@@ -478,8 +498,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Lyons/ Isaacson |
+| General Manager | Kingwill &amp; Goossen, Inc. |
+| General Press Representative | David Powers |
+| Press Representative | David Roggensack |
 | Production Stage Manager | Pat Sosnow |
 | Stage Manager | Tammy Taylor |
+| advertising | The Golden Group |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | David Powers |
+| press representative | David Roggensack |
 | production stage manager | Pat Sosnow |
 | stage manager | Tammy Taylor |
 

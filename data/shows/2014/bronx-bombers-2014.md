@@ -260,12 +260,51 @@ people:
       name: "Quinvita Enterprises LLC"
       person_id: "pbp-quinvitaenterprisesllc"
   crew:
+    - role: "general manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Adam John Hunter"
       person_id: "794"
     - role: "Stage Manager"
       name: "Kelly Glasow"
       person_id: "pbp-kellyglasow"
+    - role: "Casting"
+      name: "Stephanie Klapper"
+      person_id: "101145"
+    - role: "Company Manager"
+      name: "James Viggiano"
+      person_id: "52246"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Michelle Bergmann"
+      person_id: "pbp-michellebergmann"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Layne McNish"
+      person_id: "pbp-laynemcnish"
+    - role: "Marketing Coordinator"
+      name: "Marissa Stoll"
+      person_id: "pbp-marissastoll"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "General Manager, Circle in the Square"
+      name: "Susan Frankel"
+      person_id: "pbp-susanfrankel"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -468,6 +507,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Fran Kirmser, Quinvita Enterprises LLC, Tony Ponturo |
+| producer | Primary Stages |
+| producer (in association with) | The New York Yankees |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising & Marketing | SpotCo |
 | Casting | Stephanie Klapper |
 | Company Manager | James Viggiano |
@@ -476,18 +523,10 @@ No guest appearances recorded.
 | Interactive Marketing | Situation Interactive |
 | Marketing Coordinator | Marissa Stoll |
 | Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann |
-| Producer | Fran Kirmser, Quinvita Enterprises LLC, Tony Ponturo |
-| general manager | RichardsCliman Inc |
-| general manager richards / climan, inc. | Tamar Climan |
-| producer | Primary Stages |
-| producer (in association with) | The New York Yankees |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
 | Production Stage Manager | Adam John Hunter |
 | Stage Manager | Kelly Glasow |
+| general manager | RichardsCliman Inc |
+| general manager richards / climan, inc. | Tamar Climan |
 
 ## Orchestra
 

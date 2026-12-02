@@ -401,12 +401,24 @@ people:
       name: "Folger Theatre Group"
       person_id: "pbp-folgertheatregroup"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Ellen Raphael"
       person_id: "29991"
     - role: "production stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
     - role: "assistant stage manager"
       name: "Scott Waara"
       person_id: "99076"
@@ -419,6 +431,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Scott Waara"
       person_id: "99076"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Weiler / Miller Associates"
+      person_id: "pbp-weilermillerassociates"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -663,16 +687,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Johnson Liff Associates |
-| General Manager | Weiler / Miller Associates |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Original Producer | Folger Theatre Group |
 | Producer | Liniva Productions, Inc., RLM Productions, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Johnson Liff Associates |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Inc. Liniva Productions |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -680,10 +696,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Scott Waara |
+| Casting | Johnson Liff Associates |
+| General Manager | Weiler / Miller Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Jim Woolley |
 | Stage Manager | Ellen Raphael |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Scott Waara |
+| casting | Johnson Liff Associates |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Jim Woolley |
 | stage manager | Ellen Raphael |
 

@@ -201,6 +201,9 @@ people:
       name: "Tom Mallow"
       person_id: "105496"
   crew:
+    - role: "press representative"
+      name: "Max Gendel"
+      person_id: "77334"
     - role: "stage manager"
       name: "Robert Bruce Holley"
       person_id: "93812"
@@ -213,6 +216,12 @@ people:
     - role: "Stage Manager"
       name: "Robert Bruce Holley"
       person_id: "93812"
+    - role: "Company Manager"
+      name: "Marshall Young"
+      person_id: "75011"
+    - role: "Press Representative"
+      name: "Max Gendel"
+      person_id: "77334"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -354,10 +363,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Marshall Young |
-| Press Representative | Max Gendel |
 | Producer | Tom Mallow |
-| press representative | Max Gendel |
 | producer | Tom Mallow |
 | producer (by arrangement with) | John Gale |
 
@@ -365,8 +371,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Marshall Young |
+| Press Representative | Max Gendel |
 | Production Stage Manager | Roger Franklin |
 | Stage Manager | Robert Bruce Holley |
+| press representative | Max Gendel |
 | production stage manager | Roger Franklin |
 | stage manager | Robert Bruce Holley |
 

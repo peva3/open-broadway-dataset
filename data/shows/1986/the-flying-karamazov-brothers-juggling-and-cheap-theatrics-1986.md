@@ -124,12 +124,54 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "casting"
+      name: "Billy Hopkins"
+      person_id: "11537"
+    - role: "company manager"
+      name: "Bridget Jennings"
+      person_id: "12985"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "lct general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "press representative (fkb staff)"
+      name: "Stephen Adler"
+      person_id: "101186"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "marketing"
+      name: "Ziff Marketing"
+      person_id: "112590"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "Casting"
+      name: "Billy Hopkins"
+      person_id: "11537"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Company Manager"
+      name: "Bridget Jennings"
+      person_id: "12985"
+    - role: "Press Representative (FKB Staff)"
+      name: "Stephen R Adler"
+      person_id: "101376"
+    - role: "LCT General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Marketing"
+      name: "Ziff Marketing"
+      person_id: "112590"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -262,29 +304,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Casting | Billy Hopkins |
-| Company Manager | Bridget Jennings |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Representative | Merle Debuskey |
-| Marketing | Ziff Marketing |
-| Press Representative (FKB Staff) | Stephen R Adler |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| casting | Billy Hopkins |
-| company manager | Bridget Jennings |
-| lct general manager | Steven C Callahan |
-| lct general press representative | Merle Debuskey |
-| marketing | Ziff Marketing |
-| press representative (fkb staff) | Stephen Adler |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting | Billy Hopkins |
+| Company Manager | Bridget Jennings |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
+| Marketing | Ziff Marketing |
+| Press Representative (FKB Staff) | Stephen R Adler |
+| advertising | Russek Advertising |
+| casting | Billy Hopkins |
+| company manager | Bridget Jennings |
+| lct general manager | Steven C Callahan |
+| lct general press representative | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
+| marketing | Ziff Marketing |
+| press representative (fkb staff) | Stephen Adler |
 
 ## Orchestra
 

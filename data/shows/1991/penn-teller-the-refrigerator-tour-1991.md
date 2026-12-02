@@ -113,15 +113,42 @@ people:
     - role: "production stage manager"
       name: "Cathy B Blaser"
       person_id: "15512"
+    - role: "general press representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "company manager"
+      name: "Kim Sellon"
+      person_id: "63820"
     - role: "stage manager"
       name: "Marilyn Helinek"
       person_id: "73842"
+    - role: "general manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Cathy B Blaser"
       person_id: "15512"
     - role: "Stage Manager"
       name: "Marilyn Helinek"
       person_id: "73842"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "Company Manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "General Press Representative"
+      name: "Chris Boneau and Associates"
+      person_id: "pbp-chrisboneauandassociates"
+    - role: "General Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -318,25 +345,25 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Marc Routh |
-| Company Manager | Kim Sellon |
-| General Manager | Richard Frankel Productions |
-| General Press Representative | Chris Boneau and Associates, Jackie Green |
 | Producer | Richard Frankel, Steven Baruch, Tom Viertel |
-| advertising | Inc. Serino Coyne |
 | associate producer | Marc Routh |
-| company manager | Kim Sellon |
-| general manager | Richard Frankel Productions |
-| general press representative | Jackie Green |
 | producer | Thomas Viertel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Kim Sellon |
+| General Manager | Richard Frankel Productions |
+| General Press Representative | Chris Boneau and Associates, Jackie Green |
 | Production Stage Manager | Cathy B Blaser |
 | Stage Manager | Marilyn Helinek |
+| advertising | Inc. Serino Coyne |
+| company manager | Kim Sellon |
+| general manager | Richard Frankel Productions |
+| general press representative | Jackie Green |
 | production stage manager | Cathy B Blaser |
 | stage manager | Marilyn Helinek |
 

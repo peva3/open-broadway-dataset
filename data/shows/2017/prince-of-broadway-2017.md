@@ -345,6 +345,12 @@ people:
       name: "Amuse Inc"
       person_id: "4329"
   crew:
+    - role: "general manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "casting"
+      name: "Tara Rubin"
+      person_id: "103088"
     - role: "Production Stage Manager"
       name: "Gregory T. Livoti"
       person_id: "pbp-gregorytlivoti"
@@ -354,6 +360,30 @@ people:
     - role: "Stage Manager"
       name: "Libby Unsworth"
       person_id: "pbp-libbyunsworth"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Company Manager"
+      name: "Robert Carroll"
+      person_id: "93858"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Melissa Cohen"
+      person_id: "pbp-melissacohen"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Piano"
       performer: "James Sampliner"
@@ -770,17 +800,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Robert Carroll |
 | Executive Producer, Manhattan Theatre Club | Barry Grove |
-| General Manager | Florie Seery |
-| General Press Representative | Aperture Public Relations |
 | Line Producer, Manhattan Theatre Club | Nicki Hunter |
 | Originating Producer | Amuse Inc, Tokyo Broadcasting System Intl., Inc., Umeda Arts Theater |
-| Press Representative | Amy Kass, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Producer | Manhattan+Theatre+Club |
-| casting | Tara Rubin |
-| general manager | Florie Seery |
 | producer | Manhattan+Theatre+Club |
 | producer (by special arrangement with) | Gorgeous Entertainment |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
@@ -789,8 +812,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Robert Carroll |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Amy Kass, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Stage Manager | Gregory T. Livoti |
 | Stage Manager | David H Lurie, Libby Unsworth |
+| casting | Tara Rubin |
+| general manager | Florie Seery |
 
 ## Orchestra
 

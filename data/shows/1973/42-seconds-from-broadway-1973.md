@@ -186,6 +186,9 @@ people:
       name: "Arthur Cantor"
       person_id: "6901"
   crew:
+    - role: "press representative"
+      name: "C George Willard"
+      person_id: "13742"
     - role: "stage manager"
       name: "John Branon"
       person_id: "56959"
@@ -198,6 +201,12 @@ people:
     - role: "Stage Manager"
       name: "John Branon"
       person_id: "56959"
+    - role: "Press Representative"
+      name: "Beth Trier"
+      person_id: "pbp-bethtrier"
+    - role: "Press Representative"
+      name: "C George Willard"
+      person_id: "13742"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -339,17 +348,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Beth Trier, C George Willard |
 | Producer | Arthur Cantor |
-| press representative | C George Willard |
 | producer | Arthur Cantor |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Beth Trier, C George Willard |
 | Production Stage Manager | Ted Harris |
 | Stage Manager | John Branon |
+| press representative | C George Willard |
 | production stage manager | Ted Harris |
 | stage manager | John Branon |
 

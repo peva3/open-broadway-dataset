@@ -214,6 +214,9 @@ people:
       name: "Taylor Tranfaglia"
       person_id: "pbp-taylortranfaglia"
   crew:
+    - role: "Casting"
+      name: "Taylor Williams"
+      person_id: "103146"
     - role: "Production Stage Manager"
       name: "Adam John Hunter"
       person_id: "794"
@@ -223,6 +226,42 @@ people:
     - role: "Production Props Supervisor"
       name: "Denise J. Grillo"
       person_id: "pbp-denisejgrillo"
+    - role: "General Manager"
+      name: "Wagner Johnson Productions"
+      person_id: "pbp-wagnerjohnsonproductions"
+    - role: "General Manager"
+      name: "Dylan Glen"
+      person_id: "pbp-dylanglen"
+    - role: "Associate General Manager"
+      name: "Mickey Lee Nelson"
+      person_id: "pbp-mickeyleenelson"
+    - role: "Company Manager"
+      name: "Brian DeCaluwe"
+      person_id: "pbp-briandecaluwe"
+    - role: "Associate Company Manager"
+      name: "Chris Blasting"
+      person_id: "pbp-chrisblasting"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Caitlin Brightman"
+      person_id: "pbp-caitlinbrightman"
+    - role: "Press Representative"
+      name: "Danaley Silan"
+      person_id: "pbp-danaleysilan"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Influencer Marketing"
+      name: "Our Time Influence"
+      person_id: "pbp-ourtimeinfluence"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -377,24 +416,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Associate Company Manager | Chris Blasting |
-| Associate General Manager | Mickey Lee Nelson |
 | Associate Producer | Brandon J. Schwartz, Taylor Tranfaglia |
-| Casting | Taylor Williams |
 | Co-Producer | Bruce &amp; Peggy Wanta, CJPX Productions, Colleen Cook, James L Nederlander, Jillian Robbins, John Gore Organization, Ken &amp; Rande Greiner/Mark Halvorson, Nicholas Kaiser, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Patty Baker, Scott Abrams, Simno Mahoney &amp; Brown, Stella La Rue, The Shubert Organization, Tom Tuft, Wendy Bingham Cox &amp; Jodi Oh, Willette Murphy Klausner |
-| Company Manager | Brian DeCaluwe |
-| General Manager | Dylan Glen, Wagner Johnson Productions |
-| General Press Representative | Vivacity Media Group |
-| Influencer Marketing | Our Time Influence |
-| Press Representative | Caitlin Brightman, Danaley Silan, Leslie Papa, Whitney Holden Gore |
 | Producer | Broadway &amp; Beyond Theatricals, John Johnson, No Guarantees Productions, Seaview, Sue Wagner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
 | Assistant Stage Manager | Justin Myhre |
+| Associate Company Manager | Chris Blasting |
+| Associate General Manager | Mickey Lee Nelson |
+| Casting | Taylor Williams |
+| Company Manager | Brian DeCaluwe |
+| General Manager | Dylan Glen, Wagner Johnson Productions |
+| General Press Representative | Vivacity Media Group |
+| Influencer Marketing | Our Time Influence |
+| Press Representative | Caitlin Brightman, Danaley Silan, Leslie Papa, Whitney Holden Gore |
 | Production Props Supervisor | Denise J. Grillo |
 | Production Stage Manager | Adam John Hunter |
 

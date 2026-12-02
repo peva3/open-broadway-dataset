@@ -263,9 +263,24 @@ people:
       name: "Martha Wilson"
       person_id: "75185"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Inc. Attisano Levine"
+      person_id: "7556"
     - role: "production stage manager"
       name: "Don Walters"
       person_id: "24135"
+    - role: "company manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "casting"
+      name: "Michael Doyle Fender"
+      person_id: "78609"
     - role: "stage manager"
       name: "Peggy Peterson"
       person_id: "88659"
@@ -275,6 +290,21 @@ people:
     - role: "Stage Manager"
       name: "Peggy Peterson"
       person_id: "88659"
+    - role: "Casting"
+      name: "Michael Doyle Fender"
+      person_id: "78609"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Attisano Levine, Inc."
+      person_id: "pbp-attisanolevineinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -556,20 +586,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Attisano Levine, Inc. |
 | Associate Producer | Martha Wilson |
-| Casting | Michael Doyle Fender |
-| Company Manager | Douglas C Baker |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Jeffrey Richards Associates |
 | Original Producer | Cleveland Play House |
 | Producer | A Joseph Tandet, Cleveland Play House, Jay H Fuchs, The Columbia Concerts Corporation |
-| advertising | Inc. Attisano Levine |
 | associate producer | Martha Wilson |
-| casting | Michael Doyle Fender |
-| company manager | Douglas C Baker |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Jeffrey Richards Associates |
 | producer | A Joseph Tandet |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -577,8 +597,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| Casting | Michael Doyle Fender |
+| Company Manager | Douglas C Baker |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Donald Walters |
 | Stage Manager | Peggy Peterson |
+| advertising | Inc. Attisano Levine |
+| casting | Michael Doyle Fender |
+| company manager | Douglas C Baker |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Don Walters |
 | stage manager | Peggy Peterson |
 

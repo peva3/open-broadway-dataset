@@ -250,18 +250,57 @@ people:
       name: "Phil Cameron"
       person_id: "pbp-philcameron"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Allan Williams"
+      person_id: "3730"
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "company manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "General Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "General Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "General Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -739,25 +778,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Casting | Jack Bowdan, Jay Binder |
-| Company Manager | Penelope Daulton |
-| General Manager | Alan Wasser Associates, Allan Williams |
-| General Press Representative | Glenna Freedman, Pete Sanders, The Pete Sanders Group |
-| Marketing | HHC Marketing |
 | Original U.K. Producer | Phil Cameron |
 | Producer | Bill Rollnick, Bob Boyett, James D'Orta, Ostar Productions, Philip Geier, Stephanie P McClelland |
-| company manager | Penelope Daulton |
-| general manager | Allan Williams |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Bill Rollnick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Penelope Daulton |
+| General Manager | Alan Wasser Associates, Allan Williams |
+| General Press Representative | Glenna Freedman, Pete Sanders, The Pete Sanders Group |
+| Marketing | HHC Marketing |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | David Sugarman |
+| company manager | Penelope Daulton |
+| general manager | Allan Williams |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
 

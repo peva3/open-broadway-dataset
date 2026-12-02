@@ -239,18 +239,45 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "stage manager"
       name: "David J O'Brien"
       person_id: "21879"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general press representative"
+      name: "Viator Associates"
+      person_id: "107073"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Associate Company Manager"
+      name: "LA Glassburn"
+      person_id: "64413"
+    - role: "General Press Representative"
+      name: "Viator Associates"
+      person_id: "107073"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -808,17 +835,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | LA Glassburn |
-| Casting | Johnson Liff Associates |
-| General Manager | Marvin A. Krauss Associates |
-| General Press Representative | Viator Associates |
 | Original Producer | National Theatre |
 | Producer | Capital Cities / ABC Inc., Roger Berlind, Scott Rudin, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| casting | Johnson Liff Associates |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Viator Associates |
 | producer | Scott Rudin |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -826,8 +844,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | LA Glassburn |
+| Casting | Johnson Liff Associates |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Viator Associates |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | David O'Brien |
+| advertising | Inc. Serino Coyne |
+| casting | Johnson Liff Associates |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Viator Associates |
 | production stage manager | Arthur Gaffin |
 | stage manager | David J O'Brien |
 

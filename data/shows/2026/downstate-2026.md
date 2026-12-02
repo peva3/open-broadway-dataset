@@ -215,6 +215,9 @@ people:
       name: "Barry Diller"
       person_id: "pbp-barrydiller"
   crew:
+    - role: "Casting"
+      name: "Taylor Williams"
+      person_id: "103146"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -230,6 +233,42 @@ people:
     - role: "Production Props Supervisor"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "General Manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "General Manager"
+      name: "Danielle Karliner Naish"
+      person_id: "pbp-daniellekarlinernaish"
+    - role: "General Manager"
+      name: "Kevin Greene"
+      person_id: "63641"
+    - role: "Associate General Manager"
+      name: "Justin Black"
+      person_id: "pbp-justinblack"
+    - role: "Company Manager"
+      name: "Mike McLinden"
+      person_id: "pbp-mikemclinden"
+    - role: "Assistant Company Manager"
+      name: "Nolan Boggess"
+      person_id: "pbp-nolanboggess"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Sam Corbett"
+      person_id: "pbp-samcorbett"
+    - role: "Press Representative"
+      name: "Abby Kelley"
+      person_id: "pbp-abbykelley"
+    - role: "Advertising"
+      name: "ARTHOUSE"
+      person_id: "pbp-arthouse"
+    - role: "Marketing"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
+    - role: "Marketing"
+      name: "Screenland Creative"
+      person_id: "pbp-screenlandcreative"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -403,6 +442,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Barry Diller, Scott Rudin |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | ARTHOUSE |
 | Assistant Company Manager | Nolan Boggess |
 | Associate General Manager | Justin Black |
@@ -411,12 +456,6 @@ No music credits recorded.
 | General Manager | Danielle Karliner Naish, Kevin Greene, RCI Theatricals |
 | Marketing | BLT Communications, Screenland Creative |
 | Press Representative | Abby Kelley, Rick Miramontez, Sam Corbett |
-| Producer | Barry Diller, Scott Rudin |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
 | Production Manager | Aurora Productions |
 | Production Props Supervisor | JR Goodman, Ray Wetmore |
 | Production Stage Manager | James FitzSimmons |

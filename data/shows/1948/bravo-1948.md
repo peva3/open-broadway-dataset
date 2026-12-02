@@ -195,15 +195,39 @@ people:
     - role: "stage manager"
       name: "Barbara Adams"
       person_id: "8104"
+    - role: "general manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "advertising"
+      name: "Kenneth Gray"
+      person_id: "63347"
     - role: "assistant stage manager"
       name: "Lee Parry"
       person_id: "65698"
+    - role: "press representative"
+      name: "Mary Ward"
+      person_id: "76325"
+    - role: "general press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "Stage Manager"
       name: "Barbara Adams"
       person_id: "8104"
     - role: "Assistant Stage Manager"
       name: "Lee Parry"
       person_id: "65698"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Mary Ward"
+      person_id: "76325"
+    - role: "Advertising"
+      name: "Kenneth Gray"
+      person_id: "63347"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -378,24 +402,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Kenneth Gray |
-| General Manager | Ben A Boyar |
-| General Press Representative | Nat N Dorfman |
-| Press Representative | Mary Ward |
 | Producer | Max Gordon |
-| advertising | Kenneth Gray |
-| general manager | Ben A Boyar |
-| general press representative | Nat Dorfman |
-| press representative | Mary Ward |
 | producer | Max Gordon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Kenneth Gray |
 | Assistant Stage Manager | Lee Parry |
+| General Manager | Ben A Boyar |
+| General Press Representative | Nat N Dorfman |
+| Press Representative | Mary Ward |
 | Stage Manager | Barbara Adams |
+| advertising | Kenneth Gray |
 | assistant stage manager | Lee Parry |
+| general manager | Ben A Boyar |
+| general press representative | Nat Dorfman |
+| press representative | Mary Ward |
 | stage manager | Barbara Adams |
 
 ## Orchestra

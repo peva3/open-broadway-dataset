@@ -392,6 +392,18 @@ people:
       name: "Nicole Kastrinos"
       person_id: "84782"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production manager"
       name: "Hudson Theatrical Associates"
       person_id: "47629"
@@ -401,15 +413,60 @@ people:
     - role: "stage manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "casting"
+      name: "Laura Stanczyk C.S.A."
+      person_id: "65014"
+    - role: "company manager"
+      name: "Roseanna M Sharrow"
+      person_id: "96254"
     - role: "Production Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
     - role: "Stage Manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "Casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
+    - role: "Associate General Manager"
+      name: "Steve Dow"
+      person_id: "101508"
+    - role: "Company Manager"
+      name: "Roseanna Sharrow"
+      person_id: "pbp-roseannasharrow"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Amber White"
       person_id: "pbp-amberwhite"
+    - role: "Company Manager"
+      name: "Carol M. Oune"
+      person_id: "pbp-carolmoune"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising & Marketing"
+      name: "twenty6two"
+      person_id: "pbp-twenty6two"
   orchestra:
     - instrument: "trumpet"
       performer: "Craig Taylor"
@@ -798,22 +855,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA, Serino Coyne, twenty6two |
-| Associate General Manager | Steve Dow |
-| Casting | Laura Stanczyk |
-| Company Manager | Carol M. Oune, Roseanna Sharrow |
-| Digital Marketing | Situation Interactive |
 | Executive Producer | Nicole Kastrinos, Red Awning |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Aaron Meier, Amy Kass, Chris Boneau, Michelle Farabaugh |
 | Producer | AJ Michaels, Bill Ham, Bob &amp; Laurie Wolfe, Brisa Trinchero, Claudio Loureiro, Corey Brunish, Corky Hale Stoller, Daniel Chilewich, Darren P. Deverna, Ginger Productions, Herb Spivak, Jeffrey Jampol, Jeremiah J Harris, Jerry Rosenberg, Keith Mardak, Michael Cohl, Michael J. Moritz, Jr., Mike Stoller, Neil Kahanovitz, Ragovoy Entertainment LLC, Red Tail Entertainment, Richard Winkler, Stephen Tenenbaum, Susan DuBow, TCG Entertainment, LLC, Tanya Grubich, Todd Gershwin |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Laura Stanczyk C.S.A. |
-| company manager | Roseanna M Sharrow |
 | executive producer | Red Awning |
-| general manager | Bespoke Theatricals |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Boneau  Bryan Brown |
 | producer | Laurie Wolfe |
 | producer (original 2012 production) | Artistic Director; Edgar Dobie Arena Stage (molly Smith Executive |
 
@@ -821,8 +865,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA, Serino Coyne, twenty6two |
+| Associate General Manager | Steve Dow |
+| Casting | Laura Stanczyk |
+| Company Manager | Carol M. Oune, Roseanna Sharrow |
+| Digital Marketing | Situation Interactive |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Aaron Meier, Amy Kass, Chris Boneau, Michelle Farabaugh |
 | Production Stage Manager | J Philip Bassett |
 | Stage Manager | Amber White, Jamie Greathouse |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Laura Stanczyk C.S.A. |
+| company manager | Roseanna M Sharrow |
+| general manager | Bespoke Theatricals |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Boneau  Bryan Brown |
 | production manager | Hudson Theatrical Associates |
 | production stage manager | J Philip Bassett |
 | stage manager | Jamie Greathouse |

@@ -884,6 +884,12 @@ people:
       name: "Matthew Dalco"
       person_id: "76678"
   crew:
+    - role: "company manager"
+      name: "Abra Stanley Leonard"
+      person_id: "608"
+    - role: "general manager"
+      name: "Allan Williams"
+      person_id: "3730"
     - role: "stage manager"
       name: "Charles Underhill"
       person_id: "17069"
@@ -893,6 +899,18 @@ people:
     - role: "production stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "associate company manager"
+      name: "Steve Greer"
+      person_id: "101522"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "general press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -905,6 +923,42 @@ people:
     - role: "Technical Production Manager"
       name: "Jake Bell"
       person_id: "51083"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "General Manager"
+      name: "Robert Nolan"
+      person_id: "94600"
+    - role: "Company Manager"
+      name: "Abra Stanley Leonard"
+      person_id: "608"
+    - role: "Associate Company Manager"
+      name: "Steve Greer"
+      person_id: "101522"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "flute/piccolo/alto flute/alto recorder"
       performer: "Bob Bush"
@@ -1825,22 +1879,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Steve Greer |
-| Casting | The TRC Company |
-| Company Manager | Abra Stanley Leonard |
 | Executive Producer | Fred Hanson, Matthew Dalco, Nicholas Allott |
-| General Manager | Alan Wasser Associates, Allan Williams, Robert Nolan |
-| General Press Representative | The Publicity Office |
-| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Producer | Cameron Mackintosh |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Steve Greer |
-| casting | Tara Rubin Casting |
-| company manager | Abra Stanley Leonard |
 | executive producer | Fred Hanson |
-| general manager | Allan Williams |
-| general press representative | The Publicity Office |
 | original producer | Shakespeare Company |
 | producer | Cameron Mackintosh |
 
@@ -1848,9 +1889,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Steve Greer |
+| Casting | The TRC Company |
+| Company Manager | Abra Stanley Leonard |
+| General Manager | Alan Wasser Associates, Allan Williams, Robert Nolan |
+| General Press Representative | The Publicity Office |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Charles Underhill, Jim Athens |
 | Technical Production Manager | Jake Bell |
+| advertising | Inc. Serino Coyne |
+| associate company manager | Steve Greer |
+| casting | Tara Rubin Casting |
+| company manager | Abra Stanley Leonard |
+| general manager | Allan Williams |
+| general press representative | The Publicity Office |
 | production stage manager | Michael J Passaro |
 | stage manager | Charles Underhill |
 | technical production manager | Jake Bell |

@@ -75,9 +75,27 @@ people:
     - role: "production stage manager"
       name: "Constance Alderson"
       person_id: "19521"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Stage Manager"
       name: "Constance Alderson"
       person_id: "19521"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Representative"
+      name: "Henry Forwood"
+      person_id: "pbp-henryforwood"
+    - role: "Press Representative"
+      name: "Mae Lyons"
+      person_id: "71551"
   orchestra:
     - instrument: "Piano"
       performer: "George Bauer"
@@ -204,17 +222,17 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Victor Samrock |
-| Press Representative | Henry Forwood, Mae Lyons, Walter Alford, William Fields |
 | Producer | Laurier Lister, Roger L Stevens |
-| press representative | William Fields |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Victor Samrock |
+| Press Representative | Henry Forwood, Mae Lyons, Walter Alford, William Fields |
 | Stage Manager | Constance Alderson |
+| press representative | William Fields |
 | production stage manager | Constance Alderson |
 
 ## Orchestra

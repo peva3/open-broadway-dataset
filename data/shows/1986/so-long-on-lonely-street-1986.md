@@ -148,12 +148,48 @@ people:
       name: "Robert Franz"
       person_id: "94124"
   crew:
+    - role: "press associate"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "press assistant"
+      name: "L Glenn Poppleton"
+      person_id: "64344"
     - role: "assistant stage manager"
       name: "Michael Hartman"
       person_id: "78752"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "company manager"
+      name: "Richard Seader"
+      person_id: "93132"
     - role: "Assistant Stage Manager"
       name: "Michael Hartman"
       person_id: "78752"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "Company Manager"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -331,18 +367,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, Serino, Coyne &amp; Nappi |
-| Casting | Jay Binder |
-| Company Manager | Richard Seader |
-| General Manager | Paul B Berkowsky |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Cheryl Crawford, Paul B Berkowsky, Robert Franz |
-| advertising | Mike Mones |
-| casting | Jay Binder |
-| company manager | Richard Seader |
-| general press representative | Jeffrey Richards Associates |
-| press assistant | L Glenn Poppleton |
-| press associate | C George Willard |
 | producer | Robert Franz |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | J Arnold Nickerson |
@@ -351,8 +376,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Michael Hartman |
+| Casting | Jay Binder |
+| Company Manager | Richard Seader |
+| General Manager | Paul B Berkowsky |
+| General Press Representative | Jeffrey Richards Associates |
+| advertising | Mike Mones |
 | assistant stage manager | Michael Hartman |
+| casting | Jay Binder |
+| company manager | Richard Seader |
+| general press representative | Jeffrey Richards Associates |
+| press assistant | L Glenn Poppleton |
+| press associate | C George Willard |
 
 ## Orchestra
 

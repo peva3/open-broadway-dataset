@@ -460,12 +460,27 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "assistant stage manager"
       name: "Dan da Silva"
       person_id: "20776"
+    - role: "assistant company manager"
+      name: "Dave Solomon"
+      person_id: "21449"
+    - role: "company manager"
+      name: "Nancy Mulliner"
+      person_id: "83546"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "roundabout general manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -475,6 +490,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Daniel Da Silva"
       person_id: "20892"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Nancy Mulliner"
+      person_id: "83546"
+    - role: "Assistant Company Manager"
+      name: "Dave Solomon"
+      person_id: "21449"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "General Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "General Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "General Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra:
     - instrument: "trombone"
       performer: "Bruce Ediem"
@@ -1040,28 +1082,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Assistant Company Manager | Dave Solomon |
-| Company Manager | Nancy Mulliner |
-| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | Dave Solomon |
-| company manager | Nancy Mulliner |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| roundabout general manager | Sydney Beers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Assistant Company Manager | Dave Solomon |
 | Assistant Stage Manager | Daniel Da Silva |
+| Company Manager | Nancy Mulliner |
+| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Peter Hanson |
 | Properties Coordinator | Kathy FabianPropstar |
+| Roundabout General Manager | Sydney Beers |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | Dave Solomon |
 | assistant stage manager | Dan da Silva |
+| company manager | Nancy Mulliner |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Peter Hanson |
+| roundabout general manager | Sydney Beers |
 
 ## Orchestra
 

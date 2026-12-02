@@ -204,6 +204,9 @@ people:
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
   crew:
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - role: "Production Manager"
       name: "Paul Smithyman"
       person_id: "87999"
@@ -219,6 +222,24 @@ people:
     - role: "Props Supervisor"
       name: "Alexander Wylie"
       person_id: "pbp-alexanderwylie"
+    - role: "General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Associate General Manager"
+      name: "Laura Stuart"
+      person_id: "65023"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Associate Company Manager"
+      name: "Mia Rosenfeld"
+      person_id: "pbp-miarosenfeld"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Nicholas Buchholz"
+      person_id: "pbp-nicholasbuchholz"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -502,12 +523,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Company Manager | Mia Rosenfeld |
-| Associate General Manager | Laura Stuart |
-| Casting | Daniel Swee |
-| Company Manager | Matthew Markoff |
-| General Manager | Jessica Niebanck |
-| Press Representative | Juliana Hannett, Nicholas Buchholz |
 | Producer | Lincoln Center Theater |
 
 ## Stage Crew
@@ -516,6 +531,12 @@ No guest appearances recorded.
 | --- | --- |
 | 1st Assistant Stage Manager | Kaitlin Leigh Marsh |
 | 2nd Assistant Stage Manager | Monét Thibou |
+| Associate Company Manager | Mia Rosenfeld |
+| Associate General Manager | Laura Stuart |
+| Casting | Daniel Swee |
+| Company Manager | Matthew Markoff |
+| General Manager | Jessica Niebanck |
+| Press Representative | Juliana Hannett, Nicholas Buchholz |
 | Production Manager | Paul Smithyman |
 | Props Supervisor | Alexander Wylie |
 | Stage Manager | Charles M. Turner III |

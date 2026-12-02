@@ -250,9 +250,27 @@ people:
       name: "Michael Frazier"
       person_id: "78674"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Becky Flora"
+      person_id: "8977"
     - role: "production stage manager"
       name: "Beverley Randolph"
       person_id: "10917"
+    - role: "general manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "company manager"
+      name: "John Caruso"
+      person_id: "57095"
+    - role: "general press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
     - role: "stage manager"
       name: "Steven Kelley"
       person_id: "101666"
@@ -262,6 +280,24 @@ people:
     - role: "Stage Manager"
       name: "Steven Kelley"
       person_id: "101666"
+    - role: "Casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "General Manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "Company Manager"
+      name: "John Caruso"
+      person_id: "57095"
+    - role: "General Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Press Representative"
+      name: "Becky Flora"
+      person_id: "8977"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -462,27 +498,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Joanna Merlin |
-| Company Manager | John Caruso |
-| General Manager | Howard Haines |
-| General Press Representative | Mary Bryant |
-| Press Representative | Becky Flora |
 | Producer | Michael Frazier, The John F. Kennedy Center for the Performing Arts |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Joanna Merlin |
-| company manager | John Caruso |
-| general manager | Howard Haines |
-| general press representative | Mary Bryant |
-| press representative | Becky Flora |
 | producer | Michael Frazier |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Joanna Merlin |
+| Company Manager | John Caruso |
+| General Manager | Howard Haines |
+| General Press Representative | Mary Bryant |
+| Press Representative | Becky Flora |
 | Production Stage Manager | Beverley Randolph |
 | Stage Manager | Steven Kelley |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Joanna Merlin |
+| company manager | John Caruso |
+| general manager | Howard Haines |
+| general press representative | Mary Bryant |
+| press representative | Becky Flora |
 | production stage manager | Beverley Randolph |
 | stage manager | Steven Kelley |
 

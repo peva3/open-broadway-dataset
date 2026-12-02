@@ -277,7 +277,13 @@ people:
     - role: "associate producer"
       name: "Theresa Wozunk"
       person_id: "104274"
-  crew: []
+  crew:
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -470,7 +476,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -598,14 +603,15 @@ No guest appearances recorded.
 | --- | --- |
 | assistant producer | Michael Crea |
 | associate producer | Theresa Wozunk |
-| casting | Telsey + Company |
-| general manager richards / climan, inc. | Tamar Climan |
 | producer | Cheryl Wisenfeld |
 | producer (in association with) | Jeffrey Richards |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| casting | Telsey + Company |
+| general manager richards / climan, inc. | Tamar Climan |
 
 ## Orchestra
 
@@ -654,7 +660,6 @@ No plot summary recorded.
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

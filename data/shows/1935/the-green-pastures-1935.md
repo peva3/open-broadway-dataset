@@ -1025,9 +1025,18 @@ people:
     - role: "stage manager"
       name: "Charles Walton"
       person_id: "17120"
+    - role: "company manager"
+      name: "Clarence Jacobson"
+      person_id: "18624"
     - role: "Stage Manager"
       name: "Charles Walton"
       person_id: "17120"
+    - role: "Company Manager"
+      name: "Clarence Jacobson"
+      person_id: "18624"
+    - role: "Press Representative"
+      name: "Clarence Jacobson"
+      person_id: "18624"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1314,17 +1323,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Clarence Jacobson |
-| Press Representative | Clarence Jacobson |
 | Producer | Laurence Rivers, Inc. |
-| company manager | Clarence Jacobson |
 | producer | Inc. Laurence Rivers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Clarence Jacobson |
+| Press Representative | Clarence Jacobson |
 | Stage Manager | Charles Walton |
+| company manager | Clarence Jacobson |
 | stage manager | Charles Walton |
 
 ## Orchestra

@@ -640,15 +640,36 @@ people:
       name: "Joan Cullman"
       person_id: "pbp-joancullman"
   crew:
+    - role: "general manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
     - role: "assistant stage manager"
       name: "Bethany Russell"
       person_id: "10363"
     - role: "production stage manager"
       name: "Bryan Landrine"
       person_id: "13303"
+    - role: "casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "company manager"
+      name: "John E Gendron"
+      person_id: "57344"
     - role: "stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "assistant company manager"
+      name: "Scott Turowsky"
+      person_id: "99075"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "website design/web marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
     - role: "Production Stage Manager"
       name: "Heather Cousens"
       person_id: "44851"
@@ -658,6 +679,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bethany Russell"
       person_id: "10363"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "General Manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "Company Manager"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "Assistant Company Manager"
+      name: "Scott Turowsky"
+      person_id: "99075"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "General Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "General Press Representative"
+      name: "Michael Dressel"
+      person_id: "pbp-michaeldressel"
+    - role: "National Press Consultant"
+      name: "Rubenstein Communications, Inc."
+      person_id: "pbp-rubensteincommunicationsinc"
+    - role: "National Press Consultant"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "National Press Consultant"
+      name: "Andy Shearer"
+      person_id: "4905"
+    - role: "National Press Consultant"
+      name: "Alice McGillion"
+      person_id: "pbp-alicemcgillion"
+    - role: "Marketing and Promotions"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Bryan Landrine"
       person_id: "13303"
@@ -676,6 +739,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gregg N Kirsopp"
       person_id: "41938"
+    - role: "Company Manager"
+      name: "Eduardo Castro"
+      person_id: "27618"
+    - role: "Assistant Company Manager"
+      name: "Christopher A. Recker"
+      person_id: "pbp-christopherarecker"
+    - role: "Assistant Company Manager"
+      name: "Chelsea Salyer"
+      person_id: "pbp-chelseasalyer"
+    - role: "National Press Consultant"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "National Press Consultant"
+      name: "Fifteen Minutes Public Relations"
+      person_id: "pbp-fifteenminutespublicrelations"
+    - role: "National Press Consultant"
+      name: "Cory Martin"
+      person_id: "pbp-corymartin"
+    - role: "National Press Consultant"
+      name: "Patrick Paris"
+      person_id: "pbp-patrickparis"
   orchestra:
     - instrument: "cello"
       performer: "Benjamin Kalb"
@@ -2042,38 +2126,38 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Joan Cullman, Patricia Flicker Addiss |
+| Original Producer | Atlantic Theater Company |
+| Producer | Amanda Dubois, Aron Bergson Productions, Atlantic Theater Company, CarJac Productions, Cold Spring Productions, Elizabeth Eynon Wetherell, Freddy De Mann, Harold Thau, Ira Pittelman, Jay and Cindy Gutterman, Jeffrey A. Sine, Jeffrey Richards, Jennifer Maloney-Prezioso, Jennifer Manocherian, Jerry Frankel, Joe Cilibrasi, Joe McGinnis, Judith Ann Abrams, Lee Genick, Max Cooper, Morton Swinsky, Robert Bailenson, Stefany Bergson, StylesFour Productions, Tamara Tunie, Ted Snowdon, Terry Schnuck, Tom Hulce, Tracy Aron, ZenDog Productions |
+| associate producer | Joan Cullman Productions |
+| original producer | Atlantic Theatre Company |
+| producer | Elizabeth Eynon Wetherell |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Chelsea Salyer, Christopher A. Recker, Scott Turowsky |
-| Associate Producer | Joan Cullman, Patricia Flicker Addiss |
+| Assistant Stage Manager | Bethany Russell, Bryan Landrine, Gregg N Kirsopp |
 | Casting | Carrie Gardner, Jim Carnahan |
 | Company Manager | Eduardo Castro, John E Gendron |
 | General Manager | Abbie M Strassler |
 | General Press Representative | Irene Gandy, Jeffrey Richards Associates, Michael Dressel |
 | Marketing and Promotions | Situation Interactive |
 | National Press Consultant | Alice McGillion, Amy Jacobs, Andy Shearer, Cory Martin, Fifteen Minutes Public Relations, Patrick Paris, Pete Sanders, Rubenstein Communications, Inc. |
-| Original Producer | Atlantic Theater Company |
-| Producer | Amanda Dubois, Aron Bergson Productions, Atlantic Theater Company, CarJac Productions, Cold Spring Productions, Elizabeth Eynon Wetherell, Freddy De Mann, Harold Thau, Ira Pittelman, Jay and Cindy Gutterman, Jeffrey A. Sine, Jeffrey Richards, Jennifer Maloney-Prezioso, Jennifer Manocherian, Jerry Frankel, Joe Cilibrasi, Joe McGinnis, Judith Ann Abrams, Lee Genick, Max Cooper, Morton Swinsky, Robert Bailenson, Stefany Bergson, StylesFour Productions, Tamara Tunie, Ted Snowdon, Terry Schnuck, Tom Hulce, Tracy Aron, ZenDog Productions |
+| Production Stage Manager | Bryan Landrine, Heather Cousens |
+| Stage Manager | Bethany Russell, Bryan Landrine, Richard Rauscher, Rick Steiger |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Scott Turowsky |
-| associate producer | Joan Cullman Productions |
+| assistant stage manager | Bethany Russell |
 | casting | Carrie Gardner |
 | company manager | John E Gendron |
 | general manager | Abbie M Strassler |
 | general press representative | Jeffrey Richards Associates |
-| original producer | Atlantic Theatre Company |
-| producer | Elizabeth Eynon Wetherell |
-| website design/web marketing | Situation Marketing |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Bethany Russell, Bryan Landrine, Gregg N Kirsopp |
-| Production Stage Manager | Bryan Landrine, Heather Cousens |
-| Stage Manager | Bethany Russell, Bryan Landrine, Richard Rauscher, Rick Steiger |
-| assistant stage manager | Bethany Russell |
 | production stage manager | Bryan Landrine |
 | stage manager | Rick Steiger |
+| website design/web marketing | Situation Marketing |
 
 ## Orchestra
 

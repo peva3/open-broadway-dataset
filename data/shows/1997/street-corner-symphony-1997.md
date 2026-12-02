@@ -277,15 +277,33 @@ people:
       name: "Sharleen Cooper Cohen"
       person_id: "99511"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "CJay Hardy"
       person_id: "13953"
+    - role: "company manager"
+      name: "Dave Harris"
+      person_id: "21407"
     - role: "stage manager"
       name: "Jimmie Lee Smith"
       person_id: "55618"
+    - role: "marketing"
+      name: "Nancy Richards"
+      person_id: "83579"
     - role: "production stage manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
@@ -295,6 +313,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "CJay Philip"
       person_id: "pbp-cjayphilip"
+    - role: "Casting"
+      name: "Peter Wise"
+      person_id: "pbp-peterwise"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "Dave Harris"
+      person_id: "21407"
+    - role: "General Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Helene Davis"
+      person_id: "45776"
+    - role: "Marketing"
+      name: "Nancy Richards"
+      person_id: "83579"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Bass"
       performer: "Konrad Adderley"
@@ -550,32 +592,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Sharleen Cooper Cohen |
-| Casting | Peter Wise |
-| Company Manager | Dave Harris |
-| General Manager | The Charlotte Wilcox Company |
-| General Press Representative | The Pete Sanders Group |
-| Marketing | Nancy Richards |
-| Press Representative | Helene Davis, Pete Sanders |
 | Producer | Bryan Bantry, Kenneth Waissman |
-| advertising | Inc. Serino Coyne |
 | associate producer | Sharleen Cooper Cohen |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Dave Harris |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Nancy Richards |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Kenneth Waissman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | CJay Philip |
+| Casting | Peter Wise |
+| Company Manager | Dave Harris |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | The Pete Sanders Group |
+| Marketing | Nancy Richards |
+| Press Representative | Helene Davis, Pete Sanders |
 | Production Stage Manager | Robert Mark Kalfin |
 | Stage Manager | Jimmie Lee Smith |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | CJay Hardy |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Dave Harris |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Nancy Richards |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Robert Mark Kalfin |
 | stage manager | Jimmie Lee Smith |
 

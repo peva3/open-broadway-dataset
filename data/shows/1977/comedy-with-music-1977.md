@@ -92,7 +92,13 @@ people:
     - role: "Associate Producer"
       name: "Allison McLeod"
       person_id: "3876"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "Press Representative"
+      name: "Gurtman &amp; Murtha Associates"
+      person_id: "pbp-gurtmanampmurthaassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -136,7 +142,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -217,15 +222,16 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Allison McLeod, Dean Lenz |
-| Press Representative | Gurtman &amp; Murtha Associates |
 | Producer | Edgewood Organization, John W. Ballard, Lewis Friedman |
 | associate producer | Allison McLeod |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Edgewood Organization |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Gurtman &amp; Murtha Associates |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -256,7 +262,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

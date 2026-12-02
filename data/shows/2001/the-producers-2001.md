@@ -855,9 +855,27 @@ people:
     - role: "assistant stage manager"
       name: "Alexis Shorter"
       person_id: "2820"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "stage manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "associate company manager"
+      name: "Jackie Newman"
+      person_id: "50824"
+    - role: "company manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "general manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -867,9 +885,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "Casey Aileen Rafter"
       person_id: "pbp-caseyaileenrafter"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "General Manager"
+      name: "Laura Green"
+      person_id: "64914"
+    - role: "Company Manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "Associate Company Manager"
+      name: "Jackie Newman"
+      person_id: "50824"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "Promotions/Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Assistant Stage Manager"
       name: "Àra Marx"
       person_id: "112673"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
   orchestra:
     - instrument: "harp"
       performer: "Anna Reinersman"
@@ -3762,23 +3819,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Jackie Newman |
 | Associate Producer | Frederic H Mayerson, Lynn Landis, Rhoda Mayerson |
-| Casting | Johnson Liff Associates, The TRC Company |
-| Company Manager | Kathy Lowe |
-| General Manager | Laura Green, Richard Frankel Productions |
-| General Press Representative | Barlow Hartman |
-| Press Representative | Bill Coyle, John Barlow, Michael Hartman, Rick Miramontez |
 | Producer | Bob Weinstein, Clear Channel Entertainment, Harvey Weinstein, Mel Brooks, Rick Steiner, Robert F.X. Sillerman, Rocco Landesman, The RFBV Group |
-| Promotions/Marketing | TMG - The Marketing Group |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Jackie Newman |
 | associate producer | Rhoda Mayerson |
-| casting | Tara Rubin Casting |
-| company manager | Kathy Lowe |
-| general manager | Richard Frankel Productions |
-| press representative | Barlow Hartman Public Relations |
 | producer | Harvey Weinstein |
 | producer (in association with) | James D Stern |
 
@@ -3786,10 +3829,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Casey Aileen Rafter, Àra Marx |
+| Associate Company Manager | Jackie Newman |
+| Casting | Johnson Liff Associates, The TRC Company |
+| Company Manager | Kathy Lowe |
+| General Manager | Laura Green, Richard Frankel Productions |
+| General Press Representative | Barlow Hartman |
+| Press Representative | Bill Coyle, John Barlow, Michael Hartman, Rick Miramontez |
 | Production Stage Manager | Steven Zweigbaum |
+| Promotions/Marketing | TMG - The Marketing Group |
 | Stage Manager | Ira Mont |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Alexis Shorter |
+| associate company manager | Jackie Newman |
+| casting | Tara Rubin Casting |
+| company manager | Kathy Lowe |
+| general manager | Richard Frankel Productions |
+| press representative | Barlow Hartman Public Relations |
 | stage manager | Ira Mont |
 
 ## Orchestra

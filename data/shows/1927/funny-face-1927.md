@@ -828,6 +828,12 @@ people:
       name: "Vinton Freedley"
       person_id: "107518"
   crew:
+    - role: "company manager"
+      name: "HE Bryant"
+      person_id: "42779"
+    - role: "press representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
     - role: "stage manager"
       name: "Sam Fischer"
       person_id: "98080"
@@ -840,6 +846,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Cooper"
       person_id: "110420"
+    - role: "Company Manager"
+      name: "HE Bryant"
+      person_id: "42779"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
   orchestra:
     - instrument: "At the piano"
       performer: "Phil Ohman"
@@ -1090,11 +1102,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | HE Bryant |
-| Press Representative | Karl N Bernstein |
 | Producer | Alex A Aarons, Vinton Freedley |
-| company manager | HE Bryant |
-| press representative | Karl N Bernstein |
 | producer | Vinton Freedley |
 
 ## Stage Crew
@@ -1102,8 +1110,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Cooper |
+| Company Manager | HE Bryant |
+| Press Representative | Karl N Bernstein |
 | Stage Manager | Sam Fischer |
 | assistant stage manager | William Cooper |
+| company manager | HE Bryant |
+| press representative | Karl N Bernstein |
 | stage manager | Sam Fischer |
 
 ## Orchestra

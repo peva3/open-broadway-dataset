@@ -570,12 +570,24 @@ people:
       name: "André Pastoria"
       person_id: "4845"
   crew:
+    - role: "press representative"
+      name: "Bill Evans"
+      person_id: "11120"
     - role: "stage manager"
       name: "E Bronson Platt"
       person_id: "26047"
+    - role: "business manager"
+      name: "Frank Scardino"
+      person_id: "35938"
     - role: "production stage manager"
       name: "George Martin"
       person_id: "39096"
+    - role: "advertising"
+      name: "J Walter Thompson"
+      person_id: "49828"
+    - role: "casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
     - role: "Assistant Stage Manager"
       name: "Gerald Teijelo"
       person_id: "39949"
@@ -588,6 +600,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andrew Cadiff"
       person_id: "4666"
+    - role: "Casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Business Manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Advertising"
+      name: "The Entertainment Group of J. W. Thompson"
+      person_id: "pbp-theentertainmentgroupofjwthompson"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1058,18 +1091,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
 | Associate Producer | André Pastoria, Sam Crothers |
-| Business Manager | Frank Scardino |
-| Casting | Joanna Merlin |
-| General Manager | Ira Bernstein, Joseph Harris |
-| Press Representative | Bill Evans, Mary Bryant |
 | Producer | James Cresson, Martin Richards, Mary Lea Johnson, Producers Circle 2, Inc., Robert Fryer |
-| advertising | J Walter Thompson |
 | associate producer | André Pastoria |
-| business manager | Frank Scardino |
-| casting | Joanna Merlin |
-| press representative | Bill Evans |
 | producer | Martin Richards |
 | producer (in association with) | Joseph Harris |
 
@@ -1077,9 +1101,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
 | Assistant Stage Manager | Andrew Cadiff, Gerald Teijelo |
+| Business Manager | Frank Scardino |
+| Casting | Joanna Merlin |
+| General Manager | Ira Bernstein, Joseph Harris |
+| Press Representative | Bill Evans, Mary Bryant |
 | Production Stage Manager | George Martin |
 | Stage Manager | E Bronson Platt |
+| advertising | J Walter Thompson |
+| business manager | Frank Scardino |
+| casting | Joanna Merlin |
+| press representative | Bill Evans |
 | production stage manager | George Martin |
 | stage manager | E Bronson Platt |
 

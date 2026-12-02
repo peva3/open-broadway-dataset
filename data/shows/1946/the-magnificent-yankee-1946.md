@@ -170,12 +170,27 @@ people:
       name: "Arthur Hopkins"
       person_id: "7072"
   crew:
+    - role: "press representative"
+      name: "Anne Woll"
+      person_id: "5946"
+    - role: "company manager"
+      name: "Max Siegel"
+      person_id: "77412"
     - role: "stage manager"
       name: "Paul Porter"
       person_id: "87919"
     - role: "Stage Manager"
       name: "Paul Porter"
       person_id: "87919"
+    - role: "Company Manager"
+      name: "Max Siegel"
+      person_id: "77412"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Anne Woll"
+      person_id: "5946"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -325,18 +340,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Max Siegel |
-| Press Representative | Anne Woll, Richard Maney |
 | Producer | Arthur Hopkins |
-| company manager | Max Siegel |
-| press representative | Anne Woll |
 | producer | Arthur Hopkins |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Max Siegel |
+| Press Representative | Anne Woll, Richard Maney |
 | Stage Manager | Paul Porter |
+| company manager | Max Siegel |
+| press representative | Anne Woll |
 | stage manager | Paul Porter |
 
 ## Orchestra

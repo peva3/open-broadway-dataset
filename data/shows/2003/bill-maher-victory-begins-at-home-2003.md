@@ -124,7 +124,37 @@ people:
     - role: "Executive Producer"
       name: "Sheila Griffiths"
       person_id: "99631"
-  crew: []
+  crew:
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "general manager"
+      name: "Jonathan Shulman"
+      person_id: "59199"
+    - role: "assistant company manager"
+      name: "Orin Wolf"
+      person_id: "86137"
+    - role: "General Manager"
+      name: "Eric Krebs"
+      person_id: "31183"
+    - role: "General Manager"
+      name: "Jonathan Shulman"
+      person_id: "59199"
+    - role: "Company Manager"
+      name: "Jonathan Shulman"
+      person_id: "59199"
+    - role: "Assistant Company Manager"
+      name: "Orin Wolf"
+      person_id: "86137"
+    - role: "General Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Advertising"
+      name: "Rave Advertising"
+      person_id: "pbp-raveadvertising"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -181,7 +211,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -268,25 +297,26 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
-| Assistant Company Manager | Orin Wolf |
 | Associate Producer | Adam Friedson, Allen Spivak, David Friedson, Larry Magid, M. Kilburg Reedy, Michael Viner |
-| Company Manager | Jonathan Shulman |
 | Executive Producer | Sheila Griffiths |
-| General Manager | Eric Krebs, Jonathan Shulman |
-| General Press Representative | Bill Evans |
-| Press Representative | Jim Randolph |
 | Producer | Anne Strickland Squadron, CTM Productions, Eric Krebs, Jonathan Reinis |
-| assistant company manager | Orin Wolf |
 | executive producer | Sheila Griffiths |
-| general manager | Jonathan Shulman |
-| general press representative | Bill Evans +Associates |
 | producer | Anne Strickland Squadron |
 | producer (in association with) | Michael Viner |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Rave Advertising |
+| Assistant Company Manager | Orin Wolf |
+| Company Manager | Jonathan Shulman |
+| General Manager | Eric Krebs, Jonathan Shulman |
+| General Press Representative | Bill Evans |
+| Press Representative | Jim Randolph |
+| assistant company manager | Orin Wolf |
+| general manager | Jonathan Shulman |
+| general press representative | Bill Evans +Associates |
 
 ## Orchestra
 
@@ -341,7 +371,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

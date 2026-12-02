@@ -175,6 +175,9 @@ people:
       name: "Gina Shield"
       person_id: "pbp-ginashield"
   crew:
+    - role: "press representative"
+      name: "Bob Pasoli"
+      person_id: "12113"
     - role: "stage manager"
       name: "James Haire"
       person_id: "51610"
@@ -187,6 +190,12 @@ people:
     - role: "Stage Manager"
       name: "James Haire"
       person_id: "51610"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Press Representative"
+      name: "Bob Pasoli"
+      person_id: "12113"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -337,17 +346,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Producer | Gina Shield |
-| Press Representative | Bob Pasoli, Mary Bryant |
 | Producer | Frances Ann Dougherty, Michael Dewell, The American National Theatre and Academy |
-| press representative | Bob Pasoli |
 | producer | Frances Ann Dougherty |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bob Pasoli, Mary Bryant |
 | Production Manager | William Armitage |
 | Stage Manager | James Haire |
+| press representative | Bob Pasoli |
 | production manager | William Armitage |
 | stage manager | James Haire |
 

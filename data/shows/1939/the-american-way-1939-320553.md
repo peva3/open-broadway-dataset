@@ -1982,6 +1982,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Torpey"
       person_id: "111612"
+    - role: "Casting"
+      name: "Myra Hampton Streger"
+      person_id: "83130"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Company Manager"
+      name: "William G Norton"
+      person_id: "110652"
+    - role: "Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "Associate Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -2392,12 +2410,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Associate Press Representative | Ben Kornzweig |
-| Casting | Myra Hampton Streger |
-| Company Manager | William G Norton |
-| General Manager | Morris Jacobs |
-| Press Representative | John Peter Toohey |
 | Producer | Max Gordon, Sam H Harris |
 | producer | Sam H Harris |
 
@@ -2405,8 +2417,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Barbara Adams, Franklin Heller, Henry Ephron, William Atlee, William Torpey |
+| Associate Press Representative | Ben Kornzweig |
+| Casting | Myra Hampton Streger |
+| Company Manager | William G Norton |
+| General Manager | Morris Jacobs |
 | General Stage Manager | E John Kennedy |
+| Press Representative | John Peter Toohey |
 | Stage Manager | William McFadden |
 
 ## Orchestra

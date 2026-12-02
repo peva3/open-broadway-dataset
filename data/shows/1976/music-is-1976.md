@@ -379,6 +379,9 @@ people:
       name: "Edward R. Downe Jr."
       person_id: "28228"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "production stage manager"
       name: "Bob D Bernard"
       person_id: "11969"
@@ -388,6 +391,15 @@ people:
     - role: "stage manager"
       name: "Elise Warner"
       person_id: "29447"
+    - role: "press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "company manager"
+      name: "Robert H Wallner"
+      person_id: "94194"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Bob D Bernard"
       person_id: "11969"
@@ -397,6 +409,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Christopher Adler"
       person_id: "18001"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Rob Wallner"
+      person_id: "93631"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra:
     - instrument: "reeds"
       performer: "Donald Hettinger"
@@ -686,25 +710,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Company Manager | Rob Wallner |
-| General Manager | Theatre Now, Inc. |
-| Press Representative | Mary Bryant |
 | Producer | Edward R. Downe Jr., Richard Adler, Roger Berlind |
-| advertising | Ash  LeDonne |
-| company manager | Robert H Wallner |
-| general manager | Inc. Theatre Now |
-| press representative | Mary Bryant |
 | producer | Edward R. Downe Jr. |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Christopher Adler |
+| Company Manager | Rob Wallner |
+| General Manager | Theatre Now, Inc. |
+| Press Representative | Mary Bryant |
 | Production Stage Manager | Bob D Bernard |
 | Stage Manager | Elise Warner |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Christopher Adler |
+| company manager | Robert H Wallner |
+| general manager | Inc. Theatre Now |
+| press representative | Mary Bryant |
 | production stage manager | Bob D Bernard |
 | stage manager | Elise Warner |
 

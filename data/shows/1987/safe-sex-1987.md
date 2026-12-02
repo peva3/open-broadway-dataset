@@ -222,15 +222,45 @@ people:
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
+    - role: "assistant general manager"
+      name: "Brian Dunbar"
+      person_id: "12843"
     - role: "stage manager"
       name: "Glen Gardali"
       person_id: "40919"
+    - role: "general press representative"
+      name: "Jim Baldassare"
+      person_id: "55435"
+    - role: "casting"
+      name: "Jimmy Bohr"
+      person_id: "55642"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "assistant company manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "advertising"
+      name: "Spier  BBDO"
+      person_id: "100699"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
     - role: "Stage Manager"
       name: "Glen Gardali"
       person_id: "40919"
+    - role: "Casting"
+      name: "Jimmy Bohr"
+      person_id: "55642"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Press Representative"
+      name: "Jim Baldassare"
+      person_id: "55435"
+    - role: "Advertising"
+      name: "Spier  BBDO"
+      person_id: "100699"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -398,27 +428,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Spier  BBDO |
 | Associate Producer | Scott Robbe |
-| Casting | Jimmy Bohr |
-| General Manager | Leonard Soloway |
-| General Press Representative | Jim Baldassare |
 | Producer | The Shubert Organization |
-| advertising | Spier  BBDO |
-| assistant company manager | Sammy Ledbetter |
-| assistant general manager | Brian Dunbar |
 | associate producer | Scott Robbe |
-| casting | Jimmy Bohr |
-| general manager | Leonard Soloway |
-| general press representative | Jim Baldassare |
 | producer | MTM Entertainment Ltd |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Spier  BBDO |
+| Casting | Jimmy Bohr |
+| General Manager | Leonard Soloway |
+| General Press Representative | Jim Baldassare |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Glen Gardali |
+| advertising | Spier  BBDO |
+| assistant company manager | Sammy Ledbetter |
+| assistant general manager | Brian Dunbar |
+| casting | Jimmy Bohr |
+| general manager | Leonard Soloway |
+| general press representative | Jim Baldassare |
 | production stage manager | Bob Borod |
 | stage manager | Glen Gardali |
 

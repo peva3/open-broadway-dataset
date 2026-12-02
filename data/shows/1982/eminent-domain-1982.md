@@ -143,12 +143,36 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "press representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
     - role: "production stage manager"
       name: "Michael Ritchie"
       person_id: "79112"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Production Stage Manager"
       name: "Michael Ritchie"
       person_id: "79112"
+    - role: "Casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -284,22 +308,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Lynn Kressel |
-| Company Manager | William Conn |
-| Press Representative | David Roggensack |
 | Producer | Circle in the Square |
-| advertising | Ash  LeDonne |
-| casting | Lynn Kressel |
-| company manager | William Conn |
-| press representative | David Roggensack |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
 | Production Stage Manager | Michael Ritchie |
+| advertising | Ash  LeDonne |
+| casting | Lynn Kressel |
+| company manager | William Conn |
+| press representative | David Roggensack |
 | production stage manager | Michael Ritchie |
 
 ## Orchestra

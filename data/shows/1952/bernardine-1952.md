@@ -210,9 +210,15 @@ people:
       name: "Irving L Jacobs"
       person_id: "48771"
   crew:
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
     - role: "stage manager"
       name: "John Trelfall"
       person_id: "58693"
+    - role: "company manager"
+      name: "Joseph Harris"
+      person_id: "59656"
     - role: "production stage manager"
       name: "Windsor Lewis"
       person_id: "111919"
@@ -222,6 +228,15 @@ people:
     - role: "Stage Manager"
       name: "John Trelfall"
       person_id: "58693"
+    - role: "Company Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -452,19 +467,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Joseph Harris |
-| Press Representative | Arthur Cantor, John L Toohey |
 | Producer | Irving L Jacobs |
-| company manager | Joseph Harris |
-| press representative | John L Toohey |
 | producer | Irving L Jacobs |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph Harris |
+| Press Representative | Arthur Cantor, John L Toohey |
 | Production Stage Manager | Windsor Lewis |
 | Stage Manager | John Trelfall |
+| company manager | Joseph Harris |
+| press representative | John L Toohey |
 | production stage manager | Windsor Lewis |
 | stage manager | John Trelfall |
 

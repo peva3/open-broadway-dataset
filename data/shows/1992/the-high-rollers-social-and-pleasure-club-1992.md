@@ -303,12 +303,42 @@ people:
       name: "Irving Welzer"
       person_id: "48814"
   crew:
+    - role: "casting"
+      name: "Alan Filderman"
+      person_id: "1812"
+    - role: "general manager"
+      name: "Brent Peek Productions"
+      person_id: "12762"
     - role: "stage manager"
       name: "David H Bosboom"
       person_id: "21807"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "company manager"
+      name: "Kip Makkonen"
+      person_id: "63897"
+    - role: "press representative"
+      name: "Inc. Springer Associates"
+      person_id: "100713"
     - role: "Stage Manager"
       name: "David Bosboom"
       person_id: "21558"
+    - role: "Casting"
+      name: "Alan Filderman"
+      person_id: "1812"
+    - role: "General Manager"
+      name: "Brent Peek Productions"
+      person_id: "12762"
+    - role: "Company Manager"
+      name: "Kip Makkonen"
+      person_id: "63897"
+    - role: "Press Representative"
+      name: "Springer Associates PR"
+      person_id: "pbp-springerassociatespr"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -511,26 +541,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
 | Associate Producer | Donald Tick, Irving Welzer, Mary Ellen Glass, Nicholas Evans |
-| Casting | Alan Filderman |
-| Company Manager | Kip Makkonen |
-| General Manager | Brent Peek Productions |
-| Press Representative | Springer Associates PR |
 | Producer | Allen M Shore, Dennis Grimaldi, Judy Gordon, Martin Markinson |
-| advertising | Grey Entertainment & Media |
 | associate producer | Irving Welzer |
-| casting | Alan Filderman |
-| company manager | Kip Makkonen |
-| general manager | Brent Peek Productions |
-| press representative | Inc. Springer Associates |
 | producer | Allen M Shore |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Casting | Alan Filderman |
+| Company Manager | Kip Makkonen |
+| General Manager | Brent Peek Productions |
+| Press Representative | Springer Associates PR |
 | Stage Manager | David Bosboom |
+| advertising | Grey Entertainment & Media |
+| casting | Alan Filderman |
+| company manager | Kip Makkonen |
+| general manager | Brent Peek Productions |
+| press representative | Inc. Springer Associates |
 | stage manager | David H Bosboom |
 
 ## Orchestra

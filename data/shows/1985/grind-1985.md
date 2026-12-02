@@ -495,12 +495,24 @@ people:
       name: "Sam Crothers"
       person_id: "98065"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Beverley Randolph"
       person_id: "10917"
+    - role: "press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
     - role: "stage manager"
       name: "Richard Evans"
       person_id: "92697"
+    - role: "company manager"
+      name: "Sally Campbell"
+      person_id: "97899"
     - role: "assistant stage manager"
       name: "William Kirk"
       person_id: "111003"
@@ -513,6 +525,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Kirk"
       person_id: "111003"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Company Manager"
+      name: "Sally Campbell Morse"
+      person_id: "97900"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Advertising"
+      name: "Ash / LeDonne / Fisher"
+      person_id: "pbp-ashledonnefisher"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -958,17 +985,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash / LeDonne / Fisher |
-| Company Manager | Sally Campbell Morse |
 | Executive Producer | Ruth Mitchell, Sam Crothers |
-| General Manager | Ralph Roseman, Theatre Now, Inc. |
-| Press Representative | Mary Bryant |
 | Producer | Harold Prince, James M Nederlander, John J Pomerantz, Kenneth D. Greenblatt, Martin Richards, Mary Lea Johnson, Michael Frazier |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Sally Campbell |
 | executive producer | Ruth Mitchell |
-| general manager | Ralph Roseman |
-| press representative | Mary Bryant |
 | producer | Martin Richards |
 | producer (in association with) | Susan Madden Samson |
 
@@ -976,10 +995,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash / LeDonne / Fisher |
 | Assistant Stage Manager | William Kirk |
+| Company Manager | Sally Campbell Morse |
+| General Manager | Ralph Roseman, Theatre Now, Inc. |
+| Press Representative | Mary Bryant |
 | Production Stage Manager | Beverley Randolph |
 | Stage Manager | Richard Evans |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | William Kirk |
+| company manager | Sally Campbell |
+| general manager | Ralph Roseman |
+| press representative | Mary Bryant |
 | production stage manager | Beverley Randolph |
 | stage manager | Richard Evans |
 

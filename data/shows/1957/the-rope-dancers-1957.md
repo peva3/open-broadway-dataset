@@ -145,9 +145,24 @@ people:
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "press assistant"
+      name: "Mae Lyons"
+      person_id: "71551"
+    - role: "company manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "press associate"
+      name: "Reginald Denenholz"
+      person_id: "92034"
     - role: "assistant stage manager"
       name: "Richard Bender"
       person_id: "92513"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Lucia Victor"
       person_id: "69772"
@@ -157,6 +172,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Bender"
       person_id: "92513"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Associate"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Associate"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Assistant"
+      name: "Mae Lyons"
+      person_id: "71551"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -400,17 +433,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Morton Gottlieb |
-| General Manager | Victor Samrock |
-| Press Assistant | Mae Lyons |
-| Press Associate | Reginald Denenholz, Walter Alford |
-| Press Representative | William Fields |
 | Producer | Gilbert Miller, The Playwrights' Company |
-| company manager | Morton Gottlieb |
-| general manager | Victor Samrock |
-| press assistant | Mae Lyons |
-| press associate | Reginald Denenholz |
-| press representative | William Fields |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -418,9 +441,19 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Richard Bender |
+| Company Manager | Morton Gottlieb |
+| General Manager | Victor Samrock |
+| Press Assistant | Mae Lyons |
+| Press Associate | Reginald Denenholz, Walter Alford |
+| Press Representative | William Fields |
 | Production Stage Manager | Lucia Victor |
 | Stage Manager | Frank Dudley |
 | assistant stage manager | Richard Bender |
+| company manager | Morton Gottlieb |
+| general manager | Victor Samrock |
+| press assistant | Mae Lyons |
+| press associate | Reginald Denenholz |
+| press representative | William Fields |
 | production stage manager | Lucia Victor |
 | stage manager | Frank Dudley |
 

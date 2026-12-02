@@ -261,9 +261,51 @@ people:
     - role: "production stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Iron Man Productions"
+      person_id: "48699"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Stage Manager"
       name: "Brandon Kahn"
       person_id: "12658"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "General Manager"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "Assistant Company Manager"
+      name: "Chelsea Salyer"
+      person_id: "pbp-chelseasalyer"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -421,26 +463,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Chelsea Salyer |
 | Associate Producer | Sheila Steinberg |
-| Casting | Jack Bowdan, Jay Binder |
-| General Manager | John E Gendron |
-| General Press Representative | Aperture Public Relations |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
 | Producer | Ben Sprecher, Emanuel Azenberg, Ira Pittelman, Jeffrey A. Sine, Max Cooper, Roy Furman, Ruth Hendel, Scott Landis, Scott M. Delman, Wendy Federman |
-| advertising | Inc. Serino Coyne |
-| casting | Jay Binder |
-| general manager | Iron Man Productions |
-| general press representative | Boneau  Bryan Brown |
 | producer | Ben Sprecher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Chelsea Salyer |
+| Casting | Jack Bowdan, Jay Binder |
+| General Manager | John E Gendron |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
 | Stage Manager | Brandon Kahn |
+| advertising | Inc. Serino Coyne |
+| casting | Jay Binder |
+| general manager | Iron Man Productions |
+| general press representative | Boneau  Bryan Brown |
 | production stage manager | Barclay Stiff |
 
 ## Orchestra

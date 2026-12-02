@@ -171,18 +171,42 @@ people:
       name: "Manning Gurian"
       person_id: "71876"
   crew:
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "stage manager"
       name: "George Petrarca"
       person_id: "39241"
+    - role: "press representative"
+      name: "Mary Ward"
+      person_id: "76325"
     - role: "production stage manager"
       name: "Perry Bruskin"
       person_id: "88929"
+    - role: "company manager"
+      name: "Richard Skinner"
+      person_id: "93155"
     - role: "Production Stage Manager"
       name: "Perry Bruskin"
       person_id: "88929"
     - role: "Stage Manager"
       name: "George Petrarca"
       person_id: "39241"
+    - role: "Company Manager"
+      name: "Richard Skinner"
+      person_id: "93155"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "Mary Ward"
+      person_id: "76325"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -321,21 +345,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| Company Manager | Richard Skinner |
-| Press Representative | Lewis Harmon, Mary Ward, Sol Jacobson |
 | Producer | Manning Gurian |
-| advertising | Fred Golden |
-| company manager | Richard Skinner |
-| press representative | Mary Ward |
 | producer | Manning Gurian |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Company Manager | Richard Skinner |
+| Press Representative | Lewis Harmon, Mary Ward, Sol Jacobson |
 | Production Stage Manager | Perry Bruskin |
 | Stage Manager | George Petrarca |
+| advertising | Fred Golden |
+| company manager | Richard Skinner |
+| press representative | Mary Ward |
 | production stage manager | Perry Bruskin |
 | stage manager | George Petrarca |
 

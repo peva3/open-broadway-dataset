@@ -190,6 +190,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Barnett Biro"
       person_id: "8453"
+    - role: "General Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -335,8 +341,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Samuel J Friedman |
-| Press Representative | Lewis Harmon |
 | Producer | Alexander H Cohen, James Russo, Michael Ellis |
 | producer (in association with) | Clarence M Shapiro |
 
@@ -345,6 +349,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Barnett Biro |
+| General Press Representative | Samuel J Friedman |
+| Press Representative | Lewis Harmon |
 | Stage Manager | Richard Saunders |
 
 ## Orchestra

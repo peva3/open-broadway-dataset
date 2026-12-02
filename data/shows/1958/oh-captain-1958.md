@@ -737,12 +737,21 @@ people:
       name: "Theatre Corporation of America"
       person_id: "pbp-theatrecorporationofamerica"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
     - role: "stage manager"
       name: "Doris S Einstein"
       person_id: "24746"
     - role: "production stage manager"
       name: "George Quick"
       person_id: "39271"
+    - role: "general press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "assistant stage manager"
       name: "Rafael Ferrer"
       person_id: "90940"
@@ -752,6 +761,21 @@ people:
     - role: "Stage Manager"
       name: "Doris S Einstein"
       person_id: "24746"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "Press Representative"
+      name: "Jay Russell"
+      person_id: "53347"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1125,22 +1149,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | C Edwin Knill |
-| General Press Representative | Harvey B Sabinson |
-| Press Representative | Bernard Simon, David Powers, Jay Russell |
 | Producer | Howard Merrill, Theatre Corporation of America |
 | associate to the producers | Jeff Britton |
-| general manager | C Edwin Knill |
-| general press representative | Harvey B Sabinson |
-| press representative | Bernard Simon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Bernard Simon, David Powers, Jay Russell |
 | Production Stage Manager | George Quick |
 | Stage Manager | Doris S Einstein |
 | assistant stage manager | Rafael Ferrer |
+| general manager | C Edwin Knill |
+| general press representative | Harvey B Sabinson |
+| press representative | Bernard Simon |
 | production stage manager | George Quick |
 | stage manager | Doris S Einstein |
 

@@ -345,6 +345,15 @@ people:
     - role: "Stage Manager"
       name: "James Doolan"
       person_id: "pbp-jamesdoolan"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Harry Nigro"
+      person_id: "44273"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -508,7 +517,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Samuel Liff |
-| General Press Representative | Harry Nigro, Harvey B Sabinson, Lee Solters |
 | Producer | David Merrick Arts Foundation |
 | associate producer | Samuel Liff |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -517,6 +525,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Harry Nigro, Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Jeff Chambers |
 | Stage Manager | James Doolan |
 

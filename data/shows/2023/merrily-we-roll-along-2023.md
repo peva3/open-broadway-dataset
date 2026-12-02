@@ -517,6 +517,12 @@ people:
       name: "Thomas Swayne"
       person_id: "pbp-thomasswayne"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Jason Thinger"
+      person_id: "pbp-jasonthinger"
     - role: "Production Stage Manager"
       name: "Jhanaë K-C Bonnick"
       person_id: "pbp-jhanaekcbonnick"
@@ -529,9 +535,48 @@ people:
     - role: "Production Properties"
       name: "Rachel M. F. Kenner"
       person_id: "pbp-rachelmfkenner"
+    - role: "Associate General Manager"
+      name: "Jessie Douglas"
+      person_id: "pbp-jessiedouglas"
+    - role: "Assistant General Manager"
+      name: "Marty McGuire"
+      person_id: "pbp-martymcguire"
+    - role: "Company Manager"
+      name: "Brittany Weber"
+      person_id: "pbp-brittanyweber"
+    - role: "Associate Company Manager"
+      name: "Carrie Jablansky"
+      person_id: "pbp-carriejablansky"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Alex Seeley"
+      person_id: "pbp-alexseeley"
+    - role: "Press Representative"
+      name: "Nicolette Carcaldi"
+      person_id: "pbp-nicolettecarcaldi"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
     - role: "Assistant Stage Manager"
       name: "Michael Medina"
       person_id: "pbp-michaelmedina"
+    - role: "Associate Company Manager"
+      name: "Weiyi Liang"
+      person_id: "pbp-weiyiliang"
+    - role: "Assistant Company Manager"
+      name: "J. Kenneth Anthony"
+      person_id: "pbp-jkennethanthony"
   orchestra:
     - instrument: "Keyboard"
       performer: "Bryson Baumgartel"
@@ -1234,18 +1279,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | J. Kenneth Anthony |
-| Assistant General Manager | Marty McGuire |
-| Associate Company Manager | Carrie Jablansky, Weiyi Liang |
-| Associate General Manager | Jessie Douglas |
-| Casting | Jason Thinger, Jim Carnahan |
 | Co-Producer | Abrams Corr/Mary Maggio, Andrew Diamond/Katler-Solomon Productions, Cleveland O’Neal III/Tom Tuft, Craig Balsam/PBL Productions, Creative Partners Productions, Debbie Bisno, Dodge Hall Productions/Carl Moellenberg, Eastern Standard Time, Fakston Productions, FineWomen Productions/Henry R. Muñoz III, Friedman Simpson/Vernon Stuckelman, Key to the City Productions, Lang Entertainment Group, Marc David Levine, Mary Jo and Ted Shen, New York Theatre Workshop, No Guarantees Productions, OHenry Productions, Osh Ashruf/Brenner-Ivey, Playing Field, Richard Batchelder/Trunfio Ryan, Robert Greenblatt/Jonathan Littman, Stephanie P McClelland, Sue Gilad &amp; Larry Rogowsky, The Menier Chocolate Factory, Thomas Swayne/Lamar Richardson, Timothy Bloom, William Frisbie/J.J. Powell, Winkler &amp; Smalberg, deRoy DiMauro Productions/Medley Houlihan |
-| Company Manager | Brittany Weber |
-| Digital Marketing | SINE Digital |
-| General Press Representative | Polk &amp; Co. |
 | Original Producer | The Menier Chocolate Factory |
-| Press Representative | Alex Seeley, Colgan McNeil, Matt Polk, Nicolette Carcaldi |
 | Producer | David Babani, Jeff Romley, Patrick Catullo, Sonia Friedman Productions |
 | Senior Associate Producer for Sonia Friedman Productions | Thomas Swayne |
 
@@ -1253,7 +1288,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | J. Kenneth Anthony |
+| Assistant General Manager | Marty McGuire |
 | Assistant Stage Manager | Imani Champion, Michael Medina |
+| Associate Company Manager | Carrie Jablansky, Weiyi Liang |
+| Associate General Manager | Jessie Douglas |
+| Casting | Jason Thinger, Jim Carnahan |
+| Company Manager | Brittany Weber |
+| Digital Marketing | SINE Digital |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alex Seeley, Colgan McNeil, Matt Polk, Nicolette Carcaldi |
 | Production Properties | Rachel M. F. Kenner |
 | Production Stage Manager | Jhanaë K-C Bonnick |
 | Stage Manager | Fatimah Amill |

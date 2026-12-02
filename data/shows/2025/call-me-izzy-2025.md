@@ -187,6 +187,15 @@ people:
       name: "Puaseisei Patu-Tanielu"
       person_id: "pbp-puaseiseipatutanielu"
   crew:
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "Casting"
+      name: "Joe Gery"
+      person_id: "pbp-joegery"
     - role: "Production Stage Manager"
       name: "Howard Tilkin"
       person_id: "pbp-howardtilkin"
@@ -196,6 +205,42 @@ people:
     - role: "Production Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "General Manager"
+      name: "Chris Aniello"
+      person_id: "17670"
+    - role: "Associate General Manager"
+      name: "Andrew Fick"
+      person_id: "pbp-andrewfick"
+    - role: "Company Manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
+    - role: "Assistant Company Manager"
+      name: "Hannah DelMonte"
+      person_id: "pbp-hannahdelmonte"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Caitlin Brightman"
+      person_id: "pbp-caitlinbrightman"
+    - role: "Press Representative"
+      name: "Danaley Silan"
+      person_id: "pbp-danaleysilan"
+    - role: "Press Representative"
+      name: "Elizabeth Erb"
+      person_id: "pbp-elizabetherb"
+    - role: "Advertising and Social Media"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -432,24 +477,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising and Social Media | SpotCo |
-| Assistant Company Manager | Hannah DelMonte |
-| Associate General Manager | Andrew Fick |
 | Associate Producer | Evan Schild, Puaseisei Patu-Tanielu |
-| Casting | Caparelliotis Casting, David Caparelliotis, Joe Gery |
 | Co-Producer | Andrew Caravella/An 11:11 Experience, BB Investments/CloseUp Productions, Be Forward Productions, Charles D. Urstadt, Emily Blavatnik, Gary &amp; Marlene Cohen/Thomas &amp; Judy Kleinman, Jack Lane/Heather Shields, James L Nederlander, Jenna Segal, Lynn Londen, Mickey Liddell &amp; Pete Shilaimon, No Guarantees Productions, Peter Trevisani/WitzEnd DRGR, Ryan Chang, The Shubert Organization, TodayTix Group, Tom Tuft, deRoy Davis Adler |
-| Company Manager | Bobby Driggers |
-| Digital Marketing | SINE Digital |
-| General Manager | Chris Aniello |
-| General Press Representative | Vivacity Media Group |
-| Press Representative | Caitlin Brightman, Danaley Silan, Elizabeth Erb, Leslie Papa, Whitney Holden Gore |
 | Producer | P3 Productions, Robert Ahrens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising and Social Media | SpotCo |
+| Assistant Company Manager | Hannah DelMonte |
 | Assistant Stage Manager | Elizabeth Allen |
+| Associate General Manager | Andrew Fick |
+| Casting | Caparelliotis Casting, David Caparelliotis, Joe Gery |
+| Company Manager | Bobby Driggers |
+| Digital Marketing | SINE Digital |
+| General Manager | Chris Aniello |
+| General Press Representative | Vivacity Media Group |
+| Press Representative | Caitlin Brightman, Danaley Silan, Elizabeth Erb, Leslie Papa, Whitney Holden Gore |
 | Production Props Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Howard Tilkin |
 

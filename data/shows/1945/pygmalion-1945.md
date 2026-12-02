@@ -203,6 +203,9 @@ people:
     - role: "stage manager"
       name: "Alfred Boylen"
       person_id: "2879"
+    - role: "company manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
     - role: "general stage manager"
       name: "Moe Hack"
       person_id: "81456"
@@ -212,6 +215,9 @@ people:
     - role: "assistant stage manager"
       name: "Walter Kapp"
       person_id: "109145"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Manager"
       name: "Robert Woods"
       person_id: "95014"
@@ -224,6 +230,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Walter Kapp"
       person_id: "109145"
+    - role: "Company Manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -395,11 +410,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Chandos Sweet |
-| Press Representative | Walter Alford, William Fields |
 | Producer | Theatre Incorporated |
-| company manager | Chandos Sweet |
-| press representative | William Fields |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -407,11 +418,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Walter Kapp |
+| Company Manager | Chandos Sweet |
 | General Stage Manager | Moe Hack |
+| Press Representative | Walter Alford, William Fields |
 | Production Manager | Robert Woods |
 | Stage Manager | Alfred Boylen |
 | assistant stage manager | Walter Kapp |
+| company manager | Chandos Sweet |
 | general stage manager | Moe Hack |
+| press representative | William Fields |
 | production manager | Robert Woods |
 | stage manager | Alfred Boylen |
 

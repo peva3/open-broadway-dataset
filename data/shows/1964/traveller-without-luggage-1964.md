@@ -233,15 +233,36 @@ people:
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "assistant stage manager"
       name: "Peter Gumeny"
       person_id: "89195"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "general manager"
+      name: "Sherman Gross"
+      person_id: "99789"
     - role: "Production Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
     - role: "Assistant Stage Manager"
       name: "Peter Gumeny"
       person_id: "89195"
+    - role: "General Manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -404,22 +425,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| General Manager | Sherman Gross |
-| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Producer | Carroll Masterson, Harris Masterson, Norman Twain |
-| advertising | Fred Golden |
-| general manager | Sherman Gross |
-| press representative | Seymour Krawitz |
 | producer | Norman Twain |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Peter Gumeny |
+| General Manager | Sherman Gross |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Del Hughes |
+| advertising | Fred Golden |
 | assistant stage manager | Peter Gumeny |
+| general manager | Sherman Gross |
+| press representative | Seymour Krawitz |
 | production stage manager | Del Hughes |
 
 ## Orchestra

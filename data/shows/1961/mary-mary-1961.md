@@ -315,18 +315,48 @@ people:
       name: "Lyn Austin"
       person_id: "70353"
   crew:
+    - role: "company manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
     - role: "production stage manager"
       name: "Bill Ross"
       person_id: "11259"
     - role: "stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "general press representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Production Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
     - role: "Stage Manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "John Drew Devereaux"
       person_id: "57310"
@@ -336,6 +366,12 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "General Press Representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -525,18 +561,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lyn Austin |
-| Casting | Terry Fay |
-| Company Manager | Ben Rosenberg |
-| General Manager | Victor Samrock |
-| General Press Representative | Samuel Lurie |
-| Press Representative | Merle Debuskey, Seymour Krawitz, Shirley Herz |
 | Producer | Roger L Stevens |
 | associate producer | Lyn Austin |
-| casting | Terry Fay |
-| company manager | Ben Rosenberg |
-| general manager | Victor Samrock |
-| general press representative | Samuel Lurie |
-| press representative | Seymour Krawitz |
 | producer | Roger L Stevens |
 | producer (in association with) | Inc. Collin Productions |
 
@@ -544,8 +570,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | Ben Rosenberg |
+| General Manager | Victor Samrock |
+| General Press Representative | Samuel Lurie |
+| Press Representative | Merle Debuskey, Seymour Krawitz, Shirley Herz |
 | Production Stage Manager | Bill Ross, John Drew Devereaux |
 | Stage Manager | John Drew Devereaux, Pirie MacDonald, Wayne Carson |
+| casting | Terry Fay |
+| company manager | Ben Rosenberg |
+| general manager | Victor Samrock |
+| general press representative | Samuel Lurie |
+| press representative | Seymour Krawitz |
 | production stage manager | Bill Ross |
 | stage manager | John Drew Devereaux |
 

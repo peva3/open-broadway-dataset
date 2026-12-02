@@ -349,6 +349,15 @@ people:
       name: "Peg McGetrick"
       person_id: "pbp-pegmcgetrick"
   crew:
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Kevin Metzger-Timson"
+      person_id: "pbp-kevinmetzgertimson"
+    - role: "Casting"
+      name: "Tara Rubin"
+      person_id: "103088"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
@@ -364,6 +373,30 @@ people:
     - role: "Production Properties Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Associate General Manager"
+      name: "Devon Miller"
+      person_id: "pbp-devonmiller"
+    - role: "Company Manager"
+      name: "Steve Greer"
+      person_id: "101522"
+    - role: "Assistant Company Manager"
+      name: "Jayla Pollock"
+      person_id: "pbp-jaylapollock"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Colleen Donahue"
+      person_id: "pbp-colleendonahue"
+    - role: "Advertising & Marketing"
+      name: "RPM"
+      person_id: "pbp-rpm"
   orchestra:
     - instrument: "Keyboard"
       performer: "Rick Fox"
@@ -1192,21 +1225,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | RPM |
-| Assistant Company Manager | Jayla Pollock |
-| Associate General Manager | Devon Miller |
-| Casting | Kevin Metzger-Timson, Tara Rubin, The TRC Company |
 | Co-Producer | Alexander Robertson/Harmony Harris, Ann Magee/Joan P. Waechter, Arielle Tepper, Bob Boyett, Brianna Leigh Bell, Candy Spelling, Danielle Del, Gerardo Braggiotti/Paolo Zannoni, John Gore Organization, John Paul DeJoria, Jon Avnet, Karen LeFrak/Iris Smith, Larry &amp; Martha Day, Marc Johnston, Mary Gerdts &amp; Douglas McKinney, Melody Place, Michael Ravenhill, Nederlander Presentations Inc, Peermusic, Peg McGetrick, Rick Perez/Rafael Herrera, Steve Tisch, Taitan Capital, Inc., Teresa J. Huber, The Shubert Organization, Tony Fernandes, Werner Entertainment, Western Costume Co. |
-| Company Manager | Steve Greer |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Colleen Donahue, Susanne Tighe |
 | Producer | Ostar Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | RPM |
+| Assistant Company Manager | Jayla Pollock |
 | Assistant Stage Manager | John Carpentier, Kathleen Rose Gallardo |
+| Associate General Manager | Devon Miller |
+| Casting | Kevin Metzger-Timson, Tara Rubin, The TRC Company |
+| Company Manager | Steve Greer |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Colleen Donahue, Susanne Tighe |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Bonnie L Becker |
 | Stage Manager | Katherine Wallace |

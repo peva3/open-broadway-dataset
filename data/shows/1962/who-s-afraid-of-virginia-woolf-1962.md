@@ -219,9 +219,21 @@ people:
     - role: "stage manager"
       name: "Arthur Pepine"
       person_id: "7235"
+    - role: "advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "press representative"
+      name: "Eugene Secunda"
+      person_id: "32445"
+    - role: "general press representative"
+      name: "Howard Atlee"
+      person_id: "47351"
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "business manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
     - role: "Production Stage Manager"
       name: "Mark Wright"
       person_id: "74847"
@@ -231,6 +243,27 @@ people:
     - role: "Stage Manager"
       name: "Richard d'Anjou"
       person_id: "pbp-richarddanjou"
+    - role: "Business Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Press Representative"
+      name: "Michael Sean O'Shea"
+      person_id: "79157"
+    - role: "Press Representative"
+      name: "Eugene Secunda"
+      person_id: "32445"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Press Representative"
+      name: "Ruth Cage"
+      person_id: "97082"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -536,22 +569,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
-| Business Manager | Michael Goldreyer |
-| Press Representative | Eugene Secunda, Howard Atlee, Michael Sean O'Shea, Ruth Cage |
 | Producer | Clinton Wilder, Richard Barr, Theatre 1963 |
-| advertising | Don Josephson |
-| business manager | Michael Goldreyer |
-| general press representative | Howard Atlee |
-| press representative | Eugene Secunda |
 | producer | Inc. Pisces Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Business Manager | Michael Goldreyer |
+| Press Representative | Eugene Secunda, Howard Atlee, Michael Sean O'Shea, Ruth Cage |
 | Production Stage Manager | Mark Wright |
 | Stage Manager | Arthur Pepine, Richard d'Anjou |
+| advertising | Don Josephson |
+| business manager | Michael Goldreyer |
+| general press representative | Howard Atlee |
+| press representative | Eugene Secunda |
 | production stage manager | Mark Wright |
 | stage manager | Arthur Pepine |
 

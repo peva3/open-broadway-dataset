@@ -186,18 +186,33 @@ people:
       name: "Joseph Neebe"
       person_id: "59881"
   crew:
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "assistant stage manager"
       name: "Douglas Gordon"
       person_id: "25676"
     - role: "stage manager"
       name: "Richard Grayson"
       person_id: "92775"
+    - role: "general manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
     - role: "Stage Manager"
       name: "Richard Grayson"
       person_id: "92775"
     - role: "Assistant Stage Manager"
       name: "Douglas Gordon"
       person_id: "25676"
+    - role: "General Manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -366,11 +381,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Samuel H Schwartz |
-| Press Representative | Abner D Klipstein, Leo Freedman |
 | Producer | Charles Adams, Joseph Neebe |
-| general manager | Samuel H Schwartz |
-| press representative | Abner D Klipstein |
 | producer | Joseph Neebe |
 
 ## Stage Crew
@@ -378,8 +389,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Douglas Gordon |
+| General Manager | Samuel H Schwartz |
+| Press Representative | Abner D Klipstein, Leo Freedman |
 | Stage Manager | Richard Grayson |
 | assistant stage manager | Douglas Gordon |
+| general manager | Samuel H Schwartz |
+| press representative | Abner D Klipstein |
 | stage manager | Richard Grayson |
 
 ## Orchestra

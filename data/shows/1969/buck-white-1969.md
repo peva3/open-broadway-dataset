@@ -199,12 +199,21 @@ people:
       name: "Zev Buffman"
       person_id: "pbp-zevbuffman"
   crew:
+    - role: "press representative"
+      name: "John A Prescott"
+      person_id: "56726"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Press Representative"
+      name: "John A Prescott"
+      person_id: "56726"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -361,9 +370,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | John A Prescott, Robert Ganshaw |
 | Producer | Zev Buffman |
-| press representative | John A Prescott |
 | producer | Zev Bufman |
 | producer (in association with) | John Prods. |
 
@@ -371,7 +378,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | John A Prescott, Robert Ganshaw |
 | Production Stage Manager | Martin Gold |
+| press representative | John A Prescott |
 | production stage manager | Martin Gold |
 
 ## Orchestra

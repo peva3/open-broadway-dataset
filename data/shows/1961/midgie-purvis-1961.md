@@ -207,6 +207,9 @@ people:
       name: "Robert Whitehead"
       person_id: "94992"
   crew:
+    - role: "press representative"
+      name: "Anne Woll"
+      person_id: "5946"
     - role: "production stage manager"
       name: "Edmund Baylies"
       person_id: "27278"
@@ -219,6 +222,15 @@ people:
     - role: "Stage Manager"
       name: "William Callan"
       person_id: "110349"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Press Representative"
+      name: "Anne Woll"
+      person_id: "5946"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -389,9 +401,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Anne Woll, Martin Shwartz, Richard Maney |
 | Producer | Robert Whitehead |
-| press representative | Anne Woll |
 | producer | Robert Whitehead |
 | producer (in association with) | Roger L Stevens |
 
@@ -399,8 +409,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Anne Woll, Martin Shwartz, Richard Maney |
 | Production Stage Manager | Edmund Baylies |
 | Stage Manager | William Callan |
+| press representative | Anne Woll |
 | production stage manager | Edmund Baylies |
 | stage manager | William Callan |
 

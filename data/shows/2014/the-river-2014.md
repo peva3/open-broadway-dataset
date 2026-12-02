@@ -185,15 +185,45 @@ people:
       name: "1001 Nights Productions"
       person_id: "pbp-1001nightsproductions"
   crew:
+    - role: "casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
     - role: "Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Amy Ball"
+      person_id: "4335"
     - role: "UK Production Manager"
       name: "Tariq Rifaat"
       person_id: "103100"
+    - role: "Company Manager"
+      name: "Heidi Neven"
+      person_id: "44931"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "General Manager, Circle in the Square"
+      name: "Susan Frankel"
+      person_id: "pbp-susanfrankel"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -430,26 +460,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | 1001 Nights Productions, Just+For+Laughs+Theatricals |
-| Casting | Amy Ball, Jim Carnahan |
-| Company Manager | Heidi Neven |
-| General Manager, Circle in the Square | Susan Frankel |
-| General Press Representative | Aperture Public Relations |
 | Originating Producer | The Royal Court Theatre |
-| Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
 | Producer | Circle in the Square Theatre School, Colin Callender, Roger Berlind, Scott Landis, Scott Rudin, Sonia Friedman Productions, Stuart Thompson, TulchinBartner Productions |
 | associate producer | JFL Theatricals |
-| casting | Jim Carnahan |
 | producer | Stuart Thompson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Amy Ball, Jim Carnahan |
+| Company Manager | Heidi Neven |
+| General Manager, Circle in the Square | Susan Frankel |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
 | UK Production Manager | Tariq Rifaat |
+| casting | Jim Carnahan |
 
 ## Orchestra
 

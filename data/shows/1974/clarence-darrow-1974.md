@@ -78,12 +78,21 @@ people:
     - role: "production stage manager"
       name: "George Eckert"
       person_id: "38664"
+    - role: "press representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
     - role: "Production Stage Manager"
       name: "George Eckert"
       person_id: "38664"
     - role: "Stage Manager"
       name: "Bernie Baker"
       person_id: "pbp-berniebaker"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -238,17 +247,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Patricia Krawitz, Seymour Krawitz |
 | Producer | Don Gregory, Mike Merrick |
-| press representative | Patricia McLean Krawitz |
 | producer | Mike Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Patricia Krawitz, Seymour Krawitz |
 | Production Stage Manager | George Eckert |
 | Stage Manager | Bernie Baker |
+| press representative | Patricia McLean Krawitz |
 | production stage manager | George Eckert |
 | stage manager | Benny Baker |
 

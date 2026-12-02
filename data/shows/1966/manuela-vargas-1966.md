@@ -203,18 +203,45 @@ people:
       name: "Norman Twain"
       person_id: "85512"
   crew:
+    - role: "press assistant"
+      name: "Carl Samrock"
+      person_id: "14373"
     - role: "stage manager"
       name: "J Iglesias"
       person_id: "49524"
+    - role: "press representative"
+      name: "Jeannie Gibson Merrick"
+      person_id: "54106"
     - role: "production manager"
       name: "Joaquin I Tenorio"
       person_id: "56148"
+    - role: "general manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "company manager"
+      name: "Virginia Snow"
+      person_id: "108031"
     - role: "Production Manager"
       name: "Joaquin I Tenorio"
       person_id: "56148"
     - role: "Stage Manager"
       name: "J Iglesias"
       person_id: "49524"
+    - role: "General Manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "Company Manager"
+      name: "Virginia Snow"
+      person_id: "108031"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Jeannie Gibson Merrick"
+      person_id: "54106"
+    - role: "Press Assistant"
+      name: "Carl Samrock"
+      person_id: "14373"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -357,23 +384,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Virginia Snow |
-| General Manager | Sherman Gross |
-| Press Assistant | Carl Samrock |
-| Press Representative | Jeannie Gibson Merrick, Max Eisen |
 | Producer | Norman Twain |
-| company manager | Virginia Snow |
-| general manager | Sherman Gross |
-| press assistant | Carl Samrock |
-| press representative | Jeannie Gibson Merrick |
 | producer | Norman Twain |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Virginia Snow |
+| General Manager | Sherman Gross |
+| Press Assistant | Carl Samrock |
+| Press Representative | Jeannie Gibson Merrick, Max Eisen |
 | Production Manager | Joaquin I Tenorio |
 | Stage Manager | J Iglesias |
+| company manager | Virginia Snow |
+| general manager | Sherman Gross |
+| press assistant | Carl Samrock |
+| press representative | Jeannie Gibson Merrick |
 | production manager | Joaquin I Tenorio |
 | stage manager | J Iglesias |
 

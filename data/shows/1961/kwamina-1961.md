@@ -625,6 +625,18 @@ people:
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "company manager"
+      name: "Charles Gnys"
+      person_id: "16356"
+    - role: "press assistant"
+      name: "Fred Weterick"
+      person_id: "36711"
     - role: "production stage manager"
       name: "James E Wall"
       person_id: "51458"
@@ -637,6 +649,21 @@ people:
     - role: "Stage Manager"
       name: "William Weaver"
       person_id: "111687"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "Charles Gnys"
+      person_id: "16356"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Press Assistant"
+      name: "Fred Weterick"
+      person_id: "36711"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -901,23 +928,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Charles Gnys |
-| General Manager | C Edwin Knill |
-| Press Assistant | Fred Weterick |
-| Press Representative | Ben Washer, Frank Goodman |
 | Producer | Alfred De Liagre, Jr. |
-| company manager | Charles Gnys |
-| general manager | C Edwin Knill |
-| press assistant | Fred Weterick |
-| press representative | Ben Washer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Charles Gnys |
+| General Manager | C Edwin Knill |
+| Press Assistant | Fred Weterick |
+| Press Representative | Ben Washer, Frank Goodman |
 | Production Stage Manager | James E Wall |
 | Stage Manager | Arthur Marlowe, William Weaver |
+| company manager | Charles Gnys |
+| general manager | C Edwin Knill |
+| press assistant | Fred Weterick |
+| press representative | Ben Washer |
 | production stage manager | James E Wall |
 
 ## Orchestra

@@ -145,18 +145,42 @@ people:
       name: "The Landmark Entertainment Group"
       person_id: "pbp-thelandmarkentertainmentgroup"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
     - role: "stage manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "company manager"
+      name: "Tom Santopietro"
+      person_id: "105598"
     - role: "Production Stage Manager"
       name: "Dianne Trulock"
       person_id: "23429"
     - role: "Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
+    - role: "General Manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Company Manager"
+      name: "Tom Santopietro"
+      person_id: "105598"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -328,15 +352,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Tom Santopietro |
-| General Manager | Stuart Thompson |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | Lewis Allen Productions, Robert Fox Ltd, The Landmark Entertainment Group, Witzend Productions |
-| advertising | Inc. Serino Coyne |
-| company manager | Tom Santopietro |
-| general manager | Stuart Thompson |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Witzend Productions |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -344,8 +360,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Tom Santopietro |
+| General Manager | Stuart Thompson |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Dianne Trulock |
 | Stage Manager | Jane Grey-Jones |
+| advertising | Inc. Serino Coyne |
+| company manager | Tom Santopietro |
+| general manager | Stuart Thompson |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Dianne Trulock |
 | stage manager | Jane Grey |
 

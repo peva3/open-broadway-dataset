@@ -362,18 +362,54 @@ people:
       name: "The Cambridge Drama Festival"
       person_id: "pbp-thecambridgedramafestival"
   crew:
+    - role: "general press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
     - role: "assistant stage manager"
       name: "Howard Fischer"
       person_id: "47406"
     - role: "production stage manager"
       name: "Keene Curtis"
       person_id: "62943"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "associate press representative"
+      name: "Lila Glaser"
+      person_id: "67196"
+    - role: "general manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Keene Curtis"
       person_id: "62943"
     - role: "Assistant Stage Manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Business Manager for The Cambridge Drama Festival"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "General Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Associate Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
+    - role: "Press Secretary"
+      name: "Edith L. Kean"
+      person_id: "pbp-edithlkean"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -564,19 +600,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Associate Press Representative | Lila Glaser King |
-| Business Manager for The Cambridge Drama Festival | Morton Gottlieb |
-| Casting | Terry Fay |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Barry Hyams |
-| Press Secretary | Edith L. Kean |
 | Producer | The Cambridge Drama Festival |
-| advertising | Lawrence Weiner And Associates |
-| associate press representative | Lila Glaser |
-| casting | Terry Fay |
-| general manager | Oscar Olesen |
-| general press representative | Barry Hyams |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | The Producers Theatre |
 
@@ -584,9 +608,21 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Howard Fischer |
+| Associate Press Representative | Lila Glaser King |
+| Business Manager for The Cambridge Drama Festival | Morton Gottlieb |
+| Casting | Terry Fay |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Barry Hyams |
+| Press Secretary | Edith L. Kean |
 | Production Stage Manager | Keene Curtis |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Howard Fischer |
+| associate press representative | Lila Glaser |
+| casting | Terry Fay |
+| general manager | Oscar Olesen |
+| general press representative | Barry Hyams |
 | production stage manager | Keene Curtis |
 
 ## Orchestra

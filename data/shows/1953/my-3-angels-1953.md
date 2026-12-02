@@ -201,9 +201,18 @@ people:
       name: "Archie Thomson"
       person_id: "6488"
   crew:
+    - role: "general manager"
+      name: "Alexander H Cohen"
+      person_id: "2633"
     - role: "production stage manager"
       name: "Ben Kranz"
       person_id: "9237"
+    - role: "press representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "business manager"
+      name: "Milton Baron"
+      person_id: "80052"
     - role: "stage manager"
       name: "Thomas J King"
       person_id: "104557"
@@ -213,6 +222,15 @@ people:
     - role: "Stage Manager"
       name: "Thomas J King"
       person_id: "104557"
+    - role: "General Manager"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Business Manager"
+      name: "Milton Baron"
+      person_id: "80052"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
     - role: "Stage Manager"
       name: "Larry Buchanan"
       person_id: "64658"
@@ -363,22 +381,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Milton Baron |
-| General Manager | Alexander H Cohen |
-| Press Representative | George Ross |
 | Producer | Archie Thomson, Arnold Saint Subber, Rita Allen |
 | assistant to the producer | William Noffke |
-| business manager | Milton Baron |
-| general manager | Alexander H Cohen |
-| press representative | George Ross |
 | producer | Archie Thomson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Milton Baron |
+| General Manager | Alexander H Cohen |
+| Press Representative | George Ross |
 | Production Stage Manager | Ben Kranz |
 | Stage Manager | Larry Buchanan, Thomas J King |
+| business manager | Milton Baron |
+| general manager | Alexander H Cohen |
+| press representative | George Ross |
 | production stage manager | Ben Kranz |
 | stage manager | Thomas J King |
 

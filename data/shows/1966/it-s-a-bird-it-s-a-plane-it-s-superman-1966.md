@@ -499,9 +499,21 @@ people:
     - role: "stage manager"
       name: "Ben Strobach"
       person_id: "9311"
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "assistant stage manager"
       name: "Nicholas Rinaldi"
       person_id: "84606"
+    - role: "press representative"
+      name: "Robert Pasoli"
+      person_id: "94641"
+    - role: "casting"
+      name: "Shirley Rich"
+      person_id: "99948"
     - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -511,6 +523,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nicholas Rinaldi"
       person_id: "84606"
+    - role: "Casting"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Alvin Theatre General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Press Representative"
+      name: "Bob Pasoli"
+      person_id: "12113"
+    - role: "Advertising Representative"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -788,16 +818,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising Representative | Ingram Ash |
-| Alvin Theatre General Manager | Richard Horner |
-| Casting | Shirley Rich |
-| General Manager | Carl Fisher |
-| Press Representative | Bob Pasoli, Mary Bryant |
 | Producer | Harold Prince |
-| advertising | Ingram Ash |
-| casting | Shirley Rich |
-| general manager | Carl Fisher |
-| press representative | Robert Pasoli |
 | producer | Harold Prince |
 | producer (in association with) | Ruth Mitchell |
 
@@ -805,10 +826,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Ingram Ash |
+| Alvin Theatre General Manager | Richard Horner |
 | Assistant Stage Manager | Nicholas Rinaldi |
+| Casting | Shirley Rich |
+| General Manager | Carl Fisher |
+| Press Representative | Bob Pasoli, Mary Bryant |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | Ben Strobach |
+| advertising | Ingram Ash |
 | assistant stage manager | Nicholas Rinaldi |
+| casting | Shirley Rich |
+| general manager | Carl Fisher |
+| press representative | Robert Pasoli |
 | stage manager | Ben Strobach |
 
 ## Orchestra

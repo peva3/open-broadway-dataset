@@ -121,15 +121,48 @@ people:
     - role: "stage manager"
       name: "Carlton Colyer"
       person_id: "14561"
+    - role: "press assistant"
+      name: "Mae Lyons"
+      person_id: "71551"
+    - role: "press associate"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "company manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "production stage manager"
       name: "Scott Jackson"
       person_id: "98998"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Scott Jackson"
       person_id: "98998"
     - role: "Stage Manager"
       name: "Carlton Colyer"
       person_id: "14561"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Associate"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Associate"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Assistant"
+      name: "Mae Lyons"
+      person_id: "71551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -260,25 +293,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Company Manager | Roy A Somlyo |
-| Press Assistant | Mae Lyons |
-| Press Associate | Reginald Denenholz, Walter Alford |
-| Press Representative | William Fields |
 | Producer | Franchot Productions, The Playwrights' Company |
-| business manager | Victor Samrock |
-| company manager | Roy A Somlyo |
-| press assistant | Mae Lyons |
-| press associate | Reginald Denenholz |
-| press representative | William Fields |
 | producer | Franchot Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Company Manager | Roy A Somlyo |
+| Press Assistant | Mae Lyons |
+| Press Associate | Reginald Denenholz, Walter Alford |
+| Press Representative | William Fields |
 | Production Stage Manager | Scott Jackson |
 | Stage Manager | Carlton Colyer |
+| business manager | Victor Samrock |
+| company manager | Roy A Somlyo |
+| press assistant | Mae Lyons |
+| press associate | Reginald Denenholz |
+| press representative | William Fields |
 | production stage manager | Scott Jackson |
 | stage manager | Carlton Colyer |
 

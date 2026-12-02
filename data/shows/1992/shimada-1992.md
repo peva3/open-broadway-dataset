@@ -240,9 +240,21 @@ people:
       name: "Michael M Weatherly"
       person_id: "78921"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Elissa Myers"
+      person_id: "29459"
+    - role: "press associate"
+      name: "Joel Dein"
+      person_id: "56572"
     - role: "stage manager"
       name: "John McNamara"
       person_id: "58131"
+    - role: "press representative"
+      name: "Keith Sherman Associates"
+      person_id: "63023"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -252,6 +264,21 @@ people:
     - role: "Stage Manager"
       name: "John C McNamara"
       person_id: "57037"
+    - role: "Casting"
+      name: "Elissa Myers"
+      person_id: "29459"
+    - role: "Casting"
+      name: "Paul Fouquet"
+      person_id: "pbp-paulfouquet"
+    - role: "Press Representative"
+      name: "Keith Sherman &amp; Associates"
+      person_id: "pbp-keithshermanampassociates"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Advertising"
+      name: "Nappi / Eliran Advertising, Ltd."
+      person_id: "pbp-nappieliranadvertisingltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -416,15 +443,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran Advertising, Ltd. |
-| Casting | Elissa Myers, Paul Fouquet |
-| Press Associate | Jim Byk |
-| Press Representative | Keith Sherman &amp; Associates |
 | Producer | Ellis Weatherly, Furuyama International, Inc., Michael M Weatherly, Paul B Berkowsky, Richard Seader |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Elissa Myers |
-| press associate | Joel Dein |
-| press representative | Keith Sherman Associates |
 | producer | Mike Weatherly |
 | producer (in association with) | Sally Sears |
 
@@ -432,8 +451,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Casting | Elissa Myers, Paul Fouquet |
+| Press Associate | Jim Byk |
+| Press Representative | Keith Sherman &amp; Associates |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | John C McNamara |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Elissa Myers |
+| press associate | Joel Dein |
+| press representative | Keith Sherman Associates |
 | production stage manager | Martin Gold |
 | stage manager | John McNamara |
 

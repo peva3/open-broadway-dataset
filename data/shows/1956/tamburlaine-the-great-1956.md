@@ -679,6 +679,18 @@ people:
     - role: "Stage Manager for the Stratford Festival Foundation"
       name: "Jack Merigold"
       person_id: "50499"
+    - role: "Company Manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "General Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "General Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "General Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -927,8 +939,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harold Kusell |
-| General Press Representative | Barry Hyams, Lila Glaser King, Martin Shwartz |
 | Producer | The Producers Theatre |
 | producer | The Producers Theatre |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -937,6 +947,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harold Kusell |
+| General Press Representative | Barry Hyams, Lila Glaser King, Martin Shwartz |
 | Production Stage Manager | Seymour Milbert |
 | Stage Manager for the Stratford Festival Foundation | Jack Merigold |
 | production stage manager | Seymour Milbert |

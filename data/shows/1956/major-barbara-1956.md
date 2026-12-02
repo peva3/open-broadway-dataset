@@ -206,6 +206,12 @@ people:
       name: "The Producers Theatre"
       person_id: "103880"
   crew:
+    - role: "press representative"
+      name: "Anne Sloper"
+      person_id: "5916"
+    - role: "company manager"
+      name: "George Oshrin"
+      person_id: "39211"
     - role: "production stage manager"
       name: "Harry Young"
       person_id: "44530"
@@ -215,9 +221,18 @@ people:
     - role: "stage manager"
       name: "Joanne Taylor"
       person_id: "56142"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "production manager"
       name: "Louis Criss"
       person_id: "69028"
+    - role: "general manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
     - role: "Production Manager"
       name: "Louis Criss"
       person_id: "69028"
@@ -227,6 +242,27 @@ people:
     - role: "Stage Manager"
       name: "Joanne Taylor"
       person_id: "56142"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "George Oshrin"
+      person_id: "39211"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Glendon Allvine"
+      person_id: "40945"
+    - role: "Press Representative"
+      name: "Robert Feinberg"
+      person_id: "pbp-robertfeinberg"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "Press Representative"
+      name: "Anne Sloper"
+      person_id: "5916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -426,27 +462,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Company Manager | George Oshrin |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Anne Sloper, Glendon Allvine, Robert Feinberg |
 | Producer | Robert L Joseph, The Producers Theatre |
-| advertising | Lawrence Weiner |
-| company manager | George Oshrin |
-| general manager | Oscar Olesen |
-| general press representative | Karl Bernstein |
-| press representative | Anne Sloper |
 | producer | The Producers Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Manager | George Oshrin |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Anne Sloper, Glendon Allvine, Robert Feinberg |
 | Production Manager | Louis Criss |
 | Production Stage Manager | Harry Young |
 | Stage Manager | Joanne Taylor |
+| advertising | Lawrence Weiner |
+| company manager | George Oshrin |
+| general manager | Oscar Olesen |
+| general press representative | Karl Bernstein |
 | master carpenter | Howard McDonald |
+| press representative | Anne Sloper |
 | production manager | Louis Criss |
 | production stage manager | Harry Young |
 | stage manager | Joanne Taylor |

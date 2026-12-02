@@ -547,6 +547,12 @@ people:
     - role: "assistant stage manager"
       name: "Michael Cohen"
       person_id: "78544"
+    - role: "general manager"
+      name: "Roy Gabay Productions"
+      person_id: "96534"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "Kim Vernace"
       person_id: "63829"
@@ -556,9 +562,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Rico Cohen"
       person_id: "pbp-michaelricocohen"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Patrick Goodwin"
+      person_id: "87184"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Company Manager"
+      name: "Bruce Kagel"
+      person_id: "13194"
+    - role: "Assistant Company Manager"
+      name: "Mandy Tate"
+      person_id: "pbp-mandytate"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Michael Strassheim"
+      person_id: "pbp-michaelstrassheim"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing Consultant"
+      name: "Jeffrey Solis"
+      person_id: "54353"
   orchestra:
     - instrument: "Piano"
       performer: "Bryan Perri"
@@ -961,7 +1003,7 @@ awards:
     result: "nominated"
     recipient: "Christopher Curtis"
     recipient_type: "person"
-    person_id: "18052"
+    person_id: "18051"
     productions:
       - "Chaplin"
     production_ids:
@@ -976,7 +1018,7 @@ awards:
     result: "nominated"
     recipient: "Christopher Curtis"
     recipient_type: "person"
-    person_id: "18052"
+    person_id: "18051"
     productions:
       - "Chaplin"
     production_ids:
@@ -1230,20 +1272,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Mandy Tate |
 | Associate Producer | Jon Luther, Richard &amp; Emily Smucker |
-| Casting | Patrick Goodwin, Telsey + Company |
-| Company Manager | Bruce Kagel |
-| General Manager | Roy Gabay |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Serino Coyne |
-| Marketing Consultant | Jeffrey Solis |
-| Press Representative | Chris Boneau, Michael Strassheim, Susanne Tighe |
 | Producer | Broadway+Across+America, Chunsoo Shin, John &amp; Claire Caudwell, Rich Entertainment Group, Roy Gabay, The RFBV Group, Waxman-Dokton |
 | associate producer | Emily Smucker |
-| casting | Telsey + Company |
-| general manager | Roy Gabay Productions |
 | producer | Tom Viertel |
 | producer (bob & mindy rich) | Rich Entertainment Group |
 | producer (by special arrangement) | S.a.s. Roy Export |
@@ -1252,11 +1283,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Mandy Tate |
 | Assistant Stage Manager | Michael Rico Cohen |
+| Casting | Patrick Goodwin, Telsey + Company |
+| Company Manager | Bruce Kagel |
+| General Manager | Roy Gabay |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Serino Coyne |
+| Marketing Consultant | Jeffrey Solis |
+| Press Representative | Chris Boneau, Michael Strassheim, Susanne Tighe |
 | Production Stage Manager | Kim Vernace |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Megan Schneid |
 | assistant stage manager | Michael Cohen |
+| casting | Telsey + Company |
+| general manager | Roy Gabay Productions |
 | production stage manager | Kim Vernace |
 | stage manager | Megan Scheid |
 

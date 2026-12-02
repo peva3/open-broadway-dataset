@@ -453,6 +453,12 @@ people:
       name: "LaJolla Playhouse"
       person_id: "64469"
   crew:
+    - role: "general manager"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
     - role: "Production Stage Manager"
       name: "Andrew Neal"
       person_id: "4769"
@@ -462,6 +468,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Samantha Preiss"
       person_id: "pbp-samanthapreiss"
+    - role: "Company Manager"
+      name: "Miguel Ortiz"
+      person_id: "pbp-miguelortiz"
+    - role: "Associate Company Manager"
+      name: "Kelly Ann Gray"
+      person_id: "pbp-kellyanngray"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Melissa Cohen"
+      person_id: "pbp-melissacohen"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
@@ -1123,19 +1150,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Associate Company Manager | Kelly Ann Gray |
-| Casting | The TRC Company |
-| Company Manager | Miguel Ortiz |
 | Creative Producer | Lauren Mitchell |
 | Electronic Music Producer | Bill Brendle |
 | Executive Producer | Dana Sherman |
-| General Press Representative | Aperture Public Relations |
 | Originating Producer | LaJolla Playhouse |
-| Press Representative | Adrian Bryan Brown, Melissa Cohen, Susanne Tighe |
 | Producer | Courtney Sachs, James L Nederlander, John Gore Organization, Lawrence S Toppall, Morris Goldfarb, Ollawood Productions, Rodney Rigby, Steven A. &amp; Alexandra Cohen, Thalía Sodi, The+Dodgers, Tommy Mottola, Universal Music Group |
 | executive producer | Dana Sherman |
-| general manager | Dodger Management Group |
 | producer | Lawrence S Toppall |
 | producer (world premiere produced by) | La Jolla Playhouse |
 
@@ -1143,9 +1163,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Assistant Stage Manager | Ayisha Hunt, Samantha Preiss |
+| Associate Company Manager | Kelly Ann Gray |
+| Casting | The TRC Company |
+| Company Manager | Miguel Ortiz |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Melissa Cohen, Susanne Tighe |
 | Production Stage Manager | Andrew Neal, Beverly Jenkins |
 | Stage Manager | Lucy Kennedy |
+| general manager | Dodger Management Group |
 
 ## Orchestra
 

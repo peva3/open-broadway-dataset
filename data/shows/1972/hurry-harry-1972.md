@@ -240,6 +240,9 @@ people:
     - role: "stage manager"
       name: "Harvey Landa"
       person_id: "44581"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "production stage manager"
       name: "Victor Straus"
       person_id: "107248"
@@ -249,6 +252,15 @@ people:
     - role: "Stage Manager"
       name: "Harvey Landa"
       person_id: "44581"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -402,17 +414,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Ed Lewis |
-| Press Representative | Harvey B Sabinson, Lee Solters, Marilynn LeVine |
 | Producer | Peter Grad |
-| press representative | Lee Solters |
 | producer | Peter Grad |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters, Marilynn LeVine |
 | Production Stage Manager | Victor Straus |
 | Stage Manager | Harvey Landa |
+| press representative | Lee Solters |
 | production stage manager | Victor Straus |
 | stage manager | Harvey Landa |
 

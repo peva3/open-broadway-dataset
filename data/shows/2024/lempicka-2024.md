@@ -479,6 +479,12 @@ people:
       name: "Jillian Robbins"
       person_id: "55428"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
     - role: "Production Stage Manager"
       name: "Cody Renard Richard"
       person_id: "19253"
@@ -494,6 +500,36 @@ people:
     - role: "Production Props Supervisor"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "General Manager"
+      name: "Wagner Johnson Productions"
+      person_id: "pbp-wagnerjohnsonproductions"
+    - role: "General Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Company Manager"
+      name: "Dylan Glen"
+      person_id: "pbp-dylanglen"
+    - role: "Associate Company Manager"
+      name: "Brian DeCaluwe"
+      person_id: "pbp-briandecaluwe"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Kendall Edwards"
+      person_id: "pbp-kendalledwards"
+    - role: "Press Representative"
+      name: "Bailey Everett"
+      person_id: "pbp-baileyeverett"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Charity Wicks"
@@ -888,22 +924,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Brian DeCaluwe |
-| Casting | Craig Burns, The Telsey Office |
 | Co-Producer | Anita Waxman, Benjamin Nelson, David Thomas Tao, Dennis Trunfio, Eric Cervini/Walker Mayer, FineWomen Productions, InterparkTriple Corp, James L Nederlander, John Gore Organization, John Johnson, Karen Brooks, LD Entertainment, Marisa de Lempicka, Meráki, Mike Karns, Oren Michels, Partners in Kind, Roth-Manella Productions, Rowland Weinstein, Sonia Friedman Productions, Sony Music Masterworks, The Shubert Organization, Tom Kirdahy |
-| Company Manager | Dylan Glen |
 | Executive Producer | Jillian Robbins, Sue Wagner |
-| General Manager | Megan Curren, Wagner Johnson Productions |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Producer | Jenny Niederhoffer, Seaview |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Angela M. Griggs |
+| Associate Company Manager | Brian DeCaluwe |
+| Casting | Craig Burns, The Telsey Office |
+| Company Manager | Dylan Glen |
+| General Manager | Megan Curren, Wagner Johnson Productions |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Production Props Supervisor | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Cody Renard Richard |
 | Stage Manager | Howard Tilkin |

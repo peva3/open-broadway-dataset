@@ -324,12 +324,57 @@ people:
       name: "STUDIOCANAL"
       person_id: "pbp-studiocanal"
   crew:
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "stage manager"
       name: "Karen Moore"
       person_id: "61815"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "company manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
     - role: "Stage Manager"
       name: "Karen Moore"
       person_id: "61815"
+    - role: "Assistant Company Manager"
+      name: "Amy Merlino"
+      person_id: "4406"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "Casting"
+      name: "Howard Meltzer"
+      person_id: "pbp-howardmeltzer"
+    - role: "Company Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "Marketing Consultant (UK)"
+      name: "McCabes"
+      person_id: "77902"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -771,27 +816,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Amy Merlino |
 | Associate Producer | Clear Channel Entertainment, STUDIOCANAL |
-| Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
-| Company Manager | Susan Sampliner |
-| General Press Representative | Barlow Hartman |
-| Marketing Consultant (UK) | McCabes |
-| Press Representative | Bill Coyle, John Barlow, Michael Hartman |
 | Producer | John Reid, Sacha Brooks |
-| advertising | Inc. Serino Coyne |
 | associate producer | Clear Channel Entertainment |
-| casting | Amy Schecter |
-| company manager | Susan Sampliner |
-| press representative | Barlow Hartman Public Relations |
 | producer | John Reid |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Amy Merlino |
+| Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
+| Company Manager | Susan Sampliner |
+| General Press Representative | Barlow Hartman |
+| Marketing Consultant (UK) | McCabes |
+| Press Representative | Bill Coyle, John Barlow, Michael Hartman |
 | Stage Manager | Karen Moore |
+| advertising | Inc. Serino Coyne |
+| casting | Amy Schecter |
+| company manager | Susan Sampliner |
+| press representative | Barlow Hartman Public Relations |
 | stage manager | Karen Moore |
 
 ## Orchestra

@@ -328,15 +328,33 @@ people:
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
   crew:
+    - role: "general manager"
+      name: "Donald Frantz"
+      person_id: "24244"
     - role: "stage manager"
       name: "Heather Fields"
       person_id: "44855"
     - role: "assistant stage manager"
       name: "Jamie Chandler Torns"
       person_id: "52339"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "production stage manager"
       name: "Jeffrey M Markowitz"
       person_id: "54326"
+    - role: "company manager"
+      name: "Richard Biederman"
+      person_id: "92525"
+    - role: "press representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "marketing"
+      name: "Group"
+      person_id: "103832"
     - role: "Production Stage Manager"
       name: "Jeffrey M Markowitz"
       person_id: "54326"
@@ -346,6 +364,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jamie Chandler Torns"
       person_id: "52339"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Donald B. Frantz"
+      person_id: "pbp-donaldbfrantz"
+    - role: "Company Manager"
+      name: "Richard Biederman"
+      person_id: "92525"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "keyboards"
       performer: "Dan Riddle"
@@ -824,35 +869,35 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Kumiko Yoshii, Robyn Goodman, Tokyo Broadcasting System Intl., Inc. |
-| Casting | Jay Binder |
-| Company Manager | Richard Biederman |
 | Executive Producer | East Egg Entertainment |
-| General Manager | Donald B. Frantz |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Marketing | TMG - The Marketing Group |
 | Original Producer | Manhattan+Theatre+Club |
-| Press Representative | Don Summa, Richard Kornberg, Tom D'Ambrosio |
 | Producer | Arielle Tepper, Chase Mishkin, Marty Bell |
-| advertising | Inc. Spotco |
 | associate producer | Kumiko Yoshii |
-| casting | Jay Binder |
-| company manager | Richard Biederman |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Donald Frantz |
-| marketing | Group |
-| press representative | Richard Kornberg +Associates |
 | producer | Chase Mishkin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Jamie Chandler Torns |
+| Casting | Jay Binder |
+| Company Manager | Richard Biederman |
+| General Manager | Donald B. Frantz |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Don Summa, Richard Kornberg, Tom D'Ambrosio |
 | Production Stage Manager | Jeffrey M Markowitz |
 | Stage Manager | Heather Fields |
+| advertising | Inc. Spotco |
 | assistant stage manager | Jamie Chandler Torns |
+| casting | Jay Binder |
+| company manager | Richard Biederman |
+| general manager | Donald Frantz |
+| marketing | Group |
+| press representative | Richard Kornberg +Associates |
 | production stage manager | Jeffrey M Markowitz |
 | stage manager | Heather Fields |
 

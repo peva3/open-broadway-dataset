@@ -72,6 +72,15 @@ people:
     - role: "Mr. Roselli's Wardrobe"
       name: "Al Certo"
       person_id: "pbp-alcerto"
+    - role: "Company Manager"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Lisa Lipsky"
+      person_id: "68017"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -196,15 +205,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Elizabeth I McCann |
-| Press Representative | David Lipsky, Lisa Lipsky |
 | Producer | Ron Delsener |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Elizabeth I McCann |
 | Mr. Roselli's Wardrobe | Al Certo |
+| Press Representative | David Lipsky, Lisa Lipsky |
 
 ## Orchestra
 

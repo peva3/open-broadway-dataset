@@ -380,6 +380,9 @@ people:
       name: "Georgia Gatti"
       person_id: "pbp-georgiagatti"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
     - role: "Production Props Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
@@ -389,6 +392,27 @@ people:
     - role: "Stage Manager"
       name: "Morgan R Holbrook"
       person_id: "81807"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Company Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -885,24 +909,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
 | Associate Producer | Georgia Gatti, Marieke Spencer, Nia Janis, Nick Salmon |
-| Company Manager | Kate Egan |
-| General Manager | Bespoke Theatricals |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod |
 | Producer | Alice Tulchin, Andy Harries, Carole Shorenstein Hays, David Mirvish, Jon B Platt, M. Beverly Bartner, MSG WLE, LLC, Matthew Byam Shaw, Playful Productions, Robert Fox, Scott M. Delman, Scott Rudin, Stephanie P McClelland, The Shubert Organization |
 | associate producer | Marieke Spencer |
-| general manager | Bespoke Theatricals |
 | producer | Wle |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Company Manager | Kate Egan |
+| General Manager | Bespoke Theatricals |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod |
 | Production Props Supervisor | Buist Bickley |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |
+| general manager | Bespoke Theatricals |
 
 ## Orchestra
 

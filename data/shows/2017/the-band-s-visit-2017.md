@@ -513,6 +513,15 @@ people:
       name: "Steven Chaikelson"
       person_id: "101637"
   crew:
+    - role: "general manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
     - role: "Production Stage Manager"
       name: "Richard A. Hodge"
       person_id: "pbp-richardahodge"
@@ -522,6 +531,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ashley-Rose Galligan"
       person_id: "pbp-ashleyrosegalligan"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "Associate General Manager"
+      name: "Jalaina Ross"
+      person_id: "pbp-jalainaross"
+    - role: "Associate General Manager"
+      name: "Nick Ginsberg"
+      person_id: "pbp-nickginsberg"
+    - role: "Company Manager"
+      name: "Tracy Geltman"
+      person_id: "106071"
+    - role: "Assistant Company Manager"
+      name: "Brian Tucker"
+      person_id: "pbp-briantucker"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Molly Wyatt"
+      person_id: "pbp-mollywyatt"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising and Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Assistant Company Manager"
+      name: "Michelle Heller"
+      person_id: "pbp-michelleheller"
+    - role: "Marketing Direction"
+      name: "The GROner Group"
+      person_id: "pbp-thegronergroup"
   orchestra:
     - instrument: "bass"
       performer: "Alexandra Eckhardt"
@@ -1474,32 +1525,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising and Marketing | AKA |
-| Assistant Company Manager | Brian Tucker, Michelle Heller |
-| Associate General Manager | Jalaina Ross, Nick Ginsberg |
 | Associate Producer | Steven Chaikelson |
-| Casting | The TRC Company |
-| Company Manager | Tracy Geltman |
-| Digital Marketing | Situation Interactive |
 | Executive Producer | Allan Williams |
-| General Manager | Foresight Theatrical |
-| General Press Representative | Polk &amp; Co. |
-| Marketing Direction | The GROner Group |
-| Press Representative | Jeffrey Fauver, Matt Polk, Molly Wyatt, Wayne Wolfe |
 | Producer | Al Nocciolino, Atlantic Theater Company, Barbara Broccoli, David F. Schwartz, David Mirvish, Evamere Entertainment, FVSL Theatricals, Federman-Moellenberg, FilmNation Entertainment, Frederick Zollo, Grove • Reg, Hendel-Karmazin, HoriPro, Inc., Independent Presenters Network, JAM Theatricals, James L Nederlander, John Gore Organization, Koenigsberg-Krauss, Lassen Blume Baldwin, Marc Platt, Once Upon a Time Productions, Orin Wolf, Paul Shiverick, Robert Cole, Roy Furman, StylesFour Productions, Susan R. Rose, The RFBV Group, The Shubert Organization, Thomas S. Perakos, deRoy-Carr-Klausner |
 | associate producer | Steven Chaikelson |
-| casting | Tara Rubin Casting |
 | executive producer | Allan Williams |
-| general manager | Foresight Theatrical |
 | producer | Frederick Zollo |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | AKA |
+| Assistant Company Manager | Brian Tucker, Michelle Heller |
 | Assistant Stage Manager | Ashley-Rose Galligan |
+| Associate General Manager | Jalaina Ross, Nick Ginsberg |
+| Casting | The TRC Company |
+| Company Manager | Tracy Geltman |
+| Digital Marketing | Situation Interactive |
+| General Manager | Foresight Theatrical |
+| General Press Representative | Polk &amp; Co. |
+| Marketing Direction | The GROner Group |
+| Press Representative | Jeffrey Fauver, Matt Polk, Molly Wyatt, Wayne Wolfe |
 | Production Stage Manager | Richard A. Hodge |
 | Stage Manager | Charlene Speyerer |
+| casting | Tara Rubin Casting |
+| general manager | Foresight Theatrical |
 
 ## Orchestra
 

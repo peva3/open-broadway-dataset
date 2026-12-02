@@ -356,15 +356,27 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Andrea J Testani"
       person_id: "4585"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Ellen Richard"
+      person_id: "29995"
     - role: "production stage manager"
       name: "Lori M Doyle"
       person_id: "68648"
     - role: "production manager"
       name: "Nancy Harrington"
       person_id: "83494"
+    - role: "company manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
     - role: "Associate Production Manager"
       name: "Christine Dotterweich Bial"
       person_id: "pbp-christinedotterweichbial"
@@ -374,6 +386,27 @@ people:
     - role: "Stage Manager"
       name: "Andrea J Testani"
       person_id: "4585"
+    - role: "Company Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Assistant Company Manager"
+      name: "Jean Haring"
+      person_id: "53582"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Erin Dunn"
+      person_id: "pbp-erindunn"
+    - role: "Press Representative"
+      name: "Johnny Woodnal"
+      person_id: "pbp-johnnywoodnal"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -779,25 +812,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Assistant Company Manager | Jean Haring |
-| Company Manager | Sydney Beers |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Erin Dunn, Johnny Woodnal |
 | Producer | Roundabout Theatre Company |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Sydney Davolos |
-| general manager | Ellen Richard |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Assistant Company Manager | Jean Haring |
 | Associate Production Manager | Christine Dotterweich Bial |
+| Company Manager | Sydney Beers |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Erin Dunn, Johnny Woodnal |
 | Production Stage Manager | Lori M Doyle |
 | Stage Manager | Andrea J Testani |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Sydney Davolos |
+| general manager | Ellen Richard |
+| press representative | Boneau  Bryan Brown |
 | production manager | Nancy Harrington |
 | production stage manager | Lori M Doyle |
 | stage manager | Andrea J Testani |

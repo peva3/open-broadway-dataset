@@ -121,12 +121,30 @@ people:
       name: "A H Woods"
       person_id: "211"
   crew:
+    - role: "company manager"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "press representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
     - role: "stage manager"
       name: "Ronald T Hammond"
       person_id: "95817"
+    - role: "associate press representative"
+      name: "Sam Merin"
+      person_id: "98159"
     - role: "Stage Manager"
       name: "Ronald T Hammond"
       person_id: "95817"
+    - role: "Company Manager"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Associate Press Representative"
+      name: "Sam Merin"
+      person_id: "98159"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -264,20 +282,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Sam Merin |
-| Company Manager | John Tuerk |
-| Press Representative | Nat N Dorfman |
 | Producer | A H Woods |
-| associate press representative | Sam Merin |
-| company manager | John Tuerk |
-| press representative | Nat N Dorfman |
 | producer | A H Woods |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Sam Merin |
+| Company Manager | John Tuerk |
+| Press Representative | Nat N Dorfman |
 | Stage Manager | Ronald T Hammond |
+| associate press representative | Sam Merin |
+| company manager | John Tuerk |
+| press representative | Nat N Dorfman |
 | stage manager | Ronald T Hammond |
 
 ## Orchestra

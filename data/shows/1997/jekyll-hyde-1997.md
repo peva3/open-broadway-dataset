@@ -768,12 +768,30 @@ people:
       name: "Gary Gunas"
       person_id: "37708"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
     - role: "production stage manager"
       name: "David Hyslop"
       person_id: "21874"
+    - role: "press representative"
+      name: "Don Summa"
+      person_id: "24116"
     - role: "stage manager"
       name: "James Mountcastle"
       person_id: "51947"
+    - role: "marketing"
+      name: "Nancy Richards"
+      person_id: "83579"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "assistant stage manager"
       name: "Suzie Tucker"
       person_id: "102412"
@@ -789,12 +807,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "Suzie Tucker"
       person_id: "102412"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Marketing"
+      name: "Nancy Richards"
+      person_id: "83579"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
     - role: "Stage Manager"
       name: "James Mountcastle"
       person_id: "51947"
+    - role: "Company Manager"
+      name: "Carl Pasbjerg"
+      person_id: "14356"
   orchestra:
     - instrument: "bass"
       performer: "David Finck"
@@ -2418,24 +2472,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Bill Young |
-| Casting | Barry Moss, Julie Hughes |
-| Company Manager | Bruce Klinger, Carl Pasbjerg |
 | Executive Producer | Gary Gunas, PACE Theatrical Group, Inc. |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Marketing | Nancy Richards |
-| Press Representative | Don Summa, Jim Byk, Richard Kornberg, Rick Miramontez |
 | Producer | Fox Theatricals, PACE Theatrical Group, Inc. |
-| advertising | Inc. Serino Coyne |
 | associate producer | Bill Young |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Bruce Klinger |
 | executive producer | Gary Gunas |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Nancy Richards |
-| press representative | Don Summa |
 | producer | Fox Theatricals |
 | producer (in association with) | Jerry Frankel |
 
@@ -2443,11 +2484,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Suzie Tucker |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Bruce Klinger, Carl Pasbjerg |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | Nancy Richards |
+| Press Representative | Don Summa, Jim Byk, Richard Kornberg, Rick Miramontez |
 | Production Stage Manager | David Hyslop, Maureen F Gibson |
 | Properties and Set Dressing | Christina Poddubiuk |
 | Stage Manager | David Hyslop, James Mountcastle |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Suzie Tucker |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Bruce Klinger |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Nancy Richards |
+| press representative | Don Summa |
 | production stage manager | David Hyslop |
 | stage manager | James Mountcastle |
 

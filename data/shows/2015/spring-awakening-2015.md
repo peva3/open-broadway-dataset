@@ -549,6 +549,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jennifer Wheeler Kahn"
       person_id: "pbp-jenniferwheelerkahn"
+    - role: "New York Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "New York Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
+    - role: "Original Casting"
+      name: "Beth Lipari"
+      person_id: "pbp-bethlipari"
+    - role: "Original Casting"
+      name: "Bruce H Newberg"
+      person_id: "13177"
+    - role: "Company Manager"
+      name: "Kristin Stewart"
+      person_id: "pbp-kristinstewart"
+    - role: "Assistant Company Manager"
+      name: "Laura Quintela"
+      person_id: "pbp-lauraquintela"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Violin"
       performer: "Christian Hebel"
@@ -1411,14 +1444,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Laura Quintela |
 | Associate Producer | Alice Rix, Kayla Greenspan |
-| Company Manager | Kristin Stewart |
-| General Press Representative | Aperture Public Relations |
-| New York Casting | Craig Burns, Telsey + Company |
-| Original Casting | Beth Lipari, Bruce H Newberg |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
 | Producer | Brian Cromwell Smith, Caiola Productions, Carl Daikeler, Chockstone Pictures, Cody Lassen, H. Richard Hopper, Hunter Arnold, Invisible Wall Productions, Ken Davenport, Learytodd Productions, Monica Horan Rosenthal, R&amp;D Theatricals, Sandi Moran |
 | associate producer | Alice Rix |
 | producer | RD Theatricals |
@@ -1427,7 +1453,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Laura Quintela |
 | Assistant Stage Manager | Jennifer Wheeler Kahn |
+| Company Manager | Kristin Stewart |
+| General Press Representative | Aperture Public Relations |
+| New York Casting | Craig Burns, Telsey + Company |
+| Original Casting | Beth Lipari, Bruce H Newberg |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
 | Production Stage Manager | T.J. Kearney |
 | Stage Manager | David Sugarman |
 

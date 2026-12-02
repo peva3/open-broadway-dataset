@@ -296,6 +296,9 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "press representative"
+      name: "Saul Richman"
+      person_id: "98874"
     - role: "stage manager"
       name: "William Dolive"
       person_id: "110505"
@@ -305,6 +308,9 @@ people:
     - role: "Stage Manager"
       name: "William Dolive"
       person_id: "110505"
+    - role: "Press Representative"
+      name: "Saul Richman"
+      person_id: "98874"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -462,17 +468,17 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Saul Richman |
 | Producer | Mary W John |
-| press representative | Saul Richman |
 | producer | Mary W John |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Saul Richman |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | William Dolive |
+| press representative | Saul Richman |
 | production stage manager | Ben Janney |
 | stage manager | William Dolive |
 

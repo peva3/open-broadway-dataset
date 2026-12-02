@@ -562,9 +562,30 @@ people:
     - role: "nysf production manager"
       name: "Andrew Mihok"
       person_id: "4766"
+    - role: "advertising"
+      name: "Case  McGrath"
+      person_id: "15228"
+    - role: "company manager"
+      name: "Charles Willard"
+      person_id: "17160"
     - role: "stage manager"
       name: "Frank di Filia"
       person_id: "36119"
+    - role: "nysf general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "assistant company manager"
+      name: "Rheba Flegelman"
+      person_id: "92363"
+    - role: "press representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "nysf general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "nysf casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
     - role: "assistant stage manager"
       name: "Roy Alan"
       person_id: "96477"
@@ -583,6 +604,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Roy Alan"
       person_id: "96477"
+    - role: "NYSF Casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "NYSF General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Charles Willard"
+      person_id: "82672"
+    - role: "Assistant Company Manager"
+      name: "Rheba Flegelman"
+      person_id: "92363"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "NYSF General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Case &amp; McGrath"
+      person_id: "pbp-caseampmcgrath"
+    - role: "Company Manager"
+      name: "Mitzi C Harder"
+      person_id: "81224"
   orchestra:
     - instrument: "keyboard"
       performer: "Allen Shawn"
@@ -1276,22 +1321,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Case &amp; McGrath |
-| Assistant Company Manager | Rheba Flegelman |
-| Company Manager | Charles Willard, Mitzi C Harder |
-| NYSF Casting | Rosemarie Tichler |
-| NYSF General Manager | Robert Kamlot |
-| NYSF General Press Representative | Merle Debuskey |
 | Original Producer | New York Shakespeare Festival |
-| Press Representative | Richard Kornberg |
 | Producer | Joseph Papp |
-| advertising | Case  McGrath |
-| assistant company manager | Rheba Flegelman |
-| company manager | Charles Willard |
-| nysf casting | Rosemarie Tichler |
-| nysf general manager | Robert Kamlot |
-| nysf general press representative | Merle Debuskey |
-| press representative | Richard Kornberg |
 | producer | Joseph Papp |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1299,12 +1330,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Case &amp; McGrath |
+| Assistant Company Manager | Rheba Flegelman |
 | Assistant Stage Manager | Roy Alan |
+| Company Manager | Charles Willard, Mitzi C Harder |
+| NYSF Casting | Rosemarie Tichler |
+| NYSF General Manager | Robert Kamlot |
+| NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| Press Representative | Richard Kornberg |
 | Production Stage Manager | Zane Weiner |
 | Stage Manager | Frank di Filia |
+| advertising | Case  McGrath |
+| assistant company manager | Rheba Flegelman |
 | assistant stage manager | Roy Alan |
+| company manager | Charles Willard |
+| nysf casting | Rosemarie Tichler |
+| nysf general manager | Robert Kamlot |
+| nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
+| press representative | Richard Kornberg |
 | production stage manager | Zane Weiner |
 | stage manager | Frank di Filia |
 

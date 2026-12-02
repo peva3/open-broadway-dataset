@@ -741,12 +741,27 @@ people:
       name: "Alecia Parker"
       person_id: "2406"
   crew:
+    - role: "general manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "stage manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "company manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "casting"
+      name: "Sherry Dayton"
+      person_id: "99816"
+    - role: "associate company manager"
+      name: "Thomas Schlenk"
+      person_id: "104743"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -762,9 +777,42 @@ people:
     - role: "Stage Manager"
       name: "Joshua Halperin"
       person_id: "60355"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Sherry Dayton"
+      person_id: "99816"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "Associate Company Manager"
+      name: "Dwayne Mann"
+      person_id: "25962"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Ash Curtis"
+      person_id: "pbp-ashcurtis"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "Associate Company Manager"
+      name: "Thomas Schlenk"
+      person_id: "104743"
   orchestra:
     - instrument: "percussion"
       performer: "Charles Descarfino"
@@ -1339,21 +1387,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Dwayne Mann, Thomas Schlenk |
-| Casting | Jay Binder, Sherry Dayton |
-| Company Manager | Lizbeth Cone |
 | Executive Producer | Alecia Parker, Gary Gunas |
-| General Manager | Alan Wasser Associates |
-| General Press Representative | Barlow Hartman |
-| Press Representative | Ash Curtis, John Barlow, Michael Hartman |
 | Producer | Barry &amp; Fran Weissler, Clear Channel Entertainment, Universal Theatrical Group |
-| associate company manager | Thomas Schlenk |
-| casting | Sherry Dayton |
-| company manager | Lizbeth Cone |
 | executive producer | Alecia Parker |
-| general manager | Alan Wasser Associates |
-| press representative | Barlow Hartman Public Relations |
 | producer | Fran Weissler |
 | producer (in association with) | Michael Watt |
 
@@ -1361,8 +1397,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Dwayne Mann, Thomas Schlenk |
+| Casting | Jay Binder, Sherry Dayton |
+| Company Manager | Lizbeth Cone |
+| General Manager | Alan Wasser Associates |
+| General Press Representative | Barlow Hartman |
+| Press Representative | Ash Curtis, John Barlow, Michael Hartman |
 | Production Manager | Hillary Blanken, John H. Paull, III, Juniper Street Productions |
 | Stage Manager | Andrew Fenton, Joshua Halperin, Kenneth J McGee |
+| associate company manager | Thomas Schlenk |
+| casting | Sherry Dayton |
+| company manager | Lizbeth Cone |
+| general manager | Alan Wasser Associates |
+| press representative | Barlow Hartman Public Relations |
 | production manager | Juniper Street Productions |
 | stage manager | Kenneth J McGee |
 

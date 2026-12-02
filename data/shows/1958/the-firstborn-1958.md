@@ -167,12 +167,18 @@ people:
     - role: "stage manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Keene Curtis"
       person_id: "62943"
     - role: "Stage Manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -310,17 +316,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | William Fields |
 | Producer | Katharine Cornell, Roger L Stevens |
-| press representative | William Fields |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | William Fields |
 | Production Stage Manager | Keene Curtis |
 | Stage Manager | Richard Blofson |
+| press representative | William Fields |
 | production stage manager | Keene Curtis |
 | stage manager | Richard Blofson |
 

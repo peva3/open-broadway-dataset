@@ -233,15 +233,48 @@ people:
     - role: "stage manager"
       name: "Alan Coleridge"
       person_id: "1787"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "company manager"
+      name: "Charles Willard"
+      person_id: "17160"
     - role: "production stage manager"
       name: "George Martin"
       person_id: "39096"
+    - role: "press assistant"
+      name: "Kathleen Mazzocco"
+      person_id: "62520"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "press representative"
+      name: "Richard Hummler"
+      person_id: "92836"
     - role: "Production Stage Manager"
       name: "George Martin"
       person_id: "39096"
     - role: "Stage Manager"
       name: "Alan Coleridge"
       person_id: "1787"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Company Manager"
+      name: "Charles Willard"
+      person_id: "82672"
+    - role: "Press Representative"
+      name: "Richard Hummler"
+      person_id: "92836"
+    - role: "Press Assistant"
+      name: "Kathleen Mazzocco"
+      person_id: "62520"
+    - role: "Advertising"
+      name: "Jeffrey Ash"
+      person_id: "pbp-jeffreyash"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -445,18 +478,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jeffrey Ash |
-| Casting | Meg Simon |
 | Co-Producer | Hildy Parks, Roy A Somlyo |
-| Company Manager | Charles Willard |
-| Press Assistant | Kathleen Mazzocco |
-| Press Representative | Richard Hummler |
 | Producer | Alexander H Cohen |
-| advertising | Ash  LeDonne |
-| casting | Meg Simon |
-| company manager | Charles Willard |
-| press assistant | Kathleen Mazzocco |
-| press representative | Richard Hummler |
 | producer | Alexander H Cohen |
 | producer (by arrangement with) | Edward L Schuman |
 | producer (co-producer) | Roy A Somlyo |
@@ -465,8 +488,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jeffrey Ash |
+| Casting | Meg Simon |
+| Company Manager | Charles Willard |
+| Press Assistant | Kathleen Mazzocco |
+| Press Representative | Richard Hummler |
 | Production Stage Manager | George Martin |
 | Stage Manager | Alan Coleridge |
+| advertising | Ash  LeDonne |
+| casting | Meg Simon |
+| company manager | Charles Willard |
+| press assistant | Kathleen Mazzocco |
+| press representative | Richard Hummler |
 | production stage manager | George Martin |
 | stage manager | Alan Coleridge |
 

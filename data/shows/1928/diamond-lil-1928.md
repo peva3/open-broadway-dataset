@@ -328,6 +328,12 @@ people:
     - role: "assistant stage manager"
       name: "George O'Donnell"
       person_id: "39190"
+    - role: "general manager"
+      name: "Jack Linder"
+      person_id: "50424"
+    - role: "company manager"
+      name: "Theron Bamberger"
+      person_id: "104292"
     - role: "Stage Manager"
       name: "Alfred L Rigali"
       person_id: "2998"
@@ -337,6 +343,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "George O'Donnell"
       person_id: "39190"
+    - role: "General Manager"
+      name: "Jack Linder"
+      person_id: "50424"
+    - role: "Company Manager"
+      name: "Theron Bamberger"
+      person_id: "104292"
+    - role: "Press Representative"
+      name: "Theron Bamberger"
+      person_id: "104292"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -506,20 +521,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Theron Bamberger |
-| General Manager | Jack Linder |
-| Press Representative | Theron Bamberger |
 | Producer | Jack Linder |
-| company manager | Theron Bamberger |
-| general manager | Jack Linder |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Hughes, George O'Donnell |
+| Company Manager | Theron Bamberger |
+| General Manager | Jack Linder |
+| Press Representative | Theron Bamberger |
 | Stage Manager | Alfred L Rigali |
 | assistant stage manager | George O'Donnell |
+| company manager | Theron Bamberger |
+| general manager | Jack Linder |
 | stage manager | Alfred L Rigali |
 
 ## Orchestra

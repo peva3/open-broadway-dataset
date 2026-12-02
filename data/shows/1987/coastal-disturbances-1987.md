@@ -233,18 +233,51 @@ people:
       name: "Second Stage Theater"
       person_id: "99201"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "circle in the square senior press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production manager"
       name: "Michael F Ritchie"
       person_id: "78646"
     - role: "production stage manager"
       name: "Pamela Edington"
       person_id: "86630"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "circle in the square press representative"
+      name: "William Schelble"
+      person_id: "111459"
     - role: "Production Manager"
       name: "Michael Ritchie"
       person_id: "79112"
     - role: "Production Stage Manager"
       name: "Pamela Edington"
       person_id: "86630"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Circle in the Square Senior Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Circle in the Square Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -777,18 +810,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Golden Group |
-| Casting | Hughes / Moss Casting |
-| Circle in the Square Press Representative | William Schelble |
-| Circle in the Square Senior Press Agent | Merle Debuskey |
-| Company Manager | William Conn |
 | Original Producer | Second Stage Theater |
 | Producer | Circle in the Square |
-| advertising | Don Josephson |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| circle in the square press representative | William Schelble |
-| circle in the square senior press agent | Merle Debuskey |
-| company manager | William Conn |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -796,8 +819,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Golden Group |
+| Casting | Hughes / Moss Casting |
+| Circle in the Square Press Representative | William Schelble |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
+| Company Manager | William Conn |
 | Production Manager | Michael Ritchie |
 | Production Stage Manager | Pamela Edington |
+| advertising | Don Josephson |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| circle in the square press representative | William Schelble |
+| circle in the square senior press agent | Merle Debuskey |
+| company manager | William Conn |
 | production manager | Michael F Ritchie |
 | production stage manager | Pamela Edington |
 

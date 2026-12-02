@@ -527,12 +527,30 @@ people:
       name: "Shelly Gross"
       person_id: "99733"
   crew:
+    - role: "press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "general manager"
+      name: "Joey Parnes"
+      person_id: "56665"
     - role: "stage manager"
       name: "John McNamara"
       person_id: "58131"
+    - role: "company manager"
+      name: "Ken Myers"
+      person_id: "63203"
+    - role: "assistant company manager"
+      name: "LA Glassburn"
+      person_id: "64413"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "casting"
+      name: "Sherie L Seff"
+      person_id: "99771"
+    - role: "advertising"
+      name: "Triton Advertising"
+      person_id: "106200"
     - role: "assistant stage manager"
       name: "William James"
       person_id: "110947"
@@ -545,6 +563,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "William James"
       person_id: "110947"
+    - role: "Casting"
+      name: "Sherie L Seff"
+      person_id: "99771"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "General Manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Company Manager"
+      name: "Ken Myers"
+      person_id: "63203"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Triton Advertising"
+      person_id: "106200"
   orchestra:
     - instrument: "trumpet 2"
       performer: "Bud Burridge"
@@ -956,30 +992,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Triton Advertising |
-| Casting | Sherie L Seff |
-| Company Manager | Ken Myers |
 | Executive Producer | Shelly Gross |
-| General Manager | Joey Parnes, Marvin A. Krauss Associates |
-| Press Representative | Jeffrey Richards Associates |
 | Producer | Music Fair Productions, Inc. |
-| advertising | Triton Advertising |
-| assistant company manager | LA Glassburn |
-| casting | Sherie L Seff |
-| company manager | Ken Myers |
 | executive producer | Shelly Gross |
-| general manager | Joey Parnes |
-| press representative | Jeffrey Richards Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Triton Advertising |
 | Assistant Stage Manager | William James |
+| Casting | Sherie L Seff |
+| Company Manager | Ken Myers |
+| General Manager | Joey Parnes, Marvin A. Krauss Associates |
+| Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | John C McNamara |
+| advertising | Triton Advertising |
+| assistant company manager | LA Glassburn |
 | assistant stage manager | William James |
+| casting | Sherie L Seff |
+| company manager | Ken Myers |
+| general manager | Joey Parnes |
+| press representative | Jeffrey Richards Associates |
 | production stage manager | Martin Gold |
 | stage manager | John McNamara |
 

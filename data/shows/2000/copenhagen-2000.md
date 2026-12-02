@@ -189,9 +189,18 @@ people:
       name: "Scott Nederlander"
       person_id: "99031"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "company manager"
+      name: "Elizabeth M Blitzer"
+      person_id: "29662"
+    - role: "general manager"
+      name: "Joey Parnes"
+      person_id: "56665"
     - role: "production stage manager"
       name: "R Wade Jackson"
       person_id: "90763"
@@ -201,6 +210,27 @@ people:
     - role: "Stage Manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Company Manager"
+      name: "Elizabeth M Blitzer"
+      person_id: "29662"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -724,16 +754,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Jim Carnahan |
-| Company Manager | Elizabeth M Blitzer |
-| General Manager | Joey Parnes |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Dennis Crowley |
 | Producer | Byron Goldman, Elizabeth I McCann, James M Nederlander, Jon B Platt, Ray Larsen, Roger Berlind, Scott Nederlander, Scott Rudin |
-| company manager | Elizabeth M Blitzer |
-| general manager | Joey Parnes |
-| press representative | Boneau  Bryan Brown |
 | producer | Scott Rudin |
 | producer (by arrangement with) | Lee Dean, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -741,8 +762,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jim Carnahan |
+| Company Manager | Elizabeth M Blitzer |
+| General Manager | Joey Parnes |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Dennis Crowley |
 | Production Stage Manager | R Wade Jackson |
 | Stage Manager | Deirdre McCrane |
+| company manager | Elizabeth M Blitzer |
+| general manager | Joey Parnes |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | R Wade Jackson |
 | stage manager | Deirdre McCrane |
 

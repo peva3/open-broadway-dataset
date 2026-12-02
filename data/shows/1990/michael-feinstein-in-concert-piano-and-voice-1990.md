@@ -81,6 +81,15 @@ people:
       name: "Ron Delsener"
       person_id: "95614"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
     - role: "production stage manager"
       name: "Peter Glazer"
       person_id: "89171"
@@ -93,6 +102,15 @@ people:
     - role: "Production Stage Manager"
       name: "Peter Glazer"
       person_id: "89171"
+    - role: "General Manager"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "LeDonne &amp; Wilner"
+      person_id: "pbp-ledonneampwilner"
   orchestra:
     - instrument: "guitar"
       performer: "Bruce Uchitel"
@@ -264,21 +282,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
-| General Manager | David, Strong, Warner, Inc. |
-| Press Representative | Aperture Public Relations |
 | Producer | Ron Delsener |
-| advertising | LeDonne  Wilner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Boneau  Bryan Brown |
 | producer | Ron Delsener |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| General Manager | David, Strong, Warner, Inc. |
+| Press Representative | Aperture Public Relations |
 | Production Manager | Sam Ellis |
 | Production Stage Manager | Peter Glazer |
+| advertising | LeDonne  Wilner |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Boneau  Bryan Brown |
 | production manager | Sam Ellis |
 | production stage manager | Peter Glazer |
 

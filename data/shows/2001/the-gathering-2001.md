@@ -222,15 +222,30 @@ people:
       name: "Esther Shaw"
       person_id: "31885"
   crew:
+    - role: "company manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
     - role: "production stage manager"
       name: "Dom Ruggerio"
       person_id: "23855"
+    - role: "advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "press representative"
+      name: "Keith Sherman +Associates"
+      person_id: "63022"
+    - role: "casting"
+      name: "Laurie Smith"
+      person_id: "65203"
     - role: "stage manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "general manager"
+      name: "Roger Alan Gindi"
+      person_id: "95340"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -246,6 +261,21 @@ people:
     - role: "Stage Manager"
       name: "Betsy Herst"
       person_id: "10391"
+    - role: "Casting"
+      name: "Laurie Smith"
+      person_id: "65203"
+    - role: "General Manager"
+      name: "Roger Alan Gindi"
+      person_id: "95340"
+    - role: "Company Manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
+    - role: "General Press Representative"
+      name: "Keith Sherman &amp; Associates"
+      person_id: "pbp-keithshermanampassociates"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -415,19 +445,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
 | Associate Producer | Elsa Daspin Suisman, Esther Shaw, Michael H. Goldsmith |
-| Casting | Laurie Smith |
-| Company Manager | Bobby Driggers |
-| General Manager | Roger Alan Gindi |
-| General Press Representative | Keith Sherman &amp; Associates |
 | Producer | Bruce Lazarus, Daniel S Wise, Lawrence S Toppall, Martha R. Gasparian, Martin Markinson, Robert Massimi, Steve Alpert |
-| advertising | Jon Bierman |
 | associate producer | Esther Shaw |
-| casting | Laurie Smith |
-| company manager | Bobby Driggers |
-| general manager | Roger Alan Gindi |
-| press representative | Keith Sherman +Associates |
 | producer | Daniel S Wise |
 | producer (in association with) | Diaspora Productions |
 
@@ -435,9 +455,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Laurie Smith |
+| Company Manager | Bobby Driggers |
+| General Manager | Roger Alan Gindi |
+| General Press Representative | Keith Sherman &amp; Associates |
 | Production Manager | Hillary Blanken, John H. Paull, III, Juniper Street Productions |
 | Production Stage Manager | Dom Ruggerio |
 | Stage Manager | Betsy Herst |
+| advertising | Jon Bierman |
+| casting | Laurie Smith |
+| company manager | Bobby Driggers |
+| general manager | Roger Alan Gindi |
+| press representative | Keith Sherman +Associates |
 | production manager | Juniper Street Productions |
 | production stage manager | Dom Ruggerio |
 | stage manager | Robert Kellogg |

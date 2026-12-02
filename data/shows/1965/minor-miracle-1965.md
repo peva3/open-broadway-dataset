@@ -243,9 +243,18 @@ people:
       name: "Zev Buffman"
       person_id: "pbp-zevbuffman"
   crew:
+    - role: "press representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "general manager"
+      name: "Edward H Davis"
+      person_id: "27936"
     - role: "production stage manager"
       name: "Howard Whitfield"
       person_id: "47567"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "stage manager"
       name: "Roger Johnson Jr."
       person_id: "95402"
@@ -255,6 +264,18 @@ people:
     - role: "Stage Manager"
       name: "Roger Johnson Jr."
       person_id: "95402"
+    - role: "General Manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -403,20 +424,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Edward H Davis |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Bob Ullman |
 | Producer | Howard Erskine, Zev Buffman |
-| general manager | Edward H Davis |
-| general press representative | Lee Solters |
-| press representative | Bob Ullman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Edward H Davis |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Bob Ullman |
 | Production Stage Manager | Howard Whitfield |
 | Stage Manager | Roger Johnson Jr. |
+| general manager | Edward H Davis |
+| general press representative | Lee Solters |
+| press representative | Bob Ullman |
 | production stage manager | Howard Whitfield |
 | stage manager | Roger Johnson Jr. |
 

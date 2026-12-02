@@ -175,18 +175,48 @@ people:
       name: "Robert Courson"
       person_id: "93919"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Darwall von Mayrhauser"
+      person_id: "21356"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "casting"
+      name: "Helen Taylor"
+      person_id: "45635"
     - role: "assistant stage manager"
       name: "Jonathan Secor"
       person_id: "59194"
+    - role: "company manager"
+      name: "Marcia Goldberg"
+      person_id: "72150"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
     - role: "Assistant Stage Manager"
       name: "Jonathan Secor"
       person_id: "59194"
+    - role: "Casting"
+      name: "Helen Taylor"
+      person_id: "45635"
+    - role: "General Manager"
+      name: "Darwall von Mayrhauser"
+      person_id: "21356"
+    - role: "Company Manager"
+      name: "Marcia Goldberg"
+      person_id: "72150"
+    - role: "Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -337,19 +367,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | J. Scott Broder, Robert Courson, Sonny Bloch |
-| Casting | Helen Taylor |
-| Company Manager | Marcia Goldberg |
-| General Manager | Darwall von Mayrhauser |
-| Press Representative | Solters / Roskin / Friedman, Inc. |
 | Producer | Harold Thau, Ivan Bloch |
-| advertising | Inc. Serino Coyne |
 | associate producer | Robert Courson |
-| casting | Helen Taylor |
-| company manager | Marcia Goldberg |
-| general manager | Darwall von Mayrhauser |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Harold Thau |
 | producer (in association with) | Larry Spellman |
 
@@ -357,9 +377,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Jonathan Secor |
+| Casting | Helen Taylor |
+| Company Manager | Marcia Goldberg |
+| General Manager | Darwall von Mayrhauser |
+| Press Representative | Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Frank Hartenstein |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Jonathan Secor |
+| casting | Helen Taylor |
+| company manager | Marcia Goldberg |
+| general manager | Darwall von Mayrhauser |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Frank Hartenstein |
 
 ## Orchestra

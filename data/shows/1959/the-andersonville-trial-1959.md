@@ -374,6 +374,15 @@ people:
       name: "Daniel Hollywood"
       person_id: "pbp-danielhollywood"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general manager"
+      name: "Irving Cooper"
+      person_id: "48733"
     - role: "stage manager"
       name: "Julian Barry"
       person_id: "61052"
@@ -386,6 +395,18 @@ people:
     - role: "Stage Manager"
       name: "Julian Barry"
       person_id: "61052"
+    - role: "General Manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -580,22 +601,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| General Manager | Irving Cooper |
-| Press Representative | Ben Washer, Frank Goodman |
 | Producer | Daniel Hollywood, Eleanore Saidenberg, William Darrid |
-| advertising | Ingram Ash |
 | assistant to the producer | Shirley Farmer |
-| general manager | Irving Cooper |
-| press representative | Ben Washer |
 | producer | Eleanore Saidenberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| General Manager | Irving Cooper |
+| Press Representative | Ben Washer, Frank Goodman |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Julian Barry |
+| advertising | Ingram Ash |
+| general manager | Irving Cooper |
+| press representative | Ben Washer |
 | production stage manager | Morty Halpern |
 | stage manager | Julian Barry |
 

@@ -209,6 +209,24 @@ people:
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "general press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "press associate"
+      name: "Mort Nathanson"
+      person_id: "81904"
+    - role: "press assistant"
+      name: "Richard O'Brien"
+      person_id: "93015"
+    - role: "general manager"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "assistant company manager"
+      name: "Ronald S Lee"
+      person_id: "95807"
     - role: "stage manager"
       name: "Tom Gorman"
       person_id: "105410"
@@ -218,6 +236,24 @@ people:
     - role: "Stage Manager"
       name: "Pierre Epstein"
       person_id: "90168"
+    - role: "General Manager"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "Assistant Company Manager"
+      name: "Ronald S Lee"
+      person_id: "95807"
+    - role: "General Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Press Associate"
+      name: "Mort Nathanson"
+      person_id: "81904"
+    - role: "Press Assistant"
+      name: "Richard O'Brien"
+      person_id: "93015"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "Production Stage Manager"
       name: "Iris O'Connor"
       person_id: "48629"
@@ -451,28 +487,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Assistant Company Manager | Ronald S Lee |
-| General Manager | Richard Seader |
-| General Press Representative | Dorothy Ross |
-| Press Assistant | Richard O'Brien |
-| Press Associate | Mort Nathanson |
 | Producer | Morton Gottlieb |
-| advertising | Ingram Ash |
-| assistant company manager | Ronald S Lee |
 | assistant to the producer | Ruth Newton |
-| general manager | Richard Seader |
-| general press representative | Dorothy Ross |
-| press assistant | Richard O'Brien |
-| press associate | Mort Nathanson |
 | producer | Morton Gottlieb |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Assistant Company Manager | Ronald S Lee |
+| General Manager | Richard Seader |
+| General Press Representative | Dorothy Ross |
+| Press Assistant | Richard O'Brien |
+| Press Associate | Mort Nathanson |
 | Production Stage Manager | Del Hughes, Iris O'Connor |
 | Stage Manager | Pierre Epstein, Tom Gorman |
+| advertising | Ingram Ash |
+| assistant company manager | Ronald S Lee |
+| general manager | Richard Seader |
+| general press representative | Dorothy Ross |
+| press assistant | Richard O'Brien |
+| press associate | Mort Nathanson |
 | production stage manager | Del Hughes |
 | stage manager | Tom Gorman |
 

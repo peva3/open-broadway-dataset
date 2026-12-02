@@ -670,12 +670,30 @@ people:
       name: "Matthew Dalco"
       person_id: "76678"
   crew:
+    - role: "general manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
     - role: "stage manager"
       name: "Beverly Jenkins"
       person_id: "10941"
     - role: "production stage manager"
       name: "Mahlon Kruse"
       person_id: "71668"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "company manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "general press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "associate company manager"
+      name: "Thomas Schlenk"
+      person_id: "104743"
     - role: "Production Manager"
       name: "Jake Bell"
       person_id: "51083"
@@ -691,6 +709,39 @@ people:
     - role: "Stage Manager"
       name: "Stephen R Gruse"
       person_id: "101378"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "Associate Company Manager"
+      name: "Thomas Schlenk"
+      person_id: "104743"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
@@ -1824,23 +1875,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Thomas Schlenk |
-| Casting | Johnson Liff Associates, The TRC Company |
-| Company Manager | Susan Bell |
 | Executive Producer | David Caddick, Matthew Dalco, Nicholas Allott |
-| General Manager | Alan Wasser Associates |
-| General Press Representative | The Publicity Office |
 | Original Producer | National Theatre |
-| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Producer | Cameron Mackintosh |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Thomas Schlenk |
-| casting | Tara Rubin Casting |
-| company manager | Susan Bell |
 | executive producer | Matthew Dalco |
-| general manager | Alan Wasser Associates |
-| general press representative | The Publicity Office |
 | producer | Theatre |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1849,10 +1887,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Thomas Schlenk |
 | Associate Production Manager | Jim Badrak |
+| Casting | Johnson Liff Associates, The TRC Company |
+| Company Manager | Susan Bell |
+| General Manager | Alan Wasser Associates |
+| General Press Representative | The Publicity Office |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Production Manager | Jake Bell |
 | Production Stage Manager | Beverly Jenkins, Mahlon Kruse |
 | Stage Manager | Beverly Jenkins, Kimberly Russell, Stephen R Gruse |
+| advertising | Inc. Serino Coyne |
+| associate company manager | Thomas Schlenk |
+| casting | Tara Rubin Casting |
+| company manager | Susan Bell |
+| general manager | Alan Wasser Associates |
+| general press representative | The Publicity Office |
 | production stage manager | Mahlon Kruse |
 | stage manager | Beverly Jenkins |
 

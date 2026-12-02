@@ -297,9 +297,27 @@ people:
       name: "The Chelsea Theater Center"
       person_id: "pbp-thechelseatheatercenter"
   crew:
+    - role: "press representative"
+      name: "Gail Galvani Bell"
+      person_id: "37517"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
     - role: "stage manager"
       name: "Laurie F Stone"
       person_id: "65182"
+    - role: "casting"
+      name: "Michael Fender"
+      person_id: "78658"
+    - role: "company manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
+    - role: "press assistant"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "general press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "production stage manager"
       name: "Zoya Wyeth"
       person_id: "112642"
@@ -312,6 +330,30 @@ people:
     - role: "Stage Manager"
       name: "Vincent A Feraudo"
       person_id: "107389"
+    - role: "Casting"
+      name: "Michael Doyle Fender"
+      person_id: "78609"
+    - role: "General Manager"
+      name: "Arthur Whitelaw"
+      person_id: "7390"
+    - role: "Company Manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "General Press Representative"
+      name: "Jan Greenberg"
+      person_id: "pbp-jangreenberg"
+    - role: "Press Representative"
+      name: "Gail Bell"
+      person_id: "pbp-gailbell"
+    - role: "Press Assistant"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -622,21 +664,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Michael Doyle Fender |
-| Company Manager | Sam Pagliaro |
-| General Manager | Arthur Whitelaw |
-| General Press Representative | Jan Greenberg, Shirley Herz |
 | Original Producer | The Chelsea Theater Center |
-| Press Assistant | Sam Rudy |
-| Press Representative | Gail Bell |
 | Producer | Arthur Whitelaw, Miriam Bienstock |
-| advertising | Jon Wilner |
-| casting | Michael Fender |
-| company manager | Sam Pagliaro |
-| general press representative | Shirley Herz |
-| press assistant | Sam Rudy |
-| press representative | Gail Galvani Bell |
 | producer | Arthur Whitelaw |
 | producer (in association with) | Lita Starr |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -645,8 +674,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Michael Doyle Fender |
+| Company Manager | Sam Pagliaro |
+| General Manager | Arthur Whitelaw |
+| General Press Representative | Jan Greenberg, Shirley Herz |
+| Press Assistant | Sam Rudy |
+| Press Representative | Gail Bell |
 | Production Stage Manager | Zoya Kachadurian |
 | Stage Manager | Laurie F Stone, Vincent A Feraudo |
+| advertising | Jon Wilner |
+| casting | Michael Fender |
+| company manager | Sam Pagliaro |
+| general press representative | Shirley Herz |
+| press assistant | Sam Rudy |
+| press representative | Gail Galvani Bell |
 | production stage manager | Zoya Wyeth |
 | stage manager | Laurie F Stone |
 

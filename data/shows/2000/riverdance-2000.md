@@ -1052,12 +1052,18 @@ people:
     - role: "production manager"
       name: "Marie Barrett"
       person_id: "73333"
+    - role: "press representative"
+      name: "Merle Frimark Associates"
+      person_id: "78264"
     - role: "assistant stage manager"
       name: "Nicholas Quaife"
       person_id: "84604"
     - role: "stage manager"
       name: "Tariq Rifaat"
       person_id: "103100"
+    - role: "company manager"
+      name: "Thom Clay"
+      person_id: "104303"
     - role: "Production Manager"
       name: "Paula Burke"
       person_id: "pbp-paulaburke"
@@ -1070,6 +1076,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nicholas Quaife"
       person_id: "84604"
+    - role: "NY Casting Consultants"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "Company Manager"
+      name: "Jennifer R. Graves"
+      person_id: "pbp-jenniferrgraves"
+    - role: "Associate Company Manager"
+      name: "Lauren P Yates"
+      person_id: "65087"
+    - role: "Press Representative"
+      name: "Merle Frimark Associates"
+      person_id: "78264"
+    - role: "Marketing"
+      name: "The Walton Group"
+      person_id: "103955"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Manager"
       name: "Marie Barrett"
       person_id: "73333"
@@ -1082,6 +1106,9 @@ people:
     - role: "Stage Manager"
       name: "Liz Nugent"
       person_id: "pbp-liznugent"
+    - role: "Company Manager"
+      name: "Thom Clay"
+      person_id: "104303"
   orchestra:
     - instrument: "Keyboards"
       performer: "David Downes"
@@ -1790,28 +1817,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Lauren P Yates |
-| Company Manager | Jennifer R. Graves, Thom Clay |
 | Executive Producer | Julian Erskine |
-| Marketing | The Walton Group |
-| NY Casting Consultants | Johnson Liff Associates |
-| Press Representative | Merle Frimark Associates |
 | Producer | Abhann Productions, Moya Doherty |
-| company manager | Thom Clay |
 | executive producer | Julian Erskine |
-| press representative | Merle Frimark Associates |
 | producer | Abhann Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Nicholas Quaife |
+| Associate Company Manager | Lauren P Yates |
+| Company Manager | Jennifer R. Graves, Thom Clay |
+| Marketing | The Walton Group |
+| NY Casting Consultants | Johnson Liff Associates |
+| Press Representative | Merle Frimark Associates |
 | Production Manager | Marie Barrett, Paula Burke |
 | Production Stage Manager | Anne Layde, John C McNamara |
 | Stage Manager | Lisa Jean Lewis, Liz Nugent, Tariq Rifaat |
 | assistant stage manager | Nicholas Quaife |
+| company manager | Thom Clay |
+| press representative | Merle Frimark Associates |
 | production manager | Marie Barrett |
 | production stage manager | Anne Layde |
 | stage manager | Tariq Rifaat |

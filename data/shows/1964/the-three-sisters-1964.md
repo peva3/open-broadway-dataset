@@ -434,6 +434,12 @@ people:
     - role: "assistant stage manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "general manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "stage manager"
       name: "John Strasberg"
       person_id: "58617"
@@ -449,6 +455,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Delos V. Smith, Jr."
       person_id: "pbp-delosvsmithjr"
+    - role: "General Manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -629,22 +641,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
 | Executive Producer | Cheryl Crawford |
-| General Manager | Arthur Waxman |
 | Producer | The Actors Studio |
-| advertising | Fred Golden |
-| general manager | Arthur Waxman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Delos V. Smith, Jr. |
+| General Manager | Arthur Waxman |
 | Production Stage Manager | Martin Fried |
 | Stage Manager | John Strasberg |
+| advertising | Fred Golden |
 | assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Arthur Waxman |
 | production stage manager | Martin Fried |
 | stage manager | John Strasberg |
 

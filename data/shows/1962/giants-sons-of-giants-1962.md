@@ -280,6 +280,9 @@ people:
       name: "William F. Cioffi"
       person_id: "pbp-williamfcioffi"
   crew:
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
@@ -292,6 +295,9 @@ people:
     - role: "Stage Manager"
       name: "Converse M Converse"
       person_id: "19651"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -446,17 +452,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Abner D Klipstein |
 | Producer | Charles A Totero, William F. Cioffi |
-| press representative | Abner D Klipstein |
 | producer | Charles A Totero |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Abner D Klipstein |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Converse M Converse |
+| press representative | Abner D Klipstein |
 | production stage manager | Ben Janney |
 | stage manager | Converse M Converse |
 

@@ -261,6 +261,12 @@ people:
       name: "Sydney Beers"
       person_id: "102516"
   crew:
+    - role: "Casting"
+      name: "C12 Casting"
+      person_id: "pbp-c12casting"
+    - role: "Casting"
+      name: "Jillian Cimini"
+      person_id: "55422"
     - role: "Production Manager"
       name: "Sightline Productions"
       person_id: "pbp-sightlineproductions"
@@ -273,6 +279,36 @@ people:
     - role: "Production Props"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "Associate General Manager"
+      name: "Kyle Christopher"
+      person_id: "pbp-kylechristopher"
+    - role: "Assistant General Manager"
+      name: "Bradley Baumhover"
+      person_id: "pbp-bradleybaumhover"
+    - role: "Company Manager"
+      name: "Susan Keappock"
+      person_id: "102116"
+    - role: "Assistant Company Manager"
+      name: "Romeo Torres"
+      person_id: "pbp-romeotorres"
+    - role: "General Press Representative"
+      name: "The Press Room"
+      person_id: "pbp-thepressroom"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Press Representative"
+      name: "Diane Vadnal"
+      person_id: "pbp-dianevadnal"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Influencer Marketing"
+      name: "Our Time Influence"
+      person_id: "pbp-ourtimeinfluence"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -626,23 +662,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Romeo Torres |
-| Assistant General Manager | Bradley Baumhover |
-| Associate General Manager | Kyle Christopher |
-| Casting | C12 Casting, Jillian Cimini |
 | Co-Producer | Betsy Dollinger, Craig Balsam/Broadway Women's Fund, Creative Partners Productions, Ellie Hurwitz, FineWomen Productions, Gold Sky Productions, Hilary Ley Jager, Hopkins Haffner Wright, Isabelle Mann, Jenna Segal, Jessica Goldman Foung/Rachel Styne, Jonathan Littman, Los Angeles Media Fund, MHSSP Productions, Marcy Syms, Michelle Noh/Todd B. Rubin, Pamela Hurst-Della Pietra, Practical Mayhem, Sheri Clark Henriksen, Stacie and Steven Weisbrot, Tracy Chutorian Semler, Willette Murphy Klausner |
-| Company Manager | Susan Keappock |
 | Executive Producer, Roundabout Theatre Company | Sydney Beers |
-| General Press Representative | The Press Room |
-| Influencer Marketing | Our Time Influence |
-| Press Representative | Diane Vadnal, Jim Byk, Shane Marshall Brown |
 | Producer | Daryl Roth, Eva Price, Jenny Gersten, Rachel Sussman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Romeo Torres |
+| Assistant General Manager | Bradley Baumhover |
+| Associate General Manager | Kyle Christopher |
+| Casting | C12 Casting, Jillian Cimini |
+| Company Manager | Susan Keappock |
+| General Press Representative | The Press Room |
+| Influencer Marketing | Our Time Influence |
+| Press Representative | Diane Vadnal, Jim Byk, Shane Marshall Brown |
 | Production Manager | Sightline Productions |
 | Production Props | Andrew Diaz |
 | Production Stage Manager | Erin Gioia Albrecht |

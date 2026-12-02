@@ -391,6 +391,42 @@ people:
     - role: "Production Props Supervisor"
       name: "Susan Barras"
       person_id: "pbp-susanbarras"
+    - role: "U.S. General Manager"
+      name: "Wagner Johnson Productions"
+      person_id: "pbp-wagnerjohnsonproductions"
+    - role: "U.S. General Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "U.K. General Manager for SFP"
+      name: "Charlie Bath"
+      person_id: "pbp-charliebath"
+    - role: "Associate General Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "Company Manager"
+      name: "Chandler Jez"
+      person_id: "pbp-chandlerjez"
+    - role: "Assistant Company Manager"
+      name: "Beatriz Izidoro"
+      person_id: "pbp-beatrizizidoro"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Morgan Zysman"
+      person_id: "pbp-morganzysman"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Company Manager"
+      name: "Weiyi Liang"
+      person_id: "pbp-weiyiliang"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -866,27 +902,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Beatriz Izidoro |
-| Associate General Manager | Celina Lam |
 | Co-Producer | Adam Zell &amp; Company, Alan Shorr, Art Koski, Barbara Chiodo, Carl &amp; Jennifer Pasbjerg, Charles &amp; Charles, Christopher Ketner &amp; Hunter Regian, Craig Balsam &amp; Bellanca Smigel Rutter, Dodge Hall Productions, Garcia Huang, Goldfischer Sabi Turchin, Hornos • Moellenberg, Ilona Rozwadowska &amp; Max Cantor, Jamie deRoy/Catherine Adler, John Gore Organization, John Voege, Jon B Platt, Jonathan Demar, Kierstead Laurence, Koenigsberg Federman Riley, Linda B. Rubin &amp; PRLH Productions, Marj Press, Mickey Liddell &amp; Pete Shilaimon, Nederlander Presentations Inc, Nick Padgett &amp; Tom d'Angora, No Guarantees Productions, Ordinary Magic &amp; The Transatlantic Alliance, Richard D. Batchelder, Jr., Scott Abrams, Stephanie P McClelland, The Araca Group, The Shubert Organization, Tilted, Willette &amp; Manny Klausner, William Berlind, Winkler &amp; Smalberg |
-| Company Manager | Chandler Jez, Weiyi Liang |
 | Executive Producer | Zachary Baer |
 | Executive Producer, Roundabout Theatre Company | Sydney Beers |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Marie Bshara, Morgan Zysman, Rick Miramontez |
 | Producer | Jillian Robbins, John Johnson, Patrick Catullo, Sonia Friedman Productions, Sue Wagner |
-| U.K. General Manager for SFP | Charlie Bath |
-| U.S. General Manager | Megan Curren, Wagner Johnson Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Beatriz Izidoro |
+| Associate General Manager | Celina Lam |
+| Company Manager | Chandler Jez, Weiyi Liang |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Marie Bshara, Morgan Zysman, Rick Miramontez |
 | Production Props Supervisor | Susan Barras |
 | Production Stage Manager | David Lober |
 | Stage Manager | Michelle Blair |
+| U.K. General Manager for SFP | Charlie Bath |
 | U.K. Production Manager | Charlotte Ranson, Kate West |
+| U.S. General Manager | Megan Curren, Wagner Johnson Productions |
 
 ## Orchestra
 

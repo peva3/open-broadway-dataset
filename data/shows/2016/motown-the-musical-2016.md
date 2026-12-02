@@ -471,6 +471,15 @@ people:
       name: "Nansci Neiman Legette"
       person_id: "83653"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Bethany Knox"
+      person_id: "10359"
     - role: "Production Stage Manager"
       name: "Anna R. Kaltenbach"
       person_id: "pbp-annarkaltenbach"
@@ -480,6 +489,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matt Schreiber"
       person_id: "76626"
+    - role: "Company Manager"
+      name: "Miguel Ortiz"
+      person_id: "pbp-miguelortiz"
+    - role: "Associate Company Manager"
+      name: "Jim Harrison"
+      person_id: "55486"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising and Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing Outreach"
+      name: "Walk Tall Girl Productions"
+      person_id: "108793"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Darryl Archibald"
@@ -742,25 +775,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising and Marketing | SpotCo |
-| Associate Company Manager | Jim Harrison |
-| Casting | Bethany Knox, Telsey + Company |
-| Company Manager | Miguel Ortiz |
 | Executive Producer | Nansci Neiman Legette, Nina Lannan |
-| General Press Representative | Aperture Public Relations |
-| Marketing Outreach | Walk Tall Girl Productions |
-| Press Representative | Adrian Bryan Brown, Joe Perrotta, Michelle Farabaugh |
 | executive producer | Nansci Neiman Legette |
-| general manager | Bespoke Theatricals |
 | producer | Doug Morris |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | SpotCo |
 | Assistant Stage Manager | Matt Schreiber |
+| Associate Company Manager | Jim Harrison |
+| Casting | Bethany Knox, Telsey + Company |
+| Company Manager | Miguel Ortiz |
+| General Press Representative | Aperture Public Relations |
+| Marketing Outreach | Walk Tall Girl Productions |
+| Press Representative | Adrian Bryan Brown, Joe Perrotta, Michelle Farabaugh |
 | Production Stage Manager | Anna R. Kaltenbach |
 | Stage Manager | Tiffany N. Robinson |
+| general manager | Bespoke Theatricals |
 
 ## Orchestra
 

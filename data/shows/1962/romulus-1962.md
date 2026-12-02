@@ -322,6 +322,18 @@ people:
     - role: "stage manager"
       name: "Michael Sinclair"
       person_id: "79182"
+    - role: "company manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "general press representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
+    - role: "press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Leonard Patrick"
       person_id: "66432"
@@ -331,6 +343,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Harvey Vincent"
       person_id: "44602"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "Company Manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "General Press Representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -496,16 +520,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lyn Austin, Victor Samrock |
-| Casting | Terry Fay |
-| Company Manager | Morton Gottlieb |
-| General Press Representative | Samuel Lurie |
-| Press Representative | Shirley Herz |
 | Producer | Roger L Stevens |
 | associate producer | Victor Samrock |
-| casting | Terry Fay |
-| company manager | Morton Gottlieb |
-| general press representative | Samuel Lurie |
-| press representative | Shirley Herz |
 | producer | Roger L Stevens |
 | producer (in association with) | Henry Guettel |
 
@@ -514,9 +530,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Harvey Vincent |
+| Casting | Terry Fay |
+| Company Manager | Morton Gottlieb |
+| General Press Representative | Samuel Lurie |
+| Press Representative | Shirley Herz |
 | Production Stage Manager | Leonard Patrick |
 | Stage Manager | Michael Sinclair |
 | assistant stage manager | Harvey Vincent |
+| casting | Terry Fay |
+| company manager | Morton Gottlieb |
+| general press representative | Samuel Lurie |
+| press representative | Shirley Herz |
 | production stage manager | Leonard Patrick |
 | stage manager | Michael Sinclair |
 

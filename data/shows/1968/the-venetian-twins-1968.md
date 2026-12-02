@@ -185,6 +185,9 @@ people:
     - role: "Stage Manager"
       name: "Giorgio Catani"
       person_id: "pbp-giorgiocatani"
+    - role: "General Press Representative"
+      name: "Arthur Solomon"
+      person_id: "7311"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -333,7 +336,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Arthur Solomon |
 | Original Producer | The Theatre of Genoa |
 | Producer | Arthur Cantor, Zenon R. Mocarski, Inc. |
 | producer | Arthur Cantor |
@@ -343,6 +345,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Arthur Solomon |
 | Production Stage Manager | William Chambers |
 | Stage Manager | Giorgio Catani |
 | production stage manager | William Chambers |

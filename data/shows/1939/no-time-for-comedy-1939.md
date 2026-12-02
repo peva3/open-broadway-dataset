@@ -121,12 +121,33 @@ people:
       name: "The Playwrights' Company"
       person_id: "103876"
   crew:
+    - role: "company manager"
+      name: "Francis Robinson"
+      person_id: "35075"
     - role: "stage manager"
       name: "James Neilson"
       person_id: "51964"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Stage Manager"
       name: "James Neilson"
       person_id: "51964"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Francis Robinson"
+      person_id: "35075"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Company Manager"
+      name: "Alan Attwater"
+      person_id: "1752"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -264,20 +285,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Company Manager | Alan Attwater, Francis Robinson |
-| Press Representative | William Fields |
 | Producer | Katharine Cornell, The Playwrights' Company |
-| business manager | Victor Samrock |
-| company manager | Francis Robinson |
-| press representative | William Fields |
 | producer | Katharine Cornell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Company Manager | Alan Attwater, Francis Robinson |
+| Press Representative | William Fields |
 | Stage Manager | James Neilson |
+| business manager | Victor Samrock |
+| company manager | Francis Robinson |
+| press representative | William Fields |
 | stage manager | James Neilson |
 
 ## Orchestra

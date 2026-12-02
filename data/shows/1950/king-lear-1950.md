@@ -286,9 +286,15 @@ people:
     - role: "general stage manager"
       name: "Edward McHugh"
       person_id: "28128"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "General Stage Manager"
       name: "Edward McHugh"
       person_id: "28128"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -468,9 +474,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson |
 | Producer | Alexander H Cohen, Robert L Joseph |
-| press representative | Harvey B Sabinson |
 | producer | Robert L Joseph |
 
 ## Stage Crew
@@ -478,7 +482,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Stage Manager | Edward McHugh |
+| Press Representative | Harvey B Sabinson |
 | general stage manager | Edward McHugh |
+| press representative | Harvey B Sabinson |
 
 ## Orchestra
 

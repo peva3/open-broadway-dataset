@@ -152,6 +152,15 @@ people:
     - role: "Stage Manager"
       name: "Kevin O'Morrison"
       person_id: "63690"
+    - role: "Company Manager"
+      name: "Clarence Gray"
+      person_id: "18615"
+    - role: "General Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "General Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -286,14 +295,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Clarence Gray |
-| General Press Representative | Peggy Phillips, Richard Maney |
 | Producer | Eddie Dowling |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Clarence Gray |
+| General Press Representative | Peggy Phillips, Richard Maney |
 | Stage Manager | Charles Durand, Kevin O'Morrison, Robert Paschall |
 | stage manager | Charles Durand |
 

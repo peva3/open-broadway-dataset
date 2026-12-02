@@ -229,6 +229,15 @@ people:
       name: "Bernard Miller"
       person_id: "9653"
   crew:
+    - role: "company manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
@@ -238,9 +247,36 @@ people:
     - role: "Stage Manager"
       name: "Cameron MacCardell"
       person_id: "14046"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "Assistant Stage Manager"
       name: "William H Bassett"
       person_id: "110723"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Press Representative"
+      name: "Robert E Feinberg"
+      person_id: "94021"
+    - role: "Associate Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -410,14 +446,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Robert Ganshaw |
-| Company Manager | Harold Kusell |
-| General Manager | Jack Schlissel, Roy A Somlyo |
-| Press Representative | Ben Kornzweig, David Powers, Harvey B Sabinson, Karl N Bernstein, Robert E Feinberg |
 | Producer | Bernard Miller, David Merrick, Joshua Logan, Norman Twain |
-| company manager | Harold Kusell |
-| general manager | Jack Schlissel |
-| press representative | Harvey B Sabinson |
 | producer | David Merrick |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -426,8 +455,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William H Bassett |
+| Associate Press Representative | Robert Ganshaw |
+| Company Manager | Harold Kusell |
+| General Manager | Jack Schlissel, Roy A Somlyo |
+| Press Representative | Ben Kornzweig, David Powers, Harvey B Sabinson, Karl N Bernstein, Robert E Feinberg |
 | Production Stage Manager | Leonard Patrick |
 | Stage Manager | Cameron MacCardell |
+| company manager | Harold Kusell |
+| general manager | Jack Schlissel |
+| press representative | Harvey B Sabinson |
 | stage manager | Leonard Patrick |
 
 ## Orchestra

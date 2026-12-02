@@ -217,9 +217,21 @@ people:
     - role: "assistant stage manager"
       name: "Donald Moreland"
       person_id: "24337"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general press representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "press representative"
+      name: "Michael Sean O'Shea"
+      person_id: "79157"
     - role: "production stage manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "general manager"
+      name: "Robert Alex Baron"
+      person_id: "93681"
     - role: "Production Stage Manager"
       name: "Richard Blofson"
       person_id: "92533"
@@ -229,6 +241,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Donald Moreland"
       person_id: "24337"
+    - role: "General Manager"
+      name: "Robert Alex Baron"
+      person_id: "93681"
+    - role: "General Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Press Representative"
+      name: "Michael Sean O'Shea"
+      person_id: "79157"
+    - role: "Press Representative"
+      name: "Ruth Cage"
+      person_id: "97082"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -400,25 +430,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| General Manager | Robert Alex Baron |
-| General Press Representative | Howard Atlee |
-| Press Representative | Michael Sean O'Shea, Ruth Cage |
 | Producer | The Actors Studio |
-| advertising | Fred Golden |
-| general manager | Robert Alex Baron |
-| general press representative | Howard Atlee |
-| press representative | Michael Sean O'Shea |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Donald Moreland |
+| General Manager | Robert Alex Baron |
+| General Press Representative | Howard Atlee |
+| Press Representative | Michael Sean O'Shea, Ruth Cage |
 | Production Stage Manager | Richard Blofson |
 | Stage Manager | D S Wilson |
+| advertising | Fred Golden |
 | assistant stage manager | Donald Moreland |
+| general manager | Robert Alex Baron |
+| general press representative | Howard Atlee |
+| press representative | Michael Sean O'Shea |
 | production stage manager | Richard Blofson |
 | stage manager | D S Wilson |
 

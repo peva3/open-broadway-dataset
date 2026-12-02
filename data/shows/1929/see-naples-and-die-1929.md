@@ -205,9 +205,21 @@ people:
     - role: "stage manager"
       name: "Albert West"
       person_id: "2283"
+    - role: "general manager"
+      name: "John Leffler"
+      person_id: "57966"
+    - role: "press representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
     - role: "Stage Manager"
       name: "Albert West"
       person_id: "2283"
+    - role: "General Manager"
+      name: "John Leffler"
+      person_id: "57966"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -350,18 +362,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | John Leffler |
-| Press Representative | Phyllis Perlman |
 | Producer | Lewis E Gensler |
-| general manager | John Leffler |
-| press representative | Phyllis Perlman |
 | producer | Lewis E Gensler |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | John Leffler |
+| Press Representative | Phyllis Perlman |
 | Stage Manager | Albert West |
+| general manager | John Leffler |
+| press representative | Phyllis Perlman |
 | stage manager | Albert West |
 
 ## Orchestra

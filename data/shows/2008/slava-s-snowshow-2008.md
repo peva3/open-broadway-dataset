@@ -164,6 +164,36 @@ people:
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "General Manager"
+      name: "Foster Entertainment"
+      person_id: "34464"
+    - role: "General Manager"
+      name: "Jennie Connery"
+      person_id: "pbp-jennieconnery"
+    - role: "Assistant Company Manager"
+      name: "Michael Altbaum"
+      person_id: "78412"
+    - role: "Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Michelle Bergmann"
+      person_id: "pbp-michellebergmann"
+    - role: "Marketing"
+      name: "Allied Live"
+      person_id: "3854"
+    - role: "Advertising"
+      name: "Allied Live"
+      person_id: "3854"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -323,12 +353,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Allied Live |
-| Assistant Company Manager | Michael Altbaum |
 | Associate Producer | Jay Kuo, Lorenzo Thione |
-| General Manager | Foster Entertainment, Jennie Connery |
-| Marketing | Allied Live |
-| Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Producer | David J Foster, Jared Geller, John Arthur Pinckard, Joseph Gordon-Levitt, Judith Marinoff |
 | producer | David J Foster |
 
@@ -336,6 +361,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Allied Live |
+| Assistant Company Manager | Michael Altbaum |
+| General Manager | Foster Entertainment, Jennie Connery |
+| Marketing | Allied Live |
+| Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Production Manager | Juniper Street Productions |
 
 ## Orchestra

@@ -289,12 +289,24 @@ people:
       name: "New York Shakespeare Festival"
       person_id: "pbp-newyorkshakespearefestival"
   crew:
+    - role: "company manager"
+      name: "Charles Willard"
+      person_id: "17160"
     - role: "production stage manager"
       name: "D W Koehler"
       person_id: "20376"
+    - role: "press representative"
+      name: "Faith Geer"
+      person_id: "33381"
     - role: "stage manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
     - role: "production manager"
       name: "Ron Abbott"
       person_id: "95595"
@@ -307,6 +319,18 @@ people:
     - role: "Stage Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Charles Willard"
+      person_id: "82672"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -558,26 +582,26 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard Gersten |
-| Company Manager | Charles Willard |
-| General Manager | Robert Kamlot |
-| General Press Representative | Merle Debuskey |
 | Original Producer | New York Shakespeare Festival |
-| Press Representative | Faith Geer |
 | Producer | Joseph Papp |
 | associate producer | Bernard Gersten |
-| company manager | Charles Willard |
-| general manager | Robert Kamlot |
-| general press representative | Merle Debuskey |
-| press representative | Faith Geer |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Charles Willard |
+| General Manager | Robert Kamlot |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Faith Geer |
 | Production Manager | Ron Abbott |
 | Production Stage Manager | D W Koehler |
 | Stage Manager | Jeff Hamlin |
+| company manager | Charles Willard |
+| general manager | Robert Kamlot |
+| general press representative | Merle Debuskey |
+| press representative | Faith Geer |
 | production manager | Ron Abbott |
 | production stage manager | D W Koehler |
 | stage manager | Jeff Hamlin |

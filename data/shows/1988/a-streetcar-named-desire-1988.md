@@ -296,18 +296,42 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "circle in the square senior press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "circle in the square company manager"
+      name: "Susan Elrod"
+      person_id: "102082"
     - role: "stage manager"
       name: "William Hare"
       person_id: "110807"
+    - role: "circle in the square press representative"
+      name: "William Schelble"
+      person_id: "111459"
     - role: "Production Stage Manager"
       name: "Michael Ritchie"
       person_id: "79112"
     - role: "Stage Manager"
       name: "Wm. Hare"
       person_id: "pbp-wmhare"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "Circle in the Square Company Manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "Circle in the Square Senior Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Circle in the Square Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -627,23 +651,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Hughes / Moss Casting |
-| Circle in the Square Company Manager | Susan Elrod |
-| Circle in the Square Press Representative | William Schelble |
-| Circle in the Square Senior Press Agent | Merle Debuskey |
 | Producer | Circle in the Square |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| circle in the square company manager | Susan Elrod |
-| circle in the square press representative | William Schelble |
-| circle in the square senior press agent | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Hughes / Moss Casting |
+| Circle in the Square Company Manager | Susan Elrod |
+| Circle in the Square Press Representative | William Schelble |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
 | Production Stage Manager | Michael Ritchie |
 | Stage Manager | Wm. Hare |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| circle in the square company manager | Susan Elrod |
+| circle in the square press representative | William Schelble |
+| circle in the square senior press agent | Merle Debuskey |
 | production stage manager | Michael F Ritchie |
 | stage manager | William Hare |
 

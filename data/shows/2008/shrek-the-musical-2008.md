@@ -585,9 +585,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stacey Zaloga"
       person_id: "100752"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "Company Manager"
+      name: "Roeya Banuazizi"
+      person_id: "95333"
+    - role: "Assistant Company Manager"
+      name: "Scott Armstrong"
+      person_id: "pbp-scottarmstrong"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
+    - role: "Associate Company Manager"
+      name: "Doug Gaeta"
+      person_id: "25579"
   orchestra:
     - instrument: "Keyboards"
       performer: "Jason DeBord"
@@ -1772,13 +1808,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Scott Armstrong |
-| Associate Company Manager | Doug Gaeta |
-| Casting | The TRC Company |
-| Company Manager | Roeya Banuazizi |
-| General Manager | James Triner, Stuart Thompson Productions |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Christine Olver, Heath Schwartz, Matt Polk |
 | Producer | Bill Damaschke, DreamWorks, Neal Street Productions |
 | producer | DreamWorks Theatricals |
 
@@ -1786,7 +1815,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Scott Armstrong |
 | Assistant Stage Manager | Chad Lewis, Stacey Zaloga |
+| Associate Company Manager | Doug Gaeta |
+| Casting | The TRC Company |
+| Company Manager | Roeya Banuazizi |
+| General Manager | James Triner, Stuart Thompson Productions |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Christine Olver, Heath Schwartz, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Beverly Jenkins, Peter Lawrence |
 | Stage Manager | Rachel Wolff |

@@ -202,6 +202,18 @@ people:
     - role: "Stage Manager"
       name: "Joseph Dooley"
       person_id: "59549"
+    - role: "General Manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Company Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "General Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "General Press Representative"
+      name: "Richard O'Brien"
+      person_id: "93015"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -347,9 +359,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Max Allentuck |
-| General Manager | Morton Gottlieb |
-| General Press Representative | Dorothy Ross, Richard O'Brien |
 | Producer | Bonard Productions |
 | producer | Bonard Productions |
 
@@ -357,6 +366,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Max Allentuck |
+| General Manager | Morton Gottlieb |
+| General Press Representative | Dorothy Ross, Richard O'Brien |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Joseph Dooley |
 | production stage manager | Warren Crane |

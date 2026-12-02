@@ -353,18 +353,33 @@ people:
       name: "Linda and Bill Potter"
       person_id: "pbp-lindaandbillpotter"
   crew:
+    - role: "assistant company manager"
+      name: "Amanda S Coleman"
+      person_id: "4200"
     - role: "production stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
+    - role: "general manager"
+      name: "Frank Scardino"
+      person_id: "35938"
     - role: "stage manager"
       name: "Gary Mickelson"
       person_id: "37743"
+    - role: "company manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "assistant stage manager"
       name: "Laura Wilson"
       person_id: "65036"
+    - role: "casting"
+      name: "Rachel Hoffman CSA"
+      person_id: "90847"
+    - role: "general press representative"
+      name: "The Hartman Group"
+      person_id: "103794"
     - role: "Production Stage Manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
@@ -374,6 +389,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Laura Wilson"
       person_id: "65036"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Rachel Hoffman"
+      person_id: "90846"
+    - role: "General Manager"
+      name: "Alchemy Production Group LLC"
+      person_id: "pbp-alchemyproductiongroupllc"
+    - role: "General Manager"
+      name: "Carl Pasbjerg"
+      person_id: "14356"
+    - role: "General Manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "Company Manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "Assistant Company Manager"
+      name: "Amanda Coleman"
+      person_id: "pbp-amandacoleman"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Emily McGill"
+      person_id: "pbp-emilymcgill"
+    - role: "Advertising and Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "keyboard/drum programmer"
       performer: "Bryan Crook"
@@ -761,20 +812,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising and Marketing | AKA |
-| Assistant Company Manager | Amanda Coleman |
-| Casting | Rachel Hoffman, Telsey + Company |
-| Company Manager | Jim Brandeberry |
-| General Manager | Alchemy Production Group LLC, Carl Pasbjerg, Frank Scardino |
-| General Press Representative | The Hartman Group |
-| Press Representative | Emily McGill, Michael Hartman, Wayne Wolfe |
 | Producer | Alex and Katya Lukianov, Altar Identity Studios, Jim and Susan Blair, Junkyard+Dog+Productions, Linda and Bill Potter, Stem Productions |
-| assistant company manager | Amanda S Coleman |
-| casting | Rachel Hoffman CSA |
 | co-producer (original) | A Contemporary Theatre |
-| company manager | Jim Brandeberry |
-| general manager | Frank Scardino |
-| general press representative | The Hartman Group |
 | producer | Bill Potter |
 | producer (in association with ) | Yasuhiro Kawana |
 | producer (in association with) | John Yonover |
@@ -783,10 +822,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | AKA |
+| Assistant Company Manager | Amanda Coleman |
 | Assistant Stage Manager | Laura Wilson |
+| Casting | Rachel Hoffman, Telsey + Company |
+| Company Manager | Jim Brandeberry |
+| General Manager | Alchemy Production Group LLC, Carl Pasbjerg, Frank Scardino |
+| General Press Representative | The Hartman Group |
+| Press Representative | Emily McGill, Michael Hartman, Wayne Wolfe |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Gary Mickelson |
+| assistant company manager | Amanda S Coleman |
 | assistant stage manager | Laura Wilson |
+| casting | Rachel Hoffman CSA |
+| company manager | Jim Brandeberry |
+| general manager | Frank Scardino |
+| general press representative | The Hartman Group |
 | production manager | Juniper Street Productions |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Gary Mickelson |

@@ -2006,12 +2006,30 @@ people:
       name: "Nina Essman"
       person_id: "84921"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "second assistant stage manager"
       name: "Andrew Neal"
       person_id: "4769"
+    - role: "associate company manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
     - role: "stage manager"
       name: "Erica Lynn Schwartz"
       person_id: "31302"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "company manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -2024,6 +2042,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bess Marie Glorioso"
       person_id: "10148"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
+    - role: "Company Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Associate Company Manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Website/Internet Marketing"
+      name: "Late August Design"
+      person_id: "pbp-lateaugustdesign"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Thom Widmann"
       person_id: "104316"
@@ -2153,6 +2204,138 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alex Lyu Volckhausen"
       person_id: "2514"
+    - role: "Associate General Manager"
+      name: "Jovan Kala Hannah"
+      person_id: "pbp-jovankalahannah"
+    - role: "Assistant General Manager"
+      name: "Jovan Kala Hannah"
+      person_id: "pbp-jovankalahannah"
+    - role: "Company Manager"
+      name: "Erica Norgaard"
+      person_id: "pbp-ericanorgaard"
+    - role: "Company Manager"
+      name: "Rachel Scheer"
+      person_id: "90874"
+    - role: "Associate Company Manager"
+      name: "Rachel Scheer"
+      person_id: "90874"
+    - role: "Company Manager"
+      name: "Jason Haft"
+      person_id: "pbp-jasonhaft"
+    - role: "Associate Company Manager"
+      name: "Jason Haft"
+      person_id: "pbp-jasonhaft"
+    - role: "Associate Company Manager"
+      name: "Kendall Booher"
+      person_id: "63254"
+    - role: "Associate Company Manager"
+      name: "Deborah Barrigan"
+      person_id: "pbp-deborahbarrigan"
+    - role: "Assistant Company Manager"
+      name: "Deborah Barrigan"
+      person_id: "pbp-deborahbarrigan"
+    - role: "Associate Company Manager"
+      name: "Susan Keappock"
+      person_id: "102116"
+    - role: "Associate Company Manager"
+      name: "Adam Jackson"
+      person_id: "789"
+    - role: "Assistant Company Manager"
+      name: "Adam Jackson"
+      person_id: "789"
+    - role: "Assistant Company Manager"
+      name: "Abi Steinberg"
+      person_id: "pbp-abisteinberg"
+    - role: "Assistant Company Manager"
+      name: "Elizabeth M Talmadge"
+      person_id: "29663"
+    - role: "Associate Company Manager"
+      name: "Eric Cornell"
+      person_id: "31134"
+    - role: "Associate Company Manager"
+      name: "Kevin Beebee"
+      person_id: "63589"
+    - role: "Associate Company Manager"
+      name: "Robert Brinkerhoff"
+      person_id: "93800"
+    - role: "Assistant Company Manager"
+      name: "Tyler Siems"
+      person_id: "pbp-tylersiems"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Marly Leighton"
+      person_id: "pbp-marlyleighton"
+    - role: "Press Representative"
+      name: "Frances White"
+      person_id: "34874"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Nicolette Carcaldi"
+      person_id: "pbp-nicolettecarcaldi"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Press Representative"
+      name: "Colleen Dunn"
+      person_id: "19354"
+    - role: "Marketing"
+      name: "bdb+marketing"
+      person_id: "112664"
+    - role: "Marketing"
+      name: "Betsy Bernstein"
+      person_id: "pbp-betsybernstein"
+    - role: "Marketing"
+      name: "Uma McCrosson"
+      person_id: "pbp-umamccrosson"
+    - role: "Online Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Greg Corradetti"
+      person_id: "pbp-gregcorradetti"
+    - role: "Press Representative"
+      name: "Lauren Duffy"
+      person_id: "pbp-laurenduffy"
+    - role: "Press Representative"
+      name: "Kathryn Weakland"
+      person_id: "pbp-kathrynweakland"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Associate Company Manager"
+      name: "Claire Manning"
+      person_id: "pbp-clairemanning"
+    - role: "Press Representative"
+      name: "Emma Bird"
+      person_id: "pbp-emmabird"
+    - role: "Associate Company Manager"
+      name: "Caleigh Holmes"
+      person_id: "pbp-caleighholmes"
+    - role: "Assistant Company Manager"
+      name: "Caleigh Holmes"
+      person_id: "pbp-caleighholmes"
+    - role: "Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "Associate Company Manager"
+      name: "Alexa Bishop"
+      person_id: "pbp-alexabishop"
+    - role: "Press Representative"
+      name: "Lauren Murphy"
+      person_id: "pbp-laurenmurphy"
   orchestra:
     - instrument: "piano/keyboard"
       performer: "Adam Ben David"
@@ -10288,38 +10471,38 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Greg Corradetti, Serino Coyne |
-| Assistant Company Manager | Abi Steinberg, Adam Jackson, Caleigh Holmes, Deborah Barrigan, Elizabeth M Talmadge, Tyler Siems |
-| Assistant General Manager | Jovan Kala Hannah |
-| Associate Company Manager | Adam Jackson, Alexa Bishop, Barbara Crompton, Caleigh Holmes, Claire Manning, Deborah Barrigan, Eric Cornell, Jason Haft, Kendall Booher, Kevin Beebee, Rachel Scheer, Robert Brinkerhoff, Susan Keappock |
-| Associate General Manager | Jovan Kala Hannah |
-| Casting | Craig Burns, Telsey + Company |
-| Company Manager | Erica Norgaard, Jason Haft, Rachel Scheer, Susan Sampliner |
 | Executive Producer | Marcia Goldberg, Nina Essman |
-| General Press Representative | Barlow Hartman, Polk &amp; Co., The Hartman Group, The Publicity Office |
-| Marketing | Betsy Bernstein, TMG - The Marketing Group, Uma McCrosson, bdb+marketing |
-| Online Marketing | Situation Interactive |
-| Press Representative | Bob Fennell, Colleen Dunn, Emma Bird, Frances White, Kathryn Weakland, Kelly Stotmeister, Lauren Duffy, Lauren Murphy, Marc Thibodeau, Marly Leighton, Matt Polk, Michael Hartman, Michael S Borowski, Nicolette Carcaldi, Ryan Ratelle, Tom D'Ambrosio |
 | Producer | David Stone, Jon B Platt, Marc Platt, The Araca Group, Universal Theatrical Group |
-| Website/Internet Marketing | Late August Design |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Barbara Crompton |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Susan Sampliner |
 | executive producer | Marcia Goldberg |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Barlow Hartman Public Relations |
 | producer | David Stone |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Greg Corradetti, Serino Coyne |
+| Assistant Company Manager | Abi Steinberg, Adam Jackson, Caleigh Holmes, Deborah Barrigan, Elizabeth M Talmadge, Tyler Siems |
+| Assistant General Manager | Jovan Kala Hannah |
 | Assistant Stage Manager | Alex Lyu Volckhausen, Anne McPherson, Bess Marie Glorioso, Brian Bogin, Chris Jamros, Chris Zaccardi, Christy Ney, Deanna Weiner, E. Cameron Holsinger, Emma Ramsay-Saxon, Gregg N Kirsopp, Haley Wilson, J E Nash, J. Jason Daunter, Jason Trubitt, Jennifer Marik, Jillian M Oliver, Jonathan Bach, Julie DeVore, Mark Gordon, Matt J. Bur, Matthew Aaron Stern, Matthew Leiner, Noam Lautman, Patrick Wetzel, Saori Yokoo, Shawn Pennington, Timothy R Semon, Victoria Navarro |
+| Associate Company Manager | Adam Jackson, Alexa Bishop, Barbara Crompton, Caleigh Holmes, Claire Manning, Deborah Barrigan, Eric Cornell, Jason Haft, Kendall Booher, Kevin Beebee, Rachel Scheer, Robert Brinkerhoff, Susan Keappock |
+| Associate General Manager | Jovan Kala Hannah |
+| Casting | Craig Burns, Telsey + Company |
+| Company Manager | Erica Norgaard, Jason Haft, Rachel Scheer, Susan Sampliner |
+| General Press Representative | Barlow Hartman, Polk &amp; Co., The Hartman Group, The Publicity Office |
+| Marketing | Betsy Bernstein, TMG - The Marketing Group, Uma McCrosson, bdb+marketing |
+| Online Marketing | Situation Interactive |
+| Press Representative | Bob Fennell, Colleen Dunn, Emma Bird, Frances White, Kathryn Weakland, Kelly Stotmeister, Lauren Duffy, Lauren Murphy, Marc Thibodeau, Marly Leighton, Matt Polk, Michael Hartman, Michael S Borowski, Nicolette Carcaldi, Ryan Ratelle, Tom D'Ambrosio |
 | Production Manager | Franklin Swann |
 | Production Stage Manager | Chris Jamros, Jennifer Marik, Kristen Harris, Marybeth Abel, Peyton Taylor Becker, Steven Beckler, Thom Widmann |
 | Second Assistant Stage Manager | Andrew Neal |
 | Stage Manager | Bryan Landrine, Chris Jamros, Christy Ney, Erica Schwartz, Gregg N Kirsopp, Jennifer Marik, Saori Yokoo, Stephen Milosevich, Theresa Flanagan |
+| Website/Internet Marketing | Late August Design |
+| advertising | Inc. Serino Coyne |
+| associate company manager | Barbara Crompton |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Susan Sampliner |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Barlow Hartman Public Relations |
 | second assistant stage manager | Andrew Neal |
 | stage manager | Erica Lynn Schwartz |
 

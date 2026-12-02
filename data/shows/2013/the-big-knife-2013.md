@@ -289,6 +289,39 @@ people:
     - role: "Stage Manager"
       name: "Carlos Maisonet"
       person_id: "14519"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "<i>The Big Knife</i> General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Carly DiFulvio Allen"
+      person_id: "pbp-carlydifulvioallen"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Layne McNish"
+      person_id: "pbp-laynemcnish"
+    - role: "Press Representative"
+      name: "Steven Pipps"
+      person_id: "pbp-stevenpipps"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -565,6 +598,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roundabout Theatre Company |
+| producer | Roundabout Theatre Company |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | <i>The Big Knife</i> General Manager | Denise Cooper |
 | Advertising | SpotCo |
 | Casting | Jim Carnahan |
@@ -572,16 +612,9 @@ No guest appearances recorded.
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Steven Pipps |
-| Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| producer | Roundabout Theatre Company |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
 | Production Stage Manager | Winnie Y Lok |
 | Properties Supervisor | Matthew Hodges |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Carlos Maisonet |
 
 ## Orchestra

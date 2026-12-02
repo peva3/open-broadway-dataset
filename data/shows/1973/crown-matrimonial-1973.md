@@ -186,6 +186,12 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "press representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
     - role: "stage manager"
       name: "Richard Sterne"
       person_id: "93169"
@@ -195,6 +201,15 @@ people:
     - role: "Stage Manager"
       name: "Richard Sterne"
       person_id: "93169"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -363,11 +378,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Leonard Soloway |
-| Press Representative | Patricia Krawitz, Seymour Krawitz |
 | Producer | Lester Osterman Productions |
-| general manager | Leonard Soloway |
-| press representative | Patricia McLean Krawitz |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Michael Codron |
 
@@ -375,8 +386,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Leonard Soloway |
+| Press Representative | Patricia Krawitz, Seymour Krawitz |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Richard Sterne |
+| general manager | Leonard Soloway |
+| press representative | Patricia McLean Krawitz |
 | production stage manager | Ben Janney |
 | stage manager | Richard Sterne |
 

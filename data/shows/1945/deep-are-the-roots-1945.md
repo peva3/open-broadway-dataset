@@ -149,15 +149,36 @@ people:
     - role: "stage manager"
       name: "Esther Snowden"
       person_id: "31889"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "casting consultant"
+      name: "Jane Broder"
+      person_id: "52490"
     - role: "assistant stage manager"
       name: "Joel Fluellen"
       person_id: "56576"
+    - role: "company manager"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "Stage Manager"
       name: "Esther Snowden"
       person_id: "31889"
     - role: "Assistant Stage Manager"
       name: "Joel Fluellen"
       person_id: "56576"
+    - role: "Casting Consultant"
+      name: "Jane Broder"
+      person_id: "52490"
+    - role: "Company Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -332,13 +353,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting Consultant | Jane Broder |
-| Company Manager | Max Allentuck |
-| Press Representative | James D Proctor, Lewis Harmon |
 | Producer | George Heller, Kermit Bloomgarden |
-| casting consultant | Jane Broder |
-| company manager | Max Allentuck |
-| press representative | James D Proctor |
 | producer | George Heller |
 
 ## Stage Crew
@@ -346,8 +361,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Joel Fluellen |
+| Casting Consultant | Jane Broder |
+| Company Manager | Max Allentuck |
+| Press Representative | James D Proctor, Lewis Harmon |
 | Stage Manager | Esther Snowden |
 | assistant stage manager | Joel Fluellen |
+| casting consultant | Jane Broder |
+| company manager | Max Allentuck |
+| press representative | James D Proctor |
 | stage manager | Esther Snowden |
 
 ## Orchestra

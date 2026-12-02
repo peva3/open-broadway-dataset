@@ -241,18 +241,36 @@ people:
       name: "Richard Levin"
       person_id: "92917"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Danielides Communications"
+      person_id: "21109"
     - role: "stage manager"
       name: "James Carter"
       person_id: "51319"
     - role: "production stage manager"
       name: "Kenneth Hanson"
       person_id: "63352"
+    - role: "company manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
     - role: "Production Stage Manager"
       name: "Kenneth Hanson"
       person_id: "63352"
     - role: "Stage Manager"
       name: "James Carter"
       person_id: "51319"
+    - role: "Company Manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
+    - role: "Press Representative"
+      name: "Danielides Communications"
+      person_id: "21109"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -419,24 +437,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Co-Producer | Gail Hamilton, Richard Levin |
-| Company Manager | Leo K Cohen |
 | Executive Producer | Walter J Turnbull |
-| Press Representative | Danielides Communications |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Cassandra Reeves |
-| company manager | Leo K Cohen |
 | executive producer | Walter J Turnbull |
-| press representative | Danielides Communications |
 | producer (co-producer) | Richard Levin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Leo K Cohen |
+| Press Representative | Danielides Communications |
 | Production Stage Manager | Kenneth Hanson |
 | Stage Manager | James Carter |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Leo K Cohen |
+| press representative | Danielides Communications |
 | production stage manager | Kenneth Hanson |
 | stage manager | James Carter |
 

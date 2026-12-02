@@ -599,15 +599,33 @@ people:
       name: "James M Nederlander"
       person_id: "51839"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
+    - role: "company manager"
+      name: "Camille Ranson"
+      person_id: "14091"
+    - role: "assistant general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
     - role: "stage manager"
       name: "David Rubinstein"
       person_id: "22225"
+    - role: "general press representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
     - role: "assistant stage manager"
       name: "Nelson K Wilson"
       person_id: "84393"
+    - role: "casting"
+      name: "TNI Casting"
+      person_id: "102898"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
@@ -617,9 +635,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nelson K Wilson"
       person_id: "84393"
+    - role: "Casting"
+      name: "TNI Casting"
+      person_id: "102898"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Assistant General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "Company Manager"
+      name: "Camille Ranson"
+      person_id: "14091"
+    - role: "General Press Representative"
+      name: "Solters &amp; Roskin, Inc."
+      person_id: "pbp-soltersamproskininc"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "Assistant Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
+    - role: "Company Manager"
+      name: "Robb Lady"
+      person_id: "93637"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -979,19 +1018,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Assistant General Manager | Charlotte W Wilcox |
-| Casting | TNI Casting |
-| Company Manager | Camille Ranson, Robb Lady |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Solters &amp; Roskin, Inc. |
 | Producer | James M Nederlander, Zev Buffman |
-| advertising | Ash  LeDonne |
-| assistant general manager | Charlotte W Wilcox |
-| casting | TNI Casting |
-| company manager | Camille Ranson |
-| general manager | Inc. Theatre Now |
-| general press representative | Joshua Ellis |
 | producer | James M Nederlander |
 | producer (in association with) | Spencer Tandy |
 
@@ -999,10 +1026,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant General Manager | Charlotte W Wilcox |
 | Assistant Stage Manager | Nelson K Wilson, Sherry Cohen |
+| Casting | TNI Casting |
+| Company Manager | Camille Ranson, Robb Lady |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Barbara Mae Phillips |
 | Stage Manager | David Rubinstein |
+| advertising | Ash  LeDonne |
+| assistant general manager | Charlotte W Wilcox |
 | assistant stage manager | Nelson K Wilson |
+| casting | TNI Casting |
+| company manager | Camille Ranson |
+| general manager | Inc. Theatre Now |
+| general press representative | Joshua Ellis |
 | production stage manager | Barbara Mae Phillips |
 | stage manager | David Rubinstein |
 

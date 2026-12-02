@@ -391,18 +391,66 @@ people:
       name: "Steppenwolf Theatre Company"
       person_id: "101445"
   crew:
+    - role: "general manager"
+      name: "Jennifer F Vaughan"
+      person_id: "54520"
+    - role: "company manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
     - role: "stage manager"
       name: "Michele A Kay"
       person_id: "79372"
+    - role: "casting"
+      name: "Phyllis Schuringa"
+      person_id: "90108"
+    - role: "press representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
     - role: "production stage manager"
       name: "Robert H Satterlee"
       person_id: "94193"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "marketing"
+      name: "The Walton Group"
+      person_id: "103955"
     - role: "Production Stage Manager"
       name: "Robert H Satterlee"
       person_id: "94193"
     - role: "Stage Manager"
       name: "Michele A Kay"
       person_id: "79372"
+    - role: "Casting"
+      name: "Phyllis Schuringa"
+      person_id: "90108"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Manager"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "Company Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Marketing"
+      name: "The Walton Group"
+      person_id: "103955"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -761,25 +809,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Beth Smith, Dede Harris, Doug Teitelbaum, Lynne Peyser, Mike Isaacson, Robert Cole |
-| Casting | Pat McCorkle, Phyllis Schuringa |
-| Company Manager | Lisa M Poyer |
 | Executive Producer | Kristin Caskey |
-| General Manager | Robert Cole |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Marketing | The Walton Group |
 | Original Producer | Steppenwolf Theatre Company |
-| Press Representative | Don Summa, Richard Kornberg, Tom D'Ambrosio |
 | Producer | Anita Waxman, Elizabeth Williams, Fox Theatricals, Michael Leavitt |
-| advertising | Inc. Serino Coyne |
 | associate producer | Doug Teitelbaum |
-| casting | Phyllis Schuringa |
-| company manager | Lisa M Poyer |
 | executive producer | Kristin Caskey |
-| general manager | Jennifer F Vaughan |
-| marketing | The Walton Group |
-| press representative | Richard Kornberg |
 | producer | Elizabeth Williams |
 | producer (co-producer) | Randall L Wreghitt |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -788,8 +823,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Pat McCorkle, Phyllis Schuringa |
+| Company Manager | Lisa M Poyer |
+| General Manager | Robert Cole |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | The Walton Group |
+| Press Representative | Don Summa, Richard Kornberg, Tom D'Ambrosio |
 | Production Stage Manager | Robert H Satterlee |
 | Stage Manager | Michele A Kay |
+| advertising | Inc. Serino Coyne |
+| casting | Phyllis Schuringa |
+| company manager | Lisa M Poyer |
+| general manager | Jennifer F Vaughan |
+| marketing | The Walton Group |
+| press representative | Richard Kornberg |
 | production stage manager | Robert H Satterlee |
 | stage manager | Michele A Kay |
 

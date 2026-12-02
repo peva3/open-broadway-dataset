@@ -154,12 +154,48 @@ people:
       name: "David Krebs"
       person_id: "pbp-davidkrebs"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Amos Abrams"
+      person_id: "4319"
     - role: "production stage manager"
       name: "James Pentecost"
       person_id: "52023"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "press associate"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Production Stage Manager"
       name: "James Pentecost"
       person_id: "52023"
+    - role: "Casting"
+      name: "Amos Abrams"
+      person_id: "4319"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Associate"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Press Intern"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -296,25 +332,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner |
-| Casting | Amos Abrams |
-| General Manager | Marvin A. Krauss Associates |
-| Press Associate | Sam Rudy |
-| Press Intern | Peter Cromarty |
-| Press Representative | Shirley+Herz+Associates |
 | Producer | Barry M Brown, David Krebs, Lita Starr, Steven E Leber |
-| advertising | Jon Wilner |
-| casting | Amos Abrams |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press associate | Sam Rudy |
-| press representative | Shirley+Herz+Associates |
 | producer | Lita Starr |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Casting | Amos Abrams |
+| General Manager | Marvin A. Krauss Associates |
+| Press Associate | Sam Rudy |
+| Press Intern | Peter Cromarty |
+| Press Representative | Shirley+Herz+Associates |
 | Production Stage Manager | James Pentecost |
+| advertising | Jon Wilner |
+| casting | Amos Abrams |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press associate | Sam Rudy |
+| press representative | Shirley+Herz+Associates |
 | production stage manager | James Pentecost |
 
 ## Orchestra

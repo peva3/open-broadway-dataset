@@ -267,12 +267,30 @@ people:
     - role: "assistant stage manager"
       name: "John Fearnley"
       person_id: "57436"
+    - role: "press representative"
+      name: "Phil Stevenson"
+      person_id: "89632"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Stage Manager"
       name: "Alan Anderson"
       person_id: "1747"
     - role: "Assistant Stage Manager"
       name: "John Fearnley"
       person_id: "57436"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Phil Stevenson"
+      person_id: "89632"
+    - role: "Press Representative"
+      name: "Harry Forwood"
+      person_id: "43970"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -432,11 +450,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Press Representative | Harry Forwood, Phil Stevenson, William Fields |
 | Producer | The Playwrights' Company |
-| business manager | Victor Samrock |
-| press representative | Phil Stevenson |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -444,8 +458,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Fearnley |
+| Business Manager | Victor Samrock |
+| Press Representative | Harry Forwood, Phil Stevenson, William Fields |
 | Stage Manager | Alan Anderson |
 | assistant stage manager | John Fearnley |
+| business manager | Victor Samrock |
+| press representative | Phil Stevenson |
 | stage manager | Alan Anderson |
 
 ## Orchestra

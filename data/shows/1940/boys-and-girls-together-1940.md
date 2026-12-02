@@ -770,15 +770,36 @@ people:
     - role: "general stage manager"
       name: "Al Baron"
       person_id: "1535"
+    - role: "general manager"
+      name: "Fred R Zweifel"
+      person_id: "36603"
+    - role: "casting"
+      name: "George Wood"
+      person_id: "39622"
     - role: "stage manager"
       name: "Herbert Burns"
       person_id: "46544"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "General Stage Manager"
       name: "Al Baron"
       person_id: "1535"
     - role: "Stage Manager"
       name: "Herbert Burns"
       person_id: "46544"
+    - role: "Casting"
+      name: "George Wood"
+      person_id: "39622"
+    - role: "General Manager"
+      name: "Fred R Zweifel"
+      person_id: "36603"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1007,21 +1028,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | George Wood |
-| General Manager | Fred R Zweifel |
-| Press Representative | Richard Maney, Ted Goldsmith |
 | Producer | Ed Wynn |
-| casting | George Wood |
-| general manager | Fred R Zweifel |
-| press representative | Richard Maney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | George Wood |
+| General Manager | Fred R Zweifel |
 | General Stage Manager | Al Baron |
+| Press Representative | Richard Maney, Ted Goldsmith |
 | Stage Manager | Herbert Burns |
+| casting | George Wood |
+| general manager | Fred R Zweifel |
 | general stage manager | Al Baron |
+| press representative | Richard Maney |
 | stage manager | Herbert Burns |
 
 ## Orchestra

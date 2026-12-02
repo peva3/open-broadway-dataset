@@ -392,12 +392,18 @@ people:
       name: "The Phoenix Theatre"
       person_id: "103864"
   crew:
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
     - role: "assistant stage manager"
       name: "David Hooks"
       person_id: "21857"
     - role: "stage manager"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "company manager"
+      name: "Nathan Parnes"
+      person_id: "83939"
     - role: "production stage manager"
       name: "Robert Woods"
       person_id: "95014"
@@ -410,6 +416,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Hooks"
       person_id: "21857"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Company Manager"
+      name: "Nathan Parnes"
+      person_id: "83939"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -639,11 +651,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Nathan Parnes |
-| General Manager | Carl Fisher |
 | Producer | The Phoenix Theatre |
-| company manager | Nathan Parnes |
-| general manager | Carl Fisher |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -651,9 +659,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Hooks |
+| Company Manager | Nathan Parnes |
+| General Manager | Carl Fisher |
 | Production Stage Manager | Robert Woods |
 | Stage Manager | Elliot Martin |
 | assistant stage manager | David Hooks |
+| company manager | Nathan Parnes |
+| general manager | Carl Fisher |
 | production stage manager | Robert Woods |
 | stage manager | Elliot Martin |
 

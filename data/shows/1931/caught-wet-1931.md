@@ -127,12 +127,24 @@ people:
       name: "John Golden"
       person_id: "57569"
   crew:
+    - role: "press representative"
+      name: "Jean Dalrymple"
+      person_id: "53503"
+    - role: "general manager"
+      name: "Richard E French"
+      person_id: "92682"
     - role: "stage manager"
       name: "Robert Burton"
       person_id: "93826"
     - role: "Stage Manager"
       name: "Robert Burton"
       person_id: "93826"
+    - role: "General Manager"
+      name: "Richard E French"
+      person_id: "92682"
+    - role: "Press Representative"
+      name: "Jean Dalrymple"
+      person_id: "53503"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -263,18 +275,18 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Richard E French |
-| Press Representative | Jean Dalrymple |
 | Producer | John Golden |
-| general manager | Richard E French |
-| press representative | Jean Dalrymple |
 | producer | John Golden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Richard E French |
+| Press Representative | Jean Dalrymple |
 | Stage Manager | Robert Burton |
+| general manager | Richard E French |
+| press representative | Jean Dalrymple |
 | stage manager | Robert Burton |
 
 ## Orchestra

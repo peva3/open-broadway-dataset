@@ -266,18 +266,60 @@ people:
       name: "The Long Wharf Theatre"
       person_id: "pbp-thelongwharftheatre"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting consultant"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "assistant stage manager"
       name: "Barbara Schneider"
       person_id: "8380"
+    - role: "national press representative"
+      name: "Charles Cinnamon"
+      person_id: "16085"
+    - role: "casting"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "company manager"
+      name: "Helen Meier"
+      person_id: "45444"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
     - role: "Assistant Stage Manager"
       name: "Barbara Schneider"
       person_id: "8380"
+    - role: "Casting"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "Casting Consultant"
+      name: "McCorkle/Sturtevant"
+      person_id: "pbp-mccorklesturtevant"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Helen V Meier"
+      person_id: "45663"
+    - role: "National Press Representative"
+      name: "Charles Cinnamon"
+      person_id: "16085"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -500,26 +542,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Barbara Livitz |
-| Casting | Deborah Brown |
-| Casting Consultant | McCorkle/Sturtevant |
-| Company Manager | Helen V Meier |
 | Executive Producer | M Bufman |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Fred Nathan &amp; Associates |
-| National Press Representative | Charles Cinnamon |
 | Original Producer | The Long Wharf Theatre |
 | Producer | Sidney Shlenker, Zev Buffman |
-| advertising | Ash  LeDonne |
 | associate producer | Barbara Livitz |
-| casting | Deborah Brown |
-| casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Helen Meier |
 | executive producer | M Bufman |
-| general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| national press representative | Charles Cinnamon |
 | producer | Sidney Shlenker |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -527,9 +555,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Barbara Schneider |
+| Casting | Deborah Brown |
+| Casting Consultant | McCorkle/Sturtevant |
+| Company Manager | Helen V Meier |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Fred Nathan &amp; Associates |
+| National Press Representative | Charles Cinnamon |
 | Production Stage Manager | James Harker |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Barbara Schneider |
+| casting | Deborah Brown |
+| casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Helen Meier |
+| general manager | Inc. Theatre Now |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| national press representative | Charles Cinnamon |
 | production stage manager | James Harker |
 
 ## Orchestra

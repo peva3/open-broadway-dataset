@@ -265,15 +265,27 @@ people:
       name: "Max Weitzenhoffer"
       person_id: "77435"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Bill Dodds"
       person_id: "11103"
     - role: "production stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "general press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "company manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
     - role: "assistant stage manager"
       name: "Tandy Cronyn"
       person_id: "103034"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
@@ -283,6 +295,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tandy Cronyn"
       person_id: "103034"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "Company Manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "General Press Representative"
+      name: "Solters &amp; Roskin, Inc."
+      person_id: "pbp-soltersamproskininc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra:
     - instrument: "assistant to mr. morgan"
       performer: "Robby Monk"
@@ -636,25 +666,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Casting | Terry Fay |
-| Company Manager | Susan Gustafson |
-| General Press Representative | Joshua Ellis, Milly Schoenbaum, Solters &amp; Roskin, Inc. |
 | Producer | Elizabeth I McCann, John Wulp, Jujamcyn Theaters, Max Weitzenhoffer, Nelle Nugent, Victor Lurie |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Terry Fay |
-| company manager | Susan Gustafson |
-| general press representative | Milly Schoenbaum |
 | producer | John Wulp |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Tandy Cronyn |
+| Casting | Terry Fay |
+| Company Manager | Susan Gustafson |
+| General Press Representative | Joshua Ellis, Milly Schoenbaum, Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Charles Kindl |
 | Stage Manager | William Dodds |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Tandy Cronyn |
+| casting | Terry Fay |
+| company manager | Susan Gustafson |
+| general press representative | Milly Schoenbaum |
 | production stage manager | Charles Kindl |
 | stage manager | Bill Dodds |
 

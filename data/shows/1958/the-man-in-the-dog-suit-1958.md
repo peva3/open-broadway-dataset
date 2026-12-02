@@ -146,15 +146,36 @@ people:
       name: "Lewis Allen"
       person_id: "66985"
   crew:
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "stage manager"
       name: "Marjorie Winfield"
       person_id: "74522"
+    - role: "company manager"
+      name: "Robert Alex Baron"
+      person_id: "93681"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Stage Manager"
       name: "Paul Foley"
       person_id: "87606"
     - role: "Stage Manager"
       name: "Marjorie Winfield"
       person_id: "74522"
+    - role: "Company Manager"
+      name: "Robert Alex Baron"
+      person_id: "93681"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -290,21 +311,21 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lewis Allen |
-| Business Manager | Victor Samrock |
-| Company Manager | Robert Alex Baron |
-| Press Representative | David Powers, Harvey B Sabinson |
 | Producer | The Producers Theatre |
 | associate producer | Lewis Allen |
-| business manager | Victor Samrock |
-| company manager | Robert Alex Baron |
-| press representative | Harvey B Sabinson |
 | producer | The Producers Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Company Manager | Robert Alex Baron |
+| Press Representative | David Powers, Harvey B Sabinson |
 | Stage Manager | Marjorie Winfield, Paul Foley |
+| business manager | Victor Samrock |
+| company manager | Robert Alex Baron |
+| press representative | Harvey B Sabinson |
 | stage manager | Marjorie Winfield |
 
 ## Orchestra

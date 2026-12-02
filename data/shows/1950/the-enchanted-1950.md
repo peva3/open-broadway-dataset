@@ -213,9 +213,15 @@ people:
     - role: "stage manager"
       name: "Alfred Boylen"
       person_id: "2879"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "Stage Manager"
       name: "Alfred Boylen"
       person_id: "2879"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -390,16 +396,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson |
 | Producer | David Lowe, Richard Davidson |
-| press representative | Harvey B Sabinson |
 | producer | David Lowe |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson |
 | Stage Manager | Alfred Boylen |
+| press representative | Harvey B Sabinson |
 | stage manager | Alfred Boylen |
 
 ## Orchestra

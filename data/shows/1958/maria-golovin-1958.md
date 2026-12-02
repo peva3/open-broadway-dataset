@@ -144,6 +144,15 @@ people:
       name: "National Broadcasting Co."
       person_id: "pbp-nationalbroadcastingco"
   crew:
+    - role: "company manager"
+      name: "Arthur Klein"
+      person_id: "7114"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "stage manager"
       name: "Richard Evans"
       person_id: "92697"
@@ -153,6 +162,18 @@ people:
     - role: "Stage Manager"
       name: "Tom Brennan"
       person_id: "105308"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Arthur Klein"
+      person_id: "7114"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -315,13 +336,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Arthur Klein |
-| General Manager | Jack Schlissel |
-| Press Representative | David Powers, Harvey B Sabinson |
 | Producer | David Merrick, National Broadcasting Co. |
-| company manager | Arthur Klein |
-| general manager | Jack Schlissel |
-| press representative | Harvey B Sabinson |
 | producer | David Merrick |
 | producer (in association with) | Byron Goldman |
 
@@ -329,8 +344,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Arthur Klein |
+| General Manager | Jack Schlissel |
+| Press Representative | David Powers, Harvey B Sabinson |
 | Production Stage Manager | Richard Evans |
 | Stage Manager | Tom Brennan |
+| company manager | Arthur Klein |
+| general manager | Jack Schlissel |
+| press representative | Harvey B Sabinson |
 | stage manager | Richard Evans |
 
 ## Orchestra

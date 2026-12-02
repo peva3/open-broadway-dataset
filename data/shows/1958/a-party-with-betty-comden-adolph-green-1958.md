@@ -86,12 +86,27 @@ people:
       name: "Frank Perry"
       person_id: "35850"
   crew:
+    - role: "company manager"
+      name: "Joe Flynn"
+      person_id: "56318"
     - role: "stage manager"
       name: "Ken Mays"
       person_id: "63196"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Stage Manager"
       name: "Ken Mays"
       person_id: "63196"
+    - role: "Company Manager"
+      name: "Joe Flynn"
+      person_id: "56318"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -217,19 +232,19 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Frank Perry |
-| Company Manager | Joe Flynn |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | The Theatre Guild |
 | associate producer | Frank Perry |
-| company manager | Joe Flynn |
-| press representative | Sol Jacobson |
 | producer (in association with) | Inc. Town Prods. |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joe Flynn |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Stage Manager | Ken Mays |
+| company manager | Joe Flynn |
+| press representative | Sol Jacobson |
 | stage manager | Ken Mays |
 
 ## Orchestra

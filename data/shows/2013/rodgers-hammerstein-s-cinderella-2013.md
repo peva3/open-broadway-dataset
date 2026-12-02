@@ -800,9 +800,33 @@ people:
     - role: "assistant stage manager"
       name: "Allison A Lee"
       person_id: "3856"
+    - role: "company manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
     - role: "production stage manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "assistant company manager"
+      name: "James Viggiano"
+      person_id: "52246"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "press representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "interactive marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Ira Mont"
       person_id: "48368"
@@ -812,6 +836,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Allison A Lee"
       person_id: "3856"
+    - role: "Casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "Casting"
+      name: "Adam Caldwell"
+      person_id: "760"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "Assistant Company Manager"
+      name: "James Viggiano"
+      person_id: "52246"
+    - role: "General Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing and Promotions"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Stage Manager"
       name: "Zac Chandler"
       person_id: "pbp-zacchandler"
@@ -824,6 +884,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Amy Steinman"
       person_id: "pbp-amysteinman"
+    - role: "Assistant Company Manager"
+      name: "Holli Campbell"
+      person_id: "pbp-hollicampbell"
   orchestra:
     - instrument: "french horn"
       performer: "Adam Krauthamer"
@@ -1776,9 +1839,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Charles Salameno |
+| Producer | Aged in Wood, Blanket Fort Productions, Caiola Productions, Edward Walson, Eric Schmidt, Glass Slipper Productions LLC, James Spry, Jill Furman, Peter May, Robyn Goodman, Roy Furman, Sanford Robertson, Stephen Kocis, Ted Liebowitz, The Araca Group, Venetian Glass Productions, Walter Grossman |
+| associate producer | Charles Salameno |
+| producer | Edward Walson |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
 | Assistant Company Manager | Holli Campbell, James Viggiano |
-| Associate Producer | Charles Salameno |
+| Assistant Stage Manager | Allison A Lee, Amy Steinman, Jennifer N Rogers, Zac Chandler |
 | Casting | Adam Caldwell, Cindy Tolan |
 | Company Manager | Brig Berney |
 | General Manager | RichardsCliman Inc |
@@ -1786,26 +1858,17 @@ No guest appearances recorded.
 | Interactive Marketing | Situation Interactive |
 | Marketing and Promotions | SpotCo |
 | Press Representative | Bill Coyle, Sam Rudy, Shane Marshall Brown |
-| Producer | Aged in Wood, Blanket Fort Productions, Caiola Productions, Edward Walson, Eric Schmidt, Glass Slipper Productions LLC, James Spry, Jill Furman, Peter May, Robyn Goodman, Roy Furman, Sanford Robertson, Stephen Kocis, Ted Liebowitz, The Araca Group, Venetian Glass Productions, Walter Grossman |
+| Production Stage Manager | Ira Mont |
+| Stage Manager | Alexis Shorter, Zac Chandler |
 | advertising | Inc. Spotco |
 | assistant company manager | James Viggiano |
-| associate producer | Charles Salameno |
+| assistant stage manager | Allison A Lee |
 | casting | Cindy Tolan |
 | company manager | Brig Berney |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | interactive marketing | Situation Interactive |
 | press representative | Sam+Rudy+Media+Relations |
-| producer | Edward Walson |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Allison A Lee, Amy Steinman, Jennifer N Rogers, Zac Chandler |
-| Production Stage Manager | Ira Mont |
-| Stage Manager | Alexis Shorter, Zac Chandler |
-| assistant stage manager | Allison A Lee |
 | production stage manager | Ira Mont |
 | stage manager | Alexis Shorter |
 

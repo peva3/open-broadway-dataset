@@ -218,18 +218,42 @@ people:
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
+    - role: "press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "company manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "associate press representative"
+      name: "Herbert Barrett"
+      person_id: "46525"
     - role: "assistant stage manager"
       name: "Howard H Fischer"
       person_id: "47422"
     - role: "stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "general manager"
+      name: "Walter Fried"
+      person_id: "109066"
     - role: "Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
     - role: "Assistant Stage Manager"
       name: "Howard H Fischer"
       person_id: "47422"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Company Manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Associate Press Representative"
+      name: "Herbert Barrett"
+      person_id: "46525"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -383,15 +407,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Herbert Barrett |
-| Company Manager | Harold Kusell |
-| General Manager | Walter Fried |
-| Press Representative | Barry Hyams |
 | Producer | The American National Theatre and Academy |
-| associate press representative | Herbert Barrett |
-| company manager | Harold Kusell |
-| general manager | Walter Fried |
-| press representative | Barry Hyams |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -399,8 +415,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Howard H Fischer |
+| Associate Press Representative | Herbert Barrett |
+| Company Manager | Harold Kusell |
+| General Manager | Walter Fried |
+| Press Representative | Barry Hyams |
 | Stage Manager | James S Gelb |
 | assistant stage manager | Howard H Fischer |
+| associate press representative | Herbert Barrett |
+| company manager | Harold Kusell |
+| general manager | Walter Fried |
+| press representative | Barry Hyams |
 | stage manager | James Gelb |
 
 ## Orchestra

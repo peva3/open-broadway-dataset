@@ -240,12 +240,21 @@ people:
     - role: "production stage manager"
       name: "Paul Leaf"
       person_id: "87777"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "Production Stage Manager"
       name: "Paul Leaf"
       person_id: "87777"
     - role: "Stage Manager"
       name: "George Quick"
       person_id: "39271"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "General Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -393,18 +402,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Roy A Somlyo |
-| General Press Representative | David P Rothenberg |
 | Producer | Alexander H Cohen |
-| general manager | Roy A Somlyo |
 | producer | Alexander H Cohen |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Roy A Somlyo |
+| General Press Representative | David P Rothenberg |
 | Production Stage Manager | Paul Leaf |
 | Stage Manager | George Quick |
+| general manager | Roy A Somlyo |
 | production stage manager | Paul Leaf |
 | stage manager | George Quick |
 

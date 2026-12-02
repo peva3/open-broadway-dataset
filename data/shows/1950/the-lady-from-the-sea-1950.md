@@ -158,6 +158,12 @@ people:
     - role: "Stage Manager"
       name: "William Sater Jr."
       person_id: "111453"
+    - role: "Company Manager"
+      name: "Arthur M. Lighton"
+      person_id: "pbp-arthurmlighton"
+    - role: "Press Representative"
+      name: "William Keefe"
+      person_id: "pbp-williamkeefe"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -305,8 +311,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Arthur M. Lighton |
-| Press Representative | William Keefe |
 | Producer | Festival Theatre, Sam Wanamaker, Terese Hayden |
 | producer | Sam Wanamaker |
 | producer (in association with) | Harriett Ames |
@@ -315,6 +319,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Arthur M. Lighton |
+| Press Representative | William Keefe |
 | Stage Manager | George Habib, William Sater Jr. |
 | stage manager | William Sater Jr. |
 

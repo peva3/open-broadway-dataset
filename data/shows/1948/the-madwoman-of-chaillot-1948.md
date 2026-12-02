@@ -363,6 +363,15 @@ people:
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "press assistant"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "general manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
     - role: "stage manager"
       name: "Will Gould"
       person_id: "109961"
@@ -375,6 +384,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Chambers"
       person_id: "110378"
+    - role: "General Manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
+    - role: "Press Representative"
+      name: "Marjorie Barkentin"
+      person_id: "pbp-marjoriebarkentin"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "Press Assistant"
+      name: "Robert Ganshaw"
+      person_id: "94139"
     - role: "Stage Manager"
       name: "Edwin Gordon"
       person_id: "28489"
@@ -676,21 +697,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Samuel H Schwartz |
-| Press Assistant | Robert Ganshaw |
-| Press Representative | Bernard Simon, Marjorie Barkentin |
 | Producer | Alfred De Liagre, Jr. |
-| general manager | Samuel H Schwartz |
-| press assistant | Robert Ganshaw |
-| press representative | Bernard Simon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Chambers |
+| General Manager | Samuel H Schwartz |
+| Press Assistant | Robert Ganshaw |
+| Press Representative | Bernard Simon, Marjorie Barkentin |
 | Stage Manager | Edwin Gordon, Will Gould |
 | assistant stage manager | William Chambers |
+| general manager | Samuel H Schwartz |
+| press assistant | Robert Ganshaw |
+| press representative | Bernard Simon |
 | stage manager | Will Gould |
 
 ## Orchestra

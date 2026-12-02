@@ -438,6 +438,15 @@ people:
     - role: "assistant stage manager"
       name: "Edward Downes"
       person_id: "27823"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "company manager"
+      name: "Leo Rose"
+      person_id: "66135"
+    - role: "general manager"
+      name: "Walter Fried"
+      person_id: "109066"
     - role: "general stage manager"
       name: "Walter Wagner"
       person_id: "109352"
@@ -450,6 +459,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Milton Bronson"
       person_id: "80057"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Company Manager"
+      name: "Leo Rose"
+      person_id: "66135"
+    - role: "Press"
+      name: "Harry Forwood"
+      person_id: "43970"
+    - role: "Press"
+      name: "John L Toohey"
+      person_id: "57932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -624,13 +645,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Leo Rose |
-| General Manager | Walter Fried |
-| Press | Harry Forwood, John L Toohey |
 | Producer | Howard Lindsay, Oscar Serlin, Russel Crouse |
-| company manager | Leo Rose |
-| general manager | Walter Fried |
-| press representative | John L Toohey |
 | producer | Oscar Serlin |
 
 ## Stage Crew
@@ -638,9 +653,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edward Downes, Milton Bronson |
+| Company Manager | Leo Rose |
+| General Manager | Walter Fried |
 | General Stage Manager | Walter Wagner |
+| Press | Harry Forwood, John L Toohey |
 | assistant stage manager | Edward Downes |
+| company manager | Leo Rose |
+| general manager | Walter Fried |
 | general stage manager | Walter Wagner |
+| press representative | John L Toohey |
 
 ## Orchestra
 

@@ -213,9 +213,27 @@ people:
     - role: "stage manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "press representative"
+      name: "Don Summa"
+      person_id: "24116"
     - role: "production manager"
       name: "Gene O'Donovan"
       person_id: "38003"
+    - role: "casting"
+      name: "Ltd. Mccorkle Casting"
+      person_id: "77909"
+    - role: "company manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "general manager"
+      name: "Robert Cole Productions"
+      person_id: "93897"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "marketing"
+      name: "The Richards Group"
+      person_id: "103895"
     - role: "Production Manager"
       name: "Gene O'Donovan"
       person_id: "38003"
@@ -225,6 +243,39 @@ people:
     - role: "Stage Manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Manager"
+      name: "Robert Cole Productions, Inc."
+      person_id: "pbp-robertcoleproductionsinc"
+    - role: "General Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Carrie Friedman"
+      person_id: "pbp-carriefriedman"
+    - role: "Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -384,29 +435,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer in New York City | Laine Valentino |
+| Producer | Joyce Johnson |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
 | Casting | Pat McCorkle |
 | Company Manager | Penelope Daulton |
 | General Manager | Lisa M Poyer, Robert Cole Productions, Inc. |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | The Nancy Richards Group |
-| Original Producer in New York City | Laine Valentino |
 | Press Representative | Carrie Friedman, Don Summa, Rick Miramontez, Tom D'Ambrosio |
-| Producer | Joyce Johnson |
+| Production Manager | Gene O'Donovan |
+| Production Stage Manager | David Hyslop |
+| Stage Manager | Deirdre McCrane |
 | advertising | Inc. Spotco |
 | casting | Ltd. Mccorkle Casting |
 | company manager | Penelope Daulton |
 | general manager | Robert Cole Productions |
 | marketing | The Richards Group |
 | press representative | Don Summa |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Manager | Gene O'Donovan |
-| Production Stage Manager | David Hyslop |
-| Stage Manager | Deirdre McCrane |
 | production manager | Gene O'Donovan |
 | production stage manager | David Hyslop |
 | stage manager | Deirdre McCrane |

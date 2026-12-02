@@ -167,6 +167,9 @@ people:
       name: "Zeilinger Productions"
       person_id: "112536"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
     - role: "production stage manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -185,6 +188,30 @@ people:
     - role: "Props"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Website Design & Online Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -442,24 +469,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
-| Company Manager | Barbara Crompton |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Aaron Meier, Adrian Bryan Brown, Kelly Guiod |
 | Producer | Arielle Tepper, Graydon Carter, James L Nederlander, Jeffrey Finn, Jon B Platt, Larry Magid, Ruth Hendel, Stephanie P McClelland, Terry Allen Kramer, The Shubert Organization, Zeilinger Productions |
-| Website Design & Online Marketing | Serino Coyne |
-| general manager | Ltd. 101 Productions |
 | producer | Brian Zeilinger |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Company Manager | Barbara Crompton |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Kelly Guiod |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | William Joseph Barnes |
 | Props | Kathy FabianPropstar |
 | Stage Manager | Laurie Goldfeder |
+| Website Design & Online Marketing | Serino Coyne |
+| general manager | Ltd. 101 Productions |
 | production stage manager | Juniper Street Productions |
 | stage manager | Laurie Goldfeder |
 

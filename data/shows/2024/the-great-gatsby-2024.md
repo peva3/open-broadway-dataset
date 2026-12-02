@@ -592,6 +592,15 @@ people:
       name: "Joe Quenqua"
       person_id: "pbp-joequenqua"
   crew:
+    - role: "Casting"
+      name: "C12 Casting"
+      person_id: "pbp-c12casting"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "Casting"
+      name: "Jillian Cimini"
+      person_id: "55422"
     - role: "Production Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
@@ -607,6 +616,39 @@ people:
     - role: "Production Props"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "Associate General Manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
+    - role: "Company Manager"
+      name: "Elizabeth M Talmadge"
+      person_id: "29663"
+    - role: "Associate Company Manager"
+      name: "Bria Woodyard"
+      person_id: "pbp-briawoodyard"
+    - role: "Assistant Company Manager"
+      name: "Zhiwei Ma"
+      person_id: "pbp-zhiweima"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Caitlin Brightman"
+      person_id: "pbp-caitlinbrightman"
+    - role: "Press Representative"
+      name: "Caroline Meredith"
+      person_id: "pbp-carolinemeredith"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing Direction"
+      name: "The GROner Group"
+      person_id: "pbp-thegronergroup"
     - role: "Production Stage Manager"
       name: "Michael Wilhoite"
       person_id: "79293"
@@ -631,6 +673,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Caroline Duffin"
       person_id: "pbp-carolineduffin"
+    - role: "Company Manager"
+      name: "Allison Dufford"
+      person_id: "pbp-allisondufford"
+    - role: "Associate Company Manager"
+      name: "Carrie Jablansky"
+      person_id: "pbp-carriejablansky"
+    - role: "Assistant Company Manager"
+      name: "Michael Tang"
+      person_id: "pbp-michaeltang"
+    - role: "Press Representative"
+      name: "Danaley Silan"
+      person_id: "pbp-danaleysilan"
+    - role: "Press Representative"
+      name: "Elizabeth Erb"
+      person_id: "pbp-elizabetherb"
   orchestra:
     - instrument: "Keyboard"
       performer: "Nick Cheng"
@@ -1853,25 +1910,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Michael Tang, Zhiwei Ma |
-| Associate Company Manager | Bria Woodyard, Carrie Jablansky |
-| Associate General Manager | Cathy Kwon |
-| Casting | C12 Casting, Jillian Cimini, Stephen Kopel |
 | Co-Producer | Candy Spelling, Joe Quenqua, OD Universe &amp; Co Corp, Ted &amp; Kathleen Bourke, The Nederlander Organization, The Shubert Organization |
-| Company Manager | Allison Dufford, Elizabeth M Talmadge |
 | Executive Producer | Mark Shacket |
-| General Press Representative | Vivacity Media Group |
-| Marketing Direction | The GROner Group |
 | Music Producer | Billy Jay Stein, Strike Audio |
-| Press Representative | Caitlin Brightman, Caroline Meredith, Danaley Silan, Elizabeth Erb, Leslie Papa, Whitney Holden Gore |
 | Producer | Chunsoo Shin, OD Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Michael Tang, Zhiwei Ma |
 | Assistant Stage Manager | Caroline Duffin, Julia Bates, Kalen Sierra Hughes, Katie Kennedy, Kelsey Tippins, Lauren Goldman, Lisa Buxbaum |
+| Associate Company Manager | Bria Woodyard, Carrie Jablansky |
+| Associate General Manager | Cathy Kwon |
+| Casting | C12 Casting, Jillian Cimini, Stephen Kopel |
+| Company Manager | Allison Dufford, Elizabeth M Talmadge |
+| General Press Representative | Vivacity Media Group |
+| Marketing Direction | The GROner Group |
+| Press Representative | Caitlin Brightman, Caroline Meredith, Danaley Silan, Elizabeth Erb, Leslie Papa, Whitney Holden Gore |
 | Production Props | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Brian Bogin, Michael Wilhoite |
 | Stage Manager | Katie Kennedy, Michael Wilhoite |

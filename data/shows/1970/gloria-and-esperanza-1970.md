@@ -295,6 +295,15 @@ people:
     - role: "Production Stage Manager"
       name: "Glen Nielson"
       person_id: "pbp-glennielson"
+    - role: "General Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "General Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "General Press Representative"
+      name: "Stanley F. Kaminsky"
+      person_id: "pbp-stanleyfkaminsky"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -452,7 +461,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Alfred De Liagre, Jr. |
-| General Press Representative | David Roggensack, Howard Atlee, Stanley F. Kaminsky |
 | Producer | La+Mama Experimental+Theatre+Club, The American National Theatre and Academy |
 | producer | La+Mama Experimental+Theatre+Club |
 
@@ -460,6 +468,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | David Roggensack, Howard Atlee, Stanley F. Kaminsky |
 | Production Stage Manager | Glen Nielson |
 
 ## Orchestra

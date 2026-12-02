@@ -258,15 +258,42 @@ people:
     - role: "production stage manager"
       name: "Henri Caubisens"
       person_id: "45897"
+    - role: "press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
     - role: "stage manager"
       name: "Jack Woods"
       person_id: "50765"
+    - role: "company manager"
+      name: "John Larson"
+      person_id: "57950"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Production Stage Manager"
       name: "Henri Caubisens"
       person_id: "45897"
     - role: "Stage Manager"
       name: "Jack Woods"
       person_id: "50765"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "John Larson"
+      person_id: "57950"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -447,23 +474,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Terry Fay |
-| Company Manager | John Larson |
-| General Manager | Victor Samrock |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | Joel Schenker, Roger L Stevens |
-| casting | Terry Fay |
-| company manager | John Larson |
-| general manager | Victor Samrock |
-| press representative | Irvin Dorfman |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | John Larson |
+| General Manager | Victor Samrock |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | Jack Woods |
+| casting | Terry Fay |
+| company manager | John Larson |
+| general manager | Victor Samrock |
+| press representative | Irvin Dorfman |
 | production stage manager | Henri Caubisens |
 | stage manager | Jack Woods |
 

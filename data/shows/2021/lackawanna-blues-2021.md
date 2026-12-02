@@ -158,6 +158,30 @@ people:
     - role: "Stage Manager"
       name: "Mandisa Reed"
       person_id: "pbp-mandisareed"
+    - role: "General Manager"
+      name: "Lindsay Sag"
+      person_id: "pbp-lindsaysag"
+    - role: "Company Manager"
+      name: "Robert Carroll"
+      person_id: "93858"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Kenya Williams"
+      person_id: "pbp-kenyawilliams"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -453,18 +477,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Artistic Producer, Manhattan Theatre Club | Nicki Hunter |
-| Company Manager | Robert Carroll |
 | Executive Producer, Manhattan Theatre Club | Barry Grove |
-| General Manager | Lindsay Sag |
-| Press Representative | Amy Kass, Aperture Public Relations, Chris Boneau, Kenya Williams, Michelle Farabaugh |
 | Producer | Manhattan+Theatre+Club |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Robert Carroll |
+| General Manager | Lindsay Sag |
+| Press Representative | Amy Kass, Aperture Public Relations, Chris Boneau, Kenya Williams, Michelle Farabaugh |
 | Production Manager | Celeste Lagrotteria |
 | Production Stage Manager | Kamra A. Jacobs |
 | Stage Manager | Mandisa Reed |

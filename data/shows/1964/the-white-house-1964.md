@@ -220,9 +220,27 @@ people:
       name: "Morton Gottlieb"
       person_id: "81933"
   crew:
+    - role: "general press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "general manager"
+      name: "George Banyai"
+      person_id: "38339"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "press assistant"
+      name: "Richard O'Brien"
+      person_id: "93015"
+    - role: "company manager"
+      name: "Richard Seader"
+      person_id: "93132"
     - role: "stage manager"
       name: "Robert Crawley"
       person_id: "93930"
+    - role: "assistant company manager"
+      name: "Ronald Lee"
+      person_id: "95779"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -232,6 +250,24 @@ people:
     - role: "Stage Manager"
       name: "Robert Crawley"
       person_id: "93930"
+    - role: "General Manager"
+      name: "George Banyai"
+      person_id: "38339"
+    - role: "Company Manager"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "Assistant Company Manager"
+      name: "Ronald S Lee"
+      person_id: "95807"
+    - role: "General Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Press Assistant"
+      name: "Richard O'Brien"
+      person_id: "93015"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -376,27 +412,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Assistant Company Manager | Ronald S Lee |
-| Company Manager | Richard Seader |
-| General Manager | George Banyai |
-| General Press Representative | Dorothy Ross |
-| Press Assistant | Richard O'Brien |
 | Producer | Gilbert Miller, Helen Bonfils, Morton Gottlieb |
-| advertising | Ingram Ash |
-| assistant company manager | Ronald Lee |
-| company manager | Richard Seader |
-| general manager | George Banyai |
-| general press representative | Dorothy Ross |
-| press assistant | Richard O'Brien |
 | producer | Gilbert Miller |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Assistant Company Manager | Ronald S Lee |
+| Company Manager | Richard Seader |
+| General Manager | George Banyai |
+| General Press Representative | Dorothy Ross |
+| Press Assistant | Richard O'Brien |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Robert Crawley |
+| advertising | Ingram Ash |
+| assistant company manager | Ronald Lee |
+| company manager | Richard Seader |
+| general manager | George Banyai |
+| general press representative | Dorothy Ross |
+| press assistant | Richard O'Brien |
 | production stage manager | Warren Crane |
 | stage manager | Robert Crawley |
 

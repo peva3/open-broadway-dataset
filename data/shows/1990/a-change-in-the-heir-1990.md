@@ -210,12 +210,27 @@ people:
       name: "Stewart F Lane"
       person_id: "101750"
   crew:
+    - role: "company manager"
+      name: "Barbara Seinfeld"
+      person_id: "8384"
     - role: "stage manager"
       name: "Cheryl Mintz"
       person_id: "17509"
     - role: "assistant stage manager"
       name: "David Serko"
       person_id: "22264"
+    - role: "general manager"
+      name: "Gindi Theatrical Management"
+      person_id: "40609"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "casting"
+      name: "Joseph Abaldo"
+      person_id: "59377"
+    - role: "press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "production stage manager"
       name: "Terrence J Witter"
       person_id: "103490"
@@ -228,6 +243,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Serko"
       person_id: "22264"
+    - role: "Casting"
+      name: "Joseph Abaldo"
+      person_id: "59377"
+    - role: "General Manager"
+      name: "Roger Alan Gindi"
+      person_id: "95340"
+    - role: "Company Manager"
+      name: "Barbara Seinfeld"
+      person_id: "8384"
+    - role: "Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -408,27 +438,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Casting | Joseph Abaldo |
-| Company Manager | Barbara Seinfeld |
-| General Manager | Roger Alan Gindi |
-| Press Representative | Shirley+Herz+Associates |
 | Producer | Stewart F Lane |
-| advertising | Grey Entertainment & Media |
-| casting | Joseph Abaldo |
-| company manager | Barbara Seinfeld |
-| general manager | Gindi Theatrical Management |
-| press representative | Shirley+Herz+Associates |
 | producer | Stewart F Lane |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
 | Assistant Stage Manager | David Serko |
+| Casting | Joseph Abaldo |
+| Company Manager | Barbara Seinfeld |
+| General Manager | Roger Alan Gindi |
+| Press Representative | Shirley+Herz+Associates |
 | Production Stage Manager | Terrence J Witter |
 | Stage Manager | Cheryl Mintz |
+| advertising | Grey Entertainment & Media |
 | assistant stage manager | David Serko |
+| casting | Joseph Abaldo |
+| company manager | Barbara Seinfeld |
+| general manager | Gindi Theatrical Management |
+| press representative | Shirley+Herz+Associates |
 | production stage manager | Terrence J Witter |
 | stage manager | Cheryl Mintz |
 

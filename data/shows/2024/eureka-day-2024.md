@@ -200,6 +200,12 @@ people:
       name: "Barry Grove"
       person_id: "8536"
   crew:
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Casting"
+      name: "Kelly Gillespie"
+      person_id: "pbp-kellygillespie"
     - role: "Production Manager"
       name: "Celeste Lagrotteria"
       person_id: "pbp-celestelagrotteria"
@@ -212,6 +218,36 @@ people:
     - role: "Properties Supervisor"
       name: "Jessica Zivny"
       person_id: "pbp-jessicazivny"
+    - role: "General Manager, Manhattan Theatre Club"
+      name: "Robert Carroll"
+      person_id: "93858"
+    - role: "Associate General Manager"
+      name: "Gilbert Medina"
+      person_id: "pbp-gilbertmedina"
+    - role: "Company Manager"
+      name: "Lady del Castillo"
+      person_id: "pbp-ladydelcastillo"
+    - role: "General Press Representative"
+      name: "The Press Room"
+      person_id: "pbp-thepressroom"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Press Representative"
+      name: "Louisa Pancoast"
+      person_id: "pbp-louisapancoast"
+    - role: "Press Representative"
+      name: "Christian Heino"
+      person_id: "pbp-christianheino"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Chief Marketing Officer, Manhattan Theatre Club"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
     - role: "Production Stage Manager"
       name: "Charles M. Turner III"
       person_id: "16671"
@@ -523,21 +559,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | Gilbert Medina |
-| Casting | Caparelliotis Casting, Kelly Gillespie |
-| Chief Marketing Officer, Manhattan Theatre Club | Debra Waxman Pilla |
-| Company Manager | Lady del Castillo |
 | Executive Producer Emeritus, Manhattan Theatre Club | Barry Grove |
-| General Manager, Manhattan Theatre Club | Robert Carroll |
-| General Press Representative | The Press Room |
-| Press Representative | Christian Heino, Jim Byk, Louisa Pancoast, Shane Marshall Brown |
 | Producer | Manhattan+Theatre+Club |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Gilbert Medina |
+| Casting | Caparelliotis Casting, Kelly Gillespie |
+| Chief Marketing Officer, Manhattan Theatre Club | Debra Waxman Pilla |
+| Company Manager | Lady del Castillo |
+| General Manager, Manhattan Theatre Club | Robert Carroll |
+| General Press Representative | The Press Room |
+| Press Representative | Christian Heino, Jim Byk, Louisa Pancoast, Shane Marshall Brown |
 | Production Manager | Celeste Lagrotteria |
 | Production Stage Manager | Charles M. Turner III, Kevin Bertolacci |
 | Properties Supervisor | Jessica Zivny |

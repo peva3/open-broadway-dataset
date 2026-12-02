@@ -665,12 +665,24 @@ people:
       name: "Lee Guber"
       person_id: "65622"
   crew:
+    - role: "business manager"
+      name: "Albert H Rosen"
+      person_id: "2095"
+    - role: "press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "production stage manager"
       name: "Henri Caubisens"
       person_id: "45897"
     - role: "stage manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
     - role: "assistant stage manager"
       name: "Renato Cibelli"
       person_id: "92137"
@@ -683,6 +695,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Renato Cibelli"
       person_id: "92137"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Business Manager"
+      name: "Albert H Rosen"
+      person_id: "2095"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Press Representative"
+      name: "Richard Falk"
+      person_id: "92706"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -947,25 +974,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Business Manager | Albert H Rosen |
-| General Manager | Marvin A Krauss |
-| Press Representative | Bill Doll, Richard Falk |
 | Producer | Lee Guber |
-| advertising | Lawrence Weiner And Associates |
-| business manager | Albert H Rosen |
-| general manager | Marvin A Krauss |
-| press representative | Bill Doll |
 | producer | Lee Guber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Renato Cibelli |
+| Business Manager | Albert H Rosen |
+| General Manager | Marvin A Krauss |
+| Press Representative | Bill Doll, Richard Falk |
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | Herman Magidson |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Renato Cibelli |
+| business manager | Albert H Rosen |
+| general manager | Marvin A Krauss |
+| press representative | Bill Doll |
 | production stage manager | Henri Caubisens |
 | stage manager | Herman Magidson |
 

@@ -519,12 +519,30 @@ people:
       name: "John Bowab"
       person_id: "56939"
   crew:
+    - role: "press representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "associate press representative"
+      name: "Fred Weterick"
+      person_id: "36711"
+    - role: "press assistant"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "general manager"
+      name: "Joseph P Harris"
+      person_id: "59899"
     - role: "stage manager"
       name: "Michael Sinclair"
       person_id: "79182"
     - role: "production manager"
       name: "Robert Linden"
       person_id: "94425"
+    - role: "company manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
     - role: "Production Manager"
       name: "Robert Linden"
       person_id: "94425"
@@ -537,6 +555,21 @@ people:
     - role: "Stage Manager"
       name: "Michael Sinclair"
       person_id: "79182"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Associate Press Representative"
+      name: "Fred Weterick"
+      person_id: "36711"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -975,28 +1008,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| Associate Press Representative | Fred Weterick |
 | Associate Producer | John Bowab |
-| Company Manager | Sam Pagliaro |
-| General Manager | Joseph Harris |
-| Press Representative | Betty Lee Hunt |
 | Producer | Fryer Carr &amp; Harris Inc |
-| advertising | Fred Golden |
-| associate press representative | Fred Weterick |
 | associate producer | John Bowab |
-| company manager | Sam Pagliaro |
-| general manager | Joseph P Harris |
-| press assistant | Henry Luhrman |
-| press representative | Betty Lee Hunt |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Associate Press Representative | Fred Weterick |
+| Company Manager | Sam Pagliaro |
+| General Manager | Joseph Harris |
+| Press Representative | Betty Lee Hunt |
 | Production Manager | Robert Linden |
 | Stage Manager | Michael Sinclair, Nick Malekos, Paul Phillips |
+| advertising | Fred Golden |
+| associate press representative | Fred Weterick |
+| company manager | Sam Pagliaro |
+| general manager | Joseph P Harris |
+| press assistant | Henry Luhrman |
+| press representative | Betty Lee Hunt |
 | production manager | Robert Linden |
 | stage manager | Michael Sinclair |
 

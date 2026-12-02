@@ -208,18 +208,57 @@ people:
       name: "David Mirvish"
       person_id: "22070"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Ana M Garcia"
       person_id: "4466"
     - role: "production stage manager"
       name: "Bess Marie Glorioso"
       person_id: "10148"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "company manager"
+      name: "Judith Drasner"
+      person_id: "60687"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
     - role: "Production Stage Manager"
       name: "Bess Marie Glorioso"
       person_id: "10148"
     - role: "Stage Manager"
       name: "Ana M Garcia"
       person_id: "4466"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Company Manager"
+      name: "Judith Drasner"
+      person_id: "60687"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Michael Strassheim"
+      person_id: "pbp-michaelstrassheim"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -429,20 +468,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
 | Associate Producer | Barbara Freitag, David Mirvish |
-| Casting | Jay Binder |
-| Company Manager | Judith Drasner |
-| General Press Representative | Aperture Public Relations |
-| Marketing | HHC Marketing |
-| Press Representative | Chris Boneau, Jackie Green, Michael Strassheim |
 | Producer | Bard Theatricals, Chase Mishkin, Lauren Class Schneider, Lawrence S Toppall, Leonard Soloway, Tony Cacciotti |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | David Mirvish |
-| casting | Jay Binder |
-| company manager | Judith Drasner |
-| general manager | Leonard Soloway |
-| general press representative | Boneau  Bryan Brown |
 | producer | Lawrence S Toppall |
 | producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -450,8 +478,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Jay Binder |
+| Company Manager | Judith Drasner |
+| General Press Representative | Aperture Public Relations |
+| Marketing | HHC Marketing |
+| Press Representative | Chris Boneau, Jackie Green, Michael Strassheim |
 | Production Stage Manager | Bess Marie Glorioso |
 | Stage Manager | Ana M Garcia |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Jay Binder |
+| company manager | Judith Drasner |
+| general manager | Leonard Soloway |
+| general press representative | Boneau  Bryan Brown |
 | production stage manager | Bess Marie Glorioso |
 | stage manager | Ana M Garcia |
 

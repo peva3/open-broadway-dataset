@@ -873,6 +873,18 @@ people:
       name: "David Rocksavage"
       person_id: "22203"
   crew:
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "company manager"
+      name: "Dan Swartz"
+      person_id: "20755"
+    - role: "general manager"
+      name: "Jeffrey Chrzczon"
+      person_id: "54282"
     - role: "stage manager"
       name: "Maximo Torres"
       person_id: "77462"
@@ -882,6 +894,9 @@ people:
     - role: "assistant stage manager"
       name: "Rebecca C Monroe"
       person_id: "91855"
+    - role: "marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
     - role: "Production Stage Manager"
       name: "Perry Cline"
       person_id: "88933"
@@ -891,6 +906,78 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rebecca C Monroe"
       person_id: "91855"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "Casting"
+      name: "David Vaccari"
+      person_id: "pbp-davidvaccari"
+    - role: "Casting"
+      name: "Heidi Marshall"
+      person_id: "pbp-heidimarshall"
+    - role: "Casting"
+      name: "Lori Saposnick"
+      person_id: "pbp-lorisaposnick"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "General Manager"
+      name: "Jeffrey Chrzczon"
+      person_id: "54282"
+    - role: "General Manager"
+      name: "Erich Hamner"
+      person_id: "31318"
+    - role: "General Manager"
+      name: "Carl Pasbjerg"
+      person_id: "14356"
+    - role: "General Manager"
+      name: "Keith Lepan"
+      person_id: "pbp-keithlepan"
+    - role: "Company Manager"
+      name: "Dan Swartz"
+      person_id: "20755"
+    - role: "Company Manager"
+      name: "James Lawson"
+      person_id: "51792"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Press Representative"
+      name: "Terry Lilly"
+      person_id: "pbp-terrylilly"
+    - role: "Press Representative"
+      name: "Jonathan Schwartz"
+      person_id: "59193"
+    - role: "Marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
+    - role: "Marketing"
+      name: "Craig Karpel"
+      person_id: "pbp-craigkarpel"
+    - role: "Marketing"
+      name: "Kristin Kopp"
+      person_id: "pbp-kristinkopp"
+    - role: "Marketing"
+      name: "Scott B. Rosen"
+      person_id: "pbp-scottbrosen"
+    - role: "Marketing"
+      name: "Evan James Schapiro"
+      person_id: "pbp-evanjamesschapiro"
+    - role: "Advertising"
+      name: "Wilner Advertising"
+      person_id: "111871"
     - role: "Production Stage Manager"
       name: "David Lober"
       person_id: "22000"
@@ -1722,33 +1809,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Wilner Advertising |
 | Associate Producer | David Rocksavage, Manny Kladitis |
-| Casting | Bernard Telsey, David Vaccari, Heidi Marshall, Lori Saposnick, Telsey + Company, William Cantler |
-| Company Manager | Dan Swartz, James Lawson |
 | Executive Producer | Patrick Bywalski |
-| General Manager | Carl Pasbjerg, Erich Hamner, Jeffrey Chrzczon, Keith Lepan, Niko Companies, Ltd. |
-| General Press Representative | Bill Evans &amp; Associates |
-| Marketing | Craig Karpel, Evan James Schapiro, Kristin Kopp, Scott B. Rosen, The Karpel Group |
-| Press Representative | Bill Evans, Jim Randolph, Jonathan Schwartz, Terry Lilly |
 | Producer | Robert Stigwood |
 | associate producer | David Rocksavage |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Dan Swartz |
 | executive producer | Patrick Bywalski |
-| general manager | Jeffrey Chrzczon |
-| marketing | The Karpel Group |
-| press representative | Bill Evans +Associates |
 | producer | Robert Stigwood |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Wilner Advertising |
 | Assistant Stage Manager | Dana Williams, Eric Insko, Jill Gounder, Rebecca C Monroe |
+| Casting | Bernard Telsey, David Vaccari, Heidi Marshall, Lori Saposnick, Telsey + Company, William Cantler |
+| Company Manager | Dan Swartz, James Lawson |
+| General Manager | Carl Pasbjerg, Erich Hamner, Jeffrey Chrzczon, Keith Lepan, Niko Companies, Ltd. |
+| General Press Representative | Bill Evans &amp; Associates |
+| Marketing | Craig Karpel, Evan James Schapiro, Kristin Kopp, Scott B. Rosen, The Karpel Group |
+| Press Representative | Bill Evans, Jim Randolph, Jonathan Schwartz, Terry Lilly |
 | Production Stage Manager | David Lober, Jimmie Lee Smith, Perry Cline |
 | Stage Manager | Jimmie Lee Smith, Maximo Torres |
 | assistant stage manager | Rebecca C Monroe |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Dan Swartz |
+| general manager | Jeffrey Chrzczon |
+| marketing | The Karpel Group |
+| press representative | Bill Evans +Associates |
 | production stage manager | Perry Cline |
 | stage manager | Maximo Torres |
 

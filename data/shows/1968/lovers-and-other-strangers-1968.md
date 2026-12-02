@@ -296,12 +296,21 @@ people:
       name: "Maury Kanbar"
       person_id: "77274"
   crew:
+    - role: "company manager"
+      name: "G Warren McClane"
+      person_id: "37392"
     - role: "stage manager"
       name: "Hal Halvorsen"
       person_id: "42897"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "production stage manager"
       name: "Joe Calvan"
       person_id: "56263"
+    - role: "press representative"
+      name: "Violet Welles"
+      person_id: "107733"
     - role: "assistant stage manager"
       name: "William Lazarus"
       person_id: "111051"
@@ -314,6 +323,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Lazarus"
       person_id: "111051"
+    - role: "Company Manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -540,15 +564,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
 | Associate Producer | Maury Kanbar |
-| Company Manager | G Warren McClane |
-| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
 | Producer | Stephanie Sills |
-| advertising | Ingram Ash |
 | associate producer | Maury Kanbar |
-| company manager | G Warren McClane |
-| press representative | Violet Welles |
 | producer | Stephanie Sills |
 | producer (in association with) | Gordon Crowe |
 
@@ -556,10 +574,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | William Lazarus |
+| Company Manager | G Warren McClane |
+| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
 | Production Stage Manager | Joe Calvan |
 | Stage Manager | Hal Halvorsen |
+| advertising | Ingram Ash |
 | assistant stage manager | William Lazarus |
+| company manager | G Warren McClane |
+| press representative | Violet Welles |
 | production stage manager | Joe Calvan |
 | stage manager | Hal Halvorsen |
 

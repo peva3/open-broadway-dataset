@@ -161,9 +161,21 @@ people:
       name: "Eddie Kulukundis"
       person_id: "26769"
   crew:
+    - role: "advertising"
+      name: "Norman Weiner"
+      person_id: "85517"
     - role: "stage manager"
       name: "Peter Lombard"
       person_id: "89302"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "general press representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
     - role: "production stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -173,6 +185,27 @@ people:
     - role: "Stage Manager"
       name: "Peter Lombard"
       person_id: "89302"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "General Press Representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
+    - role: "General Press Representative"
+      name: "Bruce Lynn"
+      person_id: "13210"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Advertising"
+      name: "Norman Weiner"
+      person_id: "85517"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -308,23 +341,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates, Norman Weiner |
-| Casting | Terry Fay |
-| General Manager | Ralph Roseman |
-| General Press Representative | Bruce Lynn, Jeffrey Richards Associates, Warren Knowlton |
 | Producer | Eddie Kulukundis, The John F. Kennedy Center for the Performing Arts |
-| advertising | Norman Weiner |
-| casting | Terry Fay |
-| general manager | Ralph Roseman |
-| general press representative | Warren Knowlton |
 | producer | Eddie Kulukundis |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates, Norman Weiner |
+| Casting | Terry Fay |
+| General Manager | Ralph Roseman |
+| General Press Representative | Bruce Lynn, Jeffrey Richards Associates, Warren Knowlton |
 | Production Stage Manager | Wayne Carson |
 | Stage Manager | Peter Lombard |
+| advertising | Norman Weiner |
+| casting | Terry Fay |
+| general manager | Ralph Roseman |
+| general press representative | Warren Knowlton |
 | production stage manager | Wayne Carson |
 | stage manager | Peter Lombard |
 

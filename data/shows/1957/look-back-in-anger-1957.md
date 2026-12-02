@@ -140,12 +140,36 @@ people:
       name: "David Merrick"
       person_id: "22057"
   crew:
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "stage manager"
       name: "Howard Stone"
       person_id: "47546"
     - role: "Stage Manager"
       name: "Howard Stone"
       person_id: "47546"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -362,19 +386,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| General Manager | Jack Schlissel |
-| Press Representative | Harvey B Sabinson, Lewis Harmon, Sol Jacobson |
 | Producer | David Merrick |
-| advertising | Fred Golden |
-| press representative | Harvey B Sabinson |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| General Manager | Jack Schlissel |
+| Press Representative | Harvey B Sabinson, Lewis Harmon, Sol Jacobson |
 | Stage Manager | Howard Stone |
+| advertising | Fred Golden |
+| press representative | Harvey B Sabinson |
 | stage manager | Howard Stone |
 
 ## Orchestra

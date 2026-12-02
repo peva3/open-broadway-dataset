@@ -148,12 +148,21 @@ people:
       name: "Showtime Networks Inc."
       person_id: "pbp-showtimenetworksinc"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
     - role: "stage manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
@@ -166,6 +175,30 @@ people:
     - role: "Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Jim Mannino"
+      person_id: "55511"
+    - role: "Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "drums"
       performer: "Damien Bassman"
@@ -410,16 +443,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Bruce Klinger |
-| General Manager | Roy Gabay |
-| General Press Representative | The Pete Sanders Group |
-| Marketing | HHC Marketing |
-| Press Representative | Glenna Freedman, Jim Mannino, Pete Sanders |
 | Producer | Showtime Networks Inc. |
-| advertising | Inc. Spotco |
-| company manager | Bruce Klinger |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Jonathan Burkhart |
 
@@ -427,9 +451,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Bruce Klinger |
+| General Manager | Roy Gabay |
+| General Press Representative | The Pete Sanders Group |
+| Marketing | HHC Marketing |
+| Press Representative | Glenna Freedman, Jim Mannino, Pete Sanders |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Jon Krause |
+| advertising | Inc. Spotco |
+| company manager | Bruce Klinger |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Aurora Productions |
 | production stage manager | William Joseph Barnes |
 | stage manager | Jon Krause |

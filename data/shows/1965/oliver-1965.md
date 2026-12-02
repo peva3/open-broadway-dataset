@@ -563,6 +563,18 @@ people:
     - role: "production stage manager"
       name: "Ben D Kranz"
       person_id: "9162"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "press representative"
+      name: "Jay Russell"
+      person_id: "53347"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - role: "Production Stage Manager"
       name: "Ben Kranz"
       person_id: "9237"
@@ -572,6 +584,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Moose Peting"
       person_id: "81770"
+    - role: "Casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "Casting"
+      name: "Alan Shayne"
+      person_id: "1930"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Martin Beck General Manager"
+      name: "Louis A Lotito"
+      person_id: "68977"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Jay Russell"
+      person_id: "53347"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -785,16 +818,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Alan Shayne, Michael Shurtleff |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Martin Beck General Manager | Louis A Lotito |
-| Press Representative | Jay Russell |
 | Producer | David Merrick, Donald Albery |
-| casting | Michael Shurtleff |
-| general manager | Jack Schlissel |
-| general press representative | Lee Solters |
-| press representative | Jay Russell |
 | producer | David Merrick |
 
 ## Stage Crew
@@ -802,8 +826,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Moose Peting |
+| Casting | Alan Shayne, Michael Shurtleff |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Martin Beck General Manager | Louis A Lotito |
+| Press Representative | Jay Russell |
 | Production Stage Manager | Ben Kranz |
 | Stage Manager | Geoffrey Johnson |
+| casting | Michael Shurtleff |
+| general manager | Jack Schlissel |
+| general press representative | Lee Solters |
+| press representative | Jay Russell |
 | production stage manager | Ben D Kranz |
 
 ## Orchestra

@@ -185,9 +185,24 @@ people:
       name: "Arnold Saint Subber"
       person_id: "6740"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "press representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
     - role: "stage manager"
       name: "George Rondo"
       person_id: "39327"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "company manager"
+      name: "James Turner"
+      person_id: "52235"
+    - role: "casting"
+      name: "Linda Otto"
+      person_id: "67805"
     - role: "production stage manager"
       name: "Tom Porter"
       person_id: "105566"
@@ -197,6 +212,24 @@ people:
     - role: "Stage Manager"
       name: "George Rondo"
       person_id: "39327"
+    - role: "Casting"
+      name: "Linda Otto"
+      person_id: "67805"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "James Turner"
+      person_id: "52235"
+    - role: "Press Representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "Press Secretary"
+      name: "Edie Kean"
+      person_id: "pbp-ediekean"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -395,26 +428,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Casting | Linda Otto |
-| Company Manager | James Turner |
-| General Manager | C Edwin Knill |
-| Press Representative | Cheryl Sue Dolby |
-| Press Secretary | Edie Kean |
 | Producer | Arnold Saint Subber |
-| advertising | Ingram Ash |
-| casting | Linda Otto |
-| company manager | James Turner |
-| general manager | C Edwin Knill |
-| press representative | Cheryl Sue Dolby |
 | producer | Arnold Saint Subber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Linda Otto |
+| Company Manager | James Turner |
+| General Manager | C Edwin Knill |
+| Press Representative | Cheryl Sue Dolby |
+| Press Secretary | Edie Kean |
 | Production Stage Manager | Tom Porter |
 | Stage Manager | George Rondo |
+| advertising | Ingram Ash |
+| casting | Linda Otto |
+| company manager | James Turner |
+| general manager | C Edwin Knill |
+| press representative | Cheryl Sue Dolby |
 | production stage manager | Tom Porter |
 | stage manager | George Rondo |
 

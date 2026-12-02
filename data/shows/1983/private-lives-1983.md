@@ -178,18 +178,57 @@ people:
       name: "Elizabeth Theatre Group"
       person_id: "pbp-elizabeththeatregroup"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Alexander Morr"
+      person_id: "2675"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "stage manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "national press representative"
+      name: "Charles Cinnamon"
+      person_id: "16085"
+    - role: "company manager"
+      name: "Michael Lonergan"
+      person_id: "78910"
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "casting"
+      name: "Shirley Rich"
+      person_id: "99948"
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
     - role: "Stage Manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "Casting"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "General Manager"
+      name: "Alexander Morr"
+      person_id: "2675"
+    - role: "Company Manager"
+      name: "Michael Lonergan"
+      person_id: "78910"
+    - role: "National Press Representative"
+      name: "Charles Cinnamon"
+      person_id: "16085"
+    - role: "Press Representative to Elizabeth Theatre Group"
+      name: "Chen Sam &amp; Associates"
+      person_id: "pbp-chensamampassociates"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -340,6 +379,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Elizabeth Theatre Group |
+| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Ash  LeDonne |
 | Casting | Shirley Rich |
 | Company Manager | Michael Lonergan |
@@ -347,21 +393,14 @@ No guest appearances recorded.
 | General Press Representative | Fred Nathan &amp; Associates |
 | National Press Representative | Charles Cinnamon |
 | Press Representative to Elizabeth Theatre Group | Chen Sam &amp; Associates |
-| Producer | Elizabeth Theatre Group |
+| Production Stage Manager | Patrick Horrigan |
+| Stage Manager | Brian Meister |
 | advertising | Ash  LeDonne |
 | casting | Shirley Rich |
 | company manager | Michael Lonergan |
 | general manager | Alexander Morr |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | national press representative | Charles Cinnamon |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Patrick Horrigan |
-| Stage Manager | Brian Meister |
 | production stage manager | Patrick Horrigan |
 | stage manager | Brian Meister |
 

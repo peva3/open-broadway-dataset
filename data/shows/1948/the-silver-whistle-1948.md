@@ -207,12 +207,18 @@ people:
     - role: "stage manager"
       name: "Philip S Barry"
       person_id: "89836"
+    - role: "company manager"
+      name: "Richard Skinner"
+      person_id: "93155"
     - role: "Stage Manager"
       name: "Philip S Barry"
       person_id: "89836"
     - role: "Assistant Stage Manager"
       name: "Chase Soltez"
       person_id: "17435"
+    - role: "Company Manager"
+      name: "Richard Skinner"
+      person_id: "93155"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -455,9 +461,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Richard Skinner |
 | Producer | The Theatre Guild |
-| company manager | Richard Skinner |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -465,8 +469,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Chase Soltez |
+| Company Manager | Richard Skinner |
 | Stage Manager | Philip S Barry |
 | assistant stage manager | Chase Soltez |
+| company manager | Richard Skinner |
 | stage manager | Philip S Barry |
 
 ## Orchestra

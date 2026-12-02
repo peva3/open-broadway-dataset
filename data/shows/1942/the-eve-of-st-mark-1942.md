@@ -266,9 +266,15 @@ people:
     - role: "assistant stage manager"
       name: "Beatrice Manley"
       person_id: "8837"
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "stage manager"
       name: "Ben Ross"
       person_id: "9283"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Stage Manager"
       name: "Ben Ross"
       person_id: "9283"
@@ -281,6 +287,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Beatrice Manley"
       person_id: "8837"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -451,11 +466,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Press Representative | Ben Kornzweig, William Fields |
 | Producer | The Playwrights' Company |
-| business manager | Victor Samrock |
-| press representative | Ben Kornzweig |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -463,8 +474,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Beatrice Manley, Dorothea Freed, Hanford R. Bettman |
+| Business Manager | Victor Samrock |
+| Press Representative | Ben Kornzweig, William Fields |
 | Stage Manager | Ben Ross |
 | assistant stage manager | Beatrice Manley |
+| business manager | Victor Samrock |
+| press representative | Ben Kornzweig |
 | stage manager | Ben Ross |
 
 ## Orchestra

@@ -252,15 +252,42 @@ people:
     - role: "production stage manager"
       name: "Edward P Dimond"
       person_id: "28188"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "general manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "associate press representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
     - role: "stage manager"
       name: "Robert Horen"
       person_id: "94261"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Stage Manager"
       name: "Edward P Dimond"
       person_id: "28188"
     - role: "Stage Manager"
       name: "Robert Horen"
       person_id: "94261"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Associate Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Company Manager"
+      name: "Richard E. Schneider"
+      person_id: "pbp-richardeschneider"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -468,17 +495,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Associate Press Representative | Patricia Krawitz |
-| Company Manager | Richard E. Schneider |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Seymour Krawitz |
 | Original Producer | The American Shakespeare Theatre |
 | Producer | The American National Theatre and Academy |
-| advertising | Lawrence Weiner And Associates |
-| associate press representative | Patricia McLean Krawitz |
-| general manager | Oscar Olesen |
-| general press representative | Seymour Krawitz |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -486,7 +504,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Associate Press Representative | Patricia Krawitz |
+| Company Manager | Richard E. Schneider |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
 | Stage Manager | Edward P Dimond, Robert Horen |
+| advertising | Lawrence Weiner And Associates |
+| associate press representative | Patricia McLean Krawitz |
+| general manager | Oscar Olesen |
+| general press representative | Seymour Krawitz |
 | production stage manager | Edward P Dimond |
 | stage manager | Robert Horen |
 

@@ -129,12 +129,24 @@ people:
     - role: "stage manager"
       name: "Arthur Rose"
       person_id: "7266"
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "business manager"
+      name: "Joseph Moss"
+      person_id: "59869"
     - role: "Stage Manager"
       name: "Arthur Rose"
       person_id: "7266"
     - role: "Assistant Stage Manager"
       name: "Gerald Lee"
       person_id: "pbp-geraldlee"
+    - role: "Business Manager"
+      name: "Joseph Moss"
+      person_id: "59869"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -267,11 +279,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Joseph Moss |
-| Press Representative | Bernard Simon |
 | Producer | Harry Rosen |
-| business manager | Joseph Moss |
-| press representative | Bernard Simon |
 | producer | Harry Rosen |
 
 ## Stage Crew
@@ -279,7 +287,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Gerald Lee |
+| Business Manager | Joseph Moss |
+| Press Representative | Bernard Simon |
 | Stage Manager | Arthur Rose |
+| business manager | Joseph Moss |
+| press representative | Bernard Simon |
 | stage manager | Arthur Rose |
 
 ## Orchestra

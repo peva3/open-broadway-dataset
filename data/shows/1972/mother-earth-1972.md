@@ -242,9 +242,18 @@ people:
     - role: "production stage manager"
       name: "Donald W Christy"
       person_id: "24394"
+    - role: "press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
     - role: "Production Stage Manager"
       name: "Donald Christy"
       person_id: "24202"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -415,17 +424,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Graeme Howard, Howard Butcher IV |
-| Press Representative | Max Eisen, Milly Schoenbaum |
 | Producer | Roger Ailes |
 | associate producer | Howard Butcher IV |
-| press representative | Milly Schoenbaum |
 | producer | Roger Ailes |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Max Eisen, Milly Schoenbaum |
 | Production Stage Manager | Donald Christy |
+| press representative | Milly Schoenbaum |
 | production stage manager | Donald W Christy |
 
 ## Orchestra

@@ -160,9 +160,18 @@ people:
       name: "Jean Dalrymple"
       person_id: "53503"
   crew:
+    - role: "assistant press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "general manager"
+      name: "Harry Essex"
+      person_id: "43945"
     - role: "stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "press representative"
+      name: "Marian Graham"
+      person_id: "73202"
     - role: "assistant stage manager"
       name: "Richard Martin"
       person_id: "92961"
@@ -172,6 +181,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Martin"
       person_id: "92961"
+    - role: "General Manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "Press Representative"
+      name: "Marian Graham"
+      person_id: "73202"
+    - role: "Assistant Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -374,13 +392,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | David Powers |
-| General Manager | Harry Essex |
-| Press Representative | Marian Graham |
 | Producer | Jean Dalrymple |
-| assistant press representative | David Powers |
-| general manager | Harry Essex |
-| press representative | Marian Graham |
 | producer | Jean Dalrymple |
 | producer (by arrangement with) | Gabriel Pascal |
 
@@ -388,9 +400,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | David Powers |
 | Assistant Stage Manager | Richard Martin |
+| General Manager | Harry Essex |
+| Press Representative | Marian Graham |
 | Stage Manager | Herman Shapiro |
+| assistant press representative | David Powers |
 | assistant stage manager | Richard Martin |
+| general manager | Harry Essex |
+| press representative | Marian Graham |
 | stage manager | Herman Shapiro |
 
 ## Orchestra

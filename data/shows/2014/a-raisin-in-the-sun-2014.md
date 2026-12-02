@@ -308,6 +308,33 @@ people:
     - role: "Stage Manager"
       name: "Michael P Zaleski"
       person_id: "79040"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Press Representative"
+      name: "Emily McGill"
+      person_id: "pbp-emilymcgill"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Creative Advertising Design & Website"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
+    - role: "Marketing"
+      name: "Walker International Communications Group"
+      person_id: "pbp-walkerinternationalcommunicationsgroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -713,15 +740,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Joi Gresham |
-| Casting | Heidi Griffiths |
-| Company Manager | Penelope Daulton |
-| Creative Advertising Design & Website | BLT Communications |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Press Representative | Philip+Rinaldi+Publicity |
-| Marketing | Walker International Communications Group |
-| Press Representative | Amanda Kaus, Emily McGill, Philip Rinaldi |
 | Producer | Daryl Roth, Eli Bush, Heni Koenigsberg, Joan Raffe &amp; Jhett Tolentino, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, The Araca Group, TulchinBartner Productions |
 | associate producer | Joi Gresham |
 | executive producer | SD Wagner |
@@ -731,6 +751,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Heidi Griffiths |
+| Company Manager | Penelope Daulton |
+| Creative Advertising Design & Website | BLT Communications |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Marketing | Walker International Communications Group |
+| Press Representative | Amanda Kaus, Emily McGill, Philip Rinaldi |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Narda Alcorn |
 | Stage Manager | Michael P Zaleski |

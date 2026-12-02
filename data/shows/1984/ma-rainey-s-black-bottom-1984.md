@@ -239,18 +239,48 @@ people:
       name: "Yale Repertory Theatre"
       person_id: "112215"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "K White"
       person_id: "61668"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "assistant to the general managers"
+      name: "Susan Sampliner"
+      person_id: "102179"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
     - role: "Stage Manager"
       name: "K White"
       person_id: "61668"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Kingwill &amp; Goossen, Inc."
+      person_id: "pbp-kingwillampgoosseninc"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -515,20 +545,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Bart Berman, Hart Productions, William P Suter |
-| Casting | Fran Kumin, Meg Simon |
-| General Manager | Kingwill &amp; Goossen, Inc. |
 | Original Producer | Yale Repertory Theatre |
-| Press Representative | Jeffrey Richards Associates |
 | Producer | Frederick Zollo, Ivan Bloch, Robert Cole |
 | Producer (Uncredited) | Nicholas Paleologos |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant to the general managers | Susan Sampliner |
 | associate producer | William P Suter |
-| casting | Meg Simon |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Jeffrey Richards Associates |
 | producer | Frederick M Zollo |
 | producer (original producer) | Yale Repertory Theatre |
 
@@ -536,8 +557,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Fran Kumin, Meg Simon |
+| General Manager | Kingwill &amp; Goossen, Inc. |
+| Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | K White |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to the general managers | Susan Sampliner |
+| casting | Meg Simon |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Jeffrey Richards Associates |
 | production stage manager | Mortimer Halpern |
 | stage manager | K White |
 

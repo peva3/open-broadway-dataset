@@ -423,6 +423,15 @@ people:
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
   crew:
+    - role: "company manager"
+      name: "Alexander Holt"
+      person_id: "2640"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "press representative"
+      name: "Irene Gandy"
+      person_id: "48451"
     - role: "assistant stage manager"
       name: "Jo Ann Cifala"
       person_id: "55794"
@@ -432,6 +441,15 @@ people:
     - role: "production stage manager"
       name: "John Bonanni"
       person_id: "56926"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "general manager"
+      name: "Inc. Theatre Management Associates"
+      person_id: "103986"
+    - role: "casting"
+      name: "Warren Pincus"
+      person_id: "109544"
     - role: "Production Stage Manager"
       name: "John J Bonanni"
       person_id: "57788"
@@ -441,6 +459,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jo Ann Cifala"
       person_id: "55794"
+    - role: "Casting"
+      name: "Warren Pincus"
+      person_id: "109544"
+    - role: "General Manager"
+      name: "Theatre Management Associates, Inc."
+      person_id: "pbp-theatremanagementassociatesinc"
+    - role: "Company Manager"
+      name: "Alexander Holt"
+      person_id: "2640"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Francine L Trevens"
+      person_id: "34945"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -661,22 +703,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Fred Golden |
 | Associate Producer | Donald Tick, Joseph Harris, Martin Markinson |
-| Casting | Warren Pincus |
-| Company Manager | Alexander Holt |
-| General Manager | Theatre Management Associates, Inc. |
-| General Press Representative | Max Eisen |
 | Original Producer | The Goodspeed Opera House |
-| Press Representative | Francine L Trevens, Irene Gandy |
 | Producer | Ashton Springer, Frank C Pierson, Michael P Price |
-| advertising | Ash  LeDonne |
 | associate producer | Donald Tick |
-| casting | Warren Pincus |
-| company manager | Alexander Holt |
-| general manager | Inc. Theatre Management Associates |
-| general press representative | Max Eisen |
-| press representative | Irene Gandy |
 | producer | Ashton Springer |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -684,10 +714,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Fred Golden |
 | Assistant Stage Manager | Jo Ann Cifala |
+| Casting | Warren Pincus |
+| Company Manager | Alexander Holt |
+| General Manager | Theatre Management Associates, Inc. |
+| General Press Representative | Max Eisen |
+| Press Representative | Francine L Trevens, Irene Gandy |
 | Production Stage Manager | John J Bonanni |
 | Stage Manager | John Beven |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Jo Ann Cifala |
+| casting | Warren Pincus |
+| company manager | Alexander Holt |
+| general manager | Inc. Theatre Management Associates |
+| general press representative | Max Eisen |
+| press representative | Irene Gandy |
 | production stage manager | John Bonanni |
 | stage manager | John Beven |
 

@@ -273,18 +273,42 @@ people:
       name: "The Abbey Theatre of Dublin"
       person_id: "pbp-theabbeytheatreofdublin"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Hillary Blanken"
       person_id: "47063"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "company manager"
+      name: "Nancy Simmons"
+      person_id: "83590"
     - role: "production stage manager"
       name: "Sally J Jacobs"
       person_id: "97938"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Production Stage Manager"
       name: "Sally Jacobs"
       person_id: "97939"
     - role: "Stage Manager"
       name: "Hillary Blanken"
       person_id: "47063"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Nancy Simmons"
+      person_id: "83590"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1032,16 +1056,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Company Manager | Nancy Simmons |
-| General Manager | Joseph Harris |
-| General Press Representative | Shirley Herz |
 | Original Producer | The Abbey Theatre of Dublin |
 | Producer | Noel Pearson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Nancy Simmons |
-| general manager | Joseph Harris |
-| general press representative | Shirley+Herz+Associates |
 | producer | Noel Pearson |
 | producer (in association with) | Bill Kenwright |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1050,8 +1066,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Nancy Simmons |
+| General Manager | Joseph Harris |
+| General Press Representative | Shirley Herz |
 | Production Stage Manager | Sally Jacobs |
 | Stage Manager | Hillary Blanken |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Nancy Simmons |
+| general manager | Joseph Harris |
+| general press representative | Shirley+Herz+Associates |
 | production stage manager | Sally J Jacobs |
 | stage manager | Hillary Blanken |
 

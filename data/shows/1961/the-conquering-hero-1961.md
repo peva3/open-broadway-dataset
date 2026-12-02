@@ -545,6 +545,9 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
+    - role: "press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -557,6 +560,9 @@ people:
     - role: "Stage Manager"
       name: "Walter Rinner"
       person_id: "109282"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -760,17 +766,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Barry Hyams |
 | Producer | Robert Whitehead, Roger L Stevens |
-| press representative | Barry Hyams |
 | producer | Robert Whitehead |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Barry Hyams |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Walter Rinner |
+| press representative | Barry Hyams |
 | production stage manager | Phil Friedman |
 | stage manager | Walter Rinner |
 

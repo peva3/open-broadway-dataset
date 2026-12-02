@@ -211,12 +211,45 @@ people:
       name: "Lucy Davies"
       person_id: "70012"
   crew:
+    - role: "general manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Original Casting"
+      name: "Amy Ball"
+      person_id: "4335"
+    - role: "Additional Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
     - role: "Production Stage Manager"
       name: "Martha Donaldson"
       person_id: "75062"
     - role: "Stage Manager"
       name: "Amanda Michaels"
       person_id: "4190"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Company Manager"
+      name: "Robert Carroll"
+      person_id: "93858"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Melissa Cohen"
+      person_id: "pbp-melissacohen"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Adriana Douzos"
+      person_id: "pbp-adrianadouzos"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -455,17 +488,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | Nancy Piccione |
-| Company Manager | Robert Carroll |
 | Executive Producer, Manhattan Theatre Club | Barry Grove |
 | Executive Producer, The Royal Court Theatre | Lucy Davies |
-| General Manager | Florie Seery |
-| General Press Representative | Aperture Public Relations |
 | Line Producer, Manhattan Theatre Club | Nicki Hunter |
-| Original Casting | Amy Ball |
-| Press Representative | Adriana Douzos, Amy Kass, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Producer | Manhattan+Theatre+Club, The Royal Court Theatre |
-| general manager | Florie Seery |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
 
@@ -473,8 +499,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Nancy Piccione |
+| Company Manager | Robert Carroll |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| Original Casting | Amy Ball |
+| Press Representative | Adriana Douzos, Amy Kass, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Stage Manager | Martha Donaldson |
 | Stage Manager | Amanda Michaels |
+| general manager | Florie Seery |
 
 ## Orchestra
 

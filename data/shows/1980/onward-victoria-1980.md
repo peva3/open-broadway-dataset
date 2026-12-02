@@ -426,15 +426,33 @@ people:
       name: "John N. Hart Jr."
       person_id: "58220"
   crew:
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
     - role: "production stage manager"
       name: "Ed Aldridge"
       person_id: "26521"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
     - role: "stage manager"
       name: "Joseph Corby"
       person_id: "59503"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "associate general manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
     - role: "assistant stage manager"
       name: "Renee F Lutz"
       person_id: "92190"
+    - role: "press assistant"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Special Set Props Made by"
       name: "Henry Moore"
       person_id: "pbp-henrymoore"
@@ -447,6 +465,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Renee F Lutz"
       person_id: "92190"
+    - role: "Casting"
+      name: "TNI Casting"
+      person_id: "102898"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Associate General Manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Assistant"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -656,31 +704,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner |
-| Associate General Manager | Peter T Kulok |
-| Casting | Barry Moss, Julie Hughes, TNI Casting |
-| General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | Shirley+Herz+Associates |
-| Press Assistant | Sam Rudy |
 | Producer | John N. Hart Jr. |
-| advertising | Jon Wilner |
 | assistant to the producer | Pam Koslow |
-| associate general manager | Peter T Kulok |
-| casting | Barry Moss |
-| general manager | Joseph Harris |
-| general press representative | Shirley+Herz+Associates |
-| press assistant | Sam Rudy |
 | producer (in association with) | Hugh J Hubbard |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
 | Assistant Stage Manager | Renee F Lutz |
+| Associate General Manager | Peter T Kulok |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Shirley+Herz+Associates |
+| Press Assistant | Sam Rudy |
 | Production Stage Manager | Edwin Aldridge |
 | Special Set Props Made by | Henry Moore |
 | Stage Manager | Joseph Corby |
+| advertising | Jon Wilner |
 | assistant stage manager | Renee F Lutz |
+| associate general manager | Peter T Kulok |
+| casting | Barry Moss |
+| general manager | Joseph Harris |
+| general press representative | Shirley+Herz+Associates |
+| press assistant | Sam Rudy |
 | production stage manager | Ed Aldridge |
 | stage manager | Joseph Corby |
 

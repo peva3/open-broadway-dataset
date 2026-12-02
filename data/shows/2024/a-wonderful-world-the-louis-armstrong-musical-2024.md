@@ -304,6 +304,15 @@ people:
       name: "Irene Gandy"
       person_id: "48451"
   crew:
+    - role: "Casting"
+      name: "ARC"
+      person_id: "pbp-arc"
+    - role: "Casting"
+      name: "Duncan Stewart"
+      person_id: "25939"
+    - role: "Casting"
+      name: "Patrick Maravilla"
+      person_id: "pbp-patrickmaravilla"
     - role: "Production Stage Manager"
       name: "RL Campbell"
       person_id: "pbp-rlcampbell"
@@ -313,6 +322,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alex Luong"
       person_id: "pbp-alexluong"
+    - role: "Assistant General Manager"
+      name: "Michael Guariglia"
+      person_id: "pbp-michaelguariglia"
+    - role: "Company Manager"
+      name: "Michelle Tamagawa"
+      person_id: "pbp-michelletamagawa"
+    - role: "Assistant Company Manager"
+      name: "Weiyi Liang"
+      person_id: "pbp-weiyiliang"
+    - role: "General Press Representative"
+      name: "The Press Room"
+      person_id: "pbp-thepressroom"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Nina Marie Ward"
+      person_id: "pbp-ninamarieward"
+    - role: "Advertising & Marketing"
+      name: "The Pekoe Group"
+      person_id: "103860"
+    - role: "Digital Marketing & Audience Development"
+      name: "Biz Chica Media"
+      person_id: "pbp-bizchicamedia"
+    - role: "Press Representative"
+      name: "Gerilyn Shur"
+      person_id: "pbp-gerilynshur"
   orchestra:
     - instrument: "Banjo Ben"
       performer: "Renell Taylor"
@@ -698,24 +737,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | The Pekoe Group |
-| Assistant Company Manager | Weiyi Liang |
-| Assistant General Manager | Michael Guariglia |
-| Casting | ARC, Duncan Stewart, Patrick Maravilla |
 | Co-Producer | Elizabeth Curtis, Gregory Rae, John Gore Organization, Lee/Knowles/Coney, Remmel T. Dickinson, Ryan Donnell Smith &amp; Allen Cheney, Vanessa Williams, Wei-Hwa Huang |
-| Company Manager | Michelle Tamagawa |
 | Consulting Producer | Irene Gandy |
-| Digital Marketing & Audience Development | Biz Chica Media |
 | Executive Producer, Roundabout Theatre Company | Sydney Beers |
-| General Press Representative | The Press Room |
-| Press Representative | Gerilyn Shur, Jim Byk, Nina Marie Ward, Shane Marshall Brown |
 | Producer | Carl D White, Martian Entertainment, Renee Delaplaine Rodgers, Thomas E. Rodgers, Jr. |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | The Pekoe Group |
+| Assistant Company Manager | Weiyi Liang |
+| Assistant General Manager | Michael Guariglia |
 | Assistant Stage Manager | Alex Luong |
+| Casting | ARC, Duncan Stewart, Patrick Maravilla |
+| Company Manager | Michelle Tamagawa |
+| Digital Marketing & Audience Development | Biz Chica Media |
+| General Press Representative | The Press Room |
+| Press Representative | Gerilyn Shur, Jim Byk, Nina Marie Ward, Shane Marshall Brown |
 | Production Stage Manager | RL Campbell |
 | Stage Manager | J E Nash |
 

@@ -337,6 +337,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "June Webster"
       person_id: "61518"
+    - role: "Company Manager"
+      name: "John Yorke"
+      person_id: "58876"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -505,7 +508,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John Yorke |
 | Producer | The Theatre Guild |
 | producer | Guild |
 
@@ -514,6 +516,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | June Webster, Stephen Alexander |
+| Company Manager | John Yorke |
 | Stage Manager | Pvt. Juss Addiss |
 
 ## Orchestra

@@ -296,18 +296,54 @@ people:
       name: "Linda Canavan"
       person_id: "67724"
   crew:
+    - role: "advertising"
+      name: "Betty Valdez"
+      person_id: "10837"
+    - role: "casting"
+      name: "Fred Kaplan"
+      person_id: "36487"
     - role: "production stage manager"
       name: "Jay Fox"
       person_id: "53273"
     - role: "assistant stage manager"
       name: "Peter J Taylor"
       person_id: "89245"
+    - role: "press assistant"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "general press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "Production Stage Manager"
       name: "Jay Fox"
       person_id: "53273"
     - role: "Assistant Stage Manager"
       name: "Peter J Taylor"
       person_id: "89245"
+    - role: "Casting"
+      name: "Fred Kaplan"
+      person_id: "36487"
+    - role: "General Manager"
+      name: "Eric Krebs"
+      person_id: "31183"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "General Press Representative"
+      name: "Jan Greenberg"
+      person_id: "pbp-jangreenberg"
+    - role: "Press Assistant"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Advertising"
+      name: "Interart"
+      person_id: "pbp-interart"
+    - role: "Advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
+    - role: "Advertising"
+      name: "Betty Valdez"
+      person_id: "10837"
   orchestra:
     - instrument: "Keyboards"
       performer: "Robert Billig"
@@ -482,27 +518,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Betty Valdez, Interart, Michael DeLuise |
 | Associate Producer | Linda Canavan |
-| Casting | Fred Kaplan |
-| General Manager | Eric Krebs |
-| General Press Representative | Jan Greenberg, Shirley Herz |
-| Press Assistant | Sam Rudy |
 | Producer | Eric Krebs, Sam Landis |
-| advertising | Betty Valdez |
 | associate producer | Linda Canavan |
-| casting | Fred Kaplan |
-| general press representative | Shirley Herz |
-| press assistant | Sam Rudy |
 | producer | Sam Landis |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Betty Valdez, Interart, Michael DeLuise |
 | Assistant Stage Manager | Peter J Taylor |
+| Casting | Fred Kaplan |
+| General Manager | Eric Krebs |
+| General Press Representative | Jan Greenberg, Shirley Herz |
+| Press Assistant | Sam Rudy |
 | Production Stage Manager | Jay Fox |
+| advertising | Betty Valdez |
 | assistant stage manager | Peter J Taylor |
+| casting | Fred Kaplan |
+| general press representative | Shirley Herz |
+| press assistant | Sam Rudy |
 | production stage manager | Jay Fox |
 
 ## Orchestra

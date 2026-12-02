@@ -317,6 +317,30 @@ people:
     - role: "Stage Manager"
       name: "Julie DeVore"
       person_id: "pbp-juliedevore"
+    - role: "Company Manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
+    - role: "Assistant Company Manager"
+      name: "Julia Sattler"
+      person_id: "pbp-juliasattler"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising & Digital Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Company Manager"
+      name: "Todd Piskin"
+      person_id: "pbp-toddpiskin"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -507,20 +531,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Digital Marketing | SpotCo |
-| Assistant Company Manager | Julia Sattler |
 | Associate Producer | Bee Carrozzini |
 | Co-Producer | ATG Entertainment, Annapurna Theatre, Elizabeth Armstrong, Erica Lynn Schwartz &amp; Matt Picheny, Hal Luftig, Jonathan Reinis, Len Blavatnik, Nonesuch Records, Shira Friedman, Steve Traxler, Steven Rosenthal, Thomas Laub, Warner / Chappell Music, Inc. |
-| Company Manager | Cathy Kwon, Todd Piskin |
 | Executive Producer | Allan Williams |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Michelle Farabaugh, Susanne Tighe |
 | Producer | Kristin Caskey, Mike Isaacson, Patrick Catullo, Todomundo |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Digital Marketing | SpotCo |
+| Assistant Company Manager | Julia Sattler |
+| Company Manager | Cathy Kwon, Todd Piskin |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Michelle Farabaugh, Susanne Tighe |
 | Production Stage Manager | Gregory T. Livoti |
 | Stage Manager | Julie DeVore |
 

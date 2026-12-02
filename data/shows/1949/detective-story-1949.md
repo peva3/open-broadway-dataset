@@ -324,18 +324,39 @@ people:
       name: "Howard Lindsay"
       person_id: "47471"
   crew:
+    - role: "company manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "stage manager"
       name: "Arthur Hughes"
       person_id: "7078"
     - role: "production stage manager"
       name: "David Gray Jr."
       person_id: "21791"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "Stage Manager"
       name: "David Gray Jr."
       person_id: "21791"
     - role: "Stage Manager"
       name: "Arthur Hughes"
       person_id: "7078"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Warren P. Munsell, Jr."
+      person_id: "pbp-warrenpmunselljr"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -734,21 +755,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Warren P. Munsell, Jr. |
-| General Manager | Herman Bernstein |
-| Press Representative | Abner D Klipstein, Leo Freedman |
 | Producer | Howard Lindsay, Russel Crouse |
 | associate producer | May Kirshner |
-| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Herman Bernstein |
-| press representative | Abner D Klipstein |
 | producer | Howard Lindsay |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Warren P. Munsell, Jr. |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, Leo Freedman |
 | Stage Manager | Arthur Hughes, David Gray Jr. |
+| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Herman Bernstein |
+| press representative | Abner D Klipstein |
 | production stage manager | David Gray Jr. |
 | stage manager | Arthur Hughes |
 

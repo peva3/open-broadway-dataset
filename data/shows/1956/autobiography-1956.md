@@ -77,12 +77,21 @@ people:
     - role: "stage manager"
       name: "Charles Bellin"
       person_id: "15966"
+    - role: "press representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
     - role: "Props created and executed by"
       name: "Irene Hawthorne"
       person_id: "48462"
     - role: "Stage Manager"
       name: "Charles Bellin"
       person_id: "15966"
+    - role: "Company Manager"
+      name: "Edward Woods"
+      person_id: "28397"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra:
     - instrument: "Guitar"
       performer: "Steve Newberry"
@@ -216,17 +225,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward Woods |
-| Press Representative | Robert Ganshaw |
 | Producer | Irene Hawthorne |
-| press representative | Robert Ganshaw |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward Woods |
+| Press Representative | Robert Ganshaw |
 | Props created and executed by | Irene Hawthorne |
 | Stage Manager | Charles Bellin |
+| press representative | Robert Ganshaw |
 | stage manager | Charles Bellin |
 
 ## Orchestra

@@ -94,6 +94,9 @@ people:
       name: "William J. Griffiths"
       person_id: "pbp-williamjgriffiths"
   crew:
+    - role: "press representative"
+      name: "Jeffrey Richards"
+      person_id: "54338"
     - role: "stage manager"
       name: "Ricard S Ramos"
       person_id: "92411"
@@ -106,6 +109,12 @@ people:
     - role: "Stage Manager"
       name: "Ricard S Ramos"
       person_id: "92411"
+    - role: "Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
+    - role: "Press Representative"
+      name: "Jeffrey Richards"
+      person_id: "54338"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -246,17 +255,17 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Howard Newman, Jeffrey Richards |
 | Producer | Lee Orgel, William J. Griffiths |
-| press representative | Jeffrey Richards |
 | producer | Lee Orgel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Howard Newman, Jeffrey Richards |
 | Production Stage Manager | Richard Wessler |
 | Stage Manager | Ricard S Ramos |
+| press representative | Jeffrey Richards |
 | production stage manager | Richard Wessler |
 | stage manager | Ricard S Ramos |
 

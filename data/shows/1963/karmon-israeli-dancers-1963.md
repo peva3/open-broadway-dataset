@@ -76,9 +76,21 @@ people:
       name: "Alexander H Cohen"
       person_id: "2633"
   crew:
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "Stage Manager"
       name: "George Quick"
       person_id: "39271"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Business Manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
+    - role: "Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -203,11 +215,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Seymour Herscher |
-| General Manager | Roy A Somlyo |
-| Press Representative | David P Rothenberg |
 | Producer | Alexander H Cohen |
-| general manager | Roy A Somlyo |
 | producer | Alexander H Cohen |
 | producer (by arrangement with) | Gustave Verne |
 
@@ -215,7 +223,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| Press Representative | David P Rothenberg |
 | Stage Manager | George Quick |
+| general manager | Roy A Somlyo |
 
 ## Orchestra
 

@@ -560,6 +560,9 @@ people:
     - role: "stage manager"
       name: "Don Doherty"
       person_id: "23946"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "production stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
@@ -572,6 +575,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rico Froehlich"
       person_id: "93389"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Company Manager"
+      name: "Milton Pollack"
+      person_id: "80119"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -788,11 +803,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Milton Pollack |
-| General Manager | Max Allentuck |
-| Press Representative | James D Proctor, Leo Stern |
 | Producer | Herbert Greene, Kermit Bloomgarden |
-| press representative | James D Proctor |
 | producer | Stephen H Scheuer |
 
 ## Stage Crew
@@ -800,8 +811,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Rico Froehlich |
+| Company Manager | Milton Pollack |
+| General Manager | Max Allentuck |
+| Press Representative | James D Proctor, Leo Stern |
 | Production Stage Manager | Kermit Kegley |
 | Stage Manager | Don Doherty |
+| press representative | James D Proctor |
 | production stage manager | Kermit Kegley |
 | stage manager | Don Doherty |
 

@@ -207,6 +207,9 @@ people:
       name: "Nicki Hunter"
       person_id: "pbp-nickihunter"
   crew:
+    - role: "casting"
+      name: "Calleri Casting"
+      person_id: "14007"
     - role: "stage manager"
       name: "Colleen M Sherry"
       person_id: "19360"
@@ -228,6 +231,33 @@ people:
     - role: "Stage Manager"
       name: "Colleen M Sherry"
       person_id: "19360"
+    - role: "Original Casting"
+      name: "Calleri Casting"
+      person_id: "14007"
+    - role: "Additional Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Company Manager"
+      name: "Erin Moeller"
+      person_id: "31384"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Melissa Cohen"
+      person_id: "pbp-melissacohen"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -466,17 +496,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | Nancy Piccione |
-| Company Manager | Erin Moeller |
-| General Manager | Florie Seery |
-| General Press Representative | Aperture Public Relations |
 | MTC Associate Artistic Producer | Stephen M Kaus |
 | MTC Executive Producer | Barry Grove |
 | MTC Line Producer | Nicki Hunter |
-| Original Casting | Calleri Casting |
-| Press Representative | Aaron Meier, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Producer | Manhattan+Theatre+Club |
-| casting | Calleri Casting |
 | producer | Manhattan+Theatre+Club |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
 | producer (in association with) | Williamstown Theatre Festival |
@@ -485,11 +508,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Nancy Piccione |
 | Assistant Production Manager | Steven Dalton |
 | Associate Production Manager | Bethany Weinstein Stewert |
+| Company Manager | Erin Moeller |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| Original Casting | Calleri Casting |
+| Press Representative | Aaron Meier, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Manager | Joshua Helman |
 | Production Stage Manager | Kyle Gates |
 | Stage Manager | Colleen M Sherry |
+| casting | Calleri Casting |
 | production stage manager | Kyle Gates |
 | stage manager | Colleen M Sherry |
 

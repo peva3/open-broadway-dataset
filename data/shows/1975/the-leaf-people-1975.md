@@ -342,9 +342,21 @@ people:
     - role: "production manager"
       name: "Andrew Minock"
       person_id: "4767"
+    - role: "advertising"
+      name: "Case  McGrath"
+      person_id: "15228"
     - role: "production stage manager"
       name: "Galen McKinley"
       person_id: "37554"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "company manager"
+      name: "Maurice Schaded"
+      person_id: "77222"
+    - role: "nysf general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "assistant stage manager"
       name: "Ron Capozzoli"
       person_id: "95602"
@@ -363,6 +375,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ron Capozzoli"
       person_id: "95602"
+    - role: "NYSF General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Maurice Schaded"
+      person_id: "77222"
+    - role: "NYSF General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Case &amp; McGrath"
+      person_id: "pbp-caseampmcgrath"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -527,29 +554,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Case &amp; McGrath |
 | Associate Producer | Bernard Gersten |
-| Company Manager | Maurice Schaded |
-| NYSF General Manager | Robert Kamlot |
-| NYSF General Press Representative | Merle Debuskey |
-| Press Representative | Leo Stern |
 | Producer | New York Shakespeare Festival |
-| advertising | Case  McGrath |
 | associate producer | Bernard Gersten |
-| company manager | Maurice Schaded |
-| nysf general press representative | Merle Debuskey |
-| press representative | Leo Stern |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Case &amp; McGrath |
 | Assistant Stage Manager | Ron Capozzoli |
+| Company Manager | Maurice Schaded |
+| NYSF General Manager | Robert Kamlot |
+| NYSF General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
 | Production Manager | Andrew Minock |
 | Production Stage Manager | Galen McKinley |
 | Stage Manager | William Schill |
+| advertising | Case  McGrath |
 | assistant stage manager | Ron Capozzoli |
+| company manager | Maurice Schaded |
+| nysf general press representative | Merle Debuskey |
+| press representative | Leo Stern |
 | production manager | Andrew Minock |
 | production stage manager | Galen McKinley |
 | stage manager | William Schill |

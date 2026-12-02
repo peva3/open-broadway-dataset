@@ -212,6 +212,9 @@ people:
     - role: "stage manager"
       name: "Bernard Pollack"
       person_id: "9666"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
     - role: "production stage manager"
       name: "Perry Bruskin"
       person_id: "88929"
@@ -221,6 +224,12 @@ people:
     - role: "Stage Manager"
       name: "Bernard Pollack"
       person_id: "9666"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -403,9 +412,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Abner D Klipstein, John L Toohey |
 | Producer | Caroline Burke Swann, Leonard S Field |
-| press representative | John L Toohey |
 | producer | Caroline Burke Swann |
 | producer (by arrangement with) | Ltd. Oscar Lewenstein |
 
@@ -413,8 +420,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Abner D Klipstein, John L Toohey |
 | Production Stage Manager | Perry Bruskin |
 | Stage Manager | Bernard Pollack |
+| press representative | John L Toohey |
 | production stage manager | Perry Bruskin |
 | stage manager | Bernard Pollack |
 

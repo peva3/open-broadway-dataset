@@ -210,15 +210,27 @@ people:
       name: "Max Gordon"
       person_id: "77337"
   crew:
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
     - role: "stage manager"
       name: "Carl Judd"
       person_id: "14315"
+    - role: "company manager"
+      name: "Clifford Hayman"
+      person_id: "19081"
     - role: "assistant stage manager"
       name: "Howard Adelman"
       person_id: "47346"
+    - role: "associate press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
     - role: "production stage manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "Production Stage Manager"
       name: "Joseph Olney"
       person_id: "59894"
@@ -231,6 +243,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kelly McCormick"
       person_id: "63096"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Company Manager"
+      name: "Clifford Hayman"
+      person_id: "19081"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Associate Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -398,15 +422,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Irvin Dorfman |
-| Company Manager | Clifford Hayman |
-| General Manager | Al Goldin |
-| Press Representative | Nat N Dorfman |
 | Producer | Max Gordon |
-| associate press representative | Irvin Dorfman |
-| company manager | Clifford Hayman |
-| general manager | Al Goldin |
-| press representative | Nat Dorfman |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -414,9 +430,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Howard Adelman, Kelly McCormick |
+| Associate Press Representative | Irvin Dorfman |
+| Company Manager | Clifford Hayman |
+| General Manager | Al Goldin |
+| Press Representative | Nat N Dorfman |
 | Production Stage Manager | Joseph Olney |
 | Stage Manager | Carl Judd |
 | assistant stage manager | Howard Adelman |
+| associate press representative | Irvin Dorfman |
+| company manager | Clifford Hayman |
+| general manager | Al Goldin |
+| press representative | Nat Dorfman |
 | production stage manager | Joseph Olney |
 | stage manager | Carl Judd |
 

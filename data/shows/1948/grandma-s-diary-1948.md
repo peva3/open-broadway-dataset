@@ -121,6 +121,12 @@ people:
     - role: "Stage Manager"
       name: "William Atlee"
       person_id: "110193"
+    - role: "Company Manager"
+      name: "Irving Becker"
+      person_id: "pbp-irvingbecker"
+    - role: "Press Representative"
+      name: "Anne Woll"
+      person_id: "5946"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -251,8 +257,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Irving Becker |
-| Press Representative | Anne Woll |
 | Producer | American Theatre Group |
 | producer | American Theatre Group |
 
@@ -260,6 +264,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Irving Becker |
+| Press Representative | Anne Woll |
 | Stage Manager | William Atlee |
 
 ## Orchestra

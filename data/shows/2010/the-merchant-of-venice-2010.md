@@ -613,9 +613,24 @@ people:
       name: "Michael Crea"
       person_id: "78554"
   crew:
+    - role: "press representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "assistant company manager"
+      name: "Christina Huschle"
+      person_id: "17863"
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "company manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "production stage manager"
       name: "Stephen M Kaus"
       person_id: "101330"
@@ -625,6 +640,33 @@ people:
     - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "Company Manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "Assistant Company Manager"
+      name: "Christina Huschle"
+      person_id: "17863"
+    - role: "Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Press Representative"
+      name: "Josh Ferri"
+      person_id: "pbp-joshferri"
+    - role: "Press Representative"
+      name: "Julie Danni"
+      person_id: "pbp-juliedanni"
+    - role: "Website Design/New Media Marketing"
+      name: "Art Meets Commerce"
+      person_id: "6792"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Assistant Stage Manager"
       name: "Vanessa M. Coakley"
       person_id: "pbp-vanessamcoakley"
@@ -1201,33 +1243,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Christina Huschle |
 | Assistant Producer | Michael Crea |
 | Associate Producer | Barry Edelstein, Elon Rutberg, Jeremy Scott Blaustein, John Johnson, Joy Newman/ David Schumeister, Sue Wagner |
-| Casting | Heidi Griffiths, Jordan Thaler |
-| Company Manager | Kim Sellon |
 | Executive Producer | Joey Parnes |
-| Press Representative | Candi Adams, Josh Ferri, Julie Danni |
 | Producer | Amy Nederlander, Broadway+Across+America, Cathy Chernoff, Cheryl Lachowicz, Debbie Bisno, Eva Price, JK Productions, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Jonathan First, MEP, Mallory Factor, Matthew &amp; Joseph Deitch, Merritt Forrest Baer, Stewart F. Lane/Bonnie Comley, Terry Allen Kramer, The Araca Group, The Public Theater, The Shubert Organization, Universal Theatrical Group |
-| Website Design/New Media Marketing | Art Meets Commerce |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Christina Huschle |
 | associate producer | SD Wagner |
-| casting | Jordan Thaler |
-| company manager | Kim Sellon |
 | executive producer | Joey Parnes |
-| press representative | Candi Adams |
 | producer | Jeffrey Richards |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Christina Huschle |
 | Assistant Stage Manager | Vanessa M. Coakley |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Kim Sellon |
+| Press Representative | Candi Adams, Josh Ferri, Julie Danni |
 | Production Stage Manager | Stephen M Kaus |
 | Second Assistant Stage Manager | Sean M Thorne |
 | Stage Manager | David Sugarman |
+| Website Design/New Media Marketing | Art Meets Commerce |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Christina Huschle |
+| casting | Jordan Thaler |
+| company manager | Kim Sellon |
+| press representative | Candi Adams |
 | production stage manager | Stephen M Kaus |
 | stage manager | David Sugarman |
 

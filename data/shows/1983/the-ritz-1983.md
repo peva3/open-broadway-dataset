@@ -220,12 +220,21 @@ people:
       name: "Bavar &amp; Culver Productions"
       person_id: "pbp-bavarampculverproductions"
   crew:
+    - role: "press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "production stage manager"
       name: "TL Boston"
       person_id: "102893"
     - role: "Production Stage Manager"
       name: "TL Boston"
       person_id: "102893"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Press Representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -382,9 +391,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Peter Cromarty, Shirley Herz |
 | Producer | Bavar &amp; Culver Productions |
-| press representative | Shirley Herz |
 | producer | Bavar +Culver Productions |
 | producer (in association with) | James R Cunningham |
 
@@ -392,7 +399,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Peter Cromarty, Shirley Herz |
 | Production Stage Manager | TL Boston |
+| press representative | Shirley Herz |
 | production stage manager | TL Boston |
 
 ## Orchestra

@@ -112,6 +112,9 @@ people:
     - role: "Production Stage Manager"
       name: "Brooke Allen"
       person_id: "13065"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -253,7 +256,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Patricia Flynn Peale |
 | producer | Patricia Flynn Peale |
 
@@ -261,6 +263,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Brooke Allen |
 
 ## Orchestra

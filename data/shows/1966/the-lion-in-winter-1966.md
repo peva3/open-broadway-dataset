@@ -192,9 +192,21 @@ people:
       name: "Alan King"
       person_id: "1859"
   crew:
+    - role: "assistant general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "production manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "casting consultant"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - role: "stage manager"
       name: "Roger Johnson Jr."
       person_id: "95402"
@@ -210,6 +222,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ty McConnell"
       person_id: "106334"
+    - role: "General Manager"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Assistant General Manager"
+      name: "R. Tyler Gatchell, Jr."
+      person_id: "pbp-rtylergatchelljr"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Press Representative"
+      name: "Ruth Cage"
+      person_id: "97082"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -390,25 +423,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Assistant General Manager | R. Tyler Gatchell, Jr. |
-| General Manager | Emanuel Azenberg |
-| Press Representative | Frank Goodman, Martin Shwartz, Ruth Cage |
 | Producer | Alan King, Emanuel Azenberg, Eugene V Wolsk, Walter A Hyman |
-| advertising | Fred Golden |
-| assistant general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting consultant | Michael Shurtleff |
-| press representative | Martin Shwartz |
 | producer | Eugene V Wolsk |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Assistant General Manager | R. Tyler Gatchell, Jr. |
 | Assistant Stage Manager | Ty McConnell |
+| General Manager | Emanuel Azenberg |
+| Press Representative | Frank Goodman, Martin Shwartz, Ruth Cage |
 | Production Manager | Jose Véga |
 | Stage Manager | Roger Johnson Jr. |
+| advertising | Fred Golden |
+| assistant general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Ty McConnell |
+| casting consultant | Michael Shurtleff |
+| press representative | Martin Shwartz |
 | production manager | Jose Véga |
 | stage manager | Roger Johnson Jr. |
 

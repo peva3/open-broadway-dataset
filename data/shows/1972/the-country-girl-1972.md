@@ -190,9 +190,18 @@ people:
     - role: "stage manager"
       name: "Alan Leichtling"
       person_id: "1863"
+    - role: "press representative"
+      name: "Leonard Traube"
+      person_id: "66465"
     - role: "Stage Manager"
       name: "Alan Leichtling"
       person_id: "1863"
+    - role: "Press Representative"
+      name: "Michael O'Shea"
+      person_id: "79027"
+    - role: "Press Representative"
+      name: "Lenny Traube"
+      person_id: "65982"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -364,9 +373,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lenny Traube, Michael O'Shea |
 | Producer | Roger L Stevens |
-| press representative | Leonard Traube |
 | producer | Roger L Stevens |
 | producer (in association with) | Hugh O'Brien |
 
@@ -374,7 +381,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lenny Traube, Michael O'Shea |
 | Stage Manager | Alan Leichtling |
+| press representative | Leonard Traube |
 | stage manager | Alan Leichtling |
 
 ## Orchestra

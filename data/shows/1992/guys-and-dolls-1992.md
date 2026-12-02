@@ -907,15 +907,30 @@ people:
       name: "David B. Brode"
       person_id: "pbp-davidbbrode"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Clifford Schwartz"
       person_id: "19112"
     - role: "assistant stage manager"
       name: "Joe Deer"
       person_id: "56291"
+    - role: "casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "company manager"
+      name: "Marcia Goldberg"
+      person_id: "72150"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "production stage manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -934,6 +949,21 @@ people:
     - role: "First Assistant Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "Company Manager"
+      name: "Marcia Goldberg"
+      person_id: "72150"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Clifford Schwartz"
       person_id: "19112"
@@ -2478,34 +2508,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | David B. Brode, Playhouse Square Center |
-| Casting | Johnson Liff Associates |
-| Company Manager | Marcia Goldberg |
 | Executive Producer | David, Strong, Warner, Inc. |
-| Marketing Consultant | Margery Singer |
-| Press Representative | Aperture Public Relations |
 | Producer | Jujamcyn Theaters, Kardana Productions, TV Asahi, The John F. Kennedy Center for the Performing Arts, The+Dodgers |
 | Producer, Kardana Productions | John N. Hart Jr. |
-| advertising | Inc. Serino Coyne |
 | associate producer | Playhouse Square Center |
-| casting | Johnson Liff  Zerman |
-| company manager | Marcia Goldberg |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing consultant | Margery Singer |
-| press representative | Boneau  Bryan Brown |
 | producer | Kardana Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | David O'Brien, Joe Deer, Terrence J Witter |
+| Casting | Johnson Liff Associates |
+| Company Manager | Marcia Goldberg |
 | First Assistant Stage Manager | Frank Marino |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Aperture Public Relations |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Clifford Schwartz, Steven Beckler |
 | Stage Manager | Clifford Schwartz, Debora F Porazzi |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Joe Deer |
+| casting | Johnson Liff  Zerman |
+| company manager | Marcia Goldberg |
+| marketing consultant | Margery Singer |
+| press representative | Boneau  Bryan Brown |
 | production manager | Peter Fulbright |
 | production stage manager | Steven Beckler |
 | stage manager | Clifford Schwartz |

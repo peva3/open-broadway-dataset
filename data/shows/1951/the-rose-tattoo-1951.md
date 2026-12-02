@@ -253,12 +253,30 @@ people:
     - role: "stage manager"
       name: "Albert Lipton"
       person_id: "2148"
+    - role: "general manager"
+      name: "John Yorke"
+      person_id: "58876"
+    - role: "press assistant"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "press representative"
+      name: "Wolfe Kaufman"
+      person_id: "112078"
     - role: "Stage Manager"
       name: "Ralph De Launey"
       person_id: "pbp-ralphdelauney"
+    - role: "General Manager"
+      name: "John Yorke"
+      person_id: "58876"
+    - role: "Press Representative"
+      name: "Wolfe Kaufman"
+      person_id: "112078"
     - role: "Stage Manager"
       name: "Albert Lipton"
       person_id: "2148"
+    - role: "Press Assistant"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra:
     - instrument: "conductor and harpist"
       performer: "Nettie Druzinsky"
@@ -540,20 +558,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | John Yorke |
-| Press Assistant | Merle Debuskey |
-| Press Representative | Wolfe Kaufman |
 | Producer | Cheryl Crawford |
-| general manager | John Yorke |
-| press assistant | Merle Debuskey |
-| press representative | Wolfe Kaufman |
 | producer | Cheryl Crawford |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | John Yorke |
+| Press Assistant | Merle Debuskey |
+| Press Representative | Wolfe Kaufman |
 | Stage Manager | Albert Lipton, Ralph De Launey |
+| general manager | John Yorke |
+| press assistant | Merle Debuskey |
+| press representative | Wolfe Kaufman |
 | stage manager | Albert Lipton |
 
 ## Orchestra

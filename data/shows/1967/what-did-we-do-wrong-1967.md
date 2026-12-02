@@ -198,12 +198,18 @@ people:
       name: "Donald Flamm"
       person_id: "24239"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Herman Magidson"
       person_id: "46818"
     - role: "Production Stage Manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "Press Representative"
+      name: "Bill Doll &amp; Company, Inc."
+      person_id: "pbp-billdollampcompanyinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -357,16 +363,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Paul Jacobson |
-| Press Representative | Bill Doll &amp; Company, Inc. |
 | Producer | Donald Flamm, Michael Myerberg |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Michael Myerberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll &amp; Company, Inc. |
 | Production Stage Manager | Herman Magidson |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Herman Magidson |
 
 ## Orchestra

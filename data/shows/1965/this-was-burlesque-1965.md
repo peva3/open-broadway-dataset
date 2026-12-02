@@ -276,12 +276,18 @@ people:
       name: "Michael P Iannucci"
       person_id: "79037"
   crew:
+    - role: "press representative"
+      name: "Lenny Traube"
+      person_id: "65982"
     - role: "stage manager"
       name: "Paul Morokoff"
       person_id: "87853"
     - role: "Stage Manager"
       name: "Paul Morokoff"
       person_id: "87853"
+    - role: "Press Representative"
+      name: "Lenny Traube"
+      person_id: "65982"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -436,16 +442,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lenny Traube |
 | Producer | Michael P Iannucci |
-| press representative | Lenny Traube |
 | producer | Michael P Iannucci |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lenny Traube |
 | Stage Manager | Paul Morokoff |
+| press representative | Lenny Traube |
 | stage manager | Paul Morokoff |
 
 ## Orchestra

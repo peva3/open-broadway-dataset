@@ -594,6 +594,12 @@ people:
       name: "Robert Sher &amp; Yeoburn"
       person_id: "pbp-robertsherampyeoburn"
   crew:
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "Casting"
+      name: "Kristian Charbonier"
+      person_id: "pbp-kristiancharbonier"
     - role: "Production Stage Manager"
       name: "Johnny Milani"
       person_id: "58959"
@@ -609,6 +615,51 @@ people:
     - role: "Production Properties Maestro"
       name: "Christopher M. Pantuso"
       person_id: "pbp-christophermpantuso"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "General Manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
+    - role: "Associate General Manager"
+      name: "Kathy Kim"
+      person_id: "pbp-kathykim"
+    - role: "Assistant General Manager"
+      name: "Adam First"
+      person_id: "pbp-adamfirst"
+    - role: "Company Manager"
+      name: "Tyler Siems"
+      person_id: "pbp-tylersiems"
+    - role: "Associate Company Manager"
+      name: "Rachel Roberson"
+      person_id: "pbp-rachelroberson"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Nina Chae-Gordon"
+      person_id: "pbp-ninachaegordon"
+    - role: "Press Representative"
+      name: "Colleen Dunn"
+      person_id: "19354"
+    - role: "Advertising, Marketing, Social Media"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Marketing Supervision"
+      name: "Brand Nexus"
+      person_id: "pbp-brandnexus"
+    - role: "Marketing Supervision"
+      name: "Michele Groner"
+      person_id: "pbp-michelegroner"
     - role: "Production Stage Manager"
       name: "Jillian M Oliver"
       person_id: "55426"
@@ -1133,25 +1184,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising, Marketing, Social Media | SpotCo |
-| Assistant General Manager | Adam First |
-| Associate Company Manager | Rachel Roberson |
-| Associate General Manager | Kathy Kim |
-| Casting | Bernard Telsey, Kristian Charbonier |
 | Co-Producer | 42nd.Club, Adam Zell, Amanda Lee, Andrew Paradis, Arlene Scanlan, Bill and Sally Martin, Boardman Cannova Productions, Cue to Cue Productions, DMQR Productions, Dean Moravis, Fakston Productions, Fern Kershon, Griffin Dohr, Heni Koenigsberg/Michelle Riley, Hunter Johnson, Ilona Rozwadowska-Cantor, Independent Presenters Network, Invisible Wall Productions, Iris Smith, Jamie deRoy, Janet and Marvin Rosen, Jeffrey Finn, Jeffrey Grove, Jennifer Hudson, Jim Kierstead, John Gore Organization, Jonathan and Rae Corr, Ken Davenport, Lake Cohen Productions, Lamar Richardson, Marc David Levine, Marc Shaiman and Scott Wittman, Mary Maggio, Matt &amp; Susan Blank, May Shuman, Michael B. Cox, Michael Patrick, Michael Saperstein, Nederlander Presentations Inc, Nick Padgett, No Guarantees Productions, Paris Keena, Paul Gavriani, Phil Kenny &amp; Wendy Federman, Richard D. Batchelder, Jr., Robert Sher &amp; Yeoburn, Robin Gorman Newman, Rothrockin' Productions, Roy Furman, Sanford Robertson, Scott Abrams, Scott H. Mauro, Stephanie P McClelland, Sue Gilad &amp; Larry Rogowsky, The Broadway Investor's Club, The Shubert Organization, Willette &amp; Manny Klausner, Witzend Productions |
-| Company Manager | Tyler Siems |
-| Digital Marketing | Situation Interactive |
-| General Manager | 101 Productions, Ltd., Marshall B Purdy |
-| General Press Representative | Polk &amp; Co. |
-| Marketing Supervision | Brand Nexus, Michele Groner |
-| Press Representative | Colgan McNeil, Colleen Dunn, Matt Polk, Nina Chae-Gordon |
 | Producer | Neil Meron, Robert Greenblatt, Steven Spielberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising, Marketing, Social Media | SpotCo |
+| Assistant General Manager | Adam First |
 | Assistant Stage Manager | Adriana Guerrero, Brian Lynn, Matt J. Bur |
+| Associate Company Manager | Rachel Roberson |
+| Associate General Manager | Kathy Kim |
+| Casting | Bernard Telsey, Kristian Charbonier |
+| Company Manager | Tyler Siems |
+| Digital Marketing | Situation Interactive |
+| General Manager | 101 Productions, Ltd., Marshall B Purdy |
+| General Press Representative | Polk &amp; Co. |
+| Marketing Supervision | Brand Nexus, Michele Groner |
+| Press Representative | Colgan McNeil, Colleen Dunn, Matt Polk, Nina Chae-Gordon |
 | Production Properties Maestro | Christopher M. Pantuso |
 | Production Stage Manager | Jillian M Oliver, Johnny Milani |
 | Stage Manager | Jillian M Oliver, Matt J. Bur |

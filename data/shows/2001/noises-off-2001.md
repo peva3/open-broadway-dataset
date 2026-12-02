@@ -341,18 +341,72 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "company manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "associate general manager"
+      name: "David Auster"
+      person_id: "21510"
     - role: "production stage manager"
       name: "David O'Brien"
       person_id: "22110"
+    - role: "casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
     - role: "Stage Manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Associate General Manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "Company Manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Associate Company Manager"
+      name: "Stuart Levy"
+      person_id: "101849"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -917,26 +971,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Stuart Levy |
-| Associate General Manager | David Auster |
 | Associate Producer | ICT Productions, Pre-Eminence Ltd. |
-| Casting | Jim Carnahan |
-| Company Manager | Barbara Crompton |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Barlow Hartman |
-| Marketing | TMG - The Marketing Group |
 | Original Producer | National Theatre |
-| Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
 | Producer | ACT Productions, ATG Entertainment, Dede Harris, Morton Swinsky, Nederlander Presentations Inc, USA OSTAR Theatricals, Waxman Williams Entertainment |
-| advertising | Inc. Spotco |
-| associate general manager | David Auster |
 | associate producer | ICT Productions |
-| casting | Jim Carnahan |
-| company manager | Barbara Crompton |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Barlow Hartman Public Relations |
 | producer | USA OSTAR Theatricals |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -944,8 +982,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Stuart Levy |
+| Associate General Manager | David Auster |
+| Casting | Jim Carnahan |
+| Company Manager | Barbara Crompton |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Barlow Hartman |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Stage Manager | David O'Brien |
 | Stage Manager | Allison Sommers |
+| advertising | Inc. Spotco |
+| associate general manager | David Auster |
+| casting | Jim Carnahan |
+| company manager | Barbara Crompton |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | David O'Brien |
 | stage manager | Allison Sommers |
 

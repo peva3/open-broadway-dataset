@@ -195,9 +195,24 @@ people:
     - role: "stage manager"
       name: "Cledge Roberts"
       person_id: "18949"
+    - role: "press representative"
+      name: "Howard Newman"
+      person_id: "47494"
+    - role: "company manager"
+      name: "William Croucher"
+      person_id: "110447"
     - role: "Stage Manager"
       name: "Cledge Roberts"
       person_id: "18949"
+    - role: "Company Manager"
+      name: "William Croucher"
+      person_id: "110447"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -347,18 +362,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William Croucher |
-| Press Representative | Howard Newman, Richard Maney |
 | Producer | Robert Reud |
-| company manager | William Croucher |
-| press representative | Howard Newman |
 | producer | Robert Reud |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William Croucher |
+| Press Representative | Howard Newman, Richard Maney |
 | Stage Manager | Cledge Roberts |
+| company manager | William Croucher |
+| press representative | Howard Newman |
 | stage manager | Cledge Roberts |
 
 ## Orchestra

@@ -542,18 +542,33 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "lct general manager"
+      name: "Adam Siegel"
+      person_id: "824"
     - role: "assistant stage manager"
       name: "Elizabeth Miller"
       person_id: "29680"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "assistant company manager"
+      name: "Jessica Perlmeter Cochrane"
+      person_id: "55195"
+    - role: "company manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
     - role: "stage manager"
       name: "Michael McGoff"
       person_id: "78968"
     - role: "associate production manager"
       name: "Paul Smithyman"
       person_id: "87999"
+    - role: "lct general press agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -563,6 +578,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Elizabeth Miller"
       person_id: "29680"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "LCT Associate General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Assistant Company Manager"
+      name: "Jessica Perlmeter Cochrane"
+      person_id: "55195"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -828,30 +861,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Jessica Perlmeter Cochrane |
-| Company Manager | Matthew Markoff |
-| LCT Associate General Manager | Jessica Niebanck |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi |
 | Producer | Lincoln Center Theater |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Jessica Perlmeter Cochrane |
-| company manager | Matthew Markoff |
-| lct general manager | Adam Siegel |
-| lct general press agent | Philip Rinaldi |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jessica Perlmeter Cochrane |
 | Assistant Stage Manager | Elizabeth Miller |
+| Company Manager | Matthew Markoff |
+| LCT Associate General Manager | Jessica Niebanck |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Michael McGoff |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Jessica Perlmeter Cochrane |
 | assistant stage manager | Elizabeth Miller |
 | associate production manager | Paul Smithyman |
+| company manager | Matthew Markoff |
+| lct general manager | Adam Siegel |
+| lct general press agent | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
 | stage manager | Michael McGoff |
 

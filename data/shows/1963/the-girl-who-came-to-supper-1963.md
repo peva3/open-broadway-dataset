@@ -524,6 +524,9 @@ people:
     - role: "stage manager"
       name: "Jerry Adler"
       person_id: "54877"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "production stage manager"
       name: "Samuel Liff"
       person_id: "98381"
@@ -533,6 +536,12 @@ people:
     - role: "Stage Manager"
       name: "Jerry Adler"
       person_id: "54877"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -779,17 +788,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Martin Shwartz, Richard Maney |
 | Producer | Herman Levin |
-| press representative | Martin Shwartz |
 | producer | Herman Levin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Samuel Liff |
 | Stage Manager | Jerry Adler |
+| press representative | Martin Shwartz |
 | production stage manager | Samuel Liff |
 | stage manager | Jerry Adler |
 

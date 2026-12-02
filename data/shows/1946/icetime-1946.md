@@ -573,6 +573,15 @@ people:
       name: "Arthur M Wirtz"
       person_id: "7161"
   crew:
+    - role: "Company Manager"
+      name: "John Berger"
+      person_id: "pbp-johnberger"
+    - role: "Press Representative"
+      name: "J. L. Roberts"
+      person_id: "pbp-jlroberts"
+    - role: "Press Representative"
+      name: "S. J. Brody"
+      person_id: "pbp-sjbrody"
     - role: "Stage Manager"
       name: "Burton McEvilly"
       person_id: "13582"
@@ -777,14 +786,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John Berger |
-| Press Representative | J. L. Roberts, S. J. Brody |
 | Producer | Arthur M Wirtz, Sonja Henie |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John Berger |
+| Press Representative | J. L. Roberts, S. J. Brody |
 | Stage Manager | Burton McEvilly |
 
 ## Orchestra

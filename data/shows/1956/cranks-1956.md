@@ -112,9 +112,30 @@ people:
     - role: "stage manager"
       name: "Jack Woods"
       person_id: "50765"
+    - role: "press representative"
+      name: "Michel Mok"
+      person_id: "79358"
     - role: "Stage Manager"
       name: "Jack Woods"
       person_id: "50765"
+    - role: "General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Company Manager"
+      name: "Joseph Cohne"
+      person_id: "59493"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
   orchestra:
     - instrument: "harp"
       performer: "Asunta Dell'Aquila"
@@ -289,18 +310,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Joseph Cohne |
-| General Manager | Richard Horner |
-| Press Representative | Lila Glaser King, Martin Shwartz, Michel Mok, Richard Maney |
 | Producer | John Krimsky, Richard Carlton |
-| press representative | Michel Mok |
 | producer | John Krimsky |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph Cohne |
+| General Manager | Richard Horner |
+| Press Representative | Lila Glaser King, Martin Shwartz, Michel Mok, Richard Maney |
 | Stage Manager | Jack Woods |
+| press representative | Michel Mok |
 | stage manager | Jack Woods |
 
 ## Orchestra

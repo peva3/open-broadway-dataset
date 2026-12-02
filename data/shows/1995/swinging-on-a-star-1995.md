@@ -346,15 +346,30 @@ people:
       name: "George Street Playhouse"
       person_id: "pbp-georgestreetplayhouse"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Daniel S Rosokoff"
       person_id: "21055"
+    - role: "general press representative"
+      name: "Keith Sherman +Associates"
+      person_id: "63022"
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "company manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
     - role: "stage manager"
       name: "R Wade Jackson"
       person_id: "90763"
+    - role: "press associate"
+      name: "Stuart Ginsberg"
+      person_id: "101832"
+    - role: "casting"
+      name: "Tim Sutton"
+      person_id: "105003"
     - role: "Production Stage Manager"
       name: "Mary Porter Hall"
       person_id: "76188"
@@ -364,6 +379,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Daniel S Rosokoff"
       person_id: "21055"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "Casting"
+      name: "Tim Sutton"
+      person_id: "105003"
+    - role: "General Manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "Company Manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "General Press Representative"
+      name: "Keith Sherman &amp; Associates"
+      person_id: "pbp-keithshermanampassociates"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Stuart Ginsberg"
+      person_id: "101832"
+    - role: "Advertising"
+      name: "Nappi / Eliran / Murphy, Ltd."
+      person_id: "pbp-nappieliranmurphyltd"
   orchestra:
     - instrument: "Piano"
       performer: "Barry Levitt"
@@ -746,21 +785,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran / Murphy, Ltd. |
 | Associate Producer | David A Rocker, Eleanor Gimon |
-| Casting | Pat McCorkle, Tim Sutton |
-| Company Manager | Peter Bogyo |
-| General Manager | Paul B Berkowsky |
-| General Press Representative | Keith Sherman &amp; Associates |
 | Original Producer | George Street Playhouse |
-| Press Representative | Jim Byk, Stuart Ginsberg |
 | Producer | Angels of the Arts, Mary Burke Kramer, Paul B Berkowsky, Richard Seader |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | David A Rocker |
-| casting | Tim Sutton |
-| company manager | Peter Bogyo |
-| general press representative | Keith Sherman +Associates |
-| press associate | Stuart Ginsberg |
 | producer | Richard Seader |
 | producer (in association with) | Howard A Tullman, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -769,10 +797,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
 | Assistant Stage Manager | Daniel S Rosokoff |
+| Casting | Pat McCorkle, Tim Sutton |
+| Company Manager | Peter Bogyo |
+| General Manager | Paul B Berkowsky |
+| General Press Representative | Keith Sherman &amp; Associates |
+| Press Representative | Jim Byk, Stuart Ginsberg |
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | R Wade Jackson |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Daniel S Rosokoff |
+| casting | Tim Sutton |
+| company manager | Peter Bogyo |
+| general press representative | Keith Sherman +Associates |
+| press associate | Stuart Ginsberg |
 | production stage manager | Mary Porter Hall |
 | stage manager | R Wade Jackson |
 

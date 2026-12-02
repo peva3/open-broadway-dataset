@@ -241,9 +241,27 @@ people:
       name: "ZenDog Productions"
       person_id: "pbp-zendogproductions"
   crew:
+    - role: "general manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "associate press representative"
+      name: "Eric Sanders"
+      person_id: "31241"
+    - role: "press representative"
+      name: "Irene Gandy"
+      person_id: "48451"
     - role: "assistant stage manager"
       name: "Jill Cordle"
       person_id: "55376"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
@@ -253,6 +271,24 @@ people:
     - role: "Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -834,18 +870,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Bernard Telsey |
-| Company Manager | Bruce Klinger |
-| General Manager | Albert Poland |
-| Press Representative | Irene Gandy, Jeffrey Richards Associates |
 | Producer | Barry Weisbord, Bob Boyett, JAM Theatricals, Jane Bergère, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Morton Swinsky, Ostar Productions, Philip Lacerte, Ronald Frankel, Stephanie P McClelland, ZenDog Productions |
-| advertising | Inc. Spotco |
-| associate press representative | Eric Sanders |
-| casting | Bernard Telsey |
-| company manager | Bruce Klinger |
-| general manager | Albert Poland |
-| press representative | Irene Gandy |
 | producer | Barry Weisbord |
 | producer (by special arrangement with ) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangment) | Roundabout Theatre Company |
@@ -854,9 +879,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Bernard Telsey |
+| Company Manager | Bruce Klinger |
+| General Manager | Albert Poland |
+| Press Representative | Irene Gandy, Jeffrey Richards Associates |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Jill Cordle |
+| advertising | Inc. Spotco |
 | assistant stage manager | Jill Cordle |
+| associate press representative | Eric Sanders |
+| casting | Bernard Telsey |
+| company manager | Bruce Klinger |
+| general manager | Albert Poland |
+| press representative | Irene Gandy |
 | production stage manager | William Joseph Barnes |
 
 ## Orchestra

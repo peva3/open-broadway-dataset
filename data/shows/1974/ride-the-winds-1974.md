@@ -225,12 +225,18 @@ people:
       name: "Bill Tchakirides"
       person_id: "pbp-billtchakirides"
   crew:
+    - role: "general manager"
+      name: "David Wyler"
+      person_id: "22438"
     - role: "assistant stage manager"
       name: "Nate Barnett"
       person_id: "83883"
     - role: "stage manager"
       name: "SL Smith"
       person_id: "97726"
+    - role: "press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "production stage manager"
       name: "Victor Straus"
       person_id: "107248"
@@ -243,6 +249,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nate Barnett"
       person_id: "83883"
+    - role: "General Manager"
+      name: "David Wyler"
+      person_id: "22438"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -393,11 +405,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | David Wyler |
-| Press Representative | Shirley Herz |
 | Producer | Berta Walker, Bill Tchakirides |
-| general manager | David Wyler |
-| press representative | Shirley Herz |
 | producer | Berta Walker |
 
 ## Stage Crew
@@ -405,9 +413,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Nate Barnett |
+| General Manager | David Wyler |
+| Press Representative | Shirley Herz |
 | Production Stage Manager | Victor Straus |
 | Stage Manager | SL Smith |
 | assistant stage manager | Nate Barnett |
+| general manager | David Wyler |
+| press representative | Shirley Herz |
 | production stage manager | Victor Straus |
 | stage manager | SL Smith |
 

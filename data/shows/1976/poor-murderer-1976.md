@@ -286,6 +286,24 @@ people:
     - role: "stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "general press representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "press representative"
+      name: "Louis Sica"
+      person_id: "69266"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "company manager"
+      name: "Milton Moss"
+      person_id: "80111"
     - role: "assistant stage manager"
       name: "Timothy Farmer"
       person_id: "105053"
@@ -298,6 +316,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Timothy Farmer"
       person_id: "105053"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Company Manager"
+      name: "Milton Moss"
+      person_id: "80111"
+    - role: "Press"
+      name: "John Springer"
+      person_id: "58588"
+    - role: "Press Representative"
+      name: "Louis Sica"
+      person_id: "69266"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -460,20 +499,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
-| Casting | Johnson Liff Associates |
-| Company Manager | Milton Moss |
-| General Manager | Max Allentuck |
-| Press | John Springer |
-| Press Representative | Louis Sica |
 | Producer | John Bloomgarden, Ken Marsolais, Kermit Bloomgarden |
-| advertising | Matthew Serino |
 | assistant to the producer | Noel Gilmore |
-| casting | Johnson Liff Associates |
-| company manager | Milton Moss |
-| general manager | Max Allentuck |
-| general press representative | John Springer Associates |
-| press representative | Louis Sica |
 | producer | Ken Marsolais |
 | producer (in association with) | Don Mark Enterprises |
 
@@ -481,10 +508,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Timothy Farmer |
+| Casting | Johnson Liff Associates |
+| Company Manager | Milton Moss |
+| General Manager | Max Allentuck |
+| Press | John Springer |
+| Press Representative | Louis Sica |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Harry Young |
+| advertising | Matthew Serino |
 | assistant stage manager | Timothy Farmer |
+| casting | Johnson Liff Associates |
+| company manager | Milton Moss |
+| general manager | Max Allentuck |
+| general press representative | John Springer Associates |
+| press representative | Louis Sica |
 | production stage manager | Frederic de Wilde |
 | stage manager | Harry Young |
 

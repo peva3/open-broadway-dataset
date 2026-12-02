@@ -483,6 +483,15 @@ people:
       name: "Dana Sherman"
       person_id: "20810"
   crew:
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Merri Sugarman"
+      person_id: "78282"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
@@ -492,6 +501,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andrea Cibelli"
       person_id: "pbp-andreacibelli"
+    - role: "Company Manager"
+      name: "Miguel Ortiz"
+      person_id: "pbp-miguelortiz"
+    - role: "Associate Company Manager"
+      name: "Reeve Pierson"
+      person_id: "91963"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising/Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
     - role: "Production Stage Manager"
       name: "Michael Rico Cohen"
       person_id: "pbp-michaelricocohen"
@@ -501,6 +531,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joseph Heaton"
       person_id: "pbp-josephheaton"
+    - role: "Associate General Manager"
+      name: "Caitlyn Thomson"
+      person_id: "pbp-caitlynthomson"
+    - role: "Company Manager"
+      name: "Kimberly Shaw"
+      person_id: "63863"
   orchestra:
     - instrument: "Woodwinds"
       performer: "Kristy Norter"
@@ -1445,27 +1481,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | AKA |
-| Associate Company Manager | Reeve Pierson |
-| Associate General Manager | Caitlyn Thomson |
 | Associate Producer | Lauren Mitchell |
-| Casting | Merri Sugarman, The TRC Company |
-| Company Manager | Kimberly Shaw, Miguel Ortiz |
 | Executive Producer | Dana Sherman, Sally Campbell Morse |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Michelle Farabaugh, Susanne Tighe |
 | Producer | Evamere Entertainment, Grant Johnson, Jeffrey A. Sine, Neighborhood Films, Steven A. &amp; Alexandra Cohen, The+Dodgers, Tommy Mottola, Tribeca Productions |
 | associate producer | Todd Schmidt |
-| casting | Tara Rubin Casting |
 | producer | Cohen Private Ventures |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
 | Assistant Stage Manager | Andrea Cibelli, Joseph Heaton |
+| Associate Company Manager | Reeve Pierson |
+| Associate General Manager | Caitlyn Thomson |
+| Casting | Merri Sugarman, The TRC Company |
+| Company Manager | Kimberly Shaw, Miguel Ortiz |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Michelle Farabaugh, Susanne Tighe |
 | Production Stage Manager | Beverly Jenkins, Michael Rico Cohen |
 | Stage Manager | Michael Rico Cohen, Paul J Smith |
+| casting | Tara Rubin Casting |
 
 ## Orchestra
 

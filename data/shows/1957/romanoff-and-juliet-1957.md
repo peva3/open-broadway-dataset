@@ -168,9 +168,21 @@ people:
       name: "David Merrick"
       person_id: "22057"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "general press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "production stage manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "company manager"
+      name: "Vince McKnight"
+      person_id: "107382"
     - role: "stage manager"
       name: "Wood Romoff"
       person_id: "112099"
@@ -180,9 +192,42 @@ people:
     - role: "Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Paul Groll"
+      person_id: "87651"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Samuel Friedman"
+      person_id: "98338"
+    - role: "General Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "Stage Manager"
       name: "Wood Romoff"
       person_id: "112099"
+    - role: "Company Manager"
+      name: "Vince McKnight"
+      person_id: "107382"
+    - role: "Company Manager"
+      name: "Sam Font"
+      person_id: "pbp-samfont"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -396,24 +441,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Paul Groll, Sam Font, Vince McKnight |
-| General Manager | Jack Schlissel |
-| General Press Representative | Bob Ullman, Harvey B Sabinson, Samuel Friedman, Shirley Herz |
-| Press Representative | Bernard Simon, David Powers, Frank Goodman |
 | Producer | David Merrick |
 | assistant to the producer | David M Pelham |
-| company manager | Vince McKnight |
-| general manager | Jack Schlissel |
-| general press representative | Harvey B Sabinson |
-| press representative | Bernard Simon |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Paul Groll, Sam Font, Vince McKnight |
+| General Manager | Jack Schlissel |
+| General Press Representative | Bob Ullman, Harvey B Sabinson, Samuel Friedman, Shirley Herz |
+| Press Representative | Bernard Simon, David Powers, Frank Goodman |
 | Production Stage Manager | Joseph Olney |
 | Stage Manager | Ben Janney, Wood Romoff |
+| company manager | Vince McKnight |
+| general manager | Jack Schlissel |
+| general press representative | Harvey B Sabinson |
+| press representative | Bernard Simon |
 | production stage manager | Joseph Olney |
 | stage manager | Wood Romoff |
 

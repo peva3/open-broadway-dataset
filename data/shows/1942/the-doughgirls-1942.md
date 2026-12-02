@@ -332,18 +332,42 @@ people:
       name: "Max Gordon"
       person_id: "77337"
   crew:
+    - role: "general manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
     - role: "stage manager"
       name: "Bernard Hart"
       person_id: "9612"
+    - role: "press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
     - role: "assistant stage manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "advertising"
+      name: "Kenneth Gray"
+      person_id: "63347"
+    - role: "casting"
+      name: "Myra Hampton Streger"
+      person_id: "83130"
     - role: "Stage Manager"
       name: "Bernard Hart"
       person_id: "9612"
     - role: "Assistant Stage Manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "Casting"
+      name: "Myra Hampton Streger"
+      person_id: "83130"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "Advertising"
+      name: "Kenneth Gray"
+      person_id: "63347"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -544,24 +568,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Kenneth Gray |
-| Casting | Myra Hampton Streger |
-| General Manager | Ben A Boyar |
-| Press Representative | John Peter Toohey |
 | Producer | Max Gordon |
-| advertising | Kenneth Gray |
-| casting | Myra Hampton Streger |
-| general manager | Ben A Boyar |
-| press representative | John Peter Toohey |
 | producer | Max Gordon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Kenneth Gray |
 | Assistant Stage Manager | Joseph Olney |
+| Casting | Myra Hampton Streger |
+| General Manager | Ben A Boyar |
+| Press Representative | John Peter Toohey |
 | Stage Manager | Bernard Hart |
+| advertising | Kenneth Gray |
 | assistant stage manager | Joseph Olney |
+| casting | Myra Hampton Streger |
+| general manager | Ben A Boyar |
+| press representative | John Peter Toohey |
 | stage manager | Bernard Hart |
 
 ## Orchestra

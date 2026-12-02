@@ -207,6 +207,9 @@ people:
     - role: "Stage Manager"
       name: "Neil Havens"
       person_id: "84131"
+    - role: "General Press Representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -381,7 +384,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Samuel Lurie |
 | Producer | Oliver Smith, Roger L Stevens |
 | associate producer | Victor Samrock |
 | producer | Roger L Stevens |
@@ -390,6 +392,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Samuel Lurie |
 | Production Stage Manager | David Gray Jr. |
 | Stage Manager | Neil Havens |
 | production stage manager | David Gray Jr. |

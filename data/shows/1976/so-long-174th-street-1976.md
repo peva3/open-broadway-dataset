@@ -383,6 +383,9 @@ people:
       name: "Frederick Brisson"
       person_id: "36879"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Bryan Young"
       person_id: "13320"
@@ -575,7 +578,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Frederick Brisson |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Frederick Brisson |
 | producer (in association with) | The Harkness Organization |
 
@@ -585,6 +587,7 @@ No guest appearances recorded.
 | --- | --- |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Bryan Young |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mortimer Halpern |
 | stage manager | Bryan Young |
 

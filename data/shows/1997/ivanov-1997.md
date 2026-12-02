@@ -383,6 +383,18 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "company manager"
+      name: "Mala Mosher"
+      person_id: "71736"
+    - role: "general press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -392,6 +404,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Assistant General Manager"
+      name: "Andrew Flatt"
+      person_id: "4698"
+    - role: "Company Manager"
+      name: "Mala Yee Mosher"
+      person_id: "pbp-malayeemosher"
+    - role: "Assistant Company Manager"
+      name: "Gregory John D'Angelo"
+      person_id: "pbp-gregoryjohndangelo"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra:
     - instrument: "composer (incidental music - \"andante cantabile\" from string quartet # 1 in d)"
       performer: "Peter Ilyich Tchaikovsky"
@@ -738,27 +768,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Assistant Company Manager | Gregory John D'Angelo |
-| Assistant General Manager | Andrew Flatt |
-| Company Manager | Mala Yee Mosher |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Philip Rinaldi |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| company manager | Mala Mosher |
-| general press representative | Philip Rinaldi |
-| lct general manager | Steven C Callahan |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant Company Manager | Gregory John D'Angelo |
+| Assistant General Manager | Andrew Flatt |
 | Assistant Stage Manager | Deirdre McCrane |
+| Company Manager | Mala Yee Mosher |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Frank Hartenstein |
+| advertising | Russek Advertising |
 | assistant stage manager | Deirdre McCrane |
+| company manager | Mala Mosher |
+| general press representative | Philip Rinaldi |
+| lct general manager | Steven C Callahan |
 | lct production manager | Jeff Hamlin |
 | stage manager | Frank Hartenstein |
 

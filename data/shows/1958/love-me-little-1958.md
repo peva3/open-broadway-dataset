@@ -181,6 +181,9 @@ people:
     - role: "stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "production stage manager"
       name: "Mary Ellen Hecht"
       person_id: "75739"
@@ -196,6 +199,15 @@ people:
     - role: "Stage Manager"
       name: "Marc Vinson"
       person_id: "72066"
+    - role: "General Manager"
+      name: "Robert Alex Baron"
+      person_id: "93681"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -352,18 +364,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Robert Alex Baron |
-| Press Representative | Martin Shwartz, Richard Maney |
 | Producer | Alexander H Cohen |
-| press representative | Martin Shwartz |
 | producer | Alexander H Cohen |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Robert Alex Baron |
+| Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Mary Ellen Hecht |
 | Stage Manager | Edmund Roney, Leonard Patrick, Marc Vinson |
+| press representative | Martin Shwartz |
 | production stage manager | Mary Ellen Hecht |
 | stage manager | Leonard Patrick |
 

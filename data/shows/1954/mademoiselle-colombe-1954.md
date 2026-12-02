@@ -178,12 +178,18 @@ people:
       name: "Jay Julien"
       person_id: "53297"
   crew:
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
     - role: "assistant stage manager"
       name: "Joanne Taylor"
       person_id: "56142"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
@@ -196,6 +202,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joanne Taylor"
       person_id: "56142"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -335,11 +353,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Max Allentuck |
-| Press Representative | Harvey B Sabinson, Karl N Bernstein, Robert Ganshaw |
 | Producer | Jay Julien, Robert L Joseph |
-| general manager | Max Allentuck |
-| press representative | Harvey B Sabinson |
 | producer | Jay Julien |
 
 ## Stage Crew
@@ -347,8 +361,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edward Julien, Joanne Taylor, John Crawford |
+| General Manager | Max Allentuck |
+| Press Representative | Harvey B Sabinson, Karl N Bernstein, Robert Ganshaw |
 | Production Stage Manager | James S Gelb |
 | assistant stage manager | Joanne Taylor |
+| general manager | Max Allentuck |
+| press representative | Harvey B Sabinson |
 | production stage manager | James Gelb |
 
 ## Orchestra

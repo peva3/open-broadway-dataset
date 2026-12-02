@@ -524,12 +524,30 @@ people:
     - role: "stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
+    - role: "general manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "casting"
+      name: "Lynda Watson"
+      person_id: "70383"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "assistant stage manager"
       name: "Sherry Lambert"
       person_id: "99822"
     - role: "production stage manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
+    - role: "assistant to general manager"
+      name: "Steven Suskin"
+      person_id: "101717"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -539,6 +557,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sherry Lambert"
       person_id: "99822"
+    - role: "Casting"
+      name: "Lynda Watson"
+      person_id: "70383"
+    - role: "General Manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1117,28 +1153,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
-| Casting | Lynda Watson |
-| General Manager | Helen Richards |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Leo Stern |
 | Producer | Gloria Hope Sher, Louis K Sher, Philip Rose |
-| advertising | Matthew Serino |
-| assistant to general manager | Steven Suskin |
-| casting | Lynda Watson |
-| general manager | Helen Richards |
-| general press representative | Merle Debuskey |
-| press representative | Leo Stern |
 | producer | Gloria Sher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Sherry Lambert |
+| Casting | Lynda Watson |
+| General Manager | Helen Richards |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
+| advertising | Matthew Serino |
 | assistant stage manager | Sherry Lambert |
+| assistant to general manager | Steven Suskin |
+| casting | Lynda Watson |
+| general manager | Helen Richards |
+| general press representative | Merle Debuskey |
+| press representative | Leo Stern |
 | production stage manager | Steve Zweigbaum |
 | stage manager | Arturo E Porazzi |
 

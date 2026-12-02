@@ -234,18 +234,60 @@ people:
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "David Caine"
       person_id: "21590"
+    - role: "mtc casting"
+      name: "Deborah Brown"
+      person_id: "22665"
     - role: "production stage manager"
       name: "James Pentecost"
       person_id: "52023"
+    - role: "assistant company manager"
+      name: "Mary Kelley"
+      person_id: "75952"
+    - role: "company manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
+    - role: "casting"
+      name: "Shirley Rich"
+      person_id: "99948"
     - role: "Production Stage Manager"
       name: "James Pentecost"
       person_id: "52023"
     - role: "Assistant Stage Manager"
       name: "David Caine"
       person_id: "21590"
+    - role: "Casting"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "MTC Casting"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Company Manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
+    - role: "Assistant Company Manager"
+      name: "Mary Kelley"
+      person_id: "75952"
+    - role: "General Press Representative"
+      name: "Hunt / Pucci Associates"
+      person_id: "pbp-huntpucciassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -381,7 +423,7 @@ awards:
     result: "nominated"
     recipient: "Mary Beth Hurt"
     recipient_type: "person"
-    person_id: "76384"
+    person_id: "75596"
     productions:
       - "Crimes of the Heart"
     production_ids:
@@ -594,33 +636,33 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Assistant Company Manager | Mary Kelley |
 | Associate Producer | Ethel Watt |
-| Casting | Shirley Rich |
-| Company Manager | Sam Pagliaro |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| General Press Representative | Hunt / Pucci Associates |
-| MTC Casting | Deborah Brown |
 | Producer | Francine LeFrak, Martin Richards, Mary Lea Johnson, Warner Theatre Productions, Inc. |
 | Producer of the New York Premiere in 1980 | Manhattan+Theatre+Club |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | Mary Kelley |
 | associate producer | Ethel Watt |
-| casting | Shirley Rich |
-| company manager | Sam Pagliaro |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| mtc casting | Deborah Brown |
 | producer | Martin Richards |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Mary Kelley |
 | Assistant Stage Manager | David Caine |
+| Casting | Shirley Rich |
+| Company Manager | Sam Pagliaro |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Hunt / Pucci Associates |
+| MTC Casting | Deborah Brown |
 | Production Stage Manager | James Pentecost |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | Mary Kelley |
 | assistant stage manager | David Caine |
+| casting | Shirley Rich |
+| company manager | Sam Pagliaro |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| mtc casting | Deborah Brown |
 | production stage manager | James Pentecost |
 
 ## Orchestra

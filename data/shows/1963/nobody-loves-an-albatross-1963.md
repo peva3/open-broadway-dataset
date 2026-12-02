@@ -209,12 +209,21 @@ people:
     - role: "production stage manager"
       name: "Leonard Auerbach"
       person_id: "66337"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Leonard Auerbach"
       person_id: "66337"
     - role: "Stage Manager"
       name: "Joseph Bernard"
       person_id: "59422"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -386,17 +395,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Producer | Elliot Martin, Philip Rose |
-| press representative | Seymour Krawitz |
 | producer | Philip Rose |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Leonard Auerbach |
 | Stage Manager | Joseph Bernard |
+| press representative | Seymour Krawitz |
 | production stage manager | Leonard Auerbach |
 | stage manager | Joseph Bernard |
 

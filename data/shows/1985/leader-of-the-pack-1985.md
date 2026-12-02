@@ -439,12 +439,30 @@ people:
       name: "Richard M Kagan"
       person_id: "92938"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
     - role: "assistant stage manager"
       name: "Christopher Gregory"
       person_id: "18083"
+    - role: "general press representative"
+      name: "Cindy Valk"
+      person_id: "18271"
+    - role: "business manager"
+      name: "Daniel Kearns"
+      person_id: "20964"
     - role: "stage manager"
       name: "Kenneth Hanson"
       person_id: "63352"
+    - role: "company manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
@@ -457,6 +475,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Christopher Gregory"
       person_id: "18083"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Company Manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "Business Manager"
+      name: "Daniel F Kearns"
+      person_id: "20913"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "Cindy Valk"
+      person_id: "18271"
+    - role: "General Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "General Press Representative"
+      name: "Keith Sherman"
+      person_id: "63021"
+    - role: "Advertising"
+      name: "Ash / LeDonne / Fisher"
+      person_id: "pbp-ashledonnefisher"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -706,29 +757,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash / LeDonne / Fisher |
-| Business Manager | Daniel F Kearns |
-| Casting | Barry Moss, Julie Hughes |
-| Company Manager | Susan Gustafson |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
 | Producer | Clive Davis, Elizabeth I McCann, Francine LeFrak, John Hart Associates, Inc., Nelle Nugent, Richard M Kagan, Rodger Hess |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| business manager | Daniel Kearns |
-| casting | Barry Moss |
-| company manager | Susan Gustafson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Cindy Valk |
 | producer | Nelle Nugent |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash / LeDonne / Fisher |
 | Assistant Stage Manager | Christopher Gregory |
+| Business Manager | Daniel F Kearns |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Susan Gustafson |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Kenneth Hanson |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Christopher Gregory |
+| business manager | Daniel Kearns |
+| casting | Barry Moss |
+| company manager | Susan Gustafson |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Cindy Valk |
 | production stage manager | William Dodds |
 | stage manager | Kenneth Hanson |
 

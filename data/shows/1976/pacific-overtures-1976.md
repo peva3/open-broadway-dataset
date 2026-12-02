@@ -540,15 +540,30 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "assistant stage manager"
       name: "Carlos Gorbea"
       person_id: "14511"
     - role: "production stage manager"
       name: "George Martin"
       person_id: "39096"
+    - role: "general manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
     - role: "stage manager"
       name: "John Grigas"
       person_id: "57594"
+    - role: "company manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
+    - role: "press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
     - role: "Production Stage Manager"
       name: "George Martin"
       person_id: "39096"
@@ -558,6 +573,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Carlos Gorbea"
       person_id: "14511"
+    - role: "Casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "General Manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "Company Manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra:
     - instrument: "Musician - Percussion"
       performer: "Genji Ito"
@@ -1081,17 +1111,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Joanna Merlin |
-| Company Manager | Leo K Cohen |
-| General Manager | Howard Haines |
-| Press Representative | Mary Bryant |
 | Producer | Harold Prince |
-| advertising | Ash  LeDonne |
-| casting | Joanna Merlin |
-| company manager | Leo K Cohen |
-| general manager | Howard Haines |
-| press representative | Mary Bryant |
 | producer | Harold Prince |
 | producer (in association with) | Ruth Mitchell |
 
@@ -1099,10 +1119,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Carlos Gorbea |
+| Casting | Joanna Merlin |
+| Company Manager | Leo K Cohen |
+| General Manager | Howard Haines |
+| Press Representative | Mary Bryant |
 | Production Stage Manager | George Martin |
 | Stage Manager | John Grigas |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Carlos Gorbea |
+| casting | Joanna Merlin |
+| company manager | Leo K Cohen |
+| general manager | Howard Haines |
+| press representative | Mary Bryant |
 | production stage manager | George Martin |
 | stage manager | John Grigas |
 

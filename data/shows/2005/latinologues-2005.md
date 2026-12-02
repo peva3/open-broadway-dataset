@@ -175,6 +175,18 @@ people:
     - role: "production stage manager"
       name: "Arabella Powell"
       person_id: "6431"
+    - role: "casting"
+      name: "Elsie Stark"
+      person_id: "30436"
+    - role: "company manager"
+      name: "Jill Bowman"
+      person_id: "55369"
+    - role: "press representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "marketing"
+      name: "Jim Weiner"
+      person_id: "55588"
     - role: "stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
@@ -184,6 +196,36 @@ people:
     - role: "Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "Casting"
+      name: "Stark Naked Productions"
+      person_id: "pbp-starknakedproductions"
+    - role: "Casting"
+      name: "Elsie Stark"
+      person_id: "30436"
+    - role: "Company Manager"
+      name: "Jill Bowman"
+      person_id: "55369"
+    - role: "General Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Susie Albin"
+      person_id: "pbp-susiealbin"
+    - role: "Press Representative"
+      name: "Trina Bardusco"
+      person_id: "pbp-trinabardusco"
+    - role: "Advertising/Marketing"
+      name: "Jim Weiner"
+      person_id: "55588"
+    - role: "Advertising/Marketing"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Advertising/Marketing"
+      name: "Daniel Hastings"
+      person_id: "pbp-danielhastings"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -415,18 +457,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | Daniel Hastings, Jim Weiner, Lawrence Weiner And Associates |
 | Associate Producer | Kevin Benson |
-| Casting | Elsie Stark, Stark Naked Productions |
-| Company Manager | Jill Bowman |
-| General Press Representative | Bill Evans &amp; Associates, Jim Randolph |
-| Press Representative | Susie Albin, Trina Bardusco |
 | Producer | Tate Entertainment Group |
 | associate producer | Kevin Benson |
-| casting | Elsie Stark |
-| company manager | Jill Bowman |
-| marketing | Jim Weiner |
-| press representative | Jim Randolph |
 | producer | Tate Entertainment Group |
 | producer (in association with) | AEG Live |
 
@@ -434,8 +467,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | Daniel Hastings, Jim Weiner, Lawrence Weiner And Associates |
+| Casting | Elsie Stark, Stark Naked Productions |
+| Company Manager | Jill Bowman |
+| General Press Representative | Bill Evans &amp; Associates, Jim Randolph |
+| Press Representative | Susie Albin, Trina Bardusco |
 | Production Stage Manager | Arabella Powell |
 | Stage Manager | Pat Sosnow |
+| casting | Elsie Stark |
+| company manager | Jill Bowman |
+| marketing | Jim Weiner |
+| press representative | Jim Randolph |
 | production stage manager | Arabella Powell |
 | stage manager | Pat Sosnow |
 

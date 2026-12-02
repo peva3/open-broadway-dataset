@@ -510,15 +510,30 @@ people:
       name: "Michael Balistreri"
       person_id: "78439"
   crew:
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "stage manager"
       name: "Edward Julien"
       person_id: "28029"
     - role: "assistant stage manager"
       name: "Frank Bouley"
       person_id: "35236"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "company manager"
+      name: "Morton Zolotow"
+      person_id: "81958"
+    - role: "general manager"
+      name: "Norman Maibaum"
+      person_id: "85446"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -528,6 +543,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frank Bouley"
       person_id: "35236"
+    - role: "General Manager"
+      name: "Norman Maibaum"
+      person_id: "85446"
+    - role: "General Manager of Alvin Theatre"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Company Manager"
+      name: "Morton Zolotow"
+      person_id: "81958"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -720,31 +756,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
 | Associate Producer | Michael Balistreri |
-| Company Manager | Morton Zolotow |
-| General Manager | Norman Maibaum |
-| General Manager of Alvin Theatre | Richard Horner |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | David Powers |
 | Producer | Lore Noto |
-| advertising | Ingram Ash |
 | assistant to the producer | Alfa Betty Olsen |
 | associate producer | Michael Balistreri |
-| company manager | Morton Zolotow |
-| general manager | Norman Maibaum |
-| general press representative | Lee Solters |
-| press representative | David Powers |
 | producer | Lore Noto |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Frank Bouley |
+| Company Manager | Morton Zolotow |
+| General Manager | Norman Maibaum |
+| General Manager of Alvin Theatre | Richard Horner |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Edward Julien |
+| advertising | Ingram Ash |
 | assistant stage manager | Frank Bouley |
+| company manager | Morton Zolotow |
+| general manager | Norman Maibaum |
+| general press representative | Lee Solters |
+| press representative | David Powers |
 | production stage manager | Mortimer Halpern |
 | stage manager | Edward Julien |
 

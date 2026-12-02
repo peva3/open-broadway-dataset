@@ -305,12 +305,24 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "company manager"
+      name: "Nichole Jennino"
+      person_id: "84632"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "roundabout general manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -320,6 +332,33 @@ people:
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Nichole Jennino"
+      person_id: "84632"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Marketing/Publications Manager"
+      name: "Margaret Casagrande"
+      person_id: "pbp-margaretcasagrande"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -559,27 +598,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Company Manager | Nichole Jennino |
-| General Press Representative | Aperture Public Relations |
-| Marketing/Publications Manager | Margaret Casagrande |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Nichole Jennino |
-| press representative | Boneau  Bryan Brown |
 | producer | Roundabout Theatre Company |
-| roundabout general manager | Sydney Beers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Nichole Jennino |
+| General Press Representative | Aperture Public Relations |
+| Marketing/Publications Manager | Margaret Casagrande |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Roy Harris |
 | Properties Coordinator | Kathy FabianPropstar |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Denise Yaney |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Nichole Jennino |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Roy Harris |
+| roundabout general manager | Sydney Beers |
 | stage manager | Denise Yaney |
 
 ## Orchestra

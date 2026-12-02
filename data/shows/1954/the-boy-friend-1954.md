@@ -464,13 +464,25 @@ people:
     - role: "production stage manager"
       name: "David Kanter"
       person_id: "21898"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "stage manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - role: "assistant stage manager"
       name: "Marge Ellis"
       person_id: "72751"
+    - role: "company manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
     - role: "Production Stage Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Casting"
       name: "Ira Bernstein"
       person_id: "48351"
     - role: "Stage Manager"
@@ -479,6 +491,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marge Ellis"
       person_id: "72751"
+    - role: "Company Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
     - role: "Production Stage Manager"
       name: "David Kanter"
       person_id: "21898"
@@ -718,15 +742,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Arthur Lewis, Monty Shaff |
-| Casting | Ira Bernstein |
-| Company Manager | Michael Goldreyer |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Harvey B Sabinson, Robert Ganshaw |
 | Producer | Feuer &amp; Martin |
 | associate producer | Monty Shaff |
-| company manager | Michael Goldreyer |
-| general press representative | Karl Bernstein |
-| press representative | Harvey B Sabinson |
 | producer | Feuer  Martin |
 
 ## Stage Crew
@@ -734,9 +751,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Marge Ellis |
+| Casting | Ira Bernstein |
+| Company Manager | Michael Goldreyer |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson, Robert Ganshaw |
 | Production Stage Manager | David Kanter, Ira Bernstein |
 | Stage Manager | Charles Pratt Jr., Herman Magidson |
 | assistant stage manager | Marge Ellis |
+| company manager | Michael Goldreyer |
+| general press representative | Karl Bernstein |
+| press representative | Harvey B Sabinson |
 | production stage manager | David Kanter |
 | stage manager | Herman Magidson |
 

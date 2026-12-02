@@ -260,6 +260,15 @@ people:
       name: "Trafalgar Theatre Productions"
       person_id: "pbp-trafalgartheatreproductions"
   crew:
+    - role: "Original Casting"
+      name: "Gabrielle Dawes"
+      person_id: "37460"
+    - role: "Additional Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Additional Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
     - role: "Production Manager"
       name: "Celeste Lagrotteria"
       person_id: "pbp-celestelagrotteria"
@@ -269,6 +278,24 @@ people:
     - role: "Stage Manager"
       name: "Jereme Kyle Lewis"
       person_id: "pbp-jeremekylelewis"
+    - role: "Company Manager"
+      name: "Robert Carroll"
+      person_id: "93858"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Melissa Cohen"
+      person_id: "pbp-melissacohen"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -504,20 +531,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | Caparelliotis Casting, Nancy Piccione |
 | Artistic Producer, Manhattan Theatre Club | Nicki Hunter |
 | Co-Producer | Trafalgar Theatre Productions |
-| Company Manager | Robert Carroll |
 | Executive Producer, Manhattan Theatre Club | Barry Grove |
-| General Press Representative | Aperture Public Relations |
-| Original Casting | Gabrielle Dawes |
-| Press Representative | Amy Kass, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Producer | Howard Panter, Manhattan+Theatre+Club, Mark Goucher, Scott Landis, Simon Friend |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Caparelliotis Casting, Nancy Piccione |
+| Company Manager | Robert Carroll |
+| General Press Representative | Aperture Public Relations |
+| Original Casting | Gabrielle Dawes |
+| Press Representative | Amy Kass, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Manager | Celeste Lagrotteria |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Jereme Kyle Lewis |

@@ -243,6 +243,9 @@ people:
       name: "Patrick W. Jones"
       person_id: "pbp-patrickwjones"
   crew:
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
     - role: "Production Stage Manager"
       name: "Samantha Watson"
       person_id: "98258"
@@ -255,6 +258,36 @@ people:
     - role: "Production Props"
       name: "Lauren Page Russell"
       person_id: "pbp-laurenpagerussell"
+    - role: "General Manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "Company Manager"
+      name: "Joel Glassman"
+      person_id: "pbp-joelglassman"
+    - role: "Assistant Company Manager"
+      name: "Reanne Barrett"
+      person_id: "pbp-reannebarrett"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Alex Seeley"
+      person_id: "pbp-alexseeley"
+    - role: "Press Representative"
+      name: "Nicolette Carcaldi"
+      person_id: "pbp-nicolettecarcaldi"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -585,21 +618,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Reanne Barrett |
 | Associate Producer | Patrick W. Jones |
-| Casting | Caparelliotis Casting |
-| Company Manager | Joel Glassman |
-| Digital Marketing | Situation Interactive |
-| General Manager | RCI Theatricals |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alana Karpoff, Alex Seeley, Matt Polk, Nicolette Carcaldi |
 | Producer | Alexander "Sandy" Marshall/Jamie deRoy, Bob Boyett, Brad Blume, Concord Theatricals, Diego Kolankowsky, Franklin Theatrical, Gary &amp; Marlene Cohen, Hunter Arnold, Irene Gandy, Iris Smith, Jacob Soroken Porter, James L Nederlander, Jayne Baron Sherman, Jeffrey Richards, John Gore Organization, John Paterakis, Kayla Greenspan, Kevin Ryan/Lisa Alexander Taylor, Lincoln Center Theater, Louise L. Gund, Marc David Levine, Rande &amp; Ken Greiner, Rebecca Gold, Sheryl Lee Ralph/Jeremy Lentz, The Shubert Organization, Willette &amp; Manny Klausner, William Parker Frisbie III |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Reanne Barrett |
+| Casting | Caparelliotis Casting |
+| Company Manager | Joel Glassman |
+| Digital Marketing | Situation Interactive |
+| General Manager | RCI Theatricals |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alana Karpoff, Alex Seeley, Matt Polk, Nicolette Carcaldi |
 | Production Props | Lauren Page Russell |
 | Production Stage Manager | Samantha Watson |
 | Stage Manager | Kenneth J McGee |

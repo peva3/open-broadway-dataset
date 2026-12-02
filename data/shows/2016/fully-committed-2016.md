@@ -131,6 +131,9 @@ people:
       name: "David Binder"
       person_id: "pbp-davidbinder"
   crew:
+    - role: "general manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
     - role: "Assistant Production Manager"
       name: "Michael Gurdo"
       person_id: "pbp-michaelgurdo"
@@ -143,6 +146,27 @@ people:
     - role: "Production Properties Supervisor"
       name: "Mike Pilipski"
       person_id: "pbp-mikepilipski"
+    - role: "Associate General Manager"
+      name: "Danielle Karliner Naish"
+      person_id: "pbp-daniellekarlinernaish"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Lauren Murphy"
+      person_id: "pbp-laurenmurphy"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -397,22 +421,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Associate General Manager | Danielle Karliner Naish |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Jeffrey Fauver, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Producer | Aaron Glick, Barbara Whitman, David Binder, Marcia Goldberg, Patrick Catullo, Tom Casserly |
-| general manager | 321 Theatrical Management |
 | producer | Barbara Whitman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
 | Assistant Production Manager | Michael Gurdo |
+| Associate General Manager | Danielle Karliner Naish |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Jeffrey Fauver, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Production Properties Supervisor | Mike Pilipski |
 | Production Stage Manager | Beverly Jenkins |
 | Stage Manager | Michael Rico Cohen |
+| general manager | 321 Theatrical Management |
 
 ## Orchestra
 

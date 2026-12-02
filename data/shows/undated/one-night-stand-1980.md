@@ -299,6 +299,9 @@ people:
       name: "Alfred Taubman"
       person_id: "3064"
   crew:
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "production stage manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
@@ -311,6 +314,15 @@ people:
     - role: "Stage Manager"
       name: "Robert O'Rourke"
       person_id: "94616"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -482,17 +494,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Martin Shwartz, Patricia Krawitz, Seymour Krawitz |
 | Producer | Alfred Taubman, James M Nederlander, Joan Cullman, Joseph Kipness, Lester Osterman Jr. |
-| press representative | Martin Shwartz |
 | producer | Alfred Taubman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Martin Shwartz, Patricia Krawitz, Seymour Krawitz |
 | Production Stage Manager | Nicholas Russiyan |
 | Stage Manager | Robert O'Rourke |
+| press representative | Martin Shwartz |
 | production stage manager | Nicholas Russiyan |
 | stage manager | Robert O'Rourke |
 

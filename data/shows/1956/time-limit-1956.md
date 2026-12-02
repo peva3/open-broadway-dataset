@@ -217,9 +217,15 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "general manager"
+      name: "Peter Davis"
+      person_id: "89097"
     - role: "assistant stage manager"
       name: "Robert Livingston"
       person_id: "94432"
@@ -229,6 +235,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Livingston"
       person_id: "94432"
+    - role: "Casting Representative"
+      name: "Ruth Frankenstein"
+      person_id: "97158"
+    - role: "General Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -380,12 +398,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting Representative | Ruth Frankenstein |
-| General Manager | Peter Davis |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | The Theatre Guild |
-| general manager | Peter Davis |
-| press representative | Irvin Dorfman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -393,8 +406,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Robert Livingston |
+| Casting Representative | Ruth Frankenstein |
+| General Manager | Peter Davis |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Robert Livingston |
+| general manager | Peter Davis |
+| press representative | Irvin Dorfman |
 | stage manager | Karl Nielsen |
 
 ## Orchestra

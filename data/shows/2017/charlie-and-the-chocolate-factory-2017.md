@@ -645,6 +645,15 @@ people:
     - role: "production properties supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Rachel Hoffman"
+      person_id: "90846"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -660,9 +669,60 @@ people:
     - role: "Production Properties Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Manager"
+      name: "Mark Shacket"
+      person_id: "pbp-markshacket"
+    - role: "Associate General Manager"
+      name: "Jalaina Ross"
+      person_id: "pbp-jalainaross"
+    - role: "Company Manager"
+      name: "Marc Borsak"
+      person_id: "71983"
+    - role: "Assistant Company Manager"
+      name: "Jason Haft"
+      person_id: "pbp-jasonhaft"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Molly Wyatt"
+      person_id: "pbp-mollywyatt"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing Direction"
+      name: "On the Rialto"
+      person_id: "86069"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Assistant Stage Manager"
       name: "Hollace Jeffords"
       person_id: "pbp-hollacejeffords"
+    - role: "Company Manager"
+      name: "Jason Haft"
+      person_id: "pbp-jasonhaft"
+    - role: "Associate Company Manager"
+      name: "Jason Haft"
+      person_id: "pbp-jasonhaft"
+    - role: "Assistant Company Manager"
+      name: "Allison Dufford"
+      person_id: "pbp-allisondufford"
+    - role: "Marketing Direction"
+      name: "The GROner Group"
+      person_id: "pbp-thegronergroup"
   orchestra:
     - instrument: "Keyboard"
       performer: "Nate Patten"
@@ -1255,30 +1315,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Allison Dufford, Jason Haft |
-| Associate Company Manager | Jason Haft |
-| Associate General Manager | Jalaina Ross |
-| Casting | Rachel Hoffman, Telsey + Company |
-| Company Manager | Jason Haft, Marc Borsak |
-| Digital Marketing | Situation Interactive |
 | Executive Producer | Caro Newling, Kevin McCormick, Mark Kaufman |
-| General Manager | Foresight Theatrical, Mark Shacket |
-| General Press Representative | Polk &amp; Co. |
-| Marketing Direction | On the Rialto, The GROner Group |
-| Press Representative | Colgan McNeil, Matt Polk, Molly Wyatt, Wayne Wolfe |
 | Producer | Langley Park Pictures, Neal Street Productions, Warner Brothers Theatre Ventures |
-| casting | Telsey + Company |
 | producer | Warner Bros. Theatre Ventures Inc. |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Allison Dufford, Jason Haft |
 | Assistant Stage Manager | Derek Michael DiGregorio, Hollace Jeffords, Julie Baldauff |
+| Associate Company Manager | Jason Haft |
+| Associate General Manager | Jalaina Ross |
+| Casting | Rachel Hoffman, Telsey + Company |
+| Company Manager | Jason Haft, Marc Borsak |
+| Digital Marketing | Situation Interactive |
+| General Manager | Foresight Theatrical, Mark Shacket |
+| General Press Representative | Polk &amp; Co. |
+| Marketing Direction | On the Rialto, The GROner Group |
+| Press Representative | Colgan McNeil, Matt Polk, Molly Wyatt, Wayne Wolfe |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
+| casting | Telsey + Company |
 | production properties supervisor | Buist Bickley |
 
 ## Orchestra

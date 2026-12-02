@@ -282,12 +282,24 @@ people:
       name: "Bob Swash"
       person_id: "12164"
   crew:
+    - role: "press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
     - role: "assistant stage manager"
       name: "Gill Sutherland"
       person_id: "40549"
     - role: "stage manager"
       name: "Julian Oldfield"
       person_id: "61097"
+    - role: "press assistant"
+      name: "Richard O'Brien"
+      person_id: "93015"
+    - role: "general manager"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "press associate"
+      name: "Tom Trenkle"
+      person_id: "105650"
     - role: "Stage Manager"
       name: "Julian Oldfield"
       person_id: "61097"
@@ -303,6 +315,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gill Sutherland"
       person_id: "40549"
+    - role: "General Manager"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Press Associate"
+      name: "Tom Trenkle"
+      person_id: "105650"
+    - role: "Press Assistant"
+      name: "Richard O'Brien"
+      person_id: "93015"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -482,16 +506,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Richard Seader |
 | Original Producer | The Royal Court Theatre |
-| Press Assistant | Richard O'Brien |
-| Press Associate | Tom Trenkle |
-| Press Representative | Dorothy Ross |
 | Producer | Bob Swash, Helen Bonfils, Morton Gottlieb |
-| general manager | Richard Seader |
-| press assistant | Richard O'Brien |
-| press associate | Tom Trenkle |
-| press representative | Dorothy Ross |
 | producer | Bob Swash |
 
 ## Stage Crew
@@ -499,8 +515,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edward Burrell, Gerald McNally, Gill Sutherland, Norman Allen |
+| General Manager | Richard Seader |
+| Press Assistant | Richard O'Brien |
+| Press Associate | Tom Trenkle |
+| Press Representative | Dorothy Ross |
 | Stage Manager | Julian Oldfield |
 | assistant stage manager | Gill Sutherland |
+| general manager | Richard Seader |
+| press assistant | Richard O'Brien |
+| press associate | Tom Trenkle |
+| press representative | Dorothy Ross |
 | stage manager | Julian Oldfield |
 
 ## Orchestra

@@ -223,15 +223,54 @@ people:
       name: "Alexander H Cohen"
       person_id: "2633"
   crew:
+    - role: "associate press representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "production stage manager"
       name: "Jake Hamilton"
       person_id: "51093"
+    - role: "general press representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "casting"
+      name: "Linda Otto"
+      person_id: "67805"
+    - role: "press representative"
+      name: "Max Gendel"
+      person_id: "77334"
     - role: "stage manager"
       name: "Robert Hewitt"
       person_id: "94243"
+    - role: "general manager for alexander h. cohen"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Stage Manager"
       name: "Jake Hamilton"
       person_id: "51093"
+    - role: "Casting"
+      name: "Linda Otto"
+      person_id: "67805"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "General Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Max Gendel"
+      person_id: "77334"
+    - role: "Press Representative"
+      name: "Lawrence Belling"
+      person_id: "pbp-lawrencebelling"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "Production Stage Manager"
       name: "John Drew Devereaux"
       person_id: "57310"
@@ -513,19 +552,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Casting | Linda Otto |
-| General Manager | Victor Samrock |
-| General Press Representative | James D Proctor |
-| Press Representative | Lawrence Belling, Max Gendel |
 | Producer | Alexander H Cohen |
-| advertising | Ingram Ash |
-| associate press representative | David Roggensack |
-| casting | Linda Otto |
-| general manager | Victor Samrock |
-| general manager for alexander h. cohen | Roy A Somlyo |
-| general press representative | James D Proctor |
-| press representative | Max Gendel |
 | producer | Alexander H Cohen |
 | producer (by arrangement with) | Guild Productions, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Gerry Geraldo |
@@ -534,8 +561,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Linda Otto |
+| General Manager | Victor Samrock |
+| General Press Representative | James D Proctor |
+| Press Representative | Lawrence Belling, Max Gendel |
 | Production Stage Manager | John Drew Devereaux |
 | Stage Manager | Jake Hamilton, Robert Hewitt |
+| advertising | Ingram Ash |
+| associate press representative | David Roggensack |
+| casting | Linda Otto |
+| general manager | Victor Samrock |
+| general manager for alexander h. cohen | Roy A Somlyo |
+| general press representative | James D Proctor |
+| press representative | Max Gendel |
 | production stage manager | Jake Hamilton |
 | stage manager | Robert Hewitt |
 

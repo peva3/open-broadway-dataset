@@ -267,12 +267,27 @@ people:
       name: "Chase Mishkin"
       person_id: "17432"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "casting"
+      name: "Ilene Starger"
+      person_id: "48133"
+    - role: "company manager"
+      name: "Lane Marsh"
+      person_id: "64572"
+    - role: "general manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
     - role: "Production Manager"
       name: "O'Donovan &amp; Bradford"
       person_id: "pbp-odonovanampbradford"
@@ -282,6 +297,36 @@ people:
     - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "Casting"
+      name: "Ilene Starger"
+      person_id: "48133"
+    - role: "General Manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Company Manager"
+      name: "Lane Marsh"
+      person_id: "64572"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Advertising"
+      name: "Rave Advertising"
+      person_id: "pbp-raveadvertising"
+    - role: "Company Manager"
+      name: "Sean Free"
+      person_id: "99131"
   orchestra:
     - instrument: "Shubert Organization Creative Projects Director"
       performer: "D.S. Moynihan"
@@ -592,6 +637,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Chase Mishkin, Roger Berlind, The Shubert Organization, USA OSTAR Theatricals |
+| producer | USA OSTAR Theatricals |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Rave Advertising |
 | Casting | Ilene Starger |
 | Company Manager | Lane Marsh, Sean Free |
@@ -599,21 +651,14 @@ No guest appearances recorded.
 | General Press Representative | Barlow Hartman |
 | Marketing | The Nancy Richards Group |
 | Press Representative | Bill Coyle, John Barlow, Michael Hartman |
-| Producer | Chase Mishkin, Roger Berlind, The Shubert Organization, USA OSTAR Theatricals |
+| Production Manager | O'Donovan &amp; Bradford |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | David Sugarman |
 | casting | Ilene Starger |
 | company manager | Lane Marsh |
 | general manager | Stuart Thompson |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barlow Hartman Public Relations |
-| producer | USA OSTAR Theatricals |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Manager | O'Donovan &amp; Bradford |
-| Production Stage Manager | Arthur Gaffin |
-| Stage Manager | David Sugarman |
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
 

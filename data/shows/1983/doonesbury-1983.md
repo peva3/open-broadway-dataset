@@ -273,6 +273,18 @@ people:
     - role: "stage manager"
       name: "Deborah Clelland"
       person_id: "22671"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "casting"
+      name: "Juliet Taylor"
+      person_id: "61290"
+    - role: "advertising"
+      name: "Scott Mauro"
+      person_id: "99021"
+    - role: "company manager"
+      name: "Susan Bell"
+      person_id: "102029"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -285,6 +297,24 @@ people:
     - role: "Stage Manager"
       name: "Scott Evans"
       person_id: "pbp-scottevans"
+    - role: "Casting"
+      name: "Juliet Taylor"
+      person_id: "61290"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Scott H. Mauro"
+      person_id: "pbp-scotthmauro"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -529,24 +559,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Scott H. Mauro |
-| Casting | Juliet Taylor |
-| Company Manager | Susan Bell |
-| General Manager | James Walsh |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | James Walsh |
-| advertising | Scott Mauro |
-| casting | Juliet Taylor |
-| company manager | Susan Bell |
-| general press representative | Jeffrey Richards Associates |
 | producer (in association with) | Universal Pictures |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Scott H. Mauro |
+| Casting | Juliet Taylor |
+| Company Manager | Susan Bell |
+| General Manager | James Walsh |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Deborah Clelland, Scott Evans |
+| advertising | Scott Mauro |
+| casting | Juliet Taylor |
+| company manager | Susan Bell |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Warren Crane |
 | stage manager | Deborah Clelland |
 

@@ -210,9 +210,21 @@ people:
     - role: "stage manager"
       name: "Edward McHugh"
       person_id: "28128"
+    - role: "company manager"
+      name: "Frank Perley"
+      person_id: "35849"
+    - role: "press representative"
+      name: "Helen Deutsch"
+      person_id: "45129"
     - role: "Stage Manager"
       name: "Edward McHugh"
       person_id: "28128"
+    - role: "Company Manager"
+      name: "Frank Perley"
+      person_id: "35849"
+    - role: "Press Representative"
+      name: "Helen Deutsch"
+      person_id: "45129"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -363,11 +375,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Frank Perley |
-| Press Representative | Helen Deutsch |
 | Producer | Gilbert Miller, Leslie Howard |
-| company manager | Frank Perley |
-| press representative | Helen Deutsch |
 | producer | Gilbert Miller |
 | producer (in association with) | Arthur Hopkins |
 
@@ -375,7 +383,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Frank Perley |
+| Press Representative | Helen Deutsch |
 | Stage Manager | Edward McHugh |
+| company manager | Frank Perley |
+| press representative | Helen Deutsch |
 | stage manager | Edward McHugh |
 
 ## Orchestra

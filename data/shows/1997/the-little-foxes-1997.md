@@ -310,6 +310,12 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "lct casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "company manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -319,6 +325,15 @@ people:
     - role: "assistant stage manager"
       name: "Julie Baldauff"
       person_id: "61136"
+    - role: "lct general press agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -328,6 +343,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "LCT Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "LCT Assistant General Manager"
+      name: "Andrew Flatt"
+      person_id: "4698"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "Company Manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -666,28 +702,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Company Manager | Edward J Nelson, Nina Skriloff |
-| LCT Assistant General Manager | Andrew Flatt |
-| LCT Casting | Daniel Swee |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Philip Rinaldi |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| company manager | Edward J Nelson |
-| lct casting | Daniel Swee |
-| lct general manager | Steven C Callahan |
-| lct general press agent | Philip Rinaldi |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
 | Assistant Stage Manager | Deirdre McCrane |
+| Company Manager | Edward J Nelson, Nina Skriloff |
+| LCT Assistant General Manager | Andrew Flatt |
+| LCT Casting | Daniel Swee |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Julie Baldauff |
+| advertising | Russek Advertising |
 | assistant stage manager | Julie Baldauff |
+| company manager | Edward J Nelson |
+| lct casting | Daniel Swee |
+| lct general manager | Steven C Callahan |
+| lct general press agent | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
 | stage manager | Jeff Lee |
 

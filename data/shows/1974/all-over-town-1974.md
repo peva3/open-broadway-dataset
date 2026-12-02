@@ -258,6 +258,9 @@ people:
       name: "Adela Holzer"
       person_id: "875"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
@@ -267,6 +270,12 @@ people:
     - role: "Production Stage Manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
+    - role: "Company Manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
+    - role: "General Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -450,17 +459,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Leo K Cohen |
-| General Press Representative | Michael Alpert |
 | Producer | Adela Holzer |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Adela Holzer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Leo K Cohen |
+| General Press Representative | Michael Alpert |
 | Production Stage Manager | Barbara Mae Phillips, Frank Marino |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Barbara Mae Phillips |
 
 ## Orchestra

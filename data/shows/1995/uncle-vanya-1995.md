@@ -229,9 +229,24 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
     - role: "stage manager"
       name: "Cheryl Zoldowski"
       person_id: "17522"
+    - role: "circle in the square general manager"
+      name: "Don Roe"
+      person_id: "24090"
+    - role: "company manager"
+      name: "Gordon G Forbes"
+      person_id: "41279"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
@@ -241,6 +256,24 @@ people:
     - role: "Stage Manager"
       name: "Cheryl Zoldowski"
       person_id: "17522"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "General Manager"
+      name: "Don Roe"
+      person_id: "24090"
+    - role: "Company Manager"
+      name: "Gordon G Forbes"
+      person_id: "41279"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -435,26 +468,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Casting | Amy Schecter, Stuart Howard |
-| Company Manager | Gordon G Forbes |
 | Consulting Producer | Paul Libin |
-| General Manager | Don Roe |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Circle in the Square |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Amy Schecter |
-| circle in the square general manager | Don Roe |
-| company manager | Gordon G Forbes |
-| general press representative | Jeffrey Richards Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Gordon G Forbes |
+| General Manager | Don Roe |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Wm. Hare |
 | Stage Manager | Cheryl Zoldowski |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Amy Schecter |
+| circle in the square general manager | Don Roe |
+| company manager | Gordon G Forbes |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Hare |
 | stage manager | Cheryl Zoldowski |
 

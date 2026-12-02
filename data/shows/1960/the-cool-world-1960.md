@@ -304,15 +304,27 @@ people:
     - role: "production stage manager"
       name: "Charles Durand"
       person_id: "16204"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "stage manager"
       name: "Louis Criss"
       person_id: "69028"
+    - role: "company manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "Production Stage Manager"
       name: "Charles Durand"
       person_id: "16204"
     - role: "Stage Manager"
       name: "Louis Criss"
       person_id: "69028"
+    - role: "Company Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -470,19 +482,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Roy A Somlyo |
-| Press Representative | Harvey B Sabinson |
 | Producer | Lester Osterman Jr. |
-| company manager | Roy A Somlyo |
-| press representative | Harvey B Sabinson |
 | producer | Lester Osterman Jr. |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Roy A Somlyo |
+| Press Representative | Harvey B Sabinson |
 | Production Stage Manager | Charles Durand |
 | Stage Manager | Louis Criss |
+| company manager | Roy A Somlyo |
+| press representative | Harvey B Sabinson |
 | production stage manager | Charles Durand |
 | stage manager | Louis Criss |
 

@@ -108,12 +108,39 @@ people:
     - role: "production stage manager"
       name: "George Eckert"
       person_id: "38664"
+    - role: "general manager"
+      name: "James Awe"
+      person_id: "51166"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "press associate"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "George Eckert"
       person_id: "38664"
     - role: "Stage Manager"
       name: "Bernie Baker"
       person_id: "pbp-berniebaker"
+    - role: "General Manager"
+      name: "James Awe"
+      person_id: "51166"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Associate"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Press Associate"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -288,23 +315,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| General Manager | James Awe |
-| General Press Representative | Seymour Krawitz |
-| Press Associate | Patricia Krawitz, Ted Goldsmith |
 | Producer | Dome / Creative Image, Don Gregory, Mike Merrick |
-| advertising | Lawrence Weiner And Associates |
-| general manager | James Awe |
-| general press representative | Seymour Krawitz |
-| press associate | Patricia McLean Krawitz |
 | producer | Mike Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| General Manager | James Awe |
+| General Press Representative | Seymour Krawitz |
+| Press Associate | Patricia Krawitz, Ted Goldsmith |
 | Production Stage Manager | George Eckert |
 | Stage Manager | Bernie Baker |
+| advertising | Lawrence Weiner And Associates |
+| general manager | James Awe |
+| general press representative | Seymour Krawitz |
+| press associate | Patricia McLean Krawitz |
 | production stage manager | George Eckert |
 | stage manager | Benny Baker |
 

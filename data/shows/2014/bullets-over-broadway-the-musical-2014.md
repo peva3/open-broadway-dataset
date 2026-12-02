@@ -299,7 +299,13 @@ people:
     - role: "producer (president emeritus, jujamcyn theaters)"
       name: "Rocco Landesman"
       person_id: "95226"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -432,7 +438,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -558,8 +563,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | co-producer | Edward Walson |
-| general manager richards / climan, inc. | Tamar Climan |
-| press representative | Boneau  Bryan Brown |
 | producer | Julian Schlossberg |
 | producer (executive vice president) | Paul Libin |
 | producer (in association with) | Llc Don'T Speak |
@@ -569,7 +572,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| general manager richards / climan, inc. | Tamar Climan |
+| press representative | Boneau  Bryan Brown |
 
 ## Orchestra
 
@@ -617,7 +623,6 @@ In 1929, playwright David Shayne is finally getting his first play God of Our Fa
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

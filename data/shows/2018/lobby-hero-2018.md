@@ -207,6 +207,24 @@ people:
       name: "Christopher Burney"
       person_id: "18029"
   crew:
+    - role: "general manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Adam Caldwell"
+      person_id: "760"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "Casting"
+      name: "Karyn Casl"
+      person_id: "pbp-karyncasl"
     - role: "Production Manager"
       name: "Bethany Weinstein Stewert"
       person_id: "pbp-bethanyweinsteinstewert"
@@ -216,6 +234,30 @@ people:
     - role: "Stage Manager"
       name: "Kelly Levy"
       person_id: "pbp-kellylevy"
+    - role: "General Manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "Company Manager"
+      name: "Jonathan Whitton"
+      person_id: "pbp-jonathanwhitton"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Lauren Murphy"
+      person_id: "pbp-laurenmurphy"
+    - role: "Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -566,16 +608,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
 | Artistic Producer, Second Stage Theatre | Christopher Burney |
-| Casting | Adam Caldwell, Karyn Casl, Telsey + Company, William Cantler |
-| Company Manager | Jonathan Whitton |
-| General Manager | Seth Shepsle |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Producer | Second Stage Theater |
-| casting | Telsey + Company |
-| general manager | Seth Shepsle |
 | producer | Second Stage Theatre |
 | producer (artistic producer, second stage theater) | Christopher Burney |
 
@@ -583,9 +617,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Casting | Adam Caldwell, Karyn Casl, Telsey + Company, William Cantler |
+| Company Manager | Jonathan Whitton |
+| General Manager | Seth Shepsle |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Production Manager | Bethany Weinstein Stewert |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Kelly Levy |
+| casting | Telsey + Company |
+| general manager | Seth Shepsle |
 
 ## Orchestra
 

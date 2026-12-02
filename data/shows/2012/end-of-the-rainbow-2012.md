@@ -204,6 +204,27 @@ people:
     - role: "Stage Manager"
       name: "Rachel Zack"
       person_id: "90888"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "Company Manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "Assistant Company Manager"
+      name: "Kit Ingui"
+      person_id: "63958"
+    - role: "Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Bass"
       performer: "Louis Bruno"
@@ -573,11 +594,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Kit Ingui |
-| Casting | Pat McCorkle |
-| Company Manager | Kim Sellon |
-| Press Representative | Andy Snyder, DKC/O&amp;M, Rick Miramontez |
 | Producer | Alhadeff Productions, Barbara &amp; Buddy Freitag, Candy Kosow Gold, Charles Diamond, Chase Mishkin, Ellis Goodman, Hilary A Williams, Jenny Topper, Joey Parnes, John Johnson, Laurence Myers, Lee Dean, Myla Lerner, National Angels Limited, ShadowCatcher Entertainment, Spring Sirkin, Sue Wagner |
 | producer | Hilary A Williams |
 
@@ -585,6 +601,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Kit Ingui |
+| Casting | Pat McCorkle |
+| Company Manager | Kim Sellon |
+| Press Representative | Andy Snyder, DKC/O&amp;M, Rick Miramontez |
 | Production Stage Manager | Mark Dobrow |
 | Stage Manager | Rachel Zack |
 

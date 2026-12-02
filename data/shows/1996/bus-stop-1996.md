@@ -186,18 +186,51 @@ people:
       name: "Paul Libin"
       person_id: "87782"
   crew:
+    - role: "circle in the square company manager"
+      name: "Don Roe"
+      person_id: "24090"
     - role: "production stage manager"
       name: "Frank Marino"
       person_id: "35723"
+    - role: "press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "casting"
+      name: "Rosalie Joseph"
+      person_id: "95948"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
     - role: "Production Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
     - role: "Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
+    - role: "Casting"
+      name: "Rosalie Joseph"
+      person_id: "95948"
+    - role: "Circle in the Square Company Manager"
+      name: "Gordon G Forbes"
+      person_id: "41279"
+    - role: "Circle in the Square Company Manager"
+      name: "Don Roe"
+      person_id: "24090"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Scott Karpf"
+      person_id: "pbp-scottkarpf"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -384,25 +417,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Casting | Rosalie Joseph |
-| Circle in the Square Company Manager | Don Roe, Gordon G Forbes |
 | Consulting Producer | Paul Libin |
-| General Press Representative | Jeffrey Richards Associates |
-| Press Representative | Irene Gandy, Scott Karpf |
 | Producer | Circle in the Square |
-| advertising | Russek Advertising |
-| casting | Rosalie Joseph |
-| circle in the square company manager | Don Roe |
-| press representative | Jeffrey Richards Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting | Rosalie Joseph |
+| Circle in the Square Company Manager | Don Roe, Gordon G Forbes |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Irene Gandy, Scott Karpf |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Robert Bennett |
+| advertising | Russek Advertising |
+| casting | Rosalie Joseph |
+| circle in the square company manager | Don Roe |
+| press representative | Jeffrey Richards Associates |
 | production stage manager | Frank Marino |
 | stage manager | "i" Robert Bennett |
 

@@ -772,18 +772,48 @@ people:
       name: "Andrew Asnes"
       person_id: "4639"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
     - role: "assistant stage manager (vacation substitute)"
       name: "Charlene Speyerer"
       person_id: "15846"
+    - role: "web design/online marketing strategy"
+      name: "Chris Powers"
+      person_id: "17759"
     - role: "assistant stage manager"
       name: "Kelly Stillwell"
       person_id: "63109"
+    - role: "company manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
     - role: "stage manager"
       name: "Kimberly Russell"
       person_id: "63860"
     - role: "production stage manager"
       name: "Kristen Harris"
       person_id: "64135"
+    - role: "general manager"
+      name: "Maggie Brohn"
+      person_id: "71617"
+    - role: "associate company manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "website design/web marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
@@ -793,6 +823,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Scott Rowen"
       person_id: "99050"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "General Manager"
+      name: "Maggie Brohn"
+      person_id: "71617"
+    - role: "Company Manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "Associate Company Manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "General Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "General Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "General Press Representative"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "General Press Representative"
+      name: "Kevin Robak"
+      person_id: "pbp-kevinrobak"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Website Design/Online Marketing Strategy"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -805,6 +871,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Seth Sklar Heyn"
       person_id: "99351"
+    - role: "General Manager"
+      name: "J Anthony Magner"
+      person_id: "49251"
+    - role: "Company Manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "Assistant Company Manager"
+      name: "Katherine McNamee"
+      person_id: "pbp-katherinemcnamee"
+    - role: "General Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "General Press Representative"
+      name: "Matt Shea"
+      person_id: "76628"
   orchestra:
     - instrument: "violin 1/concertmaster"
       performer: "Antoine Silverman"
@@ -2032,42 +2113,42 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Katherine McNamee |
-| Associate Company Manager | Nathan Gehan |
 | Associate Producer | Adam Zotovich, Andrew Asnes, PMC Productions, Yasuhiro Kawana |
-| Casting | Telsey + Company |
-| Company Manager | Kimberly Kelley, Nathan Gehan |
-| General Manager | J Anthony Magner, Maggie Brohn, Nina Lannan Associates |
-| General Press Representative | Barlow Hartman, Carol R Fineman, John Barlow, Kevin Robak, Leslie Papa, Matt Shea, Michael Hartman |
-| Marketing | TMG - The Marketing Group |
 | Producer | Al Nocciolino, Amanda Lipitz, Barbara Whitman, Broadway Asia, Cheryl Wiesenfeld, David Binder, Dori Berinstein, Douglas L. Meyer, FWPM Group, Fox Theatricals, Hal Goldberg, Hal Luftig, Independent Presenters Network, James D Stern, James L Nederlander, Kristin Caskey, Michael Jenkins, Mike Isaacson, Robert G Bartner, Roy Furman, Ruth Hendel, Stewart F. Lane/Bonnie Comley, Warren Trepp |
-| Website Design/Online Marketing Strategy | Situation Interactive |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Nathan Gehan |
 | associate producer | Adam Zotovich |
-| casting | Bernard Telsey |
-| company manager | Kimberly Kelley |
-| general manager | Maggie Brohn |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Barlow Hartman Public Relations |
 | producer | Cheryl Wiesenfeld |
 | producer (fox theatricals) | Mike Isaacson |
 | producer (in association with) | Dean Stolber |
-| web design/online marketing strategy | Chris Powers |
-| website design/web marketing | Situation Marketing |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Katherine McNamee |
 | Assistant Stage Manager | Charlene Speyerer, Kelly Stillwell, Scott Rowen, Seth Sklar Heyn |
+| Associate Company Manager | Nathan Gehan |
+| Casting | Telsey + Company |
+| Company Manager | Kimberly Kelley, Nathan Gehan |
+| General Manager | J Anthony Magner, Maggie Brohn, Nina Lannan Associates |
+| General Press Representative | Barlow Hartman, Carol R Fineman, John Barlow, Kevin Robak, Leslie Papa, Matt Shea, Michael Hartman |
+| Marketing | TMG - The Marketing Group |
 | Production Stage Manager | Bonnie L Becker, Kristen Harris |
 | Stage Manager | Kimberly Russell |
+| Website Design/Online Marketing Strategy | Situation Interactive |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Kelly Stillwell |
 | assistant stage manager (vacation substitute) | Charlene Speyerer |
+| associate company manager | Nathan Gehan |
+| casting | Bernard Telsey |
+| company manager | Kimberly Kelley |
+| general manager | Maggie Brohn |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Kristen Harris |
 | stage manager | Kimberly Russell |
+| web design/online marketing strategy | Chris Powers |
+| website design/web marketing | Situation Marketing |
 
 ## Orchestra
 

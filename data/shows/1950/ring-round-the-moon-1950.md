@@ -189,12 +189,33 @@ people:
     - role: "assistant stage manager"
       name: "Boris Marshalov"
       person_id: "12492"
+    - role: "company manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "general manager"
+      name: "Harry Fleischman"
+      person_id: "43965"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Production Stage Manager"
       name: "Ben Kranz"
       person_id: "9237"
     - role: "Assistant Stage Manager"
       name: "Boris Marshalov"
       person_id: "12492"
+    - role: "General Manager"
+      name: "Harry Fleischman"
+      person_id: "43965"
+    - role: "Company Manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -345,21 +366,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harry Essex |
-| General Manager | Harry Fleischman |
-| Press Representative | Frank Goodman, Richard Maney |
 | Producer | Gilbert Miller |
-| company manager | Harry Essex |
-| general manager | Harry Fleischman |
-| press representative | Richard Maney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Boris Marshalov |
+| Company Manager | Harry Essex |
+| General Manager | Harry Fleischman |
+| Press Representative | Frank Goodman, Richard Maney |
 | Production Stage Manager | Ben Kranz |
 | assistant stage manager | Boris Marshalov |
+| company manager | Harry Essex |
+| general manager | Harry Fleischman |
+| press representative | Richard Maney |
 | production stage manager | BD Kranz |
 
 ## Orchestra

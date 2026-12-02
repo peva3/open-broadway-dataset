@@ -222,9 +222,24 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "press assistant"
+      name: "Bruce Lynn"
+      person_id: "13210"
+    - role: "company manager"
+      name: "David Hedges"
+      person_id: "21831"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "Lani Sundsten"
       person_id: "64597"
+    - role: "general manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
     - role: "production stage manager"
       name: "Philip Cusack"
       person_id: "89695"
@@ -234,6 +249,27 @@ people:
     - role: "Stage Manager"
       name: "Lani Sundsten"
       person_id: "64597"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "David Hedges"
+      person_id: "21831"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Assistant"
+      name: "Bruce Lynn"
+      person_id: "13210"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
     - role: "Stage Manager"
       name: "Steven Shaw"
       person_id: "101708"
@@ -514,25 +550,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Don Josephson, Fred Golden |
-| Company Manager | David Hedges |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Jeffrey Richards Associates |
-| Press Assistant | Bruce Lynn |
 | Producer | Alfred De Liagre, Jr., Roger L Stevens |
-| advertising | Ash  LeDonne |
-| company manager | David Hedges |
-| general manager | Oscar E Olesen |
-| general press representative | Jeffrey Richards Associates |
-| press assistant | Bruce Lynn |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Don Josephson, Fred Golden |
+| Company Manager | David Hedges |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Assistant | Bruce Lynn |
 | Production Stage Manager | Philip Cusack |
 | Stage Manager | Lani Sundsten, Steven Shaw |
+| advertising | Ash  LeDonne |
+| company manager | David Hedges |
+| general manager | Oscar E Olesen |
+| general press representative | Jeffrey Richards Associates |
+| press assistant | Bruce Lynn |
 | production stage manager | Philip Cusack |
 | stage manager | Lani Sundsten |
 

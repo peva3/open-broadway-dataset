@@ -156,12 +156,30 @@ people:
       name: "H.M. Tennent, Ltd."
       person_id: "pbp-hmtennentltd"
   crew:
+    - role: "press representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
+    - role: "company manager"
+      name: "Gino Giglio"
+      person_id: "40644"
     - role: "production stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Company Manager"
+      name: "Gino Giglio"
+      person_id: "40644"
+    - role: "Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -302,13 +320,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Gino Giglio |
-| General Manager | Roy A Somlyo |
-| Press Representative | David P Rothenberg |
 | Producer | Alexander H Cohen, H.M. Tennent, Ltd. |
-| company manager | Gino Giglio |
-| general manager | Roy A Somlyo |
-| press representative | David P Rothenberg |
 | producer | Ltd. H.m. Tennent |
 | producer (in association with) | Gabriel Katzka |
 
@@ -316,7 +328,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Gino Giglio |
+| General Manager | Roy A Somlyo |
+| Press Representative | David P Rothenberg |
 | Stage Manager | Herman Shapiro |
+| company manager | Gino Giglio |
+| general manager | Roy A Somlyo |
+| press representative | David P Rothenberg |
 | production stage manager | Herman Shapiro |
 
 ## Orchestra

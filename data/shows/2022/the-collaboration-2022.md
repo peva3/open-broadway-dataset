@@ -189,6 +189,12 @@ people:
       name: "Young Vic Theatre Company"
       person_id: "pbp-youngvictheatrecompany"
   crew:
+    - role: "New York Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "New York Casting"
+      name: "Kelly Gillespie"
+      person_id: "pbp-kellygillespie"
     - role: "Production Manager"
       name: "Celeste Lagrotteria"
       person_id: "pbp-celestelagrotteria"
@@ -201,6 +207,30 @@ people:
     - role: "Properties Supervisor"
       name: "Jessica Zivny"
       person_id: "pbp-jessicazivny"
+    - role: "Interim General Manager"
+      name: "Matthew W Krawiec"
+      person_id: "76787"
+    - role: "Company Manager"
+      name: "Michelle Tamagawa"
+      person_id: "pbp-michelletamagawa"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Kenya Williams"
+      person_id: "pbp-kenyawilliams"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -413,20 +443,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Artistic Producer, Manhattan Theatre Club | Nicki Hunter |
-| Company Manager | Michelle Tamagawa |
 | Executive Producer, Manhattan Theatre Club | Barry Grove |
-| General Press Representative | Aperture Public Relations |
-| Interim General Manager | Matthew W Krawiec |
-| New York Casting | Caparelliotis Casting, Kelly Gillespie |
-| Press Representative | Amy Kass, Chris Boneau, Kenya Williams, Michelle Farabaugh |
 | Producer | Manhattan+Theatre+Club, Young Vic Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Michelle Tamagawa |
+| General Press Representative | Aperture Public Relations |
+| Interim General Manager | Matthew W Krawiec |
+| New York Casting | Caparelliotis Casting, Kelly Gillespie |
+| Press Representative | Amy Kass, Chris Boneau, Kenya Williams, Michelle Farabaugh |
 | Production Manager | Celeste Lagrotteria |
 | Production Stage Manager | James Latus |
 | Properties Supervisor | Jessica Zivny |

@@ -392,12 +392,30 @@ people:
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
+    - role: "casting"
+      name: "Dave Clemmons Casting"
+      person_id: "21396"
+    - role: "general manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "company manager"
+      name: "Edward Nelson"
+      person_id: "28171"
     - role: "assistant stage manager"
       name: "Jason J Carroll"
       person_id: "53138"
     - role: "stage manager"
       name: "Nancy Wernick"
       person_id: "83617"
+    - role: "press agent"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "associate company manager"
+      name: "Shaun W Moorman"
+      person_id: "99578"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -410,6 +428,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason J Carroll"
       person_id: "53138"
+    - role: "Casting"
+      name: "Dave Clemmons"
+      person_id: "21395"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "Associate Company Manager"
+      name: "Shaun Moorman"
+      person_id: "pbp-shaunmoorman"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Laura Kaplow-Goldman"
+      person_id: "pbp-laurakaplowgoldman"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "drums"
       performer: "Brian Brake"
@@ -706,31 +751,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Shaun Moorman |
-| Casting | Dave Clemmons |
-| Company Manager | Edward J Nelson |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Marketing | HHC Marketing |
-| Press Representative | Don Summa, Laura Kaplow-Goldman, Richard Kornberg |
 | Producer | Joseph Brooks, TBF Music Corp, Watch Hill Productions |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Shaun W Moorman |
-| casting | Dave Clemmons Casting |
-| company manager | Edward Nelson |
-| general manager | Devin Keudell |
-| press agent | Richard Kornberg +Associates |
 | producer | Watch Hill Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Jason J Carroll |
+| Associate Company Manager | Shaun Moorman |
+| Casting | Dave Clemmons |
+| Company Manager | Edward J Nelson |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | HHC Marketing |
+| Press Representative | Don Summa, Laura Kaplow-Goldman, Richard Kornberg |
 | Production Manager | Arthur P Siccardi |
 | Production Stage Manager | Jane Grey-Jones |
 | Stage Manager | Nancy Wernick |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Jason J Carroll |
+| associate company manager | Shaun W Moorman |
+| casting | Dave Clemmons Casting |
+| company manager | Edward Nelson |
+| general manager | Devin Keudell |
+| press agent | Richard Kornberg +Associates |
 | production manager | Arthur Siccardi |
 | stage manager | Nancy Wernick |
 

@@ -316,9 +316,24 @@ people:
       name: "John Johnson"
       person_id: "57844"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "advertising"
+      name: "Art Meets Commerce"
+      person_id: "6792"
+    - role: "company manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
     - role: "production stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -328,6 +343,33 @@ people:
     - role: "Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "Casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising & New Media Marketing"
+      name: "Art Meets Commerce"
+      person_id: "6792"
     - role: "Stage Manager"
       name: "John Bantay"
       person_id: "56834"
@@ -755,23 +797,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & New Media Marketing | Art Meets Commerce |
 | Associate Producer | Al Kahn, Andrew Frank, John Johnson, John Mara, Jr., Joseph Favorito, Lauren Stevens, Myla Lerner, Rebecca Gold, Sue Wagner |
-| Casting | Laura Stanczyk |
-| Company Manager | Barbara Crompton |
 | Executive Producer | Red Awning |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
-| Marketing | HHC Marketing |
-| Press Representative | Chris Boneau, Jackie Green, Kelly Guiod |
 | Producer | Fran Kirmser, Friends of Lombardi, Tony Ponturo |
-| advertising | Art Meets Commerce |
 | associate producer | Lauren Stevens |
-| casting | Laura Stanczyk |
-| company manager | Barbara Crompton |
 | executive producer | Red Awning |
-| general manager | Ltd. 101 Productions |
-| general press representative | Boneau  Bryan Brown |
 | producer | Tony Ponturo |
 | producer (in association with) | Football League |
 
@@ -779,8 +809,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & New Media Marketing | Art Meets Commerce |
+| Casting | Laura Stanczyk |
+| Company Manager | Barbara Crompton |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing | HHC Marketing |
+| Press Representative | Chris Boneau, Jackie Green, Kelly Guiod |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Diane DiVita, John Bantay |
+| advertising | Art Meets Commerce |
+| casting | Laura Stanczyk |
+| company manager | Barbara Crompton |
+| general manager | Ltd. 101 Productions |
+| general press representative | Boneau  Bryan Brown |
 | production stage manager | Tripp Phillips |
 | stage manager | Diane DiVita |
 

@@ -356,9 +356,24 @@ people:
       name: "Severn Sandt"
       person_id: "99361"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "advertising"
+      name: "Great Scott Advertising"
+      person_id: "41864"
     - role: "assistant stage manager"
       name: "Mary Ellen Allison"
       person_id: "75732"
+    - role: "company manager"
+      name: "Mitchell A Weiss"
+      person_id: "81183"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "stage manager"
       name: "Zoya Wyeth"
       person_id: "112642"
@@ -371,6 +386,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mary Ellen Allison"
       person_id: "75732"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Company Manager"
+      name: "Mitchell Weiss"
+      person_id: "81215"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Advertising"
+      name: "Great Scott Advertising"
+      person_id: "41864"
   orchestra:
     - instrument: "Keyboards"
       performer: "Henry Aronson"
@@ -747,30 +780,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Great Scott Advertising |
 | Associate Producer | John Burt, Peter Bogyo, Severn Sandt |
-| Casting | Hughes / Moss Casting |
-| Company Manager | Mitchell Weiss |
-| General Manager | Albert Poland |
-| General Press Representative | Shirley+Herz+Associates |
-| Press Representative | Glenna Freedman |
 | Producer | Hinks Shimberg, Mary Keil, Steven Warnick |
-| advertising | Great Scott Advertising |
 | associate producer | Severn Sandt |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Mitchell A Weiss |
-| general manager | Albert Poland |
-| general press representative | Shirley+Herz+Associates |
 | producer | Steven Warnick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Great Scott Advertising |
 | Assistant Stage Manager | Mary Ellen Allison |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Mitchell Weiss |
+| General Manager | Albert Poland |
+| General Press Representative | Shirley+Herz+Associates |
+| Press Representative | Glenna Freedman |
 | Production Stage Manager | Zoya Kachadurian |
 | Stage Manager | Zoya Kachadurian |
+| advertising | Great Scott Advertising |
 | assistant stage manager | Mary Ellen Allison |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Mitchell A Weiss |
+| general manager | Albert Poland |
+| general press representative | Shirley+Herz+Associates |
 | stage manager | Zoya Wyeth |
 
 ## Orchestra

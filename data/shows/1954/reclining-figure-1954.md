@@ -162,9 +162,33 @@ people:
     - role: "stage manager"
       name: "Harry Davis"
       person_id: "43893"
+    - role: "company manager"
+      name: "Joseph M Grossman"
+      person_id: "59792"
+    - role: "general manager"
+      name: "Phil Adler"
+      person_id: "89545"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "press assistant"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Stage Manager"
       name: "John Cornell"
       person_id: "57168"
+    - role: "Company Manager"
+      name: "Joseph M Grossman"
+      person_id: "59792"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Assistant"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Stage Manager"
       name: "Harry Davis"
       person_id: "43893"
@@ -321,14 +345,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Joseph M Grossman |
-| Press Assistant | Seymour Krawitz |
-| Press Representative | Frank Goodman, Richard Maney |
 | Producer | Henry M Margolis, Martin Gabel |
-| company manager | Joseph M Grossman |
-| general manager | Phil Adler |
-| press assistant | Seymour Krawitz |
-| press representative | Richard Maney |
 | producer | Henry M Margolis |
 | producer (in association with) | Peter Cusick |
 
@@ -336,8 +353,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph M Grossman |
+| Press Assistant | Seymour Krawitz |
+| Press Representative | Frank Goodman, Richard Maney |
 | Stage Manager | Harry Davis, John Cornell |
 | assistant stage manager | Frances Robinson |
+| company manager | Joseph M Grossman |
+| general manager | Phil Adler |
+| press assistant | Seymour Krawitz |
+| press representative | Richard Maney |
 | stage manager | Harry Davis |
 
 ## Orchestra

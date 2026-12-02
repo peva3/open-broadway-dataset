@@ -246,9 +246,21 @@ people:
       name: "Manny Kladitis"
       person_id: "71881"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "casting"
+      name: "Elizabeth R Woodman"
+      person_id: "29720"
     - role: "production manager"
       name: "Rhys Williams"
       person_id: "92400"
+    - role: "general press representative"
+      name: "Inc. Springer Associates"
+      person_id: "100713"
     - role: "production stage manager"
       name: "Suzanne Prueter"
       person_id: "102372"
@@ -264,6 +276,18 @@ people:
     - role: "Production Stage Manager"
       name: "Suzanne Prueter"
       person_id: "102372"
+    - role: "Casting"
+      name: "Elizabeth R Woodman"
+      person_id: "29720"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "General Press Representative"
+      name: "Springer Associates PR"
+      person_id: "pbp-springerassociatespr"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -461,25 +485,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Elizabeth R Woodman |
-| Company Manager | Brig Berney |
 | Executive Producer | Manny Kladitis |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Springer Associates PR |
 | Producer | National Actors Theatre |
-| casting | Elizabeth R Woodman |
-| company manager | Brig Berney |
 | executive producer | Manny Kladitis |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Inc. Springer Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Elizabeth R Woodman |
+| Company Manager | Brig Berney |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR |
 | Production Manager | John H. Paull, III, Rhys Williams, Technical Theater Services, Ltd. |
 | Production Stage Manager | Suzanne Prueter |
+| casting | Elizabeth R Woodman |
+| company manager | Brig Berney |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Inc. Springer Associates |
 | production manager | Rhys Williams |
 | production stage manager | Suzanne Prueter |
 

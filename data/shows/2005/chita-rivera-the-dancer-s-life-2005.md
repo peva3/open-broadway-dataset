@@ -439,18 +439,36 @@ people:
       name: "Michael Milton"
       person_id: "78990"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
     - role: "production stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "assistant stage manager"
       name: "David M Beris"
       person_id: "22014"
     - role: "stage manager"
       name: "Gary Mickelson"
       person_id: "37743"
+    - role: "company manager"
+      name: "Judi Wilfore"
+      person_id: "60657"
+    - role: "casting"
+      name: "Mark Simon"
+      person_id: "74804"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -463,6 +481,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "David M Beris"
       person_id: "22014"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "Company Manager"
+      name: "Judi Wilfore"
+      person_id: "60657"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Jon Dimond"
+      person_id: "pbp-jondimond"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "percussion"
       performer: "\"ii\" Bill Hayes"
@@ -821,23 +866,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Dan Gallagher, Michael Milton |
 | Co-Producer | Bernard Carragher, G Marlyne Sexton, Jamie deRoy, Jennifer Maloney-Prezioso, Judith Ann Abrams, Patricia Flicker Addiss, Robert Rittereiser, Scott Prisand, Stefany Bergson |
-| Company Manager | Judi Wilfore |
 | Executive Producer | Aldo Scrofani, Marty Bell |
-| General Manager | Alan Wasser |
-| General Press Representative | Barlow Hartman |
-| Marketing | TMG - The Marketing Group |
-| Press Representative | John Barlow, Jon Dimond, Michael Hartman, Rick Miramontez |
 | Producer | Aldo Scrofani, Bernard Abrams, Chase Mishkin, Joe McGinnis, Martin Richards, Marty Bell, Michael Speyer, Sam Crothers, Tracy Aron |
-| advertising | Inc. Spotco |
 | associate producer | Michael Milton |
-| casting | Mark Simon |
-| company manager | Judi Wilfore |
-| general manager | Alan Wasser Associates |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Barlow Hartman Public Relations |
 | producer | Michael Speyer |
 | producer (in association with) | G Marlyne Sexton |
 
@@ -845,11 +878,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | David M Beris |
+| Company Manager | Judi Wilfore |
+| General Manager | Alan Wasser |
+| General Press Representative | Barlow Hartman |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | John Barlow, Jon Dimond, Michael Hartman, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Gary Mickelson |
+| advertising | Inc. Spotco |
 | assistant stage manager | David M Beris |
+| casting | Mark Simon |
+| company manager | Judi Wilfore |
+| general manager | Alan Wasser Associates |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Barlow Hartman Public Relations |
 | production manager | Aurora Productions |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Gary Mickelson |

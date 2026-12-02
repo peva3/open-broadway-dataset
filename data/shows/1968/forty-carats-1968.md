@@ -303,15 +303,33 @@ people:
       name: "Samuel Liff"
       person_id: "98381"
   crew:
+    - role: "casting"
+      name: "Alan Shayne Associates"
+      person_id: "1931"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "production stage manager"
       name: "James Burrows"
       person_id: "51269"
     - role: "stage manager"
       name: "Jeff Chambers"
       person_id: "54153"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "assistant stage manager"
       name: "Michael Nouri"
       person_id: "79017"
+    - role: "company manager"
+      name: "Richard Highley"
+      person_id: "92819"
     - role: "Production Stage Manager"
       name: "James Burrows"
       person_id: "51269"
@@ -324,9 +342,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Susan King"
       person_id: "102121"
+    - role: "Casting"
+      name: "Alan Shayne Associates"
+      person_id: "1931"
+    - role: "Morosco Theatre General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Richard Highley"
+      person_id: "92819"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Stage Manager"
       name: "Jim Stevenson"
       person_id: "55568"
+    - role: "Press Representative"
+      name: "Harry Nigro"
+      person_id: "44273"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -532,22 +580,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
 | Associate Producer | Samuel Liff |
-| Casting | Alan Shayne Associates |
-| Company Manager | Richard Highley |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Morosco Theatre General Manager | Richard Horner |
-| Press Representative | Harry Nigro, Leo Stern, Shirley Herz |
 | Producer | David Merrick |
-| advertising | Fred Golden |
 | associate producer | Samuel Liff |
-| casting | Alan Shayne Associates |
-| company manager | Richard Highley |
-| general manager | Jack Schlissel |
-| general press representative | Lee Solters |
-| press representative | Leo Stern |
 | producer | David Merrick |
 | producer (in association with) | Ltd. Beresford Productions |
 
@@ -555,10 +590,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Michael Nouri, Susan King |
+| Casting | Alan Shayne Associates |
+| Company Manager | Richard Highley |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Morosco Theatre General Manager | Richard Horner |
+| Press Representative | Harry Nigro, Leo Stern, Shirley Herz |
 | Production Stage Manager | James Burrows |
 | Stage Manager | Jeff Chambers, Jim Stevenson |
+| advertising | Fred Golden |
 | assistant stage manager | Michael Nouri |
+| casting | Alan Shayne Associates |
+| company manager | Richard Highley |
+| general manager | Jack Schlissel |
+| general press representative | Lee Solters |
+| press representative | Leo Stern |
 | production stage manager | James Burrows |
 | stage manager | Jeff Chambers |
 

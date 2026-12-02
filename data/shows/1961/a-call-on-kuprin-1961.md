@@ -350,6 +350,9 @@ people:
     - role: "stage manager"
       name: "John Allen"
       person_id: "56762"
+    - role: "press representative"
+      name: "Maxine Keith"
+      person_id: "77487"
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -359,6 +362,15 @@ people:
     - role: "Stage Manager"
       name: "John Allen"
       person_id: "56762"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "Maxine Keith"
+      person_id: "77487"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -523,17 +535,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lewis Harmon, Maxine Keith, Sol Jacobson |
 | Producer | Harold Prince, Robert E Griffith |
-| press representative | Maxine Keith |
 | producer | Harold S Prince |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Maxine Keith, Sol Jacobson |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | John Allen |
+| press representative | Maxine Keith |
 | production stage manager | Ruth Mitchell |
 | stage manager | John Allen |
 

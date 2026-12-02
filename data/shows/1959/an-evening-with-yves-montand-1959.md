@@ -71,9 +71,24 @@ people:
       name: "Jacques Canetti"
       person_id: "pbp-jacquescanetti"
   crew:
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "Stage Manager"
       name: "John Effrat"
       person_id: "57372"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "General Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "General Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "General Press Representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
   orchestra:
     - instrument: "Accordion"
       performer: "Nick Perito"
@@ -223,17 +238,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Roy A Somlyo |
-| General Press Representative | Martin Shwartz, Richard Maney, Tom Trenkle |
 | Producer | Jacques Canetti, Norman Granz |
-| general manager | Roy A Somlyo |
 | producer | Norman Granz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Roy A Somlyo |
+| General Press Representative | Martin Shwartz, Richard Maney, Tom Trenkle |
 | Stage Manager | John Effrat |
+| general manager | Roy A Somlyo |
 
 ## Orchestra
 

@@ -552,9 +552,21 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "company manager"
+      name: "LA Glassburn"
+      person_id: "64413"
     - role: "stage manager"
       name: "Mark Dobrow"
       person_id: "74617"
+    - role: "lct general press agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -570,6 +582,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mark Dobrow"
       person_id: "74617"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "LCT Associate General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "Company Manager"
+      name: "LA Glassburn"
+      person_id: "64413"
+    - role: "Assistant Company Manager"
+      name: "Dhyana Colony"
+      person_id: "pbp-dhyanacolony"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Rave Advertising"
+      person_id: "pbp-raveadvertising"
   orchestra:
     - instrument: "bass"
       performer: "Benjamin Franklin Brown"
@@ -1016,20 +1049,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
-| Assistant Company Manager | Dhyana Colony |
-| Casting | The TRC Company |
-| Company Manager | LA Glassburn |
-| LCT Associate General Manager | Adam Siegel |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Philip Rinaldi |
 | LCT Musical Theatre Associate Producer | Ira Weitzman |
 | Producer | Lincoln Center Theater |
-| casting | Tara Rubin Casting |
-| company manager | LA Glassburn |
-| lct general manager | Steven C Callahan |
-| lct general press agent | Philip Rinaldi |
 | lct musical theatre associate producer | Ira Weitzman |
 | producer | Andre Bishop |
 
@@ -1037,10 +1059,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Rave Advertising |
+| Assistant Company Manager | Dhyana Colony |
 | Assistant Stage Manager | Lisa Buxbaum, Mark Dobrow |
+| Casting | The TRC Company |
+| Company Manager | LA Glassburn |
 | LCT Assistant Production Manager | Paul Smithyman |
+| LCT Associate General Manager | Adam Siegel |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Peter Wolf |
+| casting | Tara Rubin Casting |
+| company manager | LA Glassburn |
+| lct general manager | Steven C Callahan |
+| lct general press agent | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
 | stage manager | Mark Dobrow |
 

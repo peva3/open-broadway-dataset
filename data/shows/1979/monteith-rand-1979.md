@@ -72,15 +72,39 @@ people:
       name: "James Lipton"
       person_id: "51816"
   crew:
+    - role: "general press representative"
+      name: "Bill Evans"
+      person_id: "11120"
     - role: "production stage manager"
       name: "Charlie Gray"
       person_id: "17214"
+    - role: "advertising"
+      name: "Eugene Secunda"
+      person_id: "32445"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "Assistant Stage Manager"
       name: "Bill Russell"
       person_id: "11261"
     - role: "Production Stage Manager"
       name: "Charles Gray"
       person_id: "16370"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "General Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "General Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Advertising"
+      name: "Eugene Secunda"
+      person_id: "32445"
+    - role: "Advertising"
+      name: "The Entertainment Group"
+      person_id: "103752"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -201,21 +225,21 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eugene Secunda, The Entertainment Group |
-| General Manager | Max Allentuck |
-| General Press Representative | Bill Evans, Howard Atlee |
 | Producer | James Lipton |
-| advertising | Eugene Secunda |
-| general manager | Max Allentuck |
-| general press representative | Bill Evans |
 | producer | James Lipton Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eugene Secunda, The Entertainment Group |
 | Assistant Stage Manager | Bill Russell |
+| General Manager | Max Allentuck |
+| General Press Representative | Bill Evans, Howard Atlee |
 | Production Stage Manager | Charles Gray |
+| advertising | Eugene Secunda |
+| general manager | Max Allentuck |
+| general press representative | Bill Evans |
 | production stage manager | Charlie Gray |
 
 ## Orchestra

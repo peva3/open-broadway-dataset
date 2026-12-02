@@ -300,12 +300,33 @@ people:
       name: "Robert G Bartner"
       person_id: "94129"
   crew:
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "associate general manager"
+      name: "Caroline Prugh"
+      person_id: "14952"
+    - role: "company manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "casting"
+      name: "Harriet Bass"
+      person_id: "43508"
+    - role: "general manager"
+      name: "James Triner"
+      person_id: "52228"
     - role: "production stage manager"
       name: "Narda Alcorn"
       person_id: "83699"
     - role: "stage manager"
       name: "Neveen Mahmoud"
       person_id: "84467"
+    - role: "assistant general manager"
+      name: "Ryan Smith"
+      person_id: "97564"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -315,6 +336,36 @@ people:
     - role: "Stage Manager"
       name: "Neveen Mahmoud"
       person_id: "84467"
+    - role: "Casting"
+      name: "Harriet Bass"
+      person_id: "43508"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "Company Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -664,31 +715,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Robert G Bartner |
-| Casting | Harriet Bass |
-| Company Manager | Chris Morey |
-| General Manager | James Triner, Stuart Thompson Productions |
-| General Press Representative | Barlow Hartman |
-| Press Representative | Carol R Fineman, John Barlow, Leslie Papa, Michael Hartman |
 | Producer | Carole Shorenstein Hays, Jujamcyn Theaters |
-| advertising | Inc. Spotco |
-| assistant general manager | Ryan Smith |
-| associate general manager | Caroline Prugh |
 | associate producer | Robert G Bartner |
-| casting | Harriet Bass |
-| company manager | Chris Morey |
-| general manager | James Triner |
-| press representative | Barlow Hartman Public Relations |
 | producer | Carole Shorenstein Hays |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Harriet Bass |
+| Company Manager | Chris Morey |
+| General Manager | James Triner, Stuart Thompson Productions |
+| General Press Representative | Barlow Hartman |
+| Press Representative | Carol R Fineman, John Barlow, Leslie Papa, Michael Hartman |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Narda Alcorn |
 | Stage Manager | Neveen Mahmoud |
+| advertising | Inc. Spotco |
+| assistant general manager | Ryan Smith |
+| associate general manager | Caroline Prugh |
+| casting | Harriet Bass |
+| company manager | Chris Morey |
+| general manager | James Triner |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Narda Alcorn |
 | stage manager | Neveen Mahmoud |
 

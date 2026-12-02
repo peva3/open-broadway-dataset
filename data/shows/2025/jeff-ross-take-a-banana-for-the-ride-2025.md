@@ -155,6 +155,36 @@ people:
     - role: "Production Props"
       name: "Lauren Page Russell"
       person_id: "pbp-laurenpagerussell"
+    - role: "General Manager"
+      name: "Rebecca Crigler"
+      person_id: "pbp-rebeccacrigler"
+    - role: "Associate General Manager"
+      name: "Siani Woods"
+      person_id: "pbp-sianiwoods"
+    - role: "Company Manager"
+      name: "Rebecca F. Sherman"
+      person_id: "pbp-rebeccafsherman"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Caitlin Brightman"
+      person_id: "pbp-caitlinbrightman"
+    - role: "Press Representative"
+      name: "Danaley Silan"
+      person_id: "pbp-danaleysilan"
+    - role: "Press Representative"
+      name: "Elizabeth Erb"
+      person_id: "pbp-elizabetherb"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Violin"
       performer: "Felix Herbst"
@@ -344,23 +374,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Associate General Manager | Siani Woods |
 | Co-Producer | David Moore/Strictly Business Entertainment, Hard Rock International, Nicki S. Harris, R. Todd Rockefeller |
-| Company Manager | Rebecca F. Sherman |
 | Executive Producer | Nathan Gehan/Jamison Scott, ShowTown Productions |
-| General Manager | Rebecca Crigler |
-| General Press Representative | Vivacity Media Group |
 | Jeff Ross' Associate Producer | Eddie Ewing |
 | Jeff Ross’ Executive Producer & Manager | Amy Zvi |
-| Press Representative | Caitlin Brightman, Danaley Silan, Elizabeth Erb, Leslie Papa, Whitney Holden Gore |
 | Producer | Eric Nederlander, Marc Cornstein, Robert Nederlander, Jr., Tony Eisenberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
 | Assistant Stage Manager | Shana Ferguson |
+| Associate General Manager | Siani Woods |
+| Company Manager | Rebecca F. Sherman |
+| General Manager | Rebecca Crigler |
+| General Press Representative | Vivacity Media Group |
+| Press Representative | Caitlin Brightman, Danaley Silan, Elizabeth Erb, Leslie Papa, Whitney Holden Gore |
 | Production Props | Lauren Page Russell |
 | Production Stage Manager | Charles M. Turner III |
 

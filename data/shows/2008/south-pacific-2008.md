@@ -900,18 +900,39 @@ people:
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
+    - role: "general manager"
+      name: "Adam Siegel"
+      person_id: "824"
     - role: "assistant stage manager"
       name: "Dana Williams"
       person_id: "20823"
+    - role: "assistant company manager"
+      name: "Daniel Hoyos"
+      person_id: "20949"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "associate general manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "company manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
     - role: "assistant stage manager (replacement)"
       name: "Paul J Smith"
       person_id: "87714"
+    - role: "press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
     - role: "production stage manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -927,12 +948,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Samantha Greene"
       person_id: "pbp-samanthagreene"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "Associate General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Assistant Company Manager"
+      name: "Jessica Perlmeter Cochrane"
+      person_id: "55195"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "LCT Press Associate"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Rolt Smith"
       person_id: "95559"
     - role: "Assistant Stage Manager"
       name: "Dana Williams"
       person_id: "20823"
+    - role: "Company Manager"
+      name: "Jessica Perlmeter Cochrane"
+      person_id: "55195"
+    - role: "Company Manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "Assistant Company Manager"
+      name: "Daniel Hoyos"
+      person_id: "20949"
   orchestra:
     - instrument: "drums/percussion"
       performer: "Bill Lanham"
@@ -2505,38 +2559,38 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Daniel Hoyos, Jessica Perlmeter Cochrane |
-| Associate General Manager | Jessica Niebanck |
-| Casting | Telsey + Company |
-| Company Manager | Jessica Perlmeter Cochrane, Josh Lowenthal, Matthew Markoff |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi |
 | LCT Musical Theater Associate Producer | Ira Weitzman |
-| LCT Press Associate | Barbara Carroll |
 | Producer | Lincoln Center Theater |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Daniel Hoyos |
-| associate general manager | Jessica Niebanck |
-| casting | Telsey + Company |
-| company manager | Matthew Markoff |
-| general manager | Adam Siegel |
 | lct musical theatre associate producer | Ira Weitzman |
-| press representative | Philip+Rinaldi+Publicity |
 | producer (in association with) | Bob Boyett |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Daniel Hoyos, Jessica Perlmeter Cochrane |
 | Assistant Stage Manager | Dana Williams, David Sugarman, Samantha Greene |
+| Associate General Manager | Jessica Niebanck |
 | Associate Production Manager | Paul Smithyman |
+| Casting | Telsey + Company |
+| Company Manager | Jessica Perlmeter Cochrane, Josh Lowenthal, Matthew Markoff |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Press Associate | Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Michael Brunner, Rolt Smith |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Daniel Hoyos |
 | assistant stage manager | Dana Williams |
 | assistant stage manager (replacement) | Paul J Smith |
+| associate general manager | Jessica Niebanck |
+| casting | Telsey + Company |
+| company manager | Matthew Markoff |
+| general manager | Adam Siegel |
 | lct production manager | Jeff Hamlin |
+| press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Rolt Smith |
 
 ## Orchestra

@@ -198,12 +198,33 @@ people:
       name: "Lillian Libman"
       person_id: "67448"
   crew:
+    - role: "company manager"
+      name: "Jerry Livengood"
+      person_id: "54967"
+    - role: "advertising"
+      name: "Norman Weiner"
+      person_id: "85517"
+    - role: "press representative"
+      name: "Sheila Porter"
+      person_id: "99650"
     - role: "production manager"
       name: "Ltd. Tag Foundation"
       person_id: "102910"
     - role: "Production Manager"
       name: "TAG Foundation, Ltd."
       person_id: "pbp-tagfoundationltd"
+    - role: "Company Manager"
+      name: "Jerry Livengood"
+      person_id: "54967"
+    - role: "Press"
+      name: "Sheila Porter"
+      person_id: "99650"
+    - role: "Advertising"
+      name: "Norman Weiner"
+      person_id: "85517"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra:
     - instrument: "cello"
       performer: "George Koutzen"
@@ -403,21 +424,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates, Norman Weiner |
-| Company Manager | Jerry Livengood |
 | Executive Producer | Lillian Libman |
-| Press | Sheila Porter |
 | Producer | James M Nederlander, S. A. Gorlinsky |
-| advertising | Norman Weiner |
-| company manager | Jerry Livengood |
 | executive producer | Lillian Libman |
-| press representative | Sheila Porter |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates, Norman Weiner |
+| Company Manager | Jerry Livengood |
+| Press | Sheila Porter |
 | Production Manager | TAG Foundation, Ltd. |
+| advertising | Norman Weiner |
+| company manager | Jerry Livengood |
+| press representative | Sheila Porter |
 | production manager | Ltd. Tag Foundation |
 
 ## Orchestra

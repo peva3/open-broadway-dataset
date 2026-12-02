@@ -220,9 +220,24 @@ people:
       name: "Arnold Saint Subber"
       person_id: "6740"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
     - role: "stage manager"
       name: "George Rondo"
       person_id: "39327"
+    - role: "press representative"
+      name: "Harry Nigro"
+      person_id: "44273"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "company manager"
+      name: "James Turner"
+      person_id: "52235"
+    - role: "casting"
+      name: "Jessica Levy"
+      person_id: "55180"
     - role: "production stage manager"
       name: "Tom Porter"
       person_id: "105566"
@@ -232,12 +247,30 @@ people:
     - role: "Stage Manager"
       name: "George Rondo"
       person_id: "39327"
+    - role: "Casting"
+      name: "Jessica Levy"
+      person_id: "55180"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "James Turner"
+      person_id: "52235"
+    - role: "Press Representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "Production Stage Manager"
       name: "James Bernardi"
       person_id: "51218"
     - role: "Stage Manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "Press Representative"
+      name: "Harry Nigro"
+      person_id: "44273"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -465,25 +498,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Casting | Jessica Levy |
-| Company Manager | James Turner |
-| General Manager | C Edwin Knill |
-| Press Representative | Cheryl Sue Dolby, Harry Nigro |
 | Producer | Arnold Saint Subber |
-| advertising | Ingram Ash |
-| casting | Jessica Levy |
-| company manager | James Turner |
-| general manager | C Edwin Knill |
-| press representative | Harry Nigro |
 | producer | Subber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Jessica Levy |
+| Company Manager | James Turner |
+| General Manager | C Edwin Knill |
+| Press Representative | Cheryl Sue Dolby, Harry Nigro |
 | Production Stage Manager | James Bernardi, Tom Porter |
 | Stage Manager | George Rondo, Philip Cusack |
+| advertising | Ingram Ash |
+| casting | Jessica Levy |
+| company manager | James Turner |
+| general manager | C Edwin Knill |
+| press representative | Harry Nigro |
 | production stage manager | Tom Porter |
 | stage manager | George Rondo |
 

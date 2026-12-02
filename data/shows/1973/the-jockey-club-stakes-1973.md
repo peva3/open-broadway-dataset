@@ -216,6 +216,9 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
+    - role: "press representative"
+      name: "Michael Sean O'Shea"
+      person_id: "79157"
     - role: "production stage manager"
       name: "Mikos Kafkalis"
       person_id: "79676"
@@ -228,6 +231,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ethel Drew"
       person_id: "32006"
+    - role: "General Manager"
+      name: "J Charles Gilbert"
+      person_id: "49325"
+    - role: "General Manager"
+      name: "Philip J Smith"
+      person_id: "89752"
+    - role: "Press Representative"
+      name: "Michael Sean O'Shea"
+      person_id: "79157"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -387,11 +402,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| General Manager | J Charles Gilbert, Philip J Smith |
-| Press Representative | Michael Sean O'Shea |
 | Producer | J Charles Gilbert, Roger L Stevens |
-| press representative | Michael Sean O'Shea |
 | producer | Roger L Stevens |
 | producer (by arrangement with) | Peter Saunders Ltd |
 | producer (in association with) | Moe Septee |
@@ -400,8 +411,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Ethel Drew, Jay Lanin |
+| General Manager | J Charles Gilbert, Philip J Smith |
+| Press Representative | Michael Sean O'Shea |
 | Production Stage Manager | Mikos Kafkalis |
+| press representative | Michael Sean O'Shea |
 | production stage manager | Mikos Kafkalis |
 
 ## Orchestra

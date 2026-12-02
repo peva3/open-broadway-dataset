@@ -214,6 +214,24 @@ people:
       name: "Barry Grove"
       person_id: "8536"
   crew:
+    - role: "press associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
     - role: "Production Manager"
       name: "Kurt Gardner"
       person_id: "64216"
@@ -223,6 +241,30 @@ people:
     - role: "Stage Manager"
       name: "Justin Scribner"
       person_id: "61599"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Company Manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Associate Production Manager"
       name: "Philip Naudé"
       person_id: "89805"
@@ -446,30 +488,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | Lindsey Sag |
-| Company Manager | Seth Shepsle |
 | Executive Producer | Barry Grove |
-| MTC General Manager | Florie Seery |
-| Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver |
 | Producer | Manhattan+Theatre+Club |
-| advertising | Inc. Spotco |
-| casting | Nancy Piccione |
-| company manager | Seth Shepsle |
-| general manager | Florie Seery |
-| press associate | Aaron Meier |
-| press representative | Boneau  Bryan Brown |
 | producer | Manhattan+Theatre+Club |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Production Manager | Kelsey Martinez |
+| Associate General Manager | Lindsey Sag |
 | Associate Production Manager | Philip Naudé |
+| Company Manager | Seth Shepsle |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver |
 | Production Manager | Kurt Gardner |
 | Production Stage Manager | Laurie Goldfeder |
 | Stage Manager | Justin Scribner |
+| advertising | Inc. Spotco |
+| casting | Nancy Piccione |
+| company manager | Seth Shepsle |
+| general manager | Florie Seery |
+| press associate | Aaron Meier |
+| press representative | Boneau  Bryan Brown |
 
 ## Orchestra
 

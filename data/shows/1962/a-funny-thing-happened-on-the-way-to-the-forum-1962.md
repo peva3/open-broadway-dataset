@@ -414,18 +414,51 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "stage manager"
       name: "James Bronson"
       person_id: "51256"
+    - role: "casting"
+      name: "Judith Abbott"
+      person_id: "60666"
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
     - role: "Stage Manager"
       name: "James Bronson"
       person_id: "51256"
+    - role: "Casting"
+      name: "Judith Abbott"
+      person_id: "60666"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Company Manager"
+      name: "Clarence Jacobson"
+      person_id: "18624"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -808,24 +841,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Casting | Judith Abbott |
-| Company Manager | Clarence Jacobson |
-| General Manager | Carl Fisher |
-| Press Representative | Lewis Harmon, Mary Bryant, Sol Jacobson |
 | Producer | Harold Prince |
-| advertising | Ingram Ash |
-| casting | Judith Abbott |
-| general manager | Carl Fisher |
-| press representative | Sol Jacobson |
 | producer | Harold Prince |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Judith Abbott |
+| Company Manager | Clarence Jacobson |
+| General Manager | Carl Fisher |
+| Press Representative | Lewis Harmon, Mary Bryant, Sol Jacobson |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | James Bronson |
+| advertising | Ingram Ash |
+| casting | Judith Abbott |
+| general manager | Carl Fisher |
+| press representative | Sol Jacobson |
 | production stage manager | Ruth Mitchell |
 | stage manager | James Bronson |
 

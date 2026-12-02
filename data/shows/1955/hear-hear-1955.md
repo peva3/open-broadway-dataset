@@ -299,6 +299,12 @@ people:
     - role: "Stage Manager"
       name: "Charles Corson"
       person_id: "pbp-charlescorson"
+    - role: "Company Manager"
+      name: "Arthur Klein"
+      person_id: "7114"
+    - role: "Press Representative"
+      name: "Max Gendel"
+      person_id: "77334"
   orchestra:
     - instrument: "violin"
       performer: "Ben Feldham"
@@ -577,8 +583,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Arthur Klein |
-| Press Representative | Max Gendel |
 | Producer | Fred Waring |
 | producer | Fred Waring |
 
@@ -586,6 +590,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Arthur Klein |
+| Press Representative | Max Gendel |
 | Stage Manager | Charles Corson |
 
 ## Orchestra

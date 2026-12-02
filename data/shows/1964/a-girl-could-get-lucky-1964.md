@@ -110,9 +110,21 @@ people:
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "press representative"
+      name: "Midori Tsuji"
+      person_id: "79523"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Midori Tsuji"
+      person_id: "79523"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -240,9 +252,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bill Doll, Midori Tsuji, Shirley Herz |
 | Producer | Gerald Oestreicher, Laurence Feldman |
-| press representative | Midori Tsuji |
 | producer | Gerald Oestreicher |
 | producer (in association with) | Idar Productions |
 
@@ -250,7 +260,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll, Midori Tsuji, Shirley Herz |
 | Production Stage Manager | James S Gelb |
+| press representative | Midori Tsuji |
 | production stage manager | James Gelb |
 
 ## Orchestra

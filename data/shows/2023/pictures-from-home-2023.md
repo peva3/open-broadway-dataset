@@ -230,6 +230,18 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Adam Caldwell"
+      person_id: "760"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "Casting"
+      name: "Destiny Lilly"
+      person_id: "pbp-destinylilly"
     - role: "Production Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
@@ -239,6 +251,39 @@ people:
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "General Manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "Company Manager"
+      name: "Brian Tucker"
+      person_id: "pbp-briantucker"
+    - role: "Assistant Company Manager"
+      name: "Leon Jones"
+      person_id: "pbp-leonjones"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Lilly Claar"
+      person_id: "pbp-lillyclaar"
+    - role: "Press Representative"
+      name: "Nicolette Carcaldi"
+      person_id: "pbp-nicolettecarcaldi"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Assistant Company Manager"
+      name: "Turner Barger"
+      person_id: "pbp-turnerbarger"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -459,22 +504,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Leon Jones, Turner Barger |
 | Associate Producer | Cambra Overend, Patrick W. Jones |
-| Casting | Adam Caldwell, Destiny Lilly, The Telsey Office, William Cantler |
-| Company Manager | Brian Tucker |
-| Digital Marketing | Situation Interactive |
-| General Manager | RCI Theatricals |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alana Karpoff, Lilly Claar, Matt Polk, Nicolette Carcaldi |
 | Producer | Alexander “Sandy” Marshall/Weird Sisters Productions, Bob Boyett, Brad Blume, Creative Partners Productions, GFOUR Productions, Glass Half Full Productions, Hunter Arnold, Jacob Soroken Porter, Jayne Baron Sherman, Jeffrey Richards, Judith Manocherian, Kathleen K Johnson, Kayla Greenspan, Louise L. Gund, Marc David Levine, Mark S. Golub &amp; David S. Golub, Patrick Myles, Rebecca Gold, Richard D. Batchelder, Jr., Roundabout Theatre Company, Stephanie P McClelland, Stewart F. Lane/Bonnie Comley, Wiesenfeld/Streicker/Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Leon Jones, Turner Barger |
 | Assistant Stage Manager | John Bantay |
+| Casting | Adam Caldwell, Destiny Lilly, The Telsey Office, William Cantler |
+| Company Manager | Brian Tucker |
+| Digital Marketing | Situation Interactive |
+| General Manager | RCI Theatricals |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alana Karpoff, Lilly Claar, Matt Polk, Nicolette Carcaldi |
 | Production Stage Manager | Jill Cordle |
 | Props Supervisor | Kathy FabianPropstar |
 

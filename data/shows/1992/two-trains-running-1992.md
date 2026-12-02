@@ -167,18 +167,54 @@ people:
       name: "Benjamin Mordecai"
       person_id: "9428"
   crew:
+    - role: "marketing consultant"
+      name: "Delphine Lester"
+      person_id: "22902"
     - role: "stage manager"
       name: "Fred Seagraves"
       person_id: "36631"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "production stage manager"
       name: "Karen L Carpenter"
       person_id: "61800"
+    - role: "general manager"
+      name: "Laurel Ann Wilson"
+      person_id: "65048"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "company manager"
+      name: "Noel Gilmore"
+      person_id: "85094"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Karen L Carpenter"
       person_id: "61800"
     - role: "Stage Manager"
       name: "Fred Seagraves"
       person_id: "36631"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "General Manager"
+      name: "Laurel Ann Wilson"
+      person_id: "65048"
+    - role: "Company Manager"
+      name: "Noel Gilmore"
+      person_id: "85094"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Marketing Consultant"
+      name: "Delphine Lester"
+      person_id: "22902"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -626,22 +662,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Meg Simon |
-| Company Manager | Noel Gilmore |
 | Executive Producer | Benjamin Mordecai |
-| General Manager | Laurel Ann Wilson |
-| General Press Representative | Jeffrey Richards Associates |
-| Marketing Consultant | Delphine Lester |
 | Original Producer | Yale Repertory Theatre |
 | Producer | Center Theatre Group, Jujamcyn Theaters, Yale Repertory Theatre |
-| advertising | Inc. Serino Coyne |
-| casting | Meg Simon |
-| company manager | Noel Gilmore |
 | executive producer | Benjamin Mordecai |
-| general manager | Laurel Ann Wilson |
-| general press representative | Jeffrey Richards Associates |
-| marketing consultant | Delphine Lester |
 | producer | Yale Repertory Theatre |
 | producer (in association with) | Seattle Repertory Theatre |
 
@@ -649,8 +673,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Meg Simon |
+| Company Manager | Noel Gilmore |
+| General Manager | Laurel Ann Wilson |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing Consultant | Delphine Lester |
 | Production Stage Manager | Karen L Carpenter |
 | Stage Manager | Fred Seagraves |
+| advertising | Inc. Serino Coyne |
+| casting | Meg Simon |
+| company manager | Noel Gilmore |
+| general manager | Laurel Ann Wilson |
+| general press representative | Jeffrey Richards Associates |
+| marketing consultant | Delphine Lester |
 | production stage manager | Karen L Carpenter |
 | stage manager | Fred Seagraves |
 

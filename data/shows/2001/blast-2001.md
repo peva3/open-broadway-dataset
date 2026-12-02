@@ -603,12 +603,30 @@ people:
       name: "Matt Olin"
       person_id: "pbp-mattolin"
   crew:
+    - role: "press associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "stage manager"
       name: "Victor Lukas"
       person_id: "107201"
     - role: "production stage manager"
       name: "William Coiner"
       person_id: "110402"
+    - role: "company manager"
+      name: "William Schaeffer"
+      person_id: "111456"
     - role: "Production Manager"
       name: "Tech Production Services, Inc."
       person_id: "pbp-techproductionservicesinc"
@@ -621,6 +639,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Janine Pangburn"
       person_id: "pbp-janinepangburn"
+    - role: "General Manager"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "Company Manager"
+      name: "Bill Schaeffer"
+      person_id: "pbp-billschaeffer"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Adriana Douzos"
+      person_id: "pbp-adrianadouzos"
+    - role: "Marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -975,34 +1026,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Donnie Vandoren |
-| Company Manager | Bill Schaeffer |
 | Executive Producer | Dodger Management Group, Matt Olin |
-| General Manager | Dodger Management Group |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Dodger Marketing |
-| Marketing Consultant | Margery Singer |
-| Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Jacobs, Jackie Green, Susanne Tighe |
 | Producer | Cook Group Incorporated, Star of Indiana |
-| advertising | Inc. Serino Coyne |
 | associate producer | Donnie Vandoren |
-| company manager | William Schaeffer |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Dodger Marketing |
-| marketing consultant | Margery Singer |
-| press associate | Amy Jacobs |
-| press representative | Boneau  Bryan Brown |
 | producer | Cook Group Incorporated |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Janine Pangburn |
+| Company Manager | Bill Schaeffer |
+| General Manager | Dodger Management Group |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Jacobs, Jackie Green, Susanne Tighe |
 | Production Manager | Tech Production Services, Inc. |
 | Production Stage Manager | William Coiner |
 | Stage Manager | Victor Lukas |
+| advertising | Inc. Serino Coyne |
+| company manager | William Schaeffer |
+| marketing | Dodger Marketing |
+| marketing consultant | Margery Singer |
+| press associate | Amy Jacobs |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | William Coiner |
 | stage manager | Victor Lukas |
 

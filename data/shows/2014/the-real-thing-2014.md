@@ -270,12 +270,48 @@ people:
     - role: "Stage Manager"
       name: "Samantha Watson"
       person_id: "98258"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
     - role: "Associate Properties Supervisor"
       name: "John Estep"
       person_id: "pbp-johnestep"
+    - role: "General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Carly DiFulvio Allen"
+      person_id: "pbp-carlydifulvioallen"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Alexandra Cutler"
+      person_id: "pbp-alexandracutler"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -512,15 +548,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Carrie Gardner, Jim Carnahan |
-| Company Manager | Carly DiFulvio Allen |
-| General Manager | Denise Cooper |
-| General Press Representative | Polk &amp; Co. |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
 | producer | Roundabout Theatre Company |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 
@@ -528,9 +556,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Associate Properties Supervisor | John Estep |
+| Casting | Carrie Gardner, Jim Carnahan |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Denise Cooper |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Charles Means |
 | Props Supervisor | Kathy FabianPropstar |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Samantha Watson |
 | production stage manager | Charles Means |
 | props supervisor | Kathy FabianPropstar |

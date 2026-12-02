@@ -210,6 +210,9 @@ people:
       name: "Melvin Van Peebles"
       person_id: "78184"
   crew:
+    - role: "press representative"
+      name: "Arthur Rubine"
+      person_id: "7275"
     - role: "production stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
@@ -225,6 +228,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jerry Lawes"
       person_id: "pbp-jerrylawes"
+    - role: "Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "Press Representative"
+      name: "Arthur Rubine"
+      person_id: "7275"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -412,9 +421,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Arthur Rubine, Michael Alpert |
 | Producer | Melvin Van Peebles |
-| press representative | Arthur Rubine |
 | producer | Melvin Van Peebles |
 
 ## Stage Crew
@@ -422,8 +429,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jerry Lawes |
+| Press Representative | Arthur Rubine, Michael Alpert |
 | Production Stage Manager | Charles Blackwell |
 | Stage Manager | Charles Briggs |
+| press representative | Arthur Rubine |
 | production stage manager | Charles Blackwell |
 | stage manager | Charles Briggs |
 

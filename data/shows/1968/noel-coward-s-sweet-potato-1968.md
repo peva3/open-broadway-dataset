@@ -211,9 +211,15 @@ people:
     - role: "production stage manager"
       name: "Charlie Gray"
       person_id: "17214"
+    - role: "press representative"
+      name: "John Springer Associates"
+      person_id: "58589"
     - role: "Production Stage Manager"
       name: "Charles Gray"
       person_id: "16370"
+    - role: "Press Representative"
+      name: "John Springer Associates"
+      person_id: "58589"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -361,16 +367,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | John Springer Associates |
 | Producer | Robert L Steele |
-| press representative | John Springer Associates |
 | producer | Robert L Steele |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | John Springer Associates |
 | Production Stage Manager | Charles Gray |
+| press representative | John Springer Associates |
 | production stage manager | Charlie Gray |
 
 ## Orchestra

@@ -637,6 +637,18 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "general manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
     - role: "production stage manager"
       name: "Peter B Mumford"
       person_id: "89005"
@@ -652,6 +664,30 @@ people:
     - role: "Stage Manager"
       name: "Robert B Gould"
       person_id: "93713"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "General Manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Company Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "New York Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Press Representative International Tour"
+      name: "Norman Zagier"
+      person_id: "85530"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
+    - role: "Company Manager"
+      name: "Beth Williams"
+      person_id: "10352"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -967,26 +1003,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Johnson Liff Associates |
-| Company Manager | Allan Williams, Beth Williams |
-| General Manager | Joey Parnes, Marvin A. Krauss Associates |
-| New York Press Representative | Fred Nathan &amp; Associates |
 | Original Producer on Broadway | Bob Avian, Michael Bennett, The Shubert Organization |
-| Press Representative International Tour | Norman Zagier |
 | Producer | Irving Siders, Marvin A Krauss |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Johnson Liff Associates |
-| company manager | Allan Williams |
-| general manager | Joey Parnes |
 | producer | Irving Siders |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| Company Manager | Allan Williams, Beth Williams |
+| General Manager | Joey Parnes, Marvin A. Krauss Associates |
+| New York Press Representative | Fred Nathan &amp; Associates |
+| Press Representative International Tour | Norman Zagier |
 | Production Stage Manager | Peter B Mumford |
 | Stage Manager | Robert B Gould, Thomas A Bartlett |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Johnson Liff Associates |
+| company manager | Allan Williams |
+| general manager | Joey Parnes |
 | production stage manager | Peter B Mumford |
 | stage manager | Robert B Gould |
 

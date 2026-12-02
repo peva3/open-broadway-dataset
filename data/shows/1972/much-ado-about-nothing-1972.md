@@ -466,9 +466,30 @@ people:
     - role: "production stage manager"
       name: "David Eidenberg"
       person_id: "21696"
+    - role: "advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "general manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "press assistant"
+      name: "Norman L Berman"
+      person_id: "85429"
+    - role: "company manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "press representative"
+      name: "Robert Ullman"
+      person_id: "94916"
     - role: "stage manager"
       name: "Tom Gardner"
       person_id: "105398"
+    - role: "casting"
+      name: "Vincent Gugleotti Jr."
+      person_id: "107431"
     - role: "Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -481,6 +502,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Dan Sedgwick"
       person_id: "20744"
+    - role: "Casting"
+      name: "Vincent Gugleotti Jr."
+      person_id: "107431"
+    - role: "General Manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "General Manager"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Company Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Robert Larkin"
+      person_id: "94390"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Press Assistant"
+      name: "Norman L Berman"
+      person_id: "85429"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
     - role: "Assistant Stage Manager"
       name: "John Beven"
       person_id: "56904"
@@ -881,36 +929,36 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson |
 | Associate Producer | Bernard Gersten |
-| Casting | Vincent Gugleotti Jr. |
-| Company Manager | Robert Kamlot |
-| General Manager | Emanuel Azenberg, Eugene V Wolsk |
-| General Press Representative | Merle Debuskey |
-| Press Assistant | Norman L Berman |
-| Press Representative | Bob Ullman, Robert Larkin |
 | Producer | New York Shakespeare Festival |
-| advertising | Don Josephson |
 | assistant to the associate producer | Mary Goldberg |
 | assistant to the producer | Gail Merrifield |
 | associate producer | Bernard Gersten |
-| casting | Vincent Gugleotti Jr. |
-| company manager | Robert Kamlot |
-| general manager | Eugene V Wolsk |
-| general press representative | Merle Debuskey |
-| press assistant | Norman L Berman |
-| press representative | Robert Ullman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson |
 | Assistant Stage Manager | Dan Sedgwick, John Beven |
+| Casting | Vincent Gugleotti Jr. |
+| Company Manager | Robert Kamlot |
+| General Manager | Emanuel Azenberg, Eugene V Wolsk |
+| General Press Representative | Merle Debuskey |
+| Press Assistant | Norman L Berman |
+| Press Representative | Bob Ullman, Robert Larkin |
 | Production Manager | Andrew Mihok |
 | Production Stage Manager | David Eidenberg |
 | Stage Manager | Tom Gardner |
+| advertising | Don Josephson |
 | assistant stage manager | Dan Sedgwick |
+| casting | Vincent Gugleotti Jr. |
+| company manager | Robert Kamlot |
+| general manager | Eugene V Wolsk |
+| general press representative | Merle Debuskey |
+| press assistant | Norman L Berman |
+| press representative | Robert Ullman |
 | production manager | Andrew Mihok |
 | production stage manager | David Eidenberg |
 | stage manager | Tom Gardner |

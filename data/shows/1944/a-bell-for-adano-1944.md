@@ -312,18 +312,45 @@ people:
       name: "Leland Hayward"
       person_id: "65886"
   crew:
+    - role: "press representative"
+      name: "Anne Woll"
+      person_id: "5946"
     - role: "assistant stage manager"
       name: "Clark Poth"
       person_id: "18725"
     - role: "stage manager"
       name: "Edward P Dimond"
       person_id: "28188"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "company manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "casting"
+      name: "Maynard Morris"
+      person_id: "77862"
     - role: "Stage Manager"
       name: "Edward P Dimond"
       person_id: "28188"
     - role: "Assistant Stage Manager"
       name: "Clark Poth"
       person_id: "18725"
+    - role: "Casting"
+      name: "Maynard Morris"
+      person_id: "77862"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Anne Woll"
+      person_id: "5946"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -491,15 +518,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Maynard Morris |
-| Company Manager | Irving Cooper |
-| General Manager | Herman Bernstein |
-| Press Representative | Anne Woll, Richard Maney |
 | Producer | Leland Hayward |
-| casting | Maynard Morris |
-| company manager | Irving Cooper |
-| general manager | Herman Bernstein |
-| press representative | Anne Woll |
 | producer | Leland Hayward |
 
 ## Stage Crew
@@ -507,8 +526,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Clark Poth |
+| Casting | Maynard Morris |
+| Company Manager | Irving Cooper |
+| General Manager | Herman Bernstein |
+| Press Representative | Anne Woll, Richard Maney |
 | Stage Manager | Edward P Dimond |
 | assistant stage manager | Clark Poth |
+| casting | Maynard Morris |
+| company manager | Irving Cooper |
+| general manager | Herman Bernstein |
+| press representative | Anne Woll |
 | stage manager | Edward P Dimond |
 
 ## Orchestra

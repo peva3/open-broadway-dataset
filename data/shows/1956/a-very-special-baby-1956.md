@@ -125,6 +125,9 @@ people:
       name: "Michael Abbott"
       person_id: "78405"
   crew:
+    - role: "press representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
     - role: "stage manager"
       name: "Jose Véga"
       person_id: "59334"
@@ -134,6 +137,15 @@ people:
     - role: "Stage Manager"
       name: "Gilbert Green"
       person_id: "40475"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Walrath J. Beach"
+      person_id: "pbp-walrathjbeach"
+    - role: "Press Representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -266,17 +278,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Michael Abbott |
-| Press Representative | Arthur Cantor, Gertrude Kirschner, Walrath J. Beach |
 | Producer | David Susskind |
 | associate producer | Michael Abbott |
-| press representative | Arthur Cantor |
 | producer | David Susskind |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Arthur Cantor, Gertrude Kirschner, Walrath J. Beach |
 | Stage Manager | Gilbert Green, Jose Véga |
+| press representative | Arthur Cantor |
 | stage manager | Jose Véga |
 
 ## Orchestra

@@ -575,12 +575,27 @@ people:
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
+    - role: "company manager"
+      name: "Adam Siegel"
+      person_id: "824"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "assistant company manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
     - role: "assistant stage manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "lct general press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "casting"
+      name: "Tara Rubin"
+      person_id: "103088"
     - role: "production stage manager"
       name: "Thom Widmann"
       person_id: "104316"
@@ -599,6 +614,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Associate General Manager"
+      name: "Mala Yee Mosher"
+      person_id: "pbp-malayeemosher"
+    - role: "Company Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "Assistant Company Manager"
+      name: "Manjit Kapany"
+      person_id: "71867"
+    - role: "LCT General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Berenter Greenhouse &amp; Webster"
+      person_id: "pbp-berentergreenhouseampwebster"
+    - role: "Company Manager"
+      name: "Gillian Roth"
+      person_id: "40563"
+    - role: "Assistant Company Manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1898,32 +1943,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Berenter Greenhouse &amp; Webster |
-| Assistant Company Manager | Josh Lowenthal, Manjit Kapany |
-| Associate General Manager | Mala Yee Mosher |
-| Casting | Johnson Liff Associates, The TRC Company |
-| Company Manager | Adam Siegel, Gillian Roth |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Representative | Philip Rinaldi |
 | LCT Musical Theatre Associate Producer | Ira Weitzman |
 | Producer | Lincoln Center Theater |
-| assistant company manager | Josh Lowenthal |
-| casting | Tara Rubin |
-| company manager | Adam Siegel |
 | lct associate producer, musical theatre | Ira Weitzman |
-| lct general manager | Steven C Callahan |
-| lct general press representative | Philip Rinaldi |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Berenter Greenhouse &amp; Webster |
+| Assistant Company Manager | Josh Lowenthal, Manjit Kapany |
 | Assistant Production Manager | Paul Smithyman |
 | Assistant Stage Manager | Lisa Iacucci, Scott A. Fagant |
+| Associate General Manager | Mala Yee Mosher |
+| Casting | Johnson Liff Associates, The TRC Company |
+| Company Manager | Adam Siegel, Gillian Roth |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Thom Widmann |
+| assistant company manager | Josh Lowenthal |
 | assistant stage manager | Lisa Iacucci |
+| casting | Tara Rubin |
+| company manager | Adam Siegel |
+| lct general manager | Steven C Callahan |
+| lct general press representative | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Thom Widmann |
 

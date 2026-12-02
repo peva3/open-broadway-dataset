@@ -206,15 +206,51 @@ people:
     - role: "production stage manager"
       name: "Ben Strobach"
       person_id: "9311"
+    - role: "casting"
+      name: "Elizabeth R Woodman"
+      person_id: "29720"
+    - role: "general manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
     - role: "stage manager"
       name: "Joseph Scalzo"
       person_id: "59997"
+    - role: "press representative"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
     - role: "Production Stage Manager"
       name: "Ben Strobach"
       person_id: "9311"
     - role: "Stage Manager"
       name: "Joseph Scalzo"
       person_id: "59997"
+    - role: "Casting"
+      name: "Elizabeth R Woodman"
+      person_id: "29720"
+    - role: "General Manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "Press Representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -355,27 +391,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
 | Associate Producer | Donald Tick, Martin Markinson |
-| Casting | Elizabeth R Woodman |
-| General Manager | Jay Kingwill |
-| General Press Representative | Max Eisen |
-| Press Representative | Barbara Glenn, Judy Jacksina |
 | Producer | Arthur Whitelaw, Jack Schlissel, Leonard Soloway |
-| advertising | Mike Mones |
 | associate producer | Donald Tick |
-| casting | Elizabeth R Woodman |
-| general manager | Jay Kingwill |
-| general press representative | Max Eisen |
-| press representative | Judy Jacksina |
 | producer | Arthur Whitelaw |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Casting | Elizabeth R Woodman |
+| General Manager | Jay Kingwill |
+| General Press Representative | Max Eisen |
+| Press Representative | Barbara Glenn, Judy Jacksina |
 | Production Stage Manager | Ben Strobach |
 | Stage Manager | Joseph Scalzo |
+| advertising | Mike Mones |
+| casting | Elizabeth R Woodman |
+| general manager | Jay Kingwill |
+| general press representative | Max Eisen |
+| press representative | Judy Jacksina |
 | production stage manager | Ben Strobach |
 | stage manager | Joseph Scalzo |
 

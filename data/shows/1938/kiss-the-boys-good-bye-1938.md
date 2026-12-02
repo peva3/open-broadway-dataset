@@ -152,6 +152,9 @@ people:
       name: "Brock Pemberton"
       person_id: "13045"
   crew:
+    - role: "press representative"
+      name: "Ned Armstrong"
+      person_id: "84029"
     - role: "stage manager"
       name: "Paul A Foley"
       person_id: "87405"
@@ -164,6 +167,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Wyman Holmes"
       person_id: "112151"
+    - role: "Press Representative"
+      name: "Ned Armstrong"
+      person_id: "84029"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -298,9 +304,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ned Armstrong |
 | Producer | Brock Pemberton |
-| press representative | Ned Armstrong |
 | producer | Brock Pemberton |
 
 ## Stage Crew
@@ -308,8 +312,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Wyman Holmes |
+| Press Representative | Ned Armstrong |
 | Stage Manager | Paul Foley |
 | assistant stage manager | Wyman Holmes |
+| press representative | Ned Armstrong |
 | stage manager | Paul A Foley |
 
 ## Orchestra

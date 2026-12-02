@@ -1294,9 +1294,15 @@ people:
       name: "Catherine Cooke"
       person_id: "15346"
   crew:
+    - role: "general press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "stage manager"
       name: "James Valletti"
       person_id: "52241"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "production stage manager"
       name: "Sherry Cohen"
       person_id: "99814"
@@ -1324,6 +1330,18 @@ people:
     - role: "Stage Manager"
       name: "James Valletti"
       person_id: "52241"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Violin"
       performer: "Jorge Avila"
@@ -1734,25 +1752,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Artistic Producer | Seth Rudetsky |
 | Associate Producer | Tim Pinckney |
 | Coordinating Producer | Andrew Kato |
 | Executive Producer | Catherine Cooke |
-| General Press Representative | Barlow Hartman |
-| Press Representative | John Barlow, Michael Hartman |
 | Producer | The Entertainment Community Fund |
-| advertising | Inc. Spotco |
 | coordinating producer | Andrew Kato |
 | executive producer | Catherine Cooke |
-| general press representative | Barlow Hartman Public Relations |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| General Press Representative | Barlow Hartman |
+| Press Representative | John Barlow, Michael Hartman |
 | Production Stage Manager | Sherry Cohen |
 | Stage Manager | Beverly Jenkins, James Valletti, Jenny Dewar, Kenneth J McGee, Mahlon Kruse, Marci Glotzer, Stephen R Gruse |
+| advertising | Inc. Spotco |
+| general press representative | Barlow Hartman Public Relations |
 | production stage manager | Sherry Cohen |
 | stage manager | James Valletti |
 

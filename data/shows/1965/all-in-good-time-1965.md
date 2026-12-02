@@ -205,6 +205,9 @@ people:
     - role: "production stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "stage manager"
       name: "Walter Plinge"
       person_id: "109260"
@@ -214,6 +217,12 @@ people:
     - role: "Stage Manager"
       name: "Walter Plinge"
       person_id: "109260"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -393,9 +402,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Robert L Livingston |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | Daniel Melnick, David Susskind, Joseph E Levine |
-| press representative | Nat Dorfman |
 | producer | David Susskind |
 | producer (in association with) | John Boulting |
 
@@ -403,8 +410,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Production Stage Manager | Marnel Sumner |
 | Stage Manager | Walter Plinge |
+| press representative | Nat Dorfman |
 | production stage manager | Marnel Sumner |
 | stage manager | Walter Plinge |
 

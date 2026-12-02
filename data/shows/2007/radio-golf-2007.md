@@ -249,15 +249,36 @@ people:
       name: "Nicole Kastrinos"
       person_id: "84782"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "company manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "casting (original)"
+      name: "Harriet Bass"
+      person_id: "43508"
+    - role: "marketing"
+      name: "Images USA"
+      person_id: "48173"
     - role: "stage manager"
       name: "Marion Friedman"
       person_id: "74054"
     - role: "production stage manager"
       name: "Narda Alcorn"
       person_id: "83699"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "casting"
+      name: "StanczykCherpakov Casting"
+      person_id: "100818"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -267,6 +288,51 @@ people:
     - role: "Stage Manager"
       name: "Marion Friedman"
       person_id: "74054"
+    - role: "Casting"
+      name: "StanczykCherpakov Casting"
+      person_id: "100818"
+    - role: "Original Casting"
+      name: "Harriet Bass"
+      person_id: "43508"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "General Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "General Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "General Press Representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "General Press Representative"
+      name: "Michelle Bergmann"
+      person_id: "pbp-michellebergmann"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Marketing"
+      name: "Images USA"
+      person_id: "48173"
+    - role: "Marketing"
+      name: "Walker International Communications Group"
+      person_id: "pbp-walkerinternationalcommunicationsgroup"
+    - role: "Marketing"
+      name: "Brothers and Sisters Marketing"
+      person_id: "pbp-brothersandsistersmarketing"
+    - role: "Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -631,23 +697,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | StanczykCherpakov Casting |
-| Company Manager | Chris Morey |
 | Executive Producer | Nicole Kastrinos |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Barlow Hartman, Dennis Crowley, John Barlow, Michael Hartman, Michelle Bergmann |
-| Marketing | Brothers and Sisters Marketing, Images USA, Situation Interactive, TMG - The Marketing Group, Walker International Communications Group |
-| Original Casting | Harriet Bass |
 | Producer | Bunting Management Group, Fran Kirmser, Georgia Frontiere, Gordon Davidson, Jack Viertel, Jeffrey Richards, Jerry Frankel, Jujamcyn Theaters, Lauren Doll, Margo Lion, Open Pictures, Steven Greil, Tamara Tunie, The AW Group, Townsend Teague, Wendell Pierce, Wonder City, Inc. |
-| advertising | Inc. Spotco |
-| casting | StanczykCherpakov Casting |
-| casting (original) | Harriet Bass |
-| company manager | Chris Morey |
 | executive producer | Nicole Kastrinos |
-| general manager | Ltd. 101 Productions |
-| marketing | Images USA |
-| press representative | Barlow Hartman Public Relations |
 | producer | Tamara Tunie |
 | producer (in association with) | Jack Viertel |
 
@@ -655,9 +707,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | StanczykCherpakov Casting |
+| Company Manager | Chris Morey |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Barlow Hartman, Dennis Crowley, John Barlow, Michael Hartman, Michelle Bergmann |
+| Marketing | Brothers and Sisters Marketing, Images USA, Situation Interactive, TMG - The Marketing Group, Walker International Communications Group |
+| Original Casting | Harriet Bass |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Narda Alcorn |
 | Stage Manager | Marion Friedman |
+| advertising | Inc. Spotco |
+| casting | StanczykCherpakov Casting |
+| casting (original) | Harriet Bass |
+| company manager | Chris Morey |
+| general manager | Ltd. 101 Productions |
+| marketing | Images USA |
+| press representative | Barlow Hartman Public Relations |
 | production manager | Aurora Productions |
 | production stage manager | Narda Alcorn |
 | stage manager | Marion Friedman |

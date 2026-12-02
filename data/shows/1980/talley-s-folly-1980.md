@@ -169,18 +169,63 @@ people:
       name: "The Circle Repertory Company"
       person_id: "pbp-thecirclerepertorycompany"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Fred Reinglas"
       person_id: "36607"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "assistant stage manager"
       name: "John Weeks"
       person_id: "58802"
+    - role: "company manager"
+      name: "Mark Andrews"
+      person_id: "74564"
     - role: "Production Stage Manager"
       name: "Fred Reinglas"
       person_id: "36607"
     - role: "Assistant Stage Manager"
       name: "John F Weeks"
       person_id: "57427"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "Mark Andrews"
+      person_id: "74564"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Bill Miller"
+      person_id: "11213"
+    - role: "Press Representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Press Representative"
+      name: "Helen Stern"
+      person_id: "45617"
+    - role: "Press Representative"
+      name: "Joseph M. Santi"
+      person_id: "pbp-josephmsanti"
+    - role: "Press Representative"
+      name: "Bryan Montiro"
+      person_id: "pbp-bryanmontiro"
+    - role: "Press Representative"
+      name: "Ted Killmer"
+      person_id: "103230"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -570,17 +615,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Company Manager | Mark Andrews |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Jeffrey Richards Associates |
 | Original Producer | The Circle Repertory Company |
-| Press Representative | Bill Miller, Bryan Montiro, Helen Stern, Joseph M. Santi, Robert Ganshaw, Ted Killmer, Warren Knowlton |
 | Producer | Marc Howard, Nancy Cooperstein, Porter Van Zandt |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Mark Andrews |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Jeffrey Richards Associates |
 | producer | Porter Van Zandt |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -588,9 +624,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | John F Weeks |
+| Company Manager | Mark Andrews |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Bill Miller, Bryan Montiro, Helen Stern, Joseph M. Santi, Robert Ganshaw, Ted Killmer, Warren Knowlton |
 | Production Stage Manager | Fred Reinglas |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | John Weeks |
+| company manager | Mark Andrews |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Fred Reinglas |
 
 ## Orchestra

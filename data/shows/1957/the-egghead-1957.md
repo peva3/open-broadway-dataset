@@ -164,6 +164,18 @@ people:
       name: "Hope Abelson"
       person_id: "47223"
   crew:
+    - role: "company manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
+    - role: "general manager"
+      name: "Charles Mooney"
+      person_id: "16758"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "stage manager"
       name: "Jack Betts"
       person_id: "50080"
@@ -176,6 +188,21 @@ people:
     - role: "Stage Manager"
       name: "Jack Betts"
       person_id: "50080"
+    - role: "General Manager"
+      name: "Charles Mooney"
+      person_id: "16758"
+    - role: "Company Manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -313,23 +340,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | Chandos Sweet |
-| General Manager | Charles Mooney |
-| Press Representative | David Powers, Harvey B Sabinson |
 | Producer | Hope Abelson |
-| advertising | Ingram Ash |
-| company manager | Chandos Sweet |
-| general manager | Charles Mooney |
-| press representative | Harvey B Sabinson |
 | producer | Hope Abelson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Chandos Sweet |
+| General Manager | Charles Mooney |
+| Press Representative | David Powers, Harvey B Sabinson |
 | Production Stage Manager | Porter Van Zandt |
 | Stage Manager | Jack Betts |
+| advertising | Ingram Ash |
+| company manager | Chandos Sweet |
+| general manager | Charles Mooney |
+| press representative | Harvey B Sabinson |
 | production stage manager | Porter Van Zandt |
 | stage manager | Jack Betts |
 

@@ -441,6 +441,15 @@ people:
       name: "Invisible Wall Productions"
       person_id: "pbp-invisiblewallproductions"
   crew:
+    - role: "casting"
+      name: "Calleri Casting"
+      person_id: "14007"
+    - role: "general manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Properties Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
@@ -453,6 +462,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Libby Unsworth"
       person_id: "pbp-libbyunsworth"
+    - role: "Casting"
+      name: "Calleri Casting"
+      person_id: "14007"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Assistant Company Manager"
+      name: "Katie Titley"
+      person_id: "pbp-katietitley"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Jaron Caldwell"
+      person_id: "pbp-jaroncaldwell"
+    - role: "Press Representative"
+      name: "Andrew Esposito"
+      person_id: "pbp-andrewesposito"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Digital Advertising"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -1054,19 +1093,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
-| Assistant Company Manager | Katie Titley |
 | Associate Producer | Invisible Wall Productions, Marco Nieto |
-| Casting | Calleri Casting |
-| Company Manager | Bruce Klinger |
-| Digital Advertising | Situation Interactive |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Andrew Esposito, Jaron Caldwell, Pete Sanders, Rick Miramontez |
 | Producer | 42nd Club/Silva Theatrical, Bharat Mitra &amp; Bhavani Lev, Bruno Wang Productions, Carl Daikeler, Carlos Arana, Edgar Bronfman Jr., Gabrielle Palitz/Weatherby &amp; Fishman LLC, Hugh Hayes, Hunter Arnold, Judith Ann Abrams, Kate Cannova/Terry Loftis, Ken Davenport, Marguerite Hoffman/Jeremy Youett, Mark Lee &amp; Ed Filipowski, Peter May, Peter Stern, Rich Affannato, Ted Snowdon, The Shubert Organization, Tom Kirdahy, Tom Smedes, Veenerick &amp; Katherine Vos van Liempt |
 | associate producer | Invisible Wall PDS |
-| casting | Calleri Casting |
-| general manager | RichardsCliman Inc |
-| general manager richards / climan, inc. | Tamar Climan |
 | producer | Jeremy Youett |
 | producer (in association with) | Williamstown Theatre Festival |
 | producer (producer, williamstown theatre festival) | Stephen M Kaus |
@@ -1075,10 +1104,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Assistant Company Manager | Katie Titley |
 | Assistant Stage Manager | Libby Unsworth |
+| Casting | Calleri Casting |
+| Company Manager | Bruce Klinger |
+| Digital Advertising | Situation Interactive |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Andrew Esposito, Jaron Caldwell, Pete Sanders, Rick Miramontez |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Lori M Doyle |
 | Stage Manager | Thomas J Gates |
+| casting | Calleri Casting |
+| general manager | RichardsCliman Inc |
+| general manager richards / climan, inc. | Tamar Climan |
 
 ## Orchestra
 

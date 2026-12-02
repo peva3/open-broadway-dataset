@@ -201,18 +201,48 @@ people:
       name: "Donald Taffner"
       person_id: "24386"
   crew:
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "general manager"
+      name: "Brent Peek Productions"
+      person_id: "12762"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "company manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
     - role: "stage manager"
       name: "Ruth E Sternberg"
       person_id: "97134"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "Stage Manager"
       name: "Ruth E Sternberg"
       person_id: "97134"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Brent Peek Productions"
+      person_id: "12762"
+    - role: "Company Manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -410,25 +440,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Johnson Liff Associates |
-| Company Manager | Marshall B Purdy |
-| General Manager | Brent Peek Productions |
-| General Press Representative | Bill Evans &amp; Associates |
 | Producer | Brent Peek, Charles B. Moss, Jr., Donald Taffner |
-| advertising | Inc. Serino Coyne |
-| casting | Johnson Liff  Zerman |
-| company manager | Marshall B Purdy |
-| general manager | Brent Peek Productions |
-| general press representative | Bill Evans +Associates |
 | producer | Donald Taffner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Johnson Liff Associates |
+| Company Manager | Marshall B Purdy |
+| General Manager | Brent Peek Productions |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Ruth E Sternberg |
+| advertising | Inc. Serino Coyne |
+| casting | Johnson Liff  Zerman |
+| company manager | Marshall B Purdy |
+| general manager | Brent Peek Productions |
+| general press representative | Bill Evans +Associates |
 | production stage manager | Franklin Keysar |
 | stage manager | Ruth E Sternberg |
 

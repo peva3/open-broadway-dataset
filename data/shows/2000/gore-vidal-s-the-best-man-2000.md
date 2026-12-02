@@ -401,12 +401,30 @@ people:
       name: "Louise Levathes"
       person_id: "69524"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "company manager"
+      name: "Rick Shulman"
+      person_id: "93357"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
@@ -416,6 +434,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Carol Halstead"
       person_id: "14732"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "Casting"
+      name: "Howard Meltzer"
+      person_id: "pbp-howardmeltzer"
+    - role: "General Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Company Manager"
+      name: "Rick Shulman"
+      person_id: "93357"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "John Michael Moreno"
+      person_id: "pbp-johnmichaelmoreno"
+    - role: "Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -771,31 +819,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Francis Finlay, Louise Levathes, Norma Langworthy |
-| Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
-| Company Manager | Rick Shulman |
-| General Manager | Albert Poland |
-| General Press Representative | Jeffrey Richards Associates |
-| Marketing | The Nancy Richards Group |
-| Press Representative | Irene Gandy, John Michael Moreno |
 | Producer | Darren Bagert, Jeffrey Richards, Jerry Frankel, Michael B Rothfeld, Raymond J Greenwald |
-| advertising | Inc. Serino Coyne |
 | associate producer | Louise Levathes |
-| casting | Amy Schecter |
-| company manager | Rick Shulman |
-| general manager | Albert Poland |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Jeffrey Richards Associates |
 | producer | Michael B Rothfeld |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Carol Halstead |
+| Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
+| Company Manager | Rick Shulman |
+| General Manager | Albert Poland |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing | The Nancy Richards Group |
+| Press Representative | Irene Gandy, John Michael Moreno |
 | Production Stage Manager | Jane Grey-Jones |
 | Stage Manager | Matthew Farrell |
+| advertising | Inc. Serino Coyne |
+| casting | Amy Schecter |
+| company manager | Rick Shulman |
+| general manager | Albert Poland |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Jeffrey Richards Associates |
 | production stage manager | Jane Grey |
 | stage manager | Matthew Farrell |
 

@@ -618,9 +618,21 @@ people:
       name: "The Royal Shakespeare Company"
       person_id: "pbp-theroyalshakespearecompany"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Brent Peek Productions"
+      person_id: "12762"
     - role: "assistant stage manager"
       name: "Ian Barber"
       person_id: "47896"
+    - role: "company manager"
+      name: "Mario De Maria"
+      person_id: "73921"
     - role: "stage manager"
       name: "Michael Townsend+ Wright"
       person_id: "79239"
@@ -639,6 +651,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ian Barber"
       person_id: "47896"
+    - role: "General Manager"
+      name: "Brent Peek Productions"
+      person_id: "12762"
+    - role: "RSC General Manager"
+      name: "David Brierley"
+      person_id: "pbp-davidbrierley"
+    - role: "Company Manager"
+      name: "Mario De Maria"
+      person_id: "73921"
+    - role: "Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -942,19 +969,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Company Manager | Mario De Maria |
 | Executive Producer | Nelle Nugent |
-| General Manager | Brent Peek Productions |
 | Original Producer | The Royal Shakespeare Company |
-| Press Representative | Fred Nathan &amp; Associates |
 | Producer | 3 Knights Ltd., Robert Fox Ltd, The Shubert Organization |
-| RSC General Manager | David Brierley |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Mario De Maria |
 | executive producer | Nelle Nugent |
-| general manager | Brent Peek Productions |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Robert Fox Ltd |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -962,11 +980,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Ian Barber |
+| Company Manager | Mario De Maria |
 | Deputy Stage Manager | Philip MacDonald, Rachael Artingstall |
+| General Manager | Brent Peek Productions |
+| Press Representative | Fred Nathan &amp; Associates |
+| RSC General Manager | David Brierley |
 | Stage Manager | Michael Townsend |
 | U.S. Production Stage Manager | Zane Weiner |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Ian Barber |
+| company manager | Mario De Maria |
+| general manager | Brent Peek Productions |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Michael Townsend+ Wright |
 
 ## Orchestra

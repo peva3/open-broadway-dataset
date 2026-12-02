@@ -436,9 +436,15 @@ people:
     - role: "assistant stage manager"
       name: "James Hammerstein"
       person_id: "51616"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
     - role: "general stage manager"
       name: "Paul Shiers"
       person_id: "87982"
+    - role: "company manager"
+      name: "Rube Bernstein"
+      person_id: "96694"
     - role: "stage manager"
       name: "Walter Russell"
       person_id: "109292"
@@ -451,6 +457,15 @@ people:
     - role: "Stage Manager"
       name: "Walter Russell"
       person_id: "109292"
+    - role: "Company Manager"
+      name: "Rube Bernstein"
+      person_id: "96694"
+    - role: "Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -670,11 +685,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Rube Bernstein |
-| Press Representative | John L Toohey, Michel Mok |
 | Producer | Reginald Hammerstein |
-| company manager | Rube Bernstein |
-| press representative | John L Toohey |
 | producer | Reginald Hammerstein |
 
 ## Stage Crew
@@ -682,10 +693,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John M King |
+| Company Manager | Rube Bernstein |
 | General Stage Manager | Paul Shiers |
+| Press Representative | John L Toohey, Michel Mok |
 | Stage Manager | Walter Russell |
 | assistant stage manager | James Hammerstein |
+| company manager | Rube Bernstein |
 | general stage manager | Paul Shiers |
+| press representative | John L Toohey |
 | stage manager | Walter Russell |
 
 ## Orchestra

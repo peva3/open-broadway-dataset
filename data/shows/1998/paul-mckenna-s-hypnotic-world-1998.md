@@ -58,7 +58,22 @@ people:
     - role: "Associate Producer"
       name: "Clare Staples"
       person_id: "pbp-clarestaples"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Maria Di Dia"
+      person_id: "73078"
+    - role: "press representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "General Manager"
+      name: "Maria Di Dia"
+      person_id: "73078"
+    - role: "General Press Representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -102,7 +117,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -178,18 +192,19 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Associate Producer | Clare Staples |
-| General Manager | Maria Di Dia |
-| General Press Representative | Peter Cromarty |
 | Producer | Roundabout Theatre Company, The Nederlander Organization |
-| general manager | Maria Di Dia |
-| press representative | Peter Cromarty |
 | producer | The Nederlander Organization |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| General Manager | Maria Di Dia |
+| General Press Representative | Peter Cromarty |
+| general manager | Maria Di Dia |
+| press representative | Peter Cromarty |
 
 ## Orchestra
 
@@ -224,7 +239,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

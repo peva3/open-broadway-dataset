@@ -238,18 +238,60 @@ people:
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "Jane E Neufeld"
       person_id: "52548"
+    - role: "general manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
     - role: "stage manager"
       name: "Narda Alcorn"
       person_id: "83699"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Jane E Neufeld"
       person_id: "52548"
     - role: "Stage Manager"
       name: "Narda Alcorn"
       person_id: "83699"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "General Manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Andy Shearer"
+      person_id: "4905"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Stephen Pitalo"
+      person_id: "101370"
+    - role: "Marketing"
+      name: "Pamela Sheree Booker"
+      person_id: "86683"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -842,18 +884,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Meg Simon |
-| General Manager | Marshall B Purdy |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Pamela Sheree Booker |
-| Press Representative | Andy Shearer, Bob Fennell, Chris Boneau, Stephen Pitalo, Susanne Tighe |
 | Producer | Benjamin Mordecai, Center Theatre Group, Herb Alpert, Jujamcyn Theaters, Margo Lion, Paramount Pictures Corporation, Sageworks, Scott Rudin |
-| advertising | Inc. Serino Coyne |
-| casting | Meg Simon |
 | executive producer | Benjamin Mordecai |
-| general manager | Marshall B Purdy |
-| press representative | Boneau  Bryan Brown |
 | producer | Scott Rudin |
 | producer (in association with) | Theatre |
 
@@ -861,8 +893,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Meg Simon |
+| General Manager | Marshall B Purdy |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Pamela Sheree Booker |
+| Press Representative | Andy Shearer, Bob Fennell, Chris Boneau, Stephen Pitalo, Susanne Tighe |
 | Production Stage Manager | Jane E Neufeld |
 | Stage Manager | Narda Alcorn |
+| advertising | Inc. Serino Coyne |
+| casting | Meg Simon |
+| general manager | Marshall B Purdy |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Jane E Neufeld |
 | stage manager | Narda Alcorn |
 

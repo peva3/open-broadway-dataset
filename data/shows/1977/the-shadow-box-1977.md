@@ -245,12 +245,33 @@ people:
       name: "The Long Wharf Theatre"
       person_id: "pbp-thelongwharftheatre"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "general press representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "company manager"
+      name: "Robert H Wallner"
+      person_id: "94194"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "Company Manager"
+      name: "Rob Wallner"
+      person_id: "93631"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "General Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Stage Manager"
       name: "Bethe Ward"
       person_id: "10365"
@@ -647,16 +668,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
 | Associate Producer | Bernard Stuchin, Philip M Getter |
-| Company Manager | Rob Wallner |
-| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Original Producer | Center Theatre Group, The Long Wharf Theatre |
 | Producer | Allan Francis, Ken Marsolais, Leonard Soloway, Lester Osterman Jr. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Bernard Stuchin |
-| company manager | Robert H Wallner |
-| general press representative | Maria Cristina Pucci |
 | producer | Leonard Soloway |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -664,8 +679,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Rob Wallner |
+| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Bethe Ward |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Robert H Wallner |
+| general press representative | Maria Cristina Pucci |
 | production stage manager | Franklin Keysar |
 
 ## Orchestra

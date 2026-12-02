@@ -107,9 +107,15 @@ people:
     - role: "stage manager"
       name: "D W Koehler"
       person_id: "20376"
+    - role: "press representative"
+      name: "Howard Atlee"
+      person_id: "47351"
     - role: "Stage Manager"
       name: "D W Koehler"
       person_id: "20376"
+    - role: "Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -245,16 +251,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Howard Atlee |
 | Producer | Theater 1968 |
-| press representative | Howard Atlee |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Howard Atlee |
 | Stage Manager | D W Koehler |
+| press representative | Howard Atlee |
 | stage manager | D W Koehler |
 
 ## Orchestra

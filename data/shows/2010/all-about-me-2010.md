@@ -264,9 +264,15 @@ people:
       name: "Rae Rothfield"
       person_id: "pbp-raerothfield"
   crew:
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "production manager"
       name: "Neil Mazzella"
       person_id: "84144"
+    - role: "general manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -276,6 +282,33 @@ people:
     - role: "Stage Manager"
       name: "Francesca Russell"
       person_id: "34916"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Company Manager"
+      name: "Cassidy J Briggs"
+      person_id: "15268"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "General Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "General Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "Press Representative"
+      name: "Diana Rissetto"
+      person_id: "pbp-dianarissetto"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Piano"
       performer: "Rob Bowman"
@@ -498,25 +531,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Jeremy Scott Blaustein, Rae Rothfield |
-| Casting | Telsey + Company |
-| Company Manager | Cassidy J Briggs |
-| General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Diana Rissetto, Elon Rutberg |
 | Producer | Barry &amp; Carole Kaye, CTM Media Group, Cheryl Lachowicz, Chris Yegen, Christopher Hart, Dan Frishwasser, Eagle Productions LLC, Irving Welzer, Jacki Barlia Florin, James Gunderson, Jamie deRoy, Jeffrey Richards, Jerry Frankel, Joan Stein, Jon Bierman, Judith Resnick, Mallory Factor, Michael Filerman, Mickey Conlon, Remmel T. Dickinson, Richard Winkler, Sheila Steinberg, Stewart F. Lane/Bonnie Comley, Terrie J. Lootens, Terry Allen Kramer, Wendy Federman |
-| general manager | Stuart Thompson |
-| general press representative | Jeffrey Richards Associates |
 | producer | Jeffrey Richards |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Telsey + Company |
+| Company Manager | Cassidy J Briggs |
+| General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Diana Rissetto, Elon Rutberg |
 | Production Stage Manager | James W Gibbs |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Francesca Russell |
+| general manager | Stuart Thompson |
+| general press representative | Jeffrey Richards Associates |
 | production manager | Neil Mazzella |
 
 ## Orchestra

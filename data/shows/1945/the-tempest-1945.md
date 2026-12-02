@@ -320,6 +320,15 @@ people:
       name: "Margaret Webster"
       person_id: "72713"
   crew:
+    - role: "company manager"
+      name: "Alan Attwater"
+      person_id: "1752"
+    - role: "press representative"
+      name: "Martha Dreiblatt"
+      person_id: "75065"
+    - role: "general manager"
+      name: "Nick Holde"
+      person_id: "84668"
     - role: "assistant stage manager"
       name: "Patricia Wheel"
       person_id: "87124"
@@ -332,6 +341,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Patricia Wheel"
       person_id: "87124"
+    - role: "General Manager"
+      name: "Nick Holde"
+      person_id: "84668"
+    - role: "Company Manager"
+      name: "Alan Attwater"
+      person_id: "1752"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Martha Dreiblatt"
+      person_id: "75065"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -532,13 +553,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Alan Attwater |
-| General Manager | Nick Holde |
-| Press Representative | Karl N Bernstein, Martha Dreiblatt |
 | Producer | Cheryl Crawford, Margaret Webster |
-| company manager | Alan Attwater |
-| general manager | Nick Holde |
-| press representative | Martha Dreiblatt |
 | producer | Margaret Webster |
 
 ## Stage Crew
@@ -546,8 +561,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Norman Peck, Patricia Wheel |
+| Company Manager | Alan Attwater |
+| General Manager | Nick Holde |
+| Press Representative | Karl N Bernstein, Martha Dreiblatt |
 | Production Stage Manager | Moe Hack |
 | assistant stage manager | Patricia Wheel |
+| company manager | Alan Attwater |
+| general manager | Nick Holde |
+| press representative | Martha Dreiblatt |
 
 ## Orchestra
 

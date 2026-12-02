@@ -118,6 +118,12 @@ people:
       name: "Irving L Jacobs"
       person_id: "48771"
   crew:
+    - role: "company manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "press representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
     - role: "assistant stage manager"
       name: "Peter Hobbs"
       person_id: "89222"
@@ -130,6 +136,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Peter Hobbs"
       person_id: "89222"
+    - role: "Company Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -382,11 +400,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Joseph Harris |
-| Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
 | Producer | Irving L Jacobs |
-| company manager | Joseph Harris |
-| press representative | Peggy Phillips |
 | producer | Irving L Jacobs |
 | producer (in association with) | David Merrick |
 
@@ -395,8 +409,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Peter Hobbs |
+| Company Manager | Joseph Harris |
+| Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
 | Stage Manager | Peter Xantho |
 | assistant stage manager | Peter Hobbs |
+| company manager | Joseph Harris |
+| press representative | Peggy Phillips |
 | stage manager | Peter Xantho |
 
 ## Orchestra

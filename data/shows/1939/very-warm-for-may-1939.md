@@ -500,6 +500,15 @@ people:
     - role: "stage manager"
       name: "Frank Hall"
       person_id: "35527"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "general manager"
+      name: "Robert Milford"
+      person_id: "94544"
+    - role: "associate press representative"
+      name: "Rowland Field"
+      person_id: "96452"
     - role: "assistant stage manager"
       name: "William Torpey"
       person_id: "111612"
@@ -512,6 +521,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bernard C. Hayman"
       person_id: "pbp-bernardchayman"
+    - role: "General Manager"
+      name: "Robert Milford"
+      person_id: "94544"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Associate Press Representative"
+      name: "Rowland Field"
+      person_id: "96452"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -710,13 +728,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Rowland Field |
-| General Manager | Robert Milford |
-| Press Representative | Nat N Dorfman |
 | Producer | Max Gordon |
-| associate press representative | Rowland Field |
-| general manager | Robert Milford |
-| press representative | Nat Dorfman |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -724,8 +736,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bernard C. Hayman, William Torpey |
+| Associate Press Representative | Rowland Field |
+| General Manager | Robert Milford |
+| Press Representative | Nat N Dorfman |
 | Stage Manager | Frank Hall |
 | assistant stage manager | William Torpey |
+| associate press representative | Rowland Field |
+| general manager | Robert Milford |
+| press representative | Nat Dorfman |
 | stage manager | Frank Hall |
 
 ## Orchestra

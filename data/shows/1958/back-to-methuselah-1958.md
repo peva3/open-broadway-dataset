@@ -168,6 +168,9 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
     - role: "production stage manager"
       name: "Marshall Young"
       person_id: "75011"
@@ -183,6 +186,18 @@ people:
     - role: "Stage Manager"
       name: "M'el Dowd"
       person_id: "70546"
+    - role: "Company Manager"
+      name: "Paul Groll"
+      person_id: "87651"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -329,10 +344,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Paul Groll |
-| Press Representative | Bernard Simon, Irvin Dorfman, Nat N Dorfman |
 | Producer | The Theatre Guild |
-| press representative | Bernard Simon |
 | producer | Guild |
 | producer (in association with) | Arnold Moss |
 
@@ -340,8 +352,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Paul Groll |
+| Press Representative | Bernard Simon, Irvin Dorfman, Nat N Dorfman |
 | Production Stage Manager | Marshall Young |
 | Stage Manager | M'el Dowd, William Ball |
+| press representative | Bernard Simon |
 | production stage manager | Marshall Young |
 | stage manager | William Ball |
 

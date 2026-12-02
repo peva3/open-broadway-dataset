@@ -245,12 +245,27 @@ people:
     - role: "associate production manager"
       name: "Bethany Weinstein"
       person_id: "10364"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Carlos Maisonet"
       person_id: "14519"
+    - role: "company manager"
+      name: "Erin Moeller"
+      person_id: "31384"
+    - role: "mtc general manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "casting"
+      name: "James Calleri"
+      person_id: "51304"
     - role: "production manager"
       name: "Joshua Helman"
       person_id: "60357"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "production stage manager"
       name: "Winnie Y Lok"
       person_id: "112024"
@@ -266,6 +281,42 @@ people:
     - role: "Stage Manager"
       name: "Carlos Maisonet"
       person_id: "14519"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Casting"
+      name: "James Calleri"
+      person_id: "51304"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "MTC Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Company Manager"
+      name: "Erin Moeller"
+      person_id: "31384"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -503,25 +554,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | James Calleri, Nancy Piccione |
-| Company Manager | Erin Moeller |
-| General Press Representative | Aperture Public Relations |
 | MTC Artistic Line Producer | Lisa McNulty |
 | MTC Artistic Producer | Mandy Greenfield |
-| MTC Associate General Manager | Lindsey Sag |
 | MTC Executive Producer | Barry Grove |
-| MTC General Manager | Florie Seery |
-| Marketing | SpotCo |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
 | Producer | Classic Stage Company, Jessica R Jenen, Jon B Platt, Manhattan+Theatre+Club, Scott Landis, Scott M. Delman |
-| advertising | Inc. Spotco |
-| casting | James Calleri |
-| company manager | Erin Moeller |
 | mtc artistic line producer | Lisa McNulty |
 | mtc artistic producer | Mandy Greenfield |
-| mtc general manager | Florie Seery |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Jon B Platt |
 | producer (original) | Classic Stage Company |
@@ -530,11 +568,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | James Calleri, Nancy Piccione |
+| Company Manager | Erin Moeller |
+| General Press Representative | Aperture Public Relations |
+| MTC Associate General Manager | Lindsey Sag |
 | MTC Associate Production Manager | Bethany Weinstein Stewert |
+| MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |
+| Marketing | SpotCo |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
 | Production Stage Manager | Winnie Y Lok |
 | Stage Manager | Carlos Maisonet |
+| advertising | Inc. Spotco |
 | associate production manager | Bethany Weinstein |
+| casting | James Calleri |
+| company manager | Erin Moeller |
+| mtc general manager | Florie Seery |
+| press representative | Boneau  Bryan Brown |
 | production manager | Joshua Helman |
 | production stage manager | Winnie Y Lok |
 | stage manager | Carlos Maisonet |

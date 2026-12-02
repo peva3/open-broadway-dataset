@@ -514,6 +514,12 @@ people:
     - role: "stage manager"
       name: "Dan O'Neil"
       person_id: "20718"
+    - role: "company manager"
+      name: "John H Potter"
+      person_id: "57625"
+    - role: "press representative"
+      name: "Marc Lachmann"
+      person_id: "72021"
     - role: "assistant stage manager"
       name: "Robert Spencer"
       person_id: "94831"
@@ -523,6 +529,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Spencer"
       person_id: "94831"
+    - role: "Company Manager"
+      name: "John H Potter"
+      person_id: "57625"
+    - role: "Press"
+      name: "Marc Lachmann"
+      person_id: "72021"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -710,11 +722,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John H Potter |
-| Press | Marc Lachmann |
 | Producer | Charles Dillingham |
-| company manager | John H Potter |
-| press representative | Marc Lachmann |
 | producer | Charles Dillingham |
 
 ## Stage Crew
@@ -722,8 +730,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Robert Spencer |
+| Company Manager | John H Potter |
+| Press | Marc Lachmann |
 | Stage Manager | Dan O'Neil |
 | assistant stage manager | Robert Spencer |
+| company manager | John H Potter |
+| press representative | Marc Lachmann |
 | stage manager | Dan O'Neil |
 
 ## Orchestra

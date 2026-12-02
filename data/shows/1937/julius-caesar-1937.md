@@ -238,6 +238,9 @@ people:
       name: "John Houseman"
       person_id: "57753"
   crew:
+    - role: "press representative"
+      name: "Henry Senber"
+      person_id: "46372"
     - role: "production manager"
       name: "Jean Rosenthal"
       person_id: "53730"
@@ -256,6 +259,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Alland"
       person_id: "110173"
+    - role: "Press Representative"
+      name: "Henry Senber"
+      person_id: "46372"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -414,18 +420,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Henry Senber |
 | Producer | John Houseman, Orson Welles |
-| press representative | Henry Senber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Alland |
+| Press Representative | Henry Senber |
 | Production Manager | Jean Rosenthal |
 | Stage Manager | Walter Thompson Ash |
 | assistant stage manager | William Alland |
+| press representative | Henry Senber |
 | production manager | Jean Rosenthal |
 | stage manager | Walter Ash |
 

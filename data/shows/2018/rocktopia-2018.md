@@ -255,7 +255,40 @@ people:
     - role: "Executive Producer"
       name: "William Franzblau"
       person_id: "110634"
-  crew: []
+  crew:
+    - role: "advertising"
+      name: "AKA NYC"
+      person_id: "447"
+    - role: "Company Manager"
+      name: "Maggie Seidel-Laws"
+      person_id: "pbp-maggieseidellaws"
+    - role: "General Press Representative"
+      name: "PFA Media"
+      person_id: "pbp-pfamedia"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "Kevin Chiaramonte"
+      person_id: "pbp-kevinchiaramonte"
+    - role: "Press Representative"
+      name: "Ailsa Hoke"
+      person_id: "pbp-ailsahoke"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Advertising/Marketing/Digital"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing Consultant"
+      name: "Marketing Entertainment Group of America, Inc."
+      person_id: "pbp-marketingentertainmentgroupofamericainc"
+    - role: "Marketing Consultant"
+      name: "Keith Hurd"
+      person_id: "62987"
   orchestra:
     - instrument: "Drums"
       performer: "Alex Alexander"
@@ -344,7 +377,6 @@ recordings: []
 flags:
   - "no-wikipedia-match"
 gaps:
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -452,21 +484,22 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing/Digital | AKA |
 | Associate Producer | Maggie Seidel-Laws |
-| Company Manager | Maggie Seidel-Laws |
 | Executive Producer | William Franzblau |
-| General Press Representative | PFA Media, Vivacity Media Group |
-| Marketing Consultant | Keith Hurd, Marketing Entertainment Group of America, Inc. |
 | Music Producer | Robert Kinkel |
-| Press Representative | Ailsa Hoke, Kevin Chiaramonte, Leslie Papa, Whitney Holden Gore |
 | Producer | Dr. &amp; Mrs. Bud Negley, Franzblau Media Inc., Hughes Wall LLC, Jules &amp; Frank Belkin, M2M Entertainment, RT Entertainment Inc., Two Hands Entertaniment, Inc. |
-| advertising | AKA NYC |
 | producer | Jeff Rowland |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising/Marketing/Digital | AKA |
+| Company Manager | Maggie Seidel-Laws |
+| General Press Representative | PFA Media, Vivacity Media Group |
+| Marketing Consultant | Keith Hurd, Marketing Entertainment Group of America, Inc. |
+| Press Representative | Ailsa Hoke, Kevin Chiaramonte, Leslie Papa, Whitney Holden Gore |
+| advertising | AKA NYC |
 
 ## Orchestra
 
@@ -529,7 +562,6 @@ Rocktopia is a musical revolution that celebrates the fusion of the best rock so
 
 ## Data Gaps
 
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.

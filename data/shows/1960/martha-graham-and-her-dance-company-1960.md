@@ -358,9 +358,15 @@ people:
     - role: "stage manager"
       name: "Charlie Blackwell"
       person_id: "17199"
+    - role: "company manager"
+      name: "Clarence Jacobson"
+      person_id: "18624"
     - role: "assistant stage manager"
       name: "Henry Velez"
       person_id: "46426"
+    - role: "press representative"
+      name: "Isadora Bennett"
+      person_id: "49005"
     - role: "production manager"
       name: "Lucia Victor"
       person_id: "69772"
@@ -370,6 +376,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Henry Velez"
       person_id: "46426"
+    - role: "Company Manager"
+      name: "Clarence Jacobson"
+      person_id: "18624"
+    - role: "Press Representative"
+      name: "Isadora Bennett"
+      person_id: "49005"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -537,11 +549,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Clarence Jacobson |
-| Press Representative | Isadora Bennett |
 | Producer | B. de Rothschild Foundation, Gertrude Macy, Stanley Gilkey |
-| company manager | Clarence Jacobson |
-| press representative | Isadora Bennett |
 | producer | Gertrude Macy |
 
 ## Stage Crew
@@ -549,8 +557,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Henry Velez |
+| Company Manager | Clarence Jacobson |
+| Press Representative | Isadora Bennett |
 | Production Manager | Lucia Victor |
 | assistant stage manager | Henry Velez |
+| company manager | Clarence Jacobson |
+| press representative | Isadora Bennett |
 | production manager | Lucia Victor |
 | stage manager | Charlie Blackwell |
 

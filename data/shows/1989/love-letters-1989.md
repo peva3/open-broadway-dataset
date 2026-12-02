@@ -235,12 +235,45 @@ people:
       name: "Richard Frankel"
       person_id: "pbp-richardfrankel"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "casting"
+      name: "Linda Wright"
+      person_id: "67841"
+    - role: "general manager"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "production stage manager"
       name: "William H Lang"
       person_id: "110756"
     - role: "Production Stage Manager"
       name: "William H Lang"
       person_id: "110756"
+    - role: "Casting"
+      name: "Linda Wright"
+      person_id: "67841"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "General Manager"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Company Manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "General Press Representative"
+      name: "The Joshua Ellis Office"
+      person_id: "pbp-thejoshuaellisoffice"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -455,24 +488,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Linda Wright |
-| Company Manager | Kim Sellon |
-| General Manager | Marc Routh, Richard Frankel Productions |
-| General Press Representative | The Joshua Ellis Office |
 | Producer | Richard Frankel, Roger L Stevens, Steven Baruch, Tom Viertel |
-| advertising | Inc. Serino Coyne |
-| casting | Linda Wright |
-| company manager | Kim Sellon |
-| general manager | Marc Routh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Thomas Viertel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Linda Wright |
+| Company Manager | Kim Sellon |
+| General Manager | Marc Routh, Richard Frankel Productions |
+| General Press Representative | The Joshua Ellis Office |
 | Production Stage Manager | William H Lang |
+| advertising | Inc. Serino Coyne |
+| casting | Linda Wright |
+| company manager | Kim Sellon |
+| general manager | Marc Routh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | William H Lang |
 
 ## Orchestra

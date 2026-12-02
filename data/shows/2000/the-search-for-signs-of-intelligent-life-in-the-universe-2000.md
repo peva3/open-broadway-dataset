@@ -113,12 +113,54 @@ people:
       name: "Lily Tomlin"
       person_id: "67671"
   crew:
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "marketing consultant"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
     - role: "stage manager"
       name: "Ilyse Bosch"
       person_id: "48170"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "company manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
     - role: "Stage Manager"
       name: "Ilyse Bosch"
       person_id: "48170"
+    - role: "General Manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "Assistant to the General Managers"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
+    - role: "Company Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Ms. Tomlin's Press Representative"
+      name: "PMK-BNC"
+      person_id: "pbp-pmkbnc"
+    - role: "Marketing Consultant"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -432,19 +474,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant to the General Managers | Patrick Catullo |
 | Co-Producer | Janet Beroza |
-| Company Manager | Susan Sampliner |
-| General Manager | 321 Theatrical Management |
-| Marketing Consultant | Cheryl Sue Dolby |
-| Ms. Tomlin's Press Representative | PMK-BNC |
-| Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Wayne Wolfe |
 | Producer | Lily Tomlin, Tomlin and Wagner Theatricalz |
-| advertising | Inc. Serino Coyne |
-| company manager | Susan Sampliner |
-| marketing consultant | Cheryl Sue Dolby |
-| press representative | Barlow Hartman Public Relations |
 | producer | Lily Tomlin |
 | producer (in association with) | Seattle Repertory Theatre |
 
@@ -452,7 +483,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant to the General Managers | Patrick Catullo |
+| Company Manager | Susan Sampliner |
+| General Manager | 321 Theatrical Management |
+| Marketing Consultant | Cheryl Sue Dolby |
+| Ms. Tomlin's Press Representative | PMK-BNC |
+| Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Wayne Wolfe |
 | Stage Manager | Ilyse Bosch |
+| advertising | Inc. Serino Coyne |
+| company manager | Susan Sampliner |
+| marketing consultant | Cheryl Sue Dolby |
+| press representative | Barlow Hartman Public Relations |
 | stage manager | Ilyse Bosch |
 
 ## Orchestra

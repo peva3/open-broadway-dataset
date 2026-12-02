@@ -148,15 +148,36 @@ people:
       name: "Seven Arts Productions"
       person_id: "99358"
   crew:
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "production stage manager"
       name: "Leonard Auerbach"
       person_id: "66337"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "general manager"
+      name: "Walter Fried"
+      person_id: "109066"
     - role: "Miss Sand's wardrobe"
       name: "Hannah Troy, Inc."
       person_id: "pbp-hannahtroyinc"
     - role: "Production Stage Manager"
       name: "Leonard Auerbach"
       person_id: "66337"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -318,21 +339,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| General Manager | Walter Fried |
-| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Producer | Pat Fowler, Philip Rose, Seven Arts Productions |
-| advertising | Ingram Ash |
-| general manager | Walter Fried |
-| press representative | Seymour Krawitz |
 | producer | Philip Rose |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| General Manager | Walter Fried |
 | Miss Sand's wardrobe | Hannah Troy, Inc. |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Leonard Auerbach |
+| advertising | Ingram Ash |
+| general manager | Walter Fried |
+| press representative | Seymour Krawitz |
 | production stage manager | Leonard Auerbach |
 
 ## Orchestra

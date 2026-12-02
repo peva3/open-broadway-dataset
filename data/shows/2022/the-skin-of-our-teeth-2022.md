@@ -403,6 +403,9 @@ people:
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
   crew:
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - role: "Production Manager"
       name: "Paul Smithyman"
       person_id: "87999"
@@ -421,6 +424,30 @@ people:
     - role: "Props Supervisor"
       name: "BB Props Services"
       person_id: "pbp-bbpropsservices"
+    - role: "General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Associate General Manager"
+      name: "Laura Stuart"
+      person_id: "65023"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Associate Company Manager"
+      name: "Andy Lieberman"
+      person_id: "pbp-andylieberman"
+    - role: "General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Associate Press Agent"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Associate"
+      name: "Nicholas Buchholz"
+      person_id: "pbp-nicholasbuchholz"
+    - role: "Advertising/Marketing/Social"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -836,6 +863,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
+| 1st Assistant Stage Manager | Becky Fleming |
+| 2nd Assistant Stage Manager | John C. Moore |
 | Advertising/Marketing/Social | SpotCo |
 | Associate Company Manager | Andy Lieberman |
 | Associate General Manager | Laura Stuart |
@@ -845,14 +880,6 @@ No music credits recorded.
 | General Manager | Jessica Niebanck |
 | General Press Agent | Philip Rinaldi |
 | Press Associate | Nicholas Buchholz |
-| Producer | Lincoln Center Theater |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| 1st Assistant Stage Manager | Becky Fleming |
-| 2nd Assistant Stage Manager | John C. Moore |
 | Production Manager | Paul Smithyman |
 | Props Supervisor | BB Props Services, Emiliano Pares |
 | Stage Manager | Charles M. Turner III |

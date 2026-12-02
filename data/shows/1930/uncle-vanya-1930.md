@@ -120,7 +120,13 @@ people:
     - role: "Producer"
       name: "Jed Harris"
       person_id: "54127"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "General Manager"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -163,7 +169,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -259,14 +264,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Richard Maney |
 | Producer | Jed Harris |
-| general manager | Richard Maney |
 | producer | Jed Harris |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Richard Maney |
+| general manager | Richard Maney |
 
 ## Orchestra
 
@@ -309,7 +315,6 @@ Serebryakov proposes to solve the family's financial problems by selling the est
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

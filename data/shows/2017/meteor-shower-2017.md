@@ -254,12 +254,42 @@ people:
       name: "Jillian Robbins"
       person_id: "55428"
   crew:
+    - role: "casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "general manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
     - role: "Production Stage Manager"
       name: "J. Jason Daunter"
       person_id: "pbp-jjasondaunter"
     - role: "Stage Manager"
       name: "Matthew Matulewicz"
       person_id: "pbp-matthewmatulewicz"
+    - role: "Company Manager"
+      name: "Jessica Fried"
+      person_id: "55162"
+    - role: "Assistant Company Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Matthew Troillett"
+      person_id: "pbp-matthewtroillett"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -575,17 +605,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Celina Lam |
 | Associate Producer | Jillian Robbins |
-| Casting | Caparelliotis Casting |
-| Company Manager | Jessica Fried |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Marie Bshara, Matthew Troillett, Rick Miramontez |
 | Producer | Barbara Manocherian, Catherine Adler &amp; Marc David Levine, Cricket Hooper Jiranek, Diana DiMenna, Eli Bush, Elm City Productions, Ergo Entertainment, FG Productions, JABS Theatricals, James L Nederlander, Jamie deRoy, Jay Alix &amp; Una Jackman, Jennifer Manocherian, Joey Parnes, John Gore Organization, John Johnson, Sally Horchow, Scott Rudin, Seth A. Goldstein, Sharon Karmazin, Sue Wagner, The Shubert Organization |
 | associate producer | Jillian Robbins |
-| casting | David Caparelliotis |
-| general manager | Joey+Parnes+Productions |
 | producer | Sue Wagner |
 | producer (world premiere produced by) | Old Globe Theatre |
 
@@ -593,8 +615,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Celina Lam |
+| Casting | Caparelliotis Casting |
+| Company Manager | Jessica Fried |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Marie Bshara, Matthew Troillett, Rick Miramontez |
 | Production Stage Manager | J. Jason Daunter |
 | Stage Manager | Matthew Matulewicz |
+| casting | David Caparelliotis |
+| general manager | Joey+Parnes+Productions |
 
 ## Orchestra
 

@@ -333,12 +333,27 @@ people:
       name: "Marion Leber"
       person_id: "74119"
   crew:
+    - role: "company manager"
+      name: "Brian Cooper"
+      person_id: "12821"
     - role: "stage manager"
       name: "Jon Wismer"
       person_id: "59078"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
     - role: "Stage Manager"
       name: "Jon Wismer"
       person_id: "59078"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "Brian Cooper"
+      person_id: "12821"
+    - role: "New York Press Representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -526,22 +541,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Marion Leber |
-| Company Manager | Brian Cooper |
 | Executive Producer | William Franzblau |
-| General Manager | Marvin A Krauss |
-| New York Press Representative | Peter Cromarty |
 | Producer | Soyuzgoscirk, Steven E Leber |
 | associate producer | Marion Leber |
-| company manager | Brian Cooper |
 | executive producer | Bill Franzblau |
-| general manager | Marvin A Krauss |
 | producer | Steven E Leber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Brian Cooper |
+| General Manager | Marvin A Krauss |
+| New York Press Representative | Peter Cromarty |
 | Stage Manager | Jon Wismer |
+| company manager | Brian Cooper |
+| general manager | Marvin A Krauss |
 | stage manager | Jon Wismer |
 
 ## Orchestra

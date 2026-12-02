@@ -579,18 +579,33 @@ people:
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
   crew:
+    - role: "press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
     - role: "stage manager"
       name: "Howard Fischer"
       person_id: "47406"
     - role: "production stage manager"
       name: "James Kershaw"
       person_id: "51750"
+    - role: "general manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
     - role: "Production Stage Manager"
       name: "James Kershaw"
       person_id: "51750"
     - role: "Stage Manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "General Manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press Representative"
+      name: "Susan Bloch"
+      person_id: "102039"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -802,19 +817,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Stanley Gilkey |
-| Press Representative | Barry Hyams, Susan Bloch |
 | Producer | Lincoln Center Theater |
-| general manager | Stanley Gilkey |
-| press representative | Barry Hyams |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Stanley Gilkey |
+| Press Representative | Barry Hyams, Susan Bloch |
 | Production Stage Manager | James Kershaw |
 | Stage Manager | Howard Fischer |
+| general manager | Stanley Gilkey |
+| press representative | Barry Hyams |
 | production stage manager | James Kershaw |
 | stage manager | Howard Fischer |
 

@@ -609,9 +609,24 @@ people:
     - role: "assistant stage manager"
       name: "Earl J Brisgal"
       person_id: "26396"
+    - role: "company manager"
+      name: "John H Potter"
+      person_id: "57625"
     - role: "stage manager"
       name: "John McCahill"
       person_id: "58093"
+    - role: "press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "casting"
+      name: "Myra Hampton Streger"
+      person_id: "83130"
     - role: "general stage manager"
       name: "William McFadden"
       person_id: "111148"
@@ -621,6 +636,24 @@ people:
     - role: "Stage Manager"
       name: "John McCahill"
       person_id: "58093"
+    - role: "Casting"
+      name: "Myra Hampton Streger"
+      person_id: "83130"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Company Manager"
+      name: "John H Potter"
+      person_id: "57625"
+    - role: "Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "Press Representative"
+      name: "Marian Byram"
+      person_id: "pbp-marianbyram"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "Stage Manager"
       name: "Art Mayberry"
       person_id: "pbp-artmayberry"
@@ -861,27 +894,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Casting | Myra Hampton Streger |
-| Company Manager | John H Potter |
-| General Manager | Morris Jacobs |
-| Press Representative | John Peter Toohey, Marian Byram |
 | Producer | Sam H Harris |
-| advertising | Lawrence Weiner |
-| casting | Myra Hampton Streger |
-| company manager | John H Potter |
-| general manager | Morris Jacobs |
-| press representative | John Peter Toohey |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Earl J Brisgal, Gene Ashley |
+| Casting | Myra Hampton Streger |
+| Company Manager | John H Potter |
+| General Manager | Morris Jacobs |
 | General Stage Manager | William McFadden |
+| Press Representative | John Peter Toohey, Marian Byram |
 | Stage Manager | Art Mayberry, John McCahill |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Earl J Brisgal |
+| casting | Myra Hampton Streger |
+| company manager | John H Potter |
+| general manager | Morris Jacobs |
 | general stage manager | William McFadden |
+| press representative | John Peter Toohey |
 | stage manager | John McCahill |
 
 ## Orchestra

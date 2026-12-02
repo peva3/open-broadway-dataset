@@ -156,9 +156,18 @@ people:
     - role: "stage manager"
       name: "Ingrid Sonnichsen"
       person_id: "48303"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
     - role: "production stage manager"
       name: "Michael Wieben"
       person_id: "79290"
+    - role: "general press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "general manager"
+      name: "Susan Bell"
+      person_id: "102029"
     - role: "Production Stage Manager"
       name: "Michael Wieben"
       person_id: "79290"
@@ -168,6 +177,24 @@ people:
     - role: "Stage Manager"
       name: "Ingrid Sonnichsen"
       person_id: "48303"
+    - role: "General Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "General Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "Gerald Edelstein"
+      person_id: "pbp-geraldedelstein"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,14 +338,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Gerald Edelstein, Matthew Serino, The Blaine Thompson Agency |
-| General Manager | Susan Bell |
-| General Press Representative | Lewis Harmon |
-| Press | Sol Jacobson |
 | Producer | Marand Productions |
-| advertising | Matthew Serino |
-| general manager | Susan Bell |
-| general press representative | Sol Jacobson |
 | producer | Marand Productions |
 | producer (in association with) | Rosemary Vuocolo |
 
@@ -326,8 +346,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Gerald Edelstein, Matthew Serino, The Blaine Thompson Agency |
+| General Manager | Susan Bell |
+| General Press Representative | Lewis Harmon |
+| Press | Sol Jacobson |
 | Production Stage Manager | Michael Wieben |
 | Stage Manager | Ingrid Sonnichsen, Victor Raider Wexler |
+| advertising | Matthew Serino |
+| general manager | Susan Bell |
+| general press representative | Sol Jacobson |
 | production stage manager | Michael Wieben |
 | stage manager | Ingrid Sonnichsen |
 

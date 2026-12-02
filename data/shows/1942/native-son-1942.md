@@ -222,12 +222,24 @@ people:
       name: "Louis Brandt"
       person_id: "69002"
   crew:
+    - role: "company manager"
+      name: "Harold Walters"
+      person_id: "43469"
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "press representative"
+      name: "Vince McKnight"
+      person_id: "107382"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
+    - role: "Company Manager"
+      name: "Harold Walters"
+      person_id: "43469"
+    - role: "Press Representative"
+      name: "Vince McKnight"
+      person_id: "107382"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -380,18 +392,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harold Walters |
-| Press Representative | Vince McKnight |
 | Producer | George W Brandt, Louis Brandt |
-| company manager | Harold Walters |
-| press representative | Vince McKnight |
 | producer | The Brandts |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harold Walters |
+| Press Representative | Vince McKnight |
 | Production Stage Manager | James S Gelb |
+| company manager | Harold Walters |
+| press representative | Vince McKnight |
 | production stage manager | James Gelb |
 
 ## Orchestra

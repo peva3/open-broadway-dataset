@@ -523,12 +523,21 @@ people:
       name: "Michael Myerberg"
       person_id: "79007"
   crew:
+    - role: "press representative"
+      name: "Anne Woll"
+      person_id: "5946"
+    - role: "company manager"
+      name: "J Charles Gilbert"
+      person_id: "49325"
     - role: "production manager"
       name: "John Paul"
       person_id: "58315"
     - role: "stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "general manager"
+      name: "Matilda Stanton"
+      person_id: "76541"
     - role: "assistant stage manager"
       name: "Millicent Ellis"
       person_id: "79978"
@@ -541,6 +550,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Millicent Ellis"
       person_id: "79978"
+    - role: "General Manager"
+      name: "Matilda Stanton"
+      person_id: "76541"
+    - role: "Company Manager"
+      name: "J Charles Gilbert"
+      person_id: "49325"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Reresentative"
+      name: "Anne Woll"
+      person_id: "5946"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -773,23 +797,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | J Charles Gilbert |
-| General Manager | Matilda Stanton |
-| Press Representative | Richard Maney, Ted Goldsmith |
-| Press Reresentative | Anne Woll |
 | Producer | Michael Myerberg |
-| company manager | J Charles Gilbert |
-| general manager | Matilda Stanton |
-| press representative | Anne Woll |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Millicent Ellis |
+| Company Manager | J Charles Gilbert |
+| General Manager | Matilda Stanton |
+| Press Representative | Richard Maney, Ted Goldsmith |
+| Press Reresentative | Anne Woll |
 | Production Manager | John Paul |
 | Stage Manager | Jose Véga |
 | assistant stage manager | Millicent Ellis |
+| company manager | J Charles Gilbert |
+| general manager | Matilda Stanton |
+| press representative | Anne Woll |
 | production manager | John Paul |
 | stage manager | Jose Véga |
 

@@ -78,9 +78,33 @@ people:
     - role: "production stage manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "company manager"
+      name: "Kathleen M Lowe"
+      person_id: "62511"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "press representative"
+      name: "Inc. Zarem"
+      person_id: "112526"
     - role: "Production Stage Manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "General Press Representative"
+      name: "Zarem Inc."
+      person_id: "pbp-zareminc"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -394,24 +418,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Kathy Lowe |
 | Executive Producer | Jyll Rosenfeld |
-| General Manager | Joseph Harris |
-| General Press Representative | Zarem Inc. |
 | Producer | Old Friends Group, Inc. |
-| advertising | Inc. Serino Coyne |
-| company manager | Kathleen M Lowe |
 | executive producer | Jyll Rosenfeld |
-| general manager | Joseph Harris |
-| press representative | Inc. Zarem |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Kathy Lowe |
+| General Manager | Joseph Harris |
+| General Press Representative | Zarem Inc. |
 | Production Stage Manager | Don Myers |
+| advertising | Inc. Serino Coyne |
+| company manager | Kathleen M Lowe |
+| general manager | Joseph Harris |
+| press representative | Inc. Zarem |
 | production stage manager | Don Myers |
 
 ## Orchestra

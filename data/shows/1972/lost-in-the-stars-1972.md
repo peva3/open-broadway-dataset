@@ -607,6 +607,9 @@ people:
     - role: "production stage manager"
       name: "Frank Hamilton"
       person_id: "35530"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "stage manager"
       name: "Robert Keegan"
       person_id: "94333"
@@ -616,6 +619,15 @@ people:
     - role: "Stage Manager"
       name: "Robert Keegan"
       person_id: "94333"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -892,17 +904,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Martin Shwartz, Patricia Krawitz, Seymour Krawitz |
 | Producer | Diana Shumlin, Roger L Stevens |
-| press representative | Martin Shwartz |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Martin Shwartz, Patricia Krawitz, Seymour Krawitz |
 | Production Stage Manager | Frank Hamilton |
 | Stage Manager | Robert Keegan |
+| press representative | Martin Shwartz |
 | production stage manager | Frank Hamilton |
 | stage manager | Robert Keegan |
 

@@ -153,6 +153,15 @@ people:
       name: "Richard Skinner"
       person_id: "93155"
   crew:
+    - role: "press representative"
+      name: "Charles Washburn"
+      person_id: "17126"
+    - role: "associate press representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "business manager"
+      name: "Milton Baron"
+      person_id: "80052"
     - role: "stage manager"
       name: "Pete Barker"
       person_id: "88963"
@@ -165,6 +174,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Cowdery"
       person_id: "92625"
+    - role: "Business Manager"
+      name: "Milton Baron"
+      person_id: "80052"
+    - role: "Press Representative"
+      name: "Charles Washburn"
+      person_id: "17126"
+    - role: "Associate Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -309,13 +327,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Frank Goodman |
-| Business Manager | Milton Baron |
-| Press Representative | Charles Washburn |
 | Producer | Day Tuttle, Richard Skinner |
-| associate press representative | Frank Goodman |
-| business manager | Milton Baron |
-| press representative | Charles Washburn |
 | producer | Day Tuttle |
 
 ## Stage Crew
@@ -323,8 +335,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Richard Cowdery |
+| Associate Press Representative | Frank Goodman |
+| Business Manager | Milton Baron |
+| Press Representative | Charles Washburn |
 | Stage Manager | Pete Barker |
 | assistant stage manager | Richard Cowdery |
+| associate press representative | Frank Goodman |
+| business manager | Milton Baron |
+| press representative | Charles Washburn |
 | stage manager | Pete Barker |
 
 ## Orchestra

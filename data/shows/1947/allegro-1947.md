@@ -1014,6 +1014,15 @@ people:
     - role: "production manager"
       name: "Jerome Whyte"
       person_id: "54862"
+    - role: "casting"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "press representative"
+      name: "Joseph Heidt"
+      person_id: "59664"
+    - role: "company manager"
+      name: "Peter Davis"
+      person_id: "89097"
     - role: "Production Manager"
       name: "Jerome Whyte"
       person_id: "90515"
@@ -1026,6 +1035,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Glenn Scandur"
       person_id: "40994"
+    - role: "Casting"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "Assistant Casting"
+      name: "Sherlee Weingarten"
+      person_id: "99779"
+    - role: "Company Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Press Representative"
+      name: "Joseph Heidt"
+      person_id: "90523"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1393,24 +1414,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Casting | Sherlee Weingarten |
-| Casting | John Fearnley |
-| Company Manager | Peter Davis |
-| Press Representative | Joseph Heidt |
 | Producer | The Theatre Guild |
-| casting | John Fearnley |
-| company manager | Peter Davis |
-| press representative | Joseph Heidt |
 | producer | Guild |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Casting | Sherlee Weingarten |
 | Assistant Stage Manager | Glenn Scandur |
+| Casting | John Fearnley |
+| Company Manager | Peter Davis |
+| Press Representative | Joseph Heidt |
 | Production Manager | Jerome Whyte |
 | Stage Manager | Herman Kantor, Robert Calley |
 | assistant stage manager | Glenn Scandur |
+| casting | John Fearnley |
+| company manager | Peter Davis |
+| press representative | Joseph Heidt |
 | production manager | Jerome Whyte |
 | stage manager | Herman Kantor |
 

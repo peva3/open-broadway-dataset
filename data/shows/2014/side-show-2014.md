@@ -592,6 +592,9 @@ people:
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
   crew:
+    - role: "general manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
     - role: "Production Stage Manager"
       name: "Linda Marvel"
       person_id: "67791"
@@ -601,9 +604,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "CJ LaRoche"
       person_id: "pbp-cjlaroche"
+    - role: "Casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "Company Manager"
+      name: "Thom Clay"
+      person_id: "104303"
+    - role: "Assistant Company Manager"
+      name: "Margaret Skoglund"
+      person_id: "pbp-margaretskoglund"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Press Representative"
+      name: "Jaron Caldwell"
+      person_id: "pbp-jaroncaldwell"
+    - role: "Press Representative"
+      name: "Philip Carrubba"
+      person_id: "89683"
+    - role: "Press Representative"
+      name: "Andrew Esposito"
+      person_id: "pbp-andrewesposito"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Greg Jarrett"
@@ -1056,16 +1095,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Margaret Skoglund |
-| Casting | Laura Stanczyk |
-| Company Manager | Thom Clay |
-| General Manager | Foresight Theatrical |
-| General Press Representative | DKC/O&amp;M |
-| Marketing | Type A Marketing |
-| Press Representative | Andrew Esposito, Andy Snyder, Jaron Caldwell, Philip Carrubba, Rick Miramontez |
 | Producer | Bredeweg &amp; Carlberg, CJ E&amp;M/Mike Coolik, Catherine &amp; Fred Adler, Clear Channel Spectacolor, Curtis Forsythe, Darren Bagert, Gloken, Highbrow &amp; Nahem, Jayne Baron Sherman, Jim Kierstead, Joan Raffe &amp; Jhett Tolentino, Joined At The Hip, Jujamcyn Theaters, Marc David Levine, Martin Massman, Matthew Masten, Michael M. Kaiser, Nobile Lehner Shea Productions, Pretty Freaks, ShadowCatcher Entertainment, Universal Theatrical Group, Weatherby &amp; Fishman Theatrical |
-| general manager | Foresight Theatrical |
 | producer | Justin Weatherby |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
 | producer (in association with) | La Jolla Playhouse |
@@ -1077,10 +1107,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Margaret Skoglund |
 | Assistant Stage Manager | CJ LaRoche |
+| Casting | Laura Stanczyk |
+| Company Manager | Thom Clay |
+| General Manager | Foresight Theatrical |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | Type A Marketing |
+| Press Representative | Andrew Esposito, Andy Snyder, Jaron Caldwell, Philip Carrubba, Rick Miramontez |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Linda Marvel |
 | Stage Manager | Matthew Aaron Stern |
+| general manager | Foresight Theatrical |
 
 ## Orchestra
 

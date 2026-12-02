@@ -274,9 +274,30 @@ people:
     - role: "stage manager"
       name: "Clay Randolph"
       person_id: "18909"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "company manager"
+      name: "Les Thomas"
+      person_id: "66613"
     - role: "Stage Manager"
       name: "Clay Randolph"
       person_id: "18909"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Press Representative on Tour"
+      name: "Helen Richards"
+      person_id: "45551"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -454,21 +475,21 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Harvey B Sabinson, Karl N Bernstein |
-| Press Representative | Robert Ganshaw |
-| Press Representative on Tour | Helen Richards |
 | Producer | Paul Gregory |
 | assistant to the producer | Richard Randolph |
-| company manager | Les Thomas |
-| general press representative | Karl Bernstein |
-| press representative | Harvey B Sabinson |
 | producer | Paul Gregory |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Harvey B Sabinson, Karl N Bernstein |
+| Press Representative | Robert Ganshaw |
+| Press Representative on Tour | Helen Richards |
 | Stage Manager | Clay Randolph |
+| company manager | Les Thomas |
+| general press representative | Karl Bernstein |
+| press representative | Harvey B Sabinson |
 | stage manager | Clay Randolph |
 
 ## Orchestra

@@ -239,6 +239,18 @@ people:
       name: "Lawrence Carr"
       person_id: "65265"
   crew:
+    - role: "general manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "press representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "company manager"
+      name: "David Lawlor"
+      person_id: "21963"
+    - role: "advertising"
+      name: "Don Josephson"
+      person_id: "24001"
     - role: "stage manager"
       name: "Howard Whitfield"
       person_id: "47567"
@@ -251,9 +263,24 @@ people:
     - role: "Stage Manager"
       name: "Howard Whitfield"
       person_id: "47567"
+    - role: "General Manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "Company Manager"
+      name: "David Lawlor"
+      person_id: "21963"
     - role: "Production Manager"
       name: "Robert Linden"
       person_id: "94425"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -439,25 +466,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, Fred Golden |
-| Company Manager | David Lawlor |
-| General Manager | Ben F Stein |
-| Press Representative | Betty Lee Hunt |
 | Producer | Lawrence Carr, Robert Fryer |
-| advertising | Don Josephson |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | David Lawlor |
-| general manager | Ben F Stein |
-| press representative | Betty Lee Hunt |
 | producer | Robert Fryer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, Fred Golden |
+| Company Manager | David Lawlor |
+| General Manager | Ben F Stein |
+| Press Representative | Betty Lee Hunt |
 | Production Manager | Robert Linden |
 | Stage Manager | Howard Whitfield |
+| advertising | Don Josephson |
 | assistant stage manager | Val Ruffino |
+| company manager | David Lawlor |
+| general manager | Ben F Stein |
+| press representative | Betty Lee Hunt |
 | production manager | Robert Linden |
 | stage manager | Howard Whitfield |
 

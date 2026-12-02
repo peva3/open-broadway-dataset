@@ -254,6 +254,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stark Hesseltine"
       person_id: "100993"
+    - role: "Company Manager"
+      name: "Nathan Parnes"
+      person_id: "83939"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -432,8 +441,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Nathan Parnes |
-| Press Representative | Ben Kornzweig, Robert Ganshaw |
 | Producer | The Phoenix Theatre |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Clinton Wilder |
@@ -443,6 +450,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Stark Hesseltine |
+| Company Manager | Nathan Parnes |
+| Press Representative | Ben Kornzweig, Robert Ganshaw |
 | Production Stage Manager | Robert Woods |
 | assistant stage manager | Stark Hesseltine |
 | production stage manager | Robert Woods |

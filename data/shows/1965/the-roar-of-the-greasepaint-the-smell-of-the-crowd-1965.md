@@ -326,12 +326,27 @@ people:
     - role: "stage manager"
       name: "Bob Broadway"
       person_id: "11942"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "production stage manager"
       name: "Gene Perlowin"
       person_id: "38015"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "assistant stage manager"
       name: "Linda Rae Hager"
       person_id: "67810"
+    - role: "company manager"
+      name: "Vince McKnight"
+      person_id: "107382"
     - role: "Production Stage Manager"
       name: "Gene Perlowin"
       person_id: "38015"
@@ -341,6 +356,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Linda Rae Hager"
       person_id: "67810"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Vince McKnight"
+      person_id: "107382"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -669,19 +702,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
 | Associate Producer | Samuel Liff |
-| Company Manager | Vince McKnight |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | David Powers |
 | Producer | David Merrick |
-| advertising | Fred Golden |
 | associate producer | Samuel Liff |
-| company manager | Vince McKnight |
-| general manager | Jack Schlissel |
-| general press representative | Lee Solters |
-| press representative | David Powers |
 | producer | David Merrick |
 | producer (in association with) | Bernard Delfont |
 
@@ -689,10 +712,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Linda Rae Hager |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
 | Production Stage Manager | Gene Perlowin |
 | Stage Manager | Bob Broadway |
+| advertising | Fred Golden |
 | assistant stage manager | Linda Rae Hager |
+| company manager | Vince McKnight |
+| general manager | Jack Schlissel |
+| general press representative | Lee Solters |
+| press representative | David Powers |
 | production stage manager | Gene Perlowin |
 | stage manager | Bob Broadway |
 

@@ -250,6 +250,15 @@ people:
     - role: "production stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "general press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
     - role: "assistant stage manager"
       name: "Terrence J Witter"
       person_id: "103490"
@@ -259,6 +268,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -625,14 +643,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| General Manager | Stuart Thompson Productions |
-| General Press Representative | Philip+Rinaldi+Publicity |
 | Original Producer | The Almeida Theatre |
 | Producer | Bill Kenwright |
-| advertising | Inc. Serino Coyne |
-| general manager | Stuart Thompson Productions |
-| general press representative | Philip+Rinaldi+Publicity |
 | producer | Bill Kenwright |
 | producer (in association with) | The Liverpool Playhouse |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -641,9 +653,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Terrence J Witter |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Philip+Rinaldi+Publicity |
 | Production Stage Manager | Dianne Trulock |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Terrence J Witter |
+| general manager | Stuart Thompson Productions |
+| general press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Dianne Trulock |
 
 ## Orchestra

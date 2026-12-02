@@ -313,18 +313,57 @@ people:
       name: "James Forbes Sheehan"
       person_id: "51522"
   crew:
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
     - role: "stage manager"
       name: "Kenneth J McGee"
       person_id: "63364"
     - role: "production stage manager"
       name: "Samantha Watson"
       person_id: "98258"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
     - role: "Production Stage Manager"
       name: "Samantha Watson"
       person_id: "98258"
     - role: "Assistant Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Marketing and Promotions"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Eliza Ranieri"
+      person_id: "pbp-elizaranieri"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Rachael Singer"
+      person_id: "pbp-rachaelsinger"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Advertising/Website"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -560,19 +599,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Website | AKA |
 | Associate Producer | James Forbes Sheehan |
-| Casting | Carrie Gardner |
-| Company Manager | Bruce Klinger |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | Jeffrey Richards Associates |
-| Marketing and Promotions | Jeffrey Richards Associates |
-| Press Representative | Alana Karpoff, Eliza Ranieri, Irene Gandy, Rachael Singer |
 | Producer | Aaron Priest, Adam S. Gordon, Caiola Productions, CandyWendyJamiePaula Productions, Cody Lassen, Gabrielle Palitz, In Fine Company, Ira Pittelman &amp; Tom Hulce, Jeffrey Richards, Jeremiah J. Harris &amp; Darren P. Deverna, Mark S. Golub &amp; David S. Golub, Patty Baker, Rebecca Gold, Ronald Frankel, Roundabout Theatre Company, Spencer B. Ross, Terry Schnuck, The Shubert Organization, Will Trice |
 | associate producer | James Forbes Sheehan |
-| casting | Carrie Gardner C.S.A. |
-| company manager | Bruce Klinger |
-| general manager richards / climan, inc. | Tamar Climan |
 | producer | Will Trice |
 | producer (chief administrative officer, roundabout theatre company) | Steve Dow |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
@@ -581,8 +610,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Website | AKA |
 | Assistant Stage Manager | Kenneth J McGee |
+| Casting | Carrie Gardner |
+| Company Manager | Bruce Klinger |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing and Promotions | Jeffrey Richards Associates |
+| Press Representative | Alana Karpoff, Eliza Ranieri, Irene Gandy, Rachael Singer |
 | Production Stage Manager | Samantha Watson |
+| casting | Carrie Gardner C.S.A. |
+| company manager | Bruce Klinger |
+| general manager richards / climan, inc. | Tamar Climan |
 | production stage manager | Samantha Watson |
 | stage manager | Kenneth J McGee |
 

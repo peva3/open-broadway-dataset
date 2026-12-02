@@ -538,6 +538,18 @@ people:
       name: "Mariano Tolentino Jr."
       person_id: "73297"
   crew:
+    - role: "general manager"
+      name: "John S Corker"
+      person_id: "58481"
+    - role: "associate general manager"
+      name: "R Erin Craig"
+      person_id: "90655"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "press representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
     - role: "production stage manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -553,6 +565,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Timothy R Semon"
       person_id: "105093"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "John S Corker"
+      person_id: "58481"
+    - role: "Associate General Manager"
+      name: "R Erin Craig"
+      person_id: "90655"
+    - role: "Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "General Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "General Press Representative"
+      name: "Dale R. Heller"
+      person_id: "pbp-dalerheller"
+    - role: "General Press Representative"
+      name: "Robert Lasko"
+      person_id: "pbp-robertlasko"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "violin"
       performer: "Antoine Silverman"
@@ -875,29 +911,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | R Erin Craig |
 | Associate Producer | Mariano Tolentino Jr., Sonny Everett |
-| Casting | Telsey + Company |
-| Company Manager | Brig Berney |
-| General Manager | John S Corker |
-| General Press Representative | Dale R. Heller, Robert Lasko, Sam+Rudy+Media+Relations |
 | Producer | Dan Markley, Danzansky Partners, JAM Theatricals, Jeffrey Seller, Kevin McCollum, Live Nation, Robyn Goodman, Roy Miller, Ruth Hendel |
-| advertising | Inc. Spotco |
-| associate general manager | R Erin Craig |
 | associate producer | Mariano Tolentino Jr. |
-| general manager | John S Corker |
-| press representative | Sam+Rudy+Media+Relations |
 | producer | JAM Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Timothy R Semon |
+| Associate General Manager | R Erin Craig |
+| Casting | Telsey + Company |
+| Company Manager | Brig Berney |
+| General Manager | John S Corker |
+| General Press Representative | Dale R. Heller, Robert Lasko, Sam+Rudy+Media+Relations |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Thomas J Gates |
+| advertising | Inc. Spotco |
 | assistant stage manager | Timothy Semon |
+| associate general manager | R Erin Craig |
+| general manager | John S Corker |
+| press representative | Sam+Rudy+Media+Relations |
 | production stage manager | Steven Beckler |
 
 ## Orchestra

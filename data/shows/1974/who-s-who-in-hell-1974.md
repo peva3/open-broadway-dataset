@@ -274,9 +274,18 @@ people:
     - role: "stage manager"
       name: "Barbara Cohen"
       person_id: "8182"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "Stage Manager"
       name: "Barbara Cohen"
       person_id: "8182"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "General Press Representative"
+      name: "Richard Hummler"
+      person_id: "92836"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -429,17 +438,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Roy A Somlyo |
-| General Manager | Roy A Somlyo |
-| General Press Representative | Richard Hummler |
 | Producer | Alexander H Cohen, Bernard Delfont |
-| general manager | Roy A Somlyo |
 | producer | Bernard Delfont |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Roy A Somlyo |
+| General Press Representative | Richard Hummler |
 | Stage Manager | Barbara Cohen |
+| general manager | Roy A Somlyo |
 | stage manager | Barbara Cohen |
 
 ## Orchestra

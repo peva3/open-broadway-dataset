@@ -175,6 +175,9 @@ people:
     - role: "stage manager"
       name: "Jacqueline Donnet"
       person_id: "50946"
+    - role: "press representative"
+      name: "Ralph Lycett"
+      person_id: "91115"
     - role: "production stage manager"
       name: "Steven Meyer"
       person_id: "101689"
@@ -184,6 +187,15 @@ people:
     - role: "Stage Manager"
       name: "Jacqueline Donnet"
       person_id: "50946"
+    - role: "General Manager"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "Press Representative"
+      name: "Ralph Lycett"
+      person_id: "91115"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -339,10 +351,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Teresa Calabrese |
-| General Manager | Paul Vroom |
-| Press Representative | Ralph Lycett, Samuel J Friedman |
 | Producer | Herbert Swope Jr. |
-| press representative | Ralph Lycett |
 | producer | Herbert Swope Jr. |
 | producer (in association with) | Stan Seiden |
 
@@ -350,8 +359,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Paul Vroom |
+| Press Representative | Ralph Lycett, Samuel J Friedman |
 | Production Stage Manager | Steven Meyer |
 | Stage Manager | Jacqueline Donnet |
+| press representative | Ralph Lycett |
 | production stage manager | Steven Meyer |
 | stage manager | Jacqueline Donnet |
 

@@ -141,12 +141,21 @@ people:
     - role: "stage manager"
       name: "Phyllis Perlman"
       person_id: "90091"
+    - role: "general manager"
+      name: "Pierce Power Waters"
+      person_id: "90146"
     - role: "Stage Manager"
+      name: "Phyllis Perlman"
+      person_id: "90091"
+    - role: "Press Representative"
       name: "Phyllis Perlman"
       person_id: "90091"
     - role: "Stage Manager"
       name: "Fred Bolton"
       person_id: "pbp-fredbolton"
+    - role: "General Manager"
+      name: "Pierce Power Waters"
+      person_id: "90146"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -288,10 +297,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Pierce Power Waters |
-| Press Representative | Phyllis Perlman |
 | Producer | Richard Aldrich, Richard Meyers |
-| general manager | Pierce Power Waters |
 | producer | Richard Meyers |
 | producer (in association with) | Albert Tarbell |
 
@@ -299,7 +305,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Pierce Power Waters |
+| Press Representative | Phyllis Perlman |
 | Stage Manager | Fred Bolton, Phyllis Perlman |
+| general manager | Pierce Power Waters |
 | stage manager | Phyllis Perlman |
 
 ## Orchestra

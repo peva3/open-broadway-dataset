@@ -215,18 +215,39 @@ people:
       name: "Clinton Wilder"
       person_id: "19179"
   crew:
+    - role: "business manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
     - role: "production stage manager"
       name: "Pat Chandler"
       person_id: "86773"
     - role: "stage manager"
       name: "Pat Fowler"
       person_id: "86794"
+    - role: "general manager"
+      name: "Sylvia Herscher"
+      person_id: "102660"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Pat Chandler"
       person_id: "86773"
     - role: "Stage Manager"
       name: "Pat Fowler"
       person_id: "86794"
+    - role: "General Manager"
+      name: "Sylvia Herscher"
+      person_id: "102660"
+    - role: "Business Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -428,21 +449,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Michael Goldreyer |
-| General Manager | Sylvia Herscher |
-| Press Representative | Walter Alford, William Fields |
 | Producer | Clinton Wilder, George Axelrod |
-| business manager | Michael Goldreyer |
-| general manager | Sylvia Herscher |
-| press representative | William Fields |
 | producer | Clinton Wilder |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Michael Goldreyer |
+| General Manager | Sylvia Herscher |
+| Press Representative | Walter Alford, William Fields |
 | Production Stage Manager | Pat Chandler |
 | Stage Manager | Pat Fowler |
+| business manager | Michael Goldreyer |
+| general manager | Sylvia Herscher |
+| press representative | William Fields |
 | production stage manager | Pat Chandler |
 | stage manager | Pat Fowler |
 

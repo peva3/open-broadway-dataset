@@ -113,12 +113,48 @@ people:
       name: "AMAS Musical Theatre, Inc."
       person_id: "pbp-amasmusicaltheatreinc"
   crew:
+    - role: "general press representative"
+      name: "David Rothenberg Associates"
+      person_id: "22221"
     - role: "production stage manager"
       name: "Doug Hosney"
       person_id: "25586"
+    - role: "company manager"
+      name: "Jonathan Shulman"
+      person_id: "59199"
+    - role: "advertising"
+      name: "Kelrom Agency"
+      person_id: "63118"
+    - role: "general manager"
+      name: "Paul Morer"
+      person_id: "87851"
     - role: "Production Stage Manager"
       name: "Doug Hosney"
       person_id: "25586"
+    - role: "General Manager"
+      name: "Paul Morer"
+      person_id: "87851"
+    - role: "Company Manager"
+      name: "Jonathan Shulman"
+      person_id: "59199"
+    - role: "General Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
+    - role: "Press Representative"
+      name: "David Gersten"
+      person_id: "21766"
+    - role: "Press Representative"
+      name: "Peter Webb"
+      person_id: "pbp-peterwebb"
+    - role: "Press Representative"
+      name: "David Lotz"
+      person_id: "22007"
+    - role: "Press Representative"
+      name: "Meg Gordean"
+      person_id: "77942"
+    - role: "Advertising"
+      name: "Kelrom Agency Inc."
+      person_id: "pbp-kelromagencyinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -271,17 +307,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Kelrom Agency Inc. |
 | Associate Producer | AMAS Musical Theatre, Inc. |
-| Company Manager | Jonathan Shulman |
-| General Manager | Paul Morer |
-| General Press Representative | David P Rothenberg |
-| Press Representative | David Gersten, David Lotz, Meg Gordean, Peter Webb |
 | Producer | Anne Strickland Squadron, Eric Krebs |
-| advertising | Kelrom Agency |
-| company manager | Jonathan Shulman |
-| general manager | Paul Morer |
-| general press representative | David Rothenberg Associates |
 | producer | Anne Strickland Squadron |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -289,7 +316,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Kelrom Agency Inc. |
+| Company Manager | Jonathan Shulman |
+| General Manager | Paul Morer |
+| General Press Representative | David P Rothenberg |
+| Press Representative | David Gersten, David Lotz, Meg Gordean, Peter Webb |
 | Production Stage Manager | Doug Hosney |
+| advertising | Kelrom Agency |
+| company manager | Jonathan Shulman |
+| general manager | Paul Morer |
+| general press representative | David Rothenberg Associates |
 | production stage manager | Doug Hosney |
 
 ## Orchestra

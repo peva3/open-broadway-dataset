@@ -252,9 +252,21 @@ people:
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
+    - role: "press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
     - role: "stage manager"
       name: "Frederick de Wilde"
       person_id: "37104"
+    - role: "company manager"
+      name: "Howard Kussell"
+      person_id: "47458"
+    - role: "associate press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "general manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
     - role: "Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -264,6 +276,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Al Saxe"
       person_id: "1671"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "Howard Kussell"
+      person_id: "47458"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Associate Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Advertising"
+      name: "Alice Venezky"
+      person_id: "pbp-alicevenezky"
     - role: "Stage Manager"
       name: "Al Saxe"
       person_id: "1671"
@@ -450,24 +477,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Alice Venezky |
-| Associate Press Representative | Martin Shwartz |
-| Company Manager | Howard Kussell |
-| General Manager | Oscar E Olesen |
-| Press Representative | Barry Hyams |
 | Producer | The American National Theatre and Academy |
-| associate press representative | Martin Shwartz |
-| company manager | Howard Kussell |
-| general manager | Oscar E Olesen |
-| press representative | Barry Hyams |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Alice Venezky |
 | Assistant Stage Manager | Al Saxe, Robert Sagalyn |
+| Associate Press Representative | Martin Shwartz |
+| Company Manager | Howard Kussell |
+| General Manager | Oscar E Olesen |
+| Press Representative | Barry Hyams |
 | Stage Manager | Al Saxe, Frederic de Wilde |
+| associate press representative | Martin Shwartz |
+| company manager | Howard Kussell |
+| general manager | Oscar E Olesen |
+| press representative | Barry Hyams |
 | stage manager | Frederick de Wilde |
 
 ## Orchestra

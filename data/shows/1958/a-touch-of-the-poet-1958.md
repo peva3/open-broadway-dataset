@@ -157,18 +157,57 @@ people:
       name: "Robert Whitehead"
       person_id: "94992"
   crew:
+    - role: "press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
     - role: "production stage manager"
       name: "Joseph Brownstone"
       person_id: "59445"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "assistant stage manager"
       name: "Norman Kean"
       person_id: "85425"
+    - role: "general manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "company manager"
+      name: "Thomas V Bodkin"
+      person_id: "104784"
     - role: "Production Stage Manager"
       name: "Joseph Brownstone"
       person_id: "59445"
     - role: "Assistant Stage Manager"
       name: "Norman Kean"
       person_id: "85425"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "Thomas V Bodkin"
+      person_id: "104784"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
+    - role: "Press Secretary"
+      name: "Edith L. Kean"
+      person_id: "pbp-edithlkean"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -368,19 +407,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Casting | Terry Fay |
-| Company Manager | Thomas V Bodkin |
-| General Manager | Oscar E Olesen |
 | Original Producer | Robert Whitehead |
-| Press Representative | Barry Hyams, Bob Ullman, Lila Glaser King |
-| Press Secretary | Edith L. Kean |
 | Producer | The Producers Theatre |
-| advertising | Lawrence Weiner And Associates |
-| casting | Terry Fay |
-| company manager | Thomas V Bodkin |
-| general manager | Oscar Olesen |
-| press representative | Barry Hyams |
 | producer | The Producers Theatre |
 | producer (original producer) | Robert Whitehead |
 
@@ -388,9 +416,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Norman Kean |
+| Casting | Terry Fay |
+| Company Manager | Thomas V Bodkin |
+| General Manager | Oscar E Olesen |
+| Press Representative | Barry Hyams, Bob Ullman, Lila Glaser King |
+| Press Secretary | Edith L. Kean |
 | Production Stage Manager | Joseph Brownstone |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Norman Kean |
+| casting | Terry Fay |
+| company manager | Thomas V Bodkin |
+| general manager | Oscar Olesen |
+| press representative | Barry Hyams |
 | production stage manager | Joseph Brownstone |
 
 ## Orchestra

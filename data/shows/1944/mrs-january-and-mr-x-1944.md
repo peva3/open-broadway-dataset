@@ -178,6 +178,9 @@ people:
     - role: "stage manager"
       name: "John Holden"
       person_id: "57738"
+    - role: "press representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
     - role: "assistant stage manager"
       name: "Robert F Simon"
       person_id: "94080"
@@ -187,6 +190,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert F Simon"
       person_id: "94080"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
+    - role: "Press Representative"
+      name: "Marian Byram"
+      person_id: "pbp-marianbyram"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -325,9 +334,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Marian Byram, Phyllis Perlman |
 | Producer | Richard Meyers |
-| press representative | Phyllis Perlman |
 | producer | Richard Meyers |
 
 ## Stage Crew
@@ -335,8 +342,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Robert F Simon |
+| Press Representative | Marian Byram, Phyllis Perlman |
 | Stage Manager | John Holden |
 | assistant stage manager | Robert F Simon |
+| press representative | Phyllis Perlman |
 | stage manager | John Holden |
 
 ## Orchestra

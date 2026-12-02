@@ -125,6 +125,9 @@ people:
       name: "Paul Vroom"
       person_id: "88067"
   crew:
+    - role: "press representative"
+      name: "David Lipsky"
+      person_id: "21997"
     - role: "stage manager"
       name: "Edgar Hess"
       person_id: "26912"
@@ -287,13 +290,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| press representative | David Lipsky |
 | producer | Paul Vroom |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| press representative | David Lipsky |
 | production stage manager | Frederic de Wilde |
 | stage manager | Edgar Hess |
 

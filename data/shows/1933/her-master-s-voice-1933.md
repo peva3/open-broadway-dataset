@@ -111,12 +111,30 @@ people:
       name: "Max Gordon"
       person_id: "77337"
   crew:
+    - role: "general manager"
+      name: "Ben A Boyer"
+      person_id: "9126"
+    - role: "company manager"
+      name: "Eddie Sobol"
+      person_id: "26822"
+    - role: "press representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
     - role: "stage manager"
       name: "Paul Porter"
       person_id: "87919"
     - role: "Stage Manager"
       name: "Paul Porter"
       person_id: "87919"
+    - role: "General Manager"
+      name: "Ben A Boyer"
+      person_id: "9126"
+    - role: "Company Manager"
+      name: "Edward Sobol"
+      person_id: "28304"
+    - role: "Press Representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -257,20 +275,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward Sobol |
-| General Manager | Ben A Boyer |
-| Press Representative | Howard S Benedict |
 | Producer | Max Gordon |
-| company manager | Eddie Sobol |
-| general manager | Ben A Boyer |
-| press representative | Howard S Benedict |
 | producer | Max Gordon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward Sobol |
+| General Manager | Ben A Boyer |
+| Press Representative | Howard S Benedict |
 | Stage Manager | Paul Porter |
+| company manager | Eddie Sobol |
+| general manager | Ben A Boyer |
+| press representative | Howard S Benedict |
 | stage manager | Paul Porter |
 
 ## Orchestra

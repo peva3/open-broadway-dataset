@@ -643,15 +643,36 @@ people:
       name: "Janet Robinson"
       person_id: "52937"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "company manager"
+      name: "Jean Rocco"
+      person_id: "53727"
+    - role: "press associate"
+      name: "Sam Rudy"
+      person_id: "98184"
     - role: "assistant stage manager"
       name: "Sherry Cohen"
       person_id: "99814"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "production stage manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
+    - role: "assistant company manager"
+      name: "Thomas P Santopietro"
+      person_id: "104692"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -661,6 +682,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "Juvenile Casting"
+      name: "Audrey Stier Adams"
+      person_id: "pbp-audreystieradams"
+    - role: "General Manager"
+      name: "Joseph P. Harris Associates"
+      person_id: "pbp-josephpharrisassociates"
+    - role: "Company Manager"
+      name: "Jean Rocco"
+      person_id: "53727"
+    - role: "Assistant Company Manager"
+      name: "Tom Santopietro"
+      person_id: "105598"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Associate"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Press Associate"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -885,27 +936,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Assistant Company Manager | Tom Santopietro |
 | Associate Producer | France Weiner, Paul Faske, Peter Duke |
-| Casting | Barry Moss, Julie Hughes |
 | Co-Producer | Harper Sibley, June Curtis, Renee Blau |
-| Company Manager | Jean Rocco |
 | Consulting Producer | Janet Robinson |
-| General Manager | Joseph P. Harris Associates |
-| General Press Representative | Shirley+Herz+Associates |
-| Juvenile Casting | Audrey Stier Adams |
-| Press Associate | Peter Cromarty, Sam Rudy |
 | Producer | Arnold Bruck, Dolores Quinton, James Kabler, John Ricciardelli, Joseph DioGuardi, Leo Rosenthal, Malcolm Cooke, Tom Kaye, William May |
-| advertising | Ash  LeDonne |
-| assistant company manager | Thomas P Santopietro |
 | associate producer | France Weiner |
-| casting | Barry Moss |
-| company manager | Jean Rocco |
 | consulting producer | Janet Robinson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Shirley+Herz+Associates |
-| press associate | Sam Rudy |
 | producer | Leo Rosenthal |
 | producer (co-producer) | Harper Sibley |
 | producer (in association with) | Jerome Minskoff |
@@ -914,10 +950,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant Company Manager | Tom Santopietro |
 | Assistant Stage Manager | Sherry Cohen |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Jean Rocco |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Shirley+Herz+Associates |
+| Juvenile Casting | Audrey Stier Adams |
+| Press Associate | Peter Cromarty, Sam Rudy |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
+| advertising | Ash  LeDonne |
+| assistant company manager | Thomas P Santopietro |
 | assistant stage manager | Sherry Cohen |
+| casting | Barry Moss |
+| company manager | Jean Rocco |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Shirley+Herz+Associates |
+| press associate | Sam Rudy |
 | production stage manager | Steve Zweigbaum |
 | stage manager | Arturo E Porazzi |
 

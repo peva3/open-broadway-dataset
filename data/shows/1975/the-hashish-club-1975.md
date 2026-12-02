@@ -135,12 +135,21 @@ people:
       name: "Terrence Shank"
       person_id: "103497"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Robert Vandergriff"
       person_id: "94924"
     - role: "Stage Manager"
       name: "Robert Vandergriff"
       person_id: "94924"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Press Representative"
+      name: "Stanley F. Kaminsky"
+      person_id: "pbp-stanleyfkaminsky"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -271,17 +280,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Terrence Shank |
-| Press Representative | Betty Lee Hunt Associates, Inc., Stanley F. Kaminsky |
 | Producer | Elmer and Jalmia, Jon Voight, Susan Bloom |
 | associate producer | Terrence Shank |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Jon Voight |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Betty Lee Hunt Associates, Inc., Stanley F. Kaminsky |
 | Stage Manager | Robert Vandergriff |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Robert Vandergriff |
 
 ## Orchestra

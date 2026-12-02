@@ -77,12 +77,39 @@ people:
       name: "John Clark"
       person_id: "57127"
   crew:
+    - role: "general manager"
+      name: "Brent Peek"
+      person_id: "12761"
     - role: "production stage manager"
       name: "CA Clark"
       person_id: "13882"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "company manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "press representative"
+      name: "Inc. Springer Associates"
+      person_id: "100713"
     - role: "Production Stage Manager"
       name: "CA Clark"
       person_id: "13882"
+    - role: "General Manager"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "General Manager"
+      name: "Brent Peek"
+      person_id: "12761"
+    - role: "Company Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Press Representative"
+      name: "Springer Associates PR"
+      person_id: "pbp-springerassociatespr"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -435,22 +462,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Company Manager | Roy Gabay |
-| General Manager | Brent Peek, Elizabeth I McCann |
-| Press Representative | Springer Associates PR |
 | Producer | John Clark |
-| advertising | Grey Entertainment & Media |
-| company manager | Roy Gabay |
-| general manager | Brent Peek |
-| press representative | Inc. Springer Associates |
 | producer | John Clark |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Company Manager | Roy Gabay |
+| General Manager | Brent Peek, Elizabeth I McCann |
+| Press Representative | Springer Associates PR |
 | Production Stage Manager | CA Clark |
+| advertising | Grey Entertainment & Media |
+| company manager | Roy Gabay |
+| general manager | Brent Peek |
+| press representative | Inc. Springer Associates |
 | production stage manager | CA Clark |
 
 ## Orchestra

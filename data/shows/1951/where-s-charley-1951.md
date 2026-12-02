@@ -467,12 +467,18 @@ people:
     - role: "production stage manager"
       name: "Dan Sattler"
       person_id: "20740"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "stage manager"
       name: "Howard Lenters"
       person_id: "47467"
     - role: "assistant stage manager"
       name: "John Martin"
       person_id: "58071"
+    - role: "general manager"
+      name: "Otto Hartman"
+      person_id: "86351"
     - role: "Production Stage Manager"
       name: "Dan W Sattler"
       person_id: "20764"
@@ -482,6 +488,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Martin"
       person_id: "58071"
+    - role: "General Manager"
+      name: "Otto Hartman"
+      person_id: "86351"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -689,12 +704,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Otto Hartman |
-| Press Representative | Harvey B Sabinson, Karl N Bernstein |
 | Producer | Feuer Martin &amp; Rickard |
 | assistant to the producer | Ira Bernstein |
-| general manager | Otto Hartman |
-| press representative | Harvey B Sabinson |
 | producer | Ernest H Martin |
 | producer (in association with) | Gwen Rickard |
 
@@ -703,9 +714,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Martin |
+| General Manager | Otto Hartman |
+| Press Representative | Harvey B Sabinson, Karl N Bernstein |
 | Production Stage Manager | Dan W Sattler |
 | Stage Manager | Howard Lenters |
 | assistant stage manager | John Martin |
+| general manager | Otto Hartman |
+| press representative | Harvey B Sabinson |
 | production stage manager | Dan Sattler |
 | stage manager | Howard Lenters |
 

@@ -112,9 +112,42 @@ people:
     - role: "production stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "general manager"
+      name: "The Sprecher Organization"
+      person_id: "103921"
     - role: "Production Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
+    - role: "General Manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "Apprentice Company Manager"
+      name: "David Van+Zyll+de+Jong"
+      person_id: "22376"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -263,22 +296,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Apprentice Company Manager | David Van+Zyll+de+Jong |
-| General Manager | Peter Bogyo |
-| General Press Representative | The Publicity Office |
-| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Producer | Alan Hamel |
-| advertising | Inc. Serino Coyne |
-| general manager | The Sprecher Organization |
-| press representative | The Publicity Office |
 | producer | Alan Hamel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Apprentice Company Manager | David Van+Zyll+de+Jong |
+| General Manager | Peter Bogyo |
+| General Press Representative | The Publicity Office |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Production Stage Manager | Robert Bennett |
+| advertising | Inc. Serino Coyne |
+| general manager | The Sprecher Organization |
+| press representative | The Publicity Office |
 | production stage manager | "i" Robert Bennett |
 
 ## Orchestra

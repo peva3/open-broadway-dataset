@@ -222,18 +222,45 @@ people:
       name: "Norman Kean"
       person_id: "85425"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Charles Artesona"
+      person_id: "15906"
     - role: "production stage manager"
       name: "Daniel E Early"
       person_id: "20904"
+    - role: "press representative"
+      name: "Irene Gandy"
+      person_id: "48451"
     - role: "stage manager"
       name: "Karen Winer"
       person_id: "61853"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "Production Stage Manager"
       name: "Daniel E Early"
       person_id: "20904"
     - role: "Stage Manager"
       name: "Karen Winer"
       person_id: "61853"
+    - role: "General Manager"
+      name: "Charles Artesona"
+      person_id: "15906"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Barbara Eisen"
+      person_id: "pbp-barbaraeisen"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -390,23 +417,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| General Manager | Charles Artesona |
-| General Press Representative | Max Eisen |
-| Press Representative | Barbara Eisen, Irene Gandy |
 | Producer | Norman Kean, The Yael Company |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Charles Artesona |
-| general press representative | Max Eisen |
-| press representative | Irene Gandy |
 | producer | Norman Kean |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | Charles Artesona |
+| General Press Representative | Max Eisen |
+| Press Representative | Barbara Eisen, Irene Gandy |
 | Production Stage Manager | Daniel E Early |
 | Stage Manager | Karen Winer |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Charles Artesona |
+| general press representative | Max Eisen |
+| press representative | Irene Gandy |
 | production stage manager | Daniel E Early |
 | stage manager | Karen Winer |
 

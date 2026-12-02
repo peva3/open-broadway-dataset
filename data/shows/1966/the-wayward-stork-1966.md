@@ -215,6 +215,12 @@ people:
     - role: "Stage Manager"
       name: "Chet Leaming"
       person_id: "17573"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -358,7 +364,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | Garrick Producing Co, Martin Lee |
 | producer | Martin Lee |
 
@@ -366,6 +371,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Production Stage Manager | Kenneth Mays |
 | Stage Manager | Chet Leaming |
 | stage manager | Chet Leaming |

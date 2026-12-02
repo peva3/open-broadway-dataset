@@ -572,15 +572,27 @@ people:
     - role: "stage manager"
       name: "Dale Kaufman"
       person_id: "20525"
+    - role: "company manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
     - role: "assistant stage manager"
       name: "Jane Seiler"
       person_id: "52750"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "lct general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Robin Rumpf"
       person_id: "95175"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -593,6 +605,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jane Seiler"
       person_id: "52750"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "LCT General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra:
     - instrument: "violin"
       performer: "Belinda Whitney Barratt"
@@ -1115,27 +1139,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Company Manager | Edward J Nelson |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Representative | Merle Debuskey |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| company manager | Edward J Nelson |
-| lct general manager | Steven C Callahan |
-| lct general press representative | Merle Debuskey |
 | producer (in association with) | ATT: OnStage ® |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
 | Assistant Stage Manager | Jane Seiler |
+| Company Manager | Edward J Nelson |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Robin Rumpf |
 | Stage Manager | Dale Kaufman |
+| advertising | Russek Advertising |
 | assistant stage manager | Jane Seiler |
+| company manager | Edward J Nelson |
+| lct general manager | Steven C Callahan |
+| lct general press representative | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Robin Rumpf |
 | stage manager | Dale Kaufman |

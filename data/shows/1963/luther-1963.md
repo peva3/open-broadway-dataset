@@ -350,12 +350,51 @@ people:
     - role: "stage manager"
       name: "B Lester"
       person_id: "7948"
+    - role: "company manager"
+      name: "Eugene Wolsk"
+      person_id: "32479"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "press representative"
+      name: "Mitchell Erickson"
+      person_id: "81190"
     - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Press Representative"
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "Stage Manager"
       name: "B Lester"
       person_id: "7948"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -578,19 +617,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Associate Producer | Neil C Hartley |
-| Company Manager | Eugene V Wolsk |
-| General Manager | Jack Schlissel |
-| General Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
-| Press Representative | Mitchell Erickson |
 | Producer | David Merrick |
-| advertising | Fred Golden |
 | associate producer | Neil Hartley |
-| company manager | Eugene Wolsk |
-| general manager | Jack Schlissel |
-| general press representative | Lee Solters |
-| press representative | Mitchell Erickson |
 | producer | David Merrick |
 | producer (by arrangement with) | Oscar Lewenstein |
 
@@ -598,8 +627,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Company Manager | Eugene V Wolsk |
+| General Manager | Jack Schlissel |
+| General Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
+| Press Representative | Mitchell Erickson |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | B Lester |
+| advertising | Fred Golden |
+| company manager | Eugene Wolsk |
+| general manager | Jack Schlissel |
+| general press representative | Lee Solters |
+| press representative | Mitchell Erickson |
 | stage manager | B Lester |
 
 ## Orchestra

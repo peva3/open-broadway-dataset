@@ -261,12 +261,42 @@ people:
       name: "Max Gordon"
       person_id: "77337"
   crew:
+    - role: "general manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "casting"
+      name: "Myra Hampton Streger"
+      person_id: "83130"
+    - role: "general press representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "press representative"
+      name: "Sam Merin"
+      person_id: "98159"
     - role: "Stage Manager"
       name: "Henry Ephron"
       person_id: "46109"
     - role: "Assistant Stage Manager"
       name: "Irving Schneider"
       person_id: "48802"
+    - role: "Casting"
+      name: "Myra Hampton Streger"
+      person_id: "83130"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Jack Charash"
+      person_id: "50134"
+    - role: "Press Representative"
+      name: "Martha Dreiblatt"
+      person_id: "75065"
+    - role: "Press Representative"
+      name: "Sam Merin"
+      person_id: "98159"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -425,15 +455,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Myra Hampton Streger |
-| General Manager | Ben A Boyar |
-| General Press Representative | Nat N Dorfman |
-| Press Representative | Jack Charash, Martha Dreiblatt, Sam Merin |
 | Producer | Max Gordon |
-| casting | Myra Hampton Streger |
-| general manager | Ben A Boyar |
-| general press representative | Nat N Dorfman |
-| press representative | Sam Merin |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -441,7 +463,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Irving Schneider |
+| Casting | Myra Hampton Streger |
+| General Manager | Ben A Boyar |
+| General Press Representative | Nat N Dorfman |
+| Press Representative | Jack Charash, Martha Dreiblatt, Sam Merin |
 | Stage Manager | Henry Ephron |
+| casting | Myra Hampton Streger |
+| general manager | Ben A Boyar |
+| general press representative | Nat N Dorfman |
+| press representative | Sam Merin |
 
 ## Orchestra
 

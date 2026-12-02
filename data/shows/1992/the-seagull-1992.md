@@ -343,12 +343,21 @@ people:
       name: "National Actors Theatre"
       person_id: "pbp-nationalactorstheatre"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Georgianne Walken"
+      person_id: "39777"
     - role: "stage manager"
       name: "Glen Gardali"
       person_id: "40919"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "general press representative"
+      name: "Inc. Springer Associates"
+      person_id: "100713"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
@@ -358,6 +367,21 @@ people:
     - role: "Stage Manager"
       name: "Glen Gardali"
       person_id: "40919"
+    - role: "Casting"
+      name: "Georgianne Walken"
+      person_id: "39777"
+    - role: "Casting"
+      name: "Sheila Jaffe"
+      person_id: "pbp-sheilajaffe"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "General Press Representative"
+      name: "Springer Associates PR"
+      person_id: "pbp-springerassociatespr"
+    - role: "N.A.T. Advertising"
+      name: "Ziff Marketing"
+      person_id: "112590"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -573,24 +597,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Georgianne Walken, Sheila Jaffe |
 | Executive Producer | Manny Kladitis |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Springer Associates PR |
-| N.A.T. Advertising | Ziff Marketing |
 | Producer | National Actors Theatre |
-| casting | Georgianne Walken |
 | executive producer | Manny Kladitis |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Inc. Springer Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Georgianne Walken, Sheila Jaffe |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR |
+| N.A.T. Advertising | Ziff Marketing |
 | Production Stage Manager | James Harker |
 | Stage Manager | Glen Gardali, John M Atherlay |
+| casting | Georgianne Walken |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Inc. Springer Associates |
 | production stage manager | James Harker |
 | stage manager | Glen Gardali |
 

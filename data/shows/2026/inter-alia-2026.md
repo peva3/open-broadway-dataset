@@ -330,6 +330,18 @@ people:
       name: "Taylor Tranfaglia"
       person_id: "pbp-taylortranfaglia"
   crew:
+    - role: "U.K. Casting"
+      name: "Alastair Coomer+CDG"
+      person_id: "1978"
+    - role: "U.K. Casting"
+      name: "Naomi Downham"
+      person_id: "pbp-naomidownham"
+    - role: "U.S. Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "U.S. Casting"
+      name: "Alexandre Bleau"
+      person_id: "pbp-alexandrebleau"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -348,6 +360,36 @@ people:
     - role: "U.K. Props Supervisor"
       name: "Mary Halliday"
       person_id: "75829"
+    - role: "General Manager"
+      name: "Wagner Johnson Productions"
+      person_id: "pbp-wagnerjohnsonproductions"
+    - role: "General Manager"
+      name: "Dylan Glen"
+      person_id: "pbp-dylanglen"
+    - role: "Associate General Manager"
+      name: "Allison Kupfer"
+      person_id: "pbp-allisonkupfer"
+    - role: "Company Manager"
+      name: "Weiyi Liang"
+      person_id: "pbp-weiyiliang"
+    - role: "Assistant Company Manager"
+      name: "Kalen Sakima"
+      person_id: "pbp-kalensakima"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Press Representative"
+      name: "Haley Herman"
+      person_id: "pbp-haleyherman"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Guitar Programmer/Technician"
       performer: "Alex Mak"
@@ -509,27 +551,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Kalen Sakima |
-| Associate General Manager | Allison Kupfer |
 | Associate Producer | Brandon J. Schwartz, Pua Patu-Tanielu, Taylor Tranfaglia |
 | Co-Producer | ATW Culture, Ashley McDermott, Bruce Robert Harris, Cohen Rubin Productions, Craig Balsam &amp; The Seed Group, Debra Martin Chase, Federman Jenen, Happy Recap Productions, Harris Rubin Productions, James L Nederlander, Jamie deRoy, Jane Bergère &amp; John Voege, Jillian Robbins, Joan Rechnitz, John Gore Organization, Kenneth &amp; Rosemary Willman, Kors Le Pere Theatricals LLC, Kyle Valentine, Laila Blavatnik, Mark Pigott KBE. KStJ, Marylee Fairbanks, Mickey Liddell &amp; Pete Shilaimon, Oddly Specific Productions, Peter Trevisani, Playful Productions, Smedes Stern Productions, Spector Weisbrot Partners, Stella La Rue &amp; Kelly Lamor Wilson, Stephanie P McClelland, Steve Traxler, The Shubert Organization, Tom Tuft, TulchinBartner Productions, Wendy Bingham Cox &amp; Jodi Oh, Willette Murphy Klausner, Winkler &amp; Smalberg |
-| Company Manager | Weiyi Liang |
-| General Manager | Dylan Glen, Wagner Johnson Productions |
-| Press Representative | Briana Sanchez, Haley Herman, Marie Bshara, Rick Miramontez |
 | Producer | National Theatre, No Guarantees Productions, P3 Productions, Wagner Johnson Productions |
-| U.K. Casting | Alastair Coomer+CDG, Naomi Downham |
-| U.S. Casting | Alexandre Bleau, Jim Carnahan |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Kalen Sakima |
+| Associate General Manager | Allison Kupfer |
+| Company Manager | Weiyi Liang |
+| General Manager | Dylan Glen, Wagner Johnson Productions |
+| Press Representative | Briana Sanchez, Haley Herman, Marie Bshara, Rick Miramontez |
 | Production Manager | Juniper Street Productions |
 | Production Props | Buist Bickley |
 | Production Stage Manager | Timothy R Semon |
 | Stage Manager | Imani Champion, Joanne Pan |
+| U.K. Casting | Alastair Coomer+CDG, Naomi Downham |
 | U.K. Props Supervisor | Mary Halliday |
+| U.S. Casting | Alexandre Bleau, Jim Carnahan |
 
 ## Orchestra
 

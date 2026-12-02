@@ -68,6 +68,18 @@ people:
     - role: "stage manager"
       name: "Adam Parks"
       person_id: "810"
+    - role: "general press representative"
+      name: "PMK Public Relations"
+      person_id: "86526"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "production manager"
       name: "Ted Jonas"
       person_id: "103227"
@@ -77,6 +89,30 @@ people:
     - role: "Stage Manager"
       name: "Adam Parks"
       person_id: "810"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Associate General Manager"
+      name: "Michael Sag"
+      person_id: "pbp-michaelsag"
+    - role: "Associate General Manager"
+      name: "Jeromy Smith"
+      person_id: "pbp-jeromysmith"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "cello"
       performer: "Anja Wood"
@@ -330,23 +366,23 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | Jeromy Smith, Michael Sag |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | The Hartman Group |
-| Press Representative | Matt Ross, Michael Hartman, Wayne Wolfe |
-| advertising | Inc. Spotco |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| general press representative | PMK Public Relations |
 | producer | James L Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Jeromy Smith, Michael Sag |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | The Hartman Group |
+| Press Representative | Matt Ross, Michael Hartman, Wayne Wolfe |
 | Production Manager | Ted Jonas |
 | Stage Manager | Adam Parks |
+| advertising | Inc. Spotco |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| general press representative | PMK Public Relations |
 | production manager | Ted Jonas |
 | stage manager | Adam Parks |
 

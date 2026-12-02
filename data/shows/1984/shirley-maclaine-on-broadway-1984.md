@@ -158,7 +158,46 @@ people:
     - role: "Executive Producer"
       name: "Irving Squires"
       person_id: "48807"
-  crew: []
+  crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Bill Hofstetter"
+      person_id: "11158"
+    - role: "press associate"
+      name: "Patt Dale"
+      person_id: "87326"
+    - role: "company manager"
+      name: "Steve Marquard"
+      person_id: "101548"
+    - role: "press assistant"
+      name: "Will Pharls"
+      person_id: "110027"
+    - role: "Company Manager for Shirley MacLaine"
+      name: "Michael Flowers"
+      person_id: "pbp-michaelflowers"
+    - role: "Company Manager"
+      name: "Steve Marquard"
+      person_id: "101548"
+    - role: "General Press Representative"
+      name: "Mark Goldstaub Public Relations"
+      person_id: "pbp-markgoldstaubpublicrelations"
+    - role: "Press Associate"
+      name: "Patt Dale"
+      person_id: "87326"
+    - role: "Press Assistant"
+      name: "Phil Butler"
+      person_id: "pbp-philbutler"
+    - role: "Press Assistant"
+      name: "Will Pharls"
+      person_id: "110027"
+    - role: "Advertising"
+      name: "Triton Advertising"
+      person_id: "106200"
+    - role: "Advertising"
+      name: "Bill Hofstetter"
+      person_id: "11158"
   orchestra:
     - instrument: "bass"
       performer: "John Smith"
@@ -238,7 +277,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -339,24 +377,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Bill Hofstetter, Triton Advertising |
-| Company Manager | Steve Marquard |
-| Company Manager for Shirley MacLaine | Michael Flowers |
 | Executive Producer | Irving Squires |
-| General Press Representative | Mark Goldstaub Public Relations |
-| Press Assistant | Phil Butler, Will Pharls |
-| Press Associate | Patt Dale |
 | Producer | Guber / Gross Productions, Michael Flowers, The Nederlander Organization |
-| advertising | Bill Hofstetter |
-| company manager | Steve Marquard |
 | executive producer | Irving Squires |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press assistant | Will Pharls |
-| press associate | Patt Dale |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Bill Hofstetter, Triton Advertising |
+| Company Manager | Steve Marquard |
+| Company Manager for Shirley MacLaine | Michael Flowers |
+| General Press Representative | Mark Goldstaub Public Relations |
+| Press Assistant | Phil Butler, Will Pharls |
+| Press Associate | Patt Dale |
+| advertising | Bill Hofstetter |
+| company manager | Steve Marquard |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press assistant | Will Pharls |
+| press associate | Patt Dale |
 
 ## Orchestra
 
@@ -413,7 +452,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

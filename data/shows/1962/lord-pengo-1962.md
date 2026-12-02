@@ -170,6 +170,15 @@ people:
       name: "Michael Parver"
       person_id: "79049"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "general manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - role: "stage manager"
       name: "Paul Bertelsen"
       person_id: "87459"
@@ -182,6 +191,18 @@ people:
     - role: "Stage Manager"
       name: "Paul Bertelsen"
       person_id: "87459"
+    - role: "General Manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "West Coast Press Representative"
+      name: "Frank Liberman"
+      person_id: "pbp-frankliberman"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -337,14 +358,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jane Friedlander, Michael Parver |
-| General Manager | Irving Cooper |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Ben Kornzweig |
 | Producer | Amy Lynn, Paul Gregory |
-| West Coast Press Representative | Frank Liberman |
-| general manager | Irving Cooper |
-| general press representative | Karl Bernstein |
-| press representative | Ben Kornzweig |
 | producer | Amy Lynn |
 | producer (in association with) | Michael Parver |
 
@@ -352,8 +366,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Irving Cooper |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Ben Kornzweig |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | Paul Bertelsen |
+| West Coast Press Representative | Frank Liberman |
+| general manager | Irving Cooper |
+| general press representative | Karl Bernstein |
+| press representative | Ben Kornzweig |
 | production stage manager | Randall Brooks |
 | stage manager | Paul Bertelsen |
 

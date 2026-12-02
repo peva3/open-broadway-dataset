@@ -170,9 +170,21 @@ people:
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
+    - role: "company manager"
+      name: "Gerald O'Connell"
+      person_id: "39921"
     - role: "production manager"
       name: "Hal Gerson"
       person_id: "42889"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "assistant press representative"
+      name: "Shelly Secunda"
+      person_id: "99738"
     - role: "stage manager"
       name: "Walter Neal"
       person_id: "109225"
@@ -185,6 +197,18 @@ people:
     - role: "Stage Manager"
       name: "Walter Neal"
       person_id: "109225"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Company Manager"
+      name: "Gerald O'Connell"
+      person_id: "39921"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "Production Manager"
       name: "Hal Gerson"
       person_id: "42889"
@@ -573,14 +597,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Gerald O'Connell |
-| General Manager | Max Allentuck |
-| Press Representative | James D Proctor, Merle Debuskey |
 | Producer | Kermit Bloomgarden |
-| assistant press representative | Shelly Secunda |
-| company manager | Gerald O'Connell |
-| general manager | Max Allentuck |
-| press representative | James D Proctor |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
@@ -588,9 +605,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | George Brenlin, Morton Lichter, Richard Striker |
+| Company Manager | Gerald O'Connell |
+| General Manager | Max Allentuck |
+| Press Representative | James D Proctor, Merle Debuskey |
 | Production Manager | Hal Gerson |
 | Production Stage Manager | William Hammerstein |
 | Stage Manager | Clifford Cothren, Walter Neal |
+| assistant press representative | Shelly Secunda |
+| company manager | Gerald O'Connell |
+| general manager | Max Allentuck |
+| press representative | James D Proctor |
 | production manager | Hal Gerson |
 | production stage manager | William Hammerstein |
 | stage manager | Walter Neal |

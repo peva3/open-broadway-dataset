@@ -480,6 +480,30 @@ people:
     - role: "Stage Manager"
       name: "Lynda J. Fox"
       person_id: "pbp-lyndajfox"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "Company Manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "Assistant Company Manager"
+      name: "Sean Free"
+      person_id: "99131"
+    - role: "Assistant Company Manager"
+      name: "Robert Marlin"
+      person_id: "94499"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Press Associate"
+      name: "John Barlow"
+      person_id: "56842"
     - role: "Production Stage Manager"
       name: "John Brigleb"
       person_id: "56967"
@@ -492,6 +516,12 @@ people:
     - role: "Stage Manager"
       name: "Tracy Crum"
       person_id: "106066"
+    - role: "Company Manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "Assistant Company Manager"
+      name: "Kristen Coury"
+      person_id: "pbp-kristencoury"
   orchestra:
     - instrument: "Keyboards (3)"
       performer: "James May"
@@ -1418,6 +1448,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | LW Entertainment |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Kristen Coury, Robert Marlin, Sean Free |
 | Casting | Johnson Liff Associates |
@@ -1425,12 +1461,6 @@ No guest appearances recorded.
 | General Manager | Nina Lannan Associates |
 | General Press Representative | Aperture Public Relations |
 | Press Associate | John Barlow |
-| Producer | LW Entertainment |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
 | Production Stage Manager | John Brigleb, Peter Lawrence |
 | Stage Manager | Jim Woolley, John Brigleb, Lynda J. Fox, Pamela Singer, Scott Klier, Tracy Crum |
 

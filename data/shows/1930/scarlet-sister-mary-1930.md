@@ -342,9 +342,21 @@ people:
     - role: "stage manager"
       name: "Ed A McHugh"
       person_id: "26518"
+    - role: "company press representative"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - role: "company manager"
+      name: "William Frank"
+      person_id: "110630"
     - role: "Stage Manager"
       name: "Ed A McHugh"
       person_id: "26518"
+    - role: "Company Manager"
+      name: "William Frank"
+      person_id: "110630"
+    - role: "Press Representative"
+      name: "Ray Henderson"
+      person_id: "91535"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -515,18 +527,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William Frank |
-| Press Representative | Ray Henderson |
 | Producer | Lee Shubert |
-| company manager | William Frank |
-| company press representative | Ray Henderson |
 | producer | Lee Shubert |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William Frank |
+| Press Representative | Ray Henderson |
 | Stage Manager | Ed A McHugh |
+| company manager | William Frank |
+| company press representative | Ray Henderson |
 | stage manager | Ed A McHugh |
 
 ## Orchestra

@@ -969,6 +969,9 @@ people:
       name: "Seth Sklar Heyn"
       person_id: "99351"
   crew:
+    - role: "general manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
     - role: "Production Manager"
       name: "Kevin Broomell"
       person_id: "pbp-kevinbroomell"
@@ -984,6 +987,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Davin De Santis"
       person_id: "pbp-davindesantis"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Company Manager"
+      name: "Dave Ehle"
+      person_id: "21401"
+    - role: "Associate Company Manager"
+      name: "Laura Eichholz"
+      person_id: "64897"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Website & Interactive Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Davin De Santis"
       person_id: "pbp-davindesantis"
@@ -1008,6 +1047,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason J Carroll"
       person_id: "53138"
+    - role: "Casting"
+      name: "Eric Woodall"
+      person_id: "31289"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Keyboards"
       performer: "Mark Mitchell"
@@ -2427,30 +2475,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA, Serino Coyne |
-| Associate Company Manager | Laura Eichholz |
-| Casting | Eric Woodall, The TRC Company |
-| Company Manager | Dave Ehle |
 | Executive Producer | Nicholas Allott, Seth Sklar Heyn |
-| General Manager | Aaron Lustbader, Foresight Theatrical |
-| General Press Representative | The Publicity Office |
-| Marketing | AKA, Type A Marketing |
-| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski |
 | Producer | Cameron Mackintosh |
-| Website & Interactive Marketing | Serino Coyne |
 | executive producer | Seth Sklar Heyn |
-| general manager | Foresight Theatrical |
 | producer | Cameron Mackintosh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA, Serino Coyne |
 | Assistant Stage Manager | Anne McPherson, Davin De Santis, Jason J Carroll, Libby Unsworth, Michelle Heller, Trey Johnson |
+| Associate Company Manager | Laura Eichholz |
 | Associate Production Manager | Ana Rose Greene |
+| Casting | Eric Woodall, The TRC Company |
+| Company Manager | Dave Ehle |
+| General Manager | Aaron Lustbader, Foresight Theatrical |
+| General Press Representative | The Publicity Office |
+| Marketing | AKA, Type A Marketing |
+| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski |
 | Production Manager | Kevin Broomell |
 | Production Stage Manager | Davin De Santis, Trinity Wheeler |
 | Stage Manager | Davin De Santis, Mary Kathryn Flynt, Michelle Heller |
+| Website & Interactive Marketing | Serino Coyne |
+| general manager | Foresight Theatrical |
 
 ## Orchestra
 

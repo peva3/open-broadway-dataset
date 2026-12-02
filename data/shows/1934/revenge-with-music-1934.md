@@ -506,12 +506,18 @@ people:
       name: "Harold B. Franklin"
       person_id: "pbp-haroldbfranklin"
   crew:
+    - role: "general manager"
+      name: "Ben F Stein"
+      person_id: "9173"
     - role: "assistant stage manager"
       name: "George Kirk"
       person_id: "38970"
     - role: "stage manager"
       name: "Gerald Phillips"
       person_id: "39928"
+    - role: "press representative"
+      name: "Monte Proser"
+      person_id: "81743"
     - role: "production stage manager"
       name: "Zeke Colvan"
       person_id: "112538"
@@ -524,6 +530,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "George Kirk"
       person_id: "38970"
+    - role: "General Manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "Press Representative"
+      name: "Monte Proser"
+      person_id: "81743"
   orchestra:
     - instrument: "Guitarist"
       performer: "Hernandez Brothers"
@@ -755,20 +767,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Ben F Stein |
-| Press Representative | Monte Proser |
 | Producer | Arch Selwyn, Harold B. Franklin |
-| general manager | Ben F Stein |
-| press representative | Monte Proser |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | George Kirk |
+| General Manager | Ben F Stein |
 | General Stage Manager | Zeke Colvan |
+| Press Representative | Monte Proser |
 | Stage Manager | Gerald Phillips |
 | assistant stage manager | George Kirk |
+| general manager | Ben F Stein |
+| press representative | Monte Proser |
 | production stage manager | Zeke Colvan |
 | stage manager | Gerald Phillips |
 

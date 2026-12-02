@@ -426,15 +426,30 @@ people:
       name: "Alexander H Cohen"
       person_id: "2633"
   crew:
+    - role: "general press representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
     - role: "stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "production manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "press associate"
+      name: "Louise Weiner"
+      person_id: "69655"
     - role: "assistant stage manager"
       name: "Nathaniel White"
       person_id: "83979"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "company manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
     - role: "Stage Manager"
       name: "Harry Young"
       person_id: "44530"
@@ -444,9 +459,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jake Hamilton"
       person_id: "51093"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Company Manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
+    - role: "General Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Press Associate"
+      name: "Michael Alpert"
+      person_id: "78411"
     - role: "Production Manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "General Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Associate"
+      name: "Louise Weiner"
+      person_id: "69655"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -675,18 +711,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | Seymour Herscher |
-| General Manager | Roy A Somlyo |
-| General Press Representative | David P Rothenberg, James D Proctor |
 | Original Producer | John Gielgud |
-| Press Associate | Louise Weiner, Michael Alpert |
 | Producer | Alexander H Cohen |
-| advertising | Ingram Ash |
-| company manager | Seymour Herscher |
-| general manager | Roy A Somlyo |
-| general press representative | David P Rothenberg |
-| press associate | Louise Weiner |
 | producer | Alexander H Cohen |
 | producer (in association with) | Frenman Productions |
 
@@ -694,10 +720,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Jake Hamilton, Nathaniel White |
+| Company Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| General Press Representative | David P Rothenberg, James D Proctor |
+| Press Associate | Louise Weiner, Michael Alpert |
 | Production Manager | Jean Barrere |
 | Stage Manager | Harry Young |
+| advertising | Ingram Ash |
 | assistant stage manager | Nathaniel White |
+| company manager | Seymour Herscher |
+| general manager | Roy A Somlyo |
+| general press representative | David P Rothenberg |
+| press associate | Louise Weiner |
 | production manager | Jean Barrere |
 | stage manager | Harry Young |
 

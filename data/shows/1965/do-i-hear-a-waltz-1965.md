@@ -488,6 +488,9 @@ people:
       name: "Richard Rodgers"
       person_id: "93093"
   crew:
+    - role: "casting"
+      name: "Edward A Blum"
+      person_id: "27636"
     - role: "assistant stage manager"
       name: "\"i\" Harry Clark"
       person_id: "43840"
@@ -497,6 +500,21 @@ people:
     - role: "production stage manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "company manager"
+      name: "Maurice Winters"
+      person_id: "77252"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "46th street theatre general manager"
+      name: "Richard Horner"
+      person_id: "92828"
     - role: "Production Stage Manager"
       name: "Jean Barrere"
       person_id: "53430"
@@ -506,6 +524,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Harry Clark"
       person_id: "pbp-harryclark"
+    - role: "Casting Assistant"
+      name: "Edward Blum"
+      person_id: "27709"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Company Manager"
+      name: "Maurice Winters"
+      person_id: "77252"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "Stage Manager"
       name: "Harry Clark"
       person_id: "pbp-harryclark"
@@ -781,18 +817,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| 46th street theatre general manager | Richard Horner |
-| Advertising | Lawrence Weiner And Associates |
-| Casting Assistant | Edward Blum |
-| Company Manager | Maurice Winters |
-| General Manager | Morris Jacobs |
-| Press Representative | Frank Goodman, Martin Shwartz |
 | Producer | Richard Rodgers |
-| advertising | Lawrence Weiner And Associates |
-| casting | Edward A Blum |
-| company manager | Maurice Winters |
-| general manager | Morris Jacobs |
-| press representative | Martin Shwartz |
 | producer | Richard Rodgers |
 | producer (by special arrangement with) | Inc. Aml Enterprises |
 
@@ -800,10 +825,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| 46th street theatre general manager | Richard Horner |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Harry Clark, Jere Admire |
+| Casting Assistant | Edward Blum |
+| Company Manager | Maurice Winters |
+| General Manager | Morris Jacobs |
+| Press Representative | Frank Goodman, Martin Shwartz |
 | Production Stage Manager | Jean Barrere |
 | Stage Manager | Harry Clark, Harry Young |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | "i" Harry Clark |
+| casting | Edward A Blum |
+| company manager | Maurice Winters |
+| general manager | Morris Jacobs |
+| press representative | Martin Shwartz |
 | production stage manager | Jean Barrere |
 | stage manager | Harry Young |
 

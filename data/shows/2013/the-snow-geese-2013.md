@@ -363,15 +363,30 @@ people:
       name: "Blake West"
       person_id: "11719"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Bryce McDonald"
       person_id: "13334"
+    - role: "company manager"
+      name: "Erin Moeller"
+      person_id: "31384"
+    - role: "mtc general manager"
+      name: "Florie Seery"
+      person_id: "34349"
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
     - role: "production manager"
       name: "Joshua Helman"
       person_id: "60357"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "MTC Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
@@ -381,6 +396,39 @@ people:
     - role: "Stage Manager"
       name: "Bryce McDonald"
       person_id: "13334"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "MTC Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Company Manager"
+      name: "Erin Moeller"
+      person_id: "31384"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -614,25 +662,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Caparelliotis Casting, Telsey + Company |
-| Company Manager | Erin Moeller |
-| General Press Representative | Aperture Public Relations |
 | MCC Executive Producer | Blake West |
 | MTC Artistic Line Producer | Lisa McNulty |
 | MTC Artistic Producer | Mandy Greenfield |
-| MTC Associate General Manager | Lindsey Sag |
 | MTC Executive Producer | Barry Grove |
-| MTC General Manager | Florie Seery |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
 | Producer | MCC Theater, Manhattan+Theatre+Club |
-| advertising | Inc. Spotco |
-| casting | Telsey + Company |
-| company manager | Erin Moeller |
 | mtc artistic line producer | Lisa McNulty |
 | mtc artistic producer | Mandy Greenfield |
-| mtc general manager | Florie Seery |
-| press representative | Boneau  Bryan Brown |
 | producer | MCC Theater |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
 
@@ -640,9 +676,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Caparelliotis Casting, Telsey + Company |
+| Company Manager | Erin Moeller |
+| General Press Representative | Aperture Public Relations |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Bryce McDonald |
+| advertising | Inc. Spotco |
+| casting | Telsey + Company |
+| company manager | Erin Moeller |
+| mtc general manager | Florie Seery |
+| press representative | Boneau  Bryan Brown |
 | production manager | Joshua Helman |
 | production stage manager | James FitzSimmons |
 | stage manager | Bryce McDonald |

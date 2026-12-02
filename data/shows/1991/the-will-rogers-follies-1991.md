@@ -874,15 +874,39 @@ people:
       name: "Max Weitzenhoffer"
       person_id: "77435"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "press associate"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "press assistant"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "general press representative"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "assistant company manager"
+      name: "Ken Silverman"
+      person_id: "63232"
     - role: "assistant stage manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "associate general manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
     - role: "production stage manager"
       name: "Peter Von Mayrhauser"
       person_id: "89459"
     - role: "stage manager"
       name: "Peter Wolf"
       person_id: "89484"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Peter von+Mayrhauser"
       person_id: "89497"
@@ -892,6 +916,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Associate General Manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
+    - role: "Company Manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
+    - role: "Assistant Company Manager"
+      name: "Ken Silverman"
+      person_id: "63232"
+    - role: "General Press Representative"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
@@ -901,6 +952,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Paul J Smith"
       person_id: "87714"
+    - role: "Assistant Company Manager"
+      name: "Elizabeth M Blitzer"
+      person_id: "29662"
+    - role: "Press Associate"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "Press Assistant"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Assistant"
+      name: "Thomas V Naro"
+      person_id: "104787"
   orchestra:
     - instrument: "reeds"
       performer: "Chuck Wilson"
@@ -2454,24 +2517,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Elizabeth M Blitzer, Ken Silverman |
-| Associate General Manager | Nina Skriloff |
-| Casting | Barry Moss, Julie Hughes |
-| Company Manager | Nina Skriloff |
-| General Manager | Marvin A. Krauss Associates |
-| General Press Representative | Judy Jacksina, Richard Kornberg &amp; Associates |
-| Press Assistant | Don Summa, Thomas V Naro |
-| Press Associate | Carol R Fineman |
 | Producer | James M Nederlander, Martin Richards, Max Weitzenhoffer, Pierre Cossette, Sam Crothers, Stewart F Lane |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Ken Silverman |
-| associate general manager | Nina Skriloff |
-| casting | Barry Moss |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Judy Jacksina |
-| press assistant | Don Summa |
-| press associate | Carol R Fineman |
 | producer | Max Weitzenhoffer |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -2479,10 +2525,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Elizabeth M Blitzer, Ken Silverman |
 | Assistant Stage Manager | Kimberly Russell, Michael J Passaro, Paul J Smith |
+| Associate General Manager | Nina Skriloff |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Nina Skriloff |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Judy Jacksina, Richard Kornberg &amp; Associates |
+| Press Assistant | Don Summa, Thomas V Naro |
+| Press Associate | Carol R Fineman |
 | Production Stage Manager | Peter von+Mayrhauser |
 | Stage Manager | Patrick Ballard, Peter Wolf |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Ken Silverman |
 | assistant stage manager | Kimberly Russell |
+| associate general manager | Nina Skriloff |
+| casting | Barry Moss |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Judy Jacksina |
+| press assistant | Don Summa |
+| press associate | Carol R Fineman |
 | production stage manager | Peter Von Mayrhauser |
 | stage manager | Peter Wolf |
 

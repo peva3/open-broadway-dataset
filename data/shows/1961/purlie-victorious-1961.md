@@ -225,18 +225,36 @@ people:
       name: "Philip Rose"
       person_id: "89832"
   crew:
+    - role: "company manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "assistant stage manager"
       name: "John Sillings"
       person_id: "58558"
     - role: "stage manager"
       name: "Leonard Auerbach"
       person_id: "66337"
+    - role: "general manager"
+      name: "Walter Fried"
+      person_id: "109066"
     - role: "Stage Manager"
       name: "Leonard Auerbach"
       person_id: "66337"
     - role: "Assistant Stage Manager"
       name: "John Sillings"
       person_id: "58558"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Company Manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -408,13 +426,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Helen Richards |
-| General Manager | Walter Fried |
-| Press Representative | James D Proctor |
 | Producer | Philip Rose |
-| company manager | Helen Richards |
-| general manager | Walter Fried |
-| press representative | James D Proctor |
 | producer | Philip Rose |
 
 ## Stage Crew
@@ -422,8 +434,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Sillings |
+| Company Manager | Helen Richards |
+| General Manager | Walter Fried |
+| Press Representative | James D Proctor |
 | Stage Manager | Leonard Auerbach |
 | assistant stage manager | John Sillings |
+| company manager | Helen Richards |
+| general manager | Walter Fried |
+| press representative | James D Proctor |
 | stage manager | Leonard Auerbach |
 
 ## Orchestra

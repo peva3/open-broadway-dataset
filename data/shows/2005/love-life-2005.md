@@ -94,21 +94,57 @@ people:
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
+    - role: "lct general manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "lct press associate"
+      name: "Barbara Carroll"
+      person_id: "8167"
     - role: "lct associate production manager"
       name: "Chris Akins"
       person_id: "17668"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "associate company manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
     - role: "stage manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "company manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "lct associate general manager"
+      name: "Melanie Weinraub"
+      person_id: "78052"
+    - role: "lct general press agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Associate Company Manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "bass"
       performer: "Bob Cranshaw"
@@ -302,31 +338,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Josh Lowenthal |
-| Company Manager | Matthew Markoff |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi |
 | LCT Musical Theater Associate Producer | Ira Weitzman |
 | Producer | Lincoln Center Theater |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Josh Lowenthal |
-| company manager | Matthew Markoff |
-| lct associate general manager | Melanie Weinraub |
-| lct general manager | Adam Siegel |
-| lct general press agent | Philip Rinaldi |
 | lct musical theatre associate producer | Ira Weitzman |
-| lct press associate | Barbara Carroll |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Josh Lowenthal |
+| Company Manager | Matthew Markoff |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Lisa Iacucci |
+| advertising | Inc. Serino Coyne |
+| associate company manager | Josh Lowenthal |
+| company manager | Matthew Markoff |
+| lct associate general manager | Melanie Weinraub |
 | lct associate production manager | Chris Akins |
+| lct general manager | Adam Siegel |
+| lct general press agent | Philip Rinaldi |
+| lct press associate | Barbara Carroll |
 | lct production manager | Jeff Hamlin |
 | stage manager | Lisa Iacucci |
 

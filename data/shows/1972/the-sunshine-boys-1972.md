@@ -200,15 +200,42 @@ people:
       name: "Eugene V Wolsk"
       person_id: "32461"
   crew:
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "assistant stage manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
     - role: "stage manager"
       name: "Tom Porter"
       person_id: "105566"
     - role: "Stage Manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Press Representative"
+      name: "Solters / Sabinson / Roskin Inc."
+      person_id: "pbp-solterssabinsonroskininc"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Stage Manager"
       name: "James Bernardi"
       person_id: "51218"
@@ -218,6 +245,9 @@ people:
     - role: "Stage Manager"
       name: "Joe Calvan"
       person_id: "56263"
+    - role: "Casting"
+      name: "Otto &amp; Windsor"
+      person_id: "pbp-ottoampwindsor"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -478,14 +508,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, The Blaine Thompson Agency |
-| Casting | Otto &amp; Windsor |
-| General Manager | Jose Véga |
-| Press Representative | Cheryl Sue Dolby, Harvey B Sabinson, Solters / Sabinson / Roskin Inc. |
 | Producer | Emanuel Azenberg, Eugene V Wolsk |
-| advertising | Matthew Serino |
-| general manager | Jose Véga |
-| press representative | Harvey B Sabinson |
 | producer | Eugene V Wolsk |
 | producer (original producer) | Inc. Nancy Enterprises |
 
@@ -493,9 +516,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, The Blaine Thompson Agency |
 | Assistant Stage Manager | James Bernardi |
+| Casting | Otto &amp; Windsor |
+| General Manager | Jose Véga |
+| Press Representative | Cheryl Sue Dolby, Harvey B Sabinson, Solters / Sabinson / Roskin Inc. |
 | Stage Manager | James Bernardi, Joe Calvan, Tom Porter |
+| advertising | Matthew Serino |
 | assistant stage manager | James Bernardi |
+| general manager | Jose Véga |
+| press representative | Harvey B Sabinson |
 | stage manager | Tom Porter |
 
 ## Orchestra

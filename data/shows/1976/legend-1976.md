@@ -309,9 +309,21 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "John Stewart"
       person_id: "58610"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "stage manager"
       name: "Valentine Mayer"
       person_id: "106562"
@@ -321,6 +333,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Stewart"
       person_id: "58610"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -509,24 +533,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Casting | Terry Fay |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Betty Lee Hunt Associates, Inc. |
 | Producer | Gladys Nederlander, Roger L Stevens, The John F. Kennedy Center for the Performing Arts |
-| advertising | Lawrence Weiner And Associates |
-| casting | Terry Fay |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | John Stewart |
+| Casting | Terry Fay |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Betty Lee Hunt Associates, Inc. |
 | Stage Manager | Val Mayer |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | John Stewart |
+| casting | Terry Fay |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Valentine Mayer |
 
 ## Orchestra

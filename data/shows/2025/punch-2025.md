@@ -214,6 +214,12 @@ people:
       name: "Barry Grove"
       person_id: "8536"
   crew:
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Casting"
+      name: "Kelly Gillespie"
+      person_id: "pbp-kellygillespie"
     - role: "Senior Production Manager"
       name: "Celeste Lagrotteria"
       person_id: "pbp-celestelagrotteria"
@@ -229,6 +235,30 @@ people:
     - role: "Properties Supervisor"
       name: "Carly Anders"
       person_id: "pbp-carlyanders"
+    - role: "General Manager, Manhattan Theatre Club"
+      name: "Robert Carroll"
+      person_id: "93858"
+    - role: "Associate General Manager"
+      name: "Gilbert Medina"
+      person_id: "pbp-gilbertmedina"
+    - role: "Company Manager"
+      name: "Carissa Barry-Moilanen"
+      person_id: "pbp-carissabarrymoilanen"
+    - role: "General Press Representative"
+      name: "The Press Room"
+      person_id: "pbp-thepressroom"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Chief Marketing Officer, Manhattan Theatre Club"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -484,21 +514,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | Gilbert Medina |
-| Casting | Caparelliotis Casting, Kelly Gillespie |
-| Chief Marketing Officer, Manhattan Theatre Club | Debra Waxman Pilla |
-| Company Manager | Carissa Barry-Moilanen |
 | Executive Producer Emeritus, Manhattan Theatre Club | Barry Grove |
-| General Manager, Manhattan Theatre Club | Robert Carroll |
-| General Press Representative | The Press Room |
-| Press Representative | Jim Byk, Shane Marshall Brown |
 | Producer | Manhattan+Theatre+Club |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Gilbert Medina |
+| Casting | Caparelliotis Casting, Kelly Gillespie |
+| Chief Marketing Officer, Manhattan Theatre Club | Debra Waxman Pilla |
+| Company Manager | Carissa Barry-Moilanen |
+| General Manager, Manhattan Theatre Club | Robert Carroll |
+| General Press Representative | The Press Room |
+| Press Representative | Jim Byk, Shane Marshall Brown |
 | Production Stage Manager | Richard A. Hodge |
 | Properties Supervisor | Carly Anders, Jessica Zivny |
 | Senior Production Manager | Celeste Lagrotteria |

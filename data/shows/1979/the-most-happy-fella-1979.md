@@ -613,12 +613,27 @@ people:
       name: "Virginia Hymes"
       person_id: "107909"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Becky Flora"
+      person_id: "8977"
     - role: "stage manager"
       name: "Ben Janney"
       person_id: "9220"
     - role: "production stage manager"
       name: "Herb Vogler"
       person_id: "46505"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "general manager"
+      name: "Mario De Maria"
+      person_id: "73921"
     - role: "assistant stage manager"
       name: "Philip Jerry"
       person_id: "89754"
@@ -631,6 +646,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Philip Jerry"
       person_id: "89754"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Mario De Maria"
+      person_id: "73921"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Press Representative"
+      name: "Becky Flora"
+      person_id: "8977"
+    - role: "Press Representative"
+      name: "Glen Gary"
+      person_id: "pbp-glengary"
+    - role: "Press Representative"
+      name: "Marguerite Wolfe"
+      person_id: "73031"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -878,18 +914,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
 | Assistant Producer | Virginia Hymes |
-| Casting | Johnson Liff Associates |
-| General Manager | Mario De Maria |
-| General Press Representative | The Merlin Group, Ltd. |
-| Press Representative | Becky Flora, Glen Gary, Marguerite Wolfe |
 | Producer | Emhan, Inc., Michigan Opera Theatre, Sherwin M Goldman |
-| advertising | Lawrence Weiner And Associates |
-| casting | Johnson Liff Associates |
-| general manager | Mario De Maria |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Becky Flora |
 | producer | Sherwin M Goldman |
 | producer (in association with) | Inc. Emhan, Michigan Opera Theatre |
 
@@ -897,10 +923,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Philip Jerry |
+| Casting | Johnson Liff Associates |
+| General Manager | Mario De Maria |
+| General Press Representative | The Merlin Group, Ltd. |
+| Press Representative | Becky Flora, Glen Gary, Marguerite Wolfe |
 | Production Stage Manager | Herb Vogler |
 | Stage Manager | Ben Janney |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Philip Jerry |
+| casting | Johnson Liff Associates |
+| general manager | Mario De Maria |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Becky Flora |
 | production stage manager | Herb Vogler |
 | stage manager | Ben Janney |
 

@@ -194,6 +194,9 @@ people:
     - role: "stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
     - role: "production stage manager"
       name: "Jeb Schary"
       person_id: "54119"
@@ -203,6 +206,12 @@ people:
     - role: "Stage Manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -342,17 +351,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | Dore Schary, Walter A Hyman |
-| press representative | Irvin Dorfman |
 | producer | Dore Schary |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Production Stage Manager | Jeb Schary |
 | Stage Manager | Harry Young |
+| press representative | Irvin Dorfman |
 | production stage manager | Jeb Schary |
 | stage manager | Harry Young |
 

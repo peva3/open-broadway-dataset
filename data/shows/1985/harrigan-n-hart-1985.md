@@ -368,15 +368,30 @@ people:
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Marc Schlackman"
       person_id: "72054"
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "company manager"
+      name: "Mitzi Harder"
+      person_id: "81233"
     - role: "assistant stage manager"
       name: "Rita Calabro"
       person_id: "93450"
+    - role: "casting"
+      name: "Warren Pincus"
+      person_id: "109544"
     - role: "Production Stage Manager"
       name: "Mary Porter Hall"
       person_id: "76188"
@@ -386,6 +401,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rita Calabro"
       person_id: "93450"
+    - role: "Casting"
+      name: "Warren Pincus"
+      person_id: "109544"
+    - role: "Casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "General Manager"
+      name: "Joseph P. Harris Associates"
+      person_id: "pbp-josephpharrisassociates"
+    - role: "Company Manager"
+      name: "Mitzi C Harder"
+      person_id: "81224"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra:
     - instrument: "double bass"
       performer: "Bill Ellison"
@@ -684,18 +717,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Marjorie Martin, Warren Pincus |
-| Company Manager | Mitzi C Harder |
-| General Manager | Joseph P. Harris Associates |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Original Producer | The Goodspeed Opera House |
 | Producer | Arnold Bernhard, Elliot Martin, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Warren Pincus |
-| company manager | Mitzi Harder |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | The Shubert Organization |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -703,10 +726,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Rita Calabro |
+| Casting | Marjorie Martin, Warren Pincus |
+| Company Manager | Mitzi C Harder |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | Marc Schlackman |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Rita Calabro |
+| casting | Warren Pincus |
+| company manager | Mitzi Harder |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mary Porter Hall |
 | stage manager | Marc Schlackman |
 

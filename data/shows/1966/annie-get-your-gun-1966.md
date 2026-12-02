@@ -784,6 +784,9 @@ people:
     - role: "stage manager"
       name: "J P Regan"
       person_id: "49672"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "production stage manager"
       name: "William Ross"
       person_id: "111418"
@@ -796,6 +799,9 @@ people:
     - role: "Stage Manager"
       name: "Iris O'Connor"
       person_id: "48629"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1041,17 +1047,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Richard Maney |
 | Producer | Lincoln Center Theater |
-| press representative | Richard Maney |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Richard Maney |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Iris O'Connor, J P Regan |
+| press representative | Richard Maney |
 | production stage manager | William Ross |
 | stage manager | J P Regan |
 

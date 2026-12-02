@@ -168,12 +168,36 @@ people:
     - role: "stage manager"
       name: "Elissa Lane"
       person_id: "29457"
+    - role: "associate general manager"
+      name: "Gary Fifield"
+      person_id: "37694"
+    - role: "general manager"
+      name: "George Thorn"
+      person_id: "39476"
+    - role: "press representative"
+      name: "Ruth D Smuckler"
+      person_id: "97115"
     - role: "Stage Manager"
       name: "Elissa Lane"
       person_id: "29457"
     - role: "Stage Manager"
       name: "Bruce Blaine"
       person_id: "13128"
+    - role: "General Manager"
+      name: "George Thorn"
+      person_id: "39476"
+    - role: "General Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "Associate General Manager"
+      name: "Gary Fifield"
+      person_id: "37694"
+    - role: "Press Representative"
+      name: "Marvin Kohn"
+      person_id: "75471"
+    - role: "Press Representative"
+      name: "Ruth D Smuckler"
+      person_id: "97115"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -320,13 +344,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate General Manager | Gary Fifield |
-| General Manager | George Thorn, Leonard A Mulhern |
-| Press Representative | Marvin Kohn, Ruth D Smuckler |
 | Producer | Jay H Fuchs, Jerry Schlossberg |
-| associate general manager | Gary Fifield |
-| general manager | George Thorn |
-| press representative | Ruth D Smuckler |
 | producer | Jerry Schlossberg |
 | producer (in association with) | John Murray |
 
@@ -334,7 +352,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate General Manager | Gary Fifield |
+| General Manager | George Thorn, Leonard A Mulhern |
+| Press Representative | Marvin Kohn, Ruth D Smuckler |
 | Stage Manager | Bruce Blaine, Elissa Lane |
+| associate general manager | Gary Fifield |
+| general manager | George Thorn |
+| press representative | Ruth D Smuckler |
 | stage manager | Elissa Lane |
 
 ## Orchestra

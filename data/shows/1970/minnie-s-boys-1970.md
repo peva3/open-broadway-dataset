@@ -582,6 +582,21 @@ people:
     - role: "stage manager"
       name: "John Andrews"
       person_id: "56775"
+    - role: "casting"
+      name: "Larry Goossen"
+      person_id: "64707"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "press representative"
+      name: "Warren Pincus"
+      person_id: "109544"
     - role: "Production Stage Manager"
       name: "Frank Hamilton"
       person_id: "35530"
@@ -594,6 +609,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Doug Spingler"
       person_id: "25611"
+    - role: "Casting"
+      name: "Larry Goossen"
+      person_id: "64707"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Warren Pincus"
+      person_id: "109544"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -851,30 +884,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, Matthew Serino |
 | Associate Producer | Peter Grad |
-| Casting | Larry Goossen |
-| General Manager | Marvin A Krauss |
-| General Press Representative | Max Eisen |
 | Original Producer | "Bozo" |
-| Press Representative | Warren Pincus |
 | Producer | Arthur Whitelaw, Byron Goldman, Max J. Brown |
-| advertising | Matthew Serino |
 | associate producer | Peter Grad |
-| casting | Larry Goossen |
-| general manager | Marvin A Krauss |
-| general press representative | Max Eisen |
-| press representative | Warren Pincus |
 | producer | Arthur Whitelaw |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, Matthew Serino |
 | Assistant Stage Manager | Ci Herzog, Doug Spingler |
+| Casting | Larry Goossen |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Max Eisen |
+| Press Representative | Warren Pincus |
 | Production Stage Manager | Frank Hamilton |
 | Stage Manager | John Andrews |
+| advertising | Matthew Serino |
 | assistant stage manager | Doug Spingler |
+| casting | Larry Goossen |
+| general manager | Marvin A Krauss |
+| general press representative | Max Eisen |
+| press representative | Warren Pincus |
 | production stage manager | Frank Hamilton |
 | stage manager | John Andrews |
 

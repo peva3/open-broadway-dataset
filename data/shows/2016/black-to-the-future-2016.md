@@ -54,7 +54,16 @@ people:
     - role: "Associate Producer"
       name: "Ben Brewer"
       person_id: "9148"
-  crew: []
+  crew:
+    - role: "Press Representative"
+      name: "Cyberlaff Inc./Glenn Schwartz"
+      person_id: "pbp-cyberlaffincglennschwartz"
+    - role: "Press Representative"
+      name: "Eve Sadof"
+      person_id: "pbp-evesadof"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -98,7 +107,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -171,16 +179,17 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Ben Brewer |
-| Press Representative | Cyberlaff Inc./Glenn Schwartz, Eve Sadof |
 | Producer | James L Nederlander |
 | associate producer | Ben Brewer |
 | producer | James L Nederlander |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Serino Coyne |
+| Press Representative | Cyberlaff Inc./Glenn Schwartz, Eve Sadof |
 
 ## Orchestra
 
@@ -226,7 +235,6 @@ Known as the king of the rant, Lewis Black uses his trademark style of comedic y
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

@@ -356,12 +356,21 @@ people:
     - role: "production props"
       name: "Christine Goldman Bagwell"
       person_id: "17924"
+    - role: "general manager"
+      name: "Denise Cooper"
+      person_id: "22954"
     - role: "production stage manager"
       name: "Jill Cordle"
       person_id: "55376"
+    - role: "company manager"
+      name: "Lee Poulin"
+      person_id: "65707"
     - role: "stage manager"
       name: "Morgan R Holbrook"
       person_id: "81807"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - role: "Production Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
@@ -371,6 +380,30 @@ people:
     - role: "Production Props"
       name: "Christine Goldman Bagwell"
       person_id: "17924"
+    - role: "General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Lee Poulin"
+      person_id: "65707"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Alexandra Cutler"
+      person_id: "pbp-alexandracutler"
+    - role: "General Manager, Roundabout Theatre Company"
+      name: "Sydney Beers"
+      person_id: "102516"
   orchestra:
     - instrument: "Violin"
       performer: "Bryan Hernandez-Luch"
@@ -624,14 +657,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Jim Carnahan |
-| Company Manager | Lee Poulin |
-| General Manager | Denise Cooper |
-| General Manager, Roundabout Theatre Company | Sydney Beers |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
-| company manager | Lee Poulin |
-| general manager | Denise Cooper |
 | producer | Roundabout Theatre Company |
 | producer (chief administrative officer, roundabout theatre company) | Steve Dow |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
@@ -640,9 +665,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Jim Carnahan |
+| Company Manager | Lee Poulin |
+| General Manager | Denise Cooper |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Production Props | Christine Goldman Bagwell |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |
+| company manager | Lee Poulin |
+| general manager | Denise Cooper |
 | production props | Christine Goldman Bagwell |
 | production stage manager | Jill Cordle |
 | stage manager | Morgan R Holbrook |

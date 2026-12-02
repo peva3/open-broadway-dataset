@@ -253,18 +253,60 @@ people:
       name: "Zev Buffman"
       person_id: "pbp-zevbuffman"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "national press representative"
+      name: "Charles Cinnamon"
+      person_id: "16085"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "company manager"
+      name: "Michael Lonergan"
+      person_id: "78910"
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
     - role: "Stage Manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Michael Lonergan"
+      person_id: "78910"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Press Associate"
+      name: "Patt Dale"
+      person_id: "87326"
+    - role: "National Press Representative"
+      name: "Charles Cinnamon"
+      person_id: "16085"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -540,20 +582,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner |
-| Casting | Hughes / Moss Casting |
-| Company Manager | Michael Lonergan |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Fred Nathan &amp; Associates |
-| National Press Representative | Charles Cinnamon |
-| Press Associate | Patt Dale |
 | Producer | Zev Buffman |
-| advertising | Jon Wilner |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Michael Lonergan |
-| general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| national press representative | Charles Cinnamon |
 | producer | Zev Bufman |
 | producer (in association with) | Jon Cutler |
 
@@ -561,8 +590,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Michael Lonergan |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Fred Nathan &amp; Associates |
+| National Press Representative | Charles Cinnamon |
+| Press Associate | Patt Dale |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Brian Meister |
+| advertising | Jon Wilner |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Michael Lonergan |
+| general manager | Inc. Theatre Now |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| national press representative | Charles Cinnamon |
 | production stage manager | Patrick Horrigan |
 | stage manager | Brian Meister |
 

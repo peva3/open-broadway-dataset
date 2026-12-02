@@ -128,12 +128,24 @@ people:
       name: "Marion Gering"
       person_id: "74063"
   crew:
+    - role: "company manager"
+      name: "Jacob A Weiser"
+      person_id: "50862"
     - role: "stage manager"
       name: "Josef Lazarovici"
       person_id: "59346"
+    - role: "press representative"
+      name: "Theron Bamberger"
+      person_id: "104292"
     - role: "Stage Manager"
       name: "Josef Lazarovici"
       person_id: "59346"
+    - role: "Company Manager"
+      name: "Jacob A Weiser"
+      person_id: "50862"
+    - role: "Press Representative"
+      name: "Theron Bamberger"
+      person_id: "104292"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -265,18 +277,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Jacob A Weiser |
-| Press Representative | Theron Bamberger |
 | Producer | Marion Gering |
-| company manager | Jacob A Weiser |
-| press representative | Theron Bamberger |
 | producer (by arrangement with) | Oscar Serlin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jacob A Weiser |
+| Press Representative | Theron Bamberger |
 | Stage Manager | Josef Lazarovici |
+| company manager | Jacob A Weiser |
+| press representative | Theron Bamberger |
 | stage manager | Josef Lazarovici |
 
 ## Orchestra

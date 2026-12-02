@@ -789,18 +789,30 @@ people:
       name: "Leland Hayward"
       person_id: "65886"
   crew:
+    - role: "company manager"
+      name: "Carl Fisher"
+      person_id: "14270"
     - role: "stage manager"
       name: "Don Hershey"
       person_id: "23990"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "assistant stage manager"
       name: "Harold Prince"
       person_id: "43400"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "master carpenter"
       name: "Pete Feller"
       person_id: "88970"
     - role: "production stage manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "press representative"
+      name: "Robert Ullman"
+      person_id: "94916"
     - role: "Production Stage Manager"
       name: "Robert E Griffith"
       person_id: "94023"
@@ -816,6 +828,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Harold Prince"
       person_id: "43400"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra:
     - instrument: "Piano Arrangements"
       performer: "Helmy Kresa"
@@ -1471,26 +1504,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Company Manager | Carl Fisher |
-| General Manager | Herman Bernstein |
-| Press Representative | Abner D Klipstein, Bob Ullman, Leo Freedman |
 | Producer | Leland Hayward |
-| advertising | Fred Golden |
-| company manager | Carl Fisher |
-| general manager | Herman Bernstein |
-| press representative | Robert Ullman |
 | producer | Leland Hayward |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Fred Hearn, Harold Prince, Stowe Phelps |
+| Company Manager | Carl Fisher |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, Bob Ullman, Leo Freedman |
 | Production Stage Manager | Robert E Griffith |
 | Stage Manager | Don Hershey |
+| advertising | Fred Golden |
 | assistant stage manager | Harold Prince |
+| company manager | Carl Fisher |
+| general manager | Herman Bernstein |
 | master carpenter | Pete Feller |
+| press representative | Robert Ullman |
 | production stage manager | Robert Griffith |
 | stage manager | Don Hershey |
 

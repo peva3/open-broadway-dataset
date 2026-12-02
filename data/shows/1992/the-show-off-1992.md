@@ -227,18 +227,42 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "roundabout general manager"
+      name: "Ellen Richard"
+      person_id: "29995"
     - role: "production stage manager"
       name: "Kathy J Faul"
       person_id: "62721"
     - role: "stage manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
+    - role: "casting"
+      name: "McCorkleCole Casting"
+      person_id: "77910"
     - role: "Production Stage Manager"
       name: "Kathy J Faul"
       person_id: "62721"
     - role: "Stage Manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
+    - role: "Casting"
+      name: "McCorkleCole Casting"
+      person_id: "77910"
+    - role: "Roundabout General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "Nappi / Eliran Advertising, Ltd."
+      person_id: "pbp-nappieliranadvertisingltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -442,24 +466,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran Advertising, Ltd. |
-| Casting | McCorkleCole Casting |
-| Press Representative | Aperture Public Relations |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Ellen Richard |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | McCorkleCole Casting |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| roundabout general manager | Ellen Richard |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Casting | McCorkleCole Casting |
+| Press Representative | Aperture Public Relations |
 | Production Stage Manager | Kathy J Faul |
+| Roundabout General Manager | Ellen Richard |
 | Stage Manager | Matthew T Mundinger |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | McCorkleCole Casting |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Kathy J Faul |
+| roundabout general manager | Ellen Richard |
 | stage manager | Matthew T Mundinger |
 
 ## Orchestra

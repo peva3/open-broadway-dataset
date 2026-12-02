@@ -148,12 +148,21 @@ people:
     - role: "production stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Jose Véga"
       person_id: "59334"
     - role: "Stage Manager"
       name: "Doreen Richards"
       person_id: "24585"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -295,9 +304,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Producer | David Black, Nicholas A Strater |
-| press representative | Seymour Krawitz |
 | producer | Nicholas A Strater |
 | producer (by arrangement with) | Ltd. Oscar Lewenstein |
 | producer (in association with) | Jerome E Rosenfeld |
@@ -306,8 +313,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Jose Véga |
 | Stage Manager | Doreen Richards |
+| press representative | Seymour Krawitz |
 | production stage manager | Jose Véga |
 | stage manager | Doreen Richards |
 

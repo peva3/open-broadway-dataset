@@ -805,15 +805,39 @@ people:
       name: "The Children's Theatre Company"
       person_id: "pbp-thechildrenstheatrecompany"
   crew:
+    - role: "press representative"
+      name: "Alison Brod Public"
+      person_id: "3584"
+    - role: "assistant company manager"
+      name: "Alyssa Mann"
+      person_id: "4160"
     - role: "1st assistant stage manager"
       name: "Daniel S Rosokoff"
       person_id: "21055"
+    - role: "general manager"
+      name: "David Waggett"
+      person_id: "22394"
+    - role: "company manager"
+      name: "Heidi Neven"
+      person_id: "44931"
+    - role: "associate company manager"
+      name: "Jolie Gabler"
+      person_id: "59002"
     - role: "2nd assistant stage manager"
       name: "Jordana Williams"
       person_id: "59270"
+    - role: "assistant general manager"
+      name: "Kathryn Schwarz"
+      person_id: "62688"
+    - role: "advertising"
+      name: "Margeotes Fertitta Powell"
+      person_id: "72759"
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "marketing"
+      name: "Tomm Miller"
+      person_id: "105699"
     - role: "Production Stage Manager"
       name: "Michael Brunner"
       person_id: "78496"
@@ -826,6 +850,42 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Dana Williams"
       person_id: "20823"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "Running Subway"
+      person_id: "96866"
+    - role: "General Manager"
+      name: "David Waggett"
+      person_id: "22394"
+    - role: "Company Manager"
+      name: "Heidi Neven"
+      person_id: "44931"
+    - role: "Associate Company Manager"
+      name: "Jolie Gabler"
+      person_id: "59002"
+    - role: "Assistant Company Manager"
+      name: "Alyssa Mann"
+      person_id: "4160"
+    - role: "General Press Representative"
+      name: "Alison Brod Public Relations"
+      person_id: "pbp-alisonbrodpublicrelations"
+    - role: "General Press Representative"
+      name: "Alison Brod"
+      person_id: "pbp-alisonbrod"
+    - role: "General Press Representative"
+      name: "Robin Edlow"
+      person_id: "pbp-robinedlow"
+    - role: "General Press Representative"
+      name: "Jodi Hassan"
+      person_id: "pbp-jodihassan"
+    - role: "Marketing"
+      name: "Tomm Miller"
+      person_id: "105699"
+    - role: "Advertising"
+      name: "Margeotes Fertitta Powell"
+      person_id: "72759"
   orchestra:
     - instrument: "trumpet"
       performer: "Christian Jaudes"
@@ -1246,27 +1306,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Margeotes Fertitta Powell |
-| Assistant Company Manager | Alyssa Mann |
-| Associate Company Manager | Jolie Gabler |
 | Associate Producer | Audrey Geisel, Joshua Rosenblum |
-| Casting | Telsey + Company |
-| Company Manager | Heidi Neven |
 | Executive Producer | James Sanna |
-| General Manager | David Waggett, Running Subway |
-| General Press Representative | Alison Brod, Alison Brod Public Relations, Jodi Hassan, Robin Edlow |
-| Marketing | Tomm Miller |
 | Original Producer | The Children's Theatre Company |
 | Producer | Allen Spivak, Bernard Abrams, EMI Music Publishing, Janet Pailet, Jonathan Reinis, MEP, Michael Speyer, Running Subway, Spark Productions |
-| advertising | Margeotes Fertitta Powell |
-| assistant company manager | Alyssa Mann |
-| assistant general manager | Kathryn Schwarz |
-| associate company manager | Jolie Gabler |
-| company manager | Heidi Neven |
 | executive producer | James Sanna |
-| general manager | David Waggett |
-| marketing | Tomm Miller |
-| press representative | Alison Brod Public |
 | producer | Running Subway |
 
 ## Stage Crew
@@ -1277,7 +1321,23 @@ No guest appearances recorded.
 | 1st assistant stage manager | Daniel S Rosokoff |
 | 2nd Assistant Stage Manager | Dana Williams, Joel Rosen |
 | 2nd assistant stage manager | Jordana Williams |
+| Advertising | Margeotes Fertitta Powell |
+| Assistant Company Manager | Alyssa Mann |
+| Associate Company Manager | Jolie Gabler |
+| Casting | Telsey + Company |
+| Company Manager | Heidi Neven |
+| General Manager | David Waggett, Running Subway |
+| General Press Representative | Alison Brod, Alison Brod Public Relations, Jodi Hassan, Robin Edlow |
+| Marketing | Tomm Miller |
 | Production Stage Manager | Michael Brunner |
+| advertising | Margeotes Fertitta Powell |
+| assistant company manager | Alyssa Mann |
+| assistant general manager | Kathryn Schwarz |
+| associate company manager | Jolie Gabler |
+| company manager | Heidi Neven |
+| general manager | David Waggett |
+| marketing | Tomm Miller |
+| press representative | Alison Brod Public |
 | production stage manager | Michael Brunner |
 
 ## Orchestra

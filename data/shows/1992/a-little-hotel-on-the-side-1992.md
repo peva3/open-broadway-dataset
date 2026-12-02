@@ -474,18 +474,48 @@ people:
       name: "National Actors Theatre"
       person_id: "pbp-nationalactorstheatre"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Erich Hamner"
+      person_id: "31318"
+    - role: "casting"
+      name: "Georgianne Walken"
+      person_id: "39777"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "general press representative"
+      name: "Inc. Springer Associates"
+      person_id: "100713"
+    - role: "advertising"
+      name: "Ziff Marketing"
+      person_id: "112590"
     - role: "Production Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Casting"
+      name: "Georgianne Walken"
+      person_id: "39777"
+    - role: "Casting"
+      name: "Sheila Jaffe"
+      person_id: "pbp-sheilajaffe"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "General Press Representative"
+      name: "Springer Associates PR"
+      person_id: "pbp-springerassociatespr"
+    - role: "Advertising"
+      name: "Ziff Marketing"
+      person_id: "112590"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -708,26 +738,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ziff Marketing |
-| Casting | Georgianne Walken, Sheila Jaffe |
 | Executive Producer | Manny Kladitis |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Springer Associates PR |
 | Producer | National Actors Theatre |
-| advertising | Ziff Marketing |
-| casting | Georgianne Walken |
-| company manager | Erich Hamner |
 | executive producer | Manny Kladitis |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Inc. Springer Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ziff Marketing |
+| Casting | Georgianne Walken, Sheila Jaffe |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
+| advertising | Ziff Marketing |
+| casting | Georgianne Walken |
+| company manager | Erich Hamner |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Inc. Springer Associates |
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
 

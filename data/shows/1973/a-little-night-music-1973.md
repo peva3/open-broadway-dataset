@@ -280,12 +280,30 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "press assistant"
+      name: "Bill Evans"
+      person_id: "11120"
     - role: "second assistant stage manager"
       name: "David Wolf"
       person_id: "22431"
     - role: "production stage manager"
       name: "George Martin"
       person_id: "39096"
+    - role: "general manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "advertising"
+      name: "Jeff Ash"
+      person_id: "54137"
+    - role: "casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "company manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
     - role: "Production Stage Manager"
       name: "George Martin"
       person_id: "39096"
@@ -295,6 +313,27 @@ people:
     - role: "Second Assistant Stage Manager"
       name: "David Wolf"
       person_id: "22431"
+    - role: "Casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "General Manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "Company Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Press Assistant"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Advertising"
+      name: "Jeffrey Ash"
+      person_id: "pbp-jeffreyash"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -827,28 +866,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, Jeffrey Ash |
-| Casting | Joanna Merlin |
-| Company Manager | Ralph Roseman |
-| General Manager | Howard Haines |
-| Press Assistant | Bill Evans |
-| Press Representative | Mary Bryant |
 | Producer | Harold Prince |
-| advertising | Jeff Ash |
-| casting | Joanna Merlin |
-| company manager | Ralph Roseman |
-| general manager | Howard Haines |
-| press assistant | Bill Evans |
-| press representative | Mary Bryant |
 | producer (in association with) | Ruth Mitchell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, Jeffrey Ash |
+| Casting | Joanna Merlin |
+| Company Manager | Ralph Roseman |
 | First Assistant Stage Manager | John Grigas |
+| General Manager | Howard Haines |
+| Press Assistant | Bill Evans |
+| Press Representative | Mary Bryant |
 | Production Stage Manager | George Martin |
 | Second Assistant Stage Manager | David Wolf |
+| advertising | Jeff Ash |
+| casting | Joanna Merlin |
+| company manager | Ralph Roseman |
+| general manager | Howard Haines |
+| press assistant | Bill Evans |
+| press representative | Mary Bryant |
 | production stage manager | George Martin |
 | second assistant stage manager | David Wolf |
 

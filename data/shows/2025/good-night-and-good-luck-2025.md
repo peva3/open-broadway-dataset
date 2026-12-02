@@ -454,6 +454,9 @@ people:
       name: "Zachary Baer"
       person_id: "pbp-zacharybaer"
   crew:
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
     - role: "Production Stage Manager"
       name: "Richard A. Hodge"
       person_id: "pbp-richardahodge"
@@ -469,6 +472,39 @@ people:
     - role: "Production Props Supervisor"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "General Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Associate General Manager"
+      name: "Dylan Glen"
+      person_id: "pbp-dylanglen"
+    - role: "Company Manager"
+      name: "Brian DeCaluwe"
+      person_id: "pbp-briandecaluwe"
+    - role: "Company Manager"
+      name: "Allison Kupfer"
+      person_id: "pbp-allisonkupfer"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Kendall Edwards"
+      person_id: "pbp-kendalledwards"
+    - role: "Press Representative"
+      name: "Bailey Everett"
+      person_id: "pbp-baileyeverett"
+    - role: "Advertising/Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
   orchestra:
     - instrument: "Percussion"
       performer: "Bryan Carter"
@@ -892,23 +928,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | AKA |
-| Associate General Manager | Dylan Glen |
-| Casting | Caparelliotis Casting |
 | Co-Producer | 2929 Entertainment, Cohen-Gutterman Productions, Creative Partners Productions, Dennis Trunfio, Eric and Marsi Gardiner, FineWomen Productions, Gallarus Productions, Harris Rubin Productions, James L Nederlander, Jean Doumanian, Jeff Skoll, Jillian Robbins, John Gore Organization, Kate Cannova, Klausner &amp; Zell, Level Forward, Madison Wells Live, Mark Cuban, Mark Kaufman, Nelson &amp; Tao, OHenry Productions, Oren Michels, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Participant, Patty Baker, Reade St. Productions, Robert Fox, Runyonland Productions, Sonia Friedman Productions, Stella La Rue, The Shubert Organization, TodayTix Group, Todd Wagner, Tom Tuft, Warner Brothers Theatre Ventures, Waxman &amp; Willman, Winkler &amp; Smalberg, Woldenberg &amp; Crooked Letter, deRoy &amp; Los Angeles Media Fund |
-| Company Manager | Allison Kupfer, Brian DeCaluwe |
-| Digital Marketing | SINE Digital |
 | Executive Producer | Andrew Higgie, Zachary Baer |
-| General Manager | Megan Curren |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Producer | John Johnson, Seaview, Smokehouse, Sue Wagner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
 | Assistant Stage Manager | Vanessa M. Coakley |
+| Associate General Manager | Dylan Glen |
+| Casting | Caparelliotis Casting |
+| Company Manager | Allison Kupfer, Brian DeCaluwe |
+| Digital Marketing | SINE Digital |
+| General Manager | Megan Curren |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Production Props Supervisor | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Richard A. Hodge |
 | Stage Manager | Ashley-Rose Galligan |

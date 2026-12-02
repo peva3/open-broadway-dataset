@@ -99,7 +99,37 @@ people:
     - role: "Original Producer"
       name: "Jeremy Steinberg"
       person_id: "pbp-jeremysteinberg"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Bob Reilly"
+      person_id: "12125"
+    - role: "general press representative"
+      name: "Inc. Fourfront"
+      person_id: "34472"
+    - role: "marketing"
+      name: "Inc. Fourfront"
+      person_id: "34472"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "General Manager"
+      name: "Paul Morer Productions, Ltd."
+      person_id: "pbp-paulmorerproductionsltd"
+    - role: "General Press Representative"
+      name: "FourFront, Inc."
+      person_id: "pbp-fourfrontinc"
+    - role: "Marketing"
+      name: "FourFront, Inc."
+      person_id: "pbp-fourfrontinc"
+    - role: "Press Representative"
+      name: "John Wimbs"
+      person_id: "58846"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -161,7 +191,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -244,27 +273,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
 | Associate Producer | Bobby Spillane |
 | Consulting Producer | Michael Shoemaker |
-| General Manager | Paul Morer Productions, Ltd. |
-| General Press Representative | FourFront, Inc. |
-| Marketing | FourFront, Inc. |
 | Original Producer | Diane Krausz, Don Kelly, Jeremy Steinberg, Nye Heron |
-| Press Representative | John Wimbs |
 | Producer | Delsener/Slater Enterprises, Lorne Michaels |
-| advertising | Grey Entertainment & Media |
 | associate producer | Bobby Spillane |
-| company manager | Bob Reilly |
 | consulting producer | Michael Shoemaker |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Inc. Fourfront |
-| marketing | Inc. Fourfront |
 | producer | Lorne Michaels |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| General Manager | Paul Morer Productions, Ltd. |
+| General Press Representative | FourFront, Inc. |
+| Marketing | FourFront, Inc. |
+| Press Representative | John Wimbs |
+| advertising | Grey Entertainment & Media |
+| company manager | Bob Reilly |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Inc. Fourfront |
+| marketing | Inc. Fourfront |
 
 ## Orchestra
 
@@ -315,7 +345,6 @@ An earlier version of this material, titled Sanctifying Grace, was seen at the I
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.

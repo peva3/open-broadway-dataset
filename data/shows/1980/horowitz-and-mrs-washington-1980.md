@@ -179,18 +179,48 @@ people:
       name: "Theodore Ravinett"
       person_id: "104182"
   crew:
+    - role: "company manager"
+      name: "David Payne"
+      person_id: "22129"
     - role: "production stage manager"
       name: "Howard Whitfield"
       person_id: "47567"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "stage manager"
       name: "Skipp Lynch"
       person_id: "100391"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Production Stage Manager"
       name: "Howard Whitfield"
       person_id: "47567"
     - role: "Stage Manager"
       name: "Skipp Lynch"
       person_id: "100391"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "David Payne"
+      person_id: "22129"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -327,19 +357,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
 | Associate Producer | Theodore Ravinett |
-| Company Manager | David Payne |
-| General Manager | Victor Samrock |
-| General Press Representative | Max Eisen |
-| Press Representative | Sol Jacobson |
 | Producer | Chester Gore, Jay J. Cohen, Joel Schenker, Richard Press |
-| advertising | Lawrence Weiner And Associates |
 | associate producer | Theodore Ravinett |
-| company manager | David Payne |
-| general manager | Victor Samrock |
-| general press representative | Max Eisen |
-| press representative | Sol Jacobson |
 | producer | Joel W Schenker |
 | producer (in association with) | Alan Silverman |
 
@@ -347,8 +367,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Company Manager | David Payne |
+| General Manager | Victor Samrock |
+| General Press Representative | Max Eisen |
+| Press Representative | Sol Jacobson |
 | Production Stage Manager | Howard Whitfield |
 | Stage Manager | Skipp Lynch |
+| advertising | Lawrence Weiner And Associates |
+| company manager | David Payne |
+| general manager | Victor Samrock |
+| general press representative | Max Eisen |
+| press representative | Sol Jacobson |
 | production stage manager | Howard Whitfield |
 | stage manager | Skipp Lynch |
 

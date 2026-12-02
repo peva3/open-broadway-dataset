@@ -259,9 +259,15 @@ people:
       name: "Homer Curran"
       person_id: "47177"
   crew:
+    - role: "company manager"
+      name: "Emmett R Callahan"
+      person_id: "30966"
     - role: "assistant stage manager"
       name: "Guy Blake"
       person_id: "42311"
+    - role: "press representative"
+      name: "Helen Hoerle"
+      person_id: "45288"
     - role: "stage manager"
       name: "Robert Linden"
       person_id: "94425"
@@ -271,6 +277,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Guy Blake"
       person_id: "42311"
+    - role: "Company Manager"
+      name: "Emmett R Callahan"
+      person_id: "30966"
+    - role: "Press Representative"
+      name: "Helen Hoerle"
+      person_id: "45288"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -442,11 +454,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Emmett R Callahan |
-| Press Representative | Helen Hoerle |
 | Producer | Homer Curran |
-| company manager | Emmett R Callahan |
-| press representative | Helen Hoerle |
 | producer | Homer Curran |
 | producer (in association with) | Howard Young |
 
@@ -455,8 +463,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Guy Blake |
+| Company Manager | Emmett R Callahan |
+| Press Representative | Helen Hoerle |
 | Stage Manager | Robert Linden |
 | assistant stage manager | Guy Blake |
+| company manager | Emmett R Callahan |
+| press representative | Helen Hoerle |
 | stage manager | Robert Linden |
 
 ## Orchestra

@@ -551,18 +551,69 @@ people:
       name: "Deaf West Theatre"
       person_id: "22553"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "C Scott Crawford"
       person_id: "13838"
+    - role: "general manager"
+      name: "Don Scott Cooper"
+      person_id: "24145"
+    - role: "associate general manager"
+      name: "Greg Backstrom"
+      person_id: "41875"
+    - role: "company manager"
+      name: "Jean Haring"
+      person_id: "53582"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "roundabout general manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
     - role: "Production Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
     - role: "Assistant Stage Manager"
       name: "C Scott Crawford"
       person_id: "13838"
+    - role: "Los Angeles Casting"
+      name: "Amy Lieberman"
+      person_id: "4397"
+    - role: "Los Angeles Casting"
+      name: "Bruce H Newberg"
+      person_id: "13177"
+    - role: "General Manager"
+      name: "Don Scott Cooper"
+      person_id: "24145"
+    - role: "Associate General Manager"
+      name: "Greg Backstrom"
+      person_id: "41875"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Jean Haring"
+      person_id: "53582"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra:
     - instrument: "Piano"
       performer: "Steven Landau"
@@ -973,31 +1024,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Deaf West Theatre, Roundabout Theatre Company |
+| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Eliran Murphy Group |
+| Assistant Stage Manager | C Scott Crawford |
 | Associate General Manager | Greg Backstrom |
 | Company Manager | Jean Haring |
 | General Manager | Don Scott Cooper |
 | General Press Representative | Aperture Public Relations |
 | Los Angeles Casting | Amy Lieberman, Bruce H Newberg |
 | Press Representative | Adrian Bryan Brown, Jessica Johnson, Matt Polk |
-| Producer | Deaf West Theatre, Roundabout Theatre Company |
+| Production Stage Manager | Peter Hanson |
 | Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Greg Backstrom |
 | company manager | Jean Haring |
 | general manager | Don Scott Cooper |
 | press representative | Boneau  Bryan Brown |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| roundabout general manager | Sydney Davolos |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | C Scott Crawford |
-| Production Stage Manager | Peter Hanson |
 | production stage manager | Peter Hanson |
+| roundabout general manager | Sydney Davolos |
 | stage manager | C Scott Crawford |
 
 ## Orchestra

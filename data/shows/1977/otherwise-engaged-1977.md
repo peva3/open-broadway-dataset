@@ -214,18 +214,57 @@ people:
       name: "Michael Codron"
       person_id: "78543"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
     - role: "assistant stage manager"
       name: "Jeff Rubin"
       person_id: "54220"
+    - role: "press representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "company manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "press associate"
+      name: "Warren Knowlton"
+      person_id: "109521"
     - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
     - role: "Assistant Stage Manager"
       name: "Jeff Rubin"
       person_id: "54220"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Company Manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Press Associate"
+      name: "Warren Knowlton"
+      person_id: "109521"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "Company Manager"
+      name: "James Mennen"
+      person_id: "51914"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -515,27 +554,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
-| Company Manager | James Mennen, Susan Gustafson |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
 | Original Producer in London | Michael Codron |
-| Press Associate | Warren Knowlton |
-| Press Representative | Marilynn LeVine, Michael Alpert |
 | Producer | Frank Milton, James M Nederlander, Michael Codron |
-| advertising | Mike Mones |
-| company manager | Susan Gustafson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press associate | Warren Knowlton |
-| press representative | Marilynn LeVine |
 | producer | James M Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
 | Assistant Stage Manager | Jeff Rubin |
+| Company Manager | James Mennen, Susan Gustafson |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| Press Associate | Warren Knowlton |
+| Press Representative | Marilynn LeVine, Michael Alpert |
 | Production Stage Manager | Ben Janney |
+| advertising | Mike Mones |
 | assistant stage manager | Jeff Rubin |
+| company manager | Susan Gustafson |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press associate | Warren Knowlton |
+| press representative | Marilynn LeVine |
 | production stage manager | Ben Janney |
 
 ## Orchestra

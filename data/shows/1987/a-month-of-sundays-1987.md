@@ -197,6 +197,21 @@ people:
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "company manager"
+      name: "Brian Dunbar"
+      person_id: "12843"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
     - role: "stage manager"
       name: "Steven Shaw"
       person_id: "101708"
@@ -209,6 +224,21 @@ people:
     - role: "Stage Manager"
       name: "Steven Shaw"
       person_id: "101708"
+    - role: "Casting"
+      name: "Simon &amp; Kumin Casting, Inc."
+      person_id: "pbp-simonampkumincastinginc"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Company Manager"
+      name: "Brian Dunbar"
+      person_id: "12843"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -367,25 +397,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Simon &amp; Kumin Casting, Inc. |
-| Company Manager | Brian Dunbar |
-| General Manager | Leonard Soloway |
-| General Press Representative | Bill Evans &amp; Associates |
 | Producer | Emanuel Azenberg, Jerome Minskoff, Jujamcyn Theaters |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Brian Dunbar |
-| general manager | Leonard Soloway |
-| general press representative | Bill Evans +Associates |
 | producer | Jerome Minskoff |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | Brian Dunbar |
+| General Manager | Leonard Soloway |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | William D. Buxton, Jr. |
 | Stage Manager | Steven Shaw |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Brian Dunbar |
+| general manager | Leonard Soloway |
+| general press representative | Bill Evans +Associates |
 | production stage manager | William Buxton |
 | stage manager | Steven Shaw |
 

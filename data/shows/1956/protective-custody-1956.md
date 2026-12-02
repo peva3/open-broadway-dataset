@@ -129,6 +129,9 @@ people:
       name: "Anderson Lawler"
       person_id: "4504"
   crew:
+    - role: "press representative"
+      name: "David Lipsky"
+      person_id: "21997"
     - role: "stage manager"
       name: "George Quick"
       person_id: "39271"
@@ -141,6 +144,21 @@ people:
     - role: "Stage Manager"
       name: "Oliver Berg"
       person_id: "pbp-oliverberg"
+    - role: "General Manager"
+      name: "Samuel Schwartz"
+      person_id: "pbp-samuelschwartz"
+    - role: "Company Manager"
+      name: "Lee Martinec"
+      person_id: "65665"
+    - role: "Press Representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Wilbur Pippin"
+      person_id: "pbp-wilburpippin"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -273,11 +291,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Lee Martinec |
-| General Manager | Samuel Schwartz |
-| Press Representative | David Lipsky, Phillip Bloom, Wilbur Pippin |
 | Producer | Anderson Lawler |
-| press representative | David Lipsky |
 | producer | Anderson Lawler |
 | producer (in association with) | Will Lester Productions |
 
@@ -285,7 +299,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lee Martinec |
+| General Manager | Samuel Schwartz |
+| Press Representative | David Lipsky, Phillip Bloom, Wilbur Pippin |
 | Stage Manager | George Quick, Mitchell Erickson, Oliver Berg |
+| press representative | David Lipsky |
 | stage manager | George Quick |
 
 ## Orchestra

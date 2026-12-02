@@ -142,6 +142,12 @@ people:
       name: "Hal Skelly"
       person_id: "42938"
   crew:
+    - role: "general manager"
+      name: "Alfred H Spink"
+      person_id: "2952"
+    - role: "business manager"
+      name: "Charles Bochert"
+      person_id: "15989"
     - role: "assistant stage manager"
       name: "John Bennethum"
       person_id: "56888"
@@ -154,6 +160,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Bennethum"
       person_id: "56888"
+    - role: "General Manager"
+      name: "Alfred H Spink"
+      person_id: "2952"
+    - role: "Business Manager"
+      name: "Charles Bochert"
+      person_id: "15989"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -287,11 +299,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Charles Bochert |
-| General Manager | Alfred H Spink |
 | Producer | Hal Skelly |
-| business manager | Charles Bochert |
-| general manager | Alfred H Spink |
 | producer | Hal Skelly |
 
 ## Stage Crew
@@ -299,8 +307,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Bennethum |
+| Business Manager | Charles Bochert |
+| General Manager | Alfred H Spink |
 | Stage Manager | Walter W Shuttleworth |
 | assistant stage manager | John Bennethum |
+| business manager | Charles Bochert |
+| general manager | Alfred H Spink |
 | stage manager | Walter W Shuttleworth |
 
 ## Orchestra

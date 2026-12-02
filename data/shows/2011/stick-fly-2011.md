@@ -261,12 +261,45 @@ people:
       name: "ERIKA ROSE"
       person_id: "26330"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "Production Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
     - role: "Assistant Stage Manager"
       name: "lark hackshaw"
       person_id: "pbp-larkhackshaw"
+    - role: "Casting"
+      name: "Melcap Casting"
+      person_id: "78067"
+    - role: "General Manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "Company Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing & Promotions"
+      name: "Walker International Communications Group"
+      person_id: "pbp-walkerinternationalcommunicationsgroup"
+    - role: "Company Manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -529,17 +562,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
 | Associate Producer | ERIKA ROSE, Michael Maso, Sarahbeth Grossman |
-| Casting | Melcap Casting |
-| Company Manager | Bobby Driggers, Chris Morey |
-| General Manager | Peter Bogyo |
-| General Press Representative | Aperture Public Relations |
-| Marketing & Promotions | Walker International Communications Group |
-| Press Representative | Chris Boneau, Emily Meagher, Heath Schwartz |
 | Producer | Alicia Keys, Catherine Schreiber, Charles Salameno, Dan Frishwasser, Daveed D. Frazier, Huntington Theatre Company, Jay H. Harris, Joe Sirola, Mark Thompson, Nelle Nugent, Patricia R. Klausner, Reuben Cannon, Rick Danzansky, Samuel Nappi, Sharon A. Carr |
 | associate producer | ERIKA ROSE |
-| general press representative | Boneau  Bryan Brown |
 | producer | Matthew Watley |
 | producer (in association with) | Joseph Sirola |
 
@@ -547,8 +572,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
 | Assistant Stage Manager | lark hackshaw |
+| Casting | Melcap Casting |
+| Company Manager | Bobby Driggers, Chris Morey |
+| General Manager | Peter Bogyo |
+| General Press Representative | Aperture Public Relations |
+| Marketing & Promotions | Walker International Communications Group |
+| Press Representative | Chris Boneau, Emily Meagher, Heath Schwartz |
 | Production Stage Manager | Robert Bennett |
+| general press representative | Boneau  Bryan Brown |
 
 ## Orchestra
 

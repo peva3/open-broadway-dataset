@@ -188,6 +188,9 @@ people:
       name: "Jillian Robbins"
       person_id: "55428"
   crew:
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
     - role: "Production Stage Manager"
       name: "James FitzSimmons"
       person_id: "51515"
@@ -197,6 +200,30 @@ people:
     - role: "Production Props Supervisor"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Company Manager"
+      name: "Christopher Taggart"
+      person_id: "18160"
+    - role: "Assistant Company Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -467,15 +494,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
-| Assistant Company Manager | Celina Lam |
 | Associate Producer | Jillian Robbins |
-| Casting | Caparelliotis Casting |
-| Company Manager | Christopher Taggart |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Manager | Joey+Parnes+Productions |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Marie Bshara, Rick Miramontez |
 | Producer | Adam Rodner, Bob Boyett, Candy Spelling, Eli Bush, James L Nederlander, John Gore Organization, Len Blavatnik, Scott Rudin, Tom Miller, True Love Productions |
 | associate producer | Jillian Robbins |
 | producer | Candy Spelling |
@@ -484,6 +504,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Celina Lam |
+| Casting | Caparelliotis Casting |
+| Company Manager | Christopher Taggart |
+| General Manager | Joey+Parnes+Productions |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Marie Bshara, Rick Miramontez |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Devin Day |

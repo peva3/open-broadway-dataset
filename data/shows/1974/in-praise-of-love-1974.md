@@ -152,6 +152,15 @@ people:
     - role: "stage manager"
       name: "Bill Biskup"
       person_id: "11043"
+    - role: "general press representative"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "company manager"
+      name: "Maurice Schaded"
+      person_id: "77222"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
@@ -161,6 +170,24 @@ people:
     - role: "Stage Manager"
       name: "Bill Biskup"
       person_id: "11043"
+    - role: "Company Manager"
+      name: "Maurice Schaded"
+      person_id: "77222"
+    - role: "General Press Representative"
+      name: "Arthur Cantor Associates"
+      person_id: "6902"
+    - role: "Press"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "General Press Representative"
+      name: "Carl Samrock"
+      person_id: "14373"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -339,22 +366,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
-| Company Manager | Maurice Schaded |
-| General Press Representative | Arthur Cantor Associates, Carl Samrock |
-| Press | C George Willard |
 | Producer | Arthur Cantor |
-| advertising | Mike Mones |
-| company manager | Maurice Schaded |
-| general press representative | C George Willard |
 | producer | Arthur Cantor |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Company Manager | Maurice Schaded |
+| General Press Representative | Arthur Cantor Associates, Carl Samrock |
+| Press | C George Willard |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Bill Biskup |
+| advertising | Mike Mones |
+| company manager | Maurice Schaded |
+| general press representative | C George Willard |
 | production stage manager | Mortimer Halpern |
 | stage manager | Bill Biskup |
 

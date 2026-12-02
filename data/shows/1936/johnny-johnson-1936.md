@@ -453,9 +453,15 @@ people:
     - role: "assistant stage manager"
       name: "Alfred Saxe"
       person_id: "3053"
+    - role: "press representative"
+      name: "Emmanuel Eisenberg"
+      person_id: "30933"
     - role: "stage manager"
       name: "Michael Gordon"
       person_id: "78712"
+    - role: "business manager"
+      name: "Philip Adler"
+      person_id: "89649"
     - role: "Stage Manager"
       name: "Michael Gordon"
       person_id: "78712"
@@ -468,6 +474,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Judson Hall"
       person_id: "60751"
+    - role: "Business Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Press Representative"
+      name: "Emmanuel Eisenberg"
+      person_id: "30933"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -676,11 +688,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Philip Adler |
-| Press Representative | Emmanuel Eisenberg |
 | Producer | The Group Theatre Company |
-| business manager | Philip Adler |
-| press representative | Emmanuel Eisenberg |
 | producer | Theatre |
 
 ## Stage Crew
@@ -688,8 +696,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Alfred Saxe, Bess Eitingon, Judson Hall |
+| Business Manager | Philip Adler |
+| Press Representative | Emmanuel Eisenberg |
 | Stage Manager | Michael Gordon |
 | assistant stage manager | Alfred Saxe |
+| business manager | Philip Adler |
+| press representative | Emmanuel Eisenberg |
 | stage manager | Michael Gordon |
 
 ## Orchestra

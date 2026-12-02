@@ -156,15 +156,30 @@ people:
     - role: "stage manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "circle in the square general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "circle in the square press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
     - role: "Stage Manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "Circle in the Square General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Circle in the Square Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -327,19 +342,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Circle in the Square General Press Representative | Merle Debuskey |
-| Circle in the Square Press Representative | Susan L Schulman |
 | Producer | Circle in the Square |
-| circle in the square general press representative | Merle Debuskey |
-| circle in the square press representative | Susan L Schulman |
-| company manager | William Conn |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square General Press Representative | Merle Debuskey |
+| Circle in the Square Press Representative | Susan L Schulman |
 | Stage Manager | James Bernardi, Randall Brooks |
+| circle in the square general press representative | Merle Debuskey |
+| circle in the square press representative | Susan L Schulman |
+| company manager | William Conn |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 

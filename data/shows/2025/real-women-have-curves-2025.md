@@ -472,6 +472,12 @@ people:
       name: "Henry R. Muñoz III"
       person_id: "pbp-henryrmunoziii"
   crew:
+    - role: "Casting"
+      name: "X Casting"
+      person_id: "pbp-xcasting"
+    - role: "Casting"
+      name: "ARC"
+      person_id: "pbp-arc"
     - role: "Production Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -484,6 +490,39 @@ people:
     - role: "Production Props"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "General Manager"
+      name: "BJ Holt"
+      person_id: "8000"
+    - role: "Company Manager"
+      name: "Dave Harris"
+      person_id: "21407"
+    - role: "Assistant Company Manager"
+      name: "Jessica Sandler"
+      person_id: "pbp-jessicasandler"
+    - role: "General Press Representative"
+      name: "Rubenstein"
+      person_id: "pbp-rubenstein"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Nicole Suder"
+      person_id: "pbp-nicolesuder"
+    - role: "Press Representative"
+      name: "Marta Gryb"
+      person_id: "pbp-martagryb"
+    - role: "Hispanic Market Publicity"
+      name: "Creative Link"
+      person_id: "pbp-creativelink"
+    - role: "Press Representative"
+      name: "Blanca Lassalle"
+      person_id: "pbp-blancalassalle"
+    - role: "Press Representative"
+      name: "Lara Gallardo"
+      person_id: "pbp-laragallardo"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
   orchestra:
     - instrument: "Keyboard"
       performer: "Roberto Sinha"
@@ -1017,24 +1056,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
-| Assistant Company Manager | Jessica Sandler |
 | Associate Producer | Brett England |
-| Casting | ARC, X Casting |
 | Co-Producer | Alicia Menendez, Amy Wen/Denoff, Angélica Vale, Armstrong-Manocherian, Bob &amp; Alison Murchison, Catherine &amp; Michael T. Sheehan, Danielle Del, Emerald Drive, Erin &amp; Ramesh Narasimhan, Gerry &amp; Jared King, Gina Vernaci, HGH Productions, HarbourView, Henry R. Muñoz III, Independent Presenters Network, Ira &amp; Yael Kleinman, Ira Pittelman, Jaime Camil, Jayne Baron Sherman, Jeffrey A. Sine, John Gore Organization, Just+For+Laughs+Theatricals, Kari Nettles, Las Mujeres Garza, Lilli &amp; Jonathan Roth, Michael P. Kruke, Michael Valdes, Nederlander Presentations Inc, Peter May, Philip &amp; James DeCarlo-Schnepper, Próspero Teatro/La Gran Audiencia, Scott &amp; Debbie Klein, Spoke Media/Carlos Arana, Stacie and Steven Weisbrot, Stan Ponte, The Shubert Organization, Weller/Harney, Wes &amp; Elizabeth Riley |
-| Company Manager | Dave Harris |
 | Executive Producer | Alecia Parker |
-| General Manager | BJ Holt |
-| General Press Representative | Rubenstein |
-| Hispanic Market Publicity | Creative Link |
-| Press Representative | Amy Jacobs, Blanca Lassalle, Lara Gallardo, Marta Gryb, Nicole Suder |
 | Producer | Barry &amp; Fran Weissler, Jack Noseworthy |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Assistant Company Manager | Jessica Sandler |
 | Assistant Stage Manager | Alfredo Macias |
+| Casting | ARC, X Casting |
+| Company Manager | Dave Harris |
+| General Manager | BJ Holt |
+| General Press Representative | Rubenstein |
+| Hispanic Market Publicity | Creative Link |
+| Press Representative | Amy Jacobs, Blanca Lassalle, Lara Gallardo, Marta Gryb, Nicole Suder |
 | Production Props | Buist Bickley |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Kelly A Martindale |

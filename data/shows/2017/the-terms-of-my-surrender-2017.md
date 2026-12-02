@@ -191,12 +191,39 @@ people:
     - role: "Props & Set Dressing"
       name: "Faye Armon-Troncoso"
       person_id: "pbp-fayearmontroncoso"
+    - role: "Associate General Manager"
+      name: "Ron Gubin"
+      person_id: "95629"
+    - role: "Company Manager"
+      name: "Holly Sutton"
+      person_id: "47160"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Brendan Charles"
+      person_id: "pbp-brendancharles"
+    - role: "Press Representative"
+      name: "Collin Yarusso"
+      person_id: "pbp-collinyarusso"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Christopher Munnell"
       person_id: "pbp-christophermunnell"
     - role: "Stage Manager"
       name: "Jeff Siebert"
       person_id: "54224"
+    - role: "Press Representative"
+      name: "Haley DeLuca"
+      person_id: "pbp-haleydeluca"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -335,13 +362,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | Ron Gubin |
 | Associate Producer | Meghan O'Hara |
-| Company Manager | Holly Sutton |
 | Executive Producer | 101 Productions, Ltd. |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Brendan Charles, Collin Yarusso, Haley DeLuca, Rick Miramontez, Ryan Ratelle |
 | Producer | Carole Shorenstein Hays, IMG Original Content |
 | associate producer | Meghan O'Hara |
 | executive producer | Ltd. 101 Productions |
@@ -351,6 +373,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Ron Gubin |
+| Company Manager | Holly Sutton |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Brendan Charles, Collin Yarusso, Haley DeLuca, Rick Miramontez, Ryan Ratelle |
 | Production Stage Manager | Christopher Munnell, Lisa Iacucci |
 | Props & Set Dressing | Faye Armon-Troncoso |
 | Stage Manager | Christopher Munnell, Jeff Siebert |

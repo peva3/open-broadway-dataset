@@ -221,9 +221,18 @@ people:
       name: "Lyn Austin"
       person_id: "70353"
   crew:
+    - role: "company manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
     - role: "production stage manager"
       name: "Gerald O'Brien"
       person_id: "39920"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -233,6 +242,21 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "Company Manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Company Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -403,22 +427,22 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lyn Austin |
-| Casting | Terry Fay |
-| Company Manager | Arthur Waxman, Oscar E Olesen |
-| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Producer | Joel Schenker, Roger L Stevens |
 | associate producer | Lyn Austin |
-| casting | Terry Fay |
-| company manager | Arthur Waxman |
-| press representative | Seymour Krawitz |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | Arthur Waxman, Oscar E Olesen |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Gerald O'Brien |
 | Stage Manager | Wayne Carson |
+| casting | Terry Fay |
+| company manager | Arthur Waxman |
+| press representative | Seymour Krawitz |
 | production stage manager | Gerald O'Brien |
 | stage manager | Wayne Carson |
 

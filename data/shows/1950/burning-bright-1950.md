@@ -108,6 +108,21 @@ people:
     - role: "assistant stage manager"
       name: "Charles Summers"
       person_id: "17024"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "general press representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "company manager"
+      name: "Paul Groll"
+      person_id: "87651"
     - role: "stage manager"
       name: "Windsor Lewis"
       person_id: "111919"
@@ -117,6 +132,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Charles Summers"
       person_id: "17024"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Company Manager"
+      name: "Paul Groll"
+      person_id: "87651"
+    - role: "General Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -276,26 +306,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Company Manager | Paul Groll |
-| General Manager | Morris Jacobs |
-| General Press Representative | Michel Mok |
-| Press Representative | John L Toohey |
 | Producer | Oscar Hammerstein II, Richard Rodgers |
-| advertising | Lawrence Weiner |
-| company manager | Paul Groll |
-| general manager | Morris Jacobs |
-| general press representative | Michel Mok |
-| press representative | John L Toohey |
 | producer | Richard Rodgers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Charles Summers |
+| Company Manager | Paul Groll |
+| General Manager | Morris Jacobs |
+| General Press Representative | Michel Mok |
+| Press Representative | John L Toohey |
 | Stage Manager | Windsor Lewis |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Charles Summers |
+| company manager | Paul Groll |
+| general manager | Morris Jacobs |
+| general press representative | Michel Mok |
+| press representative | John L Toohey |
 | stage manager | Windsor Lewis |
 
 ## Orchestra

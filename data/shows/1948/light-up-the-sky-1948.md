@@ -171,9 +171,21 @@ people:
       name: "Bernard Hart"
       person_id: "9612"
   crew:
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "general press representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "company press representative"
+      name: "Dick Williams"
+      person_id: "23544"
     - role: "general stage manager"
       name: "Don Hershey"
       person_id: "23990"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "stage manager"
       name: "Terence Little"
       person_id: "103420"
@@ -183,6 +195,21 @@ people:
     - role: "Stage Manager"
       name: "Terence J. Little"
       person_id: "pbp-terencejlittle"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "General Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Company Press Representive"
+      name: "Dick Williams"
+      person_id: "23544"
+    - role: "Company Press Representative"
+      name: "Michael O'Shea"
+      person_id: "79027"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -415,24 +442,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Company Press Representative | Michael O'Shea |
-| Company Press Representive | Dick Williams |
-| General Manager | Al Goldin |
-| General Press Representative | Bill Doll |
 | Producer | Bernard Hart, Joseph M Hyman |
-| advertising | Lawrence Weiner |
-| company press representative | Dick Williams |
-| general manager | Al Goldin |
-| general press representative | Bill Doll |
 | producer | Joseph M Hyman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Press Representative | Michael O'Shea |
+| Company Press Representive | Dick Williams |
+| General Manager | Al Goldin |
+| General Press Representative | Bill Doll |
 | General Stage Manager | Don Hershey |
 | Stage Manager | Terence J. Little |
+| advertising | Lawrence Weiner |
+| company press representative | Dick Williams |
+| general manager | Al Goldin |
+| general press representative | Bill Doll |
 | general stage manager | Don Hershey |
 | stage manager | Terence Little |
 

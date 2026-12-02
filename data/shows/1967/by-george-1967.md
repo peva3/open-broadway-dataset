@@ -55,12 +55,18 @@ people:
       name: "Nicholas Vanoff, Ltd."
       person_id: "pbp-nicholasvanoffltd"
   crew:
+    - role: "press representative"
+      name: "Artie Solomon"
+      person_id: "7427"
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
     - role: "Production Stage Manager"
       name: "Paul Foley"
       person_id: "87606"
+    - role: "Press Representative"
+      name: "Arthur Solomon"
+      person_id: "7311"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -185,9 +191,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Arthur Solomon |
 | Producer | Arthur Cantor, Nicholas Vanoff, Ltd. |
-| press representative | Artie Solomon |
 | producer | Ltd. Nicholas Vanoff |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -195,7 +199,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Arthur Solomon |
 | Production Stage Manager | Paul Foley |
+| press representative | Artie Solomon |
 | production stage manager | Paul A Foley |
 
 ## Orchestra

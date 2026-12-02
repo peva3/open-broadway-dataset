@@ -499,12 +499,30 @@ people:
       name: "Byron Goldman"
       person_id: "13634"
   crew:
+    - role: "press representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
     - role: "stage manager"
       name: "Bruce W Stark"
       person_id: "13259"
+    - role: "press assistant"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "company manager"
+      name: "Ken Myers"
+      person_id: "63203"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
     - role: "production stage manager"
       name: "Peter Stern"
       person_id: "89438"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
     - role: "Production Stage Manager"
       name: "Peter Stern"
       person_id: "89438"
@@ -514,6 +532,24 @@ people:
     - role: "Stage Manager"
       name: "Lee Murray"
       person_id: "65687"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Company Manager"
+      name: "Ken Myers"
+      person_id: "63203"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "Press Assistant"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -927,19 +963,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones |
-| Company Manager | Ken Myers |
-| General Manager | Ralph Roseman |
-| General Press Representative | Max Eisen |
-| Press Assistant | Judy Jacksina |
-| Press Representative | Barbara Glenn |
 | Producer | Byron Goldman, Max Brown |
-| advertising | Mike Mones |
-| company manager | Ken Myers |
-| general manager | Ralph Roseman |
-| general press representative | Max Eisen |
-| press assistant | Judy Jacksina |
-| press representative | Barbara Glenn |
 | producer | Byron Goldman |
 | producer (in association with) | Stone Widney |
 
@@ -947,8 +971,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones |
+| Company Manager | Ken Myers |
+| General Manager | Ralph Roseman |
+| General Press Representative | Max Eisen |
+| Press Assistant | Judy Jacksina |
+| Press Representative | Barbara Glenn |
 | Production Stage Manager | Peter Stern |
 | Stage Manager | Bruce W Stark, Lee Murray |
+| advertising | Mike Mones |
+| company manager | Ken Myers |
+| general manager | Ralph Roseman |
+| general press representative | Max Eisen |
+| press assistant | Judy Jacksina |
+| press representative | Barbara Glenn |
 | production stage manager | Peter Stern |
 | stage manager | Bruce W Stark |
 

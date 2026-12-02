@@ -308,15 +308,30 @@ people:
     - role: "production stage manager"
       name: "Edward McHugh"
       person_id: "28128"
+    - role: "general manager"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
     - role: "assistant stage manager"
       name: "Marcel Dill"
       person_id: "72076"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Production Stage Manager"
       name: "Edward McHugh"
       person_id: "28128"
     - role: "Assistant Stage Manager"
       name: "Marcel Dill"
       person_id: "72076"
+    - role: "General Manager"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -520,19 +535,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Kermit Bloomgarden |
-| Press Representative | Richard Maney, Ted Goldsmith |
 | Producer | Herman Shumlin |
-| general manager | Kermit Bloomgarden |
-| press representative | Richard Maney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Marcel Dill |
+| General Manager | Kermit Bloomgarden |
+| Press Representative | Richard Maney, Ted Goldsmith |
 | Production Stage Manager | Edward McHugh |
 | assistant stage manager | Marcel Dill |
+| general manager | Kermit Bloomgarden |
+| press representative | Richard Maney |
 | production stage manager | Edward McHugh |
 
 ## Orchestra

@@ -510,18 +510,36 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "James Mountcastle"
       person_id: "51947"
+    - role: "company manager"
+      name: "Jean Haring"
+      person_id: "53582"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "roundabout general manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
     - role: "Production Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
     - role: "Stage Manager"
       name: "James Mountcastle"
       person_id: "51947"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Jean Haring"
+      person_id: "53582"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
   orchestra:
     - instrument: "bass"
       performer: "Brian Cassier"
@@ -881,22 +899,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Jean Haring |
-| Press Representative | Aperture Public Relations |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| company manager | Jean Haring |
-| press representative | Boneau  Bryan Brown |
 | producer | Roundabout Theatre Company |
-| roundabout general manager | Sydney Davolos |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jean Haring |
+| Press Representative | Aperture Public Relations |
 | Production Stage Manager | Peter Hanson |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | James Mountcastle |
+| company manager | Jean Haring |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Peter Hanson |
+| roundabout general manager | Sydney Davolos |
 | stage manager | James Mountcastle |
 
 ## Orchestra

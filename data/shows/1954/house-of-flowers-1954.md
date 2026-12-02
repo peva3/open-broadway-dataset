@@ -543,12 +543,27 @@ people:
       name: "Arnold Saint Subber"
       person_id: "6740"
   crew:
+    - role: "press representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "general press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
     - role: "stage manager"
       name: "John Scott"
       person_id: "58522"
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "casting consultant"
+      name: "Monte Kay"
+      person_id: "81738"
+    - role: "press assistant"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "Production Stage Manager"
       name: "Lucia Victor"
       person_id: "69772"
@@ -558,6 +573,24 @@ people:
     - role: "Stage Manager"
       name: "John Scott"
       person_id: "58522"
+    - role: "Casting Consultant"
+      name: "Monte Kay"
+      person_id: "81738"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "General Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Press Assistant"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Advertising Consultant"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -787,25 +820,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arnold Saint Subber |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising Consultant | Ingram Ash |
 | Casting Consultant | Monte Kay |
 | General Manager | C Edwin Knill |
 | General Press Representative | Dorothy Ross |
 | Press Assistant | Shirley Herz |
 | Press Representative | Betty Lee Hunt |
-| Producer | Arnold Saint Subber |
+| Production Stage Manager | Lucia Victor |
+| Stage Manager | John Barry Ryan, John Scott |
 | casting consultant | Monte Kay |
 | general manager | C Edwin Knill |
 | general press representative | Dorothy Ross |
 | press assistant | Shirley Herz |
 | press representative | Betty Lee Hunt |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Lucia Victor |
-| Stage Manager | John Barry Ryan, John Scott |
 | production stage manager | Lucia Victor |
 | stage manager | John Scott |
 

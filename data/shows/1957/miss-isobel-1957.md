@@ -159,12 +159,24 @@ people:
     - role: "production stage manager"
       name: "Morty Halpern"
       person_id: "81961"
+    - role: "press representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
     - role: "stage manager"
       name: "William Krot"
       person_id: "111014"
     - role: "Stage Manager"
       name: "William Krot"
       person_id: "111014"
+    - role: "General Manager"
+      name: "Leon Spachner"
+      person_id: "66276"
+    - role: "Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -330,17 +342,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Leon Spachner |
-| Press Representative | Samuel J Friedman, Shirley Herz |
 | Producer | John Roberts, Leonard Sillman |
-| press representative | Samuel J Friedman |
 | producer | Leonard Sillman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Leon Spachner |
+| Press Representative | Samuel J Friedman, Shirley Herz |
 | Stage Manager | William Krot |
+| press representative | Samuel J Friedman |
 | production stage manager | Morty Halpern |
 | stage manager | William Krot |
 

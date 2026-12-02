@@ -359,15 +359,27 @@ people:
     - role: "assistant stage manager"
       name: "Jack Williams"
       person_id: "50756"
+    - role: "general press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
     - role: "stage manager"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - role: "company manager"
+      name: "William G Norton"
+      person_id: "110652"
     - role: "Stage Manager"
       name: "Robert B Sinclair"
       person_id: "93721"
     - role: "Assistant Stage Manager"
       name: "Jack Williams"
       person_id: "90513"
+    - role: "Company Manager"
+      name: "William G Norton"
+      person_id: "110652"
+    - role: "General Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -552,19 +564,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William G Norton |
-| General Press Representative | John Peter Toohey |
 | Producer | Sam H Harris |
-| company manager | William G Norton |
-| general press representative | John Peter Toohey |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jack Williams |
+| Company Manager | William G Norton |
+| General Press Representative | John Peter Toohey |
 | Stage Manager | Robert B Sinclair |
 | assistant stage manager | Jack Williams |
+| company manager | William G Norton |
+| general press representative | John Peter Toohey |
 | stage manager | Robert B Sinclair |
 
 ## Orchestra

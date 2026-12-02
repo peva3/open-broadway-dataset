@@ -214,12 +214,27 @@ people:
       name: "Moe Septee"
       person_id: "81460"
   crew:
+    - role: "company manager"
+      name: "Abby Evans"
+      person_id: "534"
     - role: "production stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
     - role: "stage manager"
       name: "Greta Minsky"
       person_id: "42049"
+    - role: "advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "press representative"
+      name: "Madelon Rosen Solomon"
+      person_id: "71379"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "production manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -232,6 +247,21 @@ people:
     - role: "Stage Manager"
       name: "Greta Minsky"
       person_id: "42049"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Company Manager"
+      name: "Abby Evans"
+      person_id: "534"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Madelon Rosen Solomon"
+      person_id: "71379"
+    - role: "Advertising"
+      name: "LeDonne &amp; Wilner"
+      person_id: "pbp-ledonneampwilner"
   orchestra:
     - instrument: "keyboards"
       performer: "Alkiviades Steriopoulos"
@@ -574,17 +604,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
-| Company Manager | Abby Evans |
-| General Manager | Leonard Soloway |
-| General Press Representative | Max Eisen |
-| Press Representative | Madelon Rosen Solomon |
 | Producer | Moe Septee |
-| advertising | LeDonne  Wilner |
-| company manager | Abby Evans |
-| general manager | Leonard Soloway |
-| general press representative | Max Eisen |
-| press representative | Madelon Rosen Solomon |
 | producer | Moe Septee |
 | producer (in association with) | Moishe Rosenfeld |
 
@@ -592,9 +612,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| Company Manager | Abby Evans |
+| General Manager | Leonard Soloway |
+| General Press Representative | Max Eisen |
+| Press Representative | Madelon Rosen Solomon |
 | Production Manager | Peter Lawrence |
 | Production Stage Manager | Charles Blackwell |
 | Stage Manager | Greta Minsky |
+| advertising | LeDonne  Wilner |
+| company manager | Abby Evans |
+| general manager | Leonard Soloway |
+| general press representative | Max Eisen |
+| press representative | Madelon Rosen Solomon |
 | production manager | Peter Lawrence |
 | production stage manager | Charles Blackwell |
 | stage manager | Greta Minsky |

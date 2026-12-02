@@ -788,6 +788,9 @@ people:
     - role: "stage manager"
       name: "James C Wicker"
       person_id: "51297"
+    - role: "general manager"
+      name: "John Yorke"
+      person_id: "58876"
     - role: "production stage manager"
       name: "Robert Calley"
       person_id: "93844"
@@ -800,6 +803,9 @@ people:
     - role: "Stage Manager"
       name: "Jules Racine"
       person_id: "60884"
+    - role: "General Manager"
+      name: "John Yorke"
+      person_id: "58876"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1176,16 +1182,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | John Yorke |
 | Producer | Cheryl Crawford |
-| general manager | John Yorke |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | John Yorke |
 | Production Stage Manager | Robert Calley |
 | Stage Manager | James C Wicker, Jules Racine |
+| general manager | John Yorke |
 | production stage manager | Robert Calley |
 | stage manager | James C Wicker |
 

@@ -286,6 +286,9 @@ people:
       name: "William Hammerstein"
       person_id: "110796"
   crew:
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "stage manager"
       name: "Bernard Pollock"
       person_id: "9667"
@@ -298,6 +301,9 @@ people:
     - role: "Stage Manager"
       name: "Bernard Pollock"
       person_id: "9667"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -452,17 +458,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Abner D Klipstein |
 | Producer | Michael Ellis, William Hammerstein |
-| press representative | Abner D Klipstein |
 | producer | William Hammerstein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Abner D Klipstein |
 | Production Stage Manager | Leonard Patrick |
 | Stage Manager | Bernard Pollock |
+| press representative | Abner D Klipstein |
 | production stage manager | Leonard Patrick |
 | stage manager | Bernard Pollock |
 

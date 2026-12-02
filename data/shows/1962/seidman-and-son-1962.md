@@ -303,6 +303,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alfred Leberfeld"
       person_id: "3001"
+    - role: "Company Manager"
+      name: "Robert Alex Baron"
+      person_id: "93681"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "General Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -467,8 +476,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Elliot Martin |
-| Company Manager | Robert Alex Baron |
-| General Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | Joel Schenker, Michael Kanin, The Theatre Guild |
 | producer | Joel W Schenker |
 
@@ -477,6 +484,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Alfred Leberfeld |
+| Company Manager | Robert Alex Baron |
+| General Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Production Stage Manager | Karl Nielsen |
 | Stage Manager | Loy Nilson |
 

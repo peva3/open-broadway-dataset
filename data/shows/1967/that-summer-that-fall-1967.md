@@ -167,6 +167,12 @@ people:
     - role: "Production Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "General Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "General Press Representative"
+      name: "Marvin Kohn"
+      person_id: "75471"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -321,7 +327,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Marvin Kohn, Samuel J Friedman |
 | Producer | Edgar Lansbury |
 | producer | Edgar Lansbury |
 | producer (in association with) | Inc. Tdj Prods |
@@ -330,6 +335,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Marvin Kohn, Samuel J Friedman |
 | Production Stage Manager | Del Hughes |
 | production stage manager | Del Hughes |
 

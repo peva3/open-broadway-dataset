@@ -112,6 +112,12 @@ people:
       name: "Thomas Hammond"
       person_id: "104516"
   crew:
+    - role: "general manager"
+      name: "Joseph Moss"
+      person_id: "59869"
+    - role: "press representative"
+      name: "Maurice Turet"
+      person_id: "77242"
     - role: "stage manager"
       name: "Robert Woods"
       person_id: "95014"
@@ -124,6 +130,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Roger Boxill"
       person_id: "95356"
+    - role: "General Manager"
+      name: "Joseph Moss"
+      person_id: "59869"
+    - role: "Press Representative"
+      name: "Maurice Turet"
+      person_id: "77242"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -278,11 +290,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Joseph Moss |
-| Press Representative | Maurice Turet |
 | Producer | Thomas Hammond |
-| general manager | Joseph Moss |
-| press representative | Maurice Turet |
 | producer | Thomas Hammond |
 
 ## Stage Crew
@@ -290,8 +298,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Roger Boxill |
+| General Manager | Joseph Moss |
+| Press Representative | Maurice Turet |
 | Stage Manager | Robert Woods |
 | assistant stage manager | Roger Boxill |
+| general manager | Joseph Moss |
+| press representative | Maurice Turet |
 | stage manager | Robert Woods |
 
 ## Orchestra

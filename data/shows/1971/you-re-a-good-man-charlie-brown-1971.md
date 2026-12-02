@@ -179,9 +179,18 @@ people:
     - role: "stage manager"
       name: "Barbara Tuttle"
       person_id: "8406"
+    - role: "press representative"
+      name: "Warren Pincus"
+      person_id: "109544"
     - role: "Stage Manager"
       name: "Barbara Tuttle"
       person_id: "8406"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Warren Pincus"
+      person_id: "109544"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -330,17 +339,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Warren Lockhart |
-| Press Representative | Max Eisen, Warren Pincus |
 | Producer | Arthur Whitelaw, Gene Persson |
 | associate producer | Warren Lockhart |
-| press representative | Warren Pincus |
 | producer | Arthur Whitelaw |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Max Eisen, Warren Pincus |
 | Stage Manager | Barbara Tuttle |
+| press representative | Warren Pincus |
 | stage manager | Barbara Tuttle |
 
 ## Orchestra

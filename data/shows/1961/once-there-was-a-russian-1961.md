@@ -218,6 +218,9 @@ people:
       name: "Dick Randall"
       person_id: "pbp-dickrandall"
   crew:
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "stage manager"
       name: "Leon Gersten"
       person_id: "66210"
@@ -230,6 +233,9 @@ people:
     - role: "Stage Manager"
       name: "Leon Gersten"
       person_id: "66210"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -372,9 +378,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson |
 | Producer | Dick Randall, Kenneth Schwartz, Leonard Key, Mel Howard, Morton Segal |
-| press representative | Harvey B Sabinson |
 | producer | Morton Segal |
 | producer (in association with) | Justin Sturm |
 
@@ -382,8 +386,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson |
 | Production Stage Manager | Walter Neal |
 | Stage Manager | Leon Gersten |
+| press representative | Harvey B Sabinson |
 | production stage manager | Walter Neal |
 | stage manager | Leon Gersten |
 

@@ -485,15 +485,42 @@ people:
       name: "Rosemarie Tichler"
       person_id: "96268"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "company manager"
+      name: "Charles Underhill"
+      person_id: "17069"
     - role: "production stage manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
+    - role: "nysf casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "assistant company manager"
+      name: "Karl Baudendistel"
+      person_id: "61878"
     - role: "assistant stage manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "nysf general manager"
+      name: "Michael Hurst"
+      person_id: "78782"
     - role: "stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "associate general manager"
+      name: "Ron Gubin"
+      person_id: "95629"
+    - role: "marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
+    - role: "nysf press representative"
+      name: "Thomas V Naro"
+      person_id: "104787"
     - role: "Production Stage Manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
@@ -503,6 +530,60 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "NYSF Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "NYSF Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "NYSF General Manager"
+      name: "Michael Hurst"
+      person_id: "78782"
+    - role: "Associate General Manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "Associate General Manager"
+      name: "Ron Gubin"
+      person_id: "95629"
+    - role: "Assistant to the General Managers"
+      name: "Gregg Arst"
+      person_id: "41927"
+    - role: "Assistant to the General Managers"
+      name: "Todd Shotz"
+      person_id: "105252"
+    - role: "Company Manager"
+      name: "Charles Underhill"
+      person_id: "17069"
+    - role: "Assistant Company Manager"
+      name: "Karl Baudendistel"
+      person_id: "61878"
+    - role: "NYSF Press Representative"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "NYSF Press Representative"
+      name: "Thomas V Naro"
+      person_id: "104787"
+    - role: "Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Andy Shearer"
+      person_id: "4905"
+    - role: "Marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "bass"
       performer: "Benjamin Franklin Brown"
@@ -1060,41 +1141,41 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Karl Baudendistel |
-| Assistant to the General Managers | Gregg Arst, Todd Shotz |
-| Associate General Manager | David Auster, Ron Gubin |
-| Company Manager | Charles Underhill |
-| General Manager | 101 Productions, Ltd. |
-| Marketing | The Karpel Group |
 | NYSF Artistic Producer | Rosemarie Tichler |
 | NYSF Associate Producer | Wiley Hausam |
-| NYSF Casting | Heidi Griffiths, Jordan Thaler |
-| NYSF General Manager | Michael Hurst |
-| NYSF Press Representative | Carol R Fineman, Thomas V Naro |
-| Press Representative | Andy Shearer, Barlow Hartman, John Barlow, Michael Hartman |
 | Producer | Anita Waxman, Elizabeth Williams, George C Wolfe, Paramount Pictures Corporation, Roger Berlind, Scott Rudin, The Joseph Papp Public Theater / New York Shakespeare Festival |
-| assistant company manager | Karl Baudendistel |
-| associate general manager | Ron Gubin |
-| company manager | Charles Underhill |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | The Karpel Group |
 | nysf artistic producer | Rosemarie Tichler |
 | nysf associate producer | Wiley Hausam |
-| nysf casting | Jordan Thaler |
-| nysf general manager | Michael Hurst |
-| nysf press representative | Thomas V Naro |
-| press representative | Barlow Hartman Public Relations |
 | producer | Elizabeth Williams |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Karl Baudendistel |
 | Assistant Stage Manager | Lisa Dawn Cave |
+| Assistant to the General Managers | Gregg Arst, Todd Shotz |
+| Associate General Manager | David Auster, Ron Gubin |
+| Company Manager | Charles Underhill |
+| General Manager | 101 Productions, Ltd. |
+| Marketing | The Karpel Group |
+| NYSF Casting | Heidi Griffiths, Jordan Thaler |
+| NYSF General Manager | Michael Hurst |
+| NYSF Press Representative | Carol R Fineman, Thomas V Naro |
+| Press Representative | Andy Shearer, Barlow Hartman, John Barlow, Michael Hartman |
 | Production Stage Manager | Gwendolyn M Gilliam |
 | Stage Manager | Rick Steiger |
+| assistant company manager | Karl Baudendistel |
 | assistant stage manager | Lisa Dawn Cave |
+| associate general manager | Ron Gubin |
+| company manager | Charles Underhill |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | The Karpel Group |
+| nysf casting | Jordan Thaler |
+| nysf general manager | Michael Hurst |
+| nysf press representative | Thomas V Naro |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Gwendolyn M Gilliam |
 | stage manager | Rick Steiger |
 

@@ -4,6 +4,11 @@ The source has ~3,000 free-text role names ("violin 2/mandolin", "director
 (staging)", "press representative"). Classification is ordered and keyword
 based; unknown roles fall through to "other" and are counted so gaps are
 visible rather than silently dropped.
+
+House and business staff (general manager, company manager, press, casting,
+advertising) classify as `crew`, not `production`: the renderer keeps only
+producer rows from the production department, so filing them there made them
+invisible in the data files.
 """
 
 from __future__ import annotations
@@ -30,15 +35,14 @@ _ORDERED_RULES: tuple[tuple[str, tuple[str, ...]], ...] = (
         "designer", "scenic design", "costume design", "lighting design",
         "sound design", "projection", "wig", "hair", "make-up", "makeup",
     )),
-    ("production", (
-        "producer", "general manager", "company manager", "press", "publicity",
-        "casting", "marketing", "advertising", "managing director", "business",
-    )),
+    ("production", ("producer",)),
     ("crew", (
         "stage manager", "technical director", "stagehand", "carpenter", "electrician",
         "wardrobe", "dresser", "props", "properties", "flyman", "automation",
         "house manager", "production manager", "assistant stage manager",
-        "superintendent",
+        "superintendent", "general manager", "company manager", "press",
+        "publicity", "casting", "marketing", "advertising", "managing director",
+        "business",
     )),
 )
 

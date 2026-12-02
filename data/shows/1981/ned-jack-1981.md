@@ -172,18 +172,51 @@ people:
       name: "Axbell Productions, Inc."
       person_id: "pbp-axbellproductionsinc"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "stage manager"
       name: "Buzz Cohen"
       person_id: "13614"
+    - role: "general manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
     - role: "production stage manager"
       name: "Richard Elkow"
       person_id: "92689"
+    - role: "press associate"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Production Stage Manager"
       name: "Richard Elkow"
       person_id: "92689"
     - role: "Stage Manager"
       name: "Buzz Cohen"
       person_id: "13614"
+    - role: "General Manager"
+      name: "Joseph P. Harris Associates"
+      person_id: "pbp-josephpharrisassociates"
+    - role: "General Manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "General Manager"
+      name: "Steven E Goldstein"
+      person_id: "101640"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Associate"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Press Associate"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -324,23 +357,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| General Manager | Joseph P. Harris Associates, Peter T Kulok, Steven E Goldstein |
-| General Press Representative | Shirley+Herz+Associates |
-| Press Associate | Peter Cromarty, Sam Rudy |
 | Producer | All Starr Productions, Inc., Axbell Productions, Inc., Ken Marsolais, Martin Markinson |
-| advertising | Ash  LeDonne |
-| general manager | Peter T Kulok |
-| general press representative | Shirley+Herz+Associates |
-| press associate | Sam Rudy |
 | producer | Ken Marsolais |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| General Manager | Joseph P. Harris Associates, Peter T Kulok, Steven E Goldstein |
+| General Press Representative | Shirley+Herz+Associates |
+| Press Associate | Peter Cromarty, Sam Rudy |
 | Production Stage Manager | Richard Elkow |
 | Stage Manager | Buzz Cohen |
+| advertising | Ash  LeDonne |
+| general manager | Peter T Kulok |
+| general press representative | Shirley+Herz+Associates |
+| press associate | Sam Rudy |
 | production stage manager | Richard Elkow |
 | stage manager | Buzz Cohen |
 

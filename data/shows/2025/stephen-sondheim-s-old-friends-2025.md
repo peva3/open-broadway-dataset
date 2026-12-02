@@ -319,6 +319,18 @@ people:
       name: "Foresight Theatrical"
       person_id: "34423"
   crew:
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Tara Rubin"
+      person_id: "103088"
+    - role: "Casting"
+      name: "Xavier Rubiano"
+      person_id: "pbp-xavierrubiano"
+    - role: "Casting"
+      name: "Peter Van Dam"
+      person_id: "pbp-petervandam"
     - role: "Production Stage Manager"
       name: "David Lober"
       person_id: "22000"
@@ -328,6 +340,30 @@ people:
     - role: "Stage Manager"
       name: "Anna Belle Gilbert"
       person_id: "pbp-annabellegilbert"
+    - role: "General Manager, Manhattan Theatre Club"
+      name: "Robert Carroll"
+      person_id: "93858"
+    - role: "Associate General Manager"
+      name: "Gilbert Medina"
+      person_id: "pbp-gilbertmedina"
+    - role: "Company Manager"
+      name: "Lady del Castillo"
+      person_id: "pbp-ladydelcastillo"
+    - role: "General Press Representative"
+      name: "The Press Room"
+      person_id: "pbp-thepressroom"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Chief Marketing Officer, Manhattan Theatre Club"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
   orchestra:
     - instrument: "Keyboard"
       performer: "Brett Rowe"
@@ -714,22 +750,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | Gilbert Medina |
-| Casting | Peter Van Dam, Tara Rubin, The TRC Company, Xavier Rubiano |
-| Chief Marketing Officer, Manhattan Theatre Club | Debra Waxman Pilla |
-| Company Manager | Lady del Castillo |
 | Executive Producer Emeritus, Manhattan Theatre Club | Barry Grove |
 | Executive Producer on behalf of CMI & Daryl Roth | Foresight Theatrical |
-| General Manager, Manhattan Theatre Club | Robert Carroll |
-| General Press Representative | The Press Room |
-| Press Representative | Jim Byk, Shane Marshall Brown |
 | Producer | Cameron Mackintosh, Daryl Roth, Manhattan+Theatre+Club |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Gilbert Medina |
+| Casting | Peter Van Dam, Tara Rubin, The TRC Company, Xavier Rubiano |
+| Chief Marketing Officer, Manhattan Theatre Club | Debra Waxman Pilla |
+| Company Manager | Lady del Castillo |
+| General Manager, Manhattan Theatre Club | Robert Carroll |
+| General Press Representative | The Press Room |
+| Press Representative | Jim Byk, Shane Marshall Brown |
 | Production Stage Manager | David Lober |
 | Stage Manager | Anna Belle Gilbert, Michelle Blair |
 

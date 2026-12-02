@@ -205,9 +205,15 @@ people:
     - role: "stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
     - role: "Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -357,16 +363,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Joseph Harris |
 | Producer | The American National Theatre and Academy |
-| general manager | Joseph Harris |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Joseph Harris |
 | Stage Manager | James S Gelb |
+| general manager | Joseph Harris |
 | stage manager | James Gelb |
 
 ## Orchestra

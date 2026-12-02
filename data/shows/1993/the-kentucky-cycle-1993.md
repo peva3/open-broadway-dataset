@@ -456,9 +456,24 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Alexander Holt"
+      person_id: "2640"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "production stage manager"
       name: "Joan Toggenburger"
       person_id: "56041"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "stage manager"
       name: "Tracy Crum"
       person_id: "106066"
@@ -468,6 +483,21 @@ people:
     - role: "Stage Manager"
       name: "Tracy Crum"
       person_id: "106066"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "Alexander Holt"
+      person_id: "2640"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -736,17 +766,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Pat McCorkle |
-| Company Manager | Alexander Holt |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Annette Niemtzow, Center Theatre Group, David Richenthal, Gene R. Korf, Intiman Theatre, Jennifer Manocherian, Roger L Stevens, The John F. Kennedy Center for the Performing Arts |
-| advertising | Inc. Serino Coyne |
-| casting | Pat McCorkle |
-| company manager | Alexander Holt |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Jeffrey Richards Associates |
 | producer | Roger L Stevens |
 | producer (in association with) | Benjamin Mordecai |
 
@@ -754,8 +774,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Pat McCorkle |
+| Company Manager | Alexander Holt |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Joan Toggenburger |
 | Stage Manager | Tracy Crum |
+| advertising | Inc. Serino Coyne |
+| casting | Pat McCorkle |
+| company manager | Alexander Holt |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Joan Toggenburger |
 | stage manager | Tracy Crum |
 

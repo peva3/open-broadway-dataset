@@ -689,6 +689,15 @@ people:
     - role: "Stage Manager"
       name: "Sammy Lambert"
       person_id: "98280"
+    - role: "General Manager"
+      name: "James Colligan"
+      person_id: "51346"
+    - role: "Press Representative"
+      name: "Mort Nathanson"
+      person_id: "81904"
+    - role: "Press Representative"
+      name: "Mary March"
+      person_id: "76056"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -915,14 +924,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | James Colligan |
-| Press Representative | Mary March, Mort Nathanson |
 | Producer | Michael Todd |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | James Colligan |
+| Press Representative | Mary March, Mort Nathanson |
 | Stage Manager | Sammy Lambert |
 
 ## Orchestra

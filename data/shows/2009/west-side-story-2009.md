@@ -924,6 +924,21 @@ people:
       name: "LAMS Productions, Inc."
       person_id: "pbp-lamsproductionsinc"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "general press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "assistant company manager"
+      name: "Erica Ezold"
+      person_id: "31296"
+    - role: "company manager"
+      name: "James Lawson"
+      person_id: "51792"
     - role: "assistant stage manager"
       name: "Jason Brouillard"
       person_id: "53109"
@@ -933,6 +948,15 @@ people:
     - role: "stage manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "press representative"
+      name: "Matt Shea"
+      person_id: "76628"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "marketing"
+      name: "Scott A Moore"
+      person_id: "98924"
     - role: "Production Stage Manager"
       name: "Joshua Halperin"
       person_id: "60355"
@@ -942,6 +966,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "Casting"
+      name: "Paul Hardt"
+      person_id: "pbp-paulhardt"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "James Lawson"
+      person_id: "51792"
+    - role: "Assistant Company Manager"
+      name: "Erica Ezold"
+      person_id: "31296"
+    - role: "Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Matt Shea"
+      person_id: "76628"
+    - role: "Marketing"
+      name: "Scott A Moore"
+      person_id: "98924"
+    - role: "Advertising/Website Design"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Alyssa Hart"
+      person_id: "pbp-alyssahart"
   orchestra:
     - instrument: "bass"
       performer: "Bill Sloat"
@@ -2276,34 +2342,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Website Design | SpotCo |
-| Assistant Company Manager | Erica Ezold |
 | Associate Producer | LAMS Productions, Inc. |
-| Casting | Amy Schecter, Paul Hardt, Stuart Howard |
-| Company Manager | James Lawson |
-| General Manager | The Charlotte Wilcox Company |
-| Marketing | Scott A Moore |
-| Press Representative | Alyssa Hart, Barlow Hartman, John Barlow, Matt Shea, Michael Hartman, Wayne Wolfe |
 | Producer | Broadway+Across+America, Freddy De Mann, Hal Luftig, James L Nederlander, Jeffrey Seller, Jill Furman, Kevin McCollum, Robyn Goodman, Roy Furman, Roy Miller, Sander Jacobs, Terry Allen Kramer, Walter Grossman, Weinstein Live Entertainment |
-| advertising | Inc. Spotco |
-| assistant company manager | Erica Ezold |
 | associate producer | LAMS Entertainment |
-| casting | Amy Schecter |
-| company manager | James Lawson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Barlow Hartman Public Relations |
-| marketing | Scott A Moore |
-| press representative | Matt Shea |
 | producer | Jeffrey Seller |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising/Website Design | SpotCo |
+| Assistant Company Manager | Erica Ezold |
 | Assistant Stage Manager | Jason Brouillard |
+| Casting | Amy Schecter, Paul Hardt, Stuart Howard |
+| Company Manager | James Lawson |
+| General Manager | The Charlotte Wilcox Company |
+| Marketing | Scott A Moore |
+| Press Representative | Alyssa Hart, Barlow Hartman, John Barlow, Matt Shea, Michael Hartman, Wayne Wolfe |
 | Production Stage Manager | Joshua Halperin |
 | Stage Manager | Lisa Dawn Cave |
+| advertising | Inc. Spotco |
+| assistant company manager | Erica Ezold |
 | assistant stage manager | Jason Brouillard |
+| casting | Amy Schecter |
+| company manager | James Lawson |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Barlow Hartman Public Relations |
+| marketing | Scott A Moore |
+| press representative | Matt Shea |
 | production stage manager | Joshua Halperin |
 | stage manager | Lisa Dawn Cave |
 

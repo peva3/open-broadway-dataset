@@ -524,6 +524,18 @@ people:
       name: "Warner Brothers Theatre Ventures"
       person_id: "pbp-warnerbrotherstheatreventures"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate general manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "general manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "production stage manager"
       name: "Bonnie L Becker"
       person_id: "12426"
@@ -533,6 +545,21 @@ people:
     - role: "assistant stage manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "associate company manager"
+      name: "Maria Mazza"
+      person_id: "73119"
+    - role: "casting"
+      name: "Mark Brandon"
+      person_id: "74591"
+    - role: "company manager"
+      name: "Mark D Shacket"
+      person_id: "74606"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "website design/online marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
@@ -542,6 +569,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Mark Brandon"
+      person_id: "74591"
+    - role: "Associate General Manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Company Manager"
+      name: "Mark Shacket"
+      person_id: "pbp-markshacket"
+    - role: "Associate Company Manager"
+      name: "Maria Mazza"
+      person_id: "73119"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Website Design/Online Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "bass"
       performer: "Brian Hamm"
@@ -996,7 +1062,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Warner Brothers Theatre Ventures |
+| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
+| Assistant Stage Manager | Kimberly Russell |
 | Associate Company Manager | Maria Mazza |
 | Associate General Manager | Aaron Lustbader |
 | Casting | Jay Binder, Mark Brandon |
@@ -1004,9 +1078,11 @@ No guest appearances recorded.
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
 | Press Representative | Andy Snyder, John Barlow, Michael Hartman, Wayne Wolfe |
-| Producer | Warner Brothers Theatre Ventures |
+| Production Stage Manager | Bonnie L Becker |
+| Stage Manager | J Philip Bassett |
 | Website Design/Online Marketing | Situation Interactive |
 | advertising | Inc. Spotco |
+| assistant stage manager | Kimberly Russell |
 | associate company manager | Maria Mazza |
 | associate general manager | Aaron Lustbader |
 | casting | Mark Brandon |
@@ -1014,19 +1090,9 @@ No guest appearances recorded.
 | general manager | Allan Williams |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barlow Hartman Public Relations |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| website design/online marketing | Situation Marketing |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Kimberly Russell |
-| Production Stage Manager | Bonnie L Becker |
-| Stage Manager | J Philip Bassett |
-| assistant stage manager | Kimberly Russell |
 | production stage manager | Bonnie L Becker |
 | stage manager | J Philip Bassett |
+| website design/online marketing | Situation Marketing |
 
 ## Orchestra
 

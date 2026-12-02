@@ -123,21 +123,42 @@ people:
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
   crew:
+    - role: "associate press representative"
+      name: "Anthony Buttitta"
+      person_id: "6139"
+    - role: "press representative"
+      name: "Jean Dalrymple"
+      person_id: "53503"
     - role: "assistant stage manager"
       name: "Mary Dickson"
       person_id: "75702"
+    - role: "general manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
     - role: "Stage Manager"
       name: "William Richardson"
       person_id: "111392"
     - role: "Assistant Stage Manager"
       name: "Mary Dickson"
       person_id: "75702"
+    - role: "General Manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
+    - role: "Press Representative"
+      name: "Jean Dalrymple"
+      person_id: "53503"
+    - role: "Associate Press Representative"
+      name: "Anthony Buttitta"
+      person_id: "6139"
     - role: "Stage Manager"
       name: "Edwin Gordon"
       person_id: "28489"
     - role: "Assistant Stage Manager"
       name: "Eileen Heckart"
       person_id: "28759"
+    - role: "Press Representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -285,13 +306,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Anthony Buttitta |
-| General Manager | Samuel H Schwartz |
-| Press Representative | Jean Dalrymple, Phillip Bloom |
 | Producer | Alfred De Liagre, Jr. |
-| associate press representative | Anthony Buttitta |
-| general manager | Samuel H Schwartz |
-| press representative | Jean Dalrymple |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -299,8 +314,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Eileen Heckart, Mary Dickson |
+| Associate Press Representative | Anthony Buttitta |
+| General Manager | Samuel H Schwartz |
+| Press Representative | Jean Dalrymple, Phillip Bloom |
 | Stage Manager | Edwin Gordon, William Richardson |
 | assistant stage manager | Mary Dickson |
+| associate press representative | Anthony Buttitta |
+| general manager | Samuel H Schwartz |
+| press representative | Jean Dalrymple |
 
 ## Orchestra
 

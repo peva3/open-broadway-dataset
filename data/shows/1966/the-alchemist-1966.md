@@ -190,12 +190,18 @@ people:
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
   crew:
+    - role: "press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "production stage manager"
       name: "James Kershaw"
       person_id: "51750"
     - role: "Production Stage Manager"
       name: "James Kershaw"
       person_id: "51750"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -345,16 +351,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bill Doll |
 | Producer | Lincoln Center Theater |
-| press representative | Bill Doll |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll |
 | Production Stage Manager | James Kershaw |
+| press representative | Bill Doll |
 | production stage manager | James Kershaw |
 
 ## Orchestra

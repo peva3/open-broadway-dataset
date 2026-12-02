@@ -743,12 +743,21 @@ people:
       name: "Michael Sloane"
       person_id: "pbp-michaelsloane"
   crew:
+    - role: "general press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "stage manager"
       name: "Danny Brennan"
       person_id: "21150"
     - role: "production stage manager"
       name: "Fred Hebert"
       person_id: "36442"
+    - role: "general manager"
+      name: "Harry Zevin"
+      person_id: "44531"
+    - role: "company manager"
+      name: "Joe Roth"
+      person_id: "56498"
     - role: "assistant stage manager"
       name: "Louis De+Mangus"
       person_id: "69039"
@@ -761,6 +770,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Louis De+Mangus"
       person_id: "69039"
+    - role: "General Manager"
+      name: "Harry Zevin"
+      person_id: "44531"
+    - role: "Company Manager"
+      name: "Joe Roth"
+      person_id: "56498"
+    - role: "General Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1115,22 +1133,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Joe Roth |
-| General Manager | Harry Zevin |
-| General Press Representative | Bill Doll |
 | Producer | Michael Sloane, Paula Stone |
-| company manager | Joe Roth |
-| general manager | Harry Zevin |
-| general press representative | Bill Doll |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Louis De+Mangus |
+| Company Manager | Joe Roth |
+| General Manager | Harry Zevin |
+| General Press Representative | Bill Doll |
 | Production Stage Manager | Fred Hebert |
 | Stage Manager | Danny Brennan |
 | assistant stage manager | Louis De+Mangus |
+| company manager | Joe Roth |
+| general manager | Harry Zevin |
+| general press representative | Bill Doll |
 | production stage manager | Fred Hebert |
 | stage manager | Danny Brennan |
 

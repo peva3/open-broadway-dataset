@@ -570,6 +570,12 @@ people:
       name: "Susie Graves"
       person_id: "pbp-susiegraves"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Jason Thinger"
+      person_id: "pbp-jasonthinger"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -588,6 +594,39 @@ people:
     - role: "Production Properties"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "Associate General Manager"
+      name: "Marty McGuire"
+      person_id: "pbp-martymcguire"
+    - role: "Assistant General Manager"
+      name: "Vivian Yining Cao"
+      person_id: "pbp-vivianyiningcao"
+    - role: "Company Manager"
+      name: "Michael Leibring"
+      person_id: "pbp-michaelleibring"
+    - role: "Associate Company Manager"
+      name: "Anna Elisabeth Wheeler"
+      person_id: "pbp-annaelisabethwheeler"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Nina Chae-Gordon"
+      person_id: "pbp-ninachaegordon"
+    - role: "Press Representative"
+      name: "Alex Hudome"
+      person_id: "pbp-alexhudome"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Assistant Stage Manager"
       name: "Zachry J. Bailey"
       person_id: "pbp-zachryjbailey"
@@ -1289,25 +1328,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant General Manager | Vivian Yining Cao |
-| Associate Company Manager | Anna Elisabeth Wheeler |
-| Associate General Manager | Marty McGuire |
-| Casting | Jason Thinger, Jim Carnahan |
 | Co-Producer | 2 On the Aisle, Adam Riemer, Benny Andersson, Bijoux/Glass, Björn Ulvaeus, Burkhardt Stern, Byrnes Lamon, Carl Moellenberg, Chema’s Checkmates, DaVault Braun, Danny Strong, Dickinson/Federman, Ira Pittelman, James Bolosh/Hillary Wyatt, Jamie deRoy, Jeffrey Finn, John Gore Organization, Jonathan Farkas, Judith Ann Abrams/Peter May, Kate Cannova, Kors Le Pere Theatricals LLC, Lang Entertainment Group, Lea Michele, Lee/Schild, Ludvig Andersson, Maestro Invest, Mary Maggio, Melissa &amp; Bradford Coolidge, Mo Maxi, Nabatoff/Kamler, Nederlander Presentations Inc, No Guarantees Productions, O'Connor/YSSM, Ostar Productions, Practical Mayhem, Robert Fox, Ruth Hendel, Scott Abrams, Scott Prisand &amp; Rob Kolson, Stephanie P McClelland, Stephen &amp; Nancy Gabriel, The Broadway Investor's Club, Tim Rice, Tom Tuft, Trichter/Fink, Vivek J. Tiwary, Willette &amp; Manny Klausner |
-| Company Manager | Michael Leibring |
-| Digital Marketing | SpotCo |
 | Executive Producer | Susie Graves |
-| General Press Representative | Polk &amp; Co. |
 | Original Producer | Robert Fox, The Shubert Organization, Three Knights |
-| Press Representative | Alex Hudome, Colgan McNeil, Matt Polk, Nina Chae-Gordon |
 | Producer | Creative Partners Productions, Robert Ahrens, The Shubert Organization, Tom Hulce |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant General Manager | Vivian Yining Cao |
 | Assistant Stage Manager | Rodrigo Herrera, Sara Gammage, Zachry J. Bailey |
+| Associate Company Manager | Anna Elisabeth Wheeler |
+| Associate General Manager | Marty McGuire |
+| Casting | Jason Thinger, Jim Carnahan |
+| Company Manager | Michael Leibring |
+| Digital Marketing | SpotCo |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alex Hudome, Colgan McNeil, Matt Polk, Nina Chae-Gordon |
 | Production Manager | Juniper Street Productions |
 | Production Properties | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Lisa Iacucci |

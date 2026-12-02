@@ -216,12 +216,36 @@ people:
     - role: "production stage manager"
       name: "Elliott Woodruff"
       person_id: "30093"
+    - role: "general manager"
+      name: "Lynne Stuart"
+      person_id: "70518"
+    - role: "general press representative"
+      name: "Richard P Pheneger"
+      person_id: "93029"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "Production Stage Manager"
       name: "Elliott Woodruff"
       person_id: "30093"
     - role: "Stage Manager"
       name: "Amy Richards"
       person_id: "4423"
+    - role: "General Manager"
+      name: "Richard Horner Associates, Ltd."
+      person_id: "pbp-richardhornerassociatesltd"
+    - role: "General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "General Manager"
+      name: "Lynne Stuart"
+      person_id: "70518"
+    - role: "General Press Representative"
+      name: "Richard P Pheneger"
+      person_id: "93029"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -398,21 +422,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Golden Group |
-| General Manager | Lynne Stuart, Richard Horner, Richard Horner Associates, Ltd. |
-| General Press Representative | Richard P Pheneger |
 | Producer | Gold 'N Gay Productions, Hinks Shimberg, Lynne Stuart, Multi Production Partnership, Richard Horner |
-| advertising | The Golden Group |
-| general manager | Lynne Stuart |
-| general press representative | Richard P Pheneger |
 | producer (in association with) | Richard G Wolff |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| General Manager | Lynne Stuart, Richard Horner, Richard Horner Associates, Ltd. |
+| General Press Representative | Richard P Pheneger |
 | Production Stage Manager | Elliott Woodruff |
 | Stage Manager | Amy Richards |
+| advertising | The Golden Group |
+| general manager | Lynne Stuart |
+| general press representative | Richard P Pheneger |
 | production stage manager | Elliott Woodruff |
 | stage manager | Amy Richards |
 

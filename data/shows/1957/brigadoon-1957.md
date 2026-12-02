@@ -646,6 +646,9 @@ people:
     - role: "Stage Manager"
       name: "John Maxtone Graham"
       person_id: "58082"
+    - role: "Press Assistant"
+      name: "Tom Trenkle"
+      person_id: "105650"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -890,7 +893,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Assistant | Tom Trenkle |
 | Producer | New York City Center Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Lowal Corp |
@@ -899,6 +901,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Assistant | Tom Trenkle |
 | Production Stage Manager | Bernard Gersten |
 | Stage Manager | John Maxtone Graham |
 | production stage manager | Bernard Gersten |

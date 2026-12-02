@@ -144,6 +144,12 @@ people:
     - role: "Production Stage Manager"
       name: "Murray Gitlin"
       person_id: "83035"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "General Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -276,7 +282,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | David Powers, William Schelble |
 | Producer | Alexander H Cohen |
 | producer | Alexander H Cohen |
 | producer (in association with) | Harvey Granat |
@@ -285,6 +290,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | David Powers, William Schelble |
 | Production Stage Manager | Murray Gitlin |
 | production stage manager | Murray Gitlin |
 

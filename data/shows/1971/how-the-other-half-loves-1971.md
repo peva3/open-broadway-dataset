@@ -138,6 +138,12 @@ people:
       name: "Eddie Kulukundis"
       person_id: "26769"
   crew:
+    - role: "general manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
@@ -150,6 +156,21 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "General Manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Press Representative"
+      name: "Edie Kean"
+      person_id: "pbp-ediekean"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -289,11 +310,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | G Warren McClane |
-| Press Representative | Edie Kean, Harvey B Sabinson, Lee Solters, Leo Stern |
 | Producer | Eddie Kulukundis, Michael Myerberg, Peter Bridge |
-| general manager | G Warren McClane |
-| press representative | Leo Stern |
 | producer | Michael Myerberg |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -301,8 +318,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | G Warren McClane |
+| Press Representative | Edie Kean, Harvey B Sabinson, Lee Solters, Leo Stern |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Wayne Carson |
+| general manager | G Warren McClane |
+| press representative | Leo Stern |
 | production stage manager | Mortimer Halpern |
 | stage manager | Wayne Carson |
 

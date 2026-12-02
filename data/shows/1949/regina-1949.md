@@ -379,6 +379,9 @@ people:
     - role: "Stage Manager"
       name: "Jules Racine"
       person_id: "60884"
+    - role: "Press Assistant"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra:
     - instrument: "violinist"
       performer: "Alfred Bruning"
@@ -652,7 +655,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Assistant | Merle Debuskey |
 | Producer | Cheryl Crawford |
 | producer (in association with) | Clinton Wilder |
 
@@ -660,6 +662,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Assistant | Merle Debuskey |
 | Stage Manager | Jules Racine |
 | stage manager | Jules Racine |
 

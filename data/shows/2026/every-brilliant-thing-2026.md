@@ -194,6 +194,9 @@ people:
       name: "FineWomen Productions"
       person_id: "pbp-finewomenproductions"
   crew:
+    - role: "Casting"
+      name: "Jessica Ronane"
+      person_id: "pbp-jessicaronane"
     - role: "Production Stage Manager"
       name: "Jhanaë K-C Bonnick"
       person_id: "pbp-jhanaekcbonnick"
@@ -206,6 +209,42 @@ people:
     - role: "Props"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "Assistant General Manager"
+      name: "Vivian Yining Cao"
+      person_id: "pbp-vivianyiningcao"
+    - role: "Company Manager"
+      name: "Joy Sims"
+      person_id: "pbp-joysims"
+    - role: "Associate Company Manager"
+      name: "Westin Hicks"
+      person_id: "pbp-westinhicks"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Caitlin Brightman"
+      person_id: "pbp-caitlinbrightman"
+    - role: "Press Representative"
+      name: "Danaley Silan"
+      person_id: "pbp-danaleysilan"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
+    - role: "Casting"
+      name: "Destiny Lilly"
+      person_id: "pbp-destinylilly"
+    - role: "Casting"
+      name: "Taylor Williams"
+      person_id: "103146"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -543,21 +582,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant General Manager | Vivian Yining Cao |
-| Associate Company Manager | Westin Hicks |
-| Casting | Destiny Lilly, Jessica Ronane, Taylor Williams |
 | Co-Producer | Barbara Chiodo, Carl Moellenberg, Cohen-Gutterman Productions, Creative Partners Productions, Echo Lake Productions, FineWomen Productions, Grace Street Creative Group, JMB Collective, Jamie deRoy, Julie Boardman, Kate Cannova, Larry Lelli, Mickey Liddell &amp; Pete Shilaimon, Oren Michels, Origin Story Productions, P3 Productions, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Rodeo Productions and Tilted, Roth-Manella Productions, Salem Productions, The Array IX, Tom Tuft, Winkler &amp; Smalberg, ZL Productions |
-| Company Manager | Joy Sims |
-| Digital Marketing | SINE Digital |
-| General Press Representative | Vivacity Media Group |
-| Press Representative | Caitlin Brightman, Danaley Silan, Leslie Papa, Whitney Holden Gore |
 | Producer | Gavin Kalin Productions, Seaview, Second Half Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant General Manager | Vivian Yining Cao |
+| Associate Company Manager | Westin Hicks |
+| Casting | Destiny Lilly, Jessica Ronane, Taylor Williams |
+| Company Manager | Joy Sims |
+| Digital Marketing | SINE Digital |
+| General Press Representative | Vivacity Media Group |
+| Press Representative | Caitlin Brightman, Danaley Silan, Leslie Papa, Whitney Holden Gore |
 | Production Stage Manager | Jhanaë K-C Bonnick |
 | Props | JR Goodman, Ray Wetmore |
 | Stage Manager | Fatimah Amill |

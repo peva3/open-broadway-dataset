@@ -227,6 +227,12 @@ people:
       name: "Second Stage Theater"
       person_id: "99201"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Liz Fraser"
+      person_id: "pbp-lizfraser"
     - role: "Senior Production Manager"
       name: "Michael Catalan"
       person_id: "pbp-michaelcatalan"
@@ -242,6 +248,36 @@ people:
     - role: "Production Props Supervisor"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "General Manager, Second Stage Theater"
+      name: "Chris McGinnis"
+      person_id: "pbp-chrismcginnis"
+    - role: "Associate General Manager"
+      name: "Mickey Lee Nelson"
+      person_id: "pbp-mickeyleenelson"
+    - role: "Company Manager"
+      name: "Kimberly Shaw"
+      person_id: "63863"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Lauren Duffy"
+      person_id: "pbp-laurenduffy"
+    - role: "Press Representative"
+      name: "Kathryn Weakland"
+      person_id: "pbp-kathrynweakland"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Chief Marketing Officer, Second Stage Theater"
+      name: "Laura DiLorenzo"
+      person_id: "pbp-lauradilorenzo"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -514,6 +550,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Second Stage Theater |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | AKA |
 | Associate General Manager | Mickey Lee Nelson |
 | Casting | Jim Carnahan, Liz Fraser |
@@ -522,12 +564,6 @@ No guest appearances recorded.
 | General Manager, Second Stage Theater | Chris McGinnis |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Kathryn Weakland, Lauren Duffy, Matt Polk, Tom D'Ambrosio |
-| Producer | Second Stage Theater |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
 | Production Manager | Cameron Camden |
 | Production Props Supervisor | Andrew Diaz |
 | Production Stage Manager | John C. Moore |

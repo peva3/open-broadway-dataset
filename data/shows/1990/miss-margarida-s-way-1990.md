@@ -96,18 +96,42 @@ people:
       name: "Laurel Ann Wilson"
       person_id: "65048"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Daniel Kearns"
+      person_id: "20964"
     - role: "assistant stage manager"
       name: "Koji Okamura"
       person_id: "64093"
     - role: "stage manager"
       name: "Lisa Ledwich"
       person_id: "68012"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Stage Manager"
       name: "Lisa Ledwich"
       person_id: "68012"
     - role: "Assistant Stage Manager"
       name: "Koji Okamura"
       person_id: "64093"
+    - role: "General Manager"
+      name: "L. A. Wilson Management"
+      person_id: "pbp-lawilsonmanagement"
+    - role: "Company Manager"
+      name: "Daniel F Kearns"
+      person_id: "20913"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -260,26 +284,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Daniel F Kearns |
 | Executive Producer | Laurel Ann Wilson |
-| General Manager | L. A. Wilson Management |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | Bernard Nussbaum, Toby Nussbaum |
-| advertising | Inc. Serino Coyne |
-| company manager | Daniel Kearns |
 | executive producer | Laurel Ann Wilson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Bernard Nussbaum |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Koji Okamura |
+| Company Manager | Daniel F Kearns |
+| General Manager | L. A. Wilson Management |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Stage Manager | Lisa Ledwich |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Koji Okamura |
+| company manager | Daniel Kearns |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Lisa Ledwich |
 
 ## Orchestra

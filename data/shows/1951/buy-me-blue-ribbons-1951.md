@@ -142,12 +142,24 @@ people:
     - role: "stage manager"
       name: "Allen Collins"
       person_id: "3750"
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "assistant stage manager"
       name: "Eugene Stuckmann"
       person_id: "32454"
+    - role: "general press representative"
+      name: "Wolfe Kaufman"
+      person_id: "112078"
     - role: "Stage Manager"
       name: "Allen Collins"
       person_id: "3750"
+    - role: "General Press Representative"
+      name: "Wolfe Kaufman"
+      person_id: "112078"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -294,20 +306,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Wolfe Kaufman |
-| Press Representative | Ben Kornzweig |
 | Producer | Jay Robinson |
 | assistant to the producer | Tricia Hurst |
-| general press representative | Wolfe Kaufman |
-| press representative | Ben Kornzweig |
 | producer | Jay Robinson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Wolfe Kaufman |
+| Press Representative | Ben Kornzweig |
 | Stage Manager | Allen Collins |
 | assistant stage manager | Eugene Stuckmann |
+| general press representative | Wolfe Kaufman |
+| press representative | Ben Kornzweig |
 | stage manager | Allen Collins |
 
 ## Orchestra

@@ -65,7 +65,16 @@ people:
     - role: "Producer"
       name: "Leonard Soloway"
       person_id: "66452"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -137,7 +146,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -228,15 +236,16 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Powers, Harvey B Sabinson |
 | Producer | Emanuel Azenberg, Eugene V Wolsk, Leonard Soloway |
-| press representative | Harvey B Sabinson |
 | producer | Eugene V Wolsk |
 | producer (in association with) | John Lolas |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | David Powers, Harvey B Sabinson |
+| press representative | Harvey B Sabinson |
 
 ## Orchestra
 
@@ -279,7 +288,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

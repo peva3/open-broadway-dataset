@@ -301,12 +301,45 @@ people:
       name: "Patrick McIntyre"
       person_id: "87230"
   crew:
+    - role: "company manager"
+      name: "Susan Brumley"
+      person_id: "102046"
+    - role: "general manager"
+      name: "Thompson Turner Productions"
+      person_id: "104838"
+    - role: "Australian Casting"
+      name: "Serena Hill"
+      person_id: "pbp-serenahill"
+    - role: "U.S. Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
     - role: "Stage Manager"
       name: "Glynn David Turner"
       person_id: "41180"
+    - role: "General Manager"
+      name: "David Turner"
+      person_id: "22366"
+    - role: "Company Manager"
+      name: "Susan Brumley"
+      person_id: "102046"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -570,28 +603,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Kevin Emrick |
-| Australian Casting | Serena Hill |
-| Company Manager | Susan Brumley |
 | Executive Producer | Patrick McIntyre, Rachael Azzopardi |
-| General Manager | David Turner |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Kelly Guiod, Susanne Tighe |
 | Producer | Jimter Productions LLC, John Gore, Jon B Platt, Robert G Bartner, Ruth Hendel, Scott M. Delman, Stuart Thompson, Sydney Theatre Company, The Shubert Organization |
-| U.S. Casting | Daniel Swee |
 | associate producer | Kevin Emrick |
-| company manager | Susan Brumley |
 | executive producer | Patrick McIntyre |
-| general manager | Thompson Turner Productions |
 | producer | Stuart Thompson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Australian Casting | Serena Hill |
+| Company Manager | Susan Brumley |
+| General Manager | David Turner |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Kelly Guiod, Susanne Tighe |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Glynn David Turner |
+| U.S. Casting | Daniel Swee |
+| company manager | Susan Brumley |
+| general manager | Thompson Turner Productions |
 
 ## Orchestra
 

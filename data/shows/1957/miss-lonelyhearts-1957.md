@@ -180,6 +180,9 @@ people:
     - role: "stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "John Drew Devereaux"
       person_id: "57310"
@@ -189,6 +192,24 @@ people:
     - role: "Stage Manager"
       name: "Wallace Exman"
       person_id: "pbp-wallaceexman"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Max Siegel"
+      person_id: "77412"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Representative"
+      name: "Mae Lyons"
+      person_id: "71551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -354,11 +375,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Diana Greene |
-| Company Manager | Max Siegel |
-| General Manager | Victor Samrock |
-| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
 | Producer | Alfred R. Glancy, Jr., Lester Osterman Jr. |
-| press representative | William Fields |
 | producer | Lester Osterman Jr. |
 | producer (in association with) | Diana Greene |
 
@@ -366,8 +383,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Max Siegel |
+| General Manager | Victor Samrock |
+| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
 | Production Stage Manager | John Drew Devereaux |
 | Stage Manager | Wallace Exman, William Dodds |
+| press representative | William Fields |
 | production stage manager | John Drew Devereaux |
 | stage manager | William Dodds |
 

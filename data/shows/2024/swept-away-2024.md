@@ -473,6 +473,36 @@ people:
     - role: "Props Supervisor"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "General Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Associate General Manager"
+      name: "Dylan Glen"
+      person_id: "pbp-dylanglen"
+    - role: "Associate General Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "Company Manager"
+      name: "Brian Tucker"
+      person_id: "pbp-briantucker"
+    - role: "Assistant Company Manager"
+      name: "Aidan Butler McDermott"
+      person_id: "pbp-aidanbutlermcdermott"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Ellie Detweiler"
+      person_id: "pbp-elliedetweiler"
+    - role: "Press Representative"
+      name: "Shea McGovern"
+      person_id: "pbp-sheamcgovern"
+    - role: "Advertising and Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Piano/Accordion/Harmonica"
       performer: "Will Van+Dyke"
@@ -830,16 +860,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising and Marketing | AKA |
-| Assistant Company Manager | Aidan Butler McDermott |
-| Associate General Manager | Celina Lam, Dylan Glen |
 | Co-Producer | Adam Cohen &amp; Dann Fink, Armstrong-Manocherian, Bellanca Smigel Rutter, Catherine Adler &amp; Jonathan Demar, Creative Partners Productions, David Mirvish, Dolphus Ramseur, Fillion Troost Legacy Productions, Frank Marshall &amp; Jimmy Buffett, Grove Entertainment &amp; Jeremiah J. Harris, Invisible Wall Productions, James L Nederlander, Jayne Baron Sherman, Jeffrey Porter &amp; Bonnie Turen Feld, John Gore Organization, Jonathan Corr &amp; Scott Abrams, Kate Cannova &amp; Score 3, Louise L. Gund, Marianne Mills, May It Last, Meg &amp; John Hauge, Schroeder Shapiro Productions, Swindal &amp; Laczynski, Takonkiet Viravan, The Avett Brothers, Tokyo Broadcasting System Television, Una Jackman &amp; Jaimie Mayer, Willette &amp; Manny Klausner |
-| Company Manager | Brian Tucker |
 | Executive Producer | Jillian Robbins, John Johnson, Sue Wagner, Zachary Baer |
 | Executive Producer, Arena Stage | Edgar Dobie |
-| General Manager | Megan Curren |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Ellie Detweiler, Rick Miramontez, Shea McGovern |
 | Producer | Madison Wells Live, Matthew Masten, Sean Hudock |
 | Producer for Madison Wells Live | Evan Mayer, Gigi Pritzker, Jamie Forshaw |
 
@@ -847,7 +870,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | AKA |
+| Assistant Company Manager | Aidan Butler McDermott |
 | Assistant Stage Manager | Alexander Allen, Brian Lynn |
+| Associate General Manager | Celina Lam, Dylan Glen |
+| Company Manager | Brian Tucker |
+| General Manager | Megan Curren |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Ellie Detweiler, Rick Miramontez, Shea McGovern |
 | Production Stage Manager | Matthew Leiner |
 | Props Supervisor | JR Goodman, Ray Wetmore |
 | Stage Manager | Alice M. Pollitt |

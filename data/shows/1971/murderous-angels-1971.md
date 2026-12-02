@@ -344,6 +344,9 @@ people:
     - role: "stage manager"
       name: "David Barber"
       person_id: "21519"
+    - role: "press representative"
+      name: "Ruth D Smuckler"
+      person_id: "97115"
     - role: "Production Stage Manager"
       name: "Daniel Freudenberger"
       person_id: "20925"
@@ -353,6 +356,15 @@ people:
     - role: "Stage Manager"
       name: "David Barber"
       person_id: "21519"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "Ruth D Smuckler"
+      person_id: "97115"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -515,9 +527,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lewis Harmon, Ruth D Smuckler, Sol Jacobson |
 | Producer | The Phoenix Theatre |
-| press representative | Ruth D Smuckler |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Elliot Martin |
 
@@ -525,8 +535,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Ruth D Smuckler, Sol Jacobson |
 | Production Stage Manager | Daniel Freudenberger |
 | Stage Manager | David Barber, James S. Lucas Jr. |
+| press representative | Ruth D Smuckler |
 | production stage manager | Daniel Freudenberger |
 | stage manager | David Barber |
 

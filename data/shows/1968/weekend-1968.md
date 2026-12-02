@@ -265,6 +265,18 @@ people:
     - role: "stage manager"
       name: "Bernard Pollock"
       person_id: "9667"
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "company manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "production stage manager"
       name: "William Ross"
       person_id: "111418"
@@ -274,6 +286,21 @@ people:
     - role: "Stage Manager"
       name: "Bernard Pollock"
       person_id: "9667"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -449,25 +476,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
 | Associate Producer | Simon L Saltzman |
-| Company Manager | Helen Richards |
-| General Manager | C Edwin Knill |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
 | Producer | Arnold Saint Subber, Lester Osterman Jr. |
-| advertising | Ingram Ash |
 | associate producer | Simon L Saltzman |
-| company manager | Helen Richards |
-| general manager | C Edwin Knill |
-| general press representative | Lee Solters |
 | producer | Subber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Helen Richards |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Bernard Pollock |
+| advertising | Ingram Ash |
+| company manager | Helen Richards |
+| general manager | C Edwin Knill |
+| general press representative | Lee Solters |
 | production stage manager | William Ross |
 | stage manager | Bernard Pollock |
 

@@ -395,18 +395,51 @@ people:
       name: "Stanley Kay"
       person_id: "100904"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
     - role: "stage manager"
       name: "Jerry Cleveland"
       person_id: "54904"
+    - role: "company manager"
+      name: "Jodi Moss"
+      person_id: "56193"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "general press representative"
+      name: "Ruth Jaffe"
+      person_id: "97236"
+    - role: "Featuring Songs (\"Cotton Club Stomp\", \"Daybreak Express\")"
+      name: "Duke Ellington"
+      person_id: "pbp-dukeellington"
+    - role: "Featuring songs \"Express\""
+      name: "B. T. Express"
+      person_id: "pbp-btexpress"
     - role: "Production Stage Manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
     - role: "Stage Manager"
       name: "Jerry Cleveland"
       person_id: "54904"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Company Manager"
+      name: "Jodi Moss"
+      person_id: "56193"
+    - role: "General Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "General Press Representative"
+      name: "Ruth Jaffe"
+      person_id: "97236"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -634,27 +667,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Stanley Kay |
-| Company Manager | Jodi Moss |
-| Featuring Songs ("Cotton Club Stomp", "Daybreak Express") | Duke Ellington |
-| Featuring songs "Express" | B. T. Express |
-| General Manager | Roy A Somlyo |
-| General Press Representative | Michael Alpert, Ruth Jaffe |
 | Producer | Allen Spivak, Larry Magid |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Stanley Kay |
-| company manager | Jodi Moss |
-| general manager | Roy A Somlyo |
-| general press representative | Ruth Jaffe |
 | producer | Allen Spivak |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Jodi Moss |
+| Featuring Songs ("Cotton Club Stomp", "Daybreak Express") | Duke Ellington |
+| Featuring songs "Express" | B. T. Express |
+| General Manager | Roy A Somlyo |
+| General Press Representative | Michael Alpert, Ruth Jaffe |
 | Production Stage Manager | Gwendolyn M Gilliam |
 | Stage Manager | Jerry Cleveland |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Jodi Moss |
+| general manager | Roy A Somlyo |
+| general press representative | Ruth Jaffe |
 | production stage manager | Gwendolyn M Gilliam |
 | stage manager | Jerry Cleveland |
 

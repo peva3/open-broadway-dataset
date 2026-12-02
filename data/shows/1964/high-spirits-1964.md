@@ -575,6 +575,18 @@ people:
     - role: "production manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "casting"
+      name: "Nicholas Gray"
+      person_id: "84568"
     - role: "Production Manager"
       name: "Jose Véga"
       person_id: "59334"
@@ -584,6 +596,21 @@ people:
     - role: "Associate Stage Manager"
       name: "Bruce Laffey"
       person_id: "13201"
+    - role: "Casting"
+      name: "Nicholas Gray"
+      person_id: "84568"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "Production Stage Manager"
       name: "Frank Gero"
       person_id: "35480"
@@ -593,6 +620,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "George Spelvin"
       person_id: "39424"
+    - role: "General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -954,29 +984,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Casting | Nicholas Gray |
-| General Manager | Richard Horner |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
 | Original Producer | On-Stage |
-| Press Representative | Leo Stern |
 | Producer | Lester Osterman Jr., Richard Horner, Robert Fletcher |
-| advertising | Lawrence Weiner And Associates |
-| casting | Nicholas Gray |
-| general press representative | Lee Solters |
-| press representative | Leo Stern |
 | producer | Lester Osterman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | George Spelvin |
 | Associate Stage Manager | Bruce Laffey |
+| Casting | Nicholas Gray |
+| General Manager | Richard Horner |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Leo Stern |
 | Production Manager | Jose Véga |
 | Production Stage Manager | Frank Gero |
 | Stage Manager | Bruce Laffey, Frank Gero |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | George Spelvin |
+| casting | Nicholas Gray |
+| general press representative | Lee Solters |
+| press representative | Leo Stern |
 | production manager | Jose Véga |
 | production stage manager | Frank Gero |
 | stage manager | Bruce Laffey |

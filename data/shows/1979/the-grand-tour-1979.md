@@ -509,9 +509,24 @@ people:
       name: "Diana Shumlin"
       person_id: "23320"
   crew:
+    - role: "associate general manager"
+      name: "Charles Willard"
+      person_id: "17160"
+    - role: "casting"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "assistant stage manager"
       name: "Marc Schlackman"
       person_id: "72054"
+    - role: "general press representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
@@ -530,6 +545,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Debra Lyman"
       person_id: "22736"
+    - role: "Casting"
+      name: "Feuer &amp; Ritzer"
+      person_id: "pbp-feuerampritzer"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "General Manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
+    - role: "Associate General Manager"
+      name: "Charles Willard"
+      person_id: "82672"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "General Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -810,17 +849,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates, Serino, Coyne &amp; Nappi |
-| Associate General Manager | Charles Willard |
-| Casting | Feuer &amp; Ritzer |
-| General Manager | Jack Schlissel, Jay Kingwill |
-| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Producer | Diana Shumlin, Jack Schlissel, James M Nederlander |
-| advertising | Lawrence Weiner And Associates |
-| associate general manager | Charles Willard |
-| casting | Feuer  Ritzer |
-| general manager | Jack Schlissel |
-| general press representative | Maria Cristina Pucci |
 | producer | Diana Shumlin |
 | producer (in association with) | Carole J Shorenstein |
 
@@ -828,10 +857,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Debra Lyman, Marc Schlackman |
+| Associate General Manager | Charles Willard |
+| Casting | Feuer &amp; Ritzer |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | Richard Elkow |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Marc Schlackman |
+| associate general manager | Charles Willard |
+| casting | Feuer  Ritzer |
+| general manager | Jack Schlissel |
+| general press representative | Maria Cristina Pucci |
 | production stage manager | Mary Porter Hall |
 | stage manager | Richard Elkow |
 

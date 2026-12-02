@@ -281,18 +281,60 @@ people:
       name: "Bonnie Champion"
       person_id: "12406"
   crew:
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
     - role: "stage manager"
       name: "Michael J Frank"
       person_id: "78791"
     - role: "production stage manager"
       name: "Paul Phillips"
       person_id: "87907"
+    - role: "press associate"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "assistant to the general manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "general manager"
+      name: "The Kingwill Office"
+      person_id: "103814"
     - role: "Production Stage Manager"
       name: "Paul Phillips"
       person_id: "87907"
     - role: "Stage Manager"
       name: "Michael J Frank"
       person_id: "78791"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "The Kingwill Office"
+      person_id: "103814"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Associate"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Press Associate"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -520,20 +562,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner |
 | Associate Producer | Bonnie Champion |
-| Casting | Fran Kumin, Meg Simon |
-| General Manager | The Kingwill Office |
-| General Press Representative | Shirley+Herz+Associates |
-| Press Associate | Peter Cromarty, Sam Rudy |
 | Producer | Stevie Phillips |
-| advertising | Jon Wilner |
-| assistant to the general manager | Susan Sampliner |
 | associate producer | Bonnie Champion |
-| casting | Meg Simon |
-| general manager | The Kingwill Office |
-| general press representative | Shirley+Herz+Associates |
-| press associate | Sam Rudy |
 | producer | Stevie Phillips |
 | producer (in association with) | Universal Pictures |
 
@@ -541,8 +572,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Casting | Fran Kumin, Meg Simon |
+| General Manager | The Kingwill Office |
+| General Press Representative | Shirley+Herz+Associates |
+| Press Associate | Peter Cromarty, Sam Rudy |
 | Production Stage Manager | Paul Phillips |
 | Stage Manager | Michael J Frank |
+| advertising | Jon Wilner |
+| assistant to the general manager | Susan Sampliner |
+| casting | Meg Simon |
+| general manager | The Kingwill Office |
+| general press representative | Shirley+Herz+Associates |
+| press associate | Sam Rudy |
 | production stage manager | Paul Phillips |
 | stage manager | Michael J Frank |
 

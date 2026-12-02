@@ -277,9 +277,21 @@ people:
       name: "Ray Larsen"
       person_id: "pbp-raylarsen"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Barbara Darwall"
+      person_id: "8195"
     - role: "stage manager"
       name: "Ellen Raphael"
       person_id: "29991"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "general press representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
     - role: "production stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
@@ -289,6 +301,18 @@ people:
     - role: "Stage Manager"
       name: "Ellen Raphael"
       person_id: "29991"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Barbara Darwall"
+      person_id: "8195"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -698,23 +722,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Johnson Liff Associates |
-| General Manager | Barbara Darwall |
-| General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Producer | Elizabeth I McCann, Nelle Nugent, Ray Larsen |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Johnson Liff Associates |
-| general manager | Barbara Darwall |
-| general press representative | Joshua Ellis |
 | producer | Nelle Nugent |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| General Manager | Barbara Darwall |
+| General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Marnel Sumner |
 | Stage Manager | Ellen Raphael |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Johnson Liff Associates |
+| general manager | Barbara Darwall |
+| general press representative | Joshua Ellis |
 | production stage manager | Marnel Sumner |
 | stage manager | Ellen Raphael |
 

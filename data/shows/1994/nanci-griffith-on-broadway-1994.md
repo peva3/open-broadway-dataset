@@ -61,7 +61,16 @@ people:
     - role: "Producer"
       name: "Metropolitan Entertainment Group"
       person_id: "pbp-metropolitanentertainmentgroup"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "General Manager"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
   orchestra:
     - instrument: "bass, cello, vocals"
       performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -164,7 +173,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -239,14 +247,15 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Elizabeth I McCann, Roy Gabay |
 | Producer | Jim Koplik, John Scher, Metropolitan Entertainment Group |
-| general manager | Elizabeth I McCann |
 | producer | "i" John Scher |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Elizabeth I McCann, Roy Gabay |
+| general manager | Elizabeth I McCann |
 
 ## Orchestra
 
@@ -295,7 +304,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

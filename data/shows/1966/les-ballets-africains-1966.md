@@ -62,9 +62,24 @@ people:
       name: "National Ensemble of the Republic of Guinea"
       person_id: "pbp-nationalensembleoftherepublicofguinea"
   crew:
+    - role: "press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "Stage Manager"
       name: "Bangoura Salifou"
       person_id: "pbp-bangourasalifou"
+    - role: "General Manager"
+      name: "Sakho Sekou"
+      person_id: "pbp-sakhosekou"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Carl Samrock"
+      person_id: "14373"
+    - role: "Press Representative"
+      name: "Jeanne Gibson Merrick"
+      person_id: "53975"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -183,11 +198,8 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Angus Winneke |
-| General Manager | Sakho Sekou |
 | Original Producer | National Ensemble of the Republic of Guinea |
-| Press Representative | Carl Samrock, Jeanne Gibson Merrick, Max Eisen |
 | Producer | David H McIlwraith |
-| press representative | Max Eisen |
 | producer | David H McIlwraith |
 | producer (by arrangement with) | Stephen W Sharmat |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -196,7 +208,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Sakho Sekou |
+| Press Representative | Carl Samrock, Jeanne Gibson Merrick, Max Eisen |
 | Stage Manager | Bangoura Salifou |
+| press representative | Max Eisen |
 
 ## Orchestra
 

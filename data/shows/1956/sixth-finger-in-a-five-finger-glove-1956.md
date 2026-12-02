@@ -174,6 +174,9 @@ people:
       name: "Thelma Finger"
       person_id: "104025"
   crew:
+    - role: "press representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
     - role: "stage manager"
       name: "Richard Platt"
       person_id: "93045"
@@ -183,6 +186,18 @@ people:
     - role: "Stage Manager"
       name: "James Hagerman"
       person_id: "51609"
+    - role: "Company Manager"
+      name: "Roy Jones"
+      person_id: "96558"
+    - role: "Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "Milton Kramer"
+      person_id: "80093"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -322,17 +337,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Roy Jones |
-| Press Representative | Lewis Harmon, Milton Kramer, Samuel J Friedman |
 | Producer | Gertrude Caplin, Thelma Finger |
-| press representative | Lewis Harmon |
 | producer | Thelma Finger |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Roy Jones |
+| Press Representative | Lewis Harmon, Milton Kramer, Samuel J Friedman |
 | Stage Manager | James Hagerman, Richard Platt |
+| press representative | Lewis Harmon |
 | stage manager | Richard Platt |
 
 ## Orchestra

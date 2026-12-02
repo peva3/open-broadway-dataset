@@ -420,15 +420,24 @@ people:
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
   crew:
+    - role: "general manager"
+      name: "Alan Mandell"
+      person_id: "1873"
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
     - role: "production manager"
       name: "Bruce Hoover"
       person_id: "13186"
+    - role: "advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
     - role: "stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Casting"
+      name: "Frederick Brahms"
+      person_id: "36877"
     - role: "Production Manager"
       name: "Bruce A Hoover"
       person_id: "13111"
@@ -438,6 +447,15 @@ people:
     - role: "Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "General Manager"
+      name: "Alan Mandell"
+      person_id: "1873"
+    - role: "Advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -643,20 +661,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs, Lawrence Weiner |
-| Casting | Frederick Brahms |
-| General Manager | Alan Mandell |
 | Producer | Lincoln Center Theater |
-| advertising | Hy Jacobs |
-| general manager | Alan Mandell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner |
+| Casting | Frederick Brahms |
+| General Manager | Alan Mandell |
 | Production Manager | Bruce A Hoover |
 | Production Stage Manager | Barbara Mae Phillips |
 | Stage Manager | Patrick Horrigan |
+| advertising | Hy Jacobs |
+| general manager | Alan Mandell |
 | production manager | Bruce Hoover |
 | production stage manager | Barbara Mae Phillips |
 | stage manager | Patrick Horrigan |

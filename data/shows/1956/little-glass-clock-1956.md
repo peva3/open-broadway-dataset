@@ -176,6 +176,12 @@ people:
     - role: "Stage Manager"
       name: "Fred Baker"
       person_id: "36298"
+    - role: "General Press Representative"
+      name: "Marian Byram"
+      person_id: "pbp-marianbyram"
+    - role: "General Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -332,7 +338,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Marian Byram, Phyllis Perlman |
 | Producer | Richard Aldrich, Richard Meyers |
 | producer | Richard Meyers |
 | producer (in association with) | Julius Fleischmann |
@@ -341,6 +346,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Marian Byram, Phyllis Perlman |
 | Stage Manager | Elliot Martin, Fred Baker |
 | stage manager | Elliot Martin |
 

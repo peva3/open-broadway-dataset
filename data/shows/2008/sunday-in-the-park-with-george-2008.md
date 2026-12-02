@@ -569,15 +569,33 @@ people:
       name: "The Menier Chocolate Factory"
       person_id: "pbp-themenierchocolatefactory"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager assistant"
+      name: "Brent McCreary"
+      person_id: "12759"
+    - role: "interactive marketing (situation marketing)"
+      name: "Joey Oliva"
+      person_id: "56664"
     - role: "stage manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "company manager"
+      name: "Nancy Mulliner"
+      person_id: "83546"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
     - role: "assistant stage manager"
       name: "Rachel Zack"
       person_id: "90888"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "interactive marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -590,6 +608,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rachel Zack"
       person_id: "90888"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager Assistant"
+      name: "Brent McCreary"
+      person_id: "12759"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "cello"
       performer: "Mairi Dorman Phaneuf"
@@ -1348,23 +1396,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Denise Cooper |
-| Company Manager Assistant | Brent McCreary |
 | Executive Producer | Sydney Beers |
-| General Press Representative | Aperture Public Relations |
-| Interactive Marketing | Situation Interactive |
 | Original Producer | The Menier Chocolate Factory |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| advertising | Inc. Spotco |
-| company manager | Nancy Mulliner |
-| company manager assistant | Brent McCreary |
 | executive producer | Sydney Beers |
-| interactive marketing | Situation Marketing |
-| interactive marketing (situation marketing) | Joey Oliva |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | JAM Theatricals |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1373,11 +1408,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Rachel Zack |
+| Company Manager | Denise Cooper |
+| Company Manager Assistant | Brent McCreary |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Peter Hanson |
 | Properties Coordinator | Kathy FabianPropstar |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Jon Krause |
+| advertising | Inc. Spotco |
 | assistant stage manager | Rachel Zack |
+| company manager | Nancy Mulliner |
+| company manager assistant | Brent McCreary |
+| interactive marketing | Situation Marketing |
+| interactive marketing (situation marketing) | Joey Oliva |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Peter Hanson |
 | stage manager | Jon Krause |
 

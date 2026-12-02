@@ -144,6 +144,30 @@ people:
     - role: "Production Props"
       name: "Matthew Frew"
       person_id: "pbp-matthewfrew"
+    - role: "Company Manager"
+      name: "Mike McLinden"
+      person_id: "pbp-mikemclinden"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Ellie Detweiler"
+      person_id: "pbp-elliedetweiler"
+    - role: "Press Representative"
+      name: "Abby Kelley"
+      person_id: "pbp-abbykelley"
+    - role: "Advertising"
+      name: "ARTHOUSE"
+      person_id: "pbp-arthouse"
+    - role: "Marketing"
+      name: "ARTHOUSE"
+      person_id: "pbp-arthouse"
+    - role: "Company Manager"
+      name: "Dave Ehle"
+      person_id: "21401"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -419,18 +443,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | ARTHOUSE |
 | Associate Producer | Anna Ryan |
-| Company Manager | Dave Ehle, Mike McLinden |
-| General Press Representative | DKC/O&amp;M |
-| Marketing | ARTHOUSE |
-| Press Representative | Abby Kelley, Ellie Detweiler, Rick Miramontez |
 | Producer | Barry Diller, Scott Rudin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | ARTHOUSE |
+| Company Manager | Dave Ehle, Mike McLinden |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | ARTHOUSE |
+| Press Representative | Abby Kelley, Ellie Detweiler, Rick Miramontez |
 | Production Props | Matthew Frew |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Lisa Buxbaum |

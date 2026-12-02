@@ -1808,21 +1808,51 @@ people:
       name: "LW Entertainment"
       person_id: "pbp-lwentertainment"
   crew:
+    - role: "general manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "associate general manager"
+      name: "Allan Williams"
+      person_id: "3730"
     - role: "stage manager"
       name: "Bethe Ward"
       person_id: "10365"
     - role: "assistant stage manager"
       name: "Brendan Smith"
       person_id: "12744"
+    - role: "advertising"
+      name: "Limited Dewynters"
+      person_id: "23220"
     - role: "2nd assistant stage manager"
       name: "Frank Marino"
       person_id: "35723"
     - role: "technical production manager"
       name: "John H Paull,"
       person_id: "57624"
+    - role: "assistant company manager"
+      name: "Judi Wilfore"
+      person_id: "60657"
     - role: "assistant to the technical production manager"
       name: "Laura Eichholz"
       person_id: "64897"
+    - role: "company manager"
+      name: "Robert Nolan"
+      person_id: "94600"
+    - role: "casting associate"
+      name: "Tara Rubin"
+      person_id: "103088"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "general press representative"
+      name: "The Fred Nathan"
+      person_id: "103771"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "associate company manager"
+      name: "Thomas Schlenk"
+      person_id: "104743"
     - role: "Technical Production Manager"
       name: "John H. Paull, III"
       person_id: "pbp-johnhpaulliii"
@@ -1838,6 +1868,42 @@ people:
     - role: "Stage Manager"
       name: "Bethe Ward"
       person_id: "10365"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "Casting Associate"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "Associate General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Associate"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Press Associate"
+      name: "Bert Fink"
+      person_id: "9850"
+    - role: "Press Associate"
+      name: "Merle Frimark"
+      person_id: "pbp-merlefrimark"
+    - role: "Press Associate"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Advertising"
+      name: "Dewynters, Limited"
+      person_id: "pbp-dewynterslimited"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
     - role: "Technical Production Manager"
       name: "Jake Bell"
       person_id: "51083"
@@ -1904,6 +1970,87 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cathy Kwon"
       person_id: "15521"
+    - role: "Assistant Company Manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Kaitlin Shaw"
+      person_id: "pbp-kaitlinshaw"
+    - role: "Casting"
+      name: "Eric Woodall"
+      person_id: "31289"
+    - role: "Casting"
+      name: "Peter Van Dam"
+      person_id: "pbp-petervandam"
+    - role: "Casting"
+      name: "Xavier Rubiano"
+      person_id: "pbp-xavierrubiano"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Company Manager"
+      name: "Michael Gill"
+      person_id: "78698"
+    - role: "Company Manager"
+      name: "Mark Andrews"
+      person_id: "74564"
+    - role: "Company Manager"
+      name: "Lane Marsh"
+      person_id: "64572"
+    - role: "Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "Company Manager"
+      name: "Robert Nolan"
+      person_id: "94600"
+    - role: "Company Manager"
+      name: "Steve Greer"
+      person_id: "101522"
+    - role: "Associate Company Manager"
+      name: "Thomas Schlenk"
+      person_id: "104743"
+    - role: "Associate Company Manager"
+      name: "Matthew Aibel"
+      person_id: "76653"
+    - role: "Associate Company Manager"
+      name: "Christopher D'Angelo"
+      person_id: "18053"
+    - role: "Associate Company Manager"
+      name: "Katherine McNamee"
+      person_id: "pbp-katherinemcnamee"
+    - role: "Assistant Company Manager"
+      name: "Judi Wilfore"
+      person_id: "60657"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Marketing Direction"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Marketing"
+      name: "DJ Martin"
+      person_id: "pbp-djmartin"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
   orchestra:
     - instrument: "violin"
       performer: "Alvin E Rogers"
@@ -13031,10 +13178,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Cameron Mackintosh, LW Entertainment |
+| producer | Cameron Mackintosh |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
+| 2nd Assistant Stage Manager | Frank Marino |
+| 2nd assistant stage manager | Frank Marino |
 | Advertising | Dewynters, Limited, RPM, Serino Coyne, Serino, Coyne &amp; Nappi |
 | Assistant Company Manager | Cathy Kwon, Judi Wilfore |
+| Assistant Stage Manager | Andrew Feigin, Brendan Smith, Cathy Kwon |
+| Assistant to the Technical Production Manager | Laura Eichholz |
 | Associate Company Manager | Christopher D'Angelo, Katherine McNamee, Matthew Aibel, Thomas Schlenk |
 | Associate General Manager | Allan Williams |
+| Associate Technical Production Manager | Marie Barrett |
 | Casting | Eric Woodall, Johnson Liff Associates, Kaitlin Shaw, Peter Van Dam, The TRC Company, Xavier Rubiano |
 | Casting Associate | The TRC Company |
 | Company Manager | Lane Marsh, Mark Andrews, Michael Gill, Robert Nolan, Steve Greer, Susan Bell |
@@ -13044,9 +13203,13 @@ No guest appearances recorded.
 | Marketing Direction | Type A Marketing |
 | Press Associate | Bert Fink, Dennis Crowley, Marc Thibodeau, Merle Frimark |
 | Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, Philip Rinaldi |
-| Producer | Cameron Mackintosh, LW Entertainment |
+| Production Stage Manager | Andrew Fenton, Bethe Ward, Craig Jacobs, Frank Marino, Fred Hanson, Gregory T. Livoti, Michael J Passaro, Mitchell Lemsky |
+| Stage Manager | Andrew Glant-Linden, Barbara Mae Phillips, Bethe Ward, Brendan Smith, Fred Hanson, Gregory T. Livoti, Jillian M Oliver, Jim Athens, Libby Unsworth, Shaun Colledge, Sheryl Polancos |
+| Technical Production Manager | Jake Bell, John H. Paull, III |
 | advertising | Limited Dewynters |
 | assistant company manager | Judi Wilfore |
+| assistant stage manager | Brendan Smith |
+| assistant to the technical production manager | Laura Eichholz |
 | associate company manager | Thomas Schlenk |
 | associate general manager | Allan Williams |
 | casting | Tara Rubin Casting |
@@ -13055,22 +13218,6 @@ No guest appearances recorded.
 | general manager | Alan Wasser Associates |
 | general press representative | The Fred Nathan |
 | press representative | The Publicity Office |
-| producer | Cameron Mackintosh |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| 2nd Assistant Stage Manager | Frank Marino |
-| 2nd assistant stage manager | Frank Marino |
-| Assistant Stage Manager | Andrew Feigin, Brendan Smith, Cathy Kwon |
-| Assistant to the Technical Production Manager | Laura Eichholz |
-| Associate Technical Production Manager | Marie Barrett |
-| Production Stage Manager | Andrew Fenton, Bethe Ward, Craig Jacobs, Frank Marino, Fred Hanson, Gregory T. Livoti, Michael J Passaro, Mitchell Lemsky |
-| Stage Manager | Andrew Glant-Linden, Barbara Mae Phillips, Bethe Ward, Brendan Smith, Fred Hanson, Gregory T. Livoti, Jillian M Oliver, Jim Athens, Libby Unsworth, Shaun Colledge, Sheryl Polancos |
-| Technical Production Manager | Jake Bell, John H. Paull, III |
-| assistant stage manager | Brendan Smith |
-| assistant to the technical production manager | Laura Eichholz |
 | stage manager | Bethe Ward |
 | technical production manager | John H Paull, |
 

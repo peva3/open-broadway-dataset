@@ -187,12 +187,24 @@ people:
     - role: "nysf production manager"
       name: "Andrew Mihok"
       person_id: "4766"
+    - role: "advertising"
+      name: "Case  McGrath"
+      person_id: "15228"
+    - role: "press representative"
+      name: "Faith Greer"
+      person_id: "33382"
+    - role: "nysf general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "assistant stage manager"
       name: "Miklos Horvath"
       person_id: "79674"
     - role: "production stage manager"
       name: "Nina Seely"
       person_id: "84976"
+    - role: "nysf general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -373,11 +385,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Case  McGrath |
 | associate producer | Bernard Gersten |
-| nysf general manager | Robert Kamlot |
-| nysf general press representative | Merle Debuskey |
-| press representative | Faith Greer |
 | producer | Joseph Papp |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -385,8 +393,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| advertising | Case  McGrath |
 | assistant stage manager | Miklos Horvath |
+| nysf general manager | Robert Kamlot |
+| nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
+| press representative | Faith Greer |
 | production stage manager | Nina Seely |
 
 ## Orchestra

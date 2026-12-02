@@ -221,6 +221,21 @@ people:
     - role: "Stage Manager"
       name: "Robert Darnell"
       person_id: "93960"
+    - role: "Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Press Representative"
+      name: "Ruth Gage"
+      person_id: "pbp-ruthgage"
+    - role: "Press Representative"
+      name: "Jane Randall"
+      person_id: "52723"
+    - role: "Press Representative"
+      name: "Lawrence Witchel"
+      person_id: "65410"
+    - role: "Press Representative"
+      name: "Edwin Douglass"
+      person_id: "pbp-edwindouglass"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -366,7 +381,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | Little Golden Theatre |
-| Press Representative | Edwin Douglass, Howard Atlee, Jane Randall, Lawrence Witchel, Ruth Gage |
 | Producer | Arthur Shimkin |
 | producer | Little Golden Theatre |
 
@@ -374,6 +388,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Edwin Douglass, Howard Atlee, Jane Randall, Lawrence Witchel, Ruth Gage |
 | Production Manager | John Allen |
 | Stage Manager | Robert Darnell, William Falkner |
 

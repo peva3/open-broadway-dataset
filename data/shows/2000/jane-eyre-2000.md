@@ -504,9 +504,30 @@ people:
     - role: "stage manager"
       name: "Debra A Acquavella"
       person_id: "22721"
+    - role: "company manager"
+      name: "Diana L Fairbanks"
+      person_id: "23290"
+    - role: "assistant company manager"
+      name: "Jacob Hauser"
+      person_id: "50875"
     - role: "production stage manager"
       name: "Lori M Doyle"
       person_id: "68648"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "casting"
+      name: "Tara Rubin"
+      person_id: "103088"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Stage Manager"
       name: "Lori M Doyle"
       person_id: "68648"
@@ -516,6 +537,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Diana L Fairbanks"
+      person_id: "23290"
+    - role: "Assistant Company Manager"
+      name: "Jacob Hauser"
+      person_id: "50875"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "oboe, english horn"
       performer: "Brian Greene"
@@ -1104,24 +1161,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Jacob Hauser |
 | Associate Producer | Alison Farquhar, Jennifer Manocherian |
-| Casting | Johnson Liff Associates, The TRC Company |
 | Co-Producer | Carolyn Kim McCarthy |
-| Company Manager | Diana L Fairbanks |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | The Publicity Office |
-| Marketing Consultant | Margery Singer |
-| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Producer | Annette Niemtzow, Janet Robinson, Pamela Koslow, Peg McFeeley Golden |
-| assistant company manager | Jacob Hauser |
-| casting | Tara Rubin |
-| company manager | Diana L Fairbanks |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| marketing consultant | Margery Singer |
-| press representative | The Publicity Office |
 | producer | Janet Robinson |
 | producer (in association with) | Carolyn Kim McCarthy |
 
@@ -1129,10 +1171,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Jacob Hauser |
 | Assistant Stage Manager | David Sugarman |
+| Casting | Johnson Liff Associates, The TRC Company |
+| Company Manager | Diana L Fairbanks |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | The Publicity Office |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Production Stage Manager | Lori M Doyle |
 | Stage Manager | Debra A Acquavella |
+| assistant company manager | Jacob Hauser |
 | assistant stage manager | David Sugarman |
+| casting | Tara Rubin |
+| company manager | Diana L Fairbanks |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| marketing consultant | Margery Singer |
+| press representative | The Publicity Office |
 | production stage manager | Lori M Doyle |
 | stage manager | Debra A Acquavella |
 

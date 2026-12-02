@@ -363,18 +363,75 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Bryce McDonald"
       person_id: "13334"
+    - role: "company manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "general manager"
+      name: "Rebecca Habel"
+      person_id: "91870"
     - role: "production stage manager"
       name: "Robyn Henry"
       person_id: "95214"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "interactive marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Production Stage Manager"
       name: "Robyn Henry"
       person_id: "95214"
     - role: "Stage Manager"
       name: "Bryce McDonald"
       person_id: "13334"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "Casting"
+      name: "Kate Boka"
+      person_id: "61994"
+    - role: "General Manager"
+      name: "Rebecca Habel"
+      person_id: "91870"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Carly DiFulvio Allen"
+      person_id: "pbp-carlydifulvioallen"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Bryce McDonald"
       person_id: "13334"
@@ -889,6 +946,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roundabout Theatre Company |
+| producer (original) | The+Stratford+Shakespeare+Festival |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
 | Casting | Carrie Gardner, Jim Carnahan, Kate Boka |
 | Company Manager | Carly DiFulvio Allen |
@@ -896,22 +960,15 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
-| Producer | Roundabout Theatre Company |
+| Production Stage Manager | Bryce McDonald, Robyn Henry |
 | Roundabout General Manager | Sydney Beers |
+| Stage Manager | Bryce McDonald, Sara Cox Bradley |
 | advertising | Inc. Spotco |
 | casting | Jim Carnahan C.S.A. |
 | company manager | Carly DiFulvio |
 | general manager | Rebecca Habel |
 | general press representative | Boneau  Bryan Brown |
 | interactive marketing | Situation Interactive |
-| producer (original) | The+Stratford+Shakespeare+Festival |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Bryce McDonald, Robyn Henry |
-| Stage Manager | Bryce McDonald, Sara Cox Bradley |
 | production manager | Aurora Productions |
 | production stage manager | Robyn Henry |
 | stage manager | Bryce McDonald |

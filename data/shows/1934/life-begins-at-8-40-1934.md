@@ -1107,15 +1107,27 @@ people:
     - role: "stage manager"
       name: "Archie Thomson"
       person_id: "6488"
+    - role: "press representative"
+      name: "C P Greneker"
+      person_id: "13812"
     - role: "assistant stage manager"
       name: "Jay Conley"
       person_id: "53259"
+    - role: "company manager"
+      name: "John Shubert"
+      person_id: "58555"
     - role: "Stage Manager"
       name: "Archie Thomson"
       person_id: "6488"
     - role: "Assistant Stage Manager"
       name: "Jay Conley"
       person_id: "53259"
+    - role: "Company Manager"
+      name: "John Shubert"
+      person_id: "58555"
+    - role: "Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1399,11 +1411,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John Shubert |
-| Press Representative | CP Greneker |
 | Producer | Messrs Shubert |
-| company manager | John Shubert |
-| press representative | C P Greneker |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -1411,8 +1419,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jay Conley |
+| Company Manager | John Shubert |
+| Press Representative | CP Greneker |
 | Stage Manager | Archie Thomson |
 | assistant stage manager | Jay Conley |
+| company manager | John Shubert |
+| press representative | C P Greneker |
 | stage manager | Archie Thomson |
 
 ## Orchestra

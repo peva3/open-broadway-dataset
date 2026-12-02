@@ -186,6 +186,9 @@ people:
       name: "National Theatre of Scotland"
       person_id: "pbp-nationaltheatreofscotland"
   crew:
+    - role: "casting (additional)"
+      name: "Cindy Tolan"
+      person_id: "18270"
     - role: "production stage manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -195,6 +198,33 @@ people:
     - role: "Stage Manager"
       name: "Robert Witherow"
       person_id: "95008"
+    - role: "Additional Casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "Additional Casting"
+      name: "Adam Caldwell"
+      person_id: "760"
+    - role: "Company Manager"
+      name: "Ryan Conway"
+      person_id: "pbp-ryanconway"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Marketing and Interactive"
+      name: "DTE Agency"
+      person_id: "pbp-dteagency"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -361,17 +391,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | Adam Caldwell, Cindy Tolan |
-| Advertising | AKA |
 | Associate Producer | Hunter Chancellor |
-| Company Manager | Ryan Conway |
-| General Press Representative | The Publicity Office |
-| Marketing and Interactive | DTE Agency |
 | Original Producer | National Theatre of Scotland |
-| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski |
 | Producer | Bellanca Smigel Rutter, Caiola Productions, Carl Daikeler, Cody Lassen, Dean Roth, Elliott Masie, Hunter Arnold, Joan Raffe &amp; Jhett Tolentino, John C. Hall, Julia Broder, Kat White, Ken Davenport, Ken Mahoney, Marguerite Steed Hoffman, Michael Desantis, Neil Gooding Productions |
 | associate producer | Hunter Chancellor |
-| casting (additional) | Cindy Tolan |
 | producer | Ken Davenport |
 | producer (in association with) | Kat White |
 
@@ -379,8 +402,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Adam Caldwell, Cindy Tolan |
+| Advertising | AKA |
+| Company Manager | Ryan Conway |
+| General Press Representative | The Publicity Office |
+| Marketing and Interactive | DTE Agency |
+| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Robert Witherow |
+| casting (additional) | Cindy Tolan |
 | production stage manager | Kristen Harris |
 
 ## Orchestra

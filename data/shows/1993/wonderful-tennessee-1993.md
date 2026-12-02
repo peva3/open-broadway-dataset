@@ -200,18 +200,48 @@ people:
       name: "The Abbey Theatre of Dublin"
       person_id: "pbp-theabbeytheatreofdublin"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting consultant"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Judith Binus"
       person_id: "60673"
     - role: "production stage manager"
       name: "Sally Jacobs"
       person_id: "97939"
+    - role: "general press representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "company manager"
+      name: "Thomas P Santopietro"
+      person_id: "104692"
     - role: "Production Stage Manager"
       name: "Sally Jacobs"
       person_id: "97939"
     - role: "Stage Manager"
       name: "Judith Binus"
       person_id: "60673"
+    - role: "Casting Consultant"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Tom Santopietro"
+      person_id: "105598"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "General Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -374,17 +404,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Casting Consultant | Hughes / Moss Casting |
-| Company Manager | Tom Santopietro |
-| General Manager | Joseph Harris |
-| General Press Representative | Sam Rudy, Shirley Herz |
 | Original Producer | The Abbey Theatre of Dublin |
 | Producer | Noel Pearson, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Thomas P Santopietro |
-| general press representative | Sam Rudy |
 | producer | Noel Pearson |
 | producer (in association with) | Joseph Harris |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -393,8 +414,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting Consultant | Hughes / Moss Casting |
+| Company Manager | Tom Santopietro |
+| General Manager | Joseph Harris |
+| General Press Representative | Sam Rudy, Shirley Herz |
 | Production Stage Manager | Sally Jacobs |
 | Stage Manager | Judith Binus |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Thomas P Santopietro |
+| general press representative | Sam Rudy |
 | production stage manager | Sally Jacobs |
 | stage manager | Judith Binus |
 

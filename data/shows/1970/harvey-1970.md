@@ -227,12 +227,21 @@ people:
     - role: "production stage manager"
       name: "Don Lamb"
       person_id: "24017"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Production Stage Manager"
       name: "Bruce A Hoover"
       person_id: "13111"
     - role: "Production Stage Manager"
       name: "Don Lamb"
       person_id: "24017"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -422,16 +431,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Alfred De Liagre, Jr. |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Alfred De Liagre, Jr., The American National Theatre and Academy |
-| press representative | Sol Jacobson |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Bruce A Hoover, Don Lamb |
+| press representative | Sol Jacobson |
 | production stage manager | Don Lamb |
 
 ## Orchestra

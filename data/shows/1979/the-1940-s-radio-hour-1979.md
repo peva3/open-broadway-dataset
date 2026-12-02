@@ -454,15 +454,30 @@ people:
       name: "Roger Berlind"
       person_id: "95353"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Craig Jacobs"
       person_id: "19971"
     - role: "production stage manager"
       name: "Ed Aldridge"
       person_id: "26521"
+    - role: "general manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "advertising"
+      name: "J Walter Thompson"
+      person_id: "49828"
     - role: "assistant stage manager"
       name: "James Lockhart"
       person_id: "51822"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "company manager"
+      name: "Susan Bell"
+      person_id: "102029"
     - role: "Production Stage Manager"
       name: "Edwin Aldridge"
       person_id: "28422"
@@ -472,6 +487,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Lockhart"
       person_id: "51822"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Advertising"
+      name: "The Entertainment Group of J. W. Thompson"
+      person_id: "pbp-theentertainmentgroupofjwthompson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -770,27 +800,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
-| Casting | Johnson Liff Associates |
-| Company Manager | Susan Bell |
-| General Manager | Frank Scardino |
-| General Press Representative | The Merlin Group, Ltd. |
 | Producer | Ira Bernstein, Joseph Harris, Jujamcyn Theaters, Richard G Wolff, Roger Berlind |
-| advertising | J Walter Thompson |
-| casting | Johnson Liff Associates |
-| company manager | Susan Bell |
-| general manager | Frank Scardino |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Jujamcyn Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
 | Assistant Stage Manager | James Lockhart |
+| Casting | Johnson Liff Associates |
+| Company Manager | Susan Bell |
+| General Manager | Frank Scardino |
+| General Press Representative | The Merlin Group, Ltd. |
 | Production Stage Manager | Edwin Aldridge |
 | Stage Manager | Craig Jacobs |
+| advertising | J Walter Thompson |
 | assistant stage manager | James Lockhart |
+| casting | Johnson Liff Associates |
+| company manager | Susan Bell |
+| general manager | Frank Scardino |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Ed Aldridge |
 | stage manager | Craig Jacobs |
 

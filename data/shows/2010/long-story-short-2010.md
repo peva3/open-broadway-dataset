@@ -160,9 +160,54 @@ people:
     - role: "production stage manager"
       name: "Daniel Kells"
       person_id: "20965"
+    - role: "advertising"
+      name: "Hofstetter + Partners"
+      person_id: "47110"
+    - role: "company manager"
+      name: "Holly Sutton"
+      person_id: "47160"
+    - role: "general manager"
+      name: "KL Management"
+      person_id: "61676"
+    - role: "press representative"
+      name: "Rubenstein Communications"
+      person_id: "96704"
     - role: "Production Stage Manager"
       name: "Daniel Kells"
       person_id: "20965"
+    - role: "General Manager"
+      name: "Cesa Entertainment"
+      person_id: "pbp-cesaentertainment"
+    - role: "General Manager"
+      name: "Jamie Cesa"
+      person_id: "pbp-jamiecesa"
+    - role: "General Manager"
+      name: "KL Management"
+      person_id: "61676"
+    - role: "General Manager"
+      name: "MEP"
+      person_id: "pbp-mep"
+    - role: "Company Manager"
+      name: "Holly Sutton"
+      person_id: "47160"
+    - role: "General Press Representative"
+      name: "Rubenstein Communications, Inc."
+      person_id: "pbp-rubensteincommunicationsinc"
+    - role: "Press Representative"
+      name: "Tom Keaney"
+      person_id: "pbp-tomkeaney"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Hofstetter + Partners"
+      person_id: "47110"
+    - role: "Advertising"
+      name: "Agency 212"
+      person_id: "pbp-agency212"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -317,24 +362,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Agency 212, Hofstetter + Partners |
-| Company Manager | Holly Sutton |
-| General Manager | Cesa Entertainment, Jamie Cesa, KL Management, MEP |
-| General Press Representative | Rubenstein Communications, Inc. |
-| Marketing | HHC Marketing |
-| Press Representative | Amy Jacobs, Tom Keaney |
 | Producer | Allen Spivak, Avram Freedberg/Mary Beth Dale, Dan Frishwasser, Debbie Bisno, Eva Price, George Shapiro, Jack Thomas, Jerry Frankel, Matthew Salloway, Richard Martini, Richard Winkler, Sheldon Fireman, Will Dombrowski |
-| advertising | Hofstetter + Partners |
-| company manager | Holly Sutton |
-| general manager | KL Management |
-| press representative | Rubenstein Communications |
 | producer | Richard Winkler |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Agency 212, Hofstetter + Partners |
+| Company Manager | Holly Sutton |
+| General Manager | Cesa Entertainment, Jamie Cesa, KL Management, MEP |
+| General Press Representative | Rubenstein Communications, Inc. |
+| Marketing | HHC Marketing |
+| Press Representative | Amy Jacobs, Tom Keaney |
 | Production Stage Manager | Daniel Kells |
+| advertising | Hofstetter + Partners |
+| company manager | Holly Sutton |
+| general manager | KL Management |
+| press representative | Rubenstein Communications |
 | production stage manager | Daniel Kells |
 
 ## Orchestra

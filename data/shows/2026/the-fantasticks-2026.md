@@ -237,6 +237,12 @@ people:
       name: "Beguelin-Sleeman Productions"
       person_id: "pbp-beguelinsleemanproductions"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Patrick Goodwin"
+      person_id: "87184"
     - role: "Senior Production Manager"
       name: "Michael Catalan"
       person_id: "pbp-michaelcatalan"
@@ -255,6 +261,33 @@ people:
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Associate General Manager"
+      name: "Cameron Appel"
+      person_id: "pbp-cameronappel"
+    - role: "Company Manager"
+      name: "Kate Wall"
+      person_id: "pbp-katewall"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Colleen Dunn"
+      person_id: "19354"
+    - role: "Press Representative"
+      name: "Nicolette Carcaldi"
+      person_id: "pbp-nicolettecarcaldi"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Chief Marketing Officer, Second Stage Theater"
+      name: "Laura DiLorenzo"
+      person_id: "pbp-lauradilorenzo"
   orchestra:
     - instrument: "Piano/Celeste"
       performer: "Rick Hip Flores"
@@ -465,21 +498,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | Cameron Appel |
-| Casting | Patrick Goodwin, The Telsey Office |
-| Chief Marketing Officer, Second Stage Theater | Laura DiLorenzo |
 | Co-Producer | Beguelin-Sleeman Productions, Haffner-Wright Theatricals, Hilary Ley Jager, Jayne Baron Sherman, No Guarantees Productions |
-| Company Manager | Kate Wall |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Colleen Dunn, Matt Polk, Nicolette Carcaldi, Tom D'Ambrosio |
 | Producer | Broadway &amp; Beyond Theatricals, Daryl Roth, Second Stage Theater, True North Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Becky Fleming, Narissa Agustin |
+| Associate General Manager | Cameron Appel |
+| Casting | Patrick Goodwin, The Telsey Office |
+| Chief Marketing Officer, Second Stage Theater | Laura DiLorenzo |
+| Company Manager | Kate Wall |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colleen Dunn, Matt Polk, Nicolette Carcaldi, Tom D'Ambrosio |
 | Production Manager | Cameron Camden |
 | Production Stage Manager | Charles M. Turner III |
 | Props Supervisor | Kathy FabianPropstar |

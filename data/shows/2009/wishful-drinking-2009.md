@@ -130,12 +130,57 @@ people:
       name: "Garret Edington"
       person_id: "pbp-garretedington"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "assistant company manager"
+      name: "Chris Minnick"
+      person_id: "17743"
     - role: "production stage manager"
       name: "Daniel Kells"
       person_id: "20965"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "interactive marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "general manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Production Stage Manager"
       name: "Daniel Kells"
       person_id: "20965"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Assistant Company Manager"
+      name: "Chris Minnick"
+      person_id: "17743"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -397,19 +442,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Chris Minnick |
 | Associate Producer | Garret Edington |
-| General Press Representative | Aperture Public Relations |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Emily Meagher, Jessica Johnson, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| advertising | Inc. Spotco |
-| assistant company manager | Chris Minnick |
-| general manager | Sydney Beers |
-| general press representative | Boneau  Bryan Brown |
-| interactive marketing | Situation Interactive |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Jonathan Reinis |
 | producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -418,7 +452,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Chris Minnick |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Emily Meagher, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Daniel Kells |
+| Roundabout General Manager | Sydney Beers |
+| advertising | Inc. Spotco |
+| assistant company manager | Chris Minnick |
+| general manager | Sydney Beers |
+| general press representative | Boneau  Bryan Brown |
+| interactive marketing | Situation Interactive |
 | production stage manager | Daniel Kells |
 
 ## Orchestra

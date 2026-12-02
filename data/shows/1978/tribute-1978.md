@@ -196,9 +196,24 @@ people:
       name: "Morton Gottlieb"
       person_id: "81933"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "press representative"
+      name: "Fred Nathan"
+      person_id: "36567"
     - role: "2nd assistant stage manager"
       name: "Laura Beattie"
       person_id: "64854"
+    - role: "company manager"
+      name: "Martin Cohen"
+      person_id: "75233"
     - role: "assistant stage manager"
       name: "Tom Capps"
       person_id: "105321"
@@ -211,6 +226,21 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Laura Beattie"
       person_id: "64854"
+    - role: "General Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Company Manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "General Press Representative"
+      name: "Solters &amp; Roskin, Inc."
+      person_id: "pbp-soltersamproskininc"
+    - role: "Press Representative"
+      name: "Fred Nathan"
+      person_id: "36567"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -386,18 +416,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino |
 | Associate Producer | Ben Rosenberg, Warren Crane |
-| Company Manager | Martin Cohen |
-| General Manager | Ben Rosenberg |
-| General Press Representative | Solters &amp; Roskin, Inc. |
-| Press Representative | Fred Nathan |
 | Producer | Morton Gottlieb |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Martin Cohen |
-| general manager | Ben Rosenberg |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Fred Nathan |
 | producer | Morton Gottlieb |
 
 ## Stage Crew
@@ -406,9 +426,19 @@ No music credits recorded.
 | --- | --- |
 | 2nd Assistant Stage Manager | Laura Beattie |
 | 2nd assistant stage manager | Laura Beattie |
+| Advertising | Matthew Serino |
 | Assistant Stage Manager | Tom Capps |
+| Company Manager | Martin Cohen |
+| General Manager | Ben Rosenberg |
+| General Press Representative | Solters &amp; Roskin, Inc. |
+| Press Representative | Fred Nathan |
 | Production Stage Manager | Warren Crane |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Tom Capps |
+| company manager | Martin Cohen |
+| general manager | Ben Rosenberg |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Fred Nathan |
 
 ## Orchestra
 

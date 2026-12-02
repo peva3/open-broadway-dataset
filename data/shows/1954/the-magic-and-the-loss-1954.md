@@ -115,12 +115,27 @@ people:
       name: "Alexander H Cohen"
       person_id: "2633"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "stage manager"
       name: "John Barry Ryan"
       person_id: "56855"
+    - role: "general manager"
+      name: "Philip Adler"
+      person_id: "89649"
     - role: "Stage Manager"
       name: "John Barry Ryan"
       person_id: "56855"
+    - role: "General Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -251,18 +266,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Philip Adler |
-| Press Representative | Ben Washer, Frank Goodman |
 | Producer | Alexander H Cohen, Ralph Alswang |
-| general manager | Philip Adler |
-| press representative | Ben Washer |
 | producer | Alexander H Cohen |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Philip Adler |
+| Press Representative | Ben Washer, Frank Goodman |
 | Stage Manager | John Barry Ryan |
+| general manager | Philip Adler |
+| press representative | Ben Washer |
 | stage manager | John Barry Ryan |
 
 ## Orchestra

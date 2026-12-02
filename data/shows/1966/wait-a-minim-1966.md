@@ -162,9 +162,27 @@ people:
       name: "Frank Productions, Inc."
       person_id: "pbp-frankproductionsinc"
   crew:
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "press representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
     - role: "Stage Manager"
       name: "Frank Rembach"
       person_id: "35891"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Press Representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra:
     - instrument: "Guitar, drums, others"
       performer: "Andrew Tracey"
@@ -346,20 +364,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| General Manager | Ira Bernstein |
-| Press Representative | Reuben Rabinovitch |
 | Producer | Frank Productions, Inc. |
-| advertising | Ingram Ash |
-| general manager | Ira Bernstein |
-| press representative | Reuben Rabinovitch |
 | producer | Inc. Frank Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| General Manager | Ira Bernstein |
+| Press Representative | Reuben Rabinovitch |
 | Stage Manager | Frank Rembach |
+| advertising | Ingram Ash |
+| general manager | Ira Bernstein |
+| press representative | Reuben Rabinovitch |
 
 ## Orchestra
 

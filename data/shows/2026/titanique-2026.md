@@ -368,6 +368,12 @@ people:
       name: "FGSW Productions/Iris Smith"
       person_id: "pbp-fgswproductionsirissmith"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Rachel Hoffman"
+      person_id: "90846"
     - role: "Production Stage Manager"
       name: "Rick Steiger"
       person_id: "93363"
@@ -380,12 +386,57 @@ people:
     - role: "Production Props"
       name: "Lilian Sun"
       person_id: "pbp-liliansun"
+    - role: "General Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Associate General Manager"
+      name: "Siani Woods"
+      person_id: "pbp-sianiwoods"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "Associate Company Manager"
+      name: "Thomas Bertron"
+      person_id: "pbp-thomasbertron"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representatie"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Caitlin Brightman"
+      person_id: "pbp-caitlinbrightman"
+    - role: "Press Representative"
+      name: "Danaley Silan"
+      person_id: "pbp-danaleysilan"
+    - role: "Advertising"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Marketing Supervision"
+      name: "Brand Nexus"
+      person_id: "pbp-brandnexus"
+    - role: "Marketing Supervision"
+      name: "Michele Groner"
+      person_id: "pbp-michelegroner"
+    - role: "Influencer Marketing"
+      name: "Our Time Influence"
+      person_id: "pbp-ourtimeinfluence"
     - role: "Production Stage Manager"
       name: "Alice M. Pollitt"
       person_id: "pbp-alicempollitt"
     - role: "Stage Manager"
       name: "Howard Tilkin"
       person_id: "pbp-howardtilkin"
+    - role: "Associate Company Manager"
+      name: "Chandler Jez"
+      person_id: "pbp-chandlerjez"
   orchestra:
     - instrument: "Keyboard"
       performer: "Alex “Goldie” Golden"
@@ -972,11 +1023,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Co-Producer | Bowen Yang, Broadway MDs, Constantine Rousouli, Crossroads Live, D'Angora Padgett Productions/Willette Klausner, Deborah Cox &amp; Melissa Haizlip, Diamond Dog Entertainment, FGSW Productions/Iris Smith, Griffin Schultz/Donald Smith, Hungryman Entertainment, IPN/NSST Entertainment, JC Chasez/Boucher &amp; Grant, James Berwind, James L Nederlander, Jelmoni &amp; Lazar/Lauren Kennedy Brady, Joey Fatone &amp; Joe Mulvihill, John Gore Organization, Ken Davenport, MEP, Marla Mindelle, Matt Rogers, Monica Saunders-Weinberg, OD Company/OD Universe &amp; Co., Patty Baker, Perakos-Fellman Adventures, Rogers &amp; Spiro, Scott &amp; Mark Hoying/Manhead Merch, ShowTown Productions &amp; Matthew Sycle, Tom Tuft, Tristan Schukraft, Tye Blue |
+| Producer | Eva Price |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Situation Interactive |
+| Assistant Stage Manager | Chelsea Olivia Friday |
 | Associate Company Manager | Chandler Jez, Thomas Bertron |
 | Associate General Manager | Siani Woods |
 | Casting | Rachel Hoffman, The Telsey Office |
-| Co-Producer | Bowen Yang, Broadway MDs, Constantine Rousouli, Crossroads Live, D'Angora Padgett Productions/Willette Klausner, Deborah Cox &amp; Melissa Haizlip, Diamond Dog Entertainment, FGSW Productions/Iris Smith, Griffin Schultz/Donald Smith, Hungryman Entertainment, IPN/NSST Entertainment, JC Chasez/Boucher &amp; Grant, James Berwind, James L Nederlander, Jelmoni &amp; Lazar/Lauren Kennedy Brady, Joey Fatone &amp; Joe Mulvihill, John Gore Organization, Ken Davenport, MEP, Marla Mindelle, Matt Rogers, Monica Saunders-Weinberg, OD Company/OD Universe &amp; Co., Patty Baker, Perakos-Fellman Adventures, Rogers &amp; Spiro, Scott &amp; Mark Hoying/Manhead Merch, ShowTown Productions &amp; Matthew Sycle, Tom Tuft, Tristan Schukraft, Tye Blue |
 | Company Manager | Lizbeth Cone |
 | General Manager | Megan Curren |
 | General Press Representative | Vivacity Media Group |
@@ -985,13 +1043,6 @@ No guest appearances recorded.
 | Marketing Supervision | Brand Nexus, Michele Groner |
 | Press Representatie | Leslie Papa |
 | Press Representative | Caitlin Brightman, Danaley Silan, Whitney Holden Gore |
-| Producer | Eva Price |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Chelsea Olivia Friday |
 | Production Props | Lilian Sun |
 | Production Stage Manager | Alice M. Pollitt, Rick Steiger |
 | Stage Manager | Alice M. Pollitt, Howard Tilkin |

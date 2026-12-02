@@ -328,6 +328,30 @@ people:
     - role: "Stage Manager"
       name: "Lauren Cavanaugh"
       person_id: "pbp-laurencavanaugh"
+    - role: "Company Manager"
+      name: "Miguel Ortiz"
+      person_id: "pbp-miguelortiz"
+    - role: "Assistant Company Manager"
+      name: "Anna Elisabeth Wheeler"
+      person_id: "pbp-annaelisabethwheeler"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Kenya Williams"
+      person_id: "pbp-kenyawilliams"
+    - role: "Advertising & Digital Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -507,13 +531,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Digital Marketing | SpotCo |
-| Assistant Company Manager | Anna Elisabeth Wheeler |
 | Co-Producer | ATG Entertainment, Annapurna Theatre, Elizabeth Armstrong, Erica Lynn Schwartz &amp; Matt Picheny, Hal Luftig, Jonathan Reinis, Len Blavatnik, Nonesuch Records, Shira Friedman, Steve Traxler, Steven Rosenthal, Thomas Laub, Warner / Chappell Music, Inc. |
-| Company Manager | Miguel Ortiz |
 | Executive Producer | Allan Williams |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Kenya Williams, Michelle Farabaugh, Susanne Tighe |
 | Producer | Kristin Caskey, Mike Isaacson, Patrick Catullo, Todomundo |
 | Producer for ATG Productions | Bee Carrozzini |
 
@@ -521,6 +540,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Digital Marketing | SpotCo |
+| Assistant Company Manager | Anna Elisabeth Wheeler |
+| Company Manager | Miguel Ortiz |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Kenya Williams, Michelle Farabaugh, Susanne Tighe |
 | Production Stage Manager | Julie DeVore |
 | Stage Manager | Lauren Cavanaugh |
 

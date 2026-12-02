@@ -641,6 +641,12 @@ people:
     - role: "production stage manager"
       name: "BD Kranz"
       person_id: "7987"
+    - role: "general manager"
+      name: "Eddie Lewis"
+      person_id: "26775"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "stage manager"
       name: "Samuel Liff"
       person_id: "98381"
@@ -656,6 +662,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Harry Asmus"
       person_id: "43729"
+    - role: "General Manager"
+      name: "Eddie Lewis"
+      person_id: "26775"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -915,11 +930,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Eddie Lewis |
-| Press Representative | Frank Goodman, Richard Maney |
 | Producer | Arthur Lesser |
-| general manager | Eddie Lewis |
-| press representative | Richard Maney |
 | producer | Arthur Lesser |
 
 ## Stage Crew
@@ -927,8 +938,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Harry Asmus, Ted Cappy |
+| General Manager | Eddie Lewis |
+| Press Representative | Frank Goodman, Richard Maney |
 | Production Stage Manager | Ben Kranz |
 | Stage Manager | Samuel Liff |
+| general manager | Eddie Lewis |
+| press representative | Richard Maney |
 | production stage manager | BD Kranz |
 | stage manager | Samuel Liff |
 

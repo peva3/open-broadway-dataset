@@ -135,6 +135,12 @@ people:
     - role: "Production Stage Manager"
       name: "Ben Kranz"
       person_id: "9237"
+    - role: "General Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "General Press Representative"
+      name: "Jane Friedman"
+      person_id: "pbp-janefriedman"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -274,7 +280,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Jane Friedman, Samuel J Friedman |
 | Producer | Edgar Lansbury |
 | producer | Edgar Lansbury |
 | producer (in association with) | Inc. Tdj Prods |
@@ -283,6 +288,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Jane Friedman, Samuel J Friedman |
 | Production Stage Manager | Ben Kranz |
 | production stage manager | Ben D Kranz |
 

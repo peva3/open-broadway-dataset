@@ -253,18 +253,69 @@ people:
       name: "The Kneehigh Theatre"
       person_id: "103815"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denise Cooper"
+      person_id: "22954"
     - role: "stage manager"
       name: "Jon Krause"
       person_id: "59039"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "casting (u.k.)"
+      name: "Sam Jones"
+      person_id: "98118"
+    - role: "casting (u.s.)"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "roundabout general manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Production Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
     - role: "Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "U.K. Casting"
+      name: "Sam Jones"
+      person_id: "98118"
+    - role: "U.S. Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "U.S. Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -619,31 +670,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | The Kneehigh Theatre |
+| Producer | Roundabout Theatre Company |
+| producer (in association with) | Dafydd Rogers |
+| producer (original) | The Kneehigh Theatre |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
 | Company Manager | Denise Cooper |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
-| Original Producer | The Kneehigh Theatre |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
-| Producer | Roundabout Theatre Company |
+| Production Stage Manager | Peter Hanson |
 | Roundabout General Manager | Sydney Beers |
+| Stage Manager | Jon Krause |
 | U.K. Casting | Sam Jones |
 | U.S. Casting | Jim Carnahan, Stephen Kopel |
 | casting (u.k.) | Sam Jones |
 | casting (u.s.) | Stephen Kopel |
 | company manager | Denise Cooper |
 | general press representative | Boneau  Bryan Brown |
-| producer (in association with) | Dafydd Rogers |
-| producer (original) | The Kneehigh Theatre |
-| roundabout general manager | Sydney Beers |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Peter Hanson |
-| Stage Manager | Jon Krause |
 | production stage manager | Peter Hanson |
+| roundabout general manager | Sydney Beers |
 | stage manager | Jon Krause |
 
 ## Orchestra

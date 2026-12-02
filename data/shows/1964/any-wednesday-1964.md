@@ -196,12 +196,48 @@ people:
       name: "Edward Specter Productions, Inc."
       person_id: "pbp-edwardspecterproductionsinc"
   crew:
+    - role: "general manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "press representative"
+      name: "Mel Kopp"
+      person_id: "78015"
+    - role: "casting consultant"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - role: "production stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
     - role: "Production Stage Manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "Casting Consultant"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "Casting Consultant"
+      name: "Alan Shayne"
+      person_id: "1930"
+    - role: "General Manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Mel Kopp"
+      person_id: "78015"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -414,24 +450,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Casting Consultant | Alan Shayne, Michael Shurtleff |
-| General Manager | Edward H Davis |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Mel Kopp |
 | Producer | Edward Specter Productions, Inc., Frank Granat, George W George, Howard Erskine, Peter S Katz |
-| advertising | Ingram Ash |
-| casting consultant | Michael Shurtleff |
-| general manager | Edward H Davis |
-| general press representative | Lee Solters |
-| press representative | Mel Kopp |
 | producer | Peter S Katz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting Consultant | Alan Shayne, Michael Shurtleff |
+| General Manager | Edward H Davis |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Mel Kopp |
 | Production Stage Manager | Porter Van Zandt |
+| advertising | Ingram Ash |
+| casting consultant | Michael Shurtleff |
+| general manager | Edward H Davis |
+| general press representative | Lee Solters |
+| press representative | Mel Kopp |
 | production stage manager | Porter Van Zandt |
 
 ## Orchestra

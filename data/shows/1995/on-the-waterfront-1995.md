@@ -463,12 +463,33 @@ people:
       name: "TDI Inc"
       person_id: "pbp-tdiinc"
   crew:
+    - role: "national press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press assistant"
+      name: "Bill Klemm"
+      person_id: "11179"
+    - role: "general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
     - role: "stage manager"
       name: "Debora F Porazzi"
       person_id: "22654"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "company manager"
+      name: "Mitchell Weiss"
+      person_id: "81215"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "associate general manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
@@ -478,6 +499,21 @@ people:
     - role: "Stage Manager"
       name: "Debora F Porazzi"
       person_id: "22654"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "Company Manager"
+      name: "Mitchell Weiss"
+      person_id: "81215"
+    - role: "Press Representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -676,21 +712,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
 | Associate Producer | Follows Latimer Productions, Keith Hurd, Lauren Doll, Lesley Mazzotta, Marcus Ticotin, Paula Heil Fisher, Robert Barandes, TDI Inc, Wayne Nathan |
-| Casting | Jay Binder |
-| Company Manager | Mitchell Weiss |
-| General Manager | Charlotte W Wilcox |
-| Press Representative | Peter Cromarty |
 | Producer | Dan Markley, David Young, Dina Wein-Reis, Harvey J. Klaris, James L Simon, Michael Skipper, Mitchell Maxwell, Palmer Video Corporation, Pines / Goldberg, Victoria Maxwell, Workin' Man Films, Inc. |
-| advertising | Russek Advertising |
-| associate general manager | Susan Sampliner |
 | associate producer | Marcus Ticotin |
-| casting | Jay Binder |
-| company manager | Mitchell Weiss |
-| general manager | Charlotte W Wilcox |
-| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press assistant | Bill Klemm |
 | producer | David Young |
 | producer (in association with) | Alan J Schuster |
 
@@ -698,8 +722,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting | Jay Binder |
+| Company Manager | Mitchell Weiss |
+| General Manager | Charlotte W Wilcox |
+| Press Representative | Peter Cromarty |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | David Hyslop, Debora F Porazzi |
+| advertising | Russek Advertising |
+| associate general manager | Susan Sampliner |
+| casting | Jay Binder |
+| company manager | Mitchell Weiss |
+| general manager | Charlotte W Wilcox |
+| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press assistant | Bill Klemm |
 | production stage manager | Franklin Keysar |
 | stage manager | Debora F Porazzi |
 

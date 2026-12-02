@@ -571,9 +571,24 @@ people:
       name: "Jeffrey A. Sine"
       person_id: "pbp-jeffreyasine"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "associate company manager"
+      name: "Bess Eckstein"
+      person_id: "10139"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production manager"
       name: "Gene O'Donovan"
       person_id: "38003"
+    - role: "casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
     - role: "assistant stage manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
@@ -583,6 +598,12 @@ people:
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
     - role: "Production Manager"
       name: "Gene O'Donovan"
       person_id: "38003"
@@ -595,6 +616,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
+    - role: "Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Associate Company Manager"
+      name: "Bess Eckstein"
+      person_id: "10139"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Keyboards"
       performer: "Matthew Sklar"
@@ -1232,21 +1283,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Bess Eckstein |
-| Casting | Heidi Griffiths, Jordan Thaler |
-| General Manager | Stuart Thompson Productions |
-| General Press Representative | Aperture Public Relations |
-| Marketing | TMG - The Marketing Group |
-| Press Representative | Amy Jacobs, Chris Boneau, Juliana Hannett |
 | Producer | Carole Shorenstein Hays, Cheryl Wiesenfeld, Clear Channel Entertainment, Daryl Roth, Elisabeth Morten, Fox Theatricals, Freddy De Mann, Frederick Zollo, Greg Holland, Home Box Office, Inc., Jane Bergère, Jeffrey A. Sine, Jennifer Manocherian, Joan Cullman, Jujamcyn Theaters, Margo Lion, Roger Berlind, Ruth Hendel, Scott Nederlander, Scott Rudin |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Bess Eckstein |
-| casting | Jordan Thaler |
-| general manager | Stuart Thompson Productions |
-| general press representative | Boneau  Bryan Brown |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press associate | Amy Jacobs |
 | producer | Frederick Zollo |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1254,11 +1291,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Kevin Bertolacci |
+| Associate Company Manager | Bess Eckstein |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Amy Jacobs, Chris Boneau, Juliana Hannett |
 | Production Manager | Gene O'Donovan |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Lisa Dawn Cave |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Kevin Bertolacci |
+| associate company manager | Bess Eckstein |
+| casting | Jordan Thaler |
+| general manager | Stuart Thompson Productions |
+| general press representative | Boneau  Bryan Brown |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press associate | Amy Jacobs |
 | production manager | Gene O'Donovan |
 | production stage manager | Rick Steiger |
 | stage manager | Lisa Dawn Cave |

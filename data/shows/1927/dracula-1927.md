@@ -117,9 +117,18 @@ people:
     - role: "stage manager"
       name: "Carl Reed"
       person_id: "14362"
+    - role: "general manager"
+      name: "Louis Cline"
+      person_id: "69021"
+    - role: "company manager"
+      name: "Warren O'Hara"
+      person_id: "109539"
     - role: "Stage Manager"
       name: "Carl Reed"
       person_id: "14362"
+    - role: "General Manager"
+      name: "Louis Cline"
+      person_id: "69021"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -254,17 +263,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Louis Cline |
 | Producer | Horace Liveright |
-| company manager | Warren O'Hara |
-| general manager | Louis Cline |
 | producer | Horace Liveright |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Louis Cline |
 | Stage Manager | Carl Reed |
+| company manager | Warren O'Hara |
+| general manager | Louis Cline |
 | stage manager | Carl Reed |
 
 ## Orchestra

@@ -134,18 +134,33 @@ people:
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
     - role: "stage manager"
       name: "Jack Luchsinger"
       person_id: "50436"
     - role: "production stage manager"
       name: "Philip Barry Jr."
       person_id: "89662"
+    - role: "press assistant"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "general manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
     - role: "Production Stage Manager"
       name: "Philip Barry Jr."
       person_id: "89662"
     - role: "Stage Manager"
       name: "Jack Luchsinger"
       person_id: "50436"
+    - role: "General Manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -322,19 +337,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Samuel H Schwartz |
-| Press Representative | Bernard Simon |
 | Producer | Alfred De Liagre, Jr. |
-| general manager | Samuel H Schwartz |
-| press assistant | Robert Ganshaw |
-| press representative | Bernard Simon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Samuel H Schwartz |
+| Press Representative | Bernard Simon |
 | Production Stage Manager | Philip Barry Jr. |
 | Stage Manager | Jack Luchsinger |
+| general manager | Samuel H Schwartz |
+| press assistant | Robert Ganshaw |
+| press representative | Bernard Simon |
 | production stage manager | Philip Barry Jr. |
 | stage manager | Jack Luchsinger |
 

@@ -90,9 +90,15 @@ people:
     - role: "stage manager"
       name: "Bernard Pollack"
       person_id: "9666"
+    - role: "press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "Stage Manager"
       name: "Bernard Pollack"
       person_id: "9666"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -235,9 +241,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Shirley Herz |
 | Producer | Charles B Block |
-| press representative | Shirley Herz |
 | producer | Charles B Block |
 | producer (in association with) | Burry Fredrik |
 
@@ -245,7 +249,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Shirley Herz |
 | Stage Manager | Bernard Pollack |
+| press representative | Shirley Herz |
 | stage manager | Bernard Pollack |
 
 ## Orchestra

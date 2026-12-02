@@ -160,15 +160,54 @@ people:
     - role: "production stage manager"
       name: "Arabella Powell"
       person_id: "6431"
+    - role: "online marketing"
+      name: "Bay+Bridge+Productions"
+      person_id: "8699"
+    - role: "publicity"
+      name: "Blanca Lasalle"
+      person_id: "11722"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Chelsea Antrim"
       person_id: "17458"
+    - role: "company manager"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "advertising"
+      name: "Neil Turton"
+      person_id: "84172"
     - role: "Production Stage Manager"
       name: "Arabella Powell"
       person_id: "6431"
     - role: "Stage Manager"
       name: "Chelsea Antrim"
       person_id: "17458"
+    - role: "Company Manager"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Publicity"
+      name: "Blanca Lasalle"
+      person_id: "11722"
+    - role: "Online Marketing"
+      name: "Bay+Bridge+Productions"
+      person_id: "8699"
+    - role: "Advertising"
+      name: "Neil Turton"
+      person_id: "84172"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -439,31 +478,31 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Neil Turton |
 | Associate Producer | Camron Cooke, Insurgent Media, Kenneth Teaton |
-| Company Manager | John E Gendron |
 | Executive Producer | Arnold Engelman |
-| General Press Representative | Aperture Public Relations |
-| Online Marketing | Bay+Bridge+Productions |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod |
 | Producer | Daveed D. Frazier, Nelle Nugent, WestBeth Entertainment |
-| Publicity | Blanca Lasalle |
-| advertising | Neil Turton |
 | associate producer | Kenneth Teaton |
-| company manager | John E Gendron |
 | executive producer | Arnold Engelman |
-| general press representative | Boneau  Bryan Brown |
-| online marketing | Bay+Bridge+Productions |
 | producer | Nelle Nugent |
-| publicity | Blanca Lasalle |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Neil Turton |
+| Company Manager | John E Gendron |
+| General Press Representative | Aperture Public Relations |
+| Online Marketing | Bay+Bridge+Productions |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod |
 | Production Stage Manager | Arabella Powell |
+| Publicity | Blanca Lasalle |
 | Stage Manager | Chelsea Antrim |
+| advertising | Neil Turton |
+| company manager | John E Gendron |
+| general press representative | Boneau  Bryan Brown |
+| online marketing | Bay+Bridge+Productions |
 | production stage manager | Arabella Powell |
+| publicity | Blanca Lasalle |
 | stage manager | Chelsea Antrim |
 
 ## Orchestra

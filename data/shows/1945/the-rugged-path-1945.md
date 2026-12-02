@@ -360,6 +360,12 @@ people:
     - role: "assistant stage manager"
       name: "Henry Lascoe"
       person_id: "46228"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Ben Kranz"
       person_id: "9237"
@@ -369,6 +375,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Henry Lascoe"
       person_id: "46228"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -543,10 +558,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Press Representative | Walter Alford, William Fields |
-| business manager | Victor Samrock |
-| press representative | William Fields |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -554,8 +565,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Kanter, Henry Lascoe |
+| Business Manager | Victor Samrock |
+| Press Representative | Walter Alford, William Fields |
 | Production Stage Manager | Ben Kranz |
 | assistant stage manager | Henry Lascoe |
+| business manager | Victor Samrock |
+| press representative | William Fields |
 | production stage manager | BD Kranz |
 
 ## Orchestra

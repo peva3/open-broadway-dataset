@@ -166,12 +166,36 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager (uk)"
+      name: "Diane Benjamin"
+      person_id: "23342"
+    - role: "general manager (us)"
+      name: "Frankel Green Theatrical Management"
+      person_id: "36121"
+    - role: "casting (original)"
+      name: "Gabrielle Dawes"
+      person_id: "37460"
     - role: "production stage manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "casting (new york)"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
     - role: "stage manager"
       name: "Julia P Jones"
       person_id: "61008"
+    - role: "company manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "associate company manager"
+      name: "Townsend Teague"
+      person_id: "106038"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -419,14 +443,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Inc. Spotco |
-| associate company manager | Townsend Teague |
-| casting (new york) | Jim Carnahan C.S.A. |
-| casting (original) | Gabrielle Dawes |
-| company manager | Kathy Lowe |
-| general manager (uk) | Diane Benjamin |
-| general manager (us) | Frankel Green Theatrical Management |
-| general press representative | Boneau  Bryan Brown |
 | producer | Richard Winkler |
 | producer (in association with) | Barbara ManocherianJennifer Isaacson |
 | producer (original) | Old Vic |
@@ -435,6 +451,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| advertising | Inc. Spotco |
+| associate company manager | Townsend Teague |
+| casting (new york) | Jim Carnahan C.S.A. |
+| casting (original) | Gabrielle Dawes |
+| company manager | Kathy Lowe |
+| general manager (uk) | Diane Benjamin |
+| general manager (us) | Frankel Green Theatrical Management |
+| general press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Ira Mont |
 | stage manager | Julia P Jones |

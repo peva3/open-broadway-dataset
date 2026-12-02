@@ -420,6 +420,9 @@ people:
     - role: "stage manager"
       name: "Nick Malekos"
       person_id: "84689"
+    - role: "press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "production stage manager"
       name: "Victor Straus"
       person_id: "107248"
@@ -432,6 +435,12 @@ people:
     - role: "Stage Manager"
       name: "Suzanne Egan"
       person_id: "102331"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Press Representative"
+      name: "Stuart Fink"
+      person_id: "pbp-stuartfink"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -621,10 +630,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Michael Frazier, William Livingston |
-| Press Representative | Shirley Herz, Stuart Fink |
 | Producer | Jeremy Ritzer, Joel Key Rice |
 | associate producer | William L Livingston |
-| press representative | Shirley Herz |
 | producer | Jeremy Ritzer |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Milton Moss |
@@ -633,8 +640,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Shirley Herz, Stuart Fink |
 | Production Stage Manager | Victor Straus |
 | Stage Manager | Nick Malekos, Suzanne Egan |
+| press representative | Shirley Herz |
 | production stage manager | Victor Straus |
 | stage manager | Nick Malekos |
 

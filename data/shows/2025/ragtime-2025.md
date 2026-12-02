@@ -828,6 +828,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robbie Young"
       person_id: "93648"
+    - role: "Casting"
+      name: "Beth Russell"
+      person_id: "10340"
+    - role: "Casting"
+      name: "Arnold J. Mungioli"
+      person_id: "pbp-arnoldjmungioli"
+    - role: "General Manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "Company Manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "Associate Company Manager"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "General Press Representative"
+      name: "Ian Rand"
+      person_id: "47952"
+    - role: "New York Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "New York Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
     - role: "Assistant Production Manager"
       name: "Corin Gutteridge"
       person_id: "19760"
@@ -2173,12 +2197,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Company Manager | Ken Davenport |
-| Casting | Arnold J. Mungioli, Beth Russell |
-| Company Manager | Jim Brandeberry |
-| General Manager | Frank Scardino |
-| General Press Representative | Ian Rand |
-| New York Press Representative | Mary Bryant, Wayne Wolfe |
 | Producer | Livent, Inc. |
 
 ## Stage Crew
@@ -2187,6 +2205,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Production Manager | Corin Gutteridge |
 | Assistant Stage Manager | Bernita Robinson, Robbie Young |
+| Associate Company Manager | Ken Davenport |
+| Casting | Arnold J. Mungioli, Beth Russell |
+| Company Manager | Jim Brandeberry |
+| General Manager | Frank Scardino |
+| General Press Representative | Ian Rand |
+| New York Press Representative | Mary Bryant, Wayne Wolfe |
 | Production Manager | Peter W Lamb |
 | Production Stage Manager | Randall Whitescarver, Tom Capps |
 | Stage Manager | Dean R Greer |

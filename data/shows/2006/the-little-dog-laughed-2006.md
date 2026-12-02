@@ -201,12 +201,27 @@ people:
     - role: "assistant stage manager"
       name: "Alex Lyu Volckhausen"
       person_id: "2514"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
     - role: "production manager"
       name: "Jeff Wild"
       person_id: "54243"
     - role: "production stage manager"
       name: "Linda Marvel"
       person_id: "67791"
+    - role: "casting"
+      name: "Mele Nagler"
+      person_id: "78071"
+    - role: "general manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "press representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
     - role: "Production Manager"
       name: "Robert G. Mahon III"
       person_id: "pbp-robertgmahoniii"
@@ -219,6 +234,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alex Lyu Volckhausen"
       person_id: "2514"
+    - role: "Casting"
+      name: "Mele Nagler"
+      person_id: "78071"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -504,27 +540,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Mele Nagler |
-| Company Manager | Bruce Klinger |
-| General Manager | Roy Gabay |
-| Press Representative | Don Summa, Richard Kornberg &amp; Associates, Tom D'Ambrosio |
 | Producer | Doug Nevin, Ina Lea Meibach, Jennifer Manocherian, Jerry Frankel, Morris Berchard, Roy Gabay, Second Stage Theater, Steve Bozeman, Susan Dietz, Ted Snowdon |
-| advertising | Inc. Spotco |
-| casting | Mele Nagler |
-| company manager | Bruce Klinger |
-| general manager | Roy Gabay |
-| press representative | Tom D'Ambrosio |
 | producer | Second Stage Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Alex Lyu Volckhausen |
+| Casting | Mele Nagler |
+| Company Manager | Bruce Klinger |
+| General Manager | Roy Gabay |
+| Press Representative | Don Summa, Richard Kornberg &amp; Associates, Tom D'Ambrosio |
 | Production Manager | Jeff Wild, Robert G. Mahon III |
 | Production Stage Manager | Linda Marvel |
+| advertising | Inc. Spotco |
 | assistant stage manager | Alex Lyu Volckhausen |
+| casting | Mele Nagler |
+| company manager | Bruce Klinger |
+| general manager | Roy Gabay |
+| press representative | Tom D'Ambrosio |
 | production manager | Jeff Wild |
 | production stage manager | Linda Marvel |
 

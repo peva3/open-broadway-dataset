@@ -456,15 +456,60 @@ people:
       name: "New York Theatre Workshop"
       person_id: "pbp-newyorktheatreworkshop"
   crew:
+    - role: "general manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "company manager"
+      name: "Tracy Geltman"
+      person_id: "106071"
     - role: "Production Stage Manager"
       name: "Clifford Schwartz"
       person_id: "19112"
     - role: "Assistant Stage Manager"
       name: "Katherine Wallace"
       person_id: "pbp-katherinewallace"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Jack Doulin"
+      person_id: "50205"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Company Manager"
+      name: "Tracy Geltman"
+      person_id: "106071"
+    - role: "Assistant Company Manager"
+      name: "Brent McCreary"
+      person_id: "12759"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Press Representative"
+      name: "Chelsea Nachman"
+      person_id: "pbp-chelseanachman"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
   orchestra:
     - instrument: "Drums/Percussion"
       performer: "Deane Prouty"
@@ -1040,17 +1085,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Brent McCreary |
-| Casting | Jack Doulin, Jim Carnahan, The TRC Company |
 | Co-Producer | Adam S. Gordon, Allan S. Gordon, Avram Freedberg/Mary Beth Dale, Baer &amp; Casserly/Nathan Vernon, Brisa Trinchero, Catherine Schreiber, Corey Brunish, Daveed D. Frazier, DeBartolo Miggs, Hugh Hysell, Hummel &amp; Greene, Jack Lane, Jamie deRoy, Jane Dubin, Larry Hirschhorn, Laura Little Productions, Mark Thompson, Peter Stern, Probo Productions, Radio Mouse Entertainment, Rich Affannato, Suzan &amp; Ken Wirth |
-| Company Manager | Tracy Geltman |
-| General Press Representative | DKC/O&amp;M |
-| Marketing | Leanne Schanzer Promotions, Serino Coyne |
-| Press Representative | Chelsea Nachman, Molly Barnett, Rick Miramontez, Ryan Ratelle |
 | Producer | Disney Theatrical Productions, Eva Price, Greg Schaffert, Nancy Nagel Gibbs, New York Theatre Workshop, Tom Smedes |
-| company manager | Tracy Geltman |
-| general manager | 321 Theatrical Management |
 | producer | Ken Wirth |
 | producer and president, disney theatrical group | Thomas Schumacher |
 
@@ -1058,8 +1094,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Brent McCreary |
 | Assistant Stage Manager | Katherine Wallace |
+| Casting | Jack Doulin, Jim Carnahan, The TRC Company |
+| Company Manager | Tracy Geltman |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | Leanne Schanzer Promotions, Serino Coyne |
+| Press Representative | Chelsea Nachman, Molly Barnett, Rick Miramontez, Ryan Ratelle |
 | Production Stage Manager | Clifford Schwartz, Kristen Harris |
+| company manager | Tracy Geltman |
+| general manager | 321 Theatrical Management |
 
 ## Orchestra
 

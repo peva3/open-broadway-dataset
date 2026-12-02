@@ -245,9 +245,21 @@ people:
       name: "Robert Fryer"
       person_id: "94126"
   crew:
+    - role: "press representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "casting"
+      name: "Geri Windsor"
+      person_id: "40064"
+    - role: "company manager"
+      name: "Jose Véga"
+      person_id: "59334"
     - role: "stage manager"
       name: "Lani Sundsten"
       person_id: "64597"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
     - role: "production stage manager"
       name: "Philip Cusack"
       person_id: "89695"
@@ -257,6 +269,24 @@ people:
     - role: "Stage Manager"
       name: "Lani Sundsten"
       person_id: "64597"
+    - role: "Casting"
+      name: "Geri Windsor"
+      person_id: "40064"
+    - role: "Company Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "Regis Albrecht"
+      person_id: "pbp-regisalbrecht"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -423,23 +453,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, Regis Albrecht, The Blaine Thompson Agency |
-| Casting | Geri Windsor |
-| Company Manager | Jose Véga |
-| Press Representative | Bill Evans |
 | Producer | Emanuel Azenberg, Robert Fryer |
-| advertising | Matthew Serino |
-| casting | Geri Windsor |
-| company manager | Jose Véga |
-| press representative | Bill Evans |
 | producer | Robert Fryer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, Regis Albrecht, The Blaine Thompson Agency |
+| Casting | Geri Windsor |
+| Company Manager | Jose Véga |
+| Press Representative | Bill Evans |
 | Production Stage Manager | Philip Cusack |
 | Stage Manager | Lani Sundsten |
+| advertising | Matthew Serino |
+| casting | Geri Windsor |
+| company manager | Jose Véga |
+| press representative | Bill Evans |
 | production stage manager | Philip Cusack |
 | stage manager | Lani Sundsten |
 

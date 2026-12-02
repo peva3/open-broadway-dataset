@@ -461,15 +461,33 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "associate general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
     - role: "assistant stage manager"
       name: "Eric Scheps"
       person_id: "31246"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
     - role: "production stage manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
+    - role: "company manager"
+      name: "Robb Lady"
+      person_id: "93637"
     - role: "stage manager"
       name: "Robert O'Rourke"
       person_id: "94616"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
@@ -479,6 +497,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Eric Scheps"
       person_id: "31246"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Associate General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "Company Manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -664,19 +706,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner |
-| Associate General Manager | Charlotte W Wilcox |
-| Casting | Barry Moss, Julie Hughes |
-| Company Manager | Robb Lady |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | The John F. Kennedy Center for the Performing Arts, Zev Buffman |
-| advertising | Jon Wilner |
-| associate general manager | Charlotte W Wilcox |
-| casting | Barry Moss |
-| company manager | Robb Lady |
-| general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Zev Bufman |
 | producer (in association with) | Fisher Theatre Foundation, Sidney Shlenker |
 
@@ -684,10 +714,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
 | Assistant Stage Manager | Eric Scheps |
+| Associate General Manager | Charlotte W Wilcox |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Robb Lady |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Nicholas Russiyan |
 | Stage Manager | Robert O'Rourke |
+| advertising | Jon Wilner |
 | assistant stage manager | Eric Scheps |
+| associate general manager | Charlotte W Wilcox |
+| casting | Barry Moss |
+| company manager | Robb Lady |
+| general manager | Inc. Theatre Now |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Nicholas Russiyan |
 | stage manager | Robert O'Rourke |
 

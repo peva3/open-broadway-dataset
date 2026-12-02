@@ -261,7 +261,10 @@ people:
     - role: "producer"
       name: "Inc. Warner Bros.theatre Ventures"
       person_id: "109458"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -304,7 +307,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -424,7 +426,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | executive producer | Raymond Wu |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Inc. Warner Bros.theatre Ventures |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
 | producer (in association with) | Unique Features |
@@ -433,7 +434,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -473,7 +476,6 @@ Emily and Michael find Buddy's letter and wish to retrieve him. Out of their apa
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

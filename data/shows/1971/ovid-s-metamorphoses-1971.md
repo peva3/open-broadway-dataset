@@ -190,12 +190,27 @@ people:
       name: "Zev Buffman"
       person_id: "pbp-zevbuffman"
   crew:
+    - role: "press representative"
+      name: "John Springer"
+      person_id: "58588"
     - role: "stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
     - role: "Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Press Representative"
+      name: "John Springer"
+      person_id: "58588"
+    - role: "Press Representative"
+      name: "Howard Haines"
+      person_id: "47424"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -371,11 +386,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Robert Kamlot |
-| Press Representative | Howard Haines, John Springer |
 | Producer | Zev Buffman |
-| general manager | Robert Kamlot |
-| press representative | John Springer |
 | producer | Zev Bufman |
 | producer (in association with) | The Shubert Organization |
 
@@ -383,7 +394,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Robert Kamlot |
+| Press Representative | Howard Haines, John Springer |
 | Stage Manager | Martin Gold |
+| general manager | Robert Kamlot |
+| press representative | John Springer |
 | stage manager | Martin Gold |
 
 ## Orchestra

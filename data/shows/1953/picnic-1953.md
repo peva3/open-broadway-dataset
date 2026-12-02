@@ -155,9 +155,18 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "production stage manager"
       name: "Alan Anderson"
       person_id: "1747"
+    - role: "press assistant"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "company manager"
+      name: "James Miller"
+      person_id: "51920"
     - role: "master electrician"
       name: "John Davis"
       person_id: "57236"
@@ -173,6 +182,21 @@ people:
     - role: "Stage Manager"
       name: "Scott Jackson"
       person_id: "98998"
+    - role: "Company Manager"
+      name: "James S Miller"
+      person_id: "52119"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "Press Assistant"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Company Manager"
+      name: "Peter Davis"
+      person_id: "89097"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -420,22 +444,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | James S Miller, Peter Davis |
-| Press Assistant | Betty Lee Hunt |
-| Press Representative | Abner D Klipstein, Leo Freedman |
 | Producer | Joshua Logan, The Theatre Guild |
-| company manager | James Miller |
-| press assistant | Betty Lee Hunt |
-| press representative | Abner D Klipstein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | James S Miller, Peter Davis |
 | Master Electrician | John Davis |
+| Press Assistant | Betty Lee Hunt |
+| Press Representative | Abner D Klipstein, Leo Freedman |
 | Production Stage Manager | Alan Anderson |
 | Stage Manager | Scott Jackson |
+| company manager | James Miller |
 | master electrician | John Davis |
+| press assistant | Betty Lee Hunt |
+| press representative | Abner D Klipstein |
 | production stage manager | Alan Anderson |
 | stage manager | Scott Jackson |
 

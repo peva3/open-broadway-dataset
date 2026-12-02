@@ -348,12 +348,42 @@ people:
       name: "The Public Theater"
       person_id: "103884"
   crew:
+    - role: "company manager"
+      name: "Daniel Hoyos"
+      person_id: "20949"
+    - role: "general manager"
+      name: "Thompson Turner Productions"
+      person_id: "104838"
+    - role: "Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
     - role: "Production Stage Manager"
       name: "Donald Fried"
       person_id: "24246"
     - role: "Stage Manager"
       name: "Alexandra Hall"
       person_id: "2750"
+    - role: "Company Manager"
+      name: "Daniel Hoyos"
+      person_id: "20949"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -803,14 +833,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Heidi Griffiths, Jordan Thaler |
-| Company Manager | Daniel Hoyos |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Aaron Meier, Amy Kass, Chris Boneau |
 | Producer | Deborah Taylor/Richard Winkler, John Gore, Jon B Platt, Kevin Emrick, Len Blavatnik, Louise L. Gund, Roy Furman, Scott Rudin, Shelly Mitchell, Stuart Thompson, Ted Snowdon, The Public Theater, True Love Productions, TulchinBartner Productions |
-| company manager | Daniel Hoyos |
-| general manager | Thompson Turner Productions |
 | producer | Richard Winkler |
 | producer (world premiere produced by) | Oregon+Shakespeare+Festival |
 
@@ -818,8 +841,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Daniel Hoyos |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Aaron Meier, Amy Kass, Chris Boneau |
 | Production Stage Manager | Donald Fried |
 | Stage Manager | Alexandra Hall |
+| company manager | Daniel Hoyos |
+| general manager | Thompson Turner Productions |
 
 ## Orchestra
 

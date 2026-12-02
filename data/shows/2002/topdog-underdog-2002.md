@@ -189,18 +189,69 @@ people:
       name: "Greg Holland"
       person_id: "41886"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "associate general manager"
+      name: "David Auster"
+      person_id: "21510"
     - role: "stage manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
+    - role: "press associate"
+      name: "Jim Mannino"
+      person_id: "55511"
+    - role: "casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Rick Steiger"
       person_id: "93363"
     - role: "Stage Manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
+    - role: "Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Associate General Manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Associate"
+      name: "Jim Mannino"
+      person_id: "55511"
+    - role: "Press Associate"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -627,24 +678,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | David Auster |
-| Casting | Heidi Griffiths, Jordan Thaler |
-| Company Manager | Bruce Klinger |
 | Executive Producer | Alexander Fraser, Greg Holland |
-| General Manager | 101 Productions, Ltd. |
 | NYSF Producer | George C Wolfe |
-| Press Associate | Amy Jacobs, Jim Mannino, Juliana Hannett |
-| Press Representative | Aperture Public Relations |
 | Producer | Bob Boyett, Carole Shorenstein Hays, Freddy De Mann, Ina Lea Meibach, Ira Pittelman, Scott Nederlander, Susan Dietz, Waxman Williams Entertainment |
-| advertising | Inc. Serino Coyne |
-| associate general manager | David Auster |
-| casting | Jordan Thaler |
-| company manager | Bruce Klinger |
 | executive producer | Greg Holland |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press associate | Jim Mannino |
-| press representative | Boneau  Bryan Brown |
 | producer | Ira Pittelman |
 | producer (in association with) | Rick Steiner |
 
@@ -652,8 +689,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | David Auster |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Bruce Klinger |
+| General Manager | 101 Productions, Ltd. |
+| Press Associate | Amy Jacobs, Jim Mannino, Juliana Hannett |
+| Press Representative | Aperture Public Relations |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Gwendolyn M Gilliam |
+| advertising | Inc. Serino Coyne |
+| associate general manager | David Auster |
+| casting | Jordan Thaler |
+| company manager | Bruce Klinger |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press associate | Jim Mannino |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Rick Steiger |
 | stage manager | Gwendolyn M Gilliam |
 

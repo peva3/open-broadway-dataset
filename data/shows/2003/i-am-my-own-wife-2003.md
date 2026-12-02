@@ -138,6 +138,15 @@ people:
     - role: "production stage manager"
       name: "\"Spook\" Andrea Testani"
       person_id: "4561"
+    - role: "company manager"
+      name: "James Lawson"
+      person_id: "51792"
+    - role: "general manager"
+      name: "Niko Associates"
+      person_id: "84856"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "assistant stage manager"
       name: "Thea Bradshaw Gillies"
       person_id: "103964"
@@ -147,6 +156,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Thea Bradshaw Scott"
       person_id: "103965"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "James Lawson"
+      person_id: "51792"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Carrie Friedman"
+      person_id: "pbp-carriefriedman"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Nancy Harrington"
       person_id: "83494"
@@ -803,15 +839,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | James Lawson |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg, Rick Miramontez, Tom D'Ambrosio |
 | Producer | Anthony D Marshall, Charlene Marshall, David Richenthal, Delphi Productions |
-| advertising | Inc. Spotco |
-| company manager | James Lawson |
-| general manager | Niko Associates |
 | producer | Delphi Productions |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Playwrights Horizons |
 
@@ -819,9 +847,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Thea Bradshaw Scott |
+| Company Manager | James Lawson |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg, Rick Miramontez, Tom D'Ambrosio |
 | Production Stage Manager | Andrea J Testani, Nancy Harrington |
+| advertising | Inc. Spotco |
 | assistant stage manager | Thea Bradshaw Gillies |
+| company manager | James Lawson |
+| general manager | Niko Associates |
 | production stage manager | "Spook" Andrea Testani |
 
 ## Orchestra

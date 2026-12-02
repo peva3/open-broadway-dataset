@@ -149,9 +149,18 @@ people:
       name: "20th Century Fox"
       person_id: "82"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "production stage manager"
       name: "Martin Herzer"
       person_id: "75273"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -161,6 +170,21 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "General Press Representative"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "General Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -294,21 +318,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| General Manager | Max Allentuck |
-| General Press Representative | Bill Evans &amp; Associates, Howard Atlee, Sandra Manley |
 | Producer | 20th Century Fox, James M Nederlander, Terry Allen Kramer |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Max Allentuck |
-| general press representative | Bill Evans +Associates |
 | producer | James M Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| General Manager | Max Allentuck |
+| General Press Representative | Bill Evans &amp; Associates, Howard Atlee, Sandra Manley |
 | Production Stage Manager | Martin Herzer |
 | Stage Manager | Wayne Carson |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Max Allentuck |
+| general press representative | Bill Evans +Associates |
 | production stage manager | Martin Herzer |
 | stage manager | Wayne Carson |
 

@@ -153,18 +153,51 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "general manager"
+      name: "Brent Peek Productions"
+      person_id: "12762"
+    - role: "company manager"
+      name: "Claire Abel"
+      person_id: "18316"
+    - role: "general press representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "stage manager"
       name: "Jody Boese"
       person_id: "56201"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "Stage Manager"
       name: "Jody Boese"
       person_id: "56201"
+    - role: "General Manager"
+      name: "Brent Peek Productions"
+      person_id: "12762"
+    - role: "Company Manager"
+      name: "Claire Abel"
+      person_id: "18316"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -337,18 +370,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Don Josephson |
-| Company Manager | Claire Abel |
-| General Manager | Brent Peek Productions |
-| General Press Representative | David Powers |
 | Original Producer | The John F. Kennedy Center for the Performing Arts |
-| Press Representative | Leo Stern |
 | Producer | Brent Peek, Force Ten Productions, Inc., Nicholas Benton, Stanley Flink |
-| advertising | Ash  LeDonne |
-| company manager | Claire Abel |
-| general manager | Brent Peek Productions |
-| general press representative | David Powers |
-| press representative | Leo Stern |
 | producer | Brent Peek |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -356,8 +379,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Don Josephson |
+| Company Manager | Claire Abel |
+| General Manager | Brent Peek Productions |
+| General Press Representative | David Powers |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Jody Boese |
+| advertising | Ash  LeDonne |
+| company manager | Claire Abel |
+| general manager | Brent Peek Productions |
+| general press representative | David Powers |
+| press representative | Leo Stern |
 | production stage manager | Franklin Keysar |
 | stage manager | Jody Boese |
 

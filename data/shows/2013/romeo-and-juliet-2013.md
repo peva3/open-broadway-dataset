@@ -450,18 +450,51 @@ people:
       name: "David &amp; Michelle Williams"
       person_id: "pbp-davidampmichellewilliams"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
     - role: "production stage manager"
       name: "Kristen Harris"
       person_id: "64135"
     - role: "stage manager"
       name: "Robert Witherow"
       person_id: "95008"
+    - role: "press representative"
+      name: "The Hartman Group"
+      person_id: "103794"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
     - role: "Stage Manager"
       name: "Robert Witherow"
       person_id: "95008"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Nicole Capatasto"
+      person_id: "pbp-nicolecapatasto"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "cello"
       performer: "Tahirah Whittington"
@@ -745,18 +778,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Andrew Carlberg, David &amp; Michelle Williams, Marvet Britto, Willette Murphy Klausner |
-| Company Manager | Bobby Driggers |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | The Hartman Group |
-| Press Representative | Michael Hartman, Nicole Capatasto, Whitney Holden Gore |
 | Producer | Alia Jones-Harvey, James L Nederlander, Jon B Platt, Merritt Forrest Baer, Paula Marie Black, Stephen C. Byrd, Stewart F. Lane/Bonnie Comley, Susan Bristow LLC, Terry Allen Kramer |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Michelle Williams |
-| company manager | Bobby Driggers |
-| general manager | Ltd. 101 Productions |
-| press representative | The Hartman Group |
 | producer | Jon B Platt |
 | producer (in association with) | Jonathan M Tisch |
 
@@ -764,8 +788,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Bobby Driggers |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | The Hartman Group |
+| Press Representative | Michael Hartman, Nicole Capatasto, Whitney Holden Gore |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Robert Witherow |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Bobby Driggers |
+| general manager | Ltd. 101 Productions |
+| press representative | The Hartman Group |
 | production stage manager | Kristen Harris |
 | stage manager | Robert Witherow |
 

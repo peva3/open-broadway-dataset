@@ -291,6 +291,9 @@ people:
       name: "John Johnson"
       person_id: "57844"
   crew:
+    - role: "general manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -300,6 +303,45 @@ people:
     - role: "Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
+    - role: "UK Casting"
+      name: "Julia Horan"
+      person_id: "pbp-juliahoran"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "Company Manager"
+      name: "Katrina Elliott"
+      person_id: "pbp-katrinaelliott"
+    - role: "Assistant Company Manager"
+      name: "Katie Titley"
+      person_id: "pbp-katietitley"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Press Representative"
+      name: "Christopher Pineda"
+      person_id: "pbp-christopherpineda"
+    - role: "Press Representative"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
+    - role: "Press Representative"
+      name: "Steven Rowe"
+      person_id: "pbp-stevenrowe"
+    - role: "Advertising"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
@@ -783,17 +825,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
-| Assistant Company Manager | Katie Titley |
-| Casting | Heidi Griffiths |
-| Company Manager | Katrina Elliott |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Press Representative | Philip+Rinaldi+Publicity |
-| Press Representative | Amanda Kaus, Christopher Pineda, Juliana Hannett, Philip Rinaldi, Steven Rowe, Thomas Raynor |
 | Producer | Amanda Lipitz, Daryl Roth, Eli Bush, Heni Koenigsberg, Jay Alix &amp; Una Jackman, John Gore, Jon B Platt, Just+For+Laughs+Theatricals, Lincoln Center Theater, Peter May, Robert G Bartner, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, Spring Sirkin, Stephanie P McClelland, The Young Vic, William Berlind |
-| UK Casting | Julia Horan |
 | executive producer | Sue Wagner |
-| general manager | Joey+Parnes+Productions |
 | producer | JFL Theatricals |
 | producer (originally produced by) | Young Vic |
 
@@ -801,9 +835,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Katie Titley |
+| Casting | Heidi Griffiths |
+| Company Manager | Katrina Elliott |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Press Representative | Amanda Kaus, Christopher Pineda, Juliana Hannett, Philip Rinaldi, Steven Rowe, Thomas Raynor |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Martha Donaldson, Sherry Cohen |
 | Stage Manager | Dean R Greer, Sherry Cohen |
+| UK Casting | Julia Horan |
+| general manager | Joey+Parnes+Productions |
 
 ## Orchestra
 

@@ -377,12 +377,54 @@ people:
     - role: "production stage manager"
       name: "Anita Ross"
       person_id: "5152"
+    - role: "company manager"
+      name: "Bethanie Smith"
+      person_id: "10354"
+    - role: "general manager"
+      name: "Carl Pasbjerg"
+      person_id: "14356"
+    - role: "general press representative"
+      name: "SpringerChicoine Public Relations"
+      person_id: "100714"
     - role: "Production Stage Manager"
       name: "Anita Ross"
       person_id: "5152"
     - role: "Assistant Stage Manager"
       name: "Christine Catti"
       person_id: "pbp-christinecatti"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "General Manager"
+      name: "Carl Pasbjerg"
+      person_id: "14356"
+    - role: "Company Manager"
+      name: "Bethanie Smith"
+      person_id: "10354"
+    - role: "General Press Representative"
+      name: "SpringerChicoine Public Relations"
+      person_id: "100714"
+    - role: "Press Representative"
+      name: "Gary Springer"
+      person_id: "pbp-garyspringer"
+    - role: "Press Representative"
+      name: "Joe Trentacosta"
+      person_id: "56527"
+    - role: "Press Representative"
+      name: "Susan Chicoine"
+      person_id: "102057"
+    - role: "Press Representative"
+      name: "Ann Guzzi"
+      person_id: "pbp-annguzzi"
+    - role: "Press Representative"
+      name: "Michelle Moretta"
+      person_id: "pbp-michellemoretta"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -761,18 +803,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Casting | Jay Binder |
-| Company Manager | Bethanie Smith |
 | Executive Producer | Manny Kladitis |
-| General Manager | Carl Pasbjerg, Niko Companies, Ltd. |
-| General Press Representative | SpringerChicoine Public Relations |
-| Press Representative | Ann Guzzi, Gary Springer, Joe Trentacosta, Michelle Moretta, Susan Chicoine |
 | Producer | National Actors Theatre |
-| company manager | Bethanie Smith |
 | executive producer | Manny Kladitis |
-| general manager | Carl Pasbjerg |
-| general press representative | SpringerChicoine Public Relations |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Earl I Mack |
 
@@ -780,8 +813,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
 | Assistant Stage Manager | Christine Catti |
+| Casting | Jay Binder |
+| Company Manager | Bethanie Smith |
+| General Manager | Carl Pasbjerg, Niko Companies, Ltd. |
+| General Press Representative | SpringerChicoine Public Relations |
+| Press Representative | Ann Guzzi, Gary Springer, Joe Trentacosta, Michelle Moretta, Susan Chicoine |
 | Production Stage Manager | Anita Ross |
+| company manager | Bethanie Smith |
+| general manager | Carl Pasbjerg |
+| general press representative | SpringerChicoine Public Relations |
 | production stage manager | Anita Ross |
 
 ## Orchestra

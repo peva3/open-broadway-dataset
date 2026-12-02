@@ -315,7 +315,13 @@ people:
     - role: "Producer"
       name: "Thomas Hammond"
       person_id: "104516"
-  crew: []
+  crew:
+    - role: "casting"
+      name: "David Graham"
+      person_id: "21787"
+    - role: "Casting"
+      name: "David Graham"
+      person_id: "21787"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -362,7 +368,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -493,14 +498,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | David Graham |
 | Producer | Dorothy Willard, Thomas Hammond |
-| casting | David Graham |
 | producer | Dorothy Willard |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Casting | David Graham |
+| casting | David Graham |
 
 ## Orchestra
 
@@ -550,7 +556,6 @@ Title character Lelio can't stop lying and can't stop chasing the ladies, includ
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.

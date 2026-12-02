@@ -493,6 +493,9 @@ people:
       name: "James W Gardiner"
       person_id: "52257"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
     - role: "general stage manager"
       name: "Frank Coletti"
       person_id: "35308"
@@ -502,6 +505,9 @@ people:
     - role: "assistant stage manager"
       name: "Jimmy Allen"
       person_id: "55635"
+    - role: "general manager"
+      name: "Leo Rose"
+      person_id: "66135"
     - role: "General Stage Manager"
       name: "Frank Coletti"
       person_id: "35308"
@@ -511,6 +517,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jimmy Allen"
       person_id: "55635"
+    - role: "General Manager"
+      name: "Leo Rose"
+      person_id: "66135"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -717,11 +732,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Leo Rose |
-| Press Representative | Bernard Simon, Dorothy Ross |
 | Producer | James W Gardiner, Richard Kollmar |
-| general manager | Leo Rose |
-| press representative | Bernard Simon |
 | producer | Richard Kollmar |
 
 ## Stage Crew
@@ -729,10 +740,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jimmy Allen |
+| General Manager | Leo Rose |
 | General Stage Manager | Frank Coletti |
+| Press Representative | Bernard Simon, Dorothy Ross |
 | Stage Manager | George Hunter |
 | assistant stage manager | Jimmy Allen |
+| general manager | Leo Rose |
 | general stage manager | Frank Coletti |
+| press representative | Bernard Simon |
 | stage manager | George Hunter |
 
 ## Orchestra

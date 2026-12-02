@@ -228,12 +228,24 @@ people:
     - role: "stage manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "press representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
     - role: "Stage Manager"
       name: "Michael Thoma"
       person_id: "79226"
     - role: "Stage Manager"
       name: "Joseph Brownstone"
       person_id: "59445"
+    - role: "Press Representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
+    - role: "Press Representative"
+      name: "Ruth Cage"
+      person_id: "97082"
+    - role: "Press Representative"
+      name: "Judith S Davidson"
+      person_id: "60734"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -379,9 +391,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Judith S Davidson, Ruth Cage, Samuel Lurie |
 | Producer | Herman Shumlin, Roger L Stevens |
-| press representative | Samuel Lurie |
 | producer | Roger L Stevens |
 | producer (in association with) | Nelson Morris |
 
@@ -389,7 +399,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Judith S Davidson, Ruth Cage, Samuel Lurie |
 | Stage Manager | Joseph Brownstone, Michael Thoma |
+| press representative | Samuel Lurie |
 | stage manager | Michael Thoma |
 
 ## Orchestra

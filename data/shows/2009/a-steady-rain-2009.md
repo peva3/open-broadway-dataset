@@ -214,12 +214,27 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "general manager"
+      name: "Cole Productions LLC"
+      person_id: "19272"
+    - role: "casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "company manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
     - role: "production stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
     - role: "stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general press representative"
+      name: "The Hartman Group"
+      person_id: "103794"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -229,6 +244,33 @@ people:
     - role: "Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "New York Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "Robert Cole Productions, Inc."
+      person_id: "pbp-robertcoleproductionsinc"
+    - role: "Company Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "Assistant Company Manager"
+      name: "Kyle Christopher"
+      person_id: "pbp-kylechristopher"
+    - role: "Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "guitar"
       performer: "Brien Brannigan"
@@ -455,18 +497,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Kyle Christopher |
-| Company Manager | Lisa M Poyer |
-| General Manager | Robert Cole Productions, Inc. |
-| New York Casting | Jim Carnahan |
-| Press Representative | Matt Ross, Michael Hartman, The Hartman Group, Wayne Wolfe |
 | Producer | Barbara Broccoli, Cheryl Wiesenfeld, Frank Gero, Frederick Zollo, Jeffrey A. Sine, Michael G. Wilson, Michael Rose Limited, Ray Gaspard, Robert Cole, The Shubert Organization |
-| advertising | Inc. Spotco |
-| casting | Jim Carnahan |
-| company manager | Lisa M Poyer |
-| general manager | Cole Productions LLC |
-| general press representative | The Hartman Group |
 | producer | Frederick Zollo |
 | producer (original) | Powerhouse Theatre |
 | producer (subsequent production) | Chicago Dramatists |
@@ -475,9 +506,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Kyle Christopher |
+| Company Manager | Lisa M Poyer |
+| General Manager | Robert Cole Productions, Inc. |
+| New York Casting | Jim Carnahan |
+| Press Representative | Matt Ross, Michael Hartman, The Hartman Group, Wayne Wolfe |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
+| advertising | Inc. Spotco |
+| casting | Jim Carnahan |
+| company manager | Lisa M Poyer |
+| general manager | Cole Productions LLC |
+| general press representative | The Hartman Group |
 | production manager | Aurora Productions |
 | production stage manager | Michael J Passaro |
 | stage manager | Pat Sosnow |

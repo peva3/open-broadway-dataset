@@ -353,9 +353,18 @@ people:
       name: "Arthur Klein"
       person_id: "7114"
   crew:
+    - role: "general manager"
+      name: "Charles Harris"
+      person_id: "16448"
     - role: "assistant stage manager"
       name: "Harold Smith Prince"
       person_id: "43434"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - role: "stage manager"
       name: "Ted Luce"
       person_id: "103241"
@@ -365,6 +374,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Harold Prince"
       person_id: "43400"
+    - role: "General Manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -656,13 +674,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Charles Harris |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Harvey B Sabinson |
 | Producer | Arthur Klein |
-| general manager | Charles Harris |
-| general press representative | Karl Bernstein |
-| press representative | Harvey B Sabinson |
 | producer | Arthur Klein |
 
 ## Stage Crew
@@ -670,8 +682,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Harold Prince |
+| General Manager | Charles Harris |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson |
 | Stage Manager | Ted Luce |
 | assistant stage manager | Harold Smith Prince |
+| general manager | Charles Harris |
+| general press representative | Karl Bernstein |
+| press representative | Harvey B Sabinson |
 | stage manager | Ted Luce |
 
 ## Orchestra

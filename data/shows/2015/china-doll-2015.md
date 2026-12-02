@@ -187,6 +187,12 @@ people:
       name: "Deborah Barrera"
       person_id: "pbp-deborahbarrera"
   crew:
+    - role: "general manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -196,6 +202,51 @@ people:
     - role: "Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "Casting"
+      name: "Bialy/Thomas &amp; Associates"
+      person_id: "pbp-bialythomasampassociates"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Assistant Company Manager"
+      name: "Aaron Simms"
+      person_id: "pbp-aaronsimms"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Marketing and Promotions"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Dan Fortune"
+      person_id: "pbp-danfortune"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "Press Representative"
+      name: "Hayley Hall"
+      person_id: "pbp-hayleyhall"
+    - role: "Press Representative"
+      name: "Rachael Singer"
+      person_id: "pbp-rachaelsinger"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -411,28 +462,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Aaron Simms |
 | Associate Producer | Deborah Barrera, James Forbes Sheehan |
-| Casting | Bialy/Thomas &amp; Associates, Telsey + Company, William Cantler |
-| Company Manager | Bruce Klinger |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | Jeffrey Richards Associates |
-| Marketing and Promotions | Jeffrey Richards Associates |
-| Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Rachael Singer |
 | Producer | Barbara Freitag &amp; Company/Catherine Schreiber &amp; Company, Caiola Productions, Dominion Pictures, Gabrielle Palitz, Greenleaf Productions, Gutterman &amp; Winkler, JAM Theatricals, Jamie deRoy, Jeffrey Richards, Jerry Frankel, Jessica Genick, Kathleen K Johnson, Larry Magid, Meg Herman, Patty Baker, R&amp;D Theatricals, Rebecca Gold, Ronald Frankel, Stewart F. Lane/Bonnie Comley, Will Trice |
 | associate producer | Deborah Taylor |
-| general manager | RichardsCliman Inc |
-| general manager richards / climan, inc. | Tamar Climan |
 | producer | Gutterman  Winkler |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Aaron Simms |
+| Casting | Bialy/Thomas &amp; Associates, Telsey + Company, William Cantler |
+| Company Manager | Bruce Klinger |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing and Promotions | Jeffrey Richards Associates |
+| Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Rachael Singer |
 | Production Stage Manager | Matthew Farrell |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Kenneth J McGee |
+| general manager | RichardsCliman Inc |
+| general manager richards / climan, inc. | Tamar Climan |
 
 ## Orchestra
 

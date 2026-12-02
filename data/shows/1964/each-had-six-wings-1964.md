@@ -182,7 +182,16 @@ people:
     - role: "Original Producer"
       name: "The National Theatre of Israel"
       person_id: "pbp-thenationaltheatreofisrael"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Benjamin Rothman"
+      person_id: "pbp-benjaminrothman"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Lawrence Witchel"
+      person_id: "65410"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -226,7 +235,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -322,16 +330,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Benjamin Rothman |
 | Original Producer | The National Theatre of Israel |
-| Press Representative | David Lipsky, Lawrence Witchel |
 | Producer | Little Theater Inc |
 | producer | Little Theater Inc |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Benjamin Rothman |
+| Press Representative | David Lipsky, Lawrence Witchel |
 
 ## Orchestra
 
@@ -365,7 +374,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

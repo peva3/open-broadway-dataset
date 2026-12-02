@@ -108,12 +108,18 @@ people:
       name: "Bill Levine"
       person_id: "11188"
   crew:
+    - role: "press representative"
+      name: "Ivan Black"
+      person_id: "49096"
     - role: "production stage manager"
       name: "Philip Price"
       person_id: "89818"
     - role: "Production Stage Manager"
       name: "Philip Price"
       person_id: "89818"
+    - role: "Press Representative"
+      name: "Ivan Black"
+      person_id: "49096"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -252,16 +258,16 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ivan Black |
 | Producer | Bill Levine |
-| press representative | Ivan Black |
 | producer | Bill Levine |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ivan Black |
 | Production Stage Manager | Philip Price |
+| press representative | Ivan Black |
 | production stage manager | Philip Price |
 
 ## Orchestra

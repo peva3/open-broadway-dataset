@@ -733,6 +733,21 @@ people:
     - role: "assistant stage manager"
       name: "Joshua Halperin"
       person_id: "60355"
+    - role: "company manager"
+      name: "Mala Mosher"
+      person_id: "71736"
+    - role: "casting"
+      name: "Mark Simon"
+      person_id: "74804"
+    - role: "press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -748,6 +763,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joshua Halperin"
       person_id: "60355"
+    - role: "Senior Vice President, Casting & Creative Development"
+      name: "Beth Russell"
+      person_id: "10340"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Assistant General Manager"
+      name: "Andrew Flatt"
+      person_id: "4698"
+    - role: "Company Manager"
+      name: "Mala Yee Mosher"
+      person_id: "pbp-malayeemosher"
+    - role: "Assistant Company Manager"
+      name: "M. Asher Richelli"
+      person_id: "pbp-masherrichelli"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra:
     - instrument: "cello"
       performer: "Chungsun Kim"
@@ -1611,23 +1647,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Assistant Company Manager | M. Asher Richelli |
-| Assistant General Manager | Andrew Flatt |
-| Company Manager | Mala Yee Mosher |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Philip Rinaldi |
 | LCT Musical Theatre Associate Producer | Ira Weitzman |
 | Livent (U.S.) Senior Producer | Marty Bell |
 | Producer | Lincoln Center Theater |
-| Senior Vice President, Casting & Creative Development | Beth Russell |
-| advertising | Russek Advertising |
-| casting | Mark Simon |
-| company manager | Mala Mosher |
-| lct general manager | Steven C Callahan |
 | lct musical theatre associate producer | Ira Weitzman |
-| press representative | Philip+Rinaldi+Publicity |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | "U.S." Livent Inc. |
 
@@ -1635,12 +1659,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant Company Manager | M. Asher Richelli |
+| Assistant General Manager | Andrew Flatt |
 | Assistant Stage Manager | Joshua Halperin, Lisa Dawn Cave |
+| Company Manager | Mala Yee Mosher |
 | LCT Assistant Production Manager | Paul Smithyman |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Clayton Phillips |
+| Senior Vice President, Casting & Creative Development | Beth Russell |
+| advertising | Russek Advertising |
 | assistant stage manager | Joshua Halperin |
+| casting | Mark Simon |
+| company manager | Mala Mosher |
+| lct general manager | Steven C Callahan |
 | lct production manager | Jeff Hamlin |
+| press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Clayton Phillips |
 
 ## Orchestra

@@ -134,12 +134,51 @@ people:
       name: "Grant Niman"
       person_id: "41819"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Catharine Guiher"
+      person_id: "15303"
+    - role: "marketing consultant"
+      name: "Hugh Hysell Communications"
+      person_id: "47681"
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "roundabout general manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
     - role: "Production Stage Manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "General Manager"
+      name: "Catharine Guiher"
+      person_id: "15303"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Kara Greenberg"
+      person_id: "pbp-karagreenberg"
+    - role: "Marketing Consultant"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -346,27 +385,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
 | Associate Producer | Grant Niman, Lovely Jewsbury |
 | Creative Producer | David Hirschi |
-| General Manager | Catharine Guiher |
-| General Press Representative | Aperture Public Relations |
-| Marketing Consultant | HHC Marketing |
-| Press Representative | Adrian Bryan Brown, Dennis Crowley, Kara Greenberg, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
 | associate producer | Grant Niman |
-| general manager | Catharine Guiher |
-| general press representative | Boneau  Bryan Brown |
-| marketing consultant | Hugh Hysell Communications |
-| roundabout general manager | Sydney Davolos |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| General Manager | Catharine Guiher |
+| General Press Representative | Aperture Public Relations |
+| Marketing Consultant | HHC Marketing |
+| Press Representative | Adrian Bryan Brown, Dennis Crowley, Kara Greenberg, Matt Polk |
 | Production Stage Manager | Jay Adler |
+| Roundabout General Manager | Sydney Beers |
+| general manager | Catharine Guiher |
+| general press representative | Boneau  Bryan Brown |
+| marketing consultant | Hugh Hysell Communications |
 | production stage manager | Jay Adler |
+| roundabout general manager | Sydney Davolos |
 
 ## Orchestra
 

@@ -509,12 +509,21 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
     - role: "assistant stage manager"
       name: "David Hooks"
       person_id: "21857"
     - role: "production stage manager"
       name: "Robert Woods"
       person_id: "95014"
+    - role: "press representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "company manager"
+      name: "Thelma Chandler"
+      person_id: "104016"
     - role: "Production Stage Manager"
       name: "Robert Woods"
       person_id: "95014"
@@ -527,6 +536,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Hooks"
       person_id: "21857"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "General Manager of the Phoenix Theatre"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Company Manager"
+      name: "Thelma Chandler"
+      person_id: "104016"
+    - role: "Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -841,15 +862,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Thelma Chandler |
-| General Manager | C Edwin Knill |
-| General Manager of the Phoenix Theatre | Carl Fisher |
-| Press Representative | Samuel J Friedman |
 | Producer | Alfred De Liagre, Jr., Roger L Stevens |
 | assistant to the producer | Hope Abelson |
-| company manager | Thelma Chandler |
-| general manager | C Edwin Knill |
-| press representative | Samuel J Friedman |
 | producer | The Phoenix Theatre |
 | producer (in association with) | Norris Houghton |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -859,8 +873,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Dan Brennan, David Hooks, Ed Grace |
+| Company Manager | Thelma Chandler |
+| General Manager | C Edwin Knill |
+| General Manager of the Phoenix Theatre | Carl Fisher |
+| Press Representative | Samuel J Friedman |
 | Production Stage Manager | Robert Woods |
 | assistant stage manager | David Hooks |
+| company manager | Thelma Chandler |
+| general manager | C Edwin Knill |
+| press representative | Samuel J Friedman |
 | production stage manager | Robert Woods |
 
 ## Orchestra

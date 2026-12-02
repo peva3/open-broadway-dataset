@@ -177,12 +177,18 @@ people:
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
   crew:
+    - role: "general press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
     - role: "stage manager"
       name: "Frank Hamilton"
       person_id: "35530"
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "company manager"
+      name: "James Walsh"
+      person_id: "52272"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -195,6 +201,12 @@ people:
     - role: "Stage Manager"
       name: "Frank Hamilton"
       person_id: "35530"
+    - role: "Company Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "General Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -376,19 +388,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | James Walsh |
-| General Press Representative | Barry Hyams |
 | Producer | Lincoln Center Theater |
-| company manager | James Walsh |
-| general press representative | Barry Hyams |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | James Walsh |
+| General Press Representative | Barry Hyams |
 | Production Stage Manager | Frederic de Wilde, Robert Downing |
 | Stage Manager | Frank Hamilton, Howard Fischer |
+| company manager | James Walsh |
+| general press representative | Barry Hyams |
 | production stage manager | Frederic de Wilde |
 | stage manager | Frank Hamilton |
 

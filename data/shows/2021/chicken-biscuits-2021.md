@@ -213,6 +213,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Brant Sennett"
       person_id: "pbp-brantsennett"
+    - role: "Press Representative"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "Company Manager"
+      name: "Susan Keappock"
+      person_id: "102116"
+    - role: "Assistant Company Manager"
+      name: "Nicole Suazo"
+      person_id: "pbp-nicolesuazo"
+    - role: "Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Macy Sullivan"
+      person_id: "pbp-macysullivan"
+    - role: "Press Representative"
+      name: "Madison Greene"
+      person_id: "pbp-madisongreene"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -400,17 +427,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Nicole Suazo |
-| Company Manager | Susan Keappock |
-| Press Representative | Leslie Papa, Macy Sullivan, Madison Greene, RCI Theatricals, Vivacity Media Group, Whitney Holden Gore |
 | Producer | Curt Cronin, E Clayton Cornelious, Hunter Arnold, Invisible Wall Productions/Blaine Hopkins, John Joseph, John Paterakis, Kayla Greenspan, Leah Michalos, Mapleseed Productions, Nick Jonas, Pamela Ross, Priyanka Chopra Jonas |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Nicole Suazo |
 | Assistant Stage Manager | Brant Sennett |
+| Company Manager | Susan Keappock |
+| Press Representative | Leslie Papa, Macy Sullivan, Madison Greene, RCI Theatricals, Vivacity Media Group, Whitney Holden Gore |
 
 ## Orchestra
 

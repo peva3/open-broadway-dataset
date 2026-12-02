@@ -130,9 +130,21 @@ people:
     - role: "stage manager"
       name: "Alan Dinehart"
       person_id: "1800"
+    - role: "general manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "general press representative"
+      name: "C P Greneker"
+      person_id: "13812"
     - role: "Stage Manager"
       name: "Alan Dinehart"
       person_id: "1800"
+    - role: "General Manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "General Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -262,18 +274,18 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Ben F Stein |
-| General Press Representative | CP Greneker |
 | Producer | Bobby Crawford, Greer Johnson |
-| general manager | Ben F Stein |
-| general press representative | C P Greneker |
 | producer | Bobby Crawford |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ben F Stein |
+| General Press Representative | CP Greneker |
 | Stage Manager | Alan Dinehart |
+| general manager | Ben F Stein |
+| general press representative | C P Greneker |
 | stage manager | Alan Dinehart |
 
 ## Orchestra

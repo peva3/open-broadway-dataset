@@ -609,6 +609,9 @@ people:
       name: "John Johnson"
       person_id: "57844"
   crew:
+    - role: "general manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -621,6 +624,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "Johnny Milani"
       person_id: "58959"
+    - role: "Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "Associate Company Manager"
+      name: "Aaron Quintana"
+      person_id: "pbp-aaronquintana"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Maddy Ransom"
+      person_id: "pbp-maddyransom"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Scott Braun"
+      person_id: "pbp-scottbraun"
+    - role: "Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
   orchestra:
     - instrument: "Piano"
       performer: "Darryl Ivey"
@@ -1645,26 +1690,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Aaron Quintana |
-| Casting | Heidi Griffiths, Jordan Thaler |
-| Company Manager | Penelope Daulton |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Press Representative | DKC/O&amp;M, Philip+Rinaldi+Publicity |
-| Press Representative | Andy Snyder, Jim Byk, Juliana Hannett, Maddy Ransom, Molly Barnett, Rick Miramontez, Scott Braun |
 | Producer | Broadway+Across+America, Center Theatre Group, Color Mad Productions, Columbia Live Stage, Daryl Roth, Eli Bush, Heni Koenigsberg, Independent Presenters Network, Jay Alix &amp; Una Jackman, Jon B Platt, Len Blavatnik, Peter May, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, Spring Sirkin, The Araca Group, TulchinBartner Productions, William Berlind |
 | executive producer | Sue Wagner |
-| general manager | Joey+Parnes+Productions |
 | producer | Columbia Live Stage |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Johnny Milani |
+| Associate Company Manager | Aaron Quintana |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Penelope Daulton |
+| General Press Representative | DKC/O&amp;M, Philip+Rinaldi+Publicity |
+| Press Representative | Andy Snyder, Jim Byk, Juliana Hannett, Maddy Ransom, Molly Barnett, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Lisa Dawn Cave |
 | Stage Manager | J. Jason Daunter |
+| general manager | Joey+Parnes+Productions |
 
 ## Orchestra
 

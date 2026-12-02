@@ -164,12 +164,27 @@ people:
     - role: "stage manager"
       name: "Arthur Marlowe"
       person_id: "7171"
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
     - role: "Production Stage Manager"
       name: "William Chambers"
       person_id: "110378"
     - role: "Stage Manager"
       name: "Arthur Marlowe"
       person_id: "7171"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Press Representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -307,19 +322,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | C Edwin Knill |
-| Press Representative | Ben Washer, Tom Trenkle |
 | Producer | Alfred De Liagre, Jr. |
-| general manager | C Edwin Knill |
-| press representative | Ben Washer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | C Edwin Knill |
+| Press Representative | Ben Washer, Tom Trenkle |
 | Production Stage Manager | William Chambers |
 | Stage Manager | Arthur Marlowe |
+| general manager | C Edwin Knill |
+| press representative | Ben Washer |
 | stage manager | Arthur Marlowe |
 
 ## Orchestra

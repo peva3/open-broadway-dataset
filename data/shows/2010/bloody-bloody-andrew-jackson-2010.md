@@ -514,9 +514,24 @@ people:
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
+    - role: "casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "company manager"
+      name: "David Van+Zyll+de+Jong"
+      person_id: "22376"
+    - role: "press representative"
+      name: "Irene Gandy"
+      person_id: "48451"
     - role: "stage manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "assistant company manager"
+      name: "Madeline Felix"
+      person_id: "71310"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -526,6 +541,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alaina Taylor"
       person_id: "1735"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "General Manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Company Manager"
+      name: "David Van+Zyll+de+Jong"
+      person_id: "22376"
+    - role: "Assistant Company Manager"
+      name: "Madeline Felix"
+      person_id: "71310"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Associate"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "Press Associate"
+      name: "Diana Rissetto"
+      person_id: "pbp-dianarissetto"
+    - role: "Interactive Marketing and Website Design"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "bass"
       performer: "Charlie Rosen"
@@ -871,25 +919,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Madeline Felix |
 | Associate Producer | Jeremy Scott Blaustein, John Johnson, Mandy Hackett, Michael Crea, Sue Wagner |
-| Casting | Carrie Gardner |
-| Company Manager | David Van+Zyll+de+Jong |
 | Executive Producer | Joey Parnes |
-| General Manager | Joey Parnes |
-| General Press Representative | Jeffrey Richards Associates |
-| Interactive Marketing and Website Design | SpotCo |
-| Press Associate | Diana Rissetto, Elon Rutberg |
-| Press Representative | Alana Karpoff, Irene Gandy |
 | Producer | Center Theatre Group, Harold Thau, Jeffrey Richards, Jennifer Manocherian, Jerry Frankel, Mary Lu Roffe, Nancy C. Paduano, Norton Herrick &amp; Herrick Entertainment, Stewart F. Lane/Bonnie Comley, Susan Quint Gallin, The Public Theater |
-| advertising | Inc. Spotco |
-| assistant company manager | Madeline Felix |
 | associate producer | SD Wagner |
-| casting | Carrie Gardner |
-| company manager | David Van+Zyll+de+Jong |
 | executive producer | Joey Parnes |
-| press representative | Irene Gandy |
 | producer | Jeffrey Richards |
 | producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -897,10 +931,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Madeline Felix |
 | Assistant Stage Manager | Alaina Taylor |
+| Casting | Carrie Gardner |
+| Company Manager | David Van+Zyll+de+Jong |
+| General Manager | Joey Parnes |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing and Website Design | SpotCo |
+| Press Associate | Diana Rissetto, Elon Rutberg |
+| Press Representative | Alana Karpoff, Irene Gandy |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Jamie Greathouse |
+| advertising | Inc. Spotco |
+| assistant company manager | Madeline Felix |
 | assistant stage manager | Alaina Taylor |
+| casting | Carrie Gardner |
+| company manager | David Van+Zyll+de+Jong |
+| press representative | Irene Gandy |
 | production stage manager | Arthur Gaffin |
 | stage manager | Jamie Greathouse |
 

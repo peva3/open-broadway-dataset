@@ -418,15 +418,48 @@ people:
     - role: "stage manager"
       name: "Christopher A Cohen"
       person_id: "17997"
+    - role: "casting consultant"
+      name: "Inc. Columbia Artist Theatricals"
+      person_id: "19391"
+    - role: "press representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "company manager"
+      name: "Jodi Moss"
+      person_id: "56193"
     - role: "production stage manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "advertising"
+      name: "Scott Mauro"
+      person_id: "99021"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
     - role: "Stage Manager"
       name: "Christopher Cohen"
       person_id: "18041"
+    - role: "Casting Consultant"
+      name: "The Columbia Concerts Corporation"
+      person_id: "pbp-thecolumbiaconcertscorporation"
+    - role: "Special Casting Services"
+      name: "Simon &amp; Kumin Casting, Inc."
+      person_id: "pbp-simonampkumincastinginc"
+    - role: "Company Manager"
+      name: "Jodi Moss"
+      person_id: "56193"
+    - role: "Press Representative"
+      name: "Merle Debuskey Associates"
+      person_id: "78262"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Scott H. Mauro"
+      person_id: "pbp-scotthmauro"
     - role: "Stage Manager"
       name: "Christopher Gregory"
       person_id: "18083"
@@ -621,17 +654,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Scott H. Mauro |
-| Casting Consultant | The Columbia Concerts Corporation |
 | Co-Producer | Roy A Somlyo |
-| Company Manager | Jodi Moss |
-| Press Representative | David Roggensack, Merle Debuskey Associates |
 | Producer | Alexander H Cohen, Hildy Parks |
-| Special Casting Services | Simon &amp; Kumin Casting, Inc. |
-| advertising | Scott Mauro |
-| casting consultant | Inc. Columbia Artist Theatricals |
-| company manager | Jodi Moss |
-| press representative | David Roggensack |
 | producer | Hildy Parks |
 | producer (co-producer) | Roy A Somlyo |
 | producer (in association with) | Arthur Rubin |
@@ -640,8 +664,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Scott H. Mauro |
+| Casting Consultant | The Columbia Concerts Corporation |
+| Company Manager | Jodi Moss |
+| Press Representative | David Roggensack, Merle Debuskey Associates |
 | Production Stage Manager | Robert L Borod |
+| Special Casting Services | Simon &amp; Kumin Casting, Inc. |
 | Stage Manager | Christopher Cohen, Christopher Gregory |
+| advertising | Scott Mauro |
+| casting consultant | Inc. Columbia Artist Theatricals |
+| company manager | Jodi Moss |
+| press representative | David Roggensack |
 | production stage manager | Robert L Borod |
 | stage manager | Christopher A Cohen |
 

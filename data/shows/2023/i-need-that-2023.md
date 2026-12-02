@@ -153,6 +153,9 @@ people:
       name: "Sydney Beers"
       person_id: "102516"
   crew:
+    - role: "Casting"
+      name: "Jillian Cimini"
+      person_id: "55422"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -165,6 +168,39 @@ people:
     - role: "Production Properties Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Associate General Manager"
+      name: "Christina Pezzello"
+      person_id: "pbp-christinapezzello"
+    - role: "Company Manager"
+      name: "Michael Sheehan"
+      person_id: "79169"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Chaliece Dillon"
+      person_id: "pbp-chaliecedillon"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -378,22 +414,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | Christina Pezzello |
-| Casting | Jillian Cimini |
-| Company Manager | Michael Sheehan |
-| Digital Marketing | Situation Interactive |
 | Executive Producer, Roundabout Theatre Company | Sydney Beers |
-| General Manager | Denise Cooper |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Ryan Patrick Kane |
+| Associate General Manager | Christina Pezzello |
+| Casting | Jillian Cimini |
+| Company Manager | Michael Sheehan |
+| Digital Marketing | Situation Interactive |
+| General Manager | Denise Cooper |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Jereme Kyle Lewis |

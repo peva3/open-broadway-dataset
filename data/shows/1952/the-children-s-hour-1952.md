@@ -195,15 +195,30 @@ people:
     - role: "assistant stage manager"
       name: "Gordon Russell"
       person_id: "41345"
+    - role: "business manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "production stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Production Stage Manager"
       name: "Jose Véga"
       person_id: "59334"
     - role: "Assistant Stage Manager"
       name: "Gordon Russell"
       person_id: "41345"
+    - role: "Business Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -354,12 +369,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Peter Glenn |
-| Business Manager | Jack Schlissel |
-| Press Representative | Frank Goodman, Richard Maney |
 | Producer | Kermit Bloomgarden |
 | associate producer | Peter Glenn |
-| business manager | Jack Schlissel |
-| press representative | Richard Maney |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
@@ -367,8 +378,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Gordon Russell |
+| Business Manager | Jack Schlissel |
+| Press Representative | Frank Goodman, Richard Maney |
 | Production Stage Manager | Jose Véga |
 | assistant stage manager | Gordon Russell |
+| business manager | Jack Schlissel |
+| press representative | Richard Maney |
 | production stage manager | Jose Véga |
 
 ## Orchestra

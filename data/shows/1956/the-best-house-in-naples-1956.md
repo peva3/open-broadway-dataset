@@ -143,9 +143,15 @@ people:
       name: "\"ii\" Nick Mayo"
       person_id: "84691"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
     - role: "assistant stage manager"
       name: "George Lenz"
       person_id: "39027"
+    - role: "general press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "production stage manager"
       name: "Ross Bowman"
       person_id: "96385"
@@ -284,8 +290,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| general press representative | Harvey B Sabinson |
-| press representative | Bernard Simon |
 | producer | "ii" Nick Mayo |
 
 ## Stage Crew
@@ -293,6 +297,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | assistant stage manager | George Lenz |
+| general press representative | Harvey B Sabinson |
+| press representative | Bernard Simon |
 | production stage manager | Ross Bowman |
 
 ## Orchestra

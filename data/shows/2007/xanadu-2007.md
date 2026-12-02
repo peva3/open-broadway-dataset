@@ -508,12 +508,27 @@ people:
     - role: "production stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
+    - role: "casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
     - role: "stage manager"
       name: "John M Atherlay"
       person_id: "58015"
+    - role: "company manager"
+      name: "Jolie Gabler"
+      person_id: "59002"
+    - role: "general manager"
+      name: "Laura Heller"
+      person_id: "64926"
+    - role: "press representative"
+      name: "Pete Sanders"
+      person_id: "88982"
     - role: "assistant stage manager"
       name: "Peter Samuel"
       person_id: "89412"
+    - role: "advertising"
+      name: "Sasha DeFazio"
+      person_id: "98849"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -526,6 +541,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Peter Samuel"
       person_id: "89412"
+    - role: "Casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "General Manager"
+      name: "Laura Heller"
+      person_id: "64926"
+    - role: "Company Manager"
+      name: "Jolie Gabler"
+      person_id: "59002"
+    - role: "General Press Representative"
+      name: "Blue Current Public Relations"
+      person_id: "pbp-bluecurrentpublicrelations"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra:
     - instrument: "guitar"
       performer: "Chris Biesterfeldt"
@@ -1321,33 +1360,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
 | Associate Producer | Allison Bibicoff, Cari Smulyan, Christopher R. Webster III/Maggie Fine, Marc Rubel |
 | Associate to Producer | Eric Sanders |
-| Casting | Cindy Tolan |
-| Company Manager | Jolie Gabler |
-| General Manager | Laura Heller |
-| General Press Representative | Blue Current Public Relations |
-| Marketing | HHC Marketing |
-| Press Representative | Andy Snyder, Pete Sanders |
 | Producer | B. Swibel, Dale Smith, Dan Vickery, Robert Ahrens, Sarah Murchison, Tara Smith |
-| advertising | Sasha DeFazio |
 | associate producer | Cari Smulyan |
-| casting | Cindy Tolan |
-| company manager | Jolie Gabler |
-| general manager | Laura Heller |
-| press representative | Pete Sanders |
 | producer | Dan Vickery |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
 | Assistant Stage Manager | Peter Samuel |
+| Casting | Cindy Tolan |
+| Company Manager | Jolie Gabler |
+| General Manager | Laura Heller |
+| General Press Representative | Blue Current Public Relations |
+| Marketing | HHC Marketing |
+| Press Representative | Andy Snyder, Pete Sanders |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | John M Atherlay |
+| advertising | Sasha DeFazio |
 | assistant stage manager | Peter Samuel |
+| casting | Cindy Tolan |
+| company manager | Jolie Gabler |
+| general manager | Laura Heller |
+| press representative | Pete Sanders |
 | production stage manager | Arturo E Porazzi |
 | stage manager | John M Atherlay |
 

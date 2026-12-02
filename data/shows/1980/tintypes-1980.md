@@ -228,9 +228,24 @@ people:
       name: "Arena Stage"
       person_id: "pbp-arenastage"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Bonnie Panson"
       person_id: "12441"
+    - role: "casting"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "company manager"
+      name: "James A Gerald"
+      person_id: "51126"
     - role: "assistant stage manager"
       name: "Marie King"
       person_id: "73547"
@@ -246,6 +261,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marie King"
       person_id: "73547"
+    - role: "Casting"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Company Manager"
+      name: "James A Gerald"
+      person_id: "51126"
+    - role: "General Press Representative"
+      name: "Hunt / Pucci Associates"
+      person_id: "pbp-huntpucciassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra:
     - instrument: "drums/percussion"
       performer: "Bruce Doctor"
@@ -582,18 +612,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Deborah Brown |
-| Company Manager | James A Gerald |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| General Press Representative | Hunt / Pucci Associates |
 | Original Producer | Arena Stage, The American National Theatre and Academy |
 | Producer | Eve Skina, Ivan Bloch, Larry J. Silva, Richmond Crinkley, Royal Pardon Productions |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Deborah Brown |
-| company manager | James A Gerald |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Eve Skina |
 | producer (in association with) | Joan F Tobin |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -603,10 +623,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Marie King |
+| Casting | Deborah Brown |
+| Company Manager | James A Gerald |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Bonnie Panson |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Marie King |
+| casting | Deborah Brown |
+| company manager | James A Gerald |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Steve Beckler |
 | stage manager | Bonnie Panson |
 

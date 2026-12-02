@@ -187,12 +187,24 @@ people:
       name: "Rose Teed"
       person_id: "96232"
   crew:
+    - role: "press representative"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "casting"
+      name: "Dick Miller"
+      person_id: "23501"
     - role: "assistant stage manager"
       name: "Dino Laudicina"
       person_id: "23614"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "company manager"
+      name: "Maurice Schaded"
+      person_id: "77222"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
     - role: "production manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -202,12 +214,30 @@ people:
     - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Casting"
+      name: "John Handy"
+      person_id: "57653"
     - role: "Assistant Stage Manager"
       name: "Paul Forste"
       person_id: "87609"
     - role: "Assistant Stage Manager"
       name: "Dino Laudicina"
       person_id: "23614"
+    - role: "Casting"
+      name: "Dick Miller"
+      person_id: "23501"
+    - role: "Company Manager"
+      name: "Maurice Schaded"
+      person_id: "77222"
+    - role: "Press Representative"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -385,25 +415,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
-| Casting | Dick Miller, John Handy |
-| Company Manager | Maurice Schaded |
-| Press Representative | C George Willard |
 | Producer | Arthur Cantor, Rose Teed |
-| advertising | Mike Mones |
-| casting | Dick Miller |
-| company manager | Maurice Schaded |
-| press representative | C George Willard |
 | producer | Rose Teed |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
 | Assistant Stage Manager | Dino Laudicina, Paul Forste |
+| Casting | Dick Miller, John Handy |
+| Company Manager | Maurice Schaded |
+| Press Representative | C George Willard |
 | Production Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
+| advertising | Mike Mones |
 | assistant stage manager | Dino Laudicina |
+| casting | Dick Miller |
+| company manager | Maurice Schaded |
+| press representative | C George Willard |
 | production manager | Mitchell Erickson |
 | stage manager | John Handy |
 

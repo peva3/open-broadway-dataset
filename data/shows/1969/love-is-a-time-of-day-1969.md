@@ -83,15 +83,39 @@ people:
     - role: "production stage manager"
       name: "Chuck Stockton"
       person_id: "18230"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "press associate"
+      name: "MJ Boyer"
+      person_id: "70875"
+    - role: "press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "assistant stage manager"
       name: "Paul Thorne"
       person_id: "88043"
+    - role: "general manager"
+      name: "William Craver"
+      person_id: "110440"
     - role: "Production Stage Manager"
       name: "Chuck Stockton"
       person_id: "18230"
     - role: "Assistant Stage Manager"
       name: "Paul Thorne"
       person_id: "88043"
+    - role: "General Manager"
+      name: "William Craver"
+      person_id: "110440"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -217,23 +241,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| General Manager | William Craver |
-| Press Representative | Merle Debuskey |
 | Producer | Shepherd Productions |
-| advertising | Fred Golden |
-| general manager | William Craver |
-| press associate | MJ Boyer |
-| press representative | Merle Debuskey |
 | producer | Shepherd Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Paul Thorne |
+| General Manager | William Craver |
+| Press Representative | Merle Debuskey |
 | Production Stage Manager | Chuck Stockton |
+| advertising | Fred Golden |
 | assistant stage manager | Paul Thorne |
+| general manager | William Craver |
+| press associate | MJ Boyer |
+| press representative | Merle Debuskey |
 | production stage manager | Chuck Stockton |
 
 ## Orchestra

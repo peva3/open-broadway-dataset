@@ -847,9 +847,27 @@ people:
     - role: "stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
+    - role: "general press representative"
+      name: "C George Willard"
+      person_id: "13742"
     - role: "assistant stage manager"
       name: "Cheryl Mintz"
       person_id: "17509"
+    - role: "casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "company manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "press assistant"
+      name: "Roger Lane"
+      person_id: "95408"
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -862,12 +880,54 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tracy Crum"
       person_id: "106066"
+    - role: "Casting"
+      name: "Howard Feuer"
+      person_id: "47405"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Company Manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "General Press Representative"
+      name: "Susan E. Lee"
+      person_id: "pbp-susanelee"
+    - role: "General Press Representative"
+      name: "Ken Mandlebaum"
+      person_id: "63191"
+    - role: "General Press Representative"
+      name: "Ben Morse"
+      person_id: "9261"
+    - role: "General Press Representative"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "General Press Representative"
+      name: "Marie-Louise Silva"
+      person_id: "pbp-marielouisesilva"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "Assistant Stage Manager"
       name: "John J Bonanni"
       person_id: "57788"
     - role: "Assistant Stage Manager"
       name: "Cheryl Mintz"
       person_id: "17509"
+    - role: "General Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "General Press Representative"
+      name: "Diane Judge"
+      person_id: "23385"
+    - role: "General Press Representative"
+      name: "Susan Chicoine"
+      person_id: "102057"
   orchestra:
     - instrument: "Trombone"
       performer: "Larry Farrell"
@@ -2719,28 +2779,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Casting | Howard Feuer, Johnson Liff Associates |
-| Company Manager | Robb Lady |
-| General Manager | Ralph Roseman |
-| General Press Representative | Ben Morse, C George Willard, Diane Judge, Irene Gandy, Jeffrey Richards, Ken Mandlebaum, Marie-Louise Silva, Susan Chicoine, Susan E. Lee |
 | Producer | James M Nederlander, Richard Armitage, Stage Promotions Ltd. &amp; Co., Terry Allen Kramer |
-| advertising | Lawrence Weiner And Associates |
 | assistant to the producer | Jenny Montefiore |
-| casting | Johnson Liff  Zerman |
-| company manager | Robb Lady |
-| general manager | Ralph Roseman |
-| general press representative | C George Willard |
-| press assistant | Roger Lane |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Cheryl Mintz, John J Bonanni, Tracy Crum |
+| Casting | Howard Feuer, Johnson Liff Associates |
+| Company Manager | Robb Lady |
+| General Manager | Ralph Roseman |
+| General Press Representative | Ben Morse, C George Willard, Diane Judge, Irene Gandy, Jeffrey Richards, Ken Mandlebaum, Marie-Louise Silva, Susan Chicoine, Susan E. Lee |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Cheryl Mintz |
+| casting | Johnson Liff  Zerman |
+| company manager | Robb Lady |
+| general manager | Ralph Roseman |
+| general press representative | C George Willard |
+| press assistant | Roger Lane |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Arturo E Porazzi |
 

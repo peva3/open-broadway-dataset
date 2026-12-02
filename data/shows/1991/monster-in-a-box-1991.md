@@ -80,12 +80,30 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "company manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "lct general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "LCT General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -227,21 +245,21 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward J Nelson |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Representative | Merle Debuskey |
 | Producer | Lincoln Center Theater |
-| company manager | Edward J Nelson |
-| lct general manager | Steven C Callahan |
-| lct general press representative | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward J Nelson |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
+| company manager | Edward J Nelson |
+| lct general manager | Steven C Callahan |
+| lct general press representative | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 
 ## Orchestra

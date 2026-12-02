@@ -387,18 +387,42 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "circle in the square press representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
     - role: "stage manager"
       name: "Ted William Sowa"
       person_id: "103310"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Production Stage Manager"
       name: "Michael Ritchie"
       person_id: "79112"
     - role: "Stage Manager"
       name: "Ted William Sowa"
       person_id: "103310"
+    - role: "Casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -572,23 +596,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Lynn Kressel |
-| Company Manager | William Conn |
-| Press Representative | David Roggensack |
 | Producer | Circle in the Square |
-| advertising | Ash  LeDonne |
-| casting | Lynn Kressel |
-| circle in the square press representative | David Roggensack |
-| company manager | William Conn |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
 | Production Stage Manager | Michael Ritchie |
 | Stage Manager | Ted William Sowa |
+| advertising | Ash  LeDonne |
+| casting | Lynn Kressel |
+| circle in the square press representative | David Roggensack |
+| company manager | William Conn |
 | production stage manager | Michael F Ritchie |
 | stage manager | Ted William Sowa |
 

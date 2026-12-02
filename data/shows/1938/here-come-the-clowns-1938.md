@@ -157,12 +157,24 @@ people:
       name: "Eddie Dowling"
       person_id: "pbp-eddiedowling"
   crew:
+    - role: "company manager"
+      name: "Harry Benson"
+      person_id: "43760"
     - role: "stage manager"
       name: "James Hagan"
       person_id: "51607"
+    - role: "press representative"
+      name: "Leo Freedman"
+      person_id: "66072"
     - role: "Stage Manager"
       name: "James Hagan"
       person_id: "51607"
+    - role: "Company Manager"
+      name: "Harry Benson"
+      person_id: "43760"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -305,17 +317,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harry Benson |
-| Press Representative | Leo Freedman |
 | Producer | Eddie Dowling |
-| company manager | Harry Benson |
-| press representative | Leo Freedman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Benson |
+| Press Representative | Leo Freedman |
 | Stage Manager | James Hagan |
+| company manager | Harry Benson |
+| press representative | Leo Freedman |
 | stage manager | James Hagan |
 
 ## Orchestra

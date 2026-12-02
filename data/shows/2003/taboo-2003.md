@@ -511,15 +511,36 @@ people:
       name: "Jennifer LeBeau"
       person_id: "pbp-jenniferlebeau"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "assistant company manager"
+      name: "Dina Steinberg"
+      person_id: "23597"
     - role: "stage manager"
       name: "Karen Moore"
       person_id: "61815"
     - role: "production stage manager"
       name: "Peter Wolf"
       person_id: "89484"
+    - role: "company manager"
+      name: "Rob Wallner"
+      person_id: "93631"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
@@ -529,6 +550,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andrea Saraffian"
       person_id: "4600"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "Company Manager"
+      name: "Rob Wallner"
+      person_id: "93631"
+    - role: "Assistant Company Manager"
+      name: "Dina Steinberg"
+      person_id: "23597"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "Press Representative"
+      name: "Rob Finn"
+      person_id: "pbp-robfinn"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "viola"
       performer: "Arthur Dibble"
@@ -1115,33 +1166,33 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | "Il Adore" Film Producer | Jennifer LeBeau |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Dina Steinberg |
 | Associate Producer | Daniel MacDonald, Lori E Seid, Michael Fuchs |
-| Casting | Bernard Telsey |
-| Company Manager | Rob Wallner |
-| General Press Representative | Barlow Hartman |
-| Marketing | TMG - The Marketing Group |
-| Press Representative | Bill Coyle, John Barlow, Michael Hartman, Rob Finn |
 | Producer | Adam Kenwright, Rosie O'Donnell |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Dina Steinberg |
 | associate producer | Lori E Seid |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Rob Wallner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Barlow Hartman Public Relations |
 | producer | Rosie O'Donnell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Dina Steinberg |
 | Assistant Stage Manager | Andrea Saraffian |
+| Casting | Bernard Telsey |
+| Company Manager | Rob Wallner |
+| General Press Representative | Barlow Hartman |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Bill Coyle, John Barlow, Michael Hartman, Rob Finn |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Karen Moore |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Dina Steinberg |
 | assistant stage manager | Andrea O Saraffian |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Rob Wallner |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Peter Wolf |
 | stage manager | Karen Moore |
 

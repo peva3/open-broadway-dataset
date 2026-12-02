@@ -324,15 +324,27 @@ people:
       name: "Theatre 200 Inc."
       person_id: "pbp-theatre200inc"
   crew:
+    - role: "company manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
     - role: "stage manager"
       name: "Clifford Cothren"
       person_id: "19065"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "production stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
     - role: "assistant stage manager"
       name: "Lionel Kranitz"
       person_id: "67919"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "casting"
+      name: "Vaughan Bellaver"
+      person_id: "106752"
     - role: "Production Stage Manager"
       name: "Kermit Kegley"
       person_id: "63554"
@@ -342,6 +354,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lionel Kranitz"
       person_id: "67919"
+    - role: "Casting"
+      name: "Vaughan Bellaver"
+      person_id: "106752"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Company Manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Sheldon Secunda"
+      person_id: "pbp-sheldonsecunda"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -711,15 +741,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Vaughan Bellaver |
-| Company Manager | Chandos Sweet |
-| General Manager | Max Allentuck |
-| Press Representative | James D Proctor, Merle Debuskey, Sheldon Secunda |
 | Producer | Kermit Bloomgarden, Theatre 200 Inc. |
-| casting | Vaughan Bellaver |
-| company manager | Chandos Sweet |
-| general manager | Max Allentuck |
-| press representative | James D Proctor |
 | producer | Inc. Theatre 200 |
 
 ## Stage Crew
@@ -727,9 +749,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Lionel Kranitz |
+| Casting | Vaughan Bellaver |
+| Company Manager | Chandos Sweet |
+| General Manager | Max Allentuck |
+| Press Representative | James D Proctor, Merle Debuskey, Sheldon Secunda |
 | Production Stage Manager | Kermit Kegley |
 | Stage Manager | Clifford Cothren |
 | assistant stage manager | Lionel Kranitz |
+| casting | Vaughan Bellaver |
+| company manager | Chandos Sweet |
+| general manager | Max Allentuck |
+| press representative | James D Proctor |
 | production stage manager | Kermit Kegley |
 | stage manager | Clifford Cothren |
 

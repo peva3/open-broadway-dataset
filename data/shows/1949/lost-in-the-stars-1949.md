@@ -621,9 +621,21 @@ people:
     - role: "general stage manager"
       name: "Andy Anderson"
       person_id: "4854"
+    - role: "assistant press representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "assistant to mr. mamoulian on casting"
+      name: "Edward Brinkmann"
+      person_id: "27724"
     - role: "assistant stage manager"
       name: "Roy Allen"
       person_id: "96479"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "General Stage Manager"
       name: "Andy Anderson"
       person_id: "4854"
@@ -633,6 +645,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Roy Allen"
       person_id: "96479"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Assistant Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Assistant Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
   orchestra:
     - instrument: "viola"
       performer: "Alexander Solomon"
@@ -1033,25 +1057,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Arthur Cantor, Walter Alford |
-| Business Manager | Victor Samrock |
-| Press Representative | William Fields |
 | Producer | The Playwrights' Company |
-| assistant press representative | Arthur Cantor |
-| assistant to mr. mamoulian on casting | Edward Brinkmann |
-| business manager | Victor Samrock |
-| press representative | William Fields |
 | producer | Playwrights' Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Arthur Cantor, Walter Alford |
 | Assistant Stage Manager | Roy Allen |
+| Business Manager | Victor Samrock |
 | General Stage Manager | Andy Anderson |
+| Press Representative | William Fields |
 | Stage Manager | Edward Brinkmann |
+| assistant press representative | Arthur Cantor |
 | assistant stage manager | Roy Allen |
+| assistant to mr. mamoulian on casting | Edward Brinkmann |
+| business manager | Victor Samrock |
 | general stage manager | Andy Anderson |
+| press representative | William Fields |
 
 ## Orchestra
 

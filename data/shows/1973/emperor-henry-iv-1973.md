@@ -155,6 +155,9 @@ people:
       name: "S Hurok"
       person_id: "97617"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "stage manager"
       name: "George Boyd"
       person_id: "38409"
@@ -295,7 +298,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| press representative | Ben Washer |
 | producer | S Hurok |
 | producer (original producer) | Elliot Martin |
 
@@ -303,6 +305,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| press representative | Ben Washer |
 | production stage manager | William Weaver |
 | stage manager | George Boyd |
 

@@ -352,15 +352,27 @@ people:
     - role: "production manager"
       name: "4Leaf+Music+Productions"
       person_id: "90"
+    - role: "company manager"
+      name: "EA MacAuley"
+      person_id: "26263"
     - role: "stage manager"
       name: "Jerome Whyte"
       person_id: "54862"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Production Manager"
       name: "Richard Berger"
       person_id: "pbp-richardberger"
     - role: "Stage Manager"
       name: "Jerome Whyte"
       person_id: "90515"
+    - role: "Company Manager"
+      name: "EA MacAuley"
+      person_id: "26263"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -537,19 +549,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | EA MacAuley |
-| Press Representative | Richard Maney |
 | Producer | Laurence Schwab |
-| company manager | EA MacAuley |
-| press representative | Richard Maney |
 | producer | Laurence Schwab |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | EA MacAuley |
+| Press Representative | Richard Maney |
 | Production Manager | Richard Berger |
 | Stage Manager | Jerome Whyte |
+| company manager | EA MacAuley |
+| press representative | Richard Maney |
 | production manager | 4Leaf+Music+Productions |
 | stage manager | Jerome Whyte |
 

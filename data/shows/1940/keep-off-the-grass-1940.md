@@ -807,18 +807,36 @@ people:
       name: "Messrs Shubert"
       person_id: "78339"
   crew:
+    - role: "general press representative"
+      name: "C P Greneker"
+      person_id: "13812"
     - role: "stage manager"
       name: "Chet O'Brien"
       person_id: "17575"
+    - role: "company manager"
+      name: "John J Garrity"
+      person_id: "57800"
     - role: "assistant stage manager"
       name: "Leslie Vines"
       person_id: "66788"
+    - role: "press representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
     - role: "Stage Manager"
       name: "Chet O'Brien"
       person_id: "17575"
     - role: "Assistant Stage Manager"
       name: "Leslie Vines"
       person_id: "66788"
+    - role: "Company Manager"
+      name: "John J Garrity"
+      person_id: "57800"
+    - role: "General Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
+    - role: "Press Representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1063,13 +1081,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John J Garrity |
-| General Press Representative | CP Greneker |
-| Press Representative | Reuben Rabinovitch |
 | Producer | Messrs Shubert |
-| company manager | John J Garrity |
-| general press representative | C P Greneker |
-| press representative | Reuben Rabinovitch |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -1077,8 +1089,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Leslie Vines |
+| Company Manager | John J Garrity |
+| General Press Representative | CP Greneker |
+| Press Representative | Reuben Rabinovitch |
 | Stage Manager | Chet O'Brien |
 | assistant stage manager | Leslie Vines |
+| company manager | John J Garrity |
+| general press representative | C P Greneker |
+| press representative | Reuben Rabinovitch |
 | stage manager | Chet O'Brien |
 
 ## Orchestra

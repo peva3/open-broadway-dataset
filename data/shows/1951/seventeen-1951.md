@@ -476,6 +476,12 @@ people:
     - role: "stage manager"
       name: "Jerry Adler"
       person_id: "54877"
+    - role: "general manager"
+      name: "Nick Holde"
+      person_id: "84668"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
@@ -485,6 +491,15 @@ people:
     - role: "Stage Manager"
       name: "Jerry Adler"
       person_id: "54877"
+    - role: "General Manager"
+      name: "Nick Holde"
+      person_id: "84668"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -792,18 +807,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Nick Holde |
-| Press Representative | Frank Goodman, Richard Maney |
 | Producer | Bernie Foyer, Milton Berle, Sammy Lambert |
-| general manager | Nick Holde |
-| press representative | Richard Maney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Nick Holde |
+| Press Representative | Frank Goodman, Richard Maney |
 | Production Stage Manager | Robert Downing |
 | Stage Manager | Jerry Adler |
+| general manager | Nick Holde |
+| press representative | Richard Maney |
 | production stage manager | Robert Downing |
 | stage manager | Jerry Adler |
 

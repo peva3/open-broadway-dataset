@@ -243,18 +243,63 @@ people:
       name: "Steppenwolf Theatre Company"
       person_id: "101445"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "production stage manager"
       name: "Laura Koch"
       person_id: "64949"
+    - role: "casting consultant"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "company manager"
+      name: "Rob Wallner"
+      person_id: "93631"
+    - role: "general manager"
+      name: "\"i\" Robert Cole"
+      person_id: "93896"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Laura Koch"
       person_id: "64949"
     - role: "Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "Casting Consultant"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Manager"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "Company Manager"
+      name: "Rob Wallner"
+      person_id: "93631"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Andy Shearer"
+      person_id: "4905"
+    - role: "Press Representative"
+      name: "Clint Bond Jr."
+      person_id: "19141"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Erin Dunn"
+      person_id: "pbp-erindunn"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -575,18 +620,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting Consultant | Pat McCorkle |
-| Company Manager | Rob Wallner |
-| General Manager | Robert Cole |
 | Original Producer | Steppenwolf Theatre Company |
-| Press Representative | Andy Shearer, Aperture Public Relations, Chris Boneau, Clint Bond Jr., Erin Dunn, Jackie Green |
 | Producer | Edwin W Schloss, Frederick Zollo, Gary Sinise, Jane Harmon, Liz Oliver, Nicholas Paleologos, Nina Keneally |
-| advertising | Inc. Serino Coyne |
-| casting consultant | Pat McCorkle |
-| company manager | Rob Wallner |
-| general manager | "i" Robert Cole |
-| press representative | Boneau  Bryan Brown |
 | producer | Frederick M Zollo |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -594,8 +629,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting Consultant | Pat McCorkle |
+| Company Manager | Rob Wallner |
+| General Manager | Robert Cole |
+| Press Representative | Andy Shearer, Aperture Public Relations, Chris Boneau, Clint Bond Jr., Erin Dunn, Jackie Green |
 | Production Stage Manager | Laura Koch |
 | Stage Manager | Franklin Keysar |
+| advertising | Inc. Serino Coyne |
+| casting consultant | Pat McCorkle |
+| company manager | Rob Wallner |
+| general manager | "i" Robert Cole |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Laura Koch |
 | stage manager | Franklin Keysar |
 

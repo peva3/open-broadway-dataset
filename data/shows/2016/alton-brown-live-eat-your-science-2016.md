@@ -71,6 +71,33 @@ people:
     - role: "Lighting/Production Manager"
       name: "Justin Borgelt"
       person_id: "pbp-justinborgelt"
+    - role: "General Manager"
+      name: "MagicSpace Entertainment"
+      person_id: "71662"
+    - role: "Company Manager"
+      name: "Will Brandstetter"
+      person_id: "pbp-willbrandstetter"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "Kristy Maple"
+      person_id: "pbp-kristymaple"
+    - role: "Marketing Design"
+      name: "Katie Perhai"
+      person_id: "pbp-katieperhai"
   orchestra:
     - instrument: "Percussion"
       performer: "James Pace"
@@ -206,13 +233,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Company Manager | Will Brandstetter |
-| General Manager | MagicSpace Entertainment |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Kristy Maple |
-| Marketing Design | Katie Perhai |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Juliana Hannett |
 | Producer | Alton Brown, MagicSpace Entertainment |
 | producer | MagicSpace Entertainment |
 
@@ -220,7 +240,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Company Manager | Will Brandstetter |
+| General Manager | MagicSpace Entertainment |
+| General Press Representative | Aperture Public Relations |
 | Lighting/Production Manager | Justin Borgelt |
+| Marketing | Kristy Maple |
+| Marketing Design | Katie Perhai |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Juliana Hannett |
 
 ## Orchestra
 

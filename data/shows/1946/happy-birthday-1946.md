@@ -264,9 +264,27 @@ people:
       name: "Oscar Hammerstein II"
       person_id: "86224"
   crew:
+    - role: "assistant press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "general stage manager"
       name: "David Gray Jr."
       person_id: "21791"
+    - role: "company manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "casting"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "general press representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
     - role: "assistant stage manager"
       name: "Philip Dakin"
       person_id: "89697"
@@ -282,6 +300,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Philip Dakin"
       person_id: "89697"
+    - role: "Casting"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "Assistant Casting"
+      name: "Ruth Bedford"
+      person_id: "97054"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Company Manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "General Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Assistant Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -498,30 +537,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Assistant Casting | Ruth Bedford |
-| Assistant Press Representative | Abner D Klipstein |
-| Casting | John Fearnley |
-| Company Manager | Harry Essex |
-| General Manager | Morris Jacobs |
-| General Press Representative | Michel Mok |
 | Producer | Oscar Hammerstein II, Richard Rodgers |
-| advertising | Lawrence Weiner |
-| assistant press representative | Abner D Klipstein |
-| casting | John Fearnley |
-| company manager | Harry Essex |
-| general manager | Morris Jacobs |
-| general press representative | Michel Mok |
 | producer | Richard Rodgers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Assistant Casting | Ruth Bedford |
+| Assistant Press Representative | Abner D Klipstein |
 | Assistant Stage Manager | Philip Dakin |
+| Casting | John Fearnley |
+| Company Manager | Harry Essex |
+| General Manager | Morris Jacobs |
+| General Press Representative | Michel Mok |
 | General Stage Manager | David Gray Jr. |
 | Stage Manager | Ruth Mitchell |
+| advertising | Lawrence Weiner |
+| assistant press representative | Abner D Klipstein |
 | assistant stage manager | Philip Dakin |
+| casting | John Fearnley |
+| company manager | Harry Essex |
+| general manager | Morris Jacobs |
+| general press representative | Michel Mok |
 | general stage manager | David Gray Jr. |
 | stage manager | Ruth Mitchell |
 

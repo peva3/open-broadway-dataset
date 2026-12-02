@@ -185,9 +185,18 @@ people:
       name: "Alexander Yokel"
       person_id: "2729"
   crew:
+    - role: "press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "production stage manager"
       name: "J Ascher Smith"
       person_id: "49260"
+    - role: "company manager"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "general manager"
+      name: "Milton Baron"
+      person_id: "80052"
     - role: "stage manager"
       name: "Nick Wiger"
       person_id: "84727"
@@ -197,6 +206,15 @@ people:
     - role: "Stage Manager"
       name: "Nick Wiger"
       person_id: "84727"
+    - role: "General Manager"
+      name: "Milton Baron"
+      person_id: "80052"
+    - role: "Company Manager"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -411,21 +429,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Lewis Harmon |
-| General Manager | Milton Baron |
-| Press Representative | Bill Doll |
 | Producer | Alexander Yokel |
-| company manager | Lewis Harmon |
-| general manager | Milton Baron |
-| press representative | Bill Doll |
 | producer | Alex Yokel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lewis Harmon |
+| General Manager | Milton Baron |
+| Press Representative | Bill Doll |
 | Production Stage Manager | J Ascher Smith |
 | Stage Manager | Nick Wiger |
+| company manager | Lewis Harmon |
+| general manager | Milton Baron |
+| press representative | Bill Doll |
 | production stage manager | J Ascher Smith |
 | stage manager | Nick Wiger |
 

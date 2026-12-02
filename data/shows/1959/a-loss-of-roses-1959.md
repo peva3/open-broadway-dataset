@@ -182,15 +182,27 @@ people:
       name: "Lester Osterman Jr."
       person_id: "66858"
   crew:
+    - role: "press representative"
+      name: "Bud Westman"
+      person_id: "13392"
     - role: "production stage manager"
       name: "Burry Fredrik"
       person_id: "13535"
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
     - role: "assistant stage manager"
       name: "Dennis Cooney"
       person_id: "23018"
     - role: "stage manager"
       name: "Frank Callender"
       person_id: "35274"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "casting"
+      name: "Louis Criss"
+      person_id: "69028"
     - role: "Production Manager for Saint Suber"
       name: "Selma Tamber"
       person_id: "99254"
@@ -206,6 +218,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Dennis Cooney"
       person_id: "23018"
+    - role: "Casting"
+      name: "Louis Criss"
+      person_id: "69028"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Press Representative"
+      name: "Bud Westman"
+      person_id: "13392"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -380,27 +413,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Casting | Louis Criss |
-| General Manager | C Edwin Knill |
-| Press Representative | Bud Westman, David Powers, Harvey B Sabinson, Ted Goldsmith |
 | Producer | Arnold Saint Subber, Lester Osterman Jr. |
-| advertising | Ingram Ash |
-| casting | Louis Criss |
-| general manager | C Edwin Knill |
-| press representative | Bud Westman |
 | producer | Arnold Saint Subber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Dennis Cooney |
+| Casting | Louis Criss |
+| General Manager | C Edwin Knill |
+| Press Representative | Bud Westman, David Powers, Harvey B Sabinson, Ted Goldsmith |
 | Production Manager for Lester Osterman | Ruth Popiel |
 | Production Manager for Saint Suber | Selma Tamber |
 | Production Stage Manager | Burry Fredrik |
 | Stage Manager | Frank Callender |
+| advertising | Ingram Ash |
 | assistant stage manager | Dennis Cooney |
+| casting | Louis Criss |
+| general manager | C Edwin Knill |
+| press representative | Bud Westman |
 | production stage manager | Burry Fredrik |
 | stage manager | Frank Callender |
 

@@ -477,12 +477,18 @@ people:
       name: "Herman Shumlin"
       person_id: "46845"
   crew:
+    - role: "general manager"
+      name: "Barney Klawans"
+      person_id: "8467"
     - role: "stage manager"
       name: "Henry Velez"
       person_id: "46426"
     - role: "assistant stage manager"
       name: "Kathleen A Sullivan"
       person_id: "62431"
+    - role: "general press representative"
+      name: "Leo Freedman"
+      person_id: "66072"
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
@@ -492,6 +498,9 @@ people:
     - role: "Stage Manager"
       name: "David Clive"
       person_id: "21622"
+    - role: "General Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
     - role: "Production Stage Manager"
       name: "Lucia Victor"
       person_id: "69772"
@@ -501,6 +510,9 @@ people:
     - role: "Stage Manager"
       name: "Henry Velez"
       person_id: "46426"
+    - role: "General Manager"
+      name: "Thomas Kilpatrick"
+      person_id: "104588"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1019,11 +1031,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Thomas Kilpatrick |
-| General Press Representative | Leo Freedman |
 | Producer | Herman Shumlin |
-| general manager | Barney Klawans |
-| general press representative | Leo Freedman |
 | producer | Herman Shumlin |
 | producer (in association with) | Margo Jones |
 
@@ -1031,10 +1039,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Thomas Kilpatrick |
+| General Press Representative | Leo Freedman |
 | General Stage Manager | Lucia Victor |
 | Production Stage Manager | Burry Fredrik, Lucia Victor |
 | Stage Manager | David Clive, Henry Velez |
 | assistant stage manager | Kathleen A Sullivan |
+| general manager | Barney Klawans |
+| general press representative | Leo Freedman |
 | production stage manager | Lucia Victor |
 | stage manager | Henry Velez |
 

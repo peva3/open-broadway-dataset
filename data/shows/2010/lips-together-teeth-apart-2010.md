@@ -79,7 +79,16 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  crew: []
+  crew:
+    - role: "marketing"
+      name: "Allied Live"
+      person_id: "3854"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -122,7 +131,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -213,14 +221,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Inc. Spotco |
-| general press representative | Boneau  Bryan Brown |
-| marketing | Allied Live |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| advertising | Inc. Spotco |
+| general press representative | Boneau  Bryan Brown |
+| marketing | Allied Live |
 
 ## Orchestra
 
@@ -253,7 +262,6 @@ A gay community in Fire Island provides an unlikely setting for two straight cou
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

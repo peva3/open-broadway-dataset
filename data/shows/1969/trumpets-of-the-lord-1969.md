@@ -193,12 +193,21 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "press representative"
+      name: "Faith Geer"
+      person_id: "33381"
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
     - role: "Production Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
   orchestra:
     - instrument: "Adapted from \"God's Trombone\""
       performer: "James Weldon Johnson"
@@ -346,16 +355,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Faith Geer, Merle Debuskey |
 | Producer | Circle in the Square |
-| press representative | Faith Geer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Faith Geer, Merle Debuskey |
 | Production Stage Manager | Randall Brooks |
+| press representative | Faith Geer |
 | production stage manager | Randall Brooks |
 
 ## Orchestra

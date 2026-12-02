@@ -189,12 +189,21 @@ people:
     - role: "stage manager"
       name: "Pamela Gruen"
       person_id: "86637"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Stage Manager"
       name: "Hugh Alexander"
       person_id: "47634"
     - role: "Stage Manager"
       name: "Pamela Gruen"
       person_id: "86637"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -339,10 +348,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Edward Ginsberg, Sheldon B Guren |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | James M Nederlander |
 | associate producer | Sheldon B Guren |
-| press representative | Sol Jacobson |
 | producer | James M Nederlander |
 | producer (by arrangement with) | Michael Codron |
 
@@ -350,7 +357,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Stage Manager | Hugh Alexander, Pamela Gruen |
+| press representative | Sol Jacobson |
 | stage manager | Pamela Gruen |
 
 ## Orchestra

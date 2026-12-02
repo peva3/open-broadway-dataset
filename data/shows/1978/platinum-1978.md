@@ -258,12 +258,30 @@ people:
       name: "Barry M Brown"
       person_id: "8562"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Amos Abrams"
+      person_id: "4319"
     - role: "stage manager"
       name: "Charles Collins"
       person_id: "16101"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "company manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
+    - role: "general press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Casting"
+      name: "Amos Abrams"
+      person_id: "4319"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -273,6 +291,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bonnie Walker"
       person_id: "12453"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Company Manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "General Press Representative"
+      name: "Jan Greenberg"
+      person_id: "pbp-jangreenberg"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -501,27 +534,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Amos Abrams |
-| Company Manager | Sam Pagliaro |
-| General Manager | Marvin A. Krauss Associates |
-| General Press Representative | Jan Greenberg, Shirley Herz |
 | Producer | Barry M Brown, Fritz Holt, Gladys Nederlander |
 | Producers' Associate | Amos Abrams |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Amos Abrams |
-| company manager | Sam Pagliaro |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Shirley Herz |
 | producer | Gladys Rackmil |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Bonnie Walker |
+| Casting | Amos Abrams |
+| Company Manager | Sam Pagliaro |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Jan Greenberg, Shirley Herz |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Charles Collins |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Amos Abrams |
+| company manager | Sam Pagliaro |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Shirley Herz |
 | production stage manager | Frank Hartenstein |
 | stage manager | Charles Collins |
 

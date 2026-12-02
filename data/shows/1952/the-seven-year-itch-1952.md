@@ -178,15 +178,36 @@ people:
       name: "Courtney Burr"
       person_id: "19901"
   crew:
+    - role: "company manager"
+      name: "John H Potter"
+      person_id: "57625"
     - role: "stage manager"
       name: "Pat Fowler"
       person_id: "86794"
+    - role: "press representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
+    - role: "general manager"
+      name: "Richard E French"
+      person_id: "92682"
     - role: "Stage Manager"
       name: "Charles Durand"
       person_id: "16204"
     - role: "Stage Manager"
       name: "Pat Fowler"
       person_id: "86794"
+    - role: "General Manager"
+      name: "Richard E French"
+      person_id: "92682"
+    - role: "Company Manager"
+      name: "John H Potter"
+      person_id: "57625"
+    - role: "Press Representative"
+      name: "Marian Byram"
+      person_id: "pbp-marianbyram"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -390,20 +411,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John H Potter |
-| General Manager | Richard E French |
-| Press Representative | Marian Byram, Phyllis Perlman |
 | Producer | Courtney Burr, Elliott Nugent |
-| company manager | John H Potter |
-| general manager | Richard E French |
-| press representative | Phyllis Perlman |
 | producer | Elliott Nugent |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John H Potter |
+| General Manager | Richard E French |
+| Press Representative | Marian Byram, Phyllis Perlman |
 | Stage Manager | Charles Durand, Pat Fowler |
+| company manager | John H Potter |
+| general manager | Richard E French |
+| press representative | Phyllis Perlman |
 | stage manager | Pat Fowler |
 
 ## Orchestra

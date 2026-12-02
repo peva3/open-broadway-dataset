@@ -774,12 +774,21 @@ people:
       name: "Leonard Sillman"
       person_id: "66451"
   crew:
+    - role: "associate press representative"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
     - role: "production manager"
       name: "Blanche Lederer"
       person_id: "11810"
     - role: "assistant stage manager"
       name: "Frank Milton"
       person_id: "35778"
+    - role: "general manager"
+      name: "Joseph Goldin"
+      person_id: "59620"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - role: "Production Manager"
       name: "Blanche Lederer"
       person_id: "11810"
@@ -789,6 +798,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frank Milton"
       person_id: "35778"
+    - role: "General Manager"
+      name: "Joseph Goldin"
+      person_id: "59620"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Associate Press Representative"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1021,21 +1039,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Alfred H Tamarin |
-| General Manager | Joseph Goldin |
-| General Press Representative | Karl N Bernstein |
 | Producer | Leonard Sillman |
-| associate press representative | Alfred H Tamarin |
-| general manager | Joseph Goldin |
-| general press representative | Karl Bernstein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Beale, Frank Milton |
+| Associate Press Representative | Alfred H Tamarin |
+| General Manager | Joseph Goldin |
+| General Press Representative | Karl N Bernstein |
 | Production Manager | Blanche Lederer |
 | assistant stage manager | Frank Milton |
+| associate press representative | Alfred H Tamarin |
+| general manager | Joseph Goldin |
+| general press representative | Karl Bernstein |
 | production manager | Blanche Lederer |
 
 ## Orchestra

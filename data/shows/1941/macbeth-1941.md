@@ -356,9 +356,15 @@ people:
       name: "John Haggott"
       person_id: "57634"
   crew:
+    - role: "business manager"
+      name: "Edgar Runkle"
+      person_id: "26947"
     - role: "stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "assistant stage manager"
       name: "Walter Williams"
       person_id: "109368"
@@ -371,6 +377,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Thelma Chandler"
       person_id: "104016"
+    - role: "Business Manager"
+      name: "Edgar Runkle"
+      person_id: "26947"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -536,11 +551,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | John Haggott |
-| Business Manager | Edgar Runkle |
-| Press Representative | Richard Maney, Sol Jacobson |
 | Producer | Judith Anderson, Maurice Evans |
-| business manager | Edgar Runkle |
-| press representative | Richard Maney |
 | producer | Maurice Evans |
 | producer (in association with) | John Haggott |
 
@@ -549,8 +560,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Thelma Chandler, Walter Williams |
+| Business Manager | Edgar Runkle |
+| Press Representative | Richard Maney, Sol Jacobson |
 | Stage Manager | Paul Foley |
 | assistant stage manager | Walter Williams |
+| business manager | Edgar Runkle |
+| press representative | Richard Maney |
 | stage manager | Paul A Foley |
 
 ## Orchestra

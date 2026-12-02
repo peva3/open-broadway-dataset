@@ -285,18 +285,75 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Bryce McDonald"
       person_id: "13334"
+    - role: "company manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "general manager (american airlines theatre)"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
     - role: "production stage manager"
       name: "Nevin Hedley"
       person_id: "84482"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "interactive marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "roundabout general manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Production Stage Manager"
       name: "Nevin Hedley"
       person_id: "84482"
     - role: "Stage Manager"
       name: "Bryce McDonald"
       person_id: "13334"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Kate Boka"
+      person_id: "61994"
+    - role: "General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Carly DiFulvio Allen"
+      person_id: "pbp-carlydifulvioallen"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -548,6 +605,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roundabout Theatre Company |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
 | Casting | Jim Carnahan, Kate Boka |
 | Company Manager | Carly DiFulvio Allen |
@@ -555,24 +618,18 @@ No music credits recorded.
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
-| Producer | Roundabout Theatre Company |
+| Production Stage Manager | Nevin Hedley |
 | Roundabout General Manager | Sydney Beers |
+| Stage Manager | Bryce McDonald |
 | advertising | Inc. Spotco |
 | casting | Jim Carnahan C.S.A. |
 | company manager | Carly DiFulvio |
 | general manager (american airlines theatre) | Denise Cooper |
 | interactive marketing | Situation Interactive |
 | press representative | Boneau  Bryan Brown |
-| roundabout general manager | Sydney Beers |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Nevin Hedley |
-| Stage Manager | Bryce McDonald |
 | production manager | Aurora Productions |
 | production stage manager | Nevin Hedley |
+| roundabout general manager | Sydney Beers |
 | stage manager | Bryce McDonald |
 
 ## Orchestra

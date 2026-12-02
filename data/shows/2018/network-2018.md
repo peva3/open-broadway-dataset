@@ -479,6 +479,12 @@ people:
       name: "Tim Levy"
       person_id: "104963"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "Timothy R Semon"
       person_id: "105093"
@@ -488,6 +494,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
+    - role: "Company Manager"
+      name: "Eduardo Castro"
+      person_id: "27618"
+    - role: "Assistant Company Manager"
+      name: "Erin Mahoney"
+      person_id: "pbp-erinmahoney"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Levi Jacobson"
+      person_id: "pbp-levijacobson"
+    - role: "Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Press Representative"
+      name: "Lauren Duffy"
+      person_id: "pbp-laurenduffy"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1000,25 +1033,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
-| Assistant Company Manager | Erin Mahoney |
-| Casting | Telsey + Company |
-| Company Manager | Eduardo Castro |
 | Executive Producer | Tim Levy |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Levi Jacobson, Matt Polk |
 | Producer | Alexander "Sandy" Marshall, Annapurna Theatre, Blanshay-Yonover, Catherine Schreiber, Catwenjam Productions, Cynthia Stroum, David Binder, David Luff, David Mirvish, Delman Whitney, Diana DiMenna, Eric Falkenstein/Suzanne Grant, Glass Half Full Productions, Hagemann Rosenthal Associates, Harris Rubin Productions, Hornos • Moellenberg, Jayne Baron Sherman, John Gore Organization, Ken Schur, Koenigsberg-Fan, Kors Le Pere Theatricals LLC, Lee Menzies, National Theatre, Patrick Catullo, Patrick Myles, R.H.M.-Jonathan Reinis, Ros Povey, Sharon Karmazin, Stephanie P McClelland, The Shubert Organization, TulchinBartner Productions, Zeilinger Productions |
 | Producer, NT America | Franki De La Vega |
 | associate producer | Dean Stolber |
-| general manager | Bespoke Theatricals |
 | producer | "i" Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Assistant Company Manager | Erin Mahoney |
 | Assistant Stage Manager | Raynelle Wright, Sherry Cohen |
+| Casting | Telsey + Company |
+| Company Manager | Eduardo Castro |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Levi Jacobson, Matt Polk |
 | Production Stage Manager | Timothy R Semon |
+| general manager | Bespoke Theatricals |
 
 ## Orchestra
 

@@ -198,18 +198,60 @@ people:
       name: "Michael Sanders"
       person_id: "79144"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Cindy Valk"
+      person_id: "18271"
+    - role: "advertising"
+      name: "Fisher  Co"
+      person_id: "33787"
     - role: "stage manager"
       name: "Phil DiMaggio"
       person_id: "89563"
     - role: "production stage manager"
       name: "Steven Beckler"
       person_id: "101619"
+    - role: "company manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
     - role: "Stage Manager"
       name: "Phil DiMaggio"
       person_id: "89563"
+    - role: "Casting"
+      name: "Simon &amp; Kumin Casting, Inc."
+      person_id: "pbp-simonampkumincastinginc"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "Cindy Valk"
+      person_id: "18271"
+    - role: "General Press Representative"
+      name: "Jim Sapp"
+      person_id: "55552"
+    - role: "General Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising"
+      name: "Fisher &amp; Co."
+      person_id: "pbp-fisherampco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -533,27 +575,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher &amp; Co. |
 | Associate Producer | Michael Sanders |
-| Casting | Simon &amp; Kumin Casting, Inc. |
-| Company Manager | Susan Gustafson |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Adrian Bryan Brown, Cindy Valk, Jim Sapp, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Producer | Marty Bell, Roger Berlind |
-| advertising | Fisher  Co |
 | associate producer | Michael Sanders |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Susan Gustafson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Cindy Valk |
 | producer | Roger Berlind |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher &amp; Co. |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | Susan Gustafson |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Adrian Bryan Brown, Cindy Valk, Jim Sapp, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Phil DiMaggio |
+| advertising | Fisher  Co |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Susan Gustafson |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Cindy Valk |
 | production stage manager | Steven Beckler |
 | stage manager | Phil DiMaggio |
 

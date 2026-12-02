@@ -103,6 +103,24 @@ people:
     - role: "Production Stage Manager"
       name: "Paul J Smith"
       person_id: "87714"
+    - role: "Company Manager"
+      name: "Heidi Neven"
+      person_id: "44931"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Michael Strassheim"
+      person_id: "pbp-michaelstrassheim"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -245,10 +263,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Heidi Neven |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Michael Strassheim |
 | Producer | Adam Troy Epstein, Innovation Arts &amp; Entertainment, Josh Sherman, Larry A Thompson Organization, Larry A. Thompson, Seth Keyes |
 | producer | Larry A Thompson Organization |
 
@@ -256,6 +270,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Heidi Neven |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Michael Strassheim |
 | Production Stage Manager | Paul J Smith |
 
 ## Orchestra

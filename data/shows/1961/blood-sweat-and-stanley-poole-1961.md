@@ -194,6 +194,9 @@ people:
     - role: "Stage Manager"
       name: "Frank Hamilton"
       person_id: "35530"
+    - role: "General Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -359,7 +362,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Arthur Cantor |
 | Producer | Fields Productions, Roger L Stevens |
 | producer | Roger L Stevens |
 
@@ -367,6 +369,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Arthur Cantor |
 | Production Stage Manager | Charles Atkin |
 | Stage Manager | Frank Hamilton |
 

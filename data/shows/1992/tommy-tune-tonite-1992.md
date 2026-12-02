@@ -219,12 +219,30 @@ people:
       name: "Phillip Oesterman"
       person_id: "89924"
   crew:
+    - role: "company manager"
+      name: "Alan R Markinson"
+      person_id: "1911"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Jay Rabins"
       person_id: "53339"
+    - role: "general manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
     - role: "Stage Manager"
       name: "Jay Rabins"
       person_id: "53339"
+    - role: "General Manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Company Manager"
+      name: "Alan R Markinson"
+      person_id: "1911"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -375,21 +393,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Phillip Oesterman |
-| Company Manager | Alan R Markinson |
-| General Manager | Stuart Thompson |
-| General Press Representative | Aperture Public Relations |
 | Producer | James M Nederlander, Pierre Cossette, William E Simon |
 | associate producer | David Wolfe |
-| company manager | Alan R Markinson |
-| general manager | Stuart Thompson |
-| general press representative | Boneau  Bryan Brown |
 | producer | William E Simon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Alan R Markinson |
+| General Manager | Stuart Thompson |
+| General Press Representative | Aperture Public Relations |
 | Stage Manager | Jay Rabins |
+| company manager | Alan R Markinson |
+| general manager | Stuart Thompson |
+| general press representative | Boneau  Bryan Brown |
 | stage manager | Jay Rabins |
 
 ## Orchestra

@@ -275,6 +275,12 @@ people:
     - role: "assistant stage manager"
       name: "David Pardoll"
       person_id: "22121"
+    - role: "press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "company manager"
+      name: "William G Norton"
+      person_id: "110652"
     - role: "general stage manager"
       name: "William McFadden"
       person_id: "111148"
@@ -284,6 +290,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "David M Pardoll"
       person_id: "22017"
+    - role: "Company Manager"
+      name: "William G Norton"
+      person_id: "110652"
+    - role: "Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -443,11 +455,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William G Norton |
-| Press Representative | John Peter Toohey |
 | Producer | Sam H Harris |
-| company manager | William G Norton |
-| press representative | John Peter Toohey |
 | producer | Sam H Harris |
 
 ## Stage Crew
@@ -455,9 +463,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David M Pardoll |
+| Company Manager | William G Norton |
 | General Stage Manager | William McFadden |
+| Press Representative | John Peter Toohey |
 | assistant stage manager | David Pardoll |
+| company manager | William G Norton |
 | general stage manager | William McFadden |
+| press representative | John Peter Toohey |
 
 ## Orchestra
 

@@ -184,9 +184,18 @@ people:
     - role: "stage manager"
       name: "Charles Maryan"
       person_id: "16701"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Stage Manager"
       name: "Charles Maryan"
       person_id: "16701"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -342,17 +351,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | MJ Boyer |
-| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Producer | Jeff Britton, Michael Ellis |
 | associate producer | MJ Boyer |
-| press representative | Seymour Krawitz |
 | producer | Michael Ellis |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Stage Manager | Charles Maryan |
+| press representative | Seymour Krawitz |
 | stage manager | Charles Maryan |
 
 ## Orchestra

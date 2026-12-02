@@ -553,6 +553,15 @@ people:
     - role: "assistant stage manager"
       name: "John Friend"
       person_id: "57495"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "general manager"
+      name: "Leo Rose"
+      person_id: "66135"
+    - role: "press representative"
+      name: "Mary March"
+      person_id: "76056"
     - role: "production stage manager"
       name: "Robert Griffith"
       person_id: "94178"
@@ -565,6 +574,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Friend"
       person_id: "57495"
+    - role: "General Manager"
+      name: "Leo Rose"
+      person_id: "66135"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Mary March"
+      person_id: "76056"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -843,13 +861,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Leo Rose |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Mary March |
 | Producer | Cy Feuer, Ernest H Martin |
-| general manager | Leo Rose |
-| general press representative | Karl Bernstein |
-| press representative | Mary March |
 | producer | Ernest H Martin |
 | producer (in association with) | Gwen Rickard |
 
@@ -858,9 +870,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Friend |
+| General Manager | Leo Rose |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Mary March |
 | Production Stage Manager | Robert E Griffith |
 | Stage Manager | Dan W Sattler |
 | assistant stage manager | John Friend |
+| general manager | Leo Rose |
+| general press representative | Karl Bernstein |
+| press representative | Mary March |
 | production stage manager | Robert Griffith |
 | stage manager | Dan Sattler |
 

@@ -141,18 +141,42 @@ people:
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
     - role: "stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "general manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
     - role: "Production Stage Manager"
       name: "Jay Adler"
       person_id: "53230"
     - role: "Stage Manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "General Manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -388,15 +412,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Company Manager | Bruce Klinger |
-| General Manager | Stuart Thompson |
-| Press Representative | Shirley Herz |
 | Producer | Kathy Levin, Robert Whitehead, Roger L Stevens, The American National Theatre and Academy |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Bruce Klinger |
-| general manager | Stuart Thompson |
-| press representative | Shirley+Herz+Associates |
 | producer | Robert Whitehead |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -404,8 +420,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Bruce Klinger |
+| General Manager | Stuart Thompson |
+| Press Representative | Shirley Herz |
 | Production Stage Manager | Jay Adler |
 | Stage Manager | Dianne Trulock |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Bruce Klinger |
+| general manager | Stuart Thompson |
+| press representative | Shirley+Herz+Associates |
 | production stage manager | Jay Adler |
 | stage manager | Dianne Trulock |
 

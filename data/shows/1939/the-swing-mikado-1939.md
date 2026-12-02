@@ -792,12 +792,24 @@ people:
       name: "The Marolin Corporation"
       person_id: "pbp-themarolincorporation"
   crew:
+    - role: "press representative"
+      name: "Campbell B Casad"
+      person_id: "14101"
     - role: "stage manager"
       name: "Dan Seymour"
       person_id: "20745"
+    - role: "company manager"
+      name: "George Morley"
+      person_id: "39152"
     - role: "Stage Manager"
       name: "Dan Seymour"
       person_id: "20745"
+    - role: "Company Manager"
+      name: "George Morley"
+      person_id: "39152"
+    - role: "Press Representative"
+      name: "Campbell B Casad"
+      person_id: "14101"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1037,18 +1049,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | George Morley |
-| Press Representative | Campbell B Casad |
 | Producer | Federal Theatre Project of The WPA, The Marolin Corporation |
-| company manager | George Morley |
-| press representative | Campbell B Casad |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | George Morley |
+| Press Representative | Campbell B Casad |
 | Stage Manager | Dan Seymour |
+| company manager | George Morley |
+| press representative | Campbell B Casad |
 | stage manager | Dan Seymour |
 
 ## Orchestra

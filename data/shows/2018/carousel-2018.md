@@ -778,6 +778,12 @@ people:
       name: "Tom Ishizuka"
       person_id: "pbp-tomishizuka"
   crew:
+    - role: "general manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -793,9 +799,42 @@ people:
     - role: "Production Properties"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "Company Manager"
+      name: "Christopher Taggart"
+      person_id: "18160"
+    - role: "Associate Company Manager"
+      name: "Kendall Booher"
+      person_id: "63254"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Matthew Troillett"
+      person_id: "pbp-matthewtroillett"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
     - role: "Assistant Stage Manager"
       name: "Benjamin E.C. Pfister"
       person_id: "pbp-benjaminecpfister"
+    - role: "Company Manager"
+      name: "Kendall Booher"
+      person_id: "63254"
+    - role: "Assistant Company Manager"
+      name: "Dylan Glen"
+      person_id: "pbp-dylanglen"
   orchestra:
     - instrument: "Cello"
       performer: "Charles duChateau"
@@ -1090,7 +1129,7 @@ awards:
     result: "nominated"
     recipient: "Justin Peck"
     recipient_type: "person"
-    person_id: "61592"
+    person_id: "61591"
     productions:
       - "Carousel"
     production_ids:
@@ -1315,7 +1354,7 @@ awards:
     result: "won"
     recipient: "Justin Peck"
     recipient_type: "person"
-    person_id: "61592"
+    person_id: "61591"
     productions:
       - "Carousel"
     production_ids:
@@ -1450,7 +1489,7 @@ awards:
     result: "won"
     recipient: "Justin Peck"
     recipient_type: "person"
-    person_id: "61592"
+    person_id: "61591"
     productions:
       - "Carousel"
     production_ids:
@@ -1725,30 +1764,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
-| Assistant Company Manager | Dylan Glen |
-| Associate Company Manager | Kendall Booher |
 | Associate Producer | Jillian Robbins, Tom Ishizuka |
-| Casting | Telsey + Company |
-| Company Manager | Christopher Taggart, Kendall Booher |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Bill Coyle, Marie Bshara, Matthew Troillett, Rick Miramontez |
 | Producer | Al Nocciolino, Barry Diller, Benjamin Lowy, Bruce Robert Harris and Jack W. Batman, Caiola Productions, Candia Fisher &amp; Allen L. Stevens, Candy Spelling, Darlene Marcos Shiley, Dominion Ventures, Edward Walson, Eli Bush, James L Nederlander, Jennifer Fischer &amp; Olympus Theatricals, John Gore Organization, John Thomas, Jon Jashni &amp; Matthew Baer, Julie Boardman &amp; Marc David Levine, Len Blavatnik, Patty Baker, Peter May, Ronald S Lee, Roy Furman, SHN Theatres, Sanford Robertson, Scott Rudin, Sid &amp; Ruth Lapidus, Stephanie P McClelland, The Araca Group, Thomas S. Perakos &amp; Jim Fantaci, Universal Theatrical Group, Wendy Federman &amp; Heni Koenigsberg |
 | associate producer | Jillian Robbins |
 | executive producer | Sue Wagner |
-| general manager | Joey+Parnes+Productions |
 | producer | Edward Walson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Dylan Glen |
 | Assistant Stage Manager | Benjamin E.C. Pfister, Rachel Zack |
+| Associate Company Manager | Kendall Booher |
+| Casting | Telsey + Company |
+| Company Manager | Christopher Taggart, Kendall Booher |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Bill Coyle, Marie Bshara, Matthew Troillett, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Properties | Ray Wetmore |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Jason Hindelang |
+| general manager | Joey+Parnes+Productions |
 
 ## Orchestra
 

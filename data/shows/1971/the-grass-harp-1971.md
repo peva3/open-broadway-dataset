@@ -354,12 +354,24 @@ people:
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "general press representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
     - role: "Production Stage Manager"
       name: "Bruce A Hoover"
       person_id: "13111"
     - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "General Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "General Press Representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -532,18 +544,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Michael Kasdan |
-| General Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman |
 | Producer | Charles Woodward, Michael Harvey, Richard Barr |
 | associate producer | Michael Kasdan |
-| general press representative | Harriett Trachtenberg |
 | producer | Charles Woodward |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman |
 | Production Stage Manager | Bruce A Hoover |
 | Stage Manager | Charles Kindl |
+| general press representative | Harriett Trachtenberg |
 | production stage manager | Bruce A Hoover |
 | stage manager | Charles Kindl |
 

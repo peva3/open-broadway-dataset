@@ -331,6 +331,21 @@ people:
       name: "Larry Blyden"
       person_id: "64651"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Eugene Wolsk"
+      person_id: "32479"
+    - role: "assistant press representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "press associate"
+      name: "Henry Luhrman"
+      person_id: "46248"
     - role: "assistant stage manager"
       name: "Patrick Spohn"
       person_id: "87260"
@@ -343,6 +358,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Patrick Spohn"
       person_id: "87260"
+    - role: "General Manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "General Manager"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Lunt-Fontanne Theatre General Manager"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Press Associate"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "Assistant Press Representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "Assistant Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -587,18 +626,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Assistant Press Representative | Harriett Trachtenberg, Maria Cristina Pucci |
-| General Manager | Emanuel Azenberg, Eugene V Wolsk |
-| General Press Representative | Betty Lee Hunt |
-| Lunt-Fontanne Theatre General Manager | Arthur Rubin |
-| Press Associate | Henry Luhrman |
 | Producer | David Black, Larry Blyden |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant press representative | Harriett Trachtenberg |
-| general manager | Eugene Wolsk |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press associate | Henry Luhrman |
 | producer | Larry Blyden |
 | producer (in association with) | Seymour Vall |
 
@@ -606,9 +634,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant Press Representative | Harriett Trachtenberg, Maria Cristina Pucci |
 | Assistant Stage Manager | Patrick Spohn |
+| General Manager | Emanuel Azenberg, Eugene V Wolsk |
+| General Press Representative | Betty Lee Hunt |
+| Lunt-Fontanne Theatre General Manager | Arthur Rubin |
+| Press Associate | Henry Luhrman |
 | Stage Manager | Scott Jackson |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant press representative | Harriett Trachtenberg |
 | assistant stage manager | Patrick Spohn |
+| general manager | Eugene Wolsk |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press associate | Henry Luhrman |
 | stage manager | Scott Jackson |
 
 ## Orchestra

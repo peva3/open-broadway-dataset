@@ -167,18 +167,57 @@ people:
       name: "Center Theatre Group"
       person_id: "pbp-centertheatregroup"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Arlene Grayson"
       person_id: "6573"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "general press representative"
+      name: "Bill Evans"
+      person_id: "11120"
     - role: "production stage manager"
       name: "Frank Marino"
       person_id: "35723"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
     - role: "Production Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
     - role: "Stage Manager"
       name: "Arlene Grayson"
       person_id: "6573"
+    - role: "Casting"
+      name: "TNI Casting"
+      person_id: "102898"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "General Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "General Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "General Press Representative"
+      name: "Leslie Anderson"
+      person_id: "66641"
+    - role: "General Press Representative"
+      name: "Jim Baldassare"
+      person_id: "55435"
+    - role: "Advertising"
+      name: "The Entertainment Group of J. W. Thompson"
+      person_id: "pbp-theentertainmentgroupofjwthompson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -374,16 +413,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
-| Casting | Barry Moss, Julie Hughes, TNI Casting |
-| General Manager | Jose Véga |
-| General Press Representative | Bill Evans, Howard Atlee, Jim Baldassare, Leslie Anderson |
 | Original Producer | Center Theatre Group |
 | Producer | Emanuel Azenberg |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Barry Moss |
-| general manager | Jose Véga |
-| general press representative | Bill Evans |
 | producer | Emanuel Azenberg |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -391,8 +422,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| General Manager | Jose Véga |
+| General Press Representative | Bill Evans, Howard Atlee, Jim Baldassare, Leslie Anderson |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Arlene Grayson |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Barry Moss |
+| general manager | Jose Véga |
+| general press representative | Bill Evans |
 | production stage manager | Frank Marino |
 | stage manager | Arlene Grayson |
 

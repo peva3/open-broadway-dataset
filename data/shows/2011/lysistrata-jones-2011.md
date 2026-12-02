@@ -371,6 +371,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Neveen Mahmoud"
       person_id: "84467"
+    - role: "Casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "Company Manager"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "Assistant Company Manager"
+      name: "Meredith Morgan"
+      person_id: "pbp-meredithmorgan"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Frances White"
+      person_id: "34874"
+    - role: "Marketing Direction"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Marketing Direction"
+      name: "Anne Rippey"
+      person_id: "5904"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Brad Simmons"
@@ -688,15 +718,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Meredith Morgan |
-| Casting | Cindy Tolan |
-| Company Manager | John E Gendron |
-| General Press Representative | The Hartman Group |
-| Marketing Direction | Anne Rippey, Type A Marketing |
 | New York Premiere Producer | Transport Group Theatre Company |
 | Original Producer | Dallas Theater Center |
-| Press Representative | Frances White, Michael Hartman, Tom D'Ambrosio |
 | Producer | Alan Wasser, Broadway+Across+America, Hilary A Williams, James G. Robinson, John Breglio, Joseph Smith, Michael McCabe, Paula Herold, Takonkiet Viravan |
 | producer | Hilary A Williams |
 | producer` | Takonkiet Viravan |
@@ -705,7 +728,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Meredith Morgan |
 | Assistant Stage Manager | Neveen Mahmoud |
+| Casting | Cindy Tolan |
+| Company Manager | John E Gendron |
+| General Press Representative | The Hartman Group |
+| Marketing Direction | Anne Rippey, Type A Marketing |
+| Press Representative | Frances White, Michael Hartman, Tom D'Ambrosio |
 | Production Stage Manager | Lois Griffing |
 | Stage Manager | Thomas Recktenwald |
 

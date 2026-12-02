@@ -273,18 +273,39 @@ people:
       name: "Leonard Sillman"
       person_id: "66451"
   crew:
+    - role: "national press representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "general manager"
+      name: "Leon Spachner"
+      person_id: "66276"
     - role: "stage manager"
       name: "Leonard Auerbach"
       person_id: "66337"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "associate press representative"
+      name: "Robert Ullman"
+      person_id: "94916"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
     - role: "Stage Manager"
       name: "Leonard Auerbach"
       person_id: "66337"
+    - role: "General Manager"
+      name: "Leon Spachner"
+      person_id: "66276"
+    - role: "National Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Associate Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Associate Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -440,22 +461,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Bob Ullman, Merle Debuskey |
-| General Manager | Leon Spachner |
-| National Press Representative | Bill Doll |
 | Producer | Leonard Sillman |
 | assistant to the producer | Jacqueline Adams |
-| associate press representative | Robert Ullman |
-| general manager | Leon Spachner |
-| national press representative | Bill Doll |
 | producer | Leonard Sillman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Bob Ullman, Merle Debuskey |
+| General Manager | Leon Spachner |
+| National Press Representative | Bill Doll |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Leonard Auerbach |
+| associate press representative | Robert Ullman |
+| general manager | Leon Spachner |
+| national press representative | Bill Doll |
 | production stage manager | Mortimer Halpern |
 | stage manager | Leonard Auerbach |
 

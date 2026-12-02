@@ -198,12 +198,27 @@ people:
     - role: "production stage manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
+    - role: "press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
     - role: "Production Stage Manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
     - role: "Stage Manager"
       name: "Daniel Landau"
       person_id: "20978"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Virginia Holden"
+      person_id: "107902"
+    - role: "Press Representative"
+      name: "Cindy Reagan"
+      person_id: "pbp-cindyreagan"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -384,18 +399,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Harvey Milk, John M Nagel |
-| Press Representative | Bill Doll, Cindy Reagan, Susan L Schulman, Virginia Holden |
 | Producer | Joseph Kipness, Lawrence Kasha, Tom O'Horgan |
 | associate producer | John M Nagel |
-| press representative | Susan L Schulman |
 | producer (in association with) | RCA Records |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll, Cindy Reagan, Susan L Schulman, Virginia Holden |
 | Production Stage Manager | Nicholas Russiyan |
 | Stage Manager | Daniel Landau |
+| press representative | Susan L Schulman |
 | production stage manager | Nicholas Russiyan |
 | stage manager | Daniel Landau |
 

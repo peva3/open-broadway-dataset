@@ -292,15 +292,27 @@ people:
       name: "Norman Kean"
       person_id: "85425"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Claudia Burk"
       person_id: "18825"
+    - role: "casting"
+      name: "Howard Feuer"
+      person_id: "47405"
     - role: "stage manager"
       name: "John Beven"
       person_id: "56904"
+    - role: "general press representative"
+      name: "Les Schecter Associates"
+      person_id: "66610"
     - role: "production stage manager"
       name: "Ron Abbott"
       person_id: "95595"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Ron Abbott"
       person_id: "95595"
@@ -310,6 +322,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Claudia Burk"
       person_id: "18825"
+    - role: "Casting"
+      name: "Howard Feuer"
+      person_id: "47405"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "General Press Representative"
+      name: "Les Schecter Associates"
+      person_id: "66610"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -470,25 +494,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Casting | Howard Feuer |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Les Schecter Associates |
 | Producer | Norman Kean, Rita Fredricks, Theatre Now, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Howard Feuer |
-| general manager | Inc. Theatre Now |
-| general press representative | Les Schecter Associates |
 | producer | Norman Kean |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Claudia Burk |
+| Casting | Howard Feuer |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Les Schecter Associates |
 | Production Stage Manager | Ron Abbott |
 | Stage Manager | John Beven |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Claudia Burk |
+| casting | Howard Feuer |
+| general manager | Inc. Theatre Now |
+| general press representative | Les Schecter Associates |
 | production stage manager | Ron Abbott |
 | stage manager | John Beven |
 

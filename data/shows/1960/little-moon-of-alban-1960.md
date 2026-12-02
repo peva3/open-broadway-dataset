@@ -317,12 +317,27 @@ people:
       name: "Mildred Freed Alberg"
       person_id: "79759"
   crew:
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "general press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "production stage manager"
       name: "Howard Whitfield"
       person_id: "47567"
+    - role: "company manager"
+      name: "Richard Skinner"
+      person_id: "93155"
     - role: "assistant stage manager"
       name: "Roy Pritchard"
       person_id: "96604"
+    - role: "casting consultant"
+      name: "Tom H Sand"
+      person_id: "105424"
     - role: "Production Stage Manager"
       name: "Howard Whitfield"
       person_id: "47567"
@@ -332,6 +347,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Scott Middleton"
       person_id: "99027"
+    - role: "Casting Consultant"
+      name: "Tom Hughes Sand"
+      person_id: "105450"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Richard Skinner"
+      person_id: "93155"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -504,17 +540,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting Consultant | Tom Hughes Sand |
-| Company Manager | Richard Skinner |
-| General Manager | Herman Bernstein |
-| General Press Representative | Harvey B Sabinson |
-| Press Representative | David Powers, Lila Glaser King, Ted Goldsmith |
 | Producer | Mildred Freed Alberg |
-| casting consultant | Tom H Sand |
-| company manager | Richard Skinner |
-| general manager | Herman Bernstein |
-| general press representative | Harvey B Sabinson |
-| press representative | David Powers |
 | producer | Mildred Freed Alberg |
 
 ## Stage Crew
@@ -522,8 +548,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Roy Pritchard, Scott Middleton |
+| Casting Consultant | Tom Hughes Sand |
+| Company Manager | Richard Skinner |
+| General Manager | Herman Bernstein |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | David Powers, Lila Glaser King, Ted Goldsmith |
 | Production Stage Manager | Howard Whitfield |
 | assistant stage manager | Roy Pritchard |
+| casting consultant | Tom H Sand |
+| company manager | Richard Skinner |
+| general manager | Herman Bernstein |
+| general press representative | Harvey B Sabinson |
+| press representative | David Powers |
 | production stage manager | Howard Whitfield |
 
 ## Orchestra

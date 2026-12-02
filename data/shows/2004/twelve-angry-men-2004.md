@@ -407,21 +407,69 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "associate general manager"
+      name: "Jean Haring"
+      person_id: "53582"
     - role: "house manager"
       name: "LaConya Robinson"
       person_id: "64466"
     - role: "stage manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "casting"
+      name: "Mele Nagler"
+      person_id: "78071"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "roundabout general manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Production Stage Manager"
       name: "Roy Harris"
       person_id: "96547"
     - role: "Stage Manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "Casting"
+      name: "Mele Nagler"
+      person_id: "78071"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Roundabout Associate General Manager"
+      name: "Jean Haring"
+      person_id: "53582"
+    - role: "Company Manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
     - role: "Production Stage Manager"
       name: "Leslie C Lyter"
       person_id: "66664"
@@ -914,30 +962,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Casting | Mele Nagler |
-| Company Manager | Denys Baker |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| Roundabout Associate General Manager | Jean Haring |
-| Roundabout General Manager | Sydney Beers |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| associate general manager | Jean Haring |
-| casting | Mele Nagler |
-| company manager | Denys Baker |
-| press representative | Boneau  Bryan Brown |
 | producer | Roundabout Theatre Company |
-| roundabout general manager | Sydney Beers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Mele Nagler |
+| Company Manager | Denys Baker |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
 | Production Stage Manager | Leslie C Lyter, Roy Harris |
+| Roundabout Associate General Manager | Jean Haring |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Jonathan Donahue, Leslie C Lyter |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| associate general manager | Jean Haring |
+| casting | Mele Nagler |
+| company manager | Denys Baker |
 | house manager | LaConya Robinson |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Roy Harris |
+| roundabout general manager | Sydney Beers |
 | stage manager | Leslie C Lyter |
 
 ## Orchestra

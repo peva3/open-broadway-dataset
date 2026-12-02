@@ -228,6 +228,9 @@ people:
       name: "Leland Hayward"
       person_id: "65886"
   crew:
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "stage manager"
       name: "Bert Gruver"
       person_id: "9865"
@@ -246,6 +249,15 @@ people:
     - role: "Stage Manager"
       name: "Peter Gumeny"
       person_id: "89195"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Maurice Winters"
+      person_id: "77252"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -429,19 +441,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Maurice Winters |
-| General Manager | Herman Bernstein |
-| Press Representative | Abner D Klipstein |
 | Producer | Leland Hayward |
-| press representative | Abner D Klipstein |
 | producer | Leland Hayward |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Maurice Winters |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein |
 | Production Stage Manager | David Gray Jr. |
 | Stage Manager | Elbert Gruver, Peter Gumeny, Robert Burr |
+| press representative | Abner D Klipstein |
 | production stage manager | David Gray Jr. |
 | stage manager | Bert Gruver |
 

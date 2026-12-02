@@ -630,6 +630,15 @@ people:
     - role: "production stage manager"
       name: "Matthew Dicarlo"
       person_id: "76680"
+    - role: "casting"
+      name: "Rachel Hoffman"
+      person_id: "90846"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Rachel Hoffman"
+      person_id: "90846"
     - role: "Production Stage Manager"
       name: "Matt DiCarlo"
       person_id: "pbp-mattdicarlo"
@@ -645,6 +654,36 @@ people:
     - role: "Props Supervisor"
       name: "Peter Sarafin"
       person_id: "pbp-petersarafin"
+    - role: "Assistant General Manager"
+      name: "Michael Demniak"
+      person_id: "pbp-michaeldemniak"
+    - role: "Company Manager"
+      name: "Carol M. Oune"
+      person_id: "pbp-carolmoune"
+    - role: "Assistant Company Manager"
+      name: "Ali Zinman"
+      person_id: "pbp-alizinman"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Lauren Duffy"
+      person_id: "pbp-laurenduffy"
+    - role: "Press Representative"
+      name: "Molly Wyatt"
+      person_id: "pbp-mollywyatt"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Advertising, Digital and Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Production Stage Manager"
       name: "Rachel Bauder"
       person_id: "pbp-rachelbauder"
@@ -657,6 +696,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matt J. Bur"
       person_id: "pbp-mattjbur"
+    - role: "Associate General Manager"
+      name: "Michael Demniak"
+      person_id: "pbp-michaeldemniak"
+    - role: "Assistant Company Manager"
+      name: "Jessica Morrow"
+      person_id: "pbp-jessicamorrow"
   orchestra:
     - instrument: "Keyboards"
       performer: "Adam Laird"
@@ -1714,19 +1759,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising, Digital and Marketing | SpotCo |
-| Assistant Company Manager | Ali Zinman, Jessica Morrow |
-| Assistant General Manager | Michael Demniak |
-| Associate General Manager | Michael Demniak |
-| Casting | Rachel Hoffman, Telsey + Company |
-| Company Manager | Carol M. Oune |
 | Executive Producer | Kevin McCormick, Mark Kaufman |
-| General Press Representative | Polk &amp; Co. |
 | Line Producer | Jenny Gersten |
-| Marketing | Situation Interactive |
-| Press Representative | Lauren Duffy, Matt Polk, Molly Wyatt, Wayne Wolfe |
 | Producer | Adrian Salpeter, Benjamin Lowy, Gabrielle Palitz, IMG Original Content, Iris Smith, JAM Theatricals, James L Nederlander, Jane Bergère, Jeffrey Richards, Jeremiah J. Harris &amp; Darren P. Deverna, Joanna Carson, John Gore Organization, LHC Theatrical Development, Langley Park Pictures, Latitude Link, Marc Bell &amp; Jeff Hollander, Mark S. Golub &amp; David S. Golub, Mary Lu Roffe, Networks Presentations, No Guarantees Productions, Pierce Friedman Productions, Rebecca Gold, Ruth &amp; Stephen Hendel, Scott H. Mauro, Terry Schnuck, Triptyk Studios, Warner / Chappell Music, Inc., Warner Brothers Theatre Ventures, ZenDog Productions, deRoy Federman Productions/42nd.Club |
-| casting | Rachel Hoffman |
 | line producer | Jenny Gersten |
 | music producer | Matt Stine |
 | producer | JAM Theatricals |
@@ -1735,10 +1770,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising, Digital and Marketing | SpotCo |
+| Assistant Company Manager | Ali Zinman, Jessica Morrow |
+| Assistant General Manager | Michael Demniak |
 | Assistant Stage Manager | David Sugarman, Emily Hayes, Kate Jordan Rivera, Matt J. Bur |
+| Associate General Manager | Michael Demniak |
+| Casting | Rachel Hoffman, Telsey + Company |
+| Company Manager | Carol M. Oune |
+| General Press Representative | Polk &amp; Co. |
+| Marketing | Situation Interactive |
+| Press Representative | Lauren Duffy, Matt Polk, Molly Wyatt, Wayne Wolfe |
 | Production Stage Manager | Matt DiCarlo, Rachel Bauder |
 | Props Supervisor | Peter Sarafin |
 | Stage Manager | David Sugarman, Rachel Bauder |
+| casting | Rachel Hoffman |
 | production stage manager | Matthew Dicarlo |
 
 ## Orchestra

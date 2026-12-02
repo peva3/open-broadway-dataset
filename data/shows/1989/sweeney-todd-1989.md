@@ -390,9 +390,24 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "circle in the square press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "circle in the square senior press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Perry Cline"
       person_id: "88933"
+    - role: "company manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "stage manager"
       name: "Trey Hunt"
       person_id: "106155"
@@ -408,6 +423,24 @@ people:
     - role: "Stage Manager"
       name: "Trey Hunt"
       person_id: "106155"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "York Theatre Production Casting"
+      name: "Robert Strickstein"
+      person_id: "pbp-robertstrickstein"
+    - role: "Company Manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "Circle in the Square Senior Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Circle in the Square Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "Production Stage Manager"
       name: "Trey Hunt"
       person_id: "106155"
@@ -952,28 +985,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Golden Group |
-| Casting | Hughes / Moss Casting |
-| Circle in the Square Press Representative | Leo Stern |
-| Circle in the Square Senior Press Agent | Merle Debuskey |
-| Company Manager | Susan Elrod |
 | Producer | Circle in the Square |
-| York Theatre Production Casting | Robert Strickstein |
-| advertising | The Golden Group |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| circle in the square press representative | Leo Stern |
-| circle in the square senior press agent | Merle Debuskey |
-| company manager | Susan Elrod |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
 | Assistant Stage Manager | Elisabeth Farwell |
+| Casting | Hughes / Moss Casting |
+| Circle in the Square Press Representative | Leo Stern |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
+| Company Manager | Susan Elrod |
 | Production Manager | Wm. Hare |
 | Production Stage Manager | Perry Cline, Trey Hunt |
 | Stage Manager | Trey Hunt |
+| York Theatre Production Casting | Robert Strickstein |
+| advertising | The Golden Group |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| circle in the square press representative | Leo Stern |
+| circle in the square senior press agent | Merle Debuskey |
+| company manager | Susan Elrod |
 | production manager | Hare |
 | production stage manager | Perry Cline |
 | stage manager | Trey Hunt |

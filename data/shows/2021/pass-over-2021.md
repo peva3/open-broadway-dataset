@@ -170,12 +170,48 @@ people:
       name: "JamRock Productions"
       person_id: "pbp-jamrockproductions"
   crew:
+    - role: "Casting"
+      name: "Erica A. Hart"
+      person_id: "pbp-ericaahart"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "Casting"
+      name: "Camille Hickman"
+      person_id: "14083"
     - role: "Production Stage Manager"
       name: "Cody Renard Richard"
       person_id: "19253"
     - role: "Stage Manager"
       name: "John C. Moore"
       person_id: "pbp-johncmoore"
+    - role: "Associate General Manager"
+      name: "James Hickey"
+      person_id: "pbp-jameshickey"
+    - role: "Company Manager"
+      name: "Jessica Fried"
+      person_id: "55162"
+    - role: "Assistant Company Manager"
+      name: "Bria Woodyard"
+      person_id: "pbp-briawoodyard"
+    - role: "Press Representative"
+      name: "Print Shop PR"
+      person_id: "pbp-printshoppr"
+    - role: "Press Representative"
+      name: "Nicole Capatasto"
+      person_id: "pbp-nicolecapatasto"
+    - role: "Press Representative"
+      name: "Sarah Sgro"
+      person_id: "pbp-sarahsgro"
+    - role: "Press Representative"
+      name: "Liz Lombardi"
+      person_id: "pbp-lizlombardi"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Diversity Marketing Consultant"
+      name: "REALEMN Productions"
+      person_id: "pbp-realemnproductions"
     - role: "Production Stage Manager"
       name: "John C. Moore"
       person_id: "pbp-johncmoore"
@@ -382,20 +418,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Bria Woodyard |
-| Associate General Manager | James Hickey |
 | Associate Producer | JamRock Productions |
-| Casting | Camille Hickman, Daniel Swee, Erica A. Hart |
-| Company Manager | Jessica Fried |
-| Diversity Marketing Consultant | REALEMN Productions |
-| Press Representative | Liz Lombardi, Nicole Capatasto, Print Shop PR, Sarah Sgro |
 | Producer | Antoinette Chinonye Nwandu, Ayanna Prescod, Blair Underwood, Concord Theatricals, Cornice Productions / Imagine Equal Entertainment, Heidi Schreck &amp; Jose Antonio Vargas, Jujamcyn Theaters, Lincoln Center Theater, Madeleine Foster Bersin, Madison Wells Live / Shelly Mitchell, Matt Ross, Nina Marie Ward, Renee Montgomery, Sierra Lancaster, Tyler Mount-Maddie Reese / Olympus Theatricals &amp; Firemused Productions, Vasthy Mompoint |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Bria Woodyard |
+| Associate General Manager | James Hickey |
+| Casting | Camille Hickman, Daniel Swee, Erica A. Hart |
+| Company Manager | Jessica Fried |
+| Diversity Marketing Consultant | REALEMN Productions |
+| Press Representative | Liz Lombardi, Nicole Capatasto, Print Shop PR, Sarah Sgro |
 | Production Stage Manager | Cody Renard Richard, John C. Moore |
 | Stage Manager | Angela M. Griggs, John C. Moore |
 

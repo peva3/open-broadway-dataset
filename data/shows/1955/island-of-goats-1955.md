@@ -114,12 +114,30 @@ people:
     - role: "production stage manager"
       name: "Seymour Milbert"
       person_id: "99384"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Seymour Milbert"
       person_id: "99384"
     - role: "Stage Manager"
       name: "Robert B. Anderson, Jr."
       person_id: "pbp-robertbandersonjr"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -266,19 +284,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Press Representative | Reginald Denenholz, Walter Alford, William Fields |
 | Producer | Hardy Smith, Roger L Stevens |
-| business manager | Victor Samrock |
-| press representative | William Fields |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Press Representative | Reginald Denenholz, Walter Alford, William Fields |
 | Production Stage Manager | Seymour Milbert |
 | Stage Manager | Robert B. Anderson, Jr. |
+| business manager | Victor Samrock |
+| press representative | William Fields |
 | production stage manager | Seymour Milbert |
 | stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

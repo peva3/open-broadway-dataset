@@ -136,6 +136,15 @@ people:
       name: "Max Gordon"
       person_id: "77337"
   crew:
+    - role: "general manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "company manager"
+      name: "John Henry Mears"
+      person_id: "57703"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "assistant stage manager"
       name: "Robert Brian"
       person_id: "93797"
@@ -148,6 +157,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Brian"
       person_id: "93797"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Company Manager"
+      name: "John Henry Mears"
+      person_id: "57703"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -292,13 +310,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John Henry Mears |
-| General Manager | Ben A Boyar |
-| Press Representative | Nat N Dorfman |
 | Producer | Max Gordon |
-| company manager | John Henry Mears |
-| general manager | Ben A Boyar |
-| press representative | Nat Dorfman |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -306,8 +318,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Robert Brian |
+| Company Manager | John Henry Mears |
+| General Manager | Ben A Boyar |
+| Press Representative | Nat N Dorfman |
 | Stage Manager | William McFadden |
 | assistant stage manager | Robert Brian |
+| company manager | John Henry Mears |
+| general manager | Ben A Boyar |
+| press representative | Nat Dorfman |
 | stage manager | William McFadden |
 
 ## Orchestra

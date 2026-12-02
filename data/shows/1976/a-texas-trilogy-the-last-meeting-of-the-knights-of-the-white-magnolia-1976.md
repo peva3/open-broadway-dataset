@@ -227,9 +227,27 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
+    - role: "company manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "press representative"
+      name: "Louise Ment"
+      person_id: "69553"
+    - role: "advertising"
+      name: "Norman Weiner"
+      person_id: "85517"
+    - role: "general manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "stage manager"
       name: "Stephen Nasuta"
       person_id: "101355"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
@@ -242,6 +260,33 @@ people:
     - role: "Stage Manager"
       name: "Stephen Nasuta"
       person_id: "101355"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Advertising"
+      name: "Norman Weiner"
+      person_id: "85517"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -405,20 +450,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates, Norman Weiner |
-| Casting | Terry Fay |
-| Company Manager | James Walsh |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Seymour Krawitz |
 | Original Producer | The John F. Kennedy Center for the Performing Arts |
-| Press Representative | Louise Weiner Ment, Patricia Krawitz, William Schelble |
 | Producer | Robert Whitehead, Roger L Stevens |
-| advertising | Norman Weiner |
-| casting | Terry Fay |
-| company manager | James Walsh |
-| general manager | Oscar E Olesen |
-| general press representative | Seymour Krawitz |
-| press representative | Louise Ment |
 | producer | Robert Whitehead |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -426,8 +459,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates, Norman Weiner |
+| Casting | Terry Fay |
+| Company Manager | James Walsh |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Louise Weiner Ment, Patricia Krawitz, William Schelble |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Charles Kindl, Stephen Nasuta |
+| advertising | Norman Weiner |
+| casting | Terry Fay |
+| company manager | James Walsh |
+| general manager | Oscar E Olesen |
+| general press representative | Seymour Krawitz |
+| press representative | Louise Ment |
 | production stage manager | William Dodds |
 | stage manager | Stephen Nasuta |
 

@@ -175,18 +175,33 @@ people:
       name: "Jules Irving"
       person_id: "60865"
   crew:
+    - role: "general manager"
+      name: "Alan Mandell"
+      person_id: "1873"
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
     - role: "production manager"
       name: "Bruce Hoover"
       person_id: "13186"
+    - role: "advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Production Stage Manager"
       name: "Frank Bayer"
       person_id: "35210"
     - role: "Stage Manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -351,19 +366,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Jules Irving |
-| advertising | Hy Jacobs |
-| general manager | Alan Mandell |
-| press representative | Sol Jacobson |
 | producer (in association with) | Alan Mandel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Frank Bayer |
 | Stage Manager | Barbara Mae Phillips |
+| advertising | Hy Jacobs |
+| general manager | Alan Mandell |
+| press representative | Sol Jacobson |
 | production manager | Bruce Hoover |
 | production stage manager | Barbara Mae Phillips |
 

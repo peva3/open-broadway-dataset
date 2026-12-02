@@ -269,12 +269,54 @@ people:
       name: "Marvet Britto"
       person_id: "75453"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
     - role: "Production Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
     - role: "Stage Manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
+    - role: "Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "Casting"
+      name: "Laura Schutzel"
+      person_id: "pbp-lauraschutzel"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Jennifer R. Graves"
+      person_id: "pbp-jenniferrgraves"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Scott Braun"
+      person_id: "pbp-scottbraun"
+    - role: "Press Representative"
+      name: "Jaron Caldwell"
+      person_id: "pbp-jaroncaldwell"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing & Social Media"
+      name: "The Pekoe Group"
+      person_id: "103860"
+    - role: "Associate General Manager"
+      name: "Jeff Klein"
+      person_id: "54190"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -733,18 +775,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | Jeff Klein |
 | Associate Producer | Marvet Britto |
-| Casting | Heidi Griffiths, Jordan Thaler, Laura Schutzel |
-| Company Manager | Jennifer R. Graves |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | DKC/O&amp;M |
-| Marketing & Social Media | The Pekoe Group |
-| Press Representative | Jaron Caldwell, Michael Jorgensen, Rick Miramontez, Scott Braun |
 | Producer | Alani La La Anthony, Alia Jones-Harvey, Carole Shorenstein Hays, Davelle, Dominion Pictures, Emanon Productions, FG Productions, Kenny Ozoude, MA Theatricals, Michael Magers, Paula Marie Black, Stephen C. Byrd, The Forstalls, Willette Murphy Klausner |
 | associate producer | Marvet Britto |
-| general manager | Ltd. 101 Productions |
 | producer | MA Theatricals |
 | producer (produced in association with) | Randolph Sturrup |
 
@@ -752,8 +785,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Jeff Klein |
+| Casting | Heidi Griffiths, Jordan Thaler, Laura Schutzel |
+| Company Manager | Jennifer R. Graves |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | DKC/O&amp;M |
+| Marketing & Social Media | The Pekoe Group |
+| Press Representative | Jaron Caldwell, Michael Jorgensen, Rick Miramontez, Scott Braun |
 | Production Stage Manager | Diane DiVita |
 | Stage Manager | Gwendolyn M Gilliam |
+| general manager | Ltd. 101 Productions |
 
 ## Orchestra
 

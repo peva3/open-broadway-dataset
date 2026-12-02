@@ -740,6 +740,9 @@ people:
       name: "Ivy Zhong/Sean Hsu"
       person_id: "pbp-ivyzhongseanhsu"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
     - role: "assistant stage manager"
       name: "Christopher R Munnell"
       person_id: "18137"
@@ -749,6 +752,9 @@ people:
     - role: "stage manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "casting"
+      name: "Rachel Hoffman"
+      person_id: "90846"
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
@@ -770,12 +776,60 @@ people:
     - role: "Assistant Stage Manager"
       name: "Christopher Munnell"
       person_id: "pbp-christophermunnell"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Rachel Hoffman"
+      person_id: "90846"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Rina L Saltzman"
+      person_id: "93420"
+    - role: "Associate Company Manager"
+      name: "Katie Pope"
+      person_id: "62773"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Kim Vernace"
       person_id: "63829"
     - role: "Stage Manager"
       name: "Julia P Jones"
       person_id: "61008"
+    - role: "Ballet Casting Consultant"
+      name: "Laurie Kanyok"
+      person_id: "65192"
+    - role: "Associate General Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "Company Manager"
+      name: "Katie Pope"
+      person_id: "62773"
+    - role: "Associate Company Manager"
+      name: "Michael Altbaum"
+      person_id: "78412"
+    - role: "Press Representative"
+      name: "Jennie Mamary"
+      person_id: "pbp-jenniemamary"
+    - role: "Press Representative"
+      name: "Melissa Cohen"
+      person_id: "pbp-melissacohen"
   orchestra:
     - instrument: "Piano"
       performer: "Greg Anthony Rassen"
@@ -2270,20 +2324,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Katie Pope, Michael Altbaum |
-| Associate General Manager | Chris Morey |
 | Associate Producer | Amuse Inc, Gloria Gracia Alanis, Ivy Zhong/Sean Hsu, Lun-Yun Chang |
-| Ballet Casting Consultant | Laurie Kanyok |
-| Casting | Rachel Hoffman, Telsey + Company |
-| Company Manager | Katie Pope, Rina L Saltzman |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Emily Meagher, Jennie Mamary, Melissa Cohen, Susanne Tighe |
 | Producer | Adam Zotovich/Celia Atkin, Apples and Oranges Studios/Dominion Pictures, Caiola Productions/Jennifer Isaacson/Raise the Curtain, Carole L. Haber, Darren Bagert, Ed Walson/Peter May, Eugene Beard/Julie Boardman/Kallish-Weinstein, Five Cent Productions, Harriet Newman Leve/Jane Dubin/Sarahbeth Grossman, James Nederlander, Michael Leavitt, Roger Berlind/Arch Road, Roy Furman, Simone Genatt Haft/Marc Routh, Stephanie P McClelland, Stuart Ditsky/Jim Herbert/Sandy Robertson, Stuart Oken, Suzanne Friedman/Independent Presenters Network/Wonderful Productions, The Leonore S. Gershwin 1987 Trust/Jenkins-Taylor/Proctors, Triptyk Studios/Spencer Ross, Van Kaplan |
 | associate producer | Ivy Zhong |
-| casting | Rachel Hoffman |
-| general manager | Ltd. 101 Productions |
 | producer | Adam Zotovich |
 | producer (as a member of kallish-weinstein) | Jan Kallish |
 | producer (produced by special arrangement with) | Elephant Eye Theatrical |
@@ -2292,12 +2335,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Christopher Munnell |
+| Associate Company Manager | Katie Pope, Michael Altbaum |
+| Associate General Manager | Chris Morey |
 | Associate Props Supervisor | Eric Reynolds, John Estep |
+| Ballet Casting Consultant | Laurie Kanyok |
+| Casting | Rachel Hoffman, Telsey + Company |
+| Company Manager | Katie Pope, Rina L Saltzman |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Emily Meagher, Jennie Mamary, Melissa Cohen, Susanne Tighe |
 | Production Props Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Julia P Jones, Kenneth J McGee, Kim Vernace |
 | assistant stage manager | Christopher R Munnell |
+| casting | Rachel Hoffman |
+| general manager | Ltd. 101 Productions |
 | production props | Kathy Fabian |
 | production stage manager | Rick Steiger |
 | stage manager | Kenneth J McGee |

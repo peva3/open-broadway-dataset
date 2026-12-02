@@ -588,6 +588,9 @@ people:
       name: "Robert L Livingston"
       person_id: "94369"
   crew:
+    - role: "press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
@@ -600,6 +603,12 @@ people:
     - role: "Stage Manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -810,10 +819,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Robert L Livingston |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | Daniel Melnick, David Susskind |
 | associate producer | Robert L Livingston |
-| press representative | Irvin Dorfman |
 | producer | David Susskind |
 | producer (in association with) | Joseph E Levine |
 
@@ -821,7 +828,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Stage Manager | Randall Brooks, Tom Porter |
+| press representative | Irvin Dorfman |
 | production stage manager | Randall Brooks |
 | stage manager | Tom Porter |
 

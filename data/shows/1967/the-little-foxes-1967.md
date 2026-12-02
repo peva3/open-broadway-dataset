@@ -304,6 +304,18 @@ people:
     - role: "stage manager"
       name: "Brent Sutton"
       person_id: "12767"
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "press representative"
+      name: "Harry Nigro"
+      person_id: "44273"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "company manager"
+      name: "Morry Efron"
+      person_id: "81900"
     - role: "production stage manager"
       name: "Tom Porter"
       person_id: "105566"
@@ -316,6 +328,21 @@ people:
     - role: "Stage Manager"
       name: "Brent Sutton"
       person_id: "12767"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "Morry Efron"
+      person_id: "81900"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Harry Nigro"
+      person_id: "44273"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -486,23 +513,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Morry Efron |
-| General Manager | C Edwin Knill |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Harry Nigro |
 | Producer | Lincoln Center Theater |
-| company manager | Morry Efron |
-| general manager | C Edwin Knill |
-| general press representative | Lee Solters |
-| press representative | Harry Nigro |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Morry Efron |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Harry Nigro |
 | Production Stage Manager | Tom Porter |
 | Stage Manager | Brent Sutton, Frank Bayer |
+| company manager | Morry Efron |
+| general manager | C Edwin Knill |
+| general press representative | Lee Solters |
+| press representative | Harry Nigro |
 | production stage manager | Tom Porter |
 | stage manager | Brent Sutton |
 

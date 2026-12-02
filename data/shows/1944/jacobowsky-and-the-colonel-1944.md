@@ -313,18 +313,36 @@ people:
       name: "Jack H Skirball"
       person_id: "50296"
   crew:
+    - role: "general press representative"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
     - role: "assistant stage manager"
       name: "Bettina Cerf"
       person_id: "10439"
     - role: "general stage manager"
       name: "Coby Ruskin"
       person_id: "19244"
+    - role: "press representative"
+      name: "Lorella Val Mery"
+      person_id: "68534"
+    - role: "company manager"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "General Stage Manager"
       name: "Coby Ruskin"
       person_id: "19244"
     - role: "Assistant Stage Manager"
       name: "Bettina Cerf"
       person_id: "10439"
+    - role: "Company Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Press Representative"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
+    - role: "Press Representative"
+      name: "Lorella Val Mery"
+      person_id: "68534"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -516,12 +534,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Jack H Skirball |
-| Company Manager | Max Allentuck |
-| Press Representative | Alfred H Tamarin, Lorella Val Mery |
 | Producer | The Theatre Guild |
-| company manager | Max Allentuck |
-| general press representative | Alfred H Tamarin |
-| press representative | Lorella Val Mery |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Jack H Skirball |
 
@@ -530,9 +543,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bettina Cerf |
+| Company Manager | Max Allentuck |
 | General Stage Manager | Coby Ruskin |
+| Press Representative | Alfred H Tamarin, Lorella Val Mery |
 | assistant stage manager | Bettina Cerf |
+| company manager | Max Allentuck |
+| general press representative | Alfred H Tamarin |
 | general stage manager | Coby Ruskin |
+| press representative | Lorella Val Mery |
 
 ## Orchestra
 

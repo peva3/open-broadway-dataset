@@ -423,9 +423,45 @@ people:
     - role: "Stage Manager"
       name: "Marisha Ploski"
       person_id: "74269"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "General Manager"
+      name: "David W. Caldwell"
+      person_id: "pbp-davidwcaldwell"
+    - role: "Company Manager"
+      name: "Eric Muratalla"
+      person_id: "31212"
+    - role: "Associate Company Manager"
+      name: "Jackie Newman"
+      person_id: "50824"
+    - role: "General Press Representative"
+      name: "The Jacksina Company, Inc."
+      person_id: "pbp-thejacksinacompanyinc"
+    - role: "Press Representative"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "Press Representative"
+      name: "Heather Prince"
+      person_id: "pbp-heatherprince"
+    - role: "Press Representative"
+      name: "Laura Williams"
+      person_id: "pbp-laurawilliams"
+    - role: "Promotions/Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
   orchestra:
     - instrument: "Keyboard"
       performer: "Henry Aronson"
@@ -1063,6 +1099,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jordan Roth |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
 | Associate Company Manager | Jackie Newman |
 | Casting | Bernard Telsey |
@@ -1070,14 +1112,8 @@ No guest appearances recorded.
 | General Manager | David W. Caldwell, Richard Frankel Productions |
 | General Press Representative | The Jacksina Company, Inc. |
 | Press Representative | Heather Prince, Judy Jacksina, Laura Williams |
-| Producer | Jordan Roth |
-| Promotions/Marketing | TMG - The Marketing Group |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
 | Production Stage Manager | Brian Meister, David Hyslop |
+| Promotions/Marketing | TMG - The Marketing Group |
 | Stage Manager | Brendan Smith, Marisha Ploski |
 
 ## Orchestra

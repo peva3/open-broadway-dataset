@@ -357,12 +357,30 @@ people:
       name: "Leonard Sillman"
       person_id: "66451"
   crew:
+    - role: "press representative"
+      name: "James Davis"
+      person_id: "51398"
+    - role: "general manager"
+      name: "Lodewick Vroom"
+      person_id: "68275"
     - role: "stage manager"
       name: "Roger Hewlett"
       person_id: "95393"
+    - role: "company manager"
+      name: "William Brennan"
+      person_id: "110295"
     - role: "Stage Manager"
       name: "Roger Hewlett"
       person_id: "95393"
+    - role: "General Manager"
+      name: "Lodewick Vroom"
+      person_id: "68275"
+    - role: "Company Manager"
+      name: "William Brennan"
+      person_id: "110295"
+    - role: "Press Representative"
+      name: "James Davis"
+      person_id: "51398"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -528,21 +546,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William Brennan |
-| General Manager | Lodewick Vroom |
-| Press Representative | James Davis |
 | Producer | Leonard Sillman |
 | assistant to the producer | Deborah Coleman |
-| company manager | William Brennan |
-| general manager | Lodewick Vroom |
-| press representative | James Davis |
 | producer | Leonard Sillman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William Brennan |
+| General Manager | Lodewick Vroom |
+| Press Representative | James Davis |
 | Stage Manager | Roger Hewlett |
+| company manager | William Brennan |
+| general manager | Lodewick Vroom |
+| press representative | James Davis |
 | stage manager | Roger Hewlett |
 
 ## Orchestra

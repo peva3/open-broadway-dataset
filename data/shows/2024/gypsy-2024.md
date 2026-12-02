@@ -512,6 +512,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nancy Elizabeth Vest"
       person_id: "83471"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "General Manager"
+      name: "Laura Green"
+      person_id: "64914"
+    - role: "Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "Associate Company Manager"
+      name: "Townsend Teague"
+      person_id: "106038"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Press Representative"
+      name: "Melissa Bixler"
+      person_id: "pbp-melissabixler"
+    - role: "Promotions/Marketing"
+      name: "Broadway Print And+Mail"
+      person_id: "13042"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Keyboards"
       performer: "Jeffrey Harris"
@@ -1355,23 +1391,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | David Ian, Debra Black, Jack Viertel, Roger Berlind, Roger Horchow Productions, Roy Furman, Scott Rudin, Ted Hartley, The RFBV Group |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
+| Assistant Stage Manager | Nancy Elizabeth Vest, Tom Capps |
 | Associate Company Manager | Townsend Teague |
 | Casting | Jay Binder |
 | Company Manager | Sammy Ledbetter |
 | General Manager | Laura Green, Richard Frankel Productions |
 | General Press Representative | Barlow Hartman |
 | Press Representative | John Barlow, Melissa Bixler, Michael Hartman, Ryan Ratelle |
-| Producer | David Ian, Debra Black, Jack Viertel, Roger Berlind, Roger Horchow Productions, Roy Furman, Scott Rudin, Ted Hartley, The RFBV Group |
-| Promotions/Marketing | Broadway Print And+Mail |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Nancy Elizabeth Vest, Tom Capps |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Craig Jacobs |
+| Promotions/Marketing | Broadway Print And+Mail |
 | Stage Manager | Gary Mickelson |
 
 ## Orchestra

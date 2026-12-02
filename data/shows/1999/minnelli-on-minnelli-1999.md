@@ -295,18 +295,69 @@ people:
       name: "Stewart F Lane"
       person_id: "101750"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "associate general manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "company manager"
+      name: "Judith Drasner"
+      person_id: "60687"
     - role: "production stage manager"
       name: "Karl Lengel"
       person_id: "61910"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "stage manager"
       name: "Sherry Cohen"
       person_id: "99814"
+    - role: "assistant company manager"
+      name: "Todd Shotz"
+      person_id: "105252"
     - role: "Production Stage Manager"
       name: "Karl Lengel"
       person_id: "61910"
     - role: "Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Associate General Manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "Assistant to the General Managers"
+      name: "Karl Baudendistel"
+      person_id: "61878"
+    - role: "Company Manager"
+      name: "Judith Drasner"
+      person_id: "60687"
+    - role: "Assistant Company Manager"
+      name: "Todd Shotz"
+      person_id: "105252"
+    - role: "Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "percussion"
       performer: "\"ii\" Bill Hayes"
@@ -639,34 +690,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Todd Shotz |
-| Assistant to the General Managers | Karl Baudendistel |
-| Associate General Manager | David Auster |
-| Casting | Jay Binder |
-| Company Manager | Judith Drasner |
 | Executive Producer | Edward J. Micone, Jr. |
 | Executive Producer of LM Concerts | Gary Labriola |
-| General Manager | 101 Productions, Ltd. |
-| Press Representative | Barlow Hartman, John Barlow, Michael Hartman |
 | Producer | LM Concerts, Radio City Music Hall Productions, Scott Nederlander, Stewart F Lane |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Todd Shotz |
 | assistant to producer | Bonnie Comley |
-| associate general manager | David Auster |
-| casting | Jay Binder |
-| company manager | Judith Drasner |
 | executive producer | Gary Labriola |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Barlow Hartman Public Relations |
 | producer | Scott Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Todd Shotz |
+| Assistant to the General Managers | Karl Baudendistel |
+| Associate General Manager | David Auster |
+| Casting | Jay Binder |
+| Company Manager | Judith Drasner |
+| General Manager | 101 Productions, Ltd. |
+| Press Representative | Barlow Hartman, John Barlow, Michael Hartman |
 | Production Stage Manager | Karl Lengel |
 | Stage Manager | Sherry Cohen |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Todd Shotz |
+| associate general manager | David Auster |
+| casting | Jay Binder |
+| company manager | Judith Drasner |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Karl Lengel |
 | stage manager | Sherry Cohen |
 

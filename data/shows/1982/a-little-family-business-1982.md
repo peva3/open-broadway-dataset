@@ -214,6 +214,15 @@ people:
       name: "Warner Theatre Productions, Inc."
       person_id: "pbp-warnertheatreproductionsinc"
   crew:
+    - role: "general manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "general press representative"
+      name: "Arthur Cantor Associates"
+      person_id: "6902"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "stage manager"
       name: "Edward R Fitzgerald"
       person_id: "28229"
@@ -226,6 +235,18 @@ people:
     - role: "Stage Manager"
       name: "Ed Fitzgerald"
       person_id: "26559"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "Company Manager"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "General Press Representative"
+      name: "Arthur Cantor Associates"
+      person_id: "6902"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -370,14 +391,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Company Manager | Harvey Elliott |
-| General Manager | Alan Wasser |
-| General Press Representative | Arthur Cantor Associates |
 | Producer | Arthur Cantor, Harry Saltzman, Warner Theatre Productions, Inc. |
-| advertising | Ash  LeDonne |
-| general manager | Alan Wasser |
-| general press representative | Arthur Cantor Associates |
 | producer | Harry Saltzman |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -385,8 +399,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Company Manager | Harvey Elliott |
+| General Manager | Alan Wasser |
+| General Press Representative | Arthur Cantor Associates |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Ed Fitzgerald |
+| advertising | Ash  LeDonne |
+| general manager | Alan Wasser |
+| general press representative | Arthur Cantor Associates |
 | production stage manager | Frank Hartenstein |
 | stage manager | Edward R Fitzgerald |
 

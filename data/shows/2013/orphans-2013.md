@@ -185,6 +185,12 @@ people:
       name: "StylesFour Productions"
       person_id: "pbp-stylesfourproductions"
   crew:
+    - role: "casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "general manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
@@ -197,6 +203,27 @@ people:
     - role: "Stage Manager"
       name: "Trisha Henson"
       person_id: "106192"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -466,22 +493,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
-| Casting | Caparelliotis Casting |
-| Company Manager | Bruce Klinger |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Emily Meagher, Jackie Green |
 | Producer | Frederick Zollo, James P. MacGilvray, Lucky VIII, Orin Wolf, Robert Cole, Scott M. Delman, StylesFour Productions, The Shubert Organization |
-| casting | Caparelliotis Casting |
-| general manager | Lisa M Poyer |
 | producer | Frederick Zollo |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Casting | Caparelliotis Casting |
+| Company Manager | Bruce Klinger |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Emily Meagher, Jackie Green |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Trisha Henson |
+| casting | Caparelliotis Casting |
+| general manager | Lisa M Poyer |
 | production stage manager | Roy Harris |
 | stage manager | Trisha Henson |
 

@@ -186,18 +186,45 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "advertising"
+      name: "Don Josephson"
+      person_id: "24001"
     - role: "stage manager"
       name: "Gordon Monsen"
       person_id: "41324"
     - role: "production stage manager"
       name: "Lawrence Spiegel"
       person_id: "65387"
+    - role: "circle in the square general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Production Stage Manager"
       name: "Lawrence Spiegel"
       person_id: "65387"
     - role: "Stage Manager"
       name: "Gordon Monsen"
       person_id: "41324"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Circle in the Square General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
     - role: "Stage Manager"
       name: "Norman Abrams"
       person_id: "85352"
@@ -468,15 +495,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
-| Circle in the Square General Press Representative | Merle Debuskey |
-| Company Manager | William Conn |
-| Press Representative | Susan L Schulman |
 | Producer | Circle in the Square |
-| advertising | Don Josephson |
-| circle in the square general press representative | Merle Debuskey |
-| company manager | William Conn |
-| press representative | Susan L Schulman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Young Vic |
 
@@ -484,9 +503,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
 | Assistant Stage Manager | George Connolly |
+| Circle in the Square General Press Representative | Merle Debuskey |
+| Company Manager | William Conn |
+| Press Representative | Susan L Schulman |
 | Production Stage Manager | Lawrence Spiegel |
 | Stage Manager | Gordon Monsen, Norman Abrams |
+| advertising | Don Josephson |
+| circle in the square general press representative | Merle Debuskey |
+| company manager | William Conn |
+| press representative | Susan L Schulman |
 | production stage manager | Lawrence Spiegel |
 | stage manager | Gordon Monsen |
 

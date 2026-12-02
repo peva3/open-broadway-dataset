@@ -145,12 +145,27 @@ people:
       name: "Messrs Shubert"
       person_id: "78339"
   crew:
+    - role: "company manager"
+      name: "Gerson H Werner"
+      person_id: "40133"
     - role: "stage manager"
       name: "Patrick O'Connor"
       person_id: "87238"
+    - role: "press representative"
+      name: "Stanley Seiden"
+      person_id: "100949"
     - role: "Stage Manager"
       name: "Patrick O'Connor"
       person_id: "87238"
+    - role: "Company Manager"
+      name: "Gerson H Werner"
+      person_id: "40133"
+    - role: "Press Representative"
+      name: "Claude Greneker"
+      person_id: "pbp-claudegreneker"
+    - role: "Press Representative"
+      name: "Stanley Seiden"
+      person_id: "100949"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -284,18 +299,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Gerson H Werner |
-| Press Representative | Claude Greneker, Stanley Seiden |
 | Producer | Albert De Courville, Messrs Shubert |
-| company manager | Gerson H Werner |
-| press representative | Stanley Seiden |
 | producer (by arrangement with) | B A Meyer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Gerson H Werner |
+| Press Representative | Claude Greneker, Stanley Seiden |
 | Stage Manager | Patrick O'Connor |
+| company manager | Gerson H Werner |
+| press representative | Stanley Seiden |
 | stage manager | Patrick O'Connor |
 
 ## Orchestra

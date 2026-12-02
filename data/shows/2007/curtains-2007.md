@@ -606,12 +606,39 @@ people:
       name: "Peter Fodor"
       person_id: "89151"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate company manager"
+      name: "Beverly Edwards"
+      person_id: "10930"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "assistant company manager"
+      name: "Kevin Beebee"
+      person_id: "63589"
     - role: "assistant stage manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
+    - role: "press associate"
+      name: "Matt Ross"
+      person_id: "76622"
     - role: "stage manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
@@ -621,6 +648,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jerome Vivona"
       person_id: "54859"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Associate Company Manager"
+      name: "Beverly Edwards"
+      person_id: "10930"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Beverly Edwards"
+      person_id: "10930"
+    - role: "Assistant Company Manager"
+      name: "Kevin Beebee"
+      person_id: "63589"
   orchestra:
     - instrument: "reed 2 (oboe/english horn/tenor sax/clarinet)"
       performer: "\"i\" Al Hunt"
@@ -1868,37 +1934,37 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | American Premiere Producer | Center Theatre Group |
-| Assistant Company Manager | Kevin Beebee |
-| Associate Company Manager | Beverly Edwards |
 | Associate Producer | Barbara Fodor, Peter Fodor |
-| Casting | Jim Carnahan |
-| Company Manager | Beverly Edwards, Bruce Klinger |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
-| Marketing | TMG - The Marketing Group |
-| Press Representative | Chris Boneau, Jim Byk, Juliana Hannett, Matt Ross |
 | Producer | Center Theatre Group, Daryl Roth, Jane Bergère, Roger Berlind, Roger Horchow, Ted Hartley |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Kevin Beebee |
-| associate company manager | Beverly Edwards |
 | associate producer | Barbara Fodor |
-| casting | Jim Carnahan |
-| company manager | Bruce Klinger |
-| general manager | Ltd. 101 Productions |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press associate | Matt Ross |
-| press representative | Boneau  Bryan Brown |
 | producer | Daryl Roth |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Kevin Beebee |
 | Assistant Stage Manager | Jerome Vivona, Kevin Bertolacci |
+| Associate Company Manager | Beverly Edwards |
+| Casting | Jim Carnahan |
+| Company Manager | Beverly Edwards, Bruce Klinger |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Chris Boneau, Jim Byk, Juliana Hannett, Matt Ross |
 | Stage Manager | Scott Taylor Rollison |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Kevin Beebee |
 | assistant stage manager | Kevin Bertolacci |
+| associate company manager | Beverly Edwards |
+| casting | Jim Carnahan |
+| company manager | Bruce Klinger |
+| general manager | Ltd. 101 Productions |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press associate | Matt Ross |
+| press representative | Boneau  Bryan Brown |
 | stage manager | Scott Taylor Rollison |
 
 ## Orchestra

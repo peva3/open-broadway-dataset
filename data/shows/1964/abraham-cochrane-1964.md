@@ -186,12 +186,24 @@ people:
     - role: "production stage manager"
       name: "Richard Evans"
       person_id: "92697"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Richard Evans"
       person_id: "92697"
     - role: "Stage Manager"
       name: "Ian Cameron"
       person_id: "47903"
+    - role: "Company Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -331,18 +343,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Robert Kamlot |
-| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Producer | Helen Jacobson, Walter Fried |
-| press representative | Seymour Krawitz |
 | producer | Helen Jacobson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Robert Kamlot |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Richard Evans |
 | Stage Manager | Ian Cameron |
+| press representative | Seymour Krawitz |
 | production stage manager | Richard Evans |
 | stage manager | Ian Cameron |
 

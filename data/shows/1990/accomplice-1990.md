@@ -139,9 +139,24 @@ people:
       name: "Normand Kurtz"
       person_id: "85532"
   crew:
+    - role: "company manager"
+      name: "Gerri Higgins"
+      person_id: "40085"
     - role: "stage manager"
       name: "Glen Gardali"
       person_id: "40919"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "general manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "general press representative"
+      name: "Inc. Springer Associates"
+      person_id: "100713"
     - role: "production stage manager"
       name: "Thomas A Kelly"
       person_id: "104325"
@@ -151,6 +166,24 @@ people:
     - role: "Stage Manager"
       name: "Glen Gardali"
       person_id: "40919"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "Company Manager"
+      name: "Gerri Higgins"
+      person_id: "40085"
+    - role: "General Press Representative"
+      name: "Springer Associates PR"
+      person_id: "pbp-springerassociatespr"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -355,25 +388,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Casting | Pat McCorkle |
-| Company Manager | Gerri Higgins |
-| General Manager | Joseph Harris, Peter T Kulok |
-| General Press Representative | Springer Associates PR |
 | Producer | Alexander H Cohen, Hildy Parks, Max Cooper, Normand Kurtz |
-| advertising | Grey Entertainment & Media |
-| casting | Pat McCorkle |
-| company manager | Gerri Higgins |
-| general manager | Peter T Kulok |
-| general press representative | Inc. Springer Associates |
 | producer | Hildy Parks |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Casting | Pat McCorkle |
+| Company Manager | Gerri Higgins |
+| General Manager | Joseph Harris, Peter T Kulok |
+| General Press Representative | Springer Associates PR |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Glen Gardali |
+| advertising | Grey Entertainment & Media |
+| casting | Pat McCorkle |
+| company manager | Gerri Higgins |
+| general manager | Peter T Kulok |
+| general press representative | Inc. Springer Associates |
 | production stage manager | Thomas A Kelly |
 | stage manager | Glen Gardali |
 

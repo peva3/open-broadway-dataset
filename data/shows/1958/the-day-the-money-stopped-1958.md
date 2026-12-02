@@ -115,6 +115,9 @@ people:
       name: "The Producers Theatre"
       person_id: "103880"
   crew:
+    - role: "press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -127,6 +130,15 @@ people:
     - role: "Stage Manager"
       name: "Beau Tilden"
       person_id: "8943"
+    - role: "Company Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press Representative"
+      name: "Edith L. Kean"
+      person_id: "pbp-edithlkean"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -282,18 +294,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Oscar E Olesen |
-| Press Representative | Barry Hyams, Edith L. Kean |
 | Producer | Stanley Gilkey, The Producers Theatre |
-| press representative | Barry Hyams |
 | producer | The Producers Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Oscar E Olesen |
+| Press Representative | Barry Hyams, Edith L. Kean |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Beau Tilden, Howard Fischer |
+| press representative | Barry Hyams |
 | production stage manager | Frederic de Wilde |
 
 ## Orchestra

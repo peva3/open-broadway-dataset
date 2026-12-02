@@ -271,6 +271,18 @@ people:
       name: "New Ventures Entertainment"
       person_id: "pbp-newventuresentertainment"
   crew:
+    - role: "Original Chicago Casting"
+      name: "Bob Mason"
+      person_id: "pbp-bobmason"
+    - role: "Original Chicago Casting"
+      name: "Alexis Taylor"
+      person_id: "pbp-alexistaylor"
+    - role: "Additional Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Additional Casting"
+      name: "Alexandre Bleau"
+      person_id: "pbp-alexandrebleau"
     - role: "Production Manager"
       name: "what iF we Productions"
       person_id: "pbp-whatifweproductions"
@@ -283,6 +295,51 @@ people:
     - role: "Production Props"
       name: "Denise J. Grillo"
       person_id: "pbp-denisejgrillo"
+    - role: "General Manager"
+      name: "Envoy Theatricals"
+      person_id: "pbp-envoytheatricals"
+    - role: "General Manager"
+      name: "Samuel Dallas"
+      person_id: "pbp-samueldallas"
+    - role: "General Manager"
+      name: "Marty McGuire"
+      person_id: "pbp-martymcguire"
+    - role: "UK General Manager"
+      name: "Melting Pot"
+      person_id: "pbp-meltingpot"
+    - role: "UK General Manager"
+      name: "Sophie Visscher-Lubinizki"
+      person_id: "pbp-sophievisscherlubinizki"
+    - role: "Assistant General Manager"
+      name: "Anna Rhoads"
+      person_id: "pbp-annarhoads"
+    - role: "Company Manager"
+      name: "Nicole Parlamas"
+      person_id: "pbp-nicoleparlamas"
+    - role: "Assistant Company Manager"
+      name: "George Finley-Pyle"
+      person_id: "pbp-georgefinleypyle"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Alex Seeley"
+      person_id: "pbp-alexseeley"
+    - role: "Press Representative"
+      name: "Lilly Claar"
+      person_id: "pbp-lillyclaar"
+    - role: "Press Representative"
+      name: "Nicolette Carcaldi"
+      person_id: "pbp-nicolettecarcaldi"
+    - role: "Press Representative"
+      name: "Alex Hudome"
+      person_id: "pbp-alexhudome"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -497,28 +554,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | Alexandre Bleau, Jim Carnahan |
-| Advertising & Marketing | SpotCo |
-| Assistant Company Manager | George Finley-Pyle |
-| Assistant General Manager | Anna Rhoads |
 | Co-Producer | Aleri Entertainment, Amplify/Lone Pine Theatricals, Blumhouse, Charles D. Urstadt, Charlie Saslow &amp; LemonCat Productions, Crooked Letter, FineWomen Productions/Olympus Theatricals/Robina Riccitiello, Gooding Agrawal/An 11:11 Experience, Grace Street Creative Group, Hammer Films, Heather J. Crider, Jennifer Tuft &amp; Tom Tuft, John Gore, Jonathan and Rae Corr, Judith Manocherian/Leslie Mayer, Larry Lelli, Marc David Levine, Marguerite Steed Hoffman, Michael Ngo/David Thomas Tao, Mickey Liddell &amp; Pete Shilaimon, New Ventures Entertainment, Nicholas Kaiser, Nicole Eisenberg, Oren Peli, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Robert Tichio &amp; Cory Lloyd/Nyberg Sabi, Robin Reinach &amp; Michael Cohen/David Hsieh, Scott Abrams, Scott Prisand &amp; Rob Kolson, Sheri Biller &amp; Les Biller, Spencer B. Ross, Steve Traxler, The Stark-Clarkes, Tilted, Willette Murphy Klausner |
-| Company Manager | Nicole Parlamas |
 | Executive Producer | Seaview |
-| General Manager | Envoy Theatricals, Marty McGuire, Samuel Dallas |
-| General Press Representative | Polk &amp; Co. |
-| Original Chicago Casting | Alexis Taylor, Bob Mason |
-| Press Representative | Alex Hudome, Alex Seeley, Lilly Claar, Matt Polk, Nicolette Carcaldi |
 | Producer | Gavin Kalin Productions, Hanna Osmolska, Ken Davenport, Melting Pot, Seaview, Simon Friend |
-| UK General Manager | Melting Pot, Sophie Visscher-Lubinizki |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Alexandre Bleau, Jim Carnahan |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | George Finley-Pyle |
+| Assistant General Manager | Anna Rhoads |
+| Company Manager | Nicole Parlamas |
+| General Manager | Envoy Theatricals, Marty McGuire, Samuel Dallas |
+| General Press Representative | Polk &amp; Co. |
+| Original Chicago Casting | Alexis Taylor, Bob Mason |
+| Press Representative | Alex Hudome, Alex Seeley, Lilly Claar, Matt Polk, Nicolette Carcaldi |
 | Production Manager | what iF we Productions |
 | Production Props | Denise J. Grillo |
 | Production Stage Manager | Melanie J. Lisby |
 | Stage Manager | Hannah Woodward |
+| UK General Manager | Melting Pot, Sophie Visscher-Lubinizki |
 
 ## Orchestra
 

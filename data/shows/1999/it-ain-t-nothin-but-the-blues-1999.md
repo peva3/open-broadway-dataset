@@ -233,12 +233,30 @@ people:
       name: "Marcia Roberts"
       person_id: "72183"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Bob Reilly"
+      person_id: "12125"
     - role: "production stage manager"
       name: "Doug Hosney"
       person_id: "25586"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "press representative"
+      name: "James LL Morrison"
+      person_id: "51774"
+    - role: "general manager"
+      name: "Jonathan Shulman"
+      person_id: "59199"
     - role: "stage manager"
       name: "Mark C Sharp"
       person_id: "74596"
+    - role: "casting"
+      name: "Stephanie Klapper"
+      person_id: "101145"
     - role: "Production Stage Manager"
       name: "Doug Hosney"
       person_id: "25586"
@@ -248,6 +266,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mark C Sharp"
       person_id: "74596"
+    - role: "General Manager"
+      name: "Eric Krebs"
+      person_id: "31183"
+    - role: "General Manager"
+      name: "Jonathan Shulman"
+      person_id: "59199"
+    - role: "Company Manager"
+      name: "Bob Reilly"
+      person_id: "12125"
+    - role: "General Press Representative"
+      name: "James LL Morrison"
+      person_id: "51774"
+    - role: "Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Marketing"
+      name: "Pro-Marketing"
+      person_id: "pbp-promarketing"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
+    - role: "Casting"
+      name: "Stephanie Klapper"
+      person_id: "101145"
   orchestra:
     - instrument: "bass"
       performer: "Calvin Jones"
@@ -799,23 +841,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
 | Associate Producer | Marcia Roberts, Murray Schwartz, Ron Taylor |
-| Casting | Stephanie Klapper |
-| Company Manager | Bob Reilly |
-| General Manager | Eric Krebs, Jonathan Shulman |
-| General Press Representative | James LL Morrison |
-| Marketing | Pro-Marketing |
 | Original Producer | Alabama Shakespeare Festival, Crossroads Theatre Company, San Diego Repertory Theatre |
-| Press Representative | Richard Kornberg &amp; Associates |
 | Producer | Anita Waxman, Anne Strickland Squadron, CTM Productions, Chase Mishkin, Elizabeth Williams, Eric Krebs, Jonathan Reinis, Lawrence Horowitz, Lincoln Center Theater |
-| advertising | Grey Entertainment & Media |
 | associate producer | Murray Schwartz |
-| casting | Stephanie Klapper |
-| company manager | Bob Reilly |
-| general manager | Jonathan Shulman |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | James LL Morrison |
 | producer (in association with) | Crossroads Theater Company, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Alabama Shakespeare Festival |
 
@@ -823,8 +852,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
 | Assistant Stage Manager | Mark C Sharp |
+| Casting | Stephanie Klapper |
+| Company Manager | Bob Reilly |
+| General Manager | Eric Krebs, Jonathan Shulman |
+| General Press Representative | James LL Morrison |
+| Marketing | Pro-Marketing |
+| Press Representative | Richard Kornberg &amp; Associates |
 | Production Stage Manager | Doug Hosney, Gwendolyn M Gilliam |
+| advertising | Grey Entertainment & Media |
+| casting | Stephanie Klapper |
+| company manager | Bob Reilly |
+| general manager | Jonathan Shulman |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | James LL Morrison |
 | production stage manager | Doug Hosney |
 | stage manager | Mark C Sharp |
 

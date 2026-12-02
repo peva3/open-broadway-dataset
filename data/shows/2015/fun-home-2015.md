@@ -377,6 +377,9 @@ people:
       name: "The Public Theater"
       person_id: "103884"
   crew:
+    - role: "general manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
     - role: "Props and Set Dressing"
       name: "Faye Armon-Troncoso"
       person_id: "pbp-fayearmontroncoso"
@@ -392,9 +395,51 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kelly Stillwell"
       person_id: "63109"
+    - role: "Broadway Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Broadway Casting"
+      name: "Jillian Cimini"
+      person_id: "55422"
+    - role: "Original Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "Original Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "Company Manager"
+      name: "Tracy Geltman"
+      person_id: "106071"
+    - role: "Assistant Company Manager"
+      name: "Mattea Cogliano-Benedict"
+      person_id: "pbp-matteacoglianobenedict"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Press Representative"
+      name: "Chelsea Nachman"
+      person_id: "pbp-chelseanachman"
+    - role: "Press Representative"
+      name: "Alexandra Kirshner"
+      person_id: "pbp-alexandrakirshner"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "General Manager, Circle in the Square"
+      name: "Susan Frankel"
+      person_id: "pbp-susanfrankel"
     - role: "Assistant Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Assistant Company Manager"
+      name: "Tyler Siems"
+      person_id: "pbp-tylersiems"
   orchestra:
     - instrument: "Keyboards"
       performer: "Chris Fenwick"
@@ -1541,28 +1586,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Mattea Cogliano-Benedict, Tyler Siems |
-| Broadway Casting | Jillian Cimini, Jim Carnahan |
-| Company Manager | Tracy Geltman |
-| General Manager, Circle in the Square | Susan Frankel |
-| General Press Representative | DKC/O&amp;M |
-| Original Casting | Heidi Griffiths, Jordan Thaler |
 | Original Producer | The Public Theater |
-| Press Representative | Alexandra Kirshner, Chelsea Nachman, Molly Barnett, Rick Miramontez |
 | Producer | Barbara Whitman, Carole Shorenstein Hays, Delman Whitney, Elizabeth Armstrong, Fox Theatricals, JAM Theatricals, Kristin Caskey, Latitude Link, Mike Isaacson, Mint Theatrical, Nathan Vernon, Paula Marie Black, Terry Schnuck/Jack Lane, The Forstalls, Tom Casserly |
-| general manager | 321 Theatrical Management |
 | producer | Delman Whitney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Mattea Cogliano-Benedict, Tyler Siems |
 | Assistant Production Manager | Johnny Kruger |
 | Assistant Stage Manager | Kelly Stillwell, Lisa Buxbaum |
+| Broadway Casting | Jillian Cimini, Jim Carnahan |
+| Company Manager | Tracy Geltman |
+| General Manager, Circle in the Square | Susan Frankel |
+| General Press Representative | DKC/O&amp;M |
+| Original Casting | Heidi Griffiths, Jordan Thaler |
+| Press Representative | Alexandra Kirshner, Chelsea Nachman, Molly Barnett, Rick Miramontez |
 | Production Stage Manager | Lisa Dawn Cave |
 | Props and Set Dressing | Faye Armon-Troncoso |
 | Stage Manager | Kevin Bertolacci |
+| general manager | 321 Theatrical Management |
 
 ## Orchestra
 

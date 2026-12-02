@@ -310,18 +310,75 @@ people:
       name: "Stephanie P. McClelland/Hagemann-Rosenthal"
       person_id: "pbp-stephaniepmcclellandhagemannrosenthal"
   crew:
+    - role: "marketing"
+      name: "Anne Rippey"
+      person_id: "5904"
     - role: "production stage manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "company manager"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "casting (uk)"
+      name: "Lisa Makin"
+      person_id: "68023"
     - role: "stage manager"
       name: "Matthew Lacey"
       person_id: "76722"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general manager (uk)"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "general press representative"
+      name: "The Hartman Group"
+      person_id: "103794"
     - role: "Production Stage Manager"
       name: "Ira Mont"
       person_id: "48368"
     - role: "Stage Manager"
       name: "Matthew Lacey"
       person_id: "76722"
+    - role: "US Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "UK Casting"
+      name: "Lisa Makin"
+      person_id: "68023"
+    - role: "Company Manager"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Press Representative"
+      name: "Nicole Capatasto"
+      person_id: "pbp-nicolecapatasto"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Marketing"
+      name: "Anne Rippey"
+      person_id: "5904"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -621,12 +678,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bob Boyett/Tim Levy, Bud Martin, Dan Frishwasser, Max Cooper, Philip Morgaman/Frankie J. Grande, Roger Berlind, Roy Furman, Scott Landis &amp; Sonia Friedman Productions, Stephanie P. McClelland/Hagemann-Rosenthal, TulchinBartner Productions |
+| producer | Bud Martin |
+| producer (in association with) | Richard Winkler |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
 | Company Manager | John E Gendron |
 | General Press Representative | The Hartman Group |
 | Marketing | Anne Rippey, Type A Marketing |
 | Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto |
-| Producer | Bob Boyett/Tim Levy, Bud Martin, Dan Frishwasser, Max Cooper, Philip Morgaman/Frankie J. Grande, Roger Berlind, Roy Furman, Scott Landis &amp; Sonia Friedman Productions, Stephanie P. McClelland/Hagemann-Rosenthal, TulchinBartner Productions |
+| Production Stage Manager | Ira Mont |
+| Stage Manager | Matthew Lacey |
 | UK Casting | Lisa Makin |
 | US Casting | Jim Carnahan |
 | advertising | Inc. Spotco |
@@ -638,15 +704,6 @@ No guest appearances recorded.
 | general manager richards / climan, inc. | Tamar Climan |
 | general press representative | The Hartman Group |
 | marketing | Anne Rippey |
-| producer | Bud Martin |
-| producer (in association with) | Richard Winkler |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Ira Mont |
-| Stage Manager | Matthew Lacey |
 | production stage manager | Ira Mont |
 | stage manager | Matthew Lacey |
 

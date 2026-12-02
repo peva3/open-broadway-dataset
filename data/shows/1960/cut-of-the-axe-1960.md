@@ -254,9 +254,18 @@ people:
     - role: "assistant stage manager"
       name: "Herbert Voss"
       person_id: "46747"
+    - role: "general manager"
+      name: "Monty Shaff"
+      person_id: "81760"
+    - role: "company manager"
+      name: "Paul Groll"
+      person_id: "87651"
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "press representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
     - role: "stage manager"
       name: "Robert Crawley"
       person_id: "93930"
@@ -269,6 +278,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Herbert Voss"
       person_id: "46747"
+    - role: "General Manager"
+      name: "Monty Shaff"
+      person_id: "81760"
+    - role: "Company Manager"
+      name: "Paul Groll"
+      person_id: "87651"
+    - role: "Press Representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -418,13 +436,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Paul Groll |
-| General Manager | Monty Shaff |
-| Press Representative | Reuben Rabinovitch |
 | Producer | Milton Cassell, Rita Allen |
-| company manager | Paul Groll |
-| general manager | Monty Shaff |
-| press representative | Reuben Rabinovitch |
 | producer | Milton Cassell |
 
 ## Stage Crew
@@ -432,9 +444,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Herbert Voss |
+| Company Manager | Paul Groll |
+| General Manager | Monty Shaff |
+| Press Representative | Reuben Rabinovitch |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Robert Crawley |
 | assistant stage manager | Herbert Voss |
+| company manager | Paul Groll |
+| general manager | Monty Shaff |
+| press representative | Reuben Rabinovitch |
 | production stage manager | Phil Friedman |
 | stage manager | Robert Crawley |
 

@@ -562,12 +562,36 @@ people:
       name: "Ernest De Leon Escaler"
       person_id: "pbp-ernestdeleonescaler"
   crew:
+    - role: "marketing consultant"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Amy Lieberman"
+      person_id: "4397"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "David Calhoun"
+      person_id: "21593"
+    - role: "general manager"
+      name: "Maggie Edelman"
+      person_id: "71623"
     - role: "production stage manager"
       name: "Perry Cline"
       person_id: "88933"
+    - role: "associate company manager"
+      name: "Rachel M Tischler"
+      person_id: "90854"
     - role: "stage manager"
       name: "Rebecca C Monroe"
       person_id: "91855"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "press associate"
+      name: "Susanne Tighe"
+      person_id: "102256"
     - role: "Stage Manager"
       name: "Tom Kosis"
       person_id: "105474"
@@ -580,6 +604,48 @@ people:
     - role: "Sub. Stage Manager"
       name: "Ilyse Bosch"
       person_id: "48170"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Amy Lieberman"
+      person_id: "4397"
+    - role: "Development Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "General Manager"
+      name: "Maggie Edelman"
+      person_id: "71623"
+    - role: "Company Manager"
+      name: "David Calhoun"
+      person_id: "21593"
+    - role: "Associate Company Manager"
+      name: "Rachel M Tischler"
+      person_id: "90854"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Martine Sainvil"
+      person_id: "75400"
+    - role: "Marketing Consultant"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "guitar/pipa"
       performer: "Andrew Schwartz"
@@ -1137,27 +1203,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Rachel M Tischler |
 | Associate Producer | Alice Chebba Walsh, Brian Brolly, Dallas Summer Musicals, Ernest De Leon Escaler |
-| Casting | Amy Lieberman, The TRC Company |
 | Co-Producer | Dramatic Forces, Judith Resnick, Kelpie Arts, Marcia Roberts, Robert Dragotta, Robert G Bartner, Stephanie P McClelland, Temple Gill |
-| Company Manager | David Calhoun |
-| Development Casting | Johnson Liff Associates |
-| General Manager | Maggie Edelman, Nina Lannan Associates |
-| General Press Representative | Aperture Public Relations |
-| Marketing Consultant | TMG - The Marketing Group |
-| Press Representative | Adrian Bryan Brown, Jim Byk, Martine Sainvil, Susanne Tighe |
 | Producer | Benjamin Mordecai, Center Theatre Group, Charles Dillingham, Gordon Davidson, Michael Jenkins, Waxman Williams Entertainment |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Rachel M Tischler |
 | associate producer | Alice Chebba Walsh |
-| casting | Amy Lieberman |
-| company manager | David Calhoun |
-| general manager | Maggie Edelman |
-| marketing consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press associate | Susanne Tighe |
-| press representative | Boneau  Bryan Brown |
 | producer | Marcia Roberts |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Lexington Entertainment Group |
@@ -1166,10 +1215,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Rachel M Tischler |
+| Casting | Amy Lieberman, The TRC Company |
+| Company Manager | David Calhoun |
+| Development Casting | Johnson Liff Associates |
 | First Assistant Stage Manager | Rebecca C Monroe |
+| General Manager | Maggie Edelman, Nina Lannan Associates |
+| General Press Representative | Aperture Public Relations |
+| Marketing Consultant | TMG - The Marketing Group |
+| Press Representative | Adrian Bryan Brown, Jim Byk, Martine Sainvil, Susanne Tighe |
 | Production Stage Manager | Perry Cline |
 | Stage Manager | Tom Kosis |
 | Sub. Stage Manager | Ilyse Bosch |
+| advertising | Inc. Serino Coyne |
+| associate company manager | Rachel M Tischler |
+| casting | Amy Lieberman |
+| company manager | David Calhoun |
+| general manager | Maggie Edelman |
+| marketing consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press associate | Susanne Tighe |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Perry Cline |
 | stage manager | Rebecca C Monroe |
 

@@ -142,9 +142,30 @@ people:
     - role: "stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "general manager"
+      name: "Hugo Schaaf"
+      person_id: "47779"
+    - role: "casting"
+      name: "Jane Broder"
+      person_id: "52490"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "Casting"
+      name: "Jane Broder"
+      person_id: "52490"
+    - role: "General Manager"
+      name: "Hugo Schaaf"
+      person_id: "47779"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -285,19 +306,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Jane Broder |
-| General Manager | Hugo Schaaf |
-| Press Representative | Richard Maney, Sol Jacobson |
 | Producer | Jed Harris |
-| casting | Jane Broder |
-| general manager | Hugo Schaaf |
-| press representative | Richard Maney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Jane Broder |
+| General Manager | Hugo Schaaf |
+| Press Representative | Richard Maney, Sol Jacobson |
 | Stage Manager | Del Hughes |
+| casting | Jane Broder |
+| general manager | Hugo Schaaf |
+| press representative | Richard Maney |
 | stage manager | Del Hughes |
 
 ## Orchestra

@@ -638,6 +638,15 @@ people:
     - role: "stage manager"
       name: "Jim Weston"
       person_id: "55591"
+    - role: "company manager"
+      name: "Joseph M Grossman"
+      person_id: "59792"
+    - role: "press associate"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -647,6 +656,15 @@ people:
     - role: "Stage Manager"
       name: "Richard Hughes"
       person_id: "92835"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Company Manager"
+      name: "Joseph M Grossman"
+      person_id: "59792"
+    - role: "Press Associate"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "Stage Manager"
       name: "Robert Corpora"
       person_id: "93913"
@@ -889,22 +907,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Angus Equities, Ltd. |
-| Company Manager | Joseph M Grossman |
-| General Manager | Max Allentuck |
-| Press Associate | Martin Shwartz |
 | Producer | Herman Levin |
 | associate producer | Ltd. Angus Equities |
-| company manager | Joseph M Grossman |
-| general manager | Max Allentuck |
-| press associate | Martin Shwartz |
 | producer | Herman Levin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph M Grossman |
+| General Manager | Max Allentuck |
+| Press Associate | Martin Shwartz |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Jim Weston, Richard Hughes, Robert Corpora |
+| company manager | Joseph M Grossman |
+| general manager | Max Allentuck |
+| press associate | Martin Shwartz |
 | production stage manager | Phil Friedman |
 | stage manager | Jim Weston |
 

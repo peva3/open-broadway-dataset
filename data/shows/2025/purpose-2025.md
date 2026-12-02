@@ -230,6 +230,12 @@ people:
       name: "Steppenwolf Theatre Company"
       person_id: "101445"
   crew:
+    - role: "Casting"
+      name: "Calleri Jensen Davis"
+      person_id: "pbp-callerijensendavis"
+    - role: "Original Casting"
+      name: "JC Clementz"
+      person_id: "pbp-jcclementz"
     - role: "Production Stage Manager"
       name: "Tiffany N. Robinson"
       person_id: "pbp-tiffanynrobinson"
@@ -239,6 +245,39 @@ people:
     - role: "Set Decoration & Props"
       name: "Faye Armon-Troncoso"
       person_id: "pbp-fayearmontroncoso"
+    - role: "Company Manager"
+      name: "Mike McLinden"
+      person_id: "pbp-mikemclinden"
+    - role: "Assistant Company Manager"
+      name: "Michelle Yard"
+      person_id: "pbp-michelleyard"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Nicolette Carcaldi"
+      person_id: "pbp-nicolettecarcaldi"
+    - role: "Press Representative"
+      name: "Colleen Dunn"
+      person_id: "19354"
+    - role: "Cultural Press Representative"
+      name: "Fifteen East Media Group"
+      person_id: "pbp-fifteeneastmediagroup"
+    - role: "Cultural Press Representative"
+      name: "Gianni Spradley"
+      person_id: "pbp-giannispradley"
+    - role: "Cultural Press Representative"
+      name: "Loren Simon"
+      person_id: "pbp-lorensimon"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Stage Manager"
       name: "Nic Steffes"
       person_id: "pbp-nicsteffes"
@@ -811,6 +850,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | ATG Entertainment, Aaron Glick, David Stone, Debra Martin Chase, Eastern Standard Time, James L Nederlander, John Gore Organization, LaChanze, Marc Platt, Nancy Nagel Gibbs, Rashad V. Chambers, Steppenwolf Theatre Company, TRATE Productions, The Shubert Organization, Universal Theatrical Group |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising & Marketing | Serino Coyne |
 | Assistant Company Manager | Michelle Yard |
 | Casting | Calleri Jensen Davis |
@@ -820,12 +865,6 @@ No music credits recorded.
 | General Press Representative | Polk &amp; Co. |
 | Original Casting | JC Clementz |
 | Press Representative | Colleen Dunn, Nicolette Carcaldi, Tom D'Ambrosio |
-| Producer | ATG Entertainment, Aaron Glick, David Stone, Debra Martin Chase, Eastern Standard Time, James L Nederlander, John Gore Organization, LaChanze, Marc Platt, Nancy Nagel Gibbs, Rashad V. Chambers, Steppenwolf Theatre Company, TRATE Productions, The Shubert Organization, Universal Theatrical Group |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
 | Production Stage Manager | Tiffany N. Robinson |
 | Set Decoration & Props | Faye Armon-Troncoso |
 | Stage Manager | Derric Nolte, Nic Steffes |

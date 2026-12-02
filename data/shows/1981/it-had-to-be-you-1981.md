@@ -119,18 +119,42 @@ people:
       name: "Iris W Keitel"
       person_id: "48639"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Barbara Schneider"
       person_id: "8380"
     - role: "production stage manager"
       name: "Larry Forde"
       person_id: "64695"
+    - role: "company manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Larry Forde"
       person_id: "64695"
     - role: "Stage Manager"
       name: "Barbara Schneider"
       person_id: "8380"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -260,25 +284,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Iris W Keitel |
-| Company Manager | Robb Lady |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Producer | Allen Klein, Isobel Robins, Julian Schlossberg |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Iris W Keitel |
-| company manager | Robb Lady |
-| general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Julian Schlossberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Robb Lady |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Larry Forde |
 | Stage Manager | Barbara Schneider |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Robb Lady |
+| general manager | Inc. Theatre Now |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Larry Forde |
 | stage manager | Barbara Schneider |
 

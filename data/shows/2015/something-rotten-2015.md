@@ -710,6 +710,12 @@ people:
       name: "Lucas McMahon"
       person_id: "69742"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "casting"
+      name: "Bethany Knox"
+      person_id: "10359"
     - role: "Props Supervisor"
       name: "Peter Sarafin"
       person_id: "pbp-petersarafin"
@@ -722,9 +728,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Patrick Wetzel"
       person_id: "87275"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Bethany Knox"
+      person_id: "10359"
+    - role: "Associate General Manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "Company Manager"
+      name: "Doug Gaeta"
+      person_id: "25579"
+    - role: "Assistant Company Manager"
+      name: "Reeve Pierson"
+      person_id: "91963"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Assistant Stage Manager"
       name: "Peyton Taylor Becker"
       person_id: "pbp-peytontaylorbecker"
+    - role: "Company Manager"
+      name: "J Anthony Magner"
+      person_id: "49251"
+    - role: "Associate Company Manager"
+      name: "Reeve Pierson"
+      person_id: "91963"
   orchestra:
     - instrument: "Keyboards"
       performer: "Mat Eisenstein"
@@ -2159,19 +2201,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Assistant Company Manager | Reeve Pierson |
-| Associate Company Manager | Reeve Pierson |
-| Associate General Manager | Nathan Gehan |
 | Associate Producer | Lucas McMahon |
-| Casting | Bethany Knox, Telsey + Company |
-| Company Manager | Doug Gaeta, J Anthony Magner |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Joe Perrotta, Michelle Farabaugh |
 | Producer | Barbara Freitag, Broadway Global Ventures, CMC, Dan Markley, DeSimone/Winkler, Harris Karma Productions, JAM Theatricals, Jerry &amp; Ronald Frankel, Jujamcyn Theaters, Kevin McCollum, Kyodo Tokyo, Inc, LAMS Productions, Inc., Mastro/Goodman, Morris Berchard, Robert Greenblatt, Timothy Laczynski, Wendy Federman |
 | associate producer | Lucas McMahon |
-| casting | Bethany Knox |
-| general manager | Bespoke Theatricals |
 | producer | Broadway Global Ventures |
 | producer (developed in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
@@ -2183,10 +2215,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | Reeve Pierson |
 | Assistant Stage Manager | Patrick Wetzel, Peyton Taylor Becker |
+| Associate Company Manager | Reeve Pierson |
+| Associate General Manager | Nathan Gehan |
+| Casting | Bethany Knox, Telsey + Company |
+| Company Manager | Doug Gaeta, J Anthony Magner |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Joe Perrotta, Michelle Farabaugh |
 | Production Stage Manager | Charles Underhill |
 | Props Supervisor | Peter Sarafin |
 | Stage Manager | Mary Kathryn Flynt |
+| casting | Bethany Knox |
+| general manager | Bespoke Theatricals |
 
 ## Orchestra
 

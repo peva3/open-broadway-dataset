@@ -800,6 +800,15 @@ people:
     - role: "assistant stage manager"
       name: "David Kanter"
       person_id: "21898"
+    - role: "press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "general manager"
+      name: "Phil Adler"
+      person_id: "89545"
     - role: "Production Stage Manager"
       name: "Ben Kranz"
       person_id: "9237"
@@ -809,6 +818,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Kanter"
       person_id: "21898"
+    - role: "General Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1088,22 +1106,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| General Manager | Philip Adler |
-| Press Representative | Dorothy Ross |
 | Producer | Herman Levin, Melvyn Douglas |
-| advertising | Lawrence Weiner |
-| general manager | Phil Adler |
-| press representative | Dorothy Ross |
 | producer | Herman Levin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | David Kanter, Steve Allison |
+| General Manager | Philip Adler |
+| Press Representative | Dorothy Ross |
 | Production Stage Manager | Ben Kranz |
+| advertising | Lawrence Weiner |
 | assistant stage manager | David Kanter |
+| general manager | Phil Adler |
+| press representative | Dorothy Ross |
 | production stage manager | BD Kranz |
 
 ## Orchestra

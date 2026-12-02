@@ -301,9 +301,18 @@ people:
     - role: "production stage manager"
       name: "Billy Matthews"
       person_id: "11573"
+    - role: "advertising representative"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "assistant stage manager"
       name: "Jerry Fujikawa"
       person_id: "54927"
+    - role: "general manager"
+      name: "Robert Rapport"
+      person_id: "94706"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "stage manager"
       name: "Tom Hughes Sand"
       person_id: "105450"
@@ -319,6 +328,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jerry Fujikawa"
       person_id: "54927"
+    - role: "General Manager"
+      name: "Robert Rapport"
+      person_id: "94706"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -648,13 +669,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| General Manager | Robert Rapport |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Maurice Evans |
-| advertising representative | Fred Golden |
-| general manager | Robert Rapport |
-| press representative | Sol Jacobson |
 | producer | Maurice Evans |
 | producer (in association with) | George Schaefer |
 
@@ -662,10 +677,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Jerry Fujikawa, Yuki Shimoda |
+| General Manager | Robert Rapport |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Billy Matthews |
 | Stage Manager | Tom Hughes Sand |
+| advertising representative | Fred Golden |
 | assistant stage manager | Jerry Fujikawa |
+| general manager | Robert Rapport |
+| press representative | Sol Jacobson |
 | production stage manager | Billy Matthews |
 | stage manager | Tom Hughes Sand |
 

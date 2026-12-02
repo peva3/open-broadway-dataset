@@ -202,6 +202,27 @@ people:
     - role: "Stage Manager"
       name: "Lee Micklin"
       person_id: "65673"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Company Manager"
+      name: "Roseanna Sharrow"
+      person_id: "pbp-roseannasharrow"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -436,12 +457,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Caparelliotis Casting |
-| Company Manager | Roseanna Sharrow |
 | Executive Producer | 101 Productions, Ltd. |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Jessica Johnson, Matt Polk |
 | Producer | Arielle Tepper, Bob Boyett, Carl Moellenberg, Corinne Hayoun, Daryl Roth, David Mirvish, FG Productions, Jamie Kaye-Phillips, Jeffrey Finn, John Frost, Larry Magid, Scott Landis, Stacey Mindich, Stephanie P McClelland, The Shubert Organization |
 | executive producer | Ltd. 101 Productions |
 | producer | Daryl Roth |
@@ -450,6 +466,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Caparelliotis Casting |
+| Company Manager | Roseanna Sharrow |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Jessica Johnson, Matt Polk |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Lee Micklin |

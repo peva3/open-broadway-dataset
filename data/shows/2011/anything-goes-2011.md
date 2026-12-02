@@ -753,6 +753,15 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "assistant company manager"
+      name: "David Solomon"
+      person_id: "22299"
+    - role: "company manager"
+      name: "Doug Gaeta"
+      person_id: "25579"
     - role: "stage manager"
       name: "Jon Krause"
       person_id: "59039"
@@ -762,6 +771,15 @@ people:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "interactive marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -771,9 +789,54 @@ people:
     - role: "Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Doug Gaeta"
+      person_id: "25579"
+    - role: "Assistant Company Manager"
+      name: "Dave Solomon"
+      person_id: "21449"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Press Representative"
+      name: "Seena Hodges"
+      person_id: "pbp-seenahodges"
+    - role: "Press Representative"
+      name: "Amanda De Souza"
+      person_id: "pbp-amandadesouza"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Assistant Stage Manager"
       name: "Rachel Bauder"
       person_id: "pbp-rachelbauder"
+    - role: "Company Manager"
+      name: "Karl Baudendistel"
+      person_id: "61878"
   orchestra:
     - instrument: "percussion"
       performer: "Bill Hayes"
@@ -2089,33 +2152,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Dave Solomon |
-| Casting | Jim Carnahan, Stephen Kopel |
-| Company Manager | Doug Gaeta, Karl Baudendistel |
 | Executive Producer | Sydney Beers |
-| General Press Representative | Aperture Public Relations |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amanda De Souza, Amy Kass, Jessica Johnson, Matt Polk, Seena Hodges |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| advertising | Inc. Spotco |
-| assistant company manager | David Solomon |
-| casting | Stephen Kopel |
-| company manager | Doug Gaeta |
 | executive producer | Sydney Beers |
-| general press representative | Boneau  Bryan Brown |
-| interactive marketing | Situation Interactive |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Dave Solomon |
 | Assistant Stage Manager | Rachel Bauder |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | Doug Gaeta, Karl Baudendistel |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amanda De Souza, Amy Kass, Jessica Johnson, Matt Polk, Seena Hodges |
 | Production Stage Manager | Peter Hanson |
 | Properties Coordinator | Kathy FabianPropstar |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Jon Krause |
+| advertising | Inc. Spotco |
+| assistant company manager | David Solomon |
+| casting | Stephen Kopel |
+| company manager | Doug Gaeta |
+| general press representative | Boneau  Bryan Brown |
+| interactive marketing | Situation Interactive |
 | production stage manager | Peter Hanson |
 | properties coordinator | Kathy FabianPropstar |
 | stage manager | Jon Krause |

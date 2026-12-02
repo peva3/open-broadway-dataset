@@ -357,15 +357,33 @@ people:
       name: "The Royal Court Theatre"
       person_id: "pbp-theroyalcourttheatre"
   crew:
+    - role: "company manager"
+      name: "Adam Miller"
+      person_id: "807"
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "\"ii\" David Turner"
+      person_id: "22367"
     - role: "stage manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "casting (us)"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "casting (uk)"
+      name: "Lisa Makin"
+      person_id: "68023"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -375,6 +393,30 @@ people:
     - role: "Stage Manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "U.K. Casting"
+      name: "Lisa Makin"
+      person_id: "68023"
+    - role: "U.S. Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Company Manager"
+      name: "Adam J Miller"
+      person_id: "788"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -663,30 +705,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer for Robert Boyett Theatricals | Tim Levy |
-| Company Manager | Adam J Miller |
 | Original Producer | The Royal Court Theatre |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jim Byk, Matt Ross |
 | Producer | Bob Boyett, Cindy Gutterman, Dede Harris, Dena Hammerstein, Eric Falkenstein, Fox Theatricals, Jacki Barlia Florin, Jamie deRoy, Jay Gutterman, Joe McGinnis, Karl Sydow, Larry Hirschhorn, Morton Swinsky, Norman Tulchin, Olympus Theatricals, Robert G Bartner, Sharon Karmazin, Sonia Friedman Productions, Spring Sirkin, Steven Tulchin, Tara Smith, Weinstein Live Entertainment |
-| U.K. Casting | Lisa Makin |
-| U.S. Casting | Jim Carnahan |
-| advertising | Inc. Spotco |
 | associate producer (for robert boyett theatricals) | Tim Levy |
-| casting (uk) | Lisa Makin |
-| casting (us) | Jim Carnahan |
-| company manager | Adam Miller |
-| general manager | "ii" David Turner |
-| press representative | Boneau  Bryan Brown |
 | producer | Norman Tulchin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Adam J Miller |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jim Byk, Matt Ross |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Jamie Greathouse |
+| U.K. Casting | Lisa Makin |
+| U.S. Casting | Jim Carnahan |
+| advertising | Inc. Spotco |
+| casting (uk) | Lisa Makin |
+| casting (us) | Jim Carnahan |
+| company manager | Adam Miller |
+| general manager | "ii" David Turner |
+| press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Arthur Gaffin |
 | stage manager | Jamie Greathouse |

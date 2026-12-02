@@ -125,18 +125,42 @@ people:
       name: "Stanley Gilkey"
       person_id: "100877"
   crew:
+    - role: "company manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
     - role: "stage manager"
       name: "Charles Forsythe"
       person_id: "16294"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "assistant stage manager"
       name: "Gene Sultan"
       person_id: "38041"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Stage Manager"
       name: "Charles Forsythe"
       person_id: "16294"
     - role: "Assistant Stage Manager"
       name: "Gene Sultan"
       person_id: "38041"
+    - role: "The Playhouse General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Company Manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -268,22 +292,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| Company Manager | Chandos Sweet |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Guthrie McClintic, Stanley Gilkey |
-| The Playhouse General Manager | Ben A Boyar |
-| advertising | Fred Golden |
-| company manager | Chandos Sweet |
-| press representative | Sol Jacobson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Gene Sultan |
+| Company Manager | Chandos Sweet |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Stage Manager | Charles Forsythe |
+| The Playhouse General Manager | Ben A Boyar |
+| advertising | Fred Golden |
 | assistant stage manager | Gene Sultan |
+| company manager | Chandos Sweet |
+| press representative | Sol Jacobson |
 | stage manager | Charles Forsythe |
 
 ## Orchestra

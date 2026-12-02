@@ -161,6 +161,12 @@ people:
     - role: "assistant stage manager"
       name: "Carolyn Lagerfelt"
       person_id: "15032"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "press associate"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -170,6 +176,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Caroline Lagerfelt"
       person_id: "14927"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Press Associate"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Associate"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Associate"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Press Associate"
+      name: "Edie Kean"
+      person_id: "pbp-ediekean"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -399,12 +420,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Samuel Liff |
-| General Manager | Jack Schlissel |
-| Press Associate | Edie Kean, Harvey B Sabinson, Lee Solters, Leo Stern |
 | Producer | David Merrick |
 | associate producer | Samuel Liff |
-| general manager | Jack Schlissel |
-| press associate | Leo Stern |
 | producer | David Merrick |
 | producer (in association with) | Byron Goldman |
 
@@ -413,8 +430,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Caroline Lagerfelt |
+| General Manager | Jack Schlissel |
+| Press Associate | Edie Kean, Harvey B Sabinson, Lee Solters, Leo Stern |
 | Stage Manager | Mitchell Erickson |
 | assistant stage manager | Carolyn Lagerfelt |
+| general manager | Jack Schlissel |
+| press associate | Leo Stern |
 | stage manager | Mitchell Erickson |
 
 ## Orchestra

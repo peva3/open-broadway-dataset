@@ -477,9 +477,15 @@ people:
       name: "Arnold Saint Subber"
       person_id: "6740"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
     - role: "assistant stage manager"
       name: "Frank Milton"
       person_id: "35778"
+    - role: "press representative"
+      name: "George Ross"
+      person_id: "39330"
     - role: "stage manager"
       name: "John Mayo"
       person_id: "58085"
@@ -495,6 +501,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frank Milton"
       person_id: "35778"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -755,20 +770,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | C Edwin Knill |
-| Press Representative | Dorothy Ross, George Ross |
 | Producer | Arnold Saint Subber, Lemuel Ayers |
-| general manager | C Edwin Knill |
-| press representative | George Ross |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Frank Milton |
+| General Manager | C Edwin Knill |
+| Press Representative | Dorothy Ross, George Ross |
 | Production Stage Manager | Ward Bishop |
 | Stage Manager | John Mayo |
 | assistant stage manager | Frank Milton |
+| general manager | C Edwin Knill |
+| press representative | George Ross |
 | production stage manager | Ward Bishop |
 | stage manager | John Mayo |
 

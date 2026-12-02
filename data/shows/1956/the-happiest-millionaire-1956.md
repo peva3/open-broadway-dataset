@@ -196,12 +196,27 @@ people:
       name: "Joseph Hayes"
       person_id: "59661"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "company manager"
+      name: "Clayre Ribner"
+      person_id: "18920"
+    - role: "casting"
+      name: "Gertrude Applebaum"
+      person_id: "40159"
+    - role: "press assistant"
+      name: "Howard Atlee"
+      person_id: "47351"
     - role: "stage manager"
       name: "Joe Bishop"
       person_id: "56238"
     - role: "assistant stage manager"
       name: "Neil B Smith"
       person_id: "84099"
+    - role: "press representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
     - role: "production stage manager"
       name: "William Weaver"
       person_id: "111687"
@@ -214,6 +229,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Neil B Smith"
       person_id: "84099"
+    - role: "Casting"
+      name: "Gertrude Applebaum"
+      person_id: "40159"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "Clayre Ribner"
+      person_id: "18920"
+    - role: "Press Representative"
+      name: "Marian Byram"
+      person_id: "pbp-marianbyram"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
+    - role: "Press Assistant"
+      name: "Howard Atlee"
+      person_id: "47351"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -414,26 +447,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Gertrude Applebaum |
-| Company Manager | Clayre Ribner |
-| General Manager | C Edwin Knill |
-| Press Assistant | Howard Atlee |
-| Press Representative | Marian Byram, Phyllis Perlman |
 | Producer | Howard Erskine, Joseph Hayes |
-| casting | Gertrude Applebaum |
-| company manager | Clayre Ribner |
-| general manager | C Edwin Knill |
-| press assistant | Howard Atlee |
-| press representative | Phyllis Perlman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Neil B Smith |
+| Casting | Gertrude Applebaum |
+| Company Manager | Clayre Ribner |
+| General Manager | C Edwin Knill |
+| Press Assistant | Howard Atlee |
+| Press Representative | Marian Byram, Phyllis Perlman |
 | Production Stage Manager | William Weaver |
 | Stage Manager | Joe Bishop |
 | assistant stage manager | Neil B Smith |
+| casting | Gertrude Applebaum |
+| company manager | Clayre Ribner |
+| general manager | C Edwin Knill |
+| press assistant | Howard Atlee |
+| press representative | Phyllis Perlman |
 | production stage manager | William Weaver |
 | stage manager | Joe Bishop |
 

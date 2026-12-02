@@ -681,6 +681,24 @@ people:
     - role: "assistant stage manager"
       name: "Beau Tilden"
       person_id: "8943"
+    - role: "casting"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "company manager"
+      name: "Maurice Winters"
+      person_id: "77252"
+    - role: "general press representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
     - role: "stage manager"
       name: "\"ii\" Nick Mayo"
       person_id: "84691"
@@ -693,6 +711,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Beau Tilden"
       person_id: "8943"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Company Manager"
+      name: "Maurice Winters"
+      person_id: "77252"
+    - role: "General Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Press Representative"
+      name: "Helen Hoerle"
+      person_id: "45288"
+    - role: "Advertising Representative"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "General Stage Manager"
       name: "Jean Barrere"
       person_id: "53430"
@@ -708,6 +741,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Eddie Rissien"
       person_id: "pbp-eddierissien"
+    - role: "Company Manager"
+      name: "Rube Bernstein"
+      person_id: "96694"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -2065,28 +2107,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising Representative | Lawrence Weiner |
-| Company Manager | Maurice Winters, Rube Bernstein |
-| General Manager | Morris Jacobs |
-| General Press Representative | Michel Mok |
-| Press Representative | Helen Hoerle, John L Toohey, Peggy Phillips |
 | Producer | Oscar Hammerstein II, Richard Rodgers |
-| advertising | Lawrence Weiner |
-| casting | John Fearnley |
-| company manager | Maurice Winters |
-| general manager | Morris Jacobs |
-| general press representative | Michel Mok |
-| press representative | John L Toohey |
 | producer (in association with) | Joshua Logan |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Lawrence Weiner |
 | Assistant Stage Manager | Beau Tilden, Eddie Rissien, James Hammerstein |
+| Company Manager | Maurice Winters, Rube Bernstein |
+| General Manager | Morris Jacobs |
+| General Press Representative | Michel Mok |
 | General Stage Manager | Charles Atkin, Jean Barrere |
+| Press Representative | Helen Hoerle, John L Toohey, Peggy Phillips |
 | Stage Manager | Jean Barrere, Nick Mayo, Philip Mathias |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Beau Tilden |
+| casting | John Fearnley |
+| company manager | Maurice Winters |
+| general manager | Morris Jacobs |
+| general press representative | Michel Mok |
+| press representative | John L Toohey |
 | stage manager | "ii" Nick Mayo |
 
 ## Orchestra

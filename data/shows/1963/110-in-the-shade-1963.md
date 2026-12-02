@@ -542,6 +542,21 @@ people:
     - role: "stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "company manager"
+      name: "Ethel Davis"
+      person_id: "31994"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "assistant stage manager"
       name: "May Muth"
       person_id: "77741"
@@ -554,6 +569,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Ethel Davis"
+      person_id: "31994"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Stage Manager"
       name: "May Muth"
       person_id: "77741"
@@ -853,27 +886,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| Company Manager | Ethel Davis |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | David Powers |
 | Producer | David Merrick |
-| advertising | Fred Golden |
-| company manager | Ethel Davis |
-| general manager | Jack Schlissel |
-| general press representative | Lee Solters |
-| press representative | David Powers |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | May Muth, Seth Riggs |
+| Company Manager | Ethel Davis |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Charles Blackwell, May Muth |
+| advertising | Fred Golden |
 | assistant stage manager | May Muth |
+| company manager | Ethel Davis |
+| general manager | Jack Schlissel |
+| general press representative | Lee Solters |
+| press representative | David Powers |
 | production stage manager | Bill Ross |
 | stage manager | Charles Blackwell |
 

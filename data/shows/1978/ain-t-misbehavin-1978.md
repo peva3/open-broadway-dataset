@@ -242,9 +242,24 @@ people:
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "press representative"
+      name: "Bill Evans"
+      person_id: "11120"
     - role: "stage manager"
       name: "D W Koehler"
       person_id: "20376"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "company manager"
+      name: "Maurice Schaded"
+      person_id: "77222"
     - role: "production stage manager"
       name: "Richard Evans"
       person_id: "92697"
@@ -254,6 +269,24 @@ people:
     - role: "Stage Manager"
       name: "D W Koehler"
       person_id: "20376"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Company Manager"
+      name: "Maurice Schaded"
+      person_id: "77222"
+    - role: "Press"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Press"
+      name: "Howard Atlee"
+      person_id: "47351"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -736,18 +769,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Johnson Liff Associates |
-| Company Manager | Maurice Schaded |
-| General Manager | Jose Véga |
 | Original Producer | Manhattan+Theatre+Club |
-| Press | Bill Evans, Howard Atlee |
 | Producer | Dasha Epstein, Emanuel Azenberg, Jane Gaynor, Ron Dante, The Shubert Organization |
-| advertising | Ash  LeDonne |
-| casting | Johnson Liff Associates |
-| company manager | Maurice Schaded |
-| general manager | Jose Véga |
-| press representative | Bill Evans |
 | producer | The Shubert Organization |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -755,8 +778,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Johnson Liff Associates |
+| Company Manager | Maurice Schaded |
+| General Manager | Jose Véga |
+| Press | Bill Evans, Howard Atlee |
 | Production Stage Manager | Richard Evans |
 | Stage Manager | D W Koehler |
+| advertising | Ash  LeDonne |
+| casting | Johnson Liff Associates |
+| company manager | Maurice Schaded |
+| general manager | Jose Véga |
+| press representative | Bill Evans |
 | production stage manager | Richard Evans |
 | stage manager | D W Koehler |
 

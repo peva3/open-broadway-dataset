@@ -152,18 +152,60 @@ people:
       name: "Manny Kladitis"
       person_id: "71881"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Anita Ross"
       person_id: "5152"
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "company manager"
+      name: "Rick Shulman"
+      person_id: "93357"
+    - role: "general press representative"
+      name: "SpringerChicoine Public Relations"
+      person_id: "100714"
     - role: "Production Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "Stage Manager"
       name: "Anita Ross"
       person_id: "5152"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "Rick Shulman"
+      person_id: "93357"
+    - role: "General Press Representation"
+      name: "SpringerChicoine Public Relations"
+      person_id: "100714"
+    - role: "Press Representative"
+      name: "Gary Springer"
+      person_id: "pbp-garyspringer"
+    - role: "Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Press Representative"
+      name: "Susan Chicoine"
+      person_id: "102057"
+    - role: "Press Representative"
+      name: "Ann Guzzi"
+      person_id: "pbp-annguzzi"
+    - role: "Press Representative"
+      name: "Charles J. Siedenburg"
+      person_id: "pbp-charlesjsiedenburg"
+    - role: "Press Representative"
+      name: "Tiina Piirsoo"
+      person_id: "pbp-tiinapiirsoo"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -523,26 +565,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Company Manager | Rick Shulman |
 | Executive Producer | Manny Kladitis |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representation | SpringerChicoine Public Relations |
-| Press Representative | Ann Guzzi, Candi Adams, Charles J. Siedenburg, Gary Springer, Susan Chicoine, Tiina Piirsoo |
 | Producer | National Actors Theatre |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Rick Shulman |
 | executive producer | Manny Kladitis |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | SpringerChicoine Public Relations |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Rick Shulman |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representation | SpringerChicoine Public Relations |
+| Press Representative | Ann Guzzi, Candi Adams, Charles J. Siedenburg, Gary Springer, Susan Chicoine, Tiina Piirsoo |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | Anita Ross |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Rick Shulman |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | SpringerChicoine Public Relations |
 | production stage manager | Mitchell Erickson |
 | stage manager | Anita Ross |
 

@@ -167,6 +167,12 @@ people:
     - role: "Stage Manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "Press Representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
+    - role: "Press Representative"
+      name: "Stanley F. Kaminsky"
+      person_id: "pbp-stanleyfkaminsky"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -319,7 +325,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Samuel Lurie, Stanley F. Kaminsky |
 | Producer | Michael Wager |
 | producer | Michael Wager |
 | producer (by arrangement with) | Robert Whitehead |
@@ -328,6 +333,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Samuel Lurie, Stanley F. Kaminsky |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Howard Fischer |
 | production stage manager | Frederic de Wilde |

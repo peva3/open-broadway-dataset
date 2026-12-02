@@ -294,21 +294,69 @@ people:
       name: "David Lazar"
       person_id: "21969"
   crew:
+    - role: "company manager"
+      name: "Adam J Miller"
+      person_id: "788"
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
     - role: "production stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
     - role: "stage manager"
       name: "Kelly Beaulieu"
       person_id: "63071"
+    - role: "general manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
+    - role: "marketing"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Barclay Stiff"
       person_id: "8440"
     - role: "Stage Manager"
       name: "Kelly Beaulieu"
       person_id: "63071"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
+    - role: "Company Manager"
+      name: "Adam J Miller"
+      person_id: "788"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Website/Interactive Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -491,23 +539,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Tali Pelman |
-| Casting | Jim Carnahan |
-| Company Manager | Adam J Miller |
 | Executive Producer | David Lazar |
-| General Manager | Marshall B Purdy, Stuart Thompson Productions |
-| Marketing | SpotCo |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Kelly Guiod, Susanne Tighe |
 | Producer | Bill Kenwright, Burnt Umber Productions, Cameron/Mathieu, David Mirvish, Deborah Barrera, Elling Ellingsen, Finola Dwyer, Harris Karma Productions, Howard Panter, Jay Kuo, Jayne Baron Sherman, John O'Boyle, Lorenzo Thione, Magnus Karlsen, Robert Driemeyer, Robert G Bartner, Ronnie Planalp, The+Dodgers, Toledo Productions, William O.S. Ballard |
-| Website/Interactive Marketing | SpotCo |
 | associate producer | Tali Pelman |
-| casting | Jim Carnahan C.S.A. |
-| company manager | Adam J Miller |
 | executive producer | David Lazar |
-| general manager | Marshall B Purdy |
-| marketing | Inc. Spotco |
-| press representative | Boneau  Bryan Brown |
 | producer | Burnt Umber |
 | producer (in association with) | Bob Boyett |
 
@@ -515,8 +551,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jim Carnahan |
+| Company Manager | Adam J Miller |
+| General Manager | Marshall B Purdy, Stuart Thompson Productions |
+| Marketing | SpotCo |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Kelly Guiod, Susanne Tighe |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Kelly Beaulieu |
+| Website/Interactive Marketing | SpotCo |
+| casting | Jim Carnahan C.S.A. |
+| company manager | Adam J Miller |
+| general manager | Marshall B Purdy |
+| marketing | Inc. Spotco |
+| press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Barclay Stiff |
 | stage manager | Kelly Beaulieu |

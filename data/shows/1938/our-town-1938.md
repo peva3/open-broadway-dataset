@@ -503,6 +503,15 @@ people:
       name: "Jed Harris"
       person_id: "54127"
   crew:
+    - role: "casting"
+      name: "Jane Broder"
+      person_id: "52490"
+    - role: "press representative"
+      name: "Robert Reud"
+      person_id: "94727"
+    - role: "company manager"
+      name: "Thomas Bodkin"
+      person_id: "104362"
     - role: "stage manager"
       name: "Thomas Morgan"
       person_id: "104666"
@@ -518,6 +527,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Thomas Coley"
       person_id: "104399"
+    - role: "Casting"
+      name: "Jane Broder"
+      person_id: "52490"
+    - role: "Press Representative"
+      name: "Robert Reud"
+      person_id: "94727"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -770,20 +785,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Jane Broder |
-| Press Representative | Robert Reud |
 | Producer | Jed Harris |
-| casting | Jane Broder |
-| company manager | Thomas Bodkin |
-| press representative | Robert Reud |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Thomas Coley |
+| Casting | Jane Broder |
+| Press Representative | Robert Reud |
 | Stage Manager | Edward P Goodnow, Thomas Morgan |
 | assistant stage manager | William Roehrick |
+| casting | Jane Broder |
+| company manager | Thomas Bodkin |
+| press representative | Robert Reud |
 | stage manager | Thomas Morgan |
 
 ## Orchestra

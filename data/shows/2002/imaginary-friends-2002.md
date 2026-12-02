@@ -357,12 +357,33 @@ people:
       name: "The Globe Theatres"
       person_id: "pbp-theglobetheatres"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant company manager"
+      name: "Benny Burnett"
+      person_id: "9493"
     - role: "production stage manager"
       name: "Evan Ensign"
       person_id: "32703"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "company manager"
+      name: "LA Glassburn"
+      person_id: "64413"
+    - role: "associate general manager"
+      name: "Maggie Edelman"
+      person_id: "71623"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Stage Manager"
       name: "Evan Ensign"
       person_id: "32703"
@@ -372,6 +393,42 @@ people:
     - role: "Stage Manager"
       name: "Joel Rosen"
       person_id: "pbp-joelrosen"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "Associate General Manager"
+      name: "Maggie Edelman"
+      person_id: "71623"
+    - role: "Company Manager"
+      name: "LA Glassburn"
+      person_id: "64413"
+    - role: "Assistant Company Manager"
+      name: "Benny Burnett"
+      person_id: "9493"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Advertising"
+      name: "Rave Advertising"
+      person_id: "pbp-raveadvertising"
   orchestra:
     - instrument: "guitar/banjo/ukelele"
       performer: "Brian Koonin"
@@ -675,6 +732,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | The Globe Theatres |
+| Producer | USA OSTAR Theatricals |
+| producer | USA OSTAR Theatricals |
+| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Rave Advertising |
 | Assistant Company Manager | Benny Burnett |
 | Associate General Manager | Maggie Edelman |
@@ -683,9 +749,9 @@ No guest appearances recorded.
 | General Manager | Nina Lannan Associates |
 | General Press Representative | The Publicity Office |
 | Marketing | The Nancy Richards Group |
-| Original Producer | The Globe Theatres |
 | Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
-| Producer | USA OSTAR Theatricals |
+| Production Stage Manager | Evan Ensign |
+| Stage Manager | Jim Woolley, Joel Rosen |
 | assistant company manager | Benny Burnett |
 | associate general manager | Maggie Edelman |
 | casting | Tara Rubin Casting |
@@ -693,15 +759,6 @@ No guest appearances recorded.
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | The Publicity Office |
-| producer | USA OSTAR Theatricals |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Evan Ensign |
-| Stage Manager | Jim Woolley, Joel Rosen |
 | production stage manager | Evan Ensign |
 | stage manager | Jim Woolley |
 

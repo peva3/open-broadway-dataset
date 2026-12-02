@@ -587,21 +587,60 @@ people:
       name: "Norris Houghton"
       person_id: "85540"
   crew:
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
     - role: "production stage manager"
       name: "John Allen"
       person_id: "56762"
+    - role: "casting"
+      name: "Judith Abbott"
+      person_id: "60666"
+    - role: "assistant press representative"
+      name: "Lawrence Witchel"
+      person_id: "65410"
+    - role: "company manager"
+      name: "Nathan Parnes"
+      person_id: "83939"
+    - role: "press representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
     - role: "Stage Manager"
       name: "John Allen"
       person_id: "56762"
     - role: "Stage Manager"
       name: "George Quick"
       person_id: "39271"
+    - role: "Casting"
+      name: "Judith Abbott"
+      person_id: "60666"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Company Manager"
+      name: "Nathan Parnes"
+      person_id: "83939"
+    - role: "Press Associate"
+      name: "Robert E Feinberg"
+      person_id: "94021"
     - role: "Production Stage Manager"
       name: "John Allen"
       person_id: "56762"
     - role: "Stage Manager"
       name: "Jack Sydow"
       person_id: "50695"
+    - role: "Company Manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Assistant Press Representative"
+      name: "Eugene Secunda"
+      person_id: "32445"
+    - role: "Assistant Press Representative"
+      name: "Lawrence Witchel"
+      person_id: "65410"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -992,27 +1031,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Eugene Secunda, Lawrence Witchel |
-| Casting | Judith Abbott |
-| Company Manager | Harry Essex, Nathan Parnes |
-| General Manager | Carl Fisher |
-| Press Associate | Robert E Feinberg |
-| Press Representative | Robert Ganshaw |
 | Producer | Norris Houghton, T Edward Hambleton, William and Jean Eckart |
-| assistant press representative | Lawrence Witchel |
 | assistant to the producer | Pete Feller |
-| casting | Judith Abbott |
-| company manager | Nathan Parnes |
-| general manager | Carl Fisher |
-| press representative | Robert Ganshaw |
 | producer | Norris Houghton |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Eugene Secunda, Lawrence Witchel |
+| Casting | Judith Abbott |
+| Company Manager | Harry Essex, Nathan Parnes |
+| General Manager | Carl Fisher |
+| Press Associate | Robert E Feinberg |
+| Press Representative | Robert Ganshaw |
 | Production Stage Manager | John Allen |
 | Stage Manager | George Quick, Jack Sydow, John Allen |
+| assistant press representative | Lawrence Witchel |
+| casting | Judith Abbott |
+| company manager | Nathan Parnes |
+| general manager | Carl Fisher |
+| press representative | Robert Ganshaw |
 | production stage manager | John Allen |
 
 ## Orchestra

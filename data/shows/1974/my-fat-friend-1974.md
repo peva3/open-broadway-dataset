@@ -151,6 +151,9 @@ people:
       name: "James M Nederlander"
       person_id: "51839"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Allen Williams"
       person_id: "3831"
@@ -160,6 +163,15 @@ people:
     - role: "stage manager"
       name: "George Rondo"
       person_id: "39327"
+    - role: "press representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "general manager"
+      name: "Nelle Nugent"
+      person_id: "84247"
     - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
@@ -169,6 +181,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Allen Williams"
       person_id: "3831"
+    - role: "General Manager"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "General Press Representative"
+      name: "Michael Alpert Public Relations"
+      person_id: "pbp-michaelalpertpublicrelations"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -366,15 +396,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
-| General Manager | Nelle Nugent |
-| General Press Representative | Michael Alpert Public Relations |
-| Press Representative | Ellen Levene, Marilynn LeVine |
 | Producer | James M Nederlander |
-| advertising | Mike Mones |
-| general manager | Nelle Nugent |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Marilynn LeVine |
 | producer | James M Nederlander |
 | producer (by arrangement with) | Michael Codron |
 
@@ -382,10 +404,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
 | Assistant Stage Manager | Allen Williams |
+| General Manager | Nelle Nugent |
+| General Press Representative | Michael Alpert Public Relations |
+| Press Representative | Ellen Levene, Marilynn LeVine |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | George Rondo |
+| advertising | Mike Mones |
 | assistant stage manager | Allen Williams |
+| general manager | Nelle Nugent |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Marilynn LeVine |
 | production stage manager | Ben Janney |
 | stage manager | George Rondo |
 

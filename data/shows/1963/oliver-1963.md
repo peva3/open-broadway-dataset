@@ -632,9 +632,27 @@ people:
     - role: "stage manager"
       name: "Edward Hastings"
       person_id: "27958"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "press representative"
+      name: "Lila Glaser"
+      person_id: "67196"
+    - role: "casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - role: "assistant stage manager"
       name: "Moose Peting"
       person_id: "81770"
+    - role: "company manager"
+      name: "Richard Highley"
+      person_id: "92819"
     - role: "production stage manager"
       name: "Ross Bowman"
       person_id: "96385"
@@ -647,6 +665,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Moose Peting"
       person_id: "81770"
+    - role: "Casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "Casting"
+      name: "Alan Shayne"
+      person_id: "1930"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Richard Highley"
+      person_id: "92819"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1160,29 +1205,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Casting | Alan Shayne, Michael Shurtleff |
-| Company Manager | Richard Highley |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Lila Glaser King |
 | Producer | David Merrick, Donald Albery |
-| advertising | Fred Golden |
-| casting | Michael Shurtleff |
-| company manager | Richard Highley |
-| general manager | Jack Schlissel |
-| general press representative | Lee Solters |
-| press representative | Lila Glaser |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Moose Peting |
+| Casting | Alan Shayne, Michael Shurtleff |
+| Company Manager | Richard Highley |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Lila Glaser King |
 | Production Stage Manager | Ross Bowman |
 | Stage Manager | Edward Hastings |
+| advertising | Fred Golden |
 | assistant stage manager | Moose Peting |
+| casting | Michael Shurtleff |
+| company manager | Richard Highley |
+| general manager | Jack Schlissel |
+| general press representative | Lee Solters |
+| press representative | Lila Glaser |
 | production stage manager | Ross Bowman |
 | stage manager | Edward Hastings |
 

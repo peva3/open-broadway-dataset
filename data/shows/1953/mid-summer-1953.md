@@ -160,12 +160,18 @@ people:
       name: "Frank J Hale"
       person_id: "35597"
   crew:
+    - role: "press representative"
+      name: "Saul Richman"
+      person_id: "98874"
     - role: "Stage Manager"
       name: "Eddie Rissien"
       person_id: "pbp-eddierissien"
     - role: "Assistant Stage Manager"
       name: "Douglas Conway"
       person_id: "pbp-douglasconway"
+    - role: "Press Representative"
+      name: "Saul Richman"
+      person_id: "98874"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -331,9 +337,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Saul Richman |
 | Producer | Frank J Hale, Paul Crabtree |
-| press representative | Saul Richman |
 | producer | Frank J Hale |
 
 ## Stage Crew
@@ -341,7 +345,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Douglas Conway |
+| Press Representative | Saul Richman |
 | Stage Manager | Eddie Rissien |
+| press representative | Saul Richman |
 
 ## Orchestra
 

@@ -173,18 +173,63 @@ people:
       name: "Hayward Collins"
       person_id: "pbp-haywardcollins"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Ed DeShae"
       person_id: "26547"
+    - role: "company manager"
+      name: "Lauren Somlyo"
+      person_id: "65097"
+    - role: "casting consultant"
+      name: "Lynda Watson"
+      person_id: "70383"
     - role: "production manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "Production Manager"
       name: "Robert Bennett"
       person_id: "93759"
     - role: "Stage Manager"
       name: "Ed DeShae"
       person_id: "26547"
+    - role: "Casting Consultant"
+      name: "Lynda Watson"
+      person_id: "70383"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Company Manager"
+      name: "Lauren Somlyo"
+      person_id: "65097"
+    - role: "General Press Representative"
+      name: "The Joshua Ellis Office"
+      person_id: "pbp-thejoshuaellisoffice"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Tim Ray"
+      person_id: "pbp-timray"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -441,18 +486,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Golden Group |
-| Casting Consultant | Lynda Watson |
-| Company Manager | Lauren Somlyo |
-| General Manager | Roy A Somlyo |
-| General Press Representative | The Joshua Ellis Office |
-| Press Representative | Adrian Bryan Brown, Chris Boneau, Jackie Green, Susanne Tighe, Tim Ray |
 | Producer | Hayward Collins, James L Nederlander, James M Nederlander, Michael Harris, Philip Rose |
-| advertising | The Golden Group |
-| casting consultant | Lynda Watson |
-| company manager | Lauren Somlyo |
-| general manager | Roy A Somlyo |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Philip Rose |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -460,8 +494,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting Consultant | Lynda Watson |
+| Company Manager | Lauren Somlyo |
+| General Manager | Roy A Somlyo |
+| General Press Representative | The Joshua Ellis Office |
+| Press Representative | Adrian Bryan Brown, Chris Boneau, Jackie Green, Susanne Tighe, Tim Ray |
 | Production Manager | Robert Bennett |
 | Stage Manager | Ed DeShae |
+| advertising | The Golden Group |
+| casting consultant | Lynda Watson |
+| company manager | Lauren Somlyo |
+| general manager | Roy A Somlyo |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | "i" Robert Bennett |
 | stage manager | Ed DeShae |
 

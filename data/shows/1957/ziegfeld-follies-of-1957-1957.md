@@ -845,9 +845,18 @@ people:
       name: "Charles Conaway"
       person_id: "16107"
   crew:
+    - role: "press representative"
+      name: "Anne Sloper"
+      person_id: "5916"
+    - role: "press assistant"
+      name: "Bob Feinberg"
+      person_id: "11983"
     - role: "stage manager"
       name: "Bruce Laffey"
       person_id: "13201"
+    - role: "company manager"
+      name: "Morry Efron"
+      person_id: "81900"
     - role: "assistant stage manager"
       name: "William Hellinger"
       person_id: "110837"
@@ -860,6 +869,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Hellinger"
       person_id: "110837"
+    - role: "Company Manager"
+      name: "Morry Efron"
+      person_id: "81900"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Anne Sloper"
+      person_id: "5916"
+    - role: "Press Assistant"
+      name: "Bob Feinberg"
+      person_id: "11983"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1151,22 +1172,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Morry Efron |
-| Press Assistant | Bob Feinberg |
-| Press Representative | Anne Sloper, Karl N Bernstein |
 | Producer | Charles Conaway, Mark Kroll |
-| company manager | Morry Efron |
-| press assistant | Bob Feinberg |
-| press representative | Anne Sloper |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Hellinger |
+| Company Manager | Morry Efron |
+| Press Assistant | Bob Feinberg |
+| Press Representative | Anne Sloper, Karl N Bernstein |
 | Production Stage Manager | Milton Stern |
 | Stage Manager | Bruce Laffey |
 | assistant stage manager | William Hellinger |
+| company manager | Morry Efron |
+| press assistant | Bob Feinberg |
+| press representative | Anne Sloper |
 | stage manager | Bruce Laffey |
 
 ## Orchestra

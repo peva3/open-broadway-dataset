@@ -249,6 +249,12 @@ people:
     - role: "production stage manager"
       name: "Carmen Capalbo"
       person_id: "14604"
+    - role: "company manager"
+      name: "Edward Haas"
+      person_id: "27946"
+    - role: "general press representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
     - role: "stage manager"
       name: "Roger Guttin"
       person_id: "95390"
@@ -258,6 +264,12 @@ people:
     - role: "Stage Manager"
       name: "Roger Guttin"
       person_id: "95390"
+    - role: "Company Manager"
+      name: "Edward A Haas"
+      person_id: "27641"
+    - role: "General Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -418,19 +430,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward A Haas |
-| General Press Representative | Martin Feinstein |
 | Producer | S Hurok |
-| company manager | Edward Haas |
-| general press representative | Martin Feinstein |
 | producer | S Hurok |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward A Haas |
+| General Press Representative | Martin Feinstein |
 | Production Stage Manager | Carmen Capalbo |
 | Stage Manager | Roger Guttin |
+| company manager | Edward Haas |
+| general press representative | Martin Feinstein |
 | production stage manager | Carmen Capalbo |
 | stage manager | Roger Guttin |
 

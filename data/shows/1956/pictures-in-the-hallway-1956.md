@@ -92,12 +92,21 @@ people:
       name: "The Playhouse"
       person_id: "103872"
   crew:
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "stage manager"
       name: "Robert Paschall"
       person_id: "94640"
     - role: "Stage Manager"
       name: "Robert Paschall"
       person_id: "94640"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -239,16 +248,16 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Martin Shwartz, Richard Maney |
 | Producer | The Playhouse |
-| press representative | Martin Shwartz |
 | producer | The Playhouse |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Martin Shwartz, Richard Maney |
 | Stage Manager | Robert Paschall |
+| press representative | Martin Shwartz |
 | stage manager | Robert Paschall |
 
 ## Orchestra

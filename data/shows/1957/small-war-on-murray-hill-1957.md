@@ -258,6 +258,9 @@ people:
     - role: "stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "press representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
     - role: "Stage Manager"
       name: "Porter Van Zandt"
       person_id: "90351"
@@ -267,6 +270,18 @@ people:
     - role: "Stage Manager"
       name: "William Strange"
       person_id: "111547"
+    - role: "Company Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -457,17 +472,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Ben Rosenberg |
-| Press Representative | Reginald Denenholz, Ted Goldsmith, William Fields |
 | Producer | The Playwrights' Company |
-| press representative | Ted Goldsmith |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ben Rosenberg |
+| Press Representative | Reginald Denenholz, Ted Goldsmith, William Fields |
 | Stage Manager | Porter Van Zandt, Warner LeRoy, William Strange |
+| press representative | Ted Goldsmith |
 | stage manager | Porter Van Zandt |
 
 ## Orchestra

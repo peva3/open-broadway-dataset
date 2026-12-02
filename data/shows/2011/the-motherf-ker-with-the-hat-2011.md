@@ -231,6 +231,36 @@ people:
     - role: "Stage Manager"
       name: "Antonia Gianino"
       person_id: "pbp-antoniagianino"
+    - role: "Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "General Manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
+    - role: "Company Manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital & Interactive Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -775,12 +805,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Casting | Heidi Griffiths, Jordan Thaler |
-| Company Manager | Kathy Lowe |
-| Digital & Interactive Marketing | AKA |
-| General Manager | Marshall B Purdy |
-| Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Kelly Guiod |
 | Producer | Carl Moellenberg, Fabula Media Partners, Jamie deRoy, Jean Doumanian, Jon B Platt, LAByrinth Theater Company, Ruth Hendel, Scott Rudin, Stuart Thompson, The Public Theater, TulchinBartner Productions |
 | producer | Stuart Thompson |
 
@@ -788,6 +812,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Kathy Lowe |
+| Digital & Interactive Marketing | AKA |
+| General Manager | Marshall B Purdy |
+| Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Kelly Guiod |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Antonia Gianino |
 

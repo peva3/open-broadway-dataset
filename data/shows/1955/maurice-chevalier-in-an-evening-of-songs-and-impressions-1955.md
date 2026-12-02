@@ -55,6 +55,15 @@ people:
     - role: "Stage Manager"
       name: "Windsor Lewis"
       person_id: "111919"
+    - role: "Company Manager"
+      name: "Robert Hector"
+      person_id: "94233"
+    - role: "General Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "General Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -171,8 +180,6 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Robert Hector |
-| General Press Representative | Peggy Phillips, Richard Maney |
 | Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 
@@ -180,6 +187,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Robert Hector |
+| General Press Representative | Peggy Phillips, Richard Maney |
 | Stage Manager | Windsor Lewis |
 | stage manager | Windsor Lewis |
 

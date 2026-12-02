@@ -317,12 +317,27 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "lct general manager"
+      name: "Adam Siegel"
+      person_id: "824"
     - role: "assistant stage manager"
       name: "Denise Yaney"
       person_id: "22988"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "company manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "lct associate general manager"
+      name: "Melanie Weinraub"
+      person_id: "78052"
+    - role: "general press agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -332,6 +347,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "LCT Associate General Manager"
+      name: "Melanie Weinraub"
+      person_id: "78052"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "LCT Press Associate"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -866,29 +899,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Matthew Markoff |
-| LCT Associate General Manager | Melanie Weinraub |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi |
-| LCT Press Associate | Barbara Carroll |
 | Producer | Lincoln Center Theater |
-| advertising | Inc. Serino Coyne |
-| company manager | Matthew Markoff |
-| general press agent | Philip Rinaldi |
-| lct associate general manager | Melanie Weinraub |
-| lct general manager | Adam Siegel |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Denise Yaney |
+| Company Manager | Matthew Markoff |
+| LCT Associate General Manager | Melanie Weinraub |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Press Associate | Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Robert Bennett |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Denise Yaney |
+| company manager | Matthew Markoff |
+| general press agent | Philip Rinaldi |
+| lct associate general manager | Melanie Weinraub |
+| lct general manager | Adam Siegel |
 | lct production manager | Jeff Hamlin |
 
 ## Orchestra

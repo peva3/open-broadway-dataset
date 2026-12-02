@@ -585,15 +585,33 @@ people:
     - role: "stage manager"
       name: "Adam John Hunter"
       person_id: "794"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
     - role: "assistant stage manager"
       name: "Claudia Lynch"
       person_id: "18849"
+    - role: "associate company manager"
+      name: "Grant A Rice"
+      person_id: "41802"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "general manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "company manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -606,6 +624,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Claudia Lynch"
       person_id: "18849"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "General Manager"
+      name: "Jo Porter"
+      person_id: "pbp-joporter"
+    - role: "Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "Associate Company Manager"
+      name: "Grant A Rice"
+      person_id: "41802"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Promotions/Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "percussion"
       performer: "David Yee"
@@ -1251,25 +1302,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Grant A Rice |
 | Associate Producer | Clear Channel Entertainment, Endgame Entertainment, HoriPro, Inc., Judith Marinoff, Michael Fuchs, Morton Swinsky, Rhoda Mayerson, Tokyo Broadcasting System Intl., Inc., Zemiro/RiseOn Inc. |
-| Casting | Bernard Telsey |
-| Company Manager | Sammy Ledbetter |
-| General Manager | Jo Porter, Richard Frankel Productions |
-| General Press Representative | Barlow Hartman |
 | Original Producer | WPA Theatre |
 | Original Producer at the Orpheum Theatre, NYC | Cameron Mackintosh, The Shubert Organization |
-| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
 | Producer | Amy Danis, Bonnie Osher, Douglas L. Meyer, Frederic H Mayerson, James D Stern, John Osher, Marc Routh, Mark Johannes, Richard Frankel, Rick Steiner, Simone Genatt Haft, Steven Baruch, Tom Viertel |
-| Promotions/Marketing | TMG - The Marketing Group |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Grant A Rice |
 | associate producer | Morton Swinsky |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Sammy Ledbetter |
-| general manager | Richard Frankel Productions |
-| press representative | Barlow Hartman Public Relations |
 | producer | Thomas Viertel |
 | producer (in association with) | Frederic H Mayerson |
 | producer (original producer) | The WPA Theatre |
@@ -1278,11 +1315,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Claudia Lynch |
+| Associate Company Manager | Grant A Rice |
+| Casting | Bernard Telsey |
+| Company Manager | Sammy Ledbetter |
+| General Manager | Jo Porter, Richard Frankel Productions |
+| General Press Representative | Barlow Hartman |
+| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Karen Armstrong |
+| Promotions/Marketing | TMG - The Marketing Group |
 | Stage Manager | Adam John Hunter |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Claudia Lynch |
+| associate company manager | Grant A Rice |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Sammy Ledbetter |
+| general manager | Richard Frankel Productions |
+| press representative | Barlow Hartman Public Relations |
 | production manager | Juniper Street Productions |
 | production stage manager | Karen Armstrong |
 | stage manager | Adam John Hunter |

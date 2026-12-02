@@ -293,6 +293,18 @@ people:
     - role: "production manager"
       name: "Buford Armitage"
       person_id: "13456"
+    - role: "general press representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "assistant press representative"
+      name: "Joseph G Lustig"
+      person_id: "59606"
+    - role: "general manager"
+      name: "Milton Baron"
+      person_id: "80052"
+    - role: "press representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
     - role: "stage manager"
       name: "Thomas J King"
       person_id: "104557"
@@ -305,6 +317,15 @@ people:
     - role: "Stage Manager"
       name: "Thomas J King"
       person_id: "104557"
+    - role: "General Manager"
+      name: "Milton Baron"
+      person_id: "80052"
+    - role: "General Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -484,23 +505,23 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Richard Condon |
-| General Manager | Milton Baron |
-| General Press Representative | David Lipsky |
-| Press Representative | Peggy Phillips |
 | Producer | José Ferrer, The American National Theatre and Academy |
-| assistant press representative | Joseph G Lustig |
 | assistant to the producer | Robinson Stone |
 | associate producer | Richard Condon |
-| general manager | Milton Baron |
-| general press representative | David Lipsky |
-| press representative | Peggy Phillips |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Milton Baron |
+| General Press Representative | David Lipsky |
+| Press Representative | Peggy Phillips |
 | Production Manager | Buford Armitage |
 | Stage Manager | Buford Armitage, Thomas J King |
+| assistant press representative | Joseph G Lustig |
+| general manager | Milton Baron |
+| general press representative | David Lipsky |
+| press representative | Peggy Phillips |
 | production manager | Buford Armitage |
 | stage manager | Thomas J King |
 

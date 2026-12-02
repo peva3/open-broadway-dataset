@@ -418,9 +418,21 @@ people:
       name: "The Chelsea Theatre Center of Brooklyn"
       person_id: "pbp-thechelseatheatrecenterofbrooklyn"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
     - role: "production stage manager"
       name: "Clint Jakeman"
       person_id: "19144"
+    - role: "company manager"
+      name: "Gino Giglio"
+      person_id: "40644"
+    - role: "general manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
     - role: "stage manager"
       name: "Richard Manheim"
       person_id: "92952"
@@ -430,6 +442,18 @@ people:
     - role: "Stage Manager"
       name: "Richard Manheim"
       person_id: "92952"
+    - role: "General Manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "Company Manager"
+      name: "Gino Giglio"
+      person_id: "40644"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -776,17 +800,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
 | Associate Producer | Paul B Berkowsky |
-| Company Manager | Gino Giglio |
-| General Manager | Paul B Berkowsky |
-| General Press Representative | Betty Lee Hunt |
 | Original Producer | The Chelsea Theatre Center of Brooklyn |
 | Producer | Cheryl Crawford, Moe Septee, Mrs. Victor H. Potamkin, The Chelsea Theater Center |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Gino Giglio |
-| general manager | Paul B Berkowsky |
-| general press representative | Betty Lee Hunt |
 | producer | Moe Septee |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -794,7 +810,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Gino Giglio |
+| General Manager | Paul B Berkowsky |
+| General Press Representative | Betty Lee Hunt |
 | Stage Manager | Clint Jakeman, Richard Manheim |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Gino Giglio |
+| general manager | Paul B Berkowsky |
+| general press representative | Betty Lee Hunt |
 | production stage manager | Clint Jakeman |
 | stage manager | Richard Manheim |
 

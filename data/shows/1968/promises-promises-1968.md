@@ -727,12 +727,33 @@ people:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "casting consultant"
+      name: "Alan Shayne Associates"
+      person_id: "1931"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "casting"
+      name: "Geri Windsor"
+      person_id: "40064"
     - role: "stage manager"
       name: "Henry Velez"
       person_id: "46426"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "assistant stage manager"
       name: "Peter Lombard"
       person_id: "89302"
+    - role: "company manager"
+      name: "Vince McKnight"
+      person_id: "107382"
     - role: "Production Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
@@ -748,9 +769,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Peter Lombard"
       person_id: "89302"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Vince McKnight"
+      person_id: "107382"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "Casting"
+      name: "Geri Windsor"
+      person_id: "40064"
+    - role: "Company Manager"
+      name: "Richard Highley"
+      person_id: "92819"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1395,32 +1446,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
 | Associate Producer | Samuel Liff |
-| Casting | Geri Windsor |
-| Company Manager | Richard Highley, Vince McKnight |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | David Powers, Marilynn LeVine, Ted Goldsmith |
 | Producer | David Merrick |
-| advertising | Fred Golden |
 | associate producer | Samuel Liff |
-| casting | Geri Windsor |
-| casting consultant | Alan Shayne Associates |
-| company manager | Vince McKnight |
-| general manager | Jack Schlissel |
-| general press representative | Lee Solters |
-| press representative | David Powers |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Peter Lombard, Robert St Clair |
+| Casting | Geri Windsor |
+| Company Manager | Richard Highley, Vince McKnight |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers, Marilynn LeVine, Ted Goldsmith |
 | Production Stage Manager | Alan Hall, Charles Blackwell |
 | Stage Manager | Andrea Wilson, Henry Velez |
+| advertising | Fred Golden |
 | assistant stage manager | Peter Lombard |
+| casting | Geri Windsor |
+| casting consultant | Alan Shayne Associates |
+| company manager | Vince McKnight |
+| general manager | Jack Schlissel |
+| general press representative | Lee Solters |
+| press representative | David Powers |
 | production stage manager | Alan Hall |
 | stage manager | Henry Velez |
 

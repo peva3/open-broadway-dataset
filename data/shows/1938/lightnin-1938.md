@@ -251,15 +251,30 @@ people:
       name: "John Golden"
       person_id: "57569"
   crew:
+    - role: "company manager"
+      name: "Jack Potter"
+      person_id: "50568"
     - role: "stage manager"
       name: "Michael Markham"
       person_id: "78937"
+    - role: "press representative"
+      name: "Rowland Field"
+      person_id: "96452"
     - role: "Producing Stage Manager"
       name: "Buford Armitage"
       person_id: "13456"
     - role: "Stage Manager"
       name: "Michael Markham"
       person_id: "78937"
+    - role: "Company Manager"
+      name: "Jack Potter"
+      person_id: "50568"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Rowland Field"
+      person_id: "96452"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -427,18 +442,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Jack Potter |
-| Press Representative | Nat N Dorfman, Rowland Field |
 | Producer | John Golden |
-| company manager | Jack Potter |
-| press representative | Rowland Field |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jack Potter |
+| Press Representative | Nat N Dorfman, Rowland Field |
 | Producing Stage Manager | Buford Armitage |
 | Stage Manager | Michael Markham |
+| company manager | Jack Potter |
+| press representative | Rowland Field |
 | stage manager | Michael Markham |
 
 ## Orchestra

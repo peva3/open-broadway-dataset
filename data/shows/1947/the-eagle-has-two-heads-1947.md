@@ -105,9 +105,21 @@ people:
       name: "John C Wilson"
       person_id: "57054"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "company manager"
+      name: "Charles Mulligan"
+      person_id: "16769"
+    - role: "company press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "stage manager"
       name: "Stephan Eugene Cole"
       person_id: "101107"
+    - role: "general press representative"
+      name: "Willard Keefe"
+      person_id: "110103"
     - role: "assistant stage manager"
       name: "William Armitage"
       person_id: "110188"
@@ -117,6 +129,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Armitage"
       person_id: "110188"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "Charles Mulligan"
+      person_id: "16769"
+    - role: "General Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - role: "Company Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -246,23 +270,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Charles Mulligan |
-| Company Press Representative | Richard Maney |
-| General Manager | C Edwin Knill |
-| General Press Representative | Willard Keefe |
 | Producer | John C Wilson |
-| company manager | Charles Mulligan |
-| company press representative | Richard Maney |
-| general manager | C Edwin Knill |
-| general press representative | Willard Keefe |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Armitage |
+| Company Manager | Charles Mulligan |
+| Company Press Representative | Richard Maney |
+| General Manager | C Edwin Knill |
+| General Press Representative | Willard Keefe |
 | Stage Manager | Stephan Eugene Cole |
 | assistant stage manager | William Armitage |
+| company manager | Charles Mulligan |
+| company press representative | Richard Maney |
+| general manager | C Edwin Knill |
+| general press representative | Willard Keefe |
 | stage manager | Stephan Eugene Cole |
 
 ## Orchestra

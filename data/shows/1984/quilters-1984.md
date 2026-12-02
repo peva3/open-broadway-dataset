@@ -249,12 +249,27 @@ people:
       name: "Brockman Seawell"
       person_id: "13047"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Bruce A Hoover"
       person_id: "13111"
     - role: "assistant stage manager"
       name: "Diana M Scott"
       person_id: "23299"
+    - role: "general press representative"
+      name: "Patt Dale Associates"
+      person_id: "87327"
+    - role: "general manager"
+      name: "Robert Buckley Associates"
+      person_id: "93817"
+    - role: "company manager"
+      name: "Susan Bell"
+      person_id: "102029"
     - role: "Assistant Stage Manager"
       name: "Charles Otte"
       person_id: "16810"
@@ -264,6 +279,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Diana M Scott"
       person_id: "23299"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Robert Buckley Associates"
+      person_id: "93817"
+    - role: "Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "General Press Representative"
+      name: "Patt Dale Associates"
+      person_id: "87327"
+    - role: "Press Representative for Mr. Lawrence"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -512,27 +545,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Hughes / Moss Casting |
-| Company Manager | Susan Bell |
-| General Manager | Robert Buckley Associates |
-| General Press Representative | Patt Dale Associates |
-| Press Representative for Mr. Lawrence | Shirley+Herz+Associates |
 | Producer | Brockman Seawell, The American National Theatre and Academy, The Denver Center for the Performing Arts, The John F. Kennedy Center for the Performing Arts |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Susan Bell |
-| general manager | Robert Buckley Associates |
-| general press representative | Patt Dale Associates |
 | producer | Brockman Seawell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Charles Otte, Diana M Scott |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Susan Bell |
+| General Manager | Robert Buckley Associates |
+| General Press Representative | Patt Dale Associates |
+| Press Representative for Mr. Lawrence | Shirley+Herz+Associates |
 | Production Stage Manager | Bruce A Hoover |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Diana M Scott |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Susan Bell |
+| general manager | Robert Buckley Associates |
+| general press representative | Patt Dale Associates |
 | production stage manager | Bruce A Hoover |
 
 ## Orchestra

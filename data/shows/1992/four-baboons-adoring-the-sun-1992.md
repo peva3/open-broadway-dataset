@@ -308,9 +308,27 @@ people:
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "lct casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "lct company manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "casting"
+      name: "Judy Dennis"
+      person_id: "60774"
+    - role: "lct general press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "production stage manager"
       name: "Thomas A Kelly"
       person_id: "104325"
@@ -326,6 +344,24 @@ people:
     - role: "Stage Manager"
       name: "Mark Dobrow"
       person_id: "74617"
+    - role: "LCT Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "Casting"
+      name: "Judy Dennis"
+      person_id: "60774"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "LCT Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "LCT General Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -615,29 +651,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Casting | Judy Dennis |
-| LCT Casting | Daniel Swee |
-| LCT Company Manager | Edward J Nelson |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Merle Debuskey |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| casting | Judy Dennis |
-| lct casting | Daniel Swee |
-| lct company manager | Edward J Nelson |
-| lct general manager | Steven C Callahan |
-| lct general press agent | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting | Judy Dennis |
+| LCT Casting | Daniel Swee |
+| LCT Company Manager | Edward J Nelson |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Charles Kindl, Mark Dobrow |
+| advertising | Russek Advertising |
+| casting | Judy Dennis |
+| lct casting | Daniel Swee |
+| lct company manager | Edward J Nelson |
+| lct general manager | Steven C Callahan |
+| lct general press agent | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Thomas A Kelly |
 | stage manager | Charles Kindl |

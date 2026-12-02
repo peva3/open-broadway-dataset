@@ -236,6 +236,15 @@ people:
     - role: "production stage manager"
       name: "David Kanter"
       person_id: "21898"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "company manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
     - role: "stage manager"
       name: "Paul Leaf"
       person_id: "87777"
@@ -245,6 +254,21 @@ people:
     - role: "Stage Manager"
       name: "Paul Leaf"
       person_id: "87777"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -482,22 +506,22 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Caroline Burke Swann |
-| Company Manager | Ira Bernstein |
-| General Manager | Joseph Harris |
-| Press Representative | David Powers, Harvey B Sabinson, Ted Goldsmith |
 | Producer | Arnold Saint Subber, Arthur Cantor |
 | associate producer | Caroline Swann |
-| company manager | Ira Bernstein |
-| general manager | Joseph Harris |
-| press representative | Harvey B Sabinson |
 | producer | Subber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ira Bernstein |
+| General Manager | Joseph Harris |
+| Press Representative | David Powers, Harvey B Sabinson, Ted Goldsmith |
 | Production Stage Manager | David Kanter |
 | Stage Manager | Paul Leaf |
+| company manager | Ira Bernstein |
+| general manager | Joseph Harris |
+| press representative | Harvey B Sabinson |
 | production stage manager | David Kanter |
 | stage manager | Paul Leaf |
 

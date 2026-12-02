@@ -186,9 +186,24 @@ people:
       name: "Daryl Roth"
       person_id: "21367"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "\"ii\" Alan Fox"
       person_id: "1817"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "casting consultant"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "company manager"
+      name: "Maggie Edelman"
+      person_id: "71623"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "assistant stage manager"
       name: "Travis Milliken"
       person_id: "106105"
@@ -334,18 +349,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Inc. Spotco |
-| casting consultant | Inc. Bernard Telsey Casting |
-| company manager | Maggie Edelman |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Barlow Hartman Public Relations |
 | producer | Daryl Roth |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| advertising | Inc. Spotco |
 | assistant stage manager | Travis Milliken |
+| casting consultant | Inc. Bernard Telsey Casting |
+| company manager | Maggie Edelman |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | "ii" Alan Fox |
 
 ## Orchestra

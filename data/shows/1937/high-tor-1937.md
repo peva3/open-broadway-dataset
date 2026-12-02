@@ -209,12 +209,24 @@ people:
     - role: "stage manager"
       name: "John Gordon Gage"
       person_id: "57575"
+    - role: "general manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
     - role: "assistant stage manager"
       name: "William Casamo"
       person_id: "110371"
+    - role: "company manager"
+      name: "William G Tisdale"
+      person_id: "110655"
     - role: "Stage Manager"
       name: "John Gordon Gage"
       person_id: "57575"
+    - role: "General Manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
+    - role: "Company Manager"
+      name: "William G Tisdale"
+      person_id: "110655"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -383,18 +395,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William G Tisdale |
-| General Manager | Stanley Gilkey |
 | Producer | Guthrie McClintic |
-| company manager | William G Tisdale |
-| general manager | Stanley Gilkey |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William G Tisdale |
+| General Manager | Stanley Gilkey |
 | Stage Manager | John Gordon Gage |
 | assistant stage manager | William Casamo |
+| company manager | William G Tisdale |
+| general manager | Stanley Gilkey |
 | stage manager | John Gordon Gage |
 
 ## Orchestra

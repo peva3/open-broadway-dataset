@@ -1387,12 +1387,21 @@ people:
       name: "Max Gordon"
       person_id: "77337"
   crew:
+    - role: "general manager"
+      name: "Ben Boyar"
+      person_id: "9147"
     - role: "stage manager"
       name: "Edward Salpaugh"
       person_id: "28269"
     - role: "general stage manager"
       name: "Frank Hall"
       person_id: "35527"
+    - role: "press representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
+    - role: "assistant press representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
     - role: "assistant stage manager"
       name: "William Torpey"
       person_id: "111612"
@@ -1414,6 +1423,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ward Tallmon"
       person_id: "109443"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Press Representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
+    - role: "Assistant Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1736,23 +1754,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Ted Goldsmith |
-| General Manager | Ben A Boyar |
-| Press Representative | Howard S Benedict |
 | Producer | Max Gordon |
-| assistant press representative | Ted Goldsmith |
-| general manager | Ben Boyar |
-| press representative | Howard S Benedict |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Ted Goldsmith |
 | Assistant Stage Manager | Bernard Hart, Pat O'Brien, Ward Tallmon, William Torpey |
+| General Manager | Ben A Boyar |
 | General Stage Manager | Frank Hall |
+| Press Representative | Howard S Benedict |
 | Stage Manager | Edward Salpaugh |
+| assistant press representative | Ted Goldsmith |
 | assistant stage manager | William Torpey |
+| general manager | Ben Boyar |
 | general stage manager | Frank Hall |
+| press representative | Howard S Benedict |
 | stage manager | Edward Salpaugh |
 
 ## Orchestra

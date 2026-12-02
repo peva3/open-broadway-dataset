@@ -251,12 +251,30 @@ people:
     - role: "stage manager"
       name: "James Neilson"
       person_id: "51964"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "general manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
+    - role: "company manager"
+      name: "William G Tisdale"
+      person_id: "110655"
     - role: "Stage Manager"
       name: "James Neilson"
       person_id: "51964"
     - role: "Assistant Stage Manager"
       name: "Alan Anderson"
       person_id: "1747"
+    - role: "General Manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
+    - role: "Company Manager"
+      name: "William G Tisdale"
+      person_id: "110655"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -414,21 +432,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William G Tisdale |
-| General Manager | Stanley Gilkey |
-| Press Representative | Richard Maney |
 | Producer | Guthrie McClintic |
-| company manager | William G Tisdale |
-| general manager | Stanley Gilkey |
-| press representative | Richard Maney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Alan Anderson |
+| Company Manager | William G Tisdale |
+| General Manager | Stanley Gilkey |
+| Press Representative | Richard Maney |
 | Stage Manager | James Neilson |
 | assistant stage manager | Alan Anderson |
+| company manager | William G Tisdale |
+| general manager | Stanley Gilkey |
+| press representative | Richard Maney |
 | stage manager | James Neilson |
 
 ## Orchestra

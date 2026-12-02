@@ -754,6 +754,9 @@ people:
       name: "Daniel Rakowski"
       person_id: "21048"
   crew:
+    - role: "general manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
@@ -763,6 +766,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Julie DeVore"
       person_id: "pbp-juliedevore"
+    - role: "Casting"
+      name: "Duncan Stewart"
+      person_id: "25939"
+    - role: "Casting"
+      name: "Benton Whitley"
+      person_id: "9517"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "Company Manager"
+      name: "Carol M. Oune"
+      person_id: "pbp-carolmoune"
+    - role: "Assistant Company Manager"
+      name: "Reeve Pierson"
+      person_id: "91963"
+    - role: "General Press Representative"
+      name: "Print Shop PR"
+      person_id: "pbp-printshoppr"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Press Representative"
+      name: "Nicole Capatasto"
+      person_id: "pbp-nicolecapatasto"
+    - role: "Press Representative"
+      name: "Nancy Alligood"
+      person_id: "pbp-nancyalligood"
+    - role: "Advertising, Marketing & Interactive"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
@@ -772,6 +805,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Charlene Speyerer"
       person_id: "15846"
+    - role: "Casting"
+      name: "StewartWhitley"
+      person_id: "101770"
+    - role: "Assistant Company Manager"
+      name: "Justin Gleiberman"
+      person_id: "pbp-justingleiberman"
+    - role: "Assistant Company Manager"
+      name: "Kaitlin Boland"
+      person_id: "pbp-kaitlinboland"
+    - role: "Assistant Company Manager"
+      name: "Allison Bressi"
+      person_id: "pbp-allisonbressi"
+    - role: "Press Representative"
+      name: "Claire Wojciechowski"
+      person_id: "pbp-clairewojciechowski"
+    - role: "Press Representative"
+      name: "Stacey Abeles"
+      person_id: "pbp-staceyabeles"
   orchestra:
     - instrument: "Keyboards"
       performer: "Brett Rowe"
@@ -1749,25 +1800,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising, Marketing & Interactive | SpotCo |
-| Assistant Company Manager | Allison Bressi, Justin Gleiberman, Kaitlin Boland, Reeve Pierson |
 | Associate Producer | Daniel Rakowski |
-| Casting | Benton Whitley, Duncan Stewart, Pat McCorkle, StewartWhitley |
-| Company Manager | Carol M. Oune |
-| General Press Representative | Print Shop PR |
-| Press Representative | Claire Wojciechowski, Matt Ross, Nancy Alligood, Nicole Capatasto, Stacey Abeles |
 | Producer | ATG Entertainment, Allan S. Gordon/Adam S. Gordon, Barrington Stage Company, Ben Feldman, Bruce Robert Harris and Jack W. Batman, Corey Brunish and Brisa Trinchero, Dennis Grimaldi/Robert Sher/Mary Maggio/Hello Entertainment, Dominick LaRuffa Jr. &amp; Rob Hinderliter, Howard &amp; Janet Kagan, Ken Mahoney/Michael A. Alden/Dale Badway, Kim Schall, Lizbeth Bintz, Margie and Bryan Weingarten, Matt Ross, Michael J. Moritz, Jr., Michael Rubenstein, Neal Rubinstein/Jeremy Handelman, Nigel Lythgoe, Pamela Cooper, Paula Marie Black, Riki Kane Larimer, Severn Partners Entertainment, Stephanie Rosenberg, Terry/Louise/Chris Lingner |
 | associate producer | Daniel Rakowski |
-| general manager | Foresight Theatrical |
 | producer | Bryan Weingarten |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising, Marketing & Interactive | SpotCo |
+| Assistant Company Manager | Allison Bressi, Justin Gleiberman, Kaitlin Boland, Reeve Pierson |
 | Assistant Stage Manager | Charlene Speyerer, Julie DeVore |
+| Casting | Benton Whitley, Duncan Stewart, Pat McCorkle, StewartWhitley |
+| Company Manager | Carol M. Oune |
+| General Press Representative | Print Shop PR |
+| Press Representative | Claire Wojciechowski, Matt Ross, Nancy Alligood, Nicole Capatasto, Stacey Abeles |
 | Production Stage Manager | Bonnie L Becker, Matthew Aaron Stern |
 | Stage Manager | Charlene Speyerer, Scott Rowen |
+| general manager | Foresight Theatrical |
 
 ## Orchestra
 

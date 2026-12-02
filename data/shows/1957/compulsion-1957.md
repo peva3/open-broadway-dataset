@@ -456,6 +456,12 @@ people:
       name: "Michael Myerberg"
       person_id: "79007"
   crew:
+    - role: "general manager"
+      name: "Ben Boyar"
+      person_id: "9147"
+    - role: "assistant to the general manager"
+      name: "Frank Baldwin"
+      person_id: "35203"
     - role: "production stage manager"
       name: "John Paul"
       person_id: "58315"
@@ -477,6 +483,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joseph Beruh"
       person_id: "59423"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -710,11 +722,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Dramatization (Producer's Version) | Meyer Levin |
-| Press Representative | Bob Ullman, Shirley Herz |
 | Producer | Michael Myerberg |
-| assistant to the general manager | Frank Baldwin |
 | assistant to the producer | Robert Thom |
-| general manager | Ben Boyar |
 | producer | Michael Myerberg |
 | producer (co-producer) | Len S Gruenberg |
 
@@ -723,9 +732,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Joseph Beruh, Julian Barry |
+| Press Representative | Bob Ullman, Shirley Herz |
 | Production Stage Manager | John Paul |
 | Stage Manager | Joseph Kapfer |
 | assistant stage manager | Joseph Beruh |
+| assistant to the general manager | Frank Baldwin |
+| general manager | Ben Boyar |
 | production stage manager | John Paul |
 | stage manager | Joseph Kapfer |
 

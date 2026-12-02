@@ -905,9 +905,24 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "assistant company manager"
+      name: "Matthew Shepherd"
+      person_id: "76772"
     - role: "substitute stage manager"
       name: "R Wade Jackson"
       person_id: "90763"
@@ -917,6 +932,18 @@ people:
     - role: "stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "associate general manager"
+      name: "Robert C Strickstein"
+      person_id: "93838"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "company manager"
+      name: "Steven H David"
+      person_id: "101655"
+    - role: "press associate"
+      name: "Susanne Tighe"
+      person_id: "102256"
     - role: "Production Stage Manager"
       name: "Susan Green"
       person_id: "102097"
@@ -929,6 +956,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Heather Cousens"
       person_id: "44851"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "Associate General Manager"
+      name: "Robert C Strickstein"
+      person_id: "93838"
+    - role: "Company Manager"
+      name: "Steven H David"
+      person_id: "101655"
+    - role: "Assistant Company Manager"
+      name: "Matthew Shepard"
+      person_id: "76771"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
@@ -953,6 +1016,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Amy Marsico"
       person_id: "4401"
+    - role: "Assistant Company Manager"
+      name: "Matt Olin"
+      person_id: "pbp-mattolin"
   orchestra:
     - instrument: "percussion"
       performer: "Dave Ratajczak"
@@ -2333,8 +2399,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Endemol Theatre Productions, Richard S Pechter, The John F. Kennedy Center for the Performing Arts |
+| producer | Richard S Pechter |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Matt Olin, Matthew Shepard |
+| Assistant Stage Manager | Amy Marsico, Heather Cousens, Leigh Catlett, Richard Rauscher |
 | Associate General Manager | Robert C Strickstein |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Steven H David |
@@ -2342,9 +2416,12 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations |
 | Marketing Consultant | Margery Singer |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Susanne Tighe |
-| Producer | Endemol Theatre Productions, Richard S Pechter, The John F. Kennedy Center for the Performing Arts |
+| Production Stage Manager | Jane Grey-Jones, Susan Green |
+| Stage Manager | J P Elins, Richard Hester, Rick Steiger |
+| Substitute Stage Manager | Lynda J. Fox, R Wade Jackson, Tracy Crum |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Matthew Shepherd |
+| assistant stage manager | Richard Rauscher |
 | associate general manager | Robert C Strickstein |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Steven H David |
@@ -2352,17 +2429,6 @@ No guest appearances recorded.
 | marketing consultant | Margery Singer |
 | press associate | Susanne Tighe |
 | press representative | Boneau  Bryan Brown |
-| producer | Richard S Pechter |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Amy Marsico, Heather Cousens, Leigh Catlett, Richard Rauscher |
-| Production Stage Manager | Jane Grey-Jones, Susan Green |
-| Stage Manager | J P Elins, Richard Hester, Rick Steiger |
-| Substitute Stage Manager | Lynda J. Fox, R Wade Jackson, Tracy Crum |
-| assistant stage manager | Richard Rauscher |
 | production stage manager | Jane Grey |
 | stage manager | Rick Steiger |
 | substitute stage manager | R Wade Jackson |

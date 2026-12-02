@@ -656,9 +656,21 @@ people:
     - role: "stage manager"
       name: "Irvin Pincus"
       person_id: "48710"
+    - role: "press representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "general manager"
+      name: "Louis Loewenstein"
+      person_id: "69175"
     - role: "Stage Manager"
       name: "Irvin Pincus"
       person_id: "48710"
+    - role: "General Manager"
+      name: "Louis Loewenstein"
+      person_id: "69175"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -879,18 +891,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Louis Loewenstein |
-| Press Representative | Karl N Bernstein |
 | Producer | Vinton Freedley |
-| general manager | Louis Loewenstein |
-| press representative | Karl N Bernstein |
 | producer | Inc. Vinton Freedley |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Louis Loewenstein |
+| Press Representative | Karl N Bernstein |
 | Stage Manager | Irvin Pincus |
+| general manager | Louis Loewenstein |
+| press representative | Karl N Bernstein |
 | stage manager | Irvin Pincus |
 
 ## Orchestra

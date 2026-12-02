@@ -131,9 +131,24 @@ people:
       name: "Morton Gottlieb"
       person_id: "81933"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "company manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "general press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "press representative"
+      name: "Rima Corben"
+      person_id: "93414"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -143,6 +158,27 @@ people:
     - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "General Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Company Manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "General Press Representative"
+      name: "Solters &amp; Roskin, Inc."
+      person_id: "pbp-soltersamproskininc"
+    - role: "General Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "Press Representative"
+      name: "Rima Corben"
+      person_id: "93414"
+    - role: "Press Representative"
+      name: "David LeShay"
+      person_id: "21971"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -299,26 +335,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Ben Rosenberg, Warren Crane |
-| Company Manager | Martin Cohen |
-| General Manager | Ben Rosenberg |
-| General Press Representative | Milly Schoenbaum, Solters &amp; Roskin, Inc. |
-| Press Representative | David LeShay, Rima Corben |
 | Producer | Morton Gottlieb |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Martin Cohen |
-| general manager | Ben Rosenberg |
-| general press representative | Milly Schoenbaum |
-| press representative | Rima Corben |
 | producer | Morton Gottlieb |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Martin Cohen |
+| General Manager | Ben Rosenberg |
+| General Press Representative | Milly Schoenbaum, Solters &amp; Roskin, Inc. |
+| Press Representative | David LeShay, Rima Corben |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | John Handy |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Martin Cohen |
+| general manager | Ben Rosenberg |
+| general press representative | Milly Schoenbaum |
+| press representative | Rima Corben |
 | production stage manager | Warren Crane |
 | stage manager | John Handy |
 

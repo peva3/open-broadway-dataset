@@ -137,9 +137,21 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Harry Nigro"
+      person_id: "44273"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -272,9 +284,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harry Nigro, Harvey B Sabinson, Lee Solters |
 | Producer | Charles Forsyth, Frederick Brisson |
-| press representative | Lee Solters |
 | producer | Charles Forsyth |
 | producer (by arrangement with) | Michael Codron |
 
@@ -282,7 +292,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harry Nigro, Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Ben Janney |
+| press representative | Lee Solters |
 | production stage manager | Ben Janney |
 
 ## Orchestra

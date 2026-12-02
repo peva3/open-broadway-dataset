@@ -225,18 +225,60 @@ people:
       name: "Marcia Roberts"
       person_id: "72183"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "casting"
+      name: "Amy Lieberman"
+      person_id: "4397"
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "production stage manager"
       name: "David O'Brien"
       person_id: "22110"
+    - role: "company manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
     - role: "stage manager"
       name: "Lisa J Snodgrass"
       person_id: "68000"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Lisa J Snodgrass"
       person_id: "68000"
     - role: "Stage Manager"
       name: "Jenny Dewar"
       person_id: "54645"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Amy Lieberman"
+      person_id: "4397"
+    - role: "General Manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -638,30 +680,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Ginger Montel, Marcia Roberts |
-| Casting | Amy Lieberman, Jay Binder |
-| Company Manager | Edward J Nelson |
-| General Manager | Abbie M Strassler |
-| General Press Representative | Bill Evans &amp; Associates |
-| Marketing | The Nancy Richards Group |
-| Press Representative | Jim Randolph |
 | Producer | Center Theatre Group, Emanuel Azenberg, Eric Krebs, Gordon Davidson, Ira Pittelman, Scott Nederlander, ShowOnDemand.com |
-| advertising | Inc. Serino Coyne |
 | associate producer | Marcia Roberts |
-| casting | Amy Lieberman |
-| company manager | Edward J Nelson |
-| general manager | Abbie M Strassler |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Bill Evans +Associates |
 | producer | Ira Pittelman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Amy Lieberman, Jay Binder |
+| Company Manager | Edward J Nelson |
+| General Manager | Abbie M Strassler |
+| General Press Representative | Bill Evans &amp; Associates |
+| Marketing | The Nancy Richards Group |
+| Press Representative | Jim Randolph |
 | Production Stage Manager | Lisa J Snodgrass |
 | Stage Manager | Jenny Dewar |
+| advertising | Inc. Serino Coyne |
+| casting | Amy Lieberman |
+| company manager | Edward J Nelson |
+| general manager | Abbie M Strassler |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Bill Evans +Associates |
 | production stage manager | David O'Brien |
 | stage manager | Lisa J Snodgrass |
 

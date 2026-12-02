@@ -198,6 +198,18 @@ people:
       name: "Leland Hayward"
       person_id: "65886"
   crew:
+    - role: "company manager"
+      name: "Abe Cohen"
+      person_id: "555"
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "press assistant"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "stage manager"
       name: "Hugh Rennie"
       person_id: "47727"
@@ -210,6 +222,21 @@ people:
     - role: "Stage Manager"
       name: "Hugh Rennie"
       person_id: "47727"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Abe Cohen"
+      person_id: "555"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "Press Assistant"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -446,23 +473,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Abe Cohen |
-| General Manager | Herman Bernstein |
-| Press Assistant | Betty Lee Hunt |
-| Press Representative | Abner D Klipstein, Leo Freedman |
 | Producer | Leland Hayward |
-| company manager | Abe Cohen |
-| general manager | Herman Bernstein |
-| press assistant | Betty Lee Hunt |
-| press representative | Abner D Klipstein |
 | producer | Leland Hayward |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Abe Cohen |
+| General Manager | Herman Bernstein |
+| Press Assistant | Betty Lee Hunt |
+| Press Representative | Abner D Klipstein, Leo Freedman |
 | Production Stage Manager | Walter Wagner |
 | Stage Manager | Hugh Rennie |
+| company manager | Abe Cohen |
+| general manager | Herman Bernstein |
+| press assistant | Betty Lee Hunt |
+| press representative | Abner D Klipstein |
 | production stage manager | Walter Wagner |
 | stage manager | Hugh Rennie |
 

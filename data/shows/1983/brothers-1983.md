@@ -138,18 +138,60 @@ people:
       name: "Noel Pearson"
       person_id: "85104"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
     - role: "production stage manager"
       name: "Bethe Ward"
       person_id: "10365"
     - role: "assistant stage manager"
       name: "Hugh O'Connor"
       person_id: "47721"
+    - role: "press representative"
+      name: "Robert Larkin"
+      person_id: "94390"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "company manager"
+      name: "Steven H David"
+      person_id: "101655"
     - role: "Production Stage Manager"
       name: "Bethe Ward"
       person_id: "10365"
     - role: "Assistant Stage Manager"
       name: "Hugh O'Connor"
       person_id: "47721"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Joseph P. Harris Associates"
+      person_id: "pbp-josephpharrisassociates"
+    - role: "Company Manager"
+      name: "Steven H David"
+      person_id: "101655"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Press Representative"
+      name: "Robert Larkin"
+      person_id: "94390"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -282,19 +324,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Barry Moss, Julie Hughes |
-| Company Manager | Steven H David |
-| General Manager | Joseph P. Harris Associates |
-| General Press Representative | Seymour Krawitz |
-| Press Representative | Patricia Krawitz, Robert Larkin |
 | Producer | Noel Pearson |
-| advertising | Ash  LeDonne |
-| casting | Barry Moss |
-| company manager | Steven H David |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Seymour Krawitz |
-| press representative | Robert Larkin |
 | producer | Noel Pearson |
 | producer (in association with) | Orion Television Inc |
 
@@ -302,9 +332,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Hugh O'Connor |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Steven H David |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Patricia Krawitz, Robert Larkin |
 | Production Stage Manager | Bethe Ward |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Hugh O'Connor |
+| casting | Barry Moss |
+| company manager | Steven H David |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Seymour Krawitz |
+| press representative | Robert Larkin |
 | production stage manager | Bethe Ward |
 
 ## Orchestra

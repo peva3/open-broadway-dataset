@@ -110,12 +110,24 @@ people:
       name: "Charles Hopkins"
       person_id: "82668"
   crew:
+    - role: "press representative"
+      name: "Frank J Wilstach"
+      person_id: "35604"
     - role: "stage manager"
       name: "Guy Standing Jr."
       person_id: "42381"
+    - role: "company manager"
+      name: "JA Curtis"
+      person_id: "49847"
     - role: "Stage Manager"
       name: "Guy Standing Jr."
       person_id: "42381"
+    - role: "Company Manager"
+      name: "J Archer Curtis"
+      person_id: "49255"
+    - role: "Press Representative"
+      name: "Frank J Wilstach"
+      person_id: "35604"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -244,18 +256,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | J Archer Curtis |
-| Press Representative | Frank J Wilstach |
 | Producer | Charles Hopkins |
-| company manager | JA Curtis |
-| press representative | Frank J Wilstach |
 | producer | Charles Hopkins |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | J Archer Curtis |
+| Press Representative | Frank J Wilstach |
 | Stage Manager | Guy Standing Jr. |
+| company manager | JA Curtis |
+| press representative | Frank J Wilstach |
 | stage manager | Guy Standing Jr. |
 
 ## Orchestra

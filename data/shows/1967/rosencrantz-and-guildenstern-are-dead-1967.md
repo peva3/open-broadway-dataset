@@ -404,12 +404,27 @@ people:
     - role: "stage manager"
       name: "Andre St John"
       person_id: "4556"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "assistant stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "company manager"
+      name: "Richard Osorio"
+      person_id: "93028"
     - role: "Production Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -419,9 +434,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Richard Osorio"
+      person_id: "93028"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Robert Larkin"
+      person_id: "94390"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
+    - role: "Company Manager"
+      name: "Hugh McGauley"
+      person_id: "47708"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -820,20 +868,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
 | Associate Producer | Samuel Liff |
-| Casting | Michael Shurtleff |
-| Company Manager | Hugh McGauley, Richard Osorio |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Harvey B Sabinson, Lee Solters, Leo Stern, Robert Larkin |
 | Producer | David Merrick Arts Foundation |
-| advertising | Fred Golden |
 | associate producer | Samuel Liff |
-| casting | Michael Shurtleff |
-| company manager | Richard Osorio |
-| general manager | Jack Schlissel |
-| press representative | Leo Stern |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -841,10 +878,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | John Handy |
+| Casting | Michael Shurtleff |
+| Company Manager | Hugh McGauley, Richard Osorio |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Harvey B Sabinson, Lee Solters, Leo Stern, Robert Larkin |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | Andre St John, Charles Blackwell |
+| advertising | Fred Golden |
 | assistant stage manager | John Handy |
+| casting | Michael Shurtleff |
+| company manager | Richard Osorio |
+| general manager | Jack Schlissel |
+| press representative | Leo Stern |
 | production stage manager | Mitchell Erickson |
 | stage manager | Andre St John |
 

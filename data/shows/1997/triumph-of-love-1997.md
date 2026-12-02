@@ -376,18 +376,39 @@ people:
       name: "Yale Repertory Theatre"
       person_id: "112215"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press associate"
+      name: "Andy Shearer"
+      person_id: "4905"
     - role: "production stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "assistant stage manager"
       name: "Cori Gardner"
       person_id: "19757"
+    - role: "company manager"
+      name: "David Auster"
+      person_id: "21510"
     - role: "stage manager"
       name: "Gary Mickelson"
       person_id: "37743"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "assistant company manager"
+      name: "Laura Janik Cronin"
+      person_id: "64938"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -400,6 +421,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cori Gardner"
       person_id: "19757"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Andy Shearer"
+      person_id: "4905"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "woodwind"
       performer: "Chuck Wilson"
@@ -811,23 +862,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Charles Kelman Productions, Inc., Marc Routh |
-| Casting | Jay Binder |
-| Company Manager | David Auster |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
 | Original Producer | Center Stage, Yale Repertory Theatre |
-| Press Representative | Amy Jacobs, Andy Shearer, Chris Boneau, Jackie Green, John Barlow |
 | Producer | Jujamcyn Theaters, Margo Lion, Metropolitan Entertainment Group |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Laura Janik Cronin |
 | associate producer | Marc Routh |
-| casting | Jay Binder |
-| company manager | David Auster |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press associate | Andy Shearer |
-| press representative | Boneau  Bryan Brown |
 | producer | Margo Lion |
 | producer (in association with) | Yale Repertory Theatre |
 
@@ -835,11 +873,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Cori Gardner |
+| Casting | Jay Binder |
+| Company Manager | David Auster |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Amy Jacobs, Andy Shearer, Chris Boneau, Jackie Green, John Barlow |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Gary Mickelson |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Laura Janik Cronin |
 | assistant stage manager | Cori Gardner |
+| casting | Jay Binder |
+| company manager | David Auster |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press associate | Andy Shearer |
+| press representative | Boneau  Bryan Brown |
 | production manager | Peter Fulbright |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Gary Mickelson |

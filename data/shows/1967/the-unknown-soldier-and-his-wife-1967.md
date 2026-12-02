@@ -254,15 +254,27 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "stage manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
     - role: "Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
   orchestra:
     - instrument: "Percussion"
       performer: "Irwin Farberman"
@@ -433,20 +445,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Hildy Parks |
-| General Manager | Roy A Somlyo |
-| Press Representative | James D Proctor |
 | Producer | Alexander H Cohen |
 | associate producer | Hildy Parks |
-| general manager | Roy A Somlyo |
-| press representative | James D Proctor |
 | producer | Alexander H Cohen |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Roy A Somlyo |
+| Press Representative | James D Proctor |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Robert L Borod |
+| general manager | Roy A Somlyo |
+| press representative | James D Proctor |
 | production stage manager | Ben Janney |
 | stage manager | Robert L Borod |
 

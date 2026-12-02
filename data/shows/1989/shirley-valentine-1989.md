@@ -99,18 +99,36 @@ people:
       name: "Bob Swash"
       person_id: "12164"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Jeff Lee"
       person_id: "54195"
     - role: "stage manager"
       name: "Michael McEowen"
       person_id: "78964"
+    - role: "general press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Jeff Lee"
       person_id: "54195"
     - role: "Stage Manager"
       name: "Michael McEowen"
       person_id: "78964"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -564,21 +582,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Philip+Rinaldi+Publicity |
 | Producer | Bob Swash, LW Entertainment |
-| advertising | Inc. Serino Coyne |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Philip+Rinaldi+Publicity |
 | producer | Bob Swash |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Philip+Rinaldi+Publicity |
 | Production Stage Manager | Jeff Lee |
 | Stage Manager | Michael McEowen |
+| advertising | Inc. Serino Coyne |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Jeff Lee |
 | stage manager | Michael McEowen |
 

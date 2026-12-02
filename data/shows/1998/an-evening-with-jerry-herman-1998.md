@@ -145,18 +145,51 @@ people:
       name: "The Coconut Grove Playhouse"
       person_id: "pbp-thecoconutgroveplayhouse"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Cromarty and Company"
+      person_id: "20059"
     - role: "production stage manager"
       name: "Jim Semmelman"
       person_id: "55554"
     - role: "stage manager"
       name: "Marci Glotzer"
       person_id: "72140"
+    - role: "company manager"
+      name: "Rick Shulman"
+      person_id: "93357"
     - role: "Production Stage Manager"
       name: "Jim Semmelman"
       person_id: "55554"
     - role: "Stage Manager"
       name: "Marci Glotzer"
       person_id: "72140"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "Rick Shulman"
+      person_id: "93357"
+    - role: "General Press Representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Press Representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Press Representative"
+      name: "Alice C. Herrick"
+      person_id: "pbp-alicecherrick"
+    - role: "Press Representative"
+      name: "Dan Swartz"
+      person_id: "20755"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra:
     - instrument: "bass"
       performer: "Jared Egan"
@@ -343,17 +376,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Company Manager | Rick Shulman |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Peter Cromarty |
 | Original Producer | The Coconut Grove Playhouse |
-| Press Representative | Alice C. Herrick, Dan Swartz, Peter Cromarty |
 | Producer | Jon Wilner, Manny Kladitis |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Rick Shulman |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Cromarty and Company |
 | producer | Jon Wilner |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Magicworks Entertainment |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -362,8 +386,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Rick Shulman |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Peter Cromarty |
+| Press Representative | Alice C. Herrick, Dan Swartz, Peter Cromarty |
 | Production Stage Manager | Jim Semmelman |
 | Stage Manager | Marci Glotzer |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Rick Shulman |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Cromarty and Company |
 | production stage manager | Jim Semmelman |
 | stage manager | Marci Glotzer |
 

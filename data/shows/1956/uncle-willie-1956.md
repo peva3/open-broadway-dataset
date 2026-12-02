@@ -174,15 +174,30 @@ people:
     - role: "production stage manager"
       name: "Andy Anderson"
       person_id: "4854"
+    - role: "general manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
     - role: "stage manager"
       name: "Kenneth Paine"
       person_id: "63415"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "Production Stage Manager"
       name: "Andy Anderson"
       person_id: "4854"
     - role: "Stage Manager"
       name: "Kenneth Paine"
       person_id: "63415"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -322,11 +337,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Ben A Boyar |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | Albert Lewis, Samuel Schulman |
-| general manager | Ben A Boyar |
-| press representative | Nat Dorfman |
 | producer | Samuel Schulman |
 | producer (in association with) | I B Joselow |
 
@@ -334,8 +345,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ben A Boyar |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Production Stage Manager | Andy Anderson |
 | Stage Manager | Kenneth Paine |
+| general manager | Ben A Boyar |
+| press representative | Nat Dorfman |
 | production stage manager | Andy Anderson |
 | stage manager | Kenneth Paine |
 

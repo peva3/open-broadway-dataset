@@ -183,6 +183,9 @@ people:
     - role: "assistant stage manager"
       name: "Hayden Rorke"
       person_id: "44673"
+    - role: "company manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
@@ -192,6 +195,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Hayden Rorke"
       person_id: "44673"
+    - role: "Company Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "Assistant Stage Manager"
       name: "Philip Foster"
       person_id: "89716"
@@ -341,9 +347,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Herman Bernstein |
 | Producer | The Theatre Guild |
-| company manager | Herman Bernstein |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -351,8 +355,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Hayden Rorke, Philip Foster |
+| Company Manager | Herman Bernstein |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Hayden Rorke |
+| company manager | Herman Bernstein |
 | stage manager | Karl Nielsen |
 
 ## Orchestra

@@ -52,6 +52,15 @@ people:
     - role: "Stage Manager"
       name: "Gerald O'Brien"
       person_id: "39920"
+    - role: "Company Manager"
+      name: "Edward A Blatt"
+      person_id: "27635"
+    - role: "Press Representative"
+      name: "Joseph G Lustig"
+      person_id: "59606"
+    - role: "Press Representative"
+      name: "Harriette M. Kahrs"
+      person_id: "pbp-harriettemkahrs"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -176,8 +185,6 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward A Blatt |
-| Press Representative | Harriette M. Kahrs, Joseph G Lustig |
 | Producer | Bowden, Barr and Bullock |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -185,6 +192,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward A Blatt |
+| Press Representative | Harriette M. Kahrs, Joseph G Lustig |
 | Stage Manager | Gerald O'Brien |
 
 ## Orchestra

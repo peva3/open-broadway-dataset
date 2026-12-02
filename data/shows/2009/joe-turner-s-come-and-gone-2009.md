@@ -356,9 +356,21 @@ people:
       name: "Yale Repertory Theatre"
       person_id: "112215"
   crew:
+    - role: "general manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "press associate"
+      name: "Barbara Carroll"
+      person_id: "8167"
     - role: "production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "associate general manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "company manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
     - role: "assistant stage manager"
       name: "Michael P Zaleski"
       person_id: "79040"
@@ -368,6 +380,12 @@ people:
     - role: "associate production manager"
       name: "Paul Smithyman"
       person_id: "87999"
+    - role: "general press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -380,6 +398,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael P Zaleski"
       person_id: "79040"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "LCT Associate General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "LCT Press Associate"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -737,33 +773,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Matthew Markoff |
-| LCT Associate General Manager | Jessica Niebanck |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi |
-| LCT Press Associate | Barbara Carroll |
 | Original Producer | Yale Repertory Theatre |
 | Producer | Lincoln Center Theater |
-| advertising | Inc. Serino Coyne |
-| associate general manager | Jessica Niebanck |
-| company manager | Matthew Markoff |
-| general manager | Adam Siegel |
-| general press representative | Philip+Rinaldi+Publicity |
-| press associate | Barbara Carroll |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Michael P Zaleski |
+| Company Manager | Matthew Markoff |
+| LCT Associate General Manager | Jessica Niebanck |
 | LCT Associate Production Manager | Paul Smithyman |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Press Associate | Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Narda Alcorn |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Michael P Zaleski |
+| associate general manager | Jessica Niebanck |
 | associate production manager | Paul Smithyman |
+| company manager | Matthew Markoff |
+| general manager | Adam Siegel |
+| general press representative | Philip+Rinaldi+Publicity |
+| press associate | Barbara Carroll |
 | production manager | Jeff Hamlin |
 | stage manager | Narda Alcorn |
 

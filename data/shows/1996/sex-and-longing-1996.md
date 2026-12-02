@@ -244,6 +244,18 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "general press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "company manager"
+      name: "Rheba Flegelman"
+      person_id: "92363"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "assistant stage manager"
       name: "Hare"
       person_id: "112063"
@@ -259,6 +271,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bob E Gasper"
       person_id: "11978"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Assistant General Manager"
+      name: "Andrew Flatt"
+      person_id: "4698"
+    - role: "Company Manager"
+      name: "Rheba Flegelman"
+      person_id: "92363"
+    - role: "Associate Company Manager"
+      name: "Maia Yee"
+      person_id: "pbp-maiayee"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -480,28 +510,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Assistant General Manager | Andrew Flatt |
-| Associate Company Manager | Maia Yee |
-| Company Manager | Rheba Flegelman |
-| General Press Representative | Philip+Rinaldi+Publicity |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| company manager | Rheba Flegelman |
-| general press representative | Philip+Rinaldi+Publicity |
-| lct general manager | Steven C Callahan |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant General Manager | Andrew Flatt |
 | Assistant Stage Manager | Bob E Gasper, Wm. Hare |
+| Associate Company Manager | Maia Yee |
+| Company Manager | Rheba Flegelman |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| LCT General Manager | Steven C Callahan |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Dianne Trulock |
+| advertising | Russek Advertising |
 | assistant stage manager | Hare |
+| company manager | Rheba Flegelman |
+| general press representative | Philip+Rinaldi+Publicity |
+| lct general manager | Steven C Callahan |
 | lct production manager | Jeff Hamlin |
 | stage manager | Dianne Trulock |
 

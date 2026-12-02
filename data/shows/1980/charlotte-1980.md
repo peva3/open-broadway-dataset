@@ -98,18 +98,51 @@ people:
       name: "Marc Howard"
       person_id: "72009"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "assistant company manager"
+      name: "Barbara Laney"
+      person_id: "8282"
+    - role: "general manager"
+      name: "Ltd. Grq Productions"
+      person_id: "37419"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Mitch Erickson"
       person_id: "81165"
     - role: "stage manager"
       name: "Timothy Farmer"
       person_id: "105053"
+    - role: "press representative"
+      name: "William Schelble"
+      person_id: "111459"
     - role: "Production Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "Stage Manager"
       name: "Timothy Farmer"
       person_id: "105053"
+    - role: "General Manager"
+      name: "GRQ Productions, Ltd."
+      person_id: "pbp-grqproductionsltd"
+    - role: "General Manager"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Assistant Company Manager"
+      name: "Barbara Laney"
+      person_id: "8282"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -237,17 +270,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Assistant Company Manager | Barbara Laney |
-| General Manager | GRQ Productions, Ltd., Manny Kladitis |
-| General Press Representative | Merle Debuskey |
-| Press Representative | William Schelble |
 | Producer | Eugene V Wolsk, Marc Howard |
-| advertising | Ash  LeDonne |
-| assistant company manager | Barbara Laney |
-| general manager | Ltd. Grq Productions |
-| general press representative | Merle Debuskey |
-| press representative | William Schelble |
 | producer | Eugene V Wolsk |
 | producer (in association with) | Marlene Mancini |
 
@@ -255,8 +278,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant Company Manager | Barbara Laney |
+| General Manager | GRQ Productions, Ltd., Manny Kladitis |
+| General Press Representative | Merle Debuskey |
+| Press Representative | William Schelble |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | Timothy Farmer |
+| advertising | Ash  LeDonne |
+| assistant company manager | Barbara Laney |
+| general manager | Ltd. Grq Productions |
+| general press representative | Merle Debuskey |
+| press representative | William Schelble |
 | production stage manager | Mitch Erickson |
 | stage manager | Timothy Farmer |
 

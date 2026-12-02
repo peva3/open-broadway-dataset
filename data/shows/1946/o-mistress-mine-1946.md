@@ -122,9 +122,15 @@ people:
       name: "John C Wilson"
       person_id: "57054"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
     - role: "stage manager"
       name: "Charva Chester"
       person_id: "17421"
+    - role: "company manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
     - role: "production manager"
       name: "Martin Manulis"
       person_id: "75312"
@@ -137,6 +143,12 @@ people:
     - role: "Stage Manager"
       name: "Charles Bowden"
       person_id: "15994"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -278,19 +290,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Lawrence Farrell |
-| General Manager | C Edwin Knill |
 | Producer | John C Wilson, The Theatre Guild |
-| company manager | Lawrence Farrell |
-| general manager | C Edwin Knill |
 | producer | John C Wilson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lawrence Farrell |
+| General Manager | C Edwin Knill |
 | Production Manager | Martin Manulis |
 | Stage Manager | Charles Bowden, Charva Chester |
+| company manager | Lawrence Farrell |
+| general manager | C Edwin Knill |
 | production manager | Martin Manulis |
 | stage manager | Charva Chester |
 

@@ -463,12 +463,30 @@ people:
       name: "Donald K Donald"
       person_id: "24288"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Albert Tavares"
+      person_id: "2260"
     - role: "stage manager"
       name: "Amy Pell"
       person_id: "4416"
+    - role: "company manager"
+      name: "Marion Finkler"
+      person_id: "74047"
     - role: "production stage manager"
       name: "Peggy Peterson"
       person_id: "88659"
+    - role: "press associate"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Production Stage Manager"
       name: "Peggy Peterson"
       person_id: "88659"
@@ -478,6 +496,24 @@ people:
     - role: "Stage Manager"
       name: "Amy Pell"
       person_id: "4416"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "Casting"
+      name: "Albert Tavares"
+      person_id: "2260"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Company Manager"
+      name: "Marion Finkler"
+      person_id: "74047"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra:
     - instrument: "Piano"
       performer: "Lawrence Yurman"
@@ -694,26 +730,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Albert Tavares, Johnson Liff Associates |
-| Company Manager | Marion Finkler |
-| General Manager | Ralph Roseman |
-| General Press Representative | Shirley Herz |
 | Producer | Donald K Donald, Empire State Institute for the Performing Arts, Jon Silverman Associates, Ltd., The John F. Kennedy Center for the Performing Arts |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Albert Tavares |
-| company manager | Marion Finkler |
-| general manager | Ralph Roseman |
-| general press representative | Shirley+Herz+Associates |
-| press associate | Pete Sanders |
 | producer | Donald K Donald |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Albert Tavares, Johnson Liff Associates |
+| Company Manager | Marion Finkler |
+| General Manager | Ralph Roseman |
+| General Press Representative | Shirley Herz |
 | Production Stage Manager | Peggy Peterson |
 | Stage Manager | Amy Pell, Franklin Keysar |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Albert Tavares |
+| company manager | Marion Finkler |
+| general manager | Ralph Roseman |
+| general press representative | Shirley+Herz+Associates |
+| press associate | Pete Sanders |
 | production stage manager | Peggy Peterson |
 | stage manager | Amy Pell |
 

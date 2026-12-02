@@ -832,9 +832,30 @@ people:
       name: "Tisch/Avnet Financial"
       person_id: "pbp-tischavnetfinancial"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "press associate"
+      name: "Aaron Meier"
+      person_id: "491"
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Edward Nelson"
+      person_id: "28171"
+    - role: "assistant company manager"
+      name: "Justin Sweeney"
+      person_id: "61603"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -853,6 +874,33 @@ people:
     - role: "Stage Manager"
       name: "Rachel Wolff"
       person_id: "90886"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Company Manager"
+      name: "Elie Landau"
+      person_id: "29318"
+    - role: "Assistant Company Manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Mahlon Kruse"
       person_id: "71668"
@@ -871,6 +919,15 @@ people:
     - role: "Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "Associate Company Manager"
+      name: "Katharine Croke"
+      person_id: "pbp-katharinecroke"
+    - role: "Assistant Company Manager"
+      name: "Justin Sweeney"
+      person_id: "61603"
   orchestra:
     - instrument: "trumpet"
       performer: "Anthony Gorruso"
@@ -2947,32 +3004,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Justin Sweeney, Nathan Gehan |
-| Associate Company Manager | Katharine Croke |
 | Associate Producer | Randi Grossman, Tisch/Avnet Financial |
-| Casting | The TRC Company |
-| Company Manager | Edward J Nelson, Elie Landau |
-| Marketing | HHC Marketing |
-| Press Representative | Aaron Meier, Adrian Bryan Brown, Aperture Public Relations, Jackie Green |
 | Producer | Allan S. Gordon, Arielle Tepper, Bob Boyett, Clear Channel Entertainment, Elan McAllister, GRS Associates, Independent Presenters Network, JAM Theatricals, Lawrence Horowitz, Ostar Productions, Roy Furman, Stephanie P McClelland, TGA Entertainment, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Justin Sweeney |
 | associate producer | Randi Grossman |
-| casting | Tara Rubin Casting |
-| company manager | Edward Nelson |
-| general manager | Ltd. 101 Productions |
-| press associate | Aaron Meier |
-| press representative | Boneau  Bryan Brown |
 | producer | JAM Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Justin Sweeney, Nathan Gehan |
+| Associate Company Manager | Katharine Croke |
+| Casting | The TRC Company |
+| Company Manager | Edward J Nelson, Elie Landau |
+| Marketing | HHC Marketing |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Aperture Public Relations, Jackie Green |
 | Production Manager | Aurora Productions, Gene O'Donovan |
 | Production Stage Manager | Frank Lombardi, Mahlon Kruse, Peter Lawrence |
 | Stage Manager | Allison A Lee, Chad Lewis, Jim Woolley, Kenneth J McGee, Mahlon Kruse, Rachel Wolff, Sheri K. Turner |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Justin Sweeney |
+| casting | Tara Rubin Casting |
+| company manager | Edward Nelson |
+| general manager | Ltd. 101 Productions |
+| press associate | Aaron Meier |
+| press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 
 ## Orchestra

@@ -212,6 +212,27 @@ people:
     - role: "Stage Manager"
       name: "Kate Croasdale"
       person_id: "pbp-katecroasdale"
+    - role: "Company Manager"
+      name: "Katie Pope"
+      person_id: "62773"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -527,17 +548,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
 | Co-Producer | Audible, Brian Anthony Moreland, Dunetz Restieri Productions, Gavin Kalin Productions, Glass Half Full Productions, Jacob Langfelder, Jane and Mark Wilf, LFG Theatrical, Morwin Schmookler, Roth-Manella Productions, SLSM Theatricals, Salman Vienn Al-Rashid Friends, Teresa Tsai |
-| Company Manager | Katie Pope |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Alana Karpoff, Briana Sanchez, Rick Miramontez |
 | Producer | ATG Entertainment, Benjamin Lowy Productions, Nine Stories, Seaview, The Public Theater |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Company Manager | Katie Pope |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Alana Karpoff, Briana Sanchez, Rick Miramontez |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Kate Croasdale |
 

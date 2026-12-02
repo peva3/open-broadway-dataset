@@ -91,18 +91,54 @@ people:
       name: "Nine O'Clock Theatre"
       person_id: "84997"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "production stage manager"
       name: "Jake Hamilton"
       person_id: "51093"
+    - role: "press representative"
+      name: "Midori Tsuji"
+      person_id: "79523"
     - role: "stage manager"
       name: "Paul Maloney"
       person_id: "87807"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "company manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
     - role: "Production Stage Manager"
       name: "Jake Hamilton"
       person_id: "51093"
     - role: "Stage Manager"
       name: "Paul Maloney"
       person_id: "87807"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Company Manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
+    - role: "General Press Representative"
+      name: "Bill Doll &amp; Company, Inc."
+      person_id: "pbp-billdollampcompanyinc"
+    - role: "Press Representative"
+      name: "Midori Tsuji"
+      person_id: "79523"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Press Representative"
+      name: "Virginia Holden"
+      person_id: "107902"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -236,21 +272,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
 | Associate Producer | Sidney Lanier |
-| Company Manager | Seymour Herscher |
-| General Manager | Roy A Somlyo |
-| General Press Representative | Bill Doll &amp; Company, Inc. |
 | Original Producer | Nine O'Clock Theatre |
-| Press Representative | Midori Tsuji, Ted Goldsmith, Virginia Holden |
 | Producer | Alexander H Cohen |
-| advertising | Ingram Ash |
 | assistant to the producer | Davina Crawford |
 | associate producer | Sidney Lanier |
-| company manager | Seymour Herscher |
-| general manager | Roy A Somlyo |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Midori Tsuji |
 | producer | Alexander H Cohen |
 | producer (original producer) | Nine O'Clock Theatre |
 
@@ -258,8 +284,18 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| General Press Representative | Bill Doll &amp; Company, Inc. |
+| Press Representative | Midori Tsuji, Ted Goldsmith, Virginia Holden |
 | Production Stage Manager | Jake Hamilton |
 | Stage Manager | Paul Maloney |
+| advertising | Ingram Ash |
+| company manager | Seymour Herscher |
+| general manager | Roy A Somlyo |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Midori Tsuji |
 | production stage manager | Jake Hamilton |
 | stage manager | Paul Maloney |
 

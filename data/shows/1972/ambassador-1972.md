@@ -586,12 +586,24 @@ people:
     - role: "stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "press representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "Stage Manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "Company Manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Representative"
+      name: "Timothy A. Burke"
+      person_id: "pbp-timothyaburke"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -800,19 +812,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Dan Rodden |
-| Company Manager | Malcolm Allen |
-| Press Representative | Reginald Denenholz, Timothy A. Burke |
 | Producer | Gene Dingenary, Miranda D'Ancona, Nancy Levering |
 | associate producer | Dan Rodden |
-| press representative | Reginald Denenholz |
 | producer | Nancy Levering |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Malcolm Allen |
+| Press Representative | Reginald Denenholz, Timothy A. Burke |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Mary Porter Hall |
+| press representative | Reginald Denenholz |
 | production stage manager | Alan Hall |
 | stage manager | Mary Porter Hall |
 

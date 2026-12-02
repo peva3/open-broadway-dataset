@@ -263,12 +263,30 @@ people:
     - role: "assistant stage manager"
       name: "Amy Ehrenberg"
       person_id: "4358"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "general manager"
+      name: "Carl Pasbjerg"
+      person_id: "14356"
     - role: "production stage manager"
       name: "Erica Schwartz"
       person_id: "31308"
+    - role: "company manager"
+      name: "Erich Hamner"
+      person_id: "31318"
+    - role: "nysf casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
     - role: "stage manager"
       name: "Sally Jacobs"
       person_id: "97939"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Erica Schwartz"
       person_id: "31308"
@@ -278,6 +296,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Amy Ehrenberg"
       person_id: "4358"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "General Manager"
+      name: "Carl Pasbjerg"
+      person_id: "14356"
+    - role: "Company Manager"
+      name: "Erich Hamner"
+      person_id: "31318"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Andy Shearer"
+      person_id: "4905"
+    - role: "Marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Chariman, The Shubert Organization"
       performer: "Gerald Schoenfeld"
@@ -589,22 +646,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Heidi Griffiths, Jordan Thaler, Pat McCorkle |
-| Company Manager | Erich Hamner |
-| General Manager | Carl Pasbjerg, Marvin A. Krauss Associates, Niko Companies, Ltd. |
-| General Press Representative | Barlow Hartman |
-| Marketing | The Karpel Group |
-| Press Representative | Andy Shearer, John Barlow, Michael Hartman |
 | Producer | ABC, Inc., Roger Berlind, Scott Rudin, Spring Sirkin, The Shubert Organization |
 | The Public Theater Producer | George C Wolfe |
 | Williamstown Theatre Festival Producer | Michael Ritchie |
-| advertising | Inc. Serino Coyne |
-| casting | Pat McCorkle |
-| company manager | Erich Hamner |
-| general manager | Carl Pasbjerg |
-| nysf casting | Jordan Thaler |
-| press representative | Barlow Hartman Public Relations |
 | producer | Spring Sirkin |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -612,10 +656,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Amy Ehrenberg |
+| Casting | Heidi Griffiths, Jordan Thaler, Pat McCorkle |
+| Company Manager | Erich Hamner |
+| General Manager | Carl Pasbjerg, Marvin A. Krauss Associates, Niko Companies, Ltd. |
+| General Press Representative | Barlow Hartman |
+| Marketing | The Karpel Group |
+| Press Representative | Andy Shearer, John Barlow, Michael Hartman |
 | Production Stage Manager | Erica Schwartz |
 | Stage Manager | Sally Jacobs |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Amy Ehrenberg |
+| casting | Pat McCorkle |
+| company manager | Erich Hamner |
+| general manager | Carl Pasbjerg |
+| nysf casting | Jordan Thaler |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Erica Schwartz |
 | stage manager | Sally Jacobs |
 

@@ -324,6 +324,12 @@ people:
       name: "Lawryn Lacroix"
       person_id: "pbp-lawrynlacroix"
   crew:
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Peter Van Dam"
+      person_id: "pbp-petervandam"
     - role: "Production Stage Manager"
       name: "Cynthia Cahill"
       person_id: "20184"
@@ -336,6 +342,42 @@ people:
     - role: "Production Props Supervisor"
       name: "Denise J. Grillo"
       person_id: "pbp-denisejgrillo"
+    - role: "General Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "Associate General Manager"
+      name: "Lisa Jaeger"
+      person_id: "pbp-lisajaeger"
+    - role: "Company Manager"
+      name: "Michelle Tamagawa"
+      person_id: "pbp-michelletamagawa"
+    - role: "Associate Company Manager"
+      name: "Anabel Franklin"
+      person_id: "pbp-anabelfranklin"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Kendall Edwards"
+      person_id: "pbp-kendalledwards"
+    - role: "Press Representative"
+      name: "Ellie Detweiler"
+      person_id: "pbp-elliedetweiler"
+    - role: "Press Representative"
+      name: "Bailey Everett"
+      person_id: "pbp-baileyeverett"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
   orchestra:
     - instrument: "Drums"
       performer: "Spencer Cohen"
@@ -757,24 +799,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Anabel Franklin |
-| Associate General Manager | Lisa Jaeger |
-| Casting | Peter Van Dam, The TRC Company |
 | Co-Producer | 42nd.Club/Aligned Theatricals, Audible, Barbara Chiodo/Adam Cohen, Brian Hedden, Craig Balsam/Richard Batchelder, Cue to Cue Productions, Douglas Denoff, GFOUR Productions, Hornos • Moellenberg, James Bolosh/Hillary Wyatt, James L Nederlander, James L. Walker, Jr., Jane Bergère/Willette and Manny Klausner, John Gore Organization, KFRJ Productions, Ken and Janet Schur, LLPR Productions/Patinogal, Lang Entertainment Group, Lawryn Lacroix, Marvin S. Rosen, Mary Maggio/Janet Rosen, Masquerade Partners, Merrie L. Davis/Tony Spinosa, Noah Eisenberg/Sue Drew, Robin Gorman Newman/Laurence Padgett Productions, Roy Furman, Stanley S. Shuman, The Broadway Investor’s Club/Eastern Standard Time, Thomas Swayne, Winkler &amp; Smalberg |
-| Company Manager | Michelle Tamagawa |
-| Digital Marketing | SINE Digital |
-| General Manager | Kate Egan |
-| General Press Representative | DKC/O&amp;M |
-| Marketing | SpotCo |
-| Press Representative | Bailey Everett, Ellie Detweiler, Kendall Edwards, Rick Miramontez |
 | Producer | Lia Vollack Productions, Sonia Friedman Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Dack Justiz |
+| Associate Company Manager | Anabel Franklin |
+| Associate General Manager | Lisa Jaeger |
+| Casting | Peter Van Dam, The TRC Company |
+| Company Manager | Michelle Tamagawa |
+| Digital Marketing | SINE Digital |
+| General Manager | Kate Egan |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | SpotCo |
+| Press Representative | Bailey Everett, Ellie Detweiler, Kendall Edwards, Rick Miramontez |
 | Production Props Supervisor | Denise J. Grillo |
 | Production Stage Manager | Cynthia Cahill |
 | Stage Manager | Amanda Michaels |

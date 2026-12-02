@@ -91,15 +91,45 @@ people:
       name: "Mike Wise"
       person_id: "79656"
   crew:
+    - role: "assistant general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
     - role: "production stage manager"
       name: "David Clive"
       person_id: "21622"
     - role: "assistant stage manager"
       name: "Janyce Ann Wagner"
       person_id: "53047"
+    - role: "company manager"
+      name: "Norman E Rothstein"
+      person_id: "85396"
+    - role: "press representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "David Clive"
       person_id: "21622"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Assistant General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "Company Manager"
+      name: "Norman E Rothstein"
+      person_id: "85396"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
     - role: "Assistant Stage Manager"
       name: "Janyce Ann Wagner"
       person_id: "53047"
@@ -229,26 +259,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant General Manager | Charlotte W Wilcox |
-| Company Manager | Norman E Rothstein |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Seymour Krawitz |
-| Press Representative | Patricia Krawitz |
 | Producer | Frank R. Levy, Mike Wise, Roger Berlind |
-| assistant general manager | Charlotte W Wilcox |
-| company manager | Norman E Rothstein |
-| general manager | Inc. Theatre Now |
-| general press representative | Seymour Krawitz |
-| press representative | Patricia McLean Krawitz |
 | producer | Mike Wise |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant General Manager | Charlotte W Wilcox |
 | Assistant Stage Manager | Janyce Ann Wagner |
+| Company Manager | Norman E Rothstein |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Patricia Krawitz |
 | Production Stage Manager | David Clive |
+| assistant general manager | Charlotte W Wilcox |
 | assistant stage manager | Janyce Ann Wagner |
+| company manager | Norman E Rothstein |
+| general manager | Inc. Theatre Now |
+| general press representative | Seymour Krawitz |
+| press representative | Patricia McLean Krawitz |
 | production stage manager | David Clive |
 
 ## Orchestra

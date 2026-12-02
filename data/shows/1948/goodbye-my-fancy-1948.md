@@ -290,9 +290,18 @@ people:
       name: "Michael Kanin"
       person_id: "78832"
   crew:
+    - role: "press assistant"
+      name: "Arthur Cantor"
+      person_id: "6901"
     - role: "production stage manager"
       name: "John Effrat"
       person_id: "57372"
+    - role: "general manager"
+      name: "John H Potter"
+      person_id: "57625"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "John Effrat"
       person_id: "57372"
@@ -305,6 +314,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tom Donovan"
       person_id: "105361"
+    - role: "General Manager"
+      name: "John H Potter"
+      person_id: "57625"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Assistant"
+      name: "Arthur Cantor"
+      person_id: "6901"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -507,13 +528,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | John H Potter |
-| Press Assistant | Arthur Cantor |
-| Press Representative | Walter Alford, William Fields |
 | Producer | Michael Kanin |
-| general manager | John H Potter |
-| press assistant | Arthur Cantor |
-| press representative | William Fields |
 | producer | Michael Kanin |
 | producer (in association with) | Richard Meyers |
 
@@ -522,8 +537,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Tom Donovan |
+| General Manager | John H Potter |
+| Press Assistant | Arthur Cantor |
+| Press Representative | Walter Alford, William Fields |
 | Production Stage Manager | John Effrat |
 | Stage Manager | John Effrat, Tom Donovan |
+| general manager | John H Potter |
+| press assistant | Arthur Cantor |
+| press representative | William Fields |
 | production stage manager | John Effrat |
 
 ## Orchestra

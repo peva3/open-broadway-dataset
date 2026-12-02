@@ -242,6 +242,15 @@ people:
       name: "Bee Carrozzini"
       person_id: "pbp-beecarrozzini"
   crew:
+    - role: "Casting"
+      name: "C12 Casting"
+      person_id: "pbp-c12casting"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
     - role: "Production Stage Manager"
       name: "Rachel Sterner"
       person_id: "pbp-rachelsterner"
@@ -254,6 +263,36 @@ people:
     - role: "Production Props Supervisor"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "Associate General Manager"
+      name: "Jovan Kala Hannah"
+      person_id: "pbp-jovankalahannah"
+    - role: "Assistant General Manager"
+      name: "Katherine Engel"
+      person_id: "pbp-katherineengel"
+    - role: "Company Manager"
+      name: "Joy Sims"
+      person_id: "pbp-joysims"
+    - role: "Assistant Company Manager"
+      name: "Westin Hicks"
+      person_id: "pbp-westinhicks"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Press Representative"
+      name: "Morgan Zysman"
+      person_id: "pbp-morganzysman"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "2nd Assistant Stage Manager"
       name: "Emma Ramsay-Saxon"
       person_id: "pbp-emmaramsaysaxon"
@@ -604,15 +643,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Westin Hicks |
-| Assistant General Manager | Katherine Engel |
-| Associate General Manager | Jovan Kala Hannah |
-| Casting | C12 Casting, Carrie Gardner, Stephen Kopel |
 | Co-Producer | Al Nocciolino, Alchemation, Andrew Diamond/Alexander Donnelly, Crescent Road, Daniel Powell/Amplify Pictures, Elizabeth Armstrong, FutureHome Productions/Koenigsberg Subhedar, Hariton deRoy, Independent Presenters Network, James L Nederlander, Jenen/Rubin, Jeremy Wein/Walport Productions, Jonathan Demar/Griffin Dohr, LD Entertainment, Larry Lelli, Marcia Goldberg, Medley Houlihan/Score 3 Partners, Roy Gabay/Nicole Eisenberg, Spencer B. Ross, The Council, Timothy Bloom, Triptyk Studios/Iris Smith, Wendy Federman |
-| Company Manager | Joy Sims |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Briana Sanchez, Morgan Zysman, Rick Miramontez |
 | Producer | ATG Entertainment, Bad Robot Live, Bee Carrozzini, Isaac Hurwitz, Kristin Caskey, Mike Isaacson, Patrick Catullo, Runyonland Productions, Seth A. Goldstein |
 
 ## Stage Crew
@@ -620,6 +651,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | 2nd Assistant Stage Manager | Emma Ramsay-Saxon |
+| Advertising | SpotCo |
+| Assistant Company Manager | Westin Hicks |
+| Assistant General Manager | Katherine Engel |
+| Associate General Manager | Jovan Kala Hannah |
+| Casting | C12 Casting, Carrie Gardner, Stephen Kopel |
+| Company Manager | Joy Sims |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Briana Sanchez, Morgan Zysman, Rick Miramontez |
 | Production Props Supervisor | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Rachel Sterner |
 | Stage Manager | McKenzie Murphy |

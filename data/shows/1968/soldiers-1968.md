@@ -224,6 +224,12 @@ people:
     - role: "Production Stage Manager"
       name: "Daniel Broun"
       person_id: "20871"
+    - role: "General Press Representative"
+      name: "Joe Wolhandler"
+      person_id: "56553"
+    - role: "General Press Representative"
+      name: "Marianne MacKay"
+      person_id: "73284"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -376,7 +382,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Joe Wolhandler, Marianne MacKay |
 | Producer | Herman Shumlin, Raphael Silver, Zev Buffman |
 | producer | Raphael Silver |
 | producer (by arrangement with) | Kenneth Tynan |
@@ -385,6 +390,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Joe Wolhandler, Marianne MacKay |
 | Production Stage Manager | Daniel Broun |
 | production stage manager | Daniel Broun |
 

@@ -189,6 +189,9 @@ people:
       name: "Jack Lawrence"
       person_id: "50406"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "production stage manager"
       name: "Paul Patrick"
       person_id: "87899"
@@ -201,6 +204,15 @@ people:
     - role: "Stage Manager"
       name: "Robert Livingston"
       person_id: "94432"
+    - role: "General Manager"
+      name: "Thomas Hammond"
+      person_id: "104516"
+    - role: "Company Manager"
+      name: "Norman Maibaum"
+      person_id: "85446"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -341,19 +353,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Norman Maibaum |
-| General Manager | Thomas Hammond |
-| Press Representative | Ben Washer |
 | Producer | Ethel Reiner, Jack Lawrence |
-| press representative | Ben Washer |
 | producer | Ethel Linder Reiner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Norman Maibaum |
+| General Manager | Thomas Hammond |
+| Press Representative | Ben Washer |
 | Production Stage Manager | Paul Patrick |
 | Stage Manager | Robert Livingston |
+| press representative | Ben Washer |
 | production stage manager | Paul Patrick |
 | stage manager | Robert Livingston |
 

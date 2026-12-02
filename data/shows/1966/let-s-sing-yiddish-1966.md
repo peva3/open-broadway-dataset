@@ -221,7 +221,19 @@ people:
     - role: "Producer"
       name: "Ben Bonus"
       person_id: "9146"
-  crew: []
+  crew:
+    - role: "general press representative"
+      name: "Carl Samrock"
+      person_id: "14373"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "General Press Representative"
+      name: "Jeanne Gibson Merrick"
+      person_id: "53975"
+    - role: "General Press Representative"
+      name: "Carl Samrock"
+      person_id: "14373"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -264,7 +276,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -369,14 +380,15 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Carl Samrock, Jeanne Gibson Merrick, Max Eisen |
 | Producer | Ben Bonus |
-| general press representative | Carl Samrock |
 | producer | Ben Bonus |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Press Representative | Carl Samrock, Jeanne Gibson Merrick, Max Eisen |
+| general press representative | Carl Samrock |
 
 ## Orchestra
 
@@ -413,7 +425,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

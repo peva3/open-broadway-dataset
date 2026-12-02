@@ -356,9 +356,18 @@ people:
       name: "Martin Bandier"
       person_id: "pbp-martinbandier"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
     - role: "production stage manager"
       name: "\"i\" Peter Lawrence"
       person_id: "89291"
@@ -374,6 +383,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sarah Whitham"
       person_id: "98824"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Publicity and Marketing"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -545,27 +566,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Charles Koppelman, Martin Bandier |
-| Casting | Johnson Liff Associates |
-| General Manager | Marvin A. Krauss Associates |
 | Original Film Producer for Media Presentation | Ira Halberstadt |
 | Producer | Annie Fargue, Jules Fisher |
-| Publicity and Marketing | The Merlin Group, Ltd. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Charles Koppelman |
-| casting | Johnson Liff Associates |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Dick Clark Inc |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Sarah Whitham |
+| Casting | Johnson Liff Associates |
+| General Manager | Marvin A. Krauss Associates |
 | Production Stage Manager | Peter Lawrence |
+| Publicity and Marketing | The Merlin Group, Ltd. |
 | Stage Manager | Jim Woolley |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Sarah Whitham |
+| casting | Johnson Liff Associates |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | "i" Peter Lawrence |
 | stage manager | Jim Woolley |
 

@@ -119,6 +119,18 @@ people:
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
+    - role: "assistant press representative"
+      name: "Anne Sloper"
+      person_id: "5916"
+    - role: "company manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "assistant stage manager"
       name: "Richard Boone"
       person_id: "92542"
@@ -131,6 +143,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Boone"
       person_id: "92542"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Company Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Assistant Press Representative"
+      name: "Anne Sloper"
+      person_id: "5916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -310,24 +337,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Anne Sloper |
-| Company Manager | Jack Schlissel |
-| General Manager | Max Allentuck |
-| Press Representative | Ben Kornzweig, James D Proctor |
 | Producer | Kermit Bloomgarden |
-| assistant press representative | Anne Sloper |
-| company manager | Jack Schlissel |
-| general manager | Max Allentuck |
-| press representative | James D Proctor |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Anne Sloper |
 | Assistant Stage Manager | Richard Boone |
+| Company Manager | Jack Schlissel |
+| General Manager | Max Allentuck |
+| Press Representative | Ben Kornzweig, James D Proctor |
 | Stage Manager | Robert Caldwell |
+| assistant press representative | Anne Sloper |
 | assistant stage manager | Richard Boone |
+| company manager | Jack Schlissel |
+| general manager | Max Allentuck |
+| press representative | James D Proctor |
 | stage manager | Robert Caldwell |
 
 ## Orchestra

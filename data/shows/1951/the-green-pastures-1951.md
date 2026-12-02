@@ -733,9 +733,24 @@ people:
     - role: "stage manager"
       name: "Charles Pratt Jr."
       person_id: "16849"
+    - role: "press representative"
+      name: "Dick Williams"
+      person_id: "23544"
+    - role: "company manager"
+      name: "Edward A Haas"
+      person_id: "27641"
     - role: "assistant stage manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "general manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
+    - role: "casting"
+      name: "Lina Abarbanell"
+      person_id: "67695"
+    - role: "general press representative"
+      name: "Tom Weatherly"
+      person_id: "105669"
     - role: "Production Stage Manager"
       name: "Ben Kranz"
       person_id: "9237"
@@ -745,6 +760,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "Casting"
+      name: "Lina Abarbanell"
+      person_id: "67695"
+    - role: "General Manager"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
+    - role: "Company Manager"
+      name: "Edward A Haas"
+      person_id: "27641"
+    - role: "General Press Representative"
+      name: "Tom Weatherly"
+      person_id: "105669"
+    - role: "Press Representative"
+      name: "Dick Williams"
+      person_id: "23544"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -989,17 +1019,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Lina Abarbanell |
-| Company Manager | Edward A Haas |
-| General Manager | John H. Del Bondio |
-| General Press Representative | Tom Weatherly |
-| Press Representative | Dick Williams |
 | Producer | The Wigreen Company |
-| casting | Lina Abarbanell |
-| company manager | Edward A Haas |
-| general manager | JH Del Bondio |
-| general press representative | Tom Weatherly |
-| press representative | Dick Williams |
 | producer | The Wigreen Company |
 | producer (in association with) | Harry Fromkes |
 
@@ -1008,9 +1028,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Herman Magidson |
+| Casting | Lina Abarbanell |
+| Company Manager | Edward A Haas |
+| General Manager | John H. Del Bondio |
+| General Press Representative | Tom Weatherly |
+| Press Representative | Dick Williams |
 | Production Stage Manager | Ben Kranz |
 | Stage Manager | Charles Pratt Jr. |
 | assistant stage manager | Herman Magidson |
+| casting | Lina Abarbanell |
+| company manager | Edward A Haas |
+| general manager | JH Del Bondio |
+| general press representative | Tom Weatherly |
+| press representative | Dick Williams |
 | production stage manager | Ben D Kranz |
 | stage manager | Charles Pratt Jr. |
 

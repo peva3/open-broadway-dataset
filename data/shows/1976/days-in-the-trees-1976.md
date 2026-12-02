@@ -159,12 +159,30 @@ people:
     - role: "production stage manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "circle in the square general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "circle in the square press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Production Stage Manager"
       name: "James Bernardi"
       person_id: "51218"
     - role: "Stage Manager"
       name: "Donald Linahan"
       person_id: "24303"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Circle in the Square General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Circle in the Square Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -302,21 +320,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Circle in the Square General Press Representative | Merle Debuskey |
-| Circle in the Square Press Representative | Susan L Schulman |
-| Company Manager | William Conn |
 | Producer | Circle in the Square |
-| circle in the square general press representative | Merle Debuskey |
-| circle in the square press representative | Susan L Schulman |
-| company manager | William Conn |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square General Press Representative | Merle Debuskey |
+| Circle in the Square Press Representative | Susan L Schulman |
+| Company Manager | William Conn |
 | Production Stage Manager | James Bernardi |
 | Stage Manager | Donald Linahan |
+| circle in the square general press representative | Merle Debuskey |
+| circle in the square press representative | Susan L Schulman |
+| company manager | William Conn |
 | production stage manager | James Bernardi |
 | stage manager | Donald Linahan |
 

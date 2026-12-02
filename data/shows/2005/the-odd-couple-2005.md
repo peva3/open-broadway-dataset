@@ -280,21 +280,54 @@ people:
       name: "Jay Binder"
       person_id: "53242"
   crew:
+    - role: "general manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "company manager"
+      name: "John E Gendron"
+      person_id: "57344"
     - role: "stage manager"
       name: "Richard Costabile"
       person_id: "92620"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "William Joseph Barnes"
       person_id: "110967"
     - role: "Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "Company Manager"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
     - role: "Stage Manager"
       name: "Richard Costabile"
       person_id: "92620"
+    - role: "Assistant Company Manager"
+      name: "Jason Ferguson"
+      person_id: "pbp-jasonferguson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -635,28 +668,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Jason Ferguson |
 | Associate Producer | Jay Binder, Roy Furman |
-| Casting | Bernard Telsey |
-| Company Manager | John E Gendron |
-| General Manager | Abbie M Strassler |
-| General Press Representative | Bill Evans &amp; Associates |
-| Press Representative | Jim Randolph |
 | Producer | Ben Sprecher, Emanuel Azenberg, Ira Pittelman, Jeffrey A. Sine, Max Cooper, Scott Nederlander |
-| advertising | Inc. Serino Coyne |
 | associate producer | Roy Furman |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | John E Gendron |
-| general manager | Abbie M Strassler |
 | producer | Ben Sprecher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jason Ferguson |
+| Casting | Bernard Telsey |
+| Company Manager | John E Gendron |
+| General Manager | Abbie M Strassler |
+| General Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Jim Randolph |
 | Production Stage Manager | Jill Cordle, William Joseph Barnes |
 | Stage Manager | Jill Cordle, Richard Costabile |
+| advertising | Inc. Serino Coyne |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | John E Gendron |
+| general manager | Abbie M Strassler |
 | stage manager | Richard Costabile |
 
 ## Orchestra

@@ -177,24 +177,66 @@ people:
       name: "Center Theatre Group"
       person_id: "pbp-centertheatregroup"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Bethe Ward"
       person_id: "10365"
+    - role: "general manager"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "company manager"
+      name: "Jose Véga"
+      person_id: "59334"
     - role: "production stage manager"
       name: "Lani Sundsten"
       person_id: "64597"
+    - role: "general press representative"
+      name: "Les Schecter Associates"
+      person_id: "66610"
+    - role: "press representative"
+      name: "Sandy Manley"
+      person_id: "98551"
     - role: "Production Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
     - role: "Stage Manager"
       name: "Bethe Ward"
       person_id: "10365"
+    - role: "General Manager"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Company Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Press Representative"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Production Stage Manager"
       name: "Lani Sundsten"
       person_id: "64597"
     - role: "Stage Manager"
       name: "Sam Stickler"
       person_id: "98209"
+    - role: "General Manager"
+      name: "Maria Di Dia"
+      person_id: "73078"
+    - role: "Company Manager"
+      name: "James Fiore"
+      person_id: "51513"
+    - role: "General Press Representative"
+      name: "Les Schecter Associates"
+      person_id: "66610"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -360,26 +402,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Company Manager | James Fiore, Jose Véga, Susan Bell |
-| General Manager | Emanuel Azenberg, Maria Di Dia |
-| General Press Representative | Les Schecter Associates, The Merlin Group, Ltd. |
 | Original Producer | Center Theatre Group, Lee Apostoleris |
-| Press Representative | Sandra Manley |
 | Producer | Lee Apostoleris |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Jose Véga |
-| general manager | Emanuel Azenberg |
-| general press representative | Les Schecter Associates |
-| press representative | Sandy Manley |
 | producer | Lee Apostoleris |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | James Fiore, Jose Véga, Susan Bell |
+| General Manager | Emanuel Azenberg, Maria Di Dia |
+| General Press Representative | Les Schecter Associates, The Merlin Group, Ltd. |
+| Press Representative | Sandra Manley |
 | Production Stage Manager | Lani Sundsten, Martin Herzer |
 | Stage Manager | Bethe Ward, Sam Stickler |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Jose Véga |
+| general manager | Emanuel Azenberg |
+| general press representative | Les Schecter Associates |
+| press representative | Sandy Manley |
 | production stage manager | Lani Sundsten |
 | stage manager | Bethe Ward |
 

@@ -552,9 +552,15 @@ people:
       name: "Oregon+Shakespeare+Festival"
       person_id: "86116"
   crew:
+    - role: "casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
     - role: "production stage manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - role: "Production Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
@@ -564,12 +570,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Christopher Munnell"
       person_id: "pbp-christophermunnell"
+    - role: "Associate General Manager"
+      name: "Jeff Klein"
+      person_id: "54190"
+    - role: "Company Manager"
+      name: "Michelle Tamagawa"
+      person_id: "pbp-michelletamagawa"
+    - role: "Assistant Company Manager"
+      name: "Zak Jacobs"
+      person_id: "pbp-zakjacobs"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Angela Yamarone"
+      person_id: "pbp-angelayamarone"
+    - role: "Press Representative"
+      name: "Adriana Douzos"
+      person_id: "pbp-adrianadouzos"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Christopher Munnell"
       person_id: "pbp-christophermunnell"
     - role: "Assistant Stage Manager"
       name: "Andrea Cibelli"
       person_id: "pbp-andreacibelli"
+    - role: "Company Manager"
+      name: "Jenny Peek"
+      person_id: "pbp-jennypeek"
   orchestra:
     - instrument: "Keyboard"
       performer: "Kimberly Grigsby"
@@ -1099,18 +1132,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
-| Assistant Company Manager | Zak Jacobs |
-| Associate General Manager | Jeff Klein |
 | Associate Producer | Julie Boardman |
-| Casting | Jim Carnahan |
-| Company Manager | Jenny Peek, Michelle Tamagawa |
 | Executive Producer | 101 Productions, Ltd., Nicole Kastrinos, Red Awning |
-| General Press Representative | Aperture Public Relations |
 | Originating Producer | Oregon+Shakespeare+Festival |
-| Press Representative | Adriana Douzos, Angela Yamarone, Chris Boneau |
 | Producer | Adam Gorgoni, Art Lab, LLC, Brad Blume/Eric Gelb/Gary Nelson, Broadway Strategic Return Fund, Carole Shorenstein Hays, Carrie Clifford, Christine Russell, Donovan Leitch, Dr. Michael Mintz, Eric Cornell, Franklin &amp; Tracy Codel/Mike Singer/Taffy Stern, Gwyneth Paltrow, Heather Reid &amp; Allison Milgard/NS HOH, LLC/Leslie Bourne &amp; Lisa Martin, Hunter Arnold, Insurgent Media, John Gore Organization, Jonathan &amp; Nancy Glaser/Lucy Fato &amp; Matthew Detmer, Jordan Roth, Julie Boardman, Louise L. Gund, Mara Burros Sandler, Marc Bell, Marguerite Steed Hoffman, Networks Presentations, Oliver Roth/Kate Cannova/Anne &amp; Larry Hambly, Paramount Pictures Corporation, Rick Ferrari, Robert Kravis, Sandi Moran, Scott Sigman, Tom Kirdahy, Van Horn Doran Group, Vikram Chatwal |
-| casting | Jim Carnahan C.S.A. |
 | executive producer | Ltd. 101 Productions |
 | producer | Taffy Stern |
 
@@ -1118,9 +1143,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Assistant Company Manager | Zak Jacobs |
 | Assistant Stage Manager | Andrea Cibelli, Christopher Munnell |
+| Associate General Manager | Jeff Klein |
+| Casting | Jim Carnahan |
+| Company Manager | Jenny Peek, Michelle Tamagawa |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adriana Douzos, Angela Yamarone, Chris Boneau |
 | Production Stage Manager | Lisa Iacucci |
 | Stage Manager | Christopher Munnell, Rick Steiger |
+| casting | Jim Carnahan C.S.A. |
 | production stage manager | Lisa Iacucci |
 
 ## Orchestra

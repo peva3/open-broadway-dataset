@@ -306,6 +306,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
+    - role: "Press"
+      name: "William Fields"
+      person_id: "110608"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -487,9 +496,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Company Manager | Lawrence Farrell |
-| Press | William Fields |
 | Producer | The Playwrights' Company, The Theatre Guild |
 | producer | Guild |
 
@@ -498,6 +504,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ralph Nelson, Robert Downing |
+| Business Manager | Victor Samrock |
+| Company Manager | Lawrence Farrell |
+| Press | William Fields |
 | Stage Manager | Charva Chester |
 
 ## Orchestra

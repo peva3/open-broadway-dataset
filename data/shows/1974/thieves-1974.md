@@ -243,9 +243,18 @@ people:
       name: "Richard Scanga"
       person_id: "93122"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Bud Coffey"
       person_id: "13371"
+    - role: "general manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "stage manager"
       name: "Robert Corpora"
       person_id: "93913"
@@ -255,6 +264,21 @@ people:
     - role: "Stage Manager"
       name: "Robert Corpora"
       person_id: "93913"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Production Stage Manager"
       name: "Paul Bengston"
       person_id: "pbp-paulbengston"
@@ -457,21 +481,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| General Manager | James Walsh |
-| Press Representative | Leo Stern, Merle Debuskey, Susan L Schulman |
 | Producer | Charles Grodin, Richard Scanga |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | James Walsh |
-| press representative | Leo Stern |
 | producer | Richard Scanga |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | James Walsh |
+| Press Representative | Leo Stern, Merle Debuskey, Susan L Schulman |
 | Production Stage Manager | Bud Coffey, Paul Bengston |
 | Stage Manager | Donald Christy, Robert Corpora |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | James Walsh |
+| press representative | Leo Stern |
 | production stage manager | Bud Coffey |
 | stage manager | Robert Corpora |
 

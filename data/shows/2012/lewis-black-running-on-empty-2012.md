@@ -42,7 +42,13 @@ people:
   standbys: []
   creative: []
   producers: []
-  crew: []
+  crew:
+    - role: "Press Representative"
+      name: "Cyberlaff Inc./Glenn Schwartz"
+      person_id: "pbp-cyberlaffincglennschwartz"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -95,7 +101,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -169,14 +174,14 @@ No design credits recorded.
 
 ## Producing and Management
 
+No producing and management credits recorded.
+
+## Stage Crew
+
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
 | Press Representative | Cyberlaff Inc./Glenn Schwartz |
-
-## Stage Crew
-
-No stage crew credits recorded.
 
 ## Orchestra
 
@@ -230,7 +235,6 @@ No plot summary recorded.
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

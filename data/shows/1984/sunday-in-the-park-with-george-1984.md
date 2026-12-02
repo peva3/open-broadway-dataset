@@ -536,12 +536,27 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
+    - role: "casting"
+      name: "John S Lyons"
+      person_id: "58484"
     - role: "stage manager"
       name: "Loretta Robertson"
       person_id: "68614"
+    - role: "company manager"
+      name: "Richard Berg"
+      person_id: "92520"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
     - role: "Production Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
@@ -551,6 +566,21 @@ people:
     - role: "Stage Manager"
       name: "Loretta Robertson"
       person_id: "68614"
+    - role: "Casting"
+      name: "John Lyons"
+      person_id: "58013"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Richard Berg"
+      person_id: "92520"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
     - role: "Production Stage Manager"
       name: "Fredric H Orner"
       person_id: "37120"
@@ -1441,17 +1471,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | John Lyons |
-| Company Manager | Richard Berg |
-| General Manager | Robert Kamlot |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | Emanuel Azenberg, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | John S Lyons |
-| company manager | Richard Berg |
-| general manager | Robert Kamlot |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Emanuel Azenberg |
 | producer (by arrangement with) | Playwrights Horizons |
 
@@ -1459,8 +1479,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | John Lyons |
+| Company Manager | Richard Berg |
+| General Manager | Robert Kamlot |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Charles Blackwell, Fredric H Orner |
 | Stage Manager | Fredric H Orner, Loretta Robertson, Steven Shaw |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | John S Lyons |
+| company manager | Richard Berg |
+| general manager | Robert Kamlot |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Charles Blackwell |
 | stage manager | Loretta Robertson |
 

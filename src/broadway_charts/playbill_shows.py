@@ -40,6 +40,16 @@ _TAGS = re.compile(r"<[^>]+>")
 _BREAK = re.compile(r"<br\s*/?>", re.I)
 _SHOW_LINK = re.compile(r'href="(?:https://playbill\.com)?(/production/[^"]+)"')
 _PERSON_LIST = re.compile(r"/personlistpage/person-list\?production=([0-9a-f-]+)&(?:amp;)?type=\w+")
+# Modern and vault-era production pages print a short top-line credit block
+# ("Book:", "Music:", "Lyrics:", "Playwright:") even when they expose no
+# person-list endpoint. Only whole-credit labels are accepted; anything else on
+# the page (running time, dates, prices) is not a person.
+_PAGE_CREDIT = re.compile(
+    r"<li[^>]*>\s*<span[^>]*>(?P<label>[^<]{2,40})</span>\s*"
+    r'<a[^>]*href="https://playbill\.com/person/(?P<slug>[^"]+)"[^>]*>(?P<name>[^<]{2,60})</a>',
+    re.S,
+)
+_NON_CREDIT = re.compile(r"time|date|price|opening|closing|preview|gross|capacity|seat|year", re.I)
 _NOTES_PERFS = re.compile(r"([\d,]+)\s+performances?", re.I)
 _NOTES_PREVIEWS = re.compile(r"([\d,]+)\s+previews?", re.I)
 _DAY = re.compile(r"^[A-Z][a-z]{2} \d{2}, \d{4}$")
@@ -353,6 +363,39 @@ def _fetch(url: str, attempts: int = 5) -> str:
     raise OSError(f"could not fetch {url}")
 
 
+# Playbill prints composers as "Music", which the role classifier reads as an
+# unclassified bucket, so page labels are mapped to the corpus vocabulary.
+_CANONICAL = {
+    "music": "Composer",
+    "music and lyrics": "Composer and Lyricist",
+    "lyrics": "Lyricist",
+    "lyrics and music": "Composer and Lyricist",
+    "songs": "Composer",
+}
+
+
+def parse_page_credits(page: str) -> Credits:
+    """Top-line credits printed on a production page that has no person list."""
+    from .roles import department
+
+    rows: list[CreditLine] = []
+    seen: set[tuple[str, str]] = set()
+    for match in _PAGE_CREDIT.finditer(page):
+        label = _text(match.group("label")).rstrip(":").strip()
+        name = _text(match.group("name")).strip()
+        if not label or not name or _NON_CREDIT.search(label):
+            continue
+        role = _CANONICAL.get(label.lower(), label)
+        if department(role) not in {"direction", "design", "music", "production"}:
+            continue
+        key = (role.lower(), name.lower())
+        if key in seen:
+            continue
+        seen.add(key)
+        rows.append(CreditLine(name=name, playbill_id="", roles=(role,)))
+    return Credits(cast=(), replacements=(), understudies=(), music=(), production=tuple(rows))
+
+
 def fetch_credits(
     entry: ShowEntry, cache_dir: Path, show_id: str, refresh: bool = False
 ) -> Credits:
@@ -370,7 +413,16 @@ def fetch_credits(
     page = _fetch(f"{SITE}/{entry.uri}")
     match = _PERSON_LIST.search(page)
     if not match:
-        raise OSError(f"no person list for {entry.uri}")
+        # No full run history on this production page, but it may still print
+        # the writing and design credits, which is what the gap productions lack.
+        credits = parse_page_credits(page)
+        payload = {
+            group: [line.__dict__ for line in getattr(credits, group)]
+            for group in ("cast", "replacements", "understudies", "music", "production")
+        }
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(gzip.compress(json.dumps(payload).encode()))
+        return credits
     uuid = match.group(1)
     # "op" carries the original cast plus every replacement, while "cp" only
     # lists whoever is currently in the show. Reproducible production history

@@ -472,12 +472,21 @@ people:
       name: "James M Nederlander"
       person_id: "51839"
   crew:
+    - role: "assistant company manager"
+      name: "Mark Napoletano"
+      person_id: "74746"
     - role: "production stage manager"
       name: "Roger Franklin"
       person_id: "95380"
     - role: "Production Stage Manager"
       name: "Roger Franklin"
       person_id: "95380"
+    - role: "Assistant Company Manager"
+      name: "Mark Napoletano"
+      person_id: "74746"
+    - role: "New York Press Representative"
+      name: "Cromarty and Company"
+      person_id: "20059"
   orchestra:
     - instrument: "Executive Producer for the Nederlander Organization"
       performer: "Peter H Russell"
@@ -662,10 +671,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Company Manager | Mark Napoletano |
-| New York Press Representative | Cromarty and Company |
 | Producer | James M Nederlander |
-| assistant company manager | Mark Napoletano |
 | producer | James M Nederlander |
 | producer (in association with) | Artists International |
 
@@ -673,7 +679,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Company Manager | Mark Napoletano |
+| New York Press Representative | Cromarty and Company |
 | Production Stage Manager | Roger Franklin |
+| assistant company manager | Mark Napoletano |
 | production stage manager | Roger Franklin |
 
 ## Orchestra

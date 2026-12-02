@@ -254,9 +254,30 @@ people:
       name: "John Pransky"
       person_id: "58359"
   crew:
+    - role: "general manager"
+      name: "Arthur Sommer"
+      person_id: "7313"
+    - role: "press representative"
+      name: "Charles Washburn"
+      person_id: "17126"
     - role: "production manager"
       name: "Frank Tishman"
       person_id: "36020"
+    - role: "company manager"
+      name: "William Levine"
+      person_id: "111069"
+    - role: "General Manager"
+      name: "Arthur Sommer"
+      person_id: "7313"
+    - role: "Company Manager"
+      name: "William Levine"
+      person_id: "111069"
+    - role: "Press Representative"
+      name: "Charles Washburn"
+      person_id: "17126"
+    - role: "Press Representative"
+      name: "Max Ernest Hecht"
+      person_id: "pbp-maxernesthecht"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -412,13 +433,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William Levine |
-| General Manager | Arthur Sommer |
-| Press Representative | Charles Washburn, Max Ernest Hecht |
 | Producer | Al Beckman, John Pransky |
-| company manager | William Levine |
-| general manager | Arthur Sommer |
-| press representative | Charles Washburn |
 | producer | John Pransky |
 | producer (in association with) | The Brandt Theatres |
 
@@ -426,6 +441,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William Levine |
+| General Manager | Arthur Sommer |
+| Press Representative | Charles Washburn, Max Ernest Hecht |
+| company manager | William Levine |
+| general manager | Arthur Sommer |
+| press representative | Charles Washburn |
 | production manager | Frank Tishman |
 
 ## Orchestra

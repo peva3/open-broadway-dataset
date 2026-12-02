@@ -148,15 +148,33 @@ people:
       name: "David Black"
       person_id: "21551"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Bob Monroe"
       person_id: "12096"
     - role: "stage manager"
       name: "Doreen Richards"
       person_id: "24585"
+    - role: "general manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "casting consultant"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "assistant press representative"
+      name: "Paul Solomon"
+      person_id: "88003"
+    - role: "press representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
     - role: "production manager"
       name: "Ross Bowman"
       person_id: "96385"
+    - role: "Casting Consultant"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - role: "Production Manager"
       name: "Ross Bowman"
       person_id: "96385"
@@ -166,6 +184,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bob Monroe"
       person_id: "12096"
+    - role: "General Manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Press Representative for David Black"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative for David Black"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Assistant Press Representative"
+      name: "Paul Solomon"
+      person_id: "88003"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -300,28 +336,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Assistant Press Representative | Paul Solomon |
-| Casting Consultant | Michael Shurtleff |
-| General Manager | Eugene V Wolsk |
-| Press Representative | Robert Ganshaw |
-| Press Representative for David Black | Ben Kornzweig, Frank Goodman |
 | Producer | David Black |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant press representative | Paul Solomon |
-| casting consultant | Michael Shurtleff |
-| general manager | Eugene V Wolsk |
-| press representative | Robert Ganshaw |
 | producer | David Black |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant Press Representative | Paul Solomon |
 | Assistant Stage Manager | Bob Monroe |
+| Casting Consultant | Michael Shurtleff |
+| General Manager | Eugene V Wolsk |
+| Press Representative | Robert Ganshaw |
+| Press Representative for David Black | Ben Kornzweig, Frank Goodman |
 | Production Manager | Ross Bowman |
 | Stage Manager | Doreen Richards |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant press representative | Paul Solomon |
 | assistant stage manager | Bob Monroe |
+| casting consultant | Michael Shurtleff |
+| general manager | Eugene V Wolsk |
+| press representative | Robert Ganshaw |
 | production manager | Ross Bowman |
 | stage manager | Doreen Richards |
 

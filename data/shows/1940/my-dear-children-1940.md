@@ -166,18 +166,36 @@ people:
       name: "Richard Myers"
       person_id: "92998"
   crew:
+    - role: "press representative"
+      name: "Charles Washburn"
+      person_id: "17126"
+    - role: "associate press representative"
+      name: "Frank Goodman"
+      person_id: "35496"
     - role: "stage manager"
       name: "Fred Sears"
       person_id: "36632"
     - role: "assistant stage manager"
       name: "George Reynolds"
       person_id: "39308"
+    - role: "company manager"
+      name: "Pierce Power Waters"
+      person_id: "90146"
     - role: "Stage Manager"
       name: "Fred Sears"
       person_id: "36632"
     - role: "Assistant Stage Manager"
       name: "George Reynolds"
       person_id: "39308"
+    - role: "Company Manager"
+      name: "Pierce Power Waters"
+      person_id: "90146"
+    - role: "Press Representative"
+      name: "Charles Washburn"
+      person_id: "17126"
+    - role: "Associate Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -314,13 +332,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Frank Goodman |
-| Company Manager | Pierce Power Waters |
-| Press Representative | Charles Washburn |
 | Producer | Richard Aldrich, Richard Myers |
-| associate press representative | Frank Goodman |
-| company manager | Pierce Power Waters |
-| press representative | Charles Washburn |
 | producer | Richard Myers |
 
 ## Stage Crew
@@ -328,8 +340,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | George Reynolds |
+| Associate Press Representative | Frank Goodman |
+| Company Manager | Pierce Power Waters |
+| Press Representative | Charles Washburn |
 | Stage Manager | Fred Sears |
 | assistant stage manager | George Reynolds |
+| associate press representative | Frank Goodman |
+| company manager | Pierce Power Waters |
+| press representative | Charles Washburn |
 | stage manager | Fred Sears |
 
 ## Orchestra

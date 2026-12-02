@@ -424,15 +424,27 @@ people:
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
   crew:
+    - role: "general manager"
+      name: "Alan C Wasser"
+      person_id: "1777"
     - role: "assistant stage manager"
       name: "Andy Hostettler"
       person_id: "4873"
+    - role: "advertising"
+      name: "Inc. Attisano Levine"
+      person_id: "7556"
     - role: "stage manager"
       name: "Bryan Harris"
       person_id: "13297"
+    - role: "general press representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "production stage manager"
       name: "John Bonanni"
       person_id: "56926"
+    - role: "casting"
+      name: "Warren Pincus"
+      person_id: "109544"
     - role: "Production Stage Manager"
       name: "John J Bonanni"
       person_id: "57788"
@@ -442,6 +454,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andy Hostettler"
       person_id: "4873"
+    - role: "Casting"
+      name: "Warren Pincus"
+      person_id: "109544"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Attisano Levine, Inc."
+      person_id: "pbp-attisanolevineinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -645,16 +669,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Attisano Levine, Inc. |
-| Casting | Warren Pincus |
-| General Manager | Alan Wasser |
-| General Press Representative | David Powers |
 | Original Producer | The Goodspeed Opera House |
 | Producer | The John F. Kennedy Center for the Performing Arts |
-| advertising | Inc. Attisano Levine |
-| casting | Warren Pincus |
-| general manager | Alan C Wasser |
-| general press representative | David Powers |
 | producer | Goodspeed Opera House |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -663,10 +679,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
 | Assistant Stage Manager | Andy Hostettler |
+| Casting | Warren Pincus |
+| General Manager | Alan Wasser |
+| General Press Representative | David Powers |
 | Production Stage Manager | John J Bonanni |
 | Stage Manager | Bryan Harris |
+| advertising | Inc. Attisano Levine |
 | assistant stage manager | Andy Hostettler |
+| casting | Warren Pincus |
+| general manager | Alan C Wasser |
+| general press representative | David Powers |
 | production stage manager | John Bonanni |
 | stage manager | Bryan Harris |
 

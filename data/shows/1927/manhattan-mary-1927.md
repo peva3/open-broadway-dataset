@@ -319,12 +319,24 @@ people:
       name: "George White"
       person_id: "39604"
   crew:
+    - role: "press representative"
+      name: "Ben F Holzman"
+      person_id: "9172"
+    - role: "company manager"
+      name: "HJ Donovan"
+      person_id: "42806"
     - role: "stage manager"
       name: "Victor Munro"
       person_id: "107213"
     - role: "Stage Manager"
       name: "Victor Munro"
       person_id: "107213"
+    - role: "Press"
+      name: "Ben F Holzman"
+      person_id: "9172"
+    - role: "Press"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -489,16 +501,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press | Ben F Holzman, Nat N Dorfman |
 | Producer | George White |
-| company manager | HJ Donovan |
-| press representative | Ben F Holzman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press | Ben F Holzman, Nat N Dorfman |
 | Stage Manager | Victor Munro |
+| company manager | HJ Donovan |
+| press representative | Ben F Holzman |
 | stage manager | Victor Munro |
 
 ## Orchestra

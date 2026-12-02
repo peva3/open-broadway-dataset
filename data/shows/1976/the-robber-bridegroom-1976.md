@@ -280,18 +280,51 @@ people:
       name: "Porter Van Zandt"
       person_id: "90351"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Bethe Ward"
       person_id: "10365"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "press representative"
+      name: "Sandra Manley"
+      person_id: "98497"
     - role: "Production Stage Manager"
       name: "Mary Porter Hall"
       person_id: "76188"
     - role: "Stage Manager"
       name: "Bethe Ward"
       person_id: "10365"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Press Representative"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra:
     - instrument: "fiddle and mandolin"
       performer: "Alan Kaufman"
@@ -694,26 +727,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
-| Casting | Johnson Liff Associates |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| General Press Representative | The Merlin Group, Ltd. |
-| Press Representative | Sandra Manley |
 | Producer | John Houseman, Margot Harley, Michael B Kapon, Porter Van Zandt |
-| advertising | Mike Mones |
 | associate producer | Porter Van Zandt |
-| casting | Johnson Liff Associates |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Sandra Manley |
 | producer | Michael B Kapon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Casting | Johnson Liff Associates |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | The Merlin Group, Ltd. |
+| Press Representative | Sandra Manley |
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | Bethe Ward |
+| advertising | Mike Mones |
+| casting | Johnson Liff Associates |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Sandra Manley |
 | production stage manager | Mary Porter Hall |
 | stage manager | Bethe Ward |
 

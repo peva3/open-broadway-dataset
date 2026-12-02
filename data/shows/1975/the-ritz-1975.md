@@ -242,6 +242,9 @@ people:
       name: "Adela Holzer"
       person_id: "875"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Larry Forde"
       person_id: "64695"
@@ -254,6 +257,15 @@ people:
     - role: "Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
+    - role: "Press Representative"
+      name: "Michael Alpert Public Relations"
+      person_id: "pbp-michaelalpertpublicrelations"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -489,17 +501,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations |
 | Producer | Adela Holzer |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Adela Holzer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations |
 | Production Stage Manager | Larry Forde |
 | Stage Manager | Steven Beckler |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Larry Forde |
 | stage manager | Steve Beckler |
 

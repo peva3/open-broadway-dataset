@@ -413,6 +413,12 @@ people:
     - role: "assistant stage manager"
       name: "Harvey Welch"
       person_id: "44607"
+    - role: "press representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "general manager"
+      name: "Saul Abraham"
+      person_id: "98861"
     - role: "stage manager"
       name: "Whitfield Cook"
       person_id: "109794"
@@ -428,6 +434,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Harvey Welch"
       person_id: "44607"
+    - role: "General Manager"
+      name: "Saul Abraham"
+      person_id: "98861"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -602,19 +614,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Saul Abraham |
-| Press Representative | Leo Freedman |
 | Producer | Eddie Dowling |
-| general manager | Saul Abraham |
-| press representative | Leo Freedman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Fred Sears, Harvey Welch, Julia Dorn |
+| General Manager | Saul Abraham |
+| Press Representative | Leo Freedman |
 | Stage Manager | Whitfield Cook |
 | assistant stage manager | Harvey Welch |
+| general manager | Saul Abraham |
+| press representative | Leo Freedman |
 | stage manager | Whitfield Cook |
 
 ## Orchestra

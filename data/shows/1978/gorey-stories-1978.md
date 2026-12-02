@@ -218,18 +218,57 @@ people:
       name: "John Wulp"
       person_id: "58865"
   crew:
+    - role: "company manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "press representative"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
     - role: "assistant stage manager"
       name: "Beth Prevor"
       person_id: "10334"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "general press representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
+    - role: "advertising"
+      name: "J Walter Thompson"
+      person_id: "49828"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "Assistant Stage Manager"
       name: "Beth Prevor"
       person_id: "10334"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "General Manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
+    - role: "Company Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "Press Representative"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
+    - role: "General Press Representative"
+      name: "Terry M. Lilly"
+      person_id: "pbp-terrymlilly"
+    - role: "Advertising"
+      name: "Regis Albrecht"
+      person_id: "pbp-regisalbrecht"
+    - role: "Advertising"
+      name: "The Entertainment Group of J. W. Thompson"
+      person_id: "pbp-theentertainmentgroupofjwthompson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -376,26 +415,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Regis Albrecht, The Entertainment Group of J. W. Thompson |
-| Company Manager | Alan Wasser |
-| General Manager | Jack Schlissel, Jay Kingwill |
-| General Press Representative | Henry Luhrman, Terry M. Lilly |
-| Press Representative | Anne Obert Weinberg |
 | Producer | Hale Matthews, Harry Rigby, John Wulp, Terry Allen Kramer |
-| advertising | J Walter Thompson |
-| company manager | Alan Wasser |
-| general manager | Jack Schlissel |
-| general press representative | Henry Luhrman Associates |
-| press representative | Anne Obert Weinberg |
 | producer | John Wulp |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Regis Albrecht, The Entertainment Group of J. W. Thompson |
 | Assistant Stage Manager | Beth Prevor |
+| Company Manager | Alan Wasser |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| General Press Representative | Henry Luhrman, Terry M. Lilly |
+| Press Representative | Anne Obert Weinberg |
 | Production Stage Manager | Franklin Keysar |
+| advertising | J Walter Thompson |
 | assistant stage manager | Beth Prevor |
+| company manager | Alan Wasser |
+| general manager | Jack Schlissel |
+| general press representative | Henry Luhrman Associates |
+| press representative | Anne Obert Weinberg |
 | production stage manager | Franklin Keysar |
 
 ## Orchestra

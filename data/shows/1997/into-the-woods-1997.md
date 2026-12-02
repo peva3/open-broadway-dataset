@@ -286,6 +286,9 @@ people:
       name: "David Wood"
       person_id: "pbp-davidwood"
   crew:
+    - role: "press representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
     - role: "stage manager"
       name: "Mark Dobrow"
       person_id: "74617"
@@ -295,6 +298,15 @@ people:
     - role: "Stage Manager"
       name: "Mark Dobrow"
       person_id: "74617"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -463,17 +475,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | The Publicity Office |
-| Press Representative | Marc Thibodeau, Michael S Borowski |
 | Producer | Andrew Kato, David Wood, Jenny Winer |
-| press representative | Marc Thibodeau |
 | producer | "iii" David Wood |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | The Publicity Office |
+| Press Representative | Marc Thibodeau, Michael S Borowski |
 | Stage Manager | Mark Dobrow, Sherry Cohen |
+| press representative | Marc Thibodeau |
 | stage manager | Mark Dobrow |
 
 ## Orchestra

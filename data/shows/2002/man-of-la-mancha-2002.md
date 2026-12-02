@@ -559,6 +559,15 @@ people:
       name: "Mary Lu Roffe"
       person_id: "pbp-maryluroffe"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate company manager"
+      name: "Amy Merlino"
+      person_id: "4406"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
     - role: "stage manager"
       name: "Bernita Robinson"
       person_id: "9805"
@@ -568,6 +577,15 @@ people:
     - role: "production manager"
       name: "O'Donovan  Bradford"
       person_id: "85592"
+    - role: "company manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Manager"
       name: "O'Donovan &amp; Bradford"
       person_id: "pbp-odonovanampbradford"
@@ -580,6 +598,39 @@ people:
     - role: "Stage Manager"
       name: "Bernita Robinson"
       person_id: "9805"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "Associate Company Manager"
+      name: "Amy Merlino"
+      person_id: "4406"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "oboe"
       performer: "Blair Tindall"
@@ -1286,23 +1337,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Amy Merlino |
 | Associate Producer | Mary Lu Roffe |
-| Casting | Bernard Telsey |
-| Company Manager | Penelope Daulton |
-| General Manager | 321 Theatrical Management |
-| General Press Representative | The Publicity Office |
-| Marketing | TMG - The Marketing Group |
-| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Producer | David Stone, Jon B Platt, Sandy Gallin, Seth M. Siegel, Susan Quint Gallin, USA OSTAR Theatricals |
-| advertising | Inc. Spotco |
-| associate company manager | Amy Merlino |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Penelope Daulton |
 | executive producer | Nancy Nagel Gibbs |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | The Publicity Office |
 | producer | USA OSTAR Theatricals |
 | producer (in association with) | Allen Spivak, JAM Theatricals |
 
@@ -1310,9 +1347,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Amy Merlino |
+| Casting | Bernard Telsey |
+| Company Manager | Penelope Daulton |
+| General Manager | 321 Theatrical Management |
+| General Press Representative | The Publicity Office |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Production Manager | O'Donovan &amp; Bradford |
 | Production Stage Manager | Mahlon Kruse |
 | Stage Manager | Bernita Robinson, Michael John Egan |
+| advertising | Inc. Spotco |
+| associate company manager | Amy Merlino |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Penelope Daulton |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | The Publicity Office |
 | production manager | O'Donovan  Bradford |
 | production stage manager | Mahlon Kruse |
 | stage manager | Bernita Robinson |

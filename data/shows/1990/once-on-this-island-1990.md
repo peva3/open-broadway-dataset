@@ -301,6 +301,12 @@ people:
       name: "Suntory International Corporation"
       person_id: "102013"
   crew:
+    - role: "casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "company manager"
+      name: "Florie Seery"
+      person_id: "34349"
     - role: "stage manager"
       name: "Fred Tyson"
       person_id: "36676"
@@ -310,6 +316,12 @@ people:
     - role: "assistant stage manager"
       name: "PaSean Wilson"
       person_id: "86529"
+    - role: "general press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Leslie Loeb"
       person_id: "66721"
@@ -319,6 +331,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "PaSean Wilson"
       person_id: "86529"
+    - role: "Casting"
+      name: "Alan Filderman"
+      person_id: "1812"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Company Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Percussion Concepts"
       performer: "Norbert Goldberg"
@@ -990,26 +1020,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Alan Filderman, Daniel Swee |
-| Company Manager | Florie Seery |
-| General Manager | James Walsh |
-| General Press Representative | Philip Rinaldi |
 | Producer | Capital Cities / ABC Inc., James Walsh, Suntory International Corporation, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| casting | Daniel Swee |
-| company manager | Florie Seery |
-| general press representative | Philip Rinaldi |
 | producer (in association with) | Playwrights Horizons |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | PaSean Wilson |
+| Casting | Alan Filderman, Daniel Swee |
+| Company Manager | Florie Seery |
+| General Manager | James Walsh |
+| General Press Representative | Philip Rinaldi |
 | Production Stage Manager | Leslie Loeb |
 | Stage Manager | Fred Tyson |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | PaSean Wilson |
+| casting | Daniel Swee |
+| company manager | Florie Seery |
+| general press representative | Philip Rinaldi |
 | production stage manager | Leslie Loeb |
 | stage manager | Fred Tyson |
 

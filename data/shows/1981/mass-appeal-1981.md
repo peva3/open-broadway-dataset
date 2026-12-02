@@ -169,6 +169,21 @@ people:
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "David LeShay"
+      person_id: "21971"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "company manager"
+      name: "Veronica Claypool"
+      person_id: "107032"
     - role: "stage manager"
       name: "William Chance"
       person_id: "110379"
@@ -181,6 +196,27 @@ people:
     - role: "Stage Manager"
       name: "William Chance"
       person_id: "110379"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Company Manager"
+      name: "Veronica Claypool"
+      person_id: "107032"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "David LeShay"
+      person_id: "21971"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -463,20 +499,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Peter Jedlin |
-| Casting | Johnson Liff Associates |
-| Company Manager | Veronica Claypool |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Original Producer | Manhattan+Theatre+Club |
 | Producer | Elizabeth I McCann, Nelle Nugent, Ray Larsen |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Peter Jedlin |
-| casting | Johnson Liff Associates |
-| company manager | Veronica Claypool |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | David LeShay |
 | producer | Nelle Nugent |
 | producer (by arrangement with) | Pearl Tisman Minsky |
 | producer (in association with) | Lynne Meadow |
@@ -486,8 +512,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| Company Manager | Veronica Claypool |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | William Dodds |
 | Stage Manager | William Chance |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Johnson Liff Associates |
+| company manager | Veronica Claypool |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | David LeShay |
 | production stage manager | William Dodds |
 | stage manager | William Chance |
 

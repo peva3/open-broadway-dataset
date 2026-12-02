@@ -217,15 +217,48 @@ people:
     - role: "production stage manager"
       name: "Bill Ross"
       person_id: "11259"
+    - role: "company manager"
+      name: "James Awe"
+      person_id: "51166"
+    - role: "press representative"
+      name: "Judith S Davidson"
+      person_id: "60734"
     - role: "stage manager"
       name: "Julian Barry"
       person_id: "61052"
+    - role: "general press representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
+    - role: "press assistant"
+      name: "Stanley F Kamkinsky"
+      person_id: "100866"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
     - role: "Stage Manager"
       name: "Julian Barry"
       person_id: "61052"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "Company Manager"
+      name: "James Awe"
+      person_id: "51166"
+    - role: "General Press Representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
+    - role: "Press Representative"
+      name: "Ruth Cage"
+      person_id: "97082"
+    - role: "Press Representative"
+      name: "Judith S Davidson"
+      person_id: "60734"
+    - role: "Press Assistant"
+      name: "Stanley F Kamkinsky"
+      person_id: "100866"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -378,27 +411,27 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lyn Austin, Victor Samrock |
-| Casting | Terry Fay |
-| Company Manager | James Awe |
-| General Press Representative | Samuel Lurie |
-| Press Assistant | Stanley F Kamkinsky |
-| Press Representative | Judith S Davidson, Ruth Cage |
 | Producer | Roger L Stevens |
 | assistant to the producer | Martha Wadsworth |
 | associate producer | Victor Samrock |
-| casting | Terry Fay |
-| company manager | James Awe |
-| general press representative | Samuel Lurie |
-| press assistant | Stanley F Kamkinsky |
-| press representative | Judith S Davidson |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | James Awe |
+| General Press Representative | Samuel Lurie |
+| Press Assistant | Stanley F Kamkinsky |
+| Press Representative | Judith S Davidson, Ruth Cage |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Julian Barry |
+| casting | Terry Fay |
+| company manager | James Awe |
+| general press representative | Samuel Lurie |
+| press assistant | Stanley F Kamkinsky |
+| press representative | Judith S Davidson |
 | production stage manager | Bill Ross |
 | stage manager | Julian Barry |
 

@@ -590,6 +590,15 @@ people:
     - role: "stage manager"
       name: "Dennis Murray"
       person_id: "23058"
+    - role: "company manager"
+      name: "John J Garrity"
+      person_id: "57800"
+    - role: "general press representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "press assistant"
+      name: "Ted Isaacs"
+      person_id: "103225"
     - role: "assistant stage manager"
       name: "Walter Russell"
       person_id: "109292"
@@ -602,6 +611,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Walter Russell"
       person_id: "109292"
+    - role: "Company Manager"
+      name: "John J Garrity"
+      person_id: "57800"
+    - role: "General Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -836,12 +851,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John J Garrity |
-| General Press Representative | Samuel J Friedman |
 | Producer | Chic Johnson, Ole Olsen |
-| company manager | John J Garrity |
-| general press representative | Samuel J Friedman |
-| press assistant | Ted Isaacs |
 | producer | Ole Olsen |
 
 ## Stage Crew
@@ -849,8 +859,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Howard Joslin, Walter Russell |
+| Company Manager | John J Garrity |
+| General Press Representative | Samuel J Friedman |
 | Stage Manager | Dennis Murray |
 | assistant stage manager | Walter Russell |
+| company manager | John J Garrity |
+| general press representative | Samuel J Friedman |
+| press assistant | Ted Isaacs |
 | stage manager | Dennis Murray |
 
 ## Orchestra

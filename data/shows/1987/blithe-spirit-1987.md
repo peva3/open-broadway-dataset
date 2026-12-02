@@ -209,6 +209,18 @@ people:
       name: "Sandra Moss"
       person_id: "98502"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
     - role: "production stage manager"
       name: "Murray Gitlin"
       person_id: "83035"
@@ -218,6 +230,24 @@ people:
     - role: "Production Stage Manager"
       name: "TL Boston"
       person_id: "102893"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Kingwill &amp; Goossen, Inc."
+      person_id: "pbp-kingwillampgoosseninc"
+    - role: "Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Reva Cooper"
+      person_id: "pbp-revacooper"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -388,15 +418,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Hughes / Moss Casting |
-| General Manager | Kingwill &amp; Goossen, Inc. |
-| Press Representative | Adrian Bryan Brown, Joshua Ellis, Reva Cooper |
 | Producer | Douglas Urbanski, Karl Allison, Sandra Moss |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Joshua Ellis |
 | producer | Douglas Urbanski |
 | producer (in association with) | Duncan C Weldon |
 
@@ -404,7 +426,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Hughes / Moss Casting |
+| General Manager | Kingwill &amp; Goossen, Inc. |
+| Press Representative | Adrian Bryan Brown, Joshua Ellis, Reva Cooper |
 | Production Stage Manager | Murray Gitlin, TL Boston |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Joshua Ellis |
 | production stage manager | Murray Gitlin |
 
 ## Orchestra

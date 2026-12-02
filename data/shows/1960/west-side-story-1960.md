@@ -598,12 +598,27 @@ people:
     - role: "assistant stage manager"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "company manager"
+      name: "Emmett R Callahan"
+      person_id: "30966"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "production stage manager"
       name: "Joe Calvan"
       person_id: "56263"
+    - role: "casting"
+      name: "Judith Abbott"
+      person_id: "60666"
     - role: "stage manager"
       name: "Ross Hertz"
       person_id: "96397"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Production Stage Manager"
       name: "Joe Calvan"
       person_id: "56263"
@@ -616,6 +631,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "Casting"
+      name: "Judith Abbott"
+      person_id: "60666"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Company Manager"
+      name: "Emmett R Callahan"
+      person_id: "30966"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -877,17 +913,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Casting | Judith Abbott |
-| Company Manager | Emmett R Callahan |
-| General Manager | Carl Fisher |
-| Press Representative | Lewis Harmon, Mary Bryant, Sol Jacobson |
 | Producer | Harold Prince, Robert E Griffith |
-| advertising | Ingram Ash |
-| casting | Judith Abbott |
-| company manager | Emmett R Callahan |
-| general manager | Carl Fisher |
-| press representative | Sol Jacobson |
 | producer | Harold S Prince |
 | producer (by arrangement with) | Roger L Stevens |
 
@@ -895,10 +921,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Arthur Rubin |
+| Casting | Judith Abbott |
+| Company Manager | Emmett R Callahan |
+| General Manager | Carl Fisher |
+| Press Representative | Lewis Harmon, Mary Bryant, Sol Jacobson |
 | Production Stage Manager | Joe Calvan |
 | Stage Manager | Larry Pool, Ross Hertz |
+| advertising | Ingram Ash |
 | assistant stage manager | Arthur Rubin |
+| casting | Judith Abbott |
+| company manager | Emmett R Callahan |
+| general manager | Carl Fisher |
+| press representative | Sol Jacobson |
 | production stage manager | Joe Calvan |
 | stage manager | Ross Hertz |
 

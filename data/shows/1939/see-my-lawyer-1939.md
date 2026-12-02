@@ -184,6 +184,12 @@ people:
       name: "George Abbott"
       person_id: "38274"
   crew:
+    - role: "business manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "press representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
     - role: "stage manager"
       name: "Robert Griffith"
       person_id: "94178"
@@ -196,6 +202,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Walter Wagner"
       person_id: "109352"
+    - role: "Business Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Business Manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -342,11 +360,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Carl Fisher, Charles Harris |
-| Press Representative | Phyllis Perlman, Sol Jacobson |
 | Producer | George Abbott |
-| business manager | Charles Harris |
-| press representative | Phyllis Perlman |
 | producer | George Abbott |
 
 ## Stage Crew
@@ -354,8 +368,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Walter Wagner |
+| Business Manager | Carl Fisher, Charles Harris |
+| Press Representative | Phyllis Perlman, Sol Jacobson |
 | Stage Manager | Robert E Griffith |
 | assistant stage manager | Walter Wagner |
+| business manager | Charles Harris |
+| press representative | Phyllis Perlman |
 | stage manager | Robert Griffith |
 
 ## Orchestra

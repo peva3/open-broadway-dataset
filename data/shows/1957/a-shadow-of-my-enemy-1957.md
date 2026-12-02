@@ -203,6 +203,9 @@ people:
       name: "Nick Mayo"
       person_id: "84690"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
     - role: "production stage manager"
       name: "Ross Bowman"
       person_id: "96385"
@@ -212,6 +215,21 @@ people:
     - role: "Stage Manager"
       name: "Allan Frank"
       person_id: "3668"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Company Manager"
+      name: "Joe Roth"
+      person_id: "56498"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -356,20 +374,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Joe Roth |
-| General Manager | Morris Jacobs |
-| Press Representative | Bernard Simon, David Powers, Harvey B Sabinson |
 | Producer | Nick Mayo |
 | assistant to the producer | Michael Shurtleff |
-| press representative | Bernard Simon |
 | producer | "ii" Nick Mayo |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joe Roth |
+| General Manager | Morris Jacobs |
+| Press Representative | Bernard Simon, David Powers, Harvey B Sabinson |
 | Production Stage Manager | Ross Bowman |
 | Stage Manager | Allan Frank |
+| press representative | Bernard Simon |
 | production stage manager | Ross Bowman |
 
 ## Orchestra

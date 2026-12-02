@@ -186,7 +186,37 @@ people:
     - role: "Executive Producer"
       name: "Vince Mauro"
       person_id: "107381"
-  crew: []
+  crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate general manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "company manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Associate General Manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "Company Manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
+    - role: "General Press Representative"
+      name: "Hunt / Pucci Associates"
+      person_id: "pbp-huntpucciassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -230,7 +260,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -333,26 +362,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Associate General Manager | Gary Gunas |
-| Company Manager | Sam Pagliaro |
 | Executive Producer | Vince Mauro |
-| General Manager | Marvin A Krauss |
-| General Press Representative | Hunt / Pucci Associates |
 | Original Producer | Dee Anthony |
 | Producer | Ron Delsener |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| associate general manager | Gary Gunas |
-| company manager | Sam Pagliaro |
 | executive producer | Vince Mauro |
-| general manager | Marvin A Krauss |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ron Delsener |
 | producer (original producer) | Dee Anthony |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate General Manager | Gary Gunas |
+| Company Manager | Sam Pagliaro |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Hunt / Pucci Associates |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| associate general manager | Gary Gunas |
+| company manager | Sam Pagliaro |
+| general manager | Marvin A Krauss |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -409,7 +439,6 @@ No plot summary recorded.
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

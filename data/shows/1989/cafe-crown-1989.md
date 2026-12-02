@@ -315,9 +315,21 @@ people:
       name: "New York Shakespeare Festival"
       person_id: "pbp-newyorkshakespearefestival"
   crew:
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "stage manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "general manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "press representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
     - role: "production stage manager"
       name: "Thomas A Kelly"
       person_id: "104325"
@@ -327,6 +339,27 @@ people:
     - role: "Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -593,16 +626,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Casting | Nancy Piccione, Rosemarie Tichler |
-| General Manager | Joseph Harris, Peter T Kulok |
 | Original Producer | New York Shakespeare Festival |
-| Press Representative | Richard Kornberg &amp; Associates, Shirley+Herz+Associates |
 | Producer | Arthur Rubin, Francine LeFrak, James L Nederlander, James M Nederlander, LeFrak Entertainment |
-| advertising | Lawrence Weiner And Associates |
-| casting | Rosemarie Tichler |
-| general manager | Peter T Kulok |
-| press representative | Richard Kornberg +Associates |
 | producer | Arthur Rubin |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -610,8 +635,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Nancy Piccione, Rosemarie Tichler |
+| General Manager | Joseph Harris, Peter T Kulok |
+| Press Representative | Richard Kornberg &amp; Associates, Shirley+Herz+Associates |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Lisa Buxbaum |
+| advertising | Lawrence Weiner And Associates |
+| casting | Rosemarie Tichler |
+| general manager | Peter T Kulok |
+| press representative | Richard Kornberg +Associates |
 | production stage manager | Thomas A Kelly |
 | stage manager | Lisa Buxbaum |
 

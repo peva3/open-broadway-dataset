@@ -442,6 +442,21 @@ people:
       name: "Bernard Parker"
       person_id: "9660"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "general manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "company manager"
+      name: "Kathryn Frawley"
+      person_id: "62618"
     - role: "production stage manager"
       name: "Keeth Wallace"
       person_id: "62946"
@@ -454,6 +469,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Louis Mellini"
       person_id: "69194"
+    - role: "Casting"
+      name: "Reuben Cannon"
+      person_id: "pbp-reubencannon"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "General Manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "General Manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Company Manager"
+      name: "Kathryn Frawley"
+      person_id: "62618"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Fisher / LeDonne / Wilner"
+      person_id: "pbp-fisherledonnewilner"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -641,28 +677,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher / LeDonne / Wilner |
 | Associate Producer | Bernard Parker, Reuben Cannon |
-| Casting | Reuben Cannon |
-| Company Manager | Kathryn Frawley |
-| General Manager | Gary Gunas, Joey Parnes, Marvin A Krauss |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Barry Hankerson, Jeffrey Day Sharp |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Bernard Parker |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Kathryn Frawley |
-| general manager | Joey Parnes |
-| general press representative | Jeffrey Richards Associates |
 | producer | Jeffrey Day Sharp |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / LeDonne / Wilner |
 | Assistant Stage Manager | Louis Mellini |
+| Casting | Reuben Cannon |
+| Company Manager | Kathryn Frawley |
+| General Manager | Gary Gunas, Joey Parnes, Marvin A Krauss |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Keeth Wallace |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Louis Mellini |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Kathryn Frawley |
+| general manager | Joey Parnes |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Keeth Wallace |
 
 ## Orchestra

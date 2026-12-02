@@ -236,12 +236,24 @@ people:
     - role: "production stage manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Joseph Olney"
       person_id: "59894"
     - role: "Stage Manager"
       name: "Kelly McCormick"
       person_id: "63096"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -388,9 +400,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Reginald Denenholz, Walter Alford, William Fields |
 | Producer | John Shubert, Roger L Stevens |
-| press representative | William Fields |
 | producer | Roger L Stevens |
 | producer (in association with) | Sherman S Krellberg |
 
@@ -398,8 +408,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Reginald Denenholz, Walter Alford, William Fields |
 | Production Stage Manager | Joseph Olney |
 | Stage Manager | Kelly McCormick |
+| press representative | William Fields |
 | production stage manager | Joseph Olney |
 
 ## Orchestra

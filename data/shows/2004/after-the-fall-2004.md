@@ -356,15 +356,57 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "associate general manager"
+      name: "Jean Haring"
+      person_id: "53582"
+    - role: "casting"
+      name: "Mele Nagler"
+      person_id: "78071"
+    - role: "roundabout general manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
     - role: "Stage Manager"
       name: "Andrea Saraffian"
       person_id: "4600"
+    - role: "Casting"
+      name: "Mele Nagler"
+      person_id: "78071"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Associate General Manager"
+      name: "Jean Haring"
+      person_id: "53582"
+    - role: "Company Manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -657,28 +699,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roundabout Theatre Company |
+| producer | Roundabout Theatre Company |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Eliran Murphy Group |
 | Associate General Manager | Jean Haring |
 | Casting | Mele Nagler |
 | Company Manager | Denys Baker |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Jessica Johnson |
-| Producer | Roundabout Theatre Company |
+| Production Stage Manager | James Harker |
 | Roundabout General Manager | Sydney Beers |
+| Stage Manager | Andrea Saraffian |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Jean Haring |
 | casting | Mele Nagler |
 | company manager | Denys Baker |
 | press representative | Boneau  Bryan Brown |
-| producer | Roundabout Theatre Company |
 | roundabout general manager | Sydney Beers |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | James Harker |
-| Stage Manager | Andrea Saraffian |
 | stage manager | Andrea O Saraffian |
 
 ## Orchestra

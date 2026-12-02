@@ -57,7 +57,37 @@ people:
     - role: "Producer"
       name: "Dasha Epstein"
       person_id: "21373"
-  crew: []
+  crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "company manager"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "press assistant"
+      name: "Kevin Ottem"
+      person_id: "63695"
+    - role: "press associate"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "Company Manager"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Press Associate"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "Press Assistant"
+      name: "Kevin Ottem"
+      person_id: "63695"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -99,7 +129,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -182,24 +211,25 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
 | Assistant to the Producer | Leslie Butler |
-| Company Manager | Earl Shendell |
-| Press Assistant | Kevin Ottem |
-| Press Associate | Susan Bell |
-| Press Representative | Bill Evans |
 | Producer | Dasha Epstein, Emanuel Azenberg |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Leslie Butler |
-| company manager | Earl Shendell |
-| press assistant | Kevin Ottem |
-| press associate | Susan Bell |
-| press representative | Bill Evans |
 | producer | Dasha Epstein |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Earl Shendell |
+| Press Assistant | Kevin Ottem |
+| Press Associate | Susan Bell |
+| Press Representative | Bill Evans |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Earl Shendell |
+| press assistant | Kevin Ottem |
+| press associate | Susan Bell |
+| press representative | Bill Evans |
 
 ## Orchestra
 
@@ -240,7 +270,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

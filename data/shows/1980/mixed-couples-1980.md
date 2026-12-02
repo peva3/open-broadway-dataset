@@ -141,18 +141,42 @@ people:
       name: "Frederick Brisson"
       person_id: "36879"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "general press representative"
+      name: "Helen Stern"
+      person_id: "45617"
     - role: "production stage manager"
       name: "Robert Townsend"
       person_id: "94905"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Production Stage Manager"
       name: "Robert Townsend"
       person_id: "94905"
     - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "General Press Representative"
+      name: "Helen Stern"
+      person_id: "45617"
+    - role: "General Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -285,14 +309,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| General Manager | Victor Samrock |
-| General Press Representative | Helen Stern, Jeffrey Richards Associates, Robert Ganshaw |
 | Producer | Frederick Brisson |
-| advertising | Ash  LeDonne |
 | assistant to the producer | Dwight Frye |
-| general manager | Victor Samrock |
-| general press representative | Helen Stern |
 | producer | Frederick Brisson |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -300,8 +318,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| General Manager | Victor Samrock |
+| General Press Representative | Helen Stern, Jeffrey Richards Associates, Robert Ganshaw |
 | Production Stage Manager | Robert Townsend |
 | Stage Manager | Charles Kindl |
+| advertising | Ash  LeDonne |
+| general manager | Victor Samrock |
+| general press representative | Helen Stern |
 | production stage manager | Robert Townsend |
 | stage manager | Charles Kindl |
 

@@ -531,6 +531,9 @@ people:
       name: "Stewart F. Lane/Bonnie Comley"
       person_id: "pbp-stewartflanebonniecomley"
   crew:
+    - role: "general manager"
+      name: "Matthew W Krawlec"
+      person_id: "76788"
     - role: "Production Manager"
       name: "Buck Mason"
       person_id: "13359"
@@ -543,6 +546,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kelly Stillwell"
       person_id: "63109"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Justin Huff"
+      person_id: "61572"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "General Manager"
+      name: "Matthew W Krawiec"
+      person_id: "76787"
+    - role: "Company Manager"
+      name: "Ryan Lympus"
+      person_id: "97543"
+    - role: "Assistant Company Manager"
+      name: "Claire Trempe"
+      person_id: "18418"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Nicole Capatasto"
+      person_id: "pbp-nicolecapatasto"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Keyboard 2"
       performer: "Steven Landau"
@@ -835,25 +874,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Claire Trempe |
-| Casting | Justin Huff, Telsey + Company |
-| Company Manager | Ryan Lympus |
-| General Manager | Matthew W Krawiec, The Charlotte Wilcox Company |
-| General Press Representative | The Hartman Group |
-| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto, Whitney Holden Gore |
 | Producer | Chunsoo Shin, Independent Presenters Network, Luigi Caiola, Nederlander Presentations Inc, Stewart F. Lane/Bonnie Comley |
-| general manager | Matthew W Krawlec |
 | producer | Chunsoo Shin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Claire Trempe |
 | Assistant Stage Manager | Kelly Stillwell |
+| Casting | Justin Huff, Telsey + Company |
+| Company Manager | Ryan Lympus |
+| General Manager | Matthew W Krawiec, The Charlotte Wilcox Company |
+| General Press Representative | The Hartman Group |
+| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto, Whitney Holden Gore |
 | Production Manager | Buck Mason |
 | Production Stage Manager | Eric Sprosty |
 | Stage Manager | Tom Jeffords |
+| general manager | Matthew W Krawlec |
 
 ## Orchestra
 

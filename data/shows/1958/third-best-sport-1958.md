@@ -182,9 +182,18 @@ people:
       name: "Henry T Weinstein"
       person_id: "46409"
   crew:
+    - role: "press representative"
+      name: "Dick Weaver"
+      person_id: "23542"
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "general manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "company manager"
+      name: "Richard Skinner"
+      person_id: "93155"
     - role: "Stage Manager"
       name: "Karl Nielsen"
       person_id: "61921"
@@ -194,6 +203,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Allen Collins"
       person_id: "3750"
+    - role: "General Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Company Manager"
+      name: "Richard Skinner"
+      person_id: "93155"
+    - role: "Press Representative"
+      name: "Dick Weaver"
+      person_id: "23542"
+    - role: "Press Representative"
+      name: "Ned Armstrong"
+      person_id: "84029"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -333,14 +357,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Henry T Weinstein |
-| Company Manager | Richard Skinner |
-| General Manager | Peter Davis |
-| Press Representative | Dick Weaver, Nat N Dorfman, Ned Armstrong |
 | Producer | The Theatre Guild |
 | associate producer | Henry T Weinstein |
-| company manager | Richard Skinner |
-| general manager | Peter Davis |
-| press representative | Dick Weaver |
 | producer | Guild |
 
 ## Stage Crew
@@ -348,7 +366,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Allen Collins |
+| Company Manager | Richard Skinner |
+| General Manager | Peter Davis |
+| Press Representative | Dick Weaver, Nat N Dorfman, Ned Armstrong |
 | Stage Manager | Karl Nielsen, Spofford J. Beadle |
+| company manager | Richard Skinner |
+| general manager | Peter Davis |
+| press representative | Dick Weaver |
 | stage manager | Karl Nielsen |
 
 ## Orchestra

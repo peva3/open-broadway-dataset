@@ -239,12 +239,24 @@ people:
       name: "Leland Hayward"
       person_id: "65886"
   crew:
+    - role: "company manager"
+      name: "Abe Cohen"
+      person_id: "555"
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "production stage manager"
       name: "David Gray Jr."
       person_id: "21791"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "assistant stage manager"
       name: "James Jolley"
       person_id: "51718"
+    - role: "casting"
+      name: "Marshall Jamison"
+      person_id: "74989"
     - role: "stage manager"
       name: "Robert Linden"
       person_id: "94425"
@@ -257,6 +269,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Jolley"
       person_id: "51718"
+    - role: "Casting"
+      name: "Marshall Jamison"
+      person_id: "74989"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "Press Representative"
+      name: "Lorella Val Mery"
+      person_id: "68534"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -573,14 +600,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Marshall Jamison |
-| General Manager | Herman Bernstein |
-| Press Representative | Abner D Klipstein, Leo Freedman, Lorella Val Mery |
 | Producer | Leland Hayward |
-| casting | Marshall Jamison |
-| company manager | Abe Cohen |
-| general manager | Herman Bernstein |
-| press representative | Abner D Klipstein |
 | producer | Leland Hayward |
 
 ## Stage Crew
@@ -588,9 +608,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | James Jolley |
+| Casting | Marshall Jamison |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, Leo Freedman, Lorella Val Mery |
 | Production Stage Manager | David Gray Jr. |
 | Stage Manager | Robert Linden |
 | assistant stage manager | James Jolley |
+| casting | Marshall Jamison |
+| company manager | Abe Cohen |
+| general manager | Herman Bernstein |
+| press representative | Abner D Klipstein |
 | production stage manager | David Gray Jr. |
 | stage manager | Robert Linden |
 

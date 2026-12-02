@@ -150,18 +150,51 @@ people:
       name: "David Langworthy"
       person_id: "21958"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "production stage manager"
       name: "Ed Aldridge"
       person_id: "26521"
+    - role: "casting"
+      name: "John Lyons"
+      person_id: "58013"
+    - role: "company manager"
+      name: "Marion Finkler"
+      person_id: "74047"
     - role: "stage manager"
       name: "Noel Stern"
       person_id: "85108"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "Production Stage Manager"
       name: "Edwin Aldridge"
       person_id: "28422"
     - role: "Stage Manager"
       name: "Noel Stern"
       person_id: "85108"
+    - role: "Casting"
+      name: "Donna Isaacson"
+      person_id: "24451"
+    - role: "Casting"
+      name: "John Lyons"
+      person_id: "58013"
+    - role: "General Manager"
+      name: "Kingwill &amp; Goossen, Inc."
+      person_id: "pbp-kingwillampgoosseninc"
+    - role: "Company Manager"
+      name: "Marion Finkler"
+      person_id: "74047"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -302,19 +335,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Golden Group |
 | Associate Producer | David Langworthy, Norma Langworthy |
-| Casting | Donna Isaacson, John Lyons |
-| Company Manager | Marion Finkler |
-| General Manager | Kingwill &amp; Goossen, Inc. |
-| General Press Representative | David Powers |
 | Producer | Arthur Whitelaw, Byron Goldman, Dick Button |
-| advertising | The Golden Group |
 | associate producer | David Langworthy |
-| casting | John Lyons |
-| company manager | Marion Finkler |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | David Powers |
 | producer | Arthur Whitelaw |
 | producer (by arrangement with) | Williamstown Theatre Festival |
 
@@ -322,8 +345,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Donna Isaacson, John Lyons |
+| Company Manager | Marion Finkler |
+| General Manager | Kingwill &amp; Goossen, Inc. |
+| General Press Representative | David Powers |
 | Production Stage Manager | Edwin Aldridge |
 | Stage Manager | Noel Stern |
+| advertising | The Golden Group |
+| casting | John Lyons |
+| company manager | Marion Finkler |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | David Powers |
 | production stage manager | Ed Aldridge |
 | stage manager | Noel Stern |
 

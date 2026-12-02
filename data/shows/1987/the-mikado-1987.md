@@ -521,6 +521,15 @@ people:
       name: "The Stratford Festival of Canada"
       person_id: "pbp-thestratfordfestivalofcanada"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Lynn McKay"
+      person_id: "70456"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "stage manager"
       name: "Pat Thomas"
       person_id: "86874"
@@ -533,6 +542,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Shirley Third"
       person_id: "99959"
+    - role: "General Manager"
+      name: "Frank Scardino Associates, Inc."
+      person_id: "pbp-frankscardinoassociatesinc"
+    - role: "Company Manager"
+      name: "Lynn McKay"
+      person_id: "70456"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -794,15 +812,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Lynn McKay |
 | Executive Producer | Brian Macdonald |
-| General Manager | Frank Scardino Associates, Inc. |
-| General Press Representative | Max Eisen |
 | Original Producer | The Stratford Festival of Canada |
 | Producer | Brian Macdonald Productions, David Mirvish, Ed Mirvish |
-| company manager | Lynn McKay |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Max Eisen |
 | producer | David Mirvish |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -811,8 +823,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Shirley Third |
+| Company Manager | Lynn McKay |
+| General Manager | Frank Scardino Associates, Inc. |
+| General Press Representative | Max Eisen |
 | Stage Manager | Pat Thomas |
 | assistant stage manager | Shirley Third |
+| company manager | Lynn McKay |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Max Eisen |
 | stage manager | Pat Thomas |
 
 ## Orchestra

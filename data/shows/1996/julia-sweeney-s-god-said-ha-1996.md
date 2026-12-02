@@ -124,15 +124,39 @@ people:
       name: "On The Fly Entertainment"
       person_id: "pbp-ontheflyentertainment"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "general manager"
+      name: "Inc. Fremont Associates"
+      person_id: "37144"
+    - role: "marketing"
+      name: "Michelle Leslie"
+      person_id: "79427"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "Assistant Stage Manager"
       name: "Doug MacArthur"
       person_id: "25597"
+    - role: "General Manager"
+      name: "Fremont Associates"
+      person_id: "pbp-fremontassociates"
+    - role: "General Manager"
+      name: "Steven Chaikelson"
+      person_id: "101637"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -305,15 +329,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Co-Producer | On The Fly Entertainment, Pachyderm Entertainment |
-| General Manager | Fremont Associates, Steven Chaikelson |
-| General Press Representative | Aperture Public Relations |
 | Producer | Caralyn Fuld, F. O. J. Productions, Gavin Polone, Georgia Frontiere, James B Freydberg, Jon Steingart, Lifetime Television |
-| advertising | Inc. Serino Coyne |
-| general manager | Inc. Fremont Associates |
-| marketing | Michelle Leslie |
-| press representative | Boneau  Bryan Brown |
 | producer | Lifetime Television |
 | producer (co-producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -321,8 +338,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Doug MacArthur |
+| General Manager | Fremont Associates, Steven Chaikelson |
+| General Press Representative | Aperture Public Relations |
 | Production Stage Manager | Franklin Keysar |
+| advertising | Inc. Serino Coyne |
+| general manager | Inc. Fremont Associates |
+| marketing | Michelle Leslie |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Franklin Keysar |
 
 ## Orchestra

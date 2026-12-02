@@ -84,12 +84,36 @@ people:
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
   crew:
+    - role: "company manager"
+      name: "Abby Evans"
+      person_id: "534"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Childs Management Corporation"
+      person_id: "17617"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "stage manager"
       name: "Shannon Rhodes"
       person_id: "99498"
     - role: "Stage Manager"
       name: "Shannon Rhodes"
       person_id: "99498"
+    - role: "General Manager"
+      name: "Childs Management Corporation"
+      person_id: "17617"
+    - role: "Company Manager"
+      name: "Abby Evans"
+      person_id: "534"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -247,22 +271,22 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Abby Evans |
-| General Manager | Childs Management Corporation |
-| General Press Representative | Aperture Public Relations |
 | Producer | Herbert Goldsmith, Jujamcyn Theaters, The Imagination Company |
-| advertising | Inc. Serino Coyne |
-| company manager | Abby Evans |
-| general manager | Childs Management Corporation |
-| general press representative | Boneau  Bryan Brown |
 | producer | The Imagination Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Abby Evans |
+| General Manager | Childs Management Corporation |
+| General Press Representative | Aperture Public Relations |
 | Stage Manager | Shannon Rhodes |
+| advertising | Inc. Serino Coyne |
+| company manager | Abby Evans |
+| general manager | Childs Management Corporation |
+| general press representative | Boneau  Bryan Brown |
 | stage manager | Shannon Rhodes |
 
 ## Orchestra

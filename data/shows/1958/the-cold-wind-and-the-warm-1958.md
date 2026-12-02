@@ -206,6 +206,15 @@ people:
       name: "The Producers Theatre"
       person_id: "103880"
   crew:
+    - role: "press representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "general manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "company manager"
+      name: "Robert Hector"
+      person_id: "94233"
     - role: "stage manager"
       name: "Walter Neal"
       person_id: "109225"
@@ -215,6 +224,24 @@ people:
     - role: "Stage Manager"
       name: "Walter Neal"
       person_id: "109225"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "Robert Hector"
+      person_id: "94233"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -383,21 +410,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Robert Hector |
-| General Manager | Oscar E Olesen |
-| Press Representative | Barry Hyams, Bob Ullman, Lila Glaser King, Shirley Herz |
 | Producer | The Producers Theatre |
-| company manager | Robert Hector |
-| general manager | Oscar Olesen |
-| press representative | Bob Ullman |
 | producer | The Producers Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Robert Hector |
+| General Manager | Oscar E Olesen |
+| Press Representative | Barry Hyams, Bob Ullman, Lila Glaser King, Shirley Herz |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Walter Neal |
+| company manager | Robert Hector |
+| general manager | Oscar Olesen |
+| press representative | Bob Ullman |
 | stage manager | Walter Neal |
 
 ## Orchestra

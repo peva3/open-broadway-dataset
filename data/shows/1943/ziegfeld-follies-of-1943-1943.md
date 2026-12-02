@@ -1080,6 +1080,12 @@ people:
     - role: "stage manager"
       name: "Fred DeCordova"
       person_id: "36376"
+    - role: "associate press representative"
+      name: "Howard Newman"
+      person_id: "47494"
+    - role: "company manager"
+      name: "Phil Adler"
+      person_id: "89545"
     - role: "Stage Manager"
       name: "Frederick De Cordova"
       person_id: "36901"
@@ -1089,6 +1095,12 @@ people:
     - role: "Stage Manager"
       name: "Danny Brennan"
       person_id: "21150"
+    - role: "Associate Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
+    - role: "Company Manager"
+      name: "Philip Adler"
+      person_id: "89649"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1486,11 +1498,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Howard Newman |
-| Company Manager | Philip Adler |
 | Producer | Messrs Shubert |
-| associate press representative | Howard Newman |
-| company manager | Phil Adler |
 | producer | Messrs Shubert |
 | producer (in association with) | Lou Walters |
 
@@ -1498,8 +1506,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Howard Newman |
+| Company Manager | Philip Adler |
 | Production Manager | Archie Thomson |
 | Stage Manager | Danny Brennan, Frederick De Cordova |
+| associate press representative | Howard Newman |
+| company manager | Phil Adler |
 | production manager | Archie Thomson |
 | stage manager | Fred DeCordova |
 

@@ -332,15 +332,60 @@ people:
       name: "Alecia Parker"
       person_id: "2406"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
     - role: "production stage manager"
       name: "Beverley Randolph"
       person_id: "10917"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "marketing consultant"
+      name: "Hayley Sumner"
+      person_id: "44691"
+    - role: "company manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "general manager"
+      name: "Lynn Landis"
+      person_id: "70447"
     - role: "stage manager"
       name: "Rick Steiger"
       person_id: "93363"
     - role: "Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "Casting"
+      name: "Wendy Ettinger"
+      person_id: "109691"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "General Manager"
+      name: "Barbara Darwall"
+      person_id: "8195"
+    - role: "Company Manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Marketing Consultant"
+      name: "Dan Klores Associates, Inc."
+      person_id: "pbp-dankloresassociatesinc"
+    - role: "Marketing Consultant"
+      name: "Hayley Sumner"
+      person_id: "44691"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
     - role: "Production Stage Manager"
       name: "Beverley Randolph"
       person_id: "10917"
@@ -353,6 +398,15 @@ people:
     - role: "Stage Manager"
       name: "Kate Riddle"
       person_id: "62116"
+    - role: "General Manager"
+      name: "Lynn Landis"
+      person_id: "70447"
+    - role: "Company Manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra:
     - instrument: "percussion"
       performer: "Greg Landis"
@@ -1051,22 +1105,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc., LeDonne, Wilner &amp; Weiner, Inc. |
 | Associate Producer | Alecia Parker |
-| Casting | Amy Schecter, Stuart Howard, Wendy Ettinger |
-| Company Manager | Kim Sellon, Robb Lady |
-| General Manager | Barbara Darwall, Lynn Landis |
-| Marketing Consultant | Dan Klores Associates, Inc., Hayley Sumner |
-| Press Representative | The Pete Sanders Group |
 | Producer | Barry &amp; Fran Weissler |
-| advertising | Grey Entertainment & Media |
 | assistant to the producer | Nancy Wilson |
 | associate producer | Alecia Parker |
-| casting | Amy Schecter |
-| company manager | Kim Sellon |
-| general manager | Lynn Landis |
-| marketing consultant | Hayley Sumner |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Fran Weissler |
 | producer (in association with) | Masakazu Shibaoka |
 
@@ -1074,8 +1116,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc., LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Amy Schecter, Stuart Howard, Wendy Ettinger |
+| Company Manager | Kim Sellon, Robb Lady |
+| General Manager | Barbara Darwall, Lynn Landis |
+| Marketing Consultant | Dan Klores Associates, Inc., Hayley Sumner |
+| Press Representative | The Pete Sanders Group |
 | Production Stage Manager | Beverley Randolph, Maureen F Gibson |
 | Stage Manager | Karen Armstrong, Kate Riddle, Rick Steiger |
+| advertising | Grey Entertainment & Media |
+| casting | Amy Schecter |
+| company manager | Kim Sellon |
+| general manager | Lynn Landis |
+| marketing consultant | Hayley Sumner |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Beverley Randolph |
 | stage manager | Rick Steiger |
 

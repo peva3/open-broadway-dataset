@@ -420,12 +420,24 @@ people:
     - role: "assistant stage manager"
       name: "Danny Ruvolo"
       person_id: "21202"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "advertising"
+      name: "Jeff Ash"
+      person_id: "54137"
     - role: "Stage Manager"
       name: "Alisa Adler"
       person_id: "3572"
     - role: "Assistant Stage Manager"
       name: "Danny Ruvolo"
       person_id: "21202"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Jeffrey Ash"
+      person_id: "pbp-jeffreyash"
   orchestra:
     - instrument: "bass & tuba"
       performer: "Austin Wallace"
@@ -766,21 +778,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Jeffrey Ash |
-| Press Representative | David Powers |
 | Producer | Alexander H Cohen, Bernard Delfont |
-| advertising | Jeff Ash |
 | associate producer | Roy A Somlyo |
-| press representative | David Powers |
 | producer | Bernard Delfont |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jeffrey Ash |
 | Assistant Stage Manager | Danny Ruvolo |
+| Press Representative | David Powers |
 | Stage Manager | Alisa Adler |
+| advertising | Jeff Ash |
 | assistant stage manager | Danny Ruvolo |
+| press representative | David Powers |
 | stage manager | Alisa Jill Adler |
 
 ## Orchestra

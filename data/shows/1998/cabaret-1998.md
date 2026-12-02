@@ -965,6 +965,15 @@ people:
       name: "Sydney Beers"
       person_id: "102516"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "assistant stage manager"
       name: "Jenny Dewar"
       person_id: "54645"
@@ -974,6 +983,12 @@ people:
     - role: "production manager"
       name: "Michael D Curry"
       person_id: "78573"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "roundabout company manager"
+      name: "Peilin Chou"
+      person_id: "88735"
     - role: "production stage manager"
       name: "Peter Wolf"
       person_id: "89484"
@@ -989,9 +1004,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Scott Crawford"
       person_id: "pbp-scottcrawford"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "Associate Casting"
+      name: "Matt Schreiber"
+      person_id: "76626"
     - role: "Company / House Manager"
       name: "Beth Venable"
       person_id: "pbp-bethvenable"
+    - role: "Roundabout Company Manager"
+      name: "Peilin Chou"
+      person_id: "88735"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Erin Dunn"
+      person_id: "pbp-erindunn"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Andrew Palladino"
+      person_id: "pbp-andrewpalladino"
+    - role: "Press Representative"
+      name: "Amy Nieporent"
+      person_id: "pbp-amynieporent"
+    - role: "Advertising"
+      name: "Nappi / Eliran / Murphy, Ltd."
+      person_id: "pbp-nappieliranmurphyltd"
+    - role: "Roundabout General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
     - role: "Production Stage Manager"
       name: "Richard Hester"
       person_id: "92816"
@@ -1004,6 +1052,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jenny Dewar"
       person_id: "54645"
+    - role: "Company Manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "Roundabout Company Manager"
+      name: "Denys Baker"
+      person_id: "23102"
   orchestra:
     - instrument: "Kit Kat Band - Piano"
       performer: "Patrick Vaccariello"
@@ -3567,36 +3621,36 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran / Murphy, Ltd. |
-| Associate Casting | Matt Schreiber |
-| Casting | Pat McCorkle |
-| Company Manager | Barbara Crompton |
 | Executive Producer | Sydney Beers |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Amy Nieporent, Andrew Palladino, Erin Dunn, Jackie Green |
 | Producer | Roundabout Theatre Company |
-| Roundabout Company Manager | Denys Baker, Peilin Chou |
-| Roundabout General Manager | Ellen Richard |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Pat McCorkle |
-| company manager | Barbara Crompton |
-| press representative | Boneau  Bryan Brown |
 | producer | Roundabout Theatre Company |
 | producer (in association with) | Elizabeth Williams |
-| roundabout company manager | Peilin Chou |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
 | Assistant Stage Manager | Jenny Dewar, Scott Crawford |
+| Associate Casting | Matt Schreiber |
+| Casting | Pat McCorkle |
 | Company / House Manager | Beth Venable |
+| Company Manager | Barbara Crompton |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Amy Nieporent, Andrew Palladino, Erin Dunn, Jackie Green |
 | Production Manager | Michael Curry |
 | Production Stage Manager | Peter Hanson, Peter Wolf, Richard Hester, Sydney Beers |
+| Roundabout Company Manager | Denys Baker, Peilin Chou |
+| Roundabout General Manager | Ellen Richard |
 | Stage Manager | Jon Krause |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jenny Dewar |
+| casting | Pat McCorkle |
+| company manager | Barbara Crompton |
+| press representative | Boneau  Bryan Brown |
 | production manager | Michael D Curry |
 | production stage manager | Peter Wolf |
+| roundabout company manager | Peilin Chou |
 | stage manager | Jon Krause |
 
 ## Orchestra

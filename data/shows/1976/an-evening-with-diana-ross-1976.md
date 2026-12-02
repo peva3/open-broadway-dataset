@@ -143,12 +143,48 @@ people:
       name: "Danny O'Donovan"
       person_id: "21196"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press"
+      name: "Bud Westman"
+      person_id: "13392"
+    - role: "company manager"
+      name: "David Wyler"
+      person_id: "22438"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
     - role: "stage manager"
       name: "Michael Coyte"
       person_id: "78550"
     - role: "Stage Manager"
       name: "Michael Coyte"
       person_id: "78550"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "David Wyler"
+      person_id: "22438"
+    - role: "Personal Press Representative for Miss Ross"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Personal Press Representative for Miss Ross"
+      name: "Sheldon Roskin"
+      person_id: "pbp-sheldonroskin"
+    - role: "General Press Representative"
+      name: "Solters &amp; Roskin, Inc."
+      person_id: "pbp-soltersamproskininc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -295,24 +331,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
-| Company Manager | David Wyler |
-| General Manager | Marvin A Krauss |
-| General Press Representative | Solters &amp; Roskin, Inc. |
-| Personal Press Representative for Miss Ross | Lee Solters, Sheldon Roskin |
 | Producer | Danny O'Donovan |
-| advertising | Matthew Serino |
-| company manager | David Wyler |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press | Bud Westman |
 | producer | Danny O'Donovan |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Company Manager | David Wyler |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Solters &amp; Roskin, Inc. |
+| Personal Press Representative for Miss Ross | Lee Solters, Sheldon Roskin |
 | Stage Manager | Michael Coyte |
+| advertising | Matthew Serino |
+| company manager | David Wyler |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press | Bud Westman |
 | stage manager | Michael Coyte |
 
 ## Orchestra

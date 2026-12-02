@@ -539,6 +539,9 @@ people:
       name: "The National Yiddish Theatre – Folksbiene"
       person_id: "pbp-thenationalyiddishtheatrefolksbiene"
   crew:
+    - role: "Casting"
+      name: "Jamibeth Margolis"
+      person_id: "52333"
     - role: "Production Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
@@ -551,6 +554,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kayla Uribe"
       person_id: "pbp-kaylauribe"
+    - role: "General Manager"
+      name: "Beverly Edwards"
+      person_id: "10930"
+    - role: "Assistant General Manager"
+      name: "Justin Black"
+      person_id: "pbp-justinblack"
+    - role: "Company Manager"
+      name: "Mike McLinden"
+      person_id: "pbp-mikemclinden"
+    - role: "Assistant Company Manager"
+      name: "Weiyi Liang"
+      person_id: "pbp-weiyiliang"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Gerilyn Shur"
+      person_id: "pbp-gerilynshur"
+    - role: "Press Representative"
+      name: "Ellie Detweiler"
+      person_id: "pbp-elliedetweiler"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra:
     - instrument: "Keyboard"
       performer: "John O'Neill"
@@ -878,24 +914,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Weiyi Liang |
-| Assistant General Manager | Justin Black |
-| Casting | Jamibeth Margolis |
 | Co-Producer | Adam Riemer, Addiss Keena/Amuse, Inc., Bellanca Vasi/John &amp; Ron Yonover, Burba Hayes LLC/Hunter Johnson, Caiola Productions, Christine Petti, David &amp; Lori Hsieh, David Bryant, David Gemunder, Frederic J. Siegel/The StoryLine Project, Good Productions, Greg Field, Harold Matzner, Harvey &amp; Sandy Platt, Hunter Arnold, In Unison Productions, Ira &amp; Yael Kleinman, James L Nederlander, Jamie deRoy, Joanne Sherry Mitchell, Jonathan and Rae Corr, Larry &amp; Robin Kaufman, Larry Starr, Laurie Tisch, Marco Santarelli, Mark E. Jacobs, Mark Revitz, Matthew Rosenthal, Michael B. Cox, Michael D'Angora, Michael Patrick, Michelle J. Kaplan/Megan Ann Rasmussen, Neil Gooding Productions, Networks Presentations, Nick Padgett, Paul Gavriani, PickleStar A Cohen, Quixote Productions, Rob Kolson, Sara Miller McCune, Scott Abrams, Sig Anderman, Steve Kyriakis &amp; Matt Donaldson, Susan DuBow, Tom D'Angora, Viva Diva USA Inc/Theatre Nerd Productions, Willette &amp; Manny Klausner, Witzend Productions |
-| Company Manager | Mike McLinden |
-| Digital Marketing | Situation Interactive |
-| General Manager | Beverly Edwards |
-| General Press Representative | DKC/O&amp;M |
 | Originating Producer | The National Yiddish Theatre – Folksbiene |
-| Press Representative | Ellie Detweiler, Gerilyn Shur, Pete Sanders, Rick Miramontez |
 | Producer | Garry C Kief, Ken Davenport, Sandi Moran |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Weiyi Liang |
+| Assistant General Manager | Justin Black |
 | Assistant Stage Manager | Amanda M. Stuart, Kayla Uribe |
+| Casting | Jamibeth Margolis |
+| Company Manager | Mike McLinden |
+| Digital Marketing | Situation Interactive |
+| General Manager | Beverly Edwards |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Ellie Detweiler, Gerilyn Shur, Pete Sanders, Rick Miramontez |
 | Production Stage Manager | Scott Taylor Rollison |
 | Stage Manager | Christopher Kee Anaya-Gorman |
 

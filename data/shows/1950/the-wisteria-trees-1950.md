@@ -280,9 +280,18 @@ people:
       name: "Leland Hayward"
       person_id: "65886"
   crew:
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "production stage manager"
       name: "Alan Anderson"
       person_id: "1747"
+    - role: "company manager"
+      name: "Harry Kline"
+      person_id: "44131"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "stage manager"
       name: "Robert Linden"
       person_id: "94425"
@@ -292,6 +301,18 @@ people:
     - role: "Stage Manager"
       name: "Robert Linden"
       person_id: "94425"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Harry Kline"
+      person_id: "44131"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -493,20 +514,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harry Kline |
-| General Manager | Herman Bernstein |
-| Press Representative | Abner D Klipstein, Leo Freedman |
 | Producer | Joshua Logan, Leland Hayward |
-| company manager | Harry Kline |
-| general manager | Herman Bernstein |
-| press representative | Abner D Klipstein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Kline |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, Leo Freedman |
 | Production Stage Manager | Alan Anderson |
 | Stage Manager | Robert Linden |
+| company manager | Harry Kline |
+| general manager | Herman Bernstein |
+| press representative | Abner D Klipstein |
 | production stage manager | Alan Anderson |
 | stage manager | Robert Linden |
 

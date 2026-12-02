@@ -228,6 +228,18 @@ people:
     - role: "stage manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "company manager"
+      name: "Elizabeth M Blitzer"
+      person_id: "29662"
+    - role: "casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "press representative"
+      name: "Sam Rudy"
+      person_id: "98184"
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
@@ -237,6 +249,36 @@ people:
     - role: "Stage Manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "Casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
+    - role: "General Manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Associate General Manager"
+      name: "Elizabeth M Blitzer"
+      person_id: "29662"
+    - role: "Company Manager"
+      name: "Elizabeth M Blitzer"
+      person_id: "29662"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -645,29 +687,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | Elizabeth M Blitzer |
-| Casting | Jack Bowdan, Jay Binder, Laura Stanczyk |
-| Company Manager | Elizabeth M Blitzer |
 | Executive Producer | Joey Parnes |
-| General Manager | Joey Parnes |
-| General Press Representative | Shirley+Herz+Associates |
-| Marketing | HHC Marketing |
-| Press Representative | Sam Rudy |
 | Producer | Daryl Roth, Elizabeth I McCann, James L Nederlander, Nick Simunek, Roger Berlind, Scott Rudin, Terry Allen Kramer |
-| advertising | Inc. Spotco |
-| casting | Laura Stanczyk |
-| company manager | Elizabeth M Blitzer |
 | executive producer | Joey Parnes |
-| press representative | Sam Rudy |
 | producer | Nick Simunek |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Elizabeth M Blitzer |
+| Casting | Jack Bowdan, Jay Binder, Laura Stanczyk |
+| Company Manager | Elizabeth M Blitzer |
+| General Manager | Joey Parnes |
+| General Press Representative | Shirley+Herz+Associates |
+| Marketing | HHC Marketing |
+| Press Representative | Sam Rudy |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Allison Sommers |
+| advertising | Inc. Spotco |
+| casting | Laura Stanczyk |
+| company manager | Elizabeth M Blitzer |
+| press representative | Sam Rudy |
 | production stage manager | Susie Cordon |
 | stage manager | Allison Sommers |
 

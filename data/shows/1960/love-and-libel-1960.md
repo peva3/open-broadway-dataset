@@ -226,9 +226,15 @@ people:
     - role: "stage manager"
       name: "Jack Hutt"
       person_id: "50349"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "Stage Manager"
       name: "Jack Hutt"
       person_id: "50349"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -374,9 +380,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Nat N Dorfman |
 | Producer | The Theatre Guild |
-| press representative | Nat Dorfman |
 | producer | Guild |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Don Herbert |
@@ -385,7 +389,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Nat N Dorfman |
 | Stage Manager | Jack Hutt |
+| press representative | Nat Dorfman |
 | stage manager | Jack Hutt |
 
 ## Orchestra

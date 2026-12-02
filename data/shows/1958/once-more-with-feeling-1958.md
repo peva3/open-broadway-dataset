@@ -174,9 +174,15 @@ people:
       name: "Henry M Margolis"
       person_id: "46256"
   crew:
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
     - role: "production stage manager"
       name: "David Kanter"
       person_id: "21898"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "stage manager"
       name: "Paul Leaf"
       person_id: "87777"
@@ -186,6 +192,15 @@ people:
     - role: "Stage Manager"
       name: "Paul Leaf"
       person_id: "87777"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -340,19 +355,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Al Goldin |
-| Press Representative | Martin Shwartz, Richard Maney |
 | Producer | Henry M Margolis, Martin Gabel |
-| general manager | Al Goldin |
-| press representative | Martin Shwartz |
 | producer | Henry M Margolis |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Al Goldin |
+| Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | David Kanter |
 | Stage Manager | Paul Leaf |
+| general manager | Al Goldin |
+| press representative | Martin Shwartz |
 | production stage manager | David Kanter |
 | stage manager | Paul Leaf |
 

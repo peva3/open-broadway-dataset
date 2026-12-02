@@ -358,9 +358,18 @@ people:
       name: "Bernie Brillstein"
       person_id: "pbp-berniebrillstein"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Allan Williams"
+      person_id: "3730"
     - role: "stage manager"
       name: "Ana M Garcia"
       person_id: "4466"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "production stage manager"
       name: "Bess Marie Glorioso"
       person_id: "10148"
@@ -370,6 +379,12 @@ people:
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "company manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -382,6 +397,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Brent Peterson"
       person_id: "12763"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "General Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "General Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "General Press Representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "General Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "trumpet/piccolo trumpet/flugelhorn"
       performer: "Brian Pareschi"
@@ -855,22 +903,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Brown Pinto Productions, Lisa Lapan, Terry Schnuck |
-| Casting | Telsey + Company |
-| Company Manager | Penelope Daulton |
 | Executive Producer | Bernie Brillstein, Joanna Hagan |
-| General Manager | Alan Wasser Associates, Allan Williams |
-| General Press Representative | Barlow Hartman, Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
-| Marketing | TMG - The Marketing Group |
 | Producer | Base Entertainment, Harbor Entertainment, Jeffrey A. Sine, Roy Furman |
-| advertising | Inc. Spotco |
 | associate producer | Brown Pinto Productions |
-| company manager | Penelope Daulton |
 | executive producer | Joanna Hagan |
-| general manager | Allan Williams |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Barlow Hartman Public Relations |
 | producer | Jeffrey Sine |
 | producer (in association with) | Terry E Schnuck |
 
@@ -878,11 +915,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Brent Peterson |
+| Casting | Telsey + Company |
+| Company Manager | Penelope Daulton |
+| General Manager | Alan Wasser Associates, Allan Williams |
+| General Press Representative | Barlow Hartman, Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
+| Marketing | TMG - The Marketing Group |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Bess Marie Glorioso |
 | Stage Manager | Ana M Garcia |
+| advertising | Inc. Spotco |
 | assistant stage manager | Brent Peterson |
+| company manager | Penelope Daulton |
+| general manager | Allan Williams |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Barlow Hartman Public Relations |
 | production manager | Juniper Street Productions |
 | production stage manager | Bess Marie Glorioso |
 | stage manager | Ana M Garcia |

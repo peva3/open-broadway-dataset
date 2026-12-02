@@ -696,6 +696,12 @@ people:
     - role: "Stage Manager"
       name: "Burton McEvilly"
       person_id: "13582"
+    - role: "Company Manager"
+      name: "John Berger"
+      person_id: "pbp-johnberger"
+    - role: "Press Representative"
+      name: "S. J. Brody"
+      person_id: "pbp-sjbrody"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1027,8 +1033,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John Berger |
-| Press Representative | S. J. Brody |
 | Producer | Arthur M Wirtz, Sonart Productions Inc., Sonja Henie |
 | producer | Arthur M Wirtz |
 
@@ -1036,6 +1040,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John Berger |
+| Press Representative | S. J. Brody |
 | Stage Manager | Burton McEvilly |
 
 ## Orchestra

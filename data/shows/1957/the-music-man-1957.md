@@ -646,6 +646,9 @@ people:
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
+    - role: "company manager"
+      name: "Albert H Rosen"
+      person_id: "2095"
     - role: "assistant stage manager"
       name: "Bob Howard"
       person_id: "12033"
@@ -655,18 +658,51 @@ people:
     - role: "stage manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "casting"
+      name: "Vaughan Bellaver"
+      person_id: "106752"
     - role: "Production Stage Manager"
       name: "Henri Caubisens"
       person_id: "45897"
     - role: "Stage Manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "Casting"
+      name: "Vaughan Bellaver"
+      person_id: "106752"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Company Manager"
+      name: "Milton Pollack"
+      person_id: "80119"
+    - role: "General Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "General Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "General Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "Assistant Stage Manager"
       name: "Robert Howard"
       person_id: "94267"
     - role: "Assistant Stage Manager"
       name: "Vernon Lusby"
       person_id: "107011"
+    - role: "Company Manager"
+      name: "Albert H Rosen"
+      person_id: "2095"
+    - role: "General Press Representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
+    - role: "General Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1274,15 +1310,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Vaughan Bellaver |
 | Co-Producer | Herbert Greene |
-| Company Manager | Albert H Rosen, Milton Pollack |
-| General Manager | Max Allentuck |
-| General Press Representative | Abner D Klipstein, Arthur Cantor, Gertrude Kirschner, Howard Newman, Ted Goldsmith |
 | Producer | Herbert Greene, Kermit Bloomgarden |
-| casting | Vaughan Bellaver |
-| company manager | Albert H Rosen |
-| general manager | Max Allentuck |
 | producer | Kermit Bloomgarden |
 | producer (in association with) | Inc. Frank Productions |
 
@@ -1291,9 +1320,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Robert Howard, Vernon Lusby |
+| Casting | Vaughan Bellaver |
+| Company Manager | Albert H Rosen, Milton Pollack |
+| General Manager | Max Allentuck |
+| General Press Representative | Abner D Klipstein, Arthur Cantor, Gertrude Kirschner, Howard Newman, Ted Goldsmith |
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | Herman Magidson |
 | assistant stage manager | Bob Howard |
+| casting | Vaughan Bellaver |
+| company manager | Albert H Rosen |
+| general manager | Max Allentuck |
 | production stage manager | Henri Caubisens |
 | stage manager | Herman Magidson |
 

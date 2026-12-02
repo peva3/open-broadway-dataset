@@ -179,9 +179,15 @@ people:
       name: "John Pool"
       person_id: "58355"
   crew:
+    - role: "press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "Stage Manager"
       name: "Allen Kramer"
       person_id: "3782"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -323,16 +329,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bill Doll |
 | Producer | John Pool |
-| press representative | Bill Doll |
 | producer | John Pool |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll |
 | Stage Manager | Allen Kramer |
+| press representative | Bill Doll |
 
 ## Orchestra
 

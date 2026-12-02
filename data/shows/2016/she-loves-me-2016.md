@@ -530,6 +530,33 @@ people:
     - role: "Stage Manager"
       name: "Zac Chandler"
       person_id: "pbp-zacchandler"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "Company Manager"
+      name: "Roseanna Sharrow"
+      person_id: "pbp-roseannasharrow"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Alexandra Cutler"
+      person_id: "pbp-alexandracutler"
+    - role: "General Manager, Roundabout Theatre Company"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Assistant Stage Manager"
       name: "Alexandra Hall"
       person_id: "2750"
@@ -1513,12 +1540,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Jim Carnahan, Stephen Kopel |
-| Company Manager | Roseanna Sharrow |
 | Executive Producer | Sydney Beers |
-| General Manager, Roundabout Theatre Company | Sydney Beers |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Producer | Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
@@ -1528,6 +1550,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Alexandra Hall |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | Roseanna Sharrow |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Production Props | Denise J. Grillo |
 | Production Stage Manager | Scott Taylor Rollison |
 | Stage Manager | Zac Chandler |

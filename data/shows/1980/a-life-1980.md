@@ -196,18 +196,57 @@ people:
       name: "Spencer H Berlin"
       person_id: "100679"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "stage manager"
       name: "Eileen Haring"
       person_id: "28757"
     - role: "production stage manager"
       name: "Elliott Woodruff"
       person_id: "30093"
+    - role: "casting"
+      name: "Lynne Stuart"
+      person_id: "70518"
+    - role: "general manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "company manager"
+      name: "Stanley D Silver"
+      person_id: "100856"
     - role: "Production Stage Manager"
       name: "Elliott Woodruff"
       person_id: "30093"
     - role: "Stage Manager"
       name: "Eileen Haring"
       person_id: "28757"
+    - role: "Casting"
+      name: "Lynne Stuart"
+      person_id: "70518"
+    - role: "General Manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
+    - role: "Company Manager"
+      name: "Stanley D Silver"
+      person_id: "100856"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -435,20 +474,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Lynne Stuart, Spencer H Berlin |
-| Casting | Lynne Stuart |
-| Company Manager | Stanley D Silver |
-| General Manager | Malcolm Allen |
-| General Press Representative | Seymour Krawitz |
-| Press Representative | Martin Shwartz, Patricia Krawitz |
 | Producer | Freydberg-Cutler-Diamond Productions, Hinks Shimberg, Lester Osterman Jr., Richard Horner |
-| advertising | Ash  LeDonne |
-| casting | Lynne Stuart |
-| company manager | Stanley D Silver |
-| general manager | Malcolm Allen |
-| general press representative | Seymour Krawitz |
-| press representative | Martin Shwartz |
 | producer | Hinks Shimberg |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -456,8 +483,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Lynne Stuart |
+| Company Manager | Stanley D Silver |
+| General Manager | Malcolm Allen |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Martin Shwartz, Patricia Krawitz |
 | Production Stage Manager | Elliott Woodruff |
 | Stage Manager | Eileen Haring |
+| advertising | Ash  LeDonne |
+| casting | Lynne Stuart |
+| company manager | Stanley D Silver |
+| general manager | Malcolm Allen |
+| general press representative | Seymour Krawitz |
+| press representative | Martin Shwartz |
 | production stage manager | Elliott Woodruff |
 | stage manager | Eileen Haring |
 

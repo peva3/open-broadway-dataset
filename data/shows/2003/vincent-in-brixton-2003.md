@@ -233,15 +233,24 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "lct general manager"
+      name: "Adam Siegel"
+      person_id: "824"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "company manager"
+      name: "LA Glassburn"
+      person_id: "64413"
     - role: "assistant stage manager"
       name: "Megan Barry"
       person_id: "77953"
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -254,6 +263,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Megan Barry"
       person_id: "77953"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "LCT Assistant General Manager"
+      name: "Melanie Weinraub"
+      person_id: "78052"
+    - role: "Company Manager"
+      name: "LA Glassburn"
+      person_id: "64413"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Rave Advertising"
+      person_id: "pbp-raveadvertising"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -634,17 +658,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
-| Company Manager | LA Glassburn |
-| LCT Assistant General Manager | Melanie Weinraub |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi |
 | Original Producer | National Theatre |
 | Producer | Lincoln Center Theater |
-| company manager | LA Glassburn |
-| lct general manager | Adam Siegel |
-| press representative | Philip+Rinaldi+Publicity |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Incidental Colman Tod |
 
@@ -652,12 +668,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Rave Advertising |
 | Assistant Stage Manager | Megan Barry |
+| Company Manager | LA Glassburn |
+| LCT Assistant General Manager | Melanie Weinraub |
 | LCT Assistant Production Manager | Paul Smithyman |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Michael Brunner |
 | assistant stage manager | Megan Barry |
+| company manager | LA Glassburn |
+| lct general manager | Adam Siegel |
 | lct production manager | Jeff Hamlin |
+| press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Michael Brunner |
 
 ## Orchestra

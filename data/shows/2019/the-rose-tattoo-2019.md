@@ -383,6 +383,12 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
     - role: "Production Stage Manager"
       name: "Arabella Powell"
       person_id: "6431"
@@ -392,6 +398,36 @@ people:
     - role: "Production Properties Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Kathryn McCumber"
+      person_id: "pbp-kathrynmccumber"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Maral Chouljian"
+      person_id: "pbp-maralchouljian"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "General Manager, Roundabout Theatre Company"
+      name: "Sydney Beers"
+      person_id: "102516"
   orchestra:
     - instrument: "Guitar"
       performer: "Jonathan Linden"
@@ -711,7 +747,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roundabout Theatre Company |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
+| Assistant Stage Manager | Benjamin E.C. Pfister |
 | Casting | Carrie Gardner, Jim Carnahan |
 | Company Manager | Kathryn McCumber |
 | General Manager | Denise Cooper |
@@ -719,13 +762,6 @@ No guest appearances recorded.
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
-| Producer | Roundabout Theatre Company |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Benjamin E.C. Pfister |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Arabella Powell |
 

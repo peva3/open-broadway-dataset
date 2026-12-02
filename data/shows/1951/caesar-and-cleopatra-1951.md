@@ -486,9 +486,18 @@ people:
     - role: "stage manager"
       name: "Anthony Pelly"
       person_id: "6238"
+    - role: "company manager"
+      name: "Ben Boyar"
+      person_id: "9147"
     - role: "assistant stage manager"
       name: "Jessie Barclay"
       person_id: "55224"
+    - role: "general manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Stage Manager"
       name: "Terence Owen"
       person_id: "103425"
@@ -498,6 +507,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jessie Barclay"
       person_id: "55224"
+    - role: "General Manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -693,12 +714,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Morton Gottlieb |
-| Press Representative | Arthur Cantor, Frank Goodman, Richard Maney |
 | Producer | Gilbert Miller |
-| company manager | Ben Boyar |
-| general manager | Morton Gottlieb |
-| press representative | Richard Maney |
 | producer | Gilbert Miller |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -707,8 +723,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jessie Barclay |
+| General Manager | Morton Gottlieb |
+| Press Representative | Arthur Cantor, Frank Goodman, Richard Maney |
 | Stage Manager | Anthony Pelly, Terence Owen |
 | assistant stage manager | Jessie Barclay |
+| company manager | Ben Boyar |
+| general manager | Morton Gottlieb |
+| press representative | Richard Maney |
 | stage manager | Anthony Pelly |
 
 ## Orchestra

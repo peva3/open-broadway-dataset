@@ -701,6 +701,18 @@ people:
     - role: "production manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "general manager"
+      name: "Monty Shaff"
+      person_id: "81760"
+    - role: "company manager"
+      name: "Richard Grayson"
+      person_id: "92775"
     - role: "Production Manager"
       name: "Jean Barrere"
       person_id: "53430"
@@ -710,6 +722,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tom Abbott"
       person_id: "105270"
+    - role: "General Manager"
+      name: "Monty Shaff"
+      person_id: "81760"
+    - role: "Company Manager"
+      name: "Richard Grayson"
+      person_id: "92775"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "Assistant Stage Manager"
       name: "Beau Tilden"
       person_id: "8943"
@@ -1060,16 +1087,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
 | Associate Producer | Monty Shaff |
-| Company Manager | Richard Grayson |
-| General Manager | Monty Shaff |
-| Press Representative | Martin Shwartz, Richard Maney |
 | Producer | Abel Farbman, Sylvia Harris |
-| advertising | Lawrence Weiner And Associates |
-| company manager | Richard Grayson |
-| general manager | Monty Shaff |
-| press representative | Martin Shwartz |
 | producer | Sylvia Harris |
 | producer (in association with) | Joseph Harris |
 
@@ -1077,9 +1096,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Beau Tilden, Tom Abbott |
+| Company Manager | Richard Grayson |
+| General Manager | Monty Shaff |
+| Press Representative | Martin Shwartz, Richard Maney |
 | Production Manager | Jean Barrere |
 | Stage Manager | Harry Young |
+| advertising | Lawrence Weiner And Associates |
+| company manager | Richard Grayson |
+| general manager | Monty Shaff |
+| press representative | Martin Shwartz |
 | production manager | Jean Barrere |
 | stage manager | Harry Young |
 

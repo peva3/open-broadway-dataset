@@ -191,12 +191,27 @@ people:
     - role: "stage manager"
       name: "John Weaver"
       person_id: "58800"
+    - role: "press representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
     - role: "Production Stage Manager"
       name: "Chuck Smith"
       person_id: "18228"
     - role: "Stage Manager"
       name: "John Weaver"
       person_id: "58800"
+    - role: "General Manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
+    - role: "Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "Press Representative"
+      name: "Lenny Traube"
+      person_id: "65982"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
   orchestra:
     - instrument: "Clarinet/Saxophone"
       performer: "Emery Davis"
@@ -373,18 +388,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Arthur Waxman |
-| Press Representative | Lenny Traube, Samuel J Friedman, Shirley Herz |
 | Producer | Carmen Capalbo, Stanley Chase |
-| press representative | Samuel J Friedman |
 | producer | Stanley Chase |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Arthur Waxman |
+| Press Representative | Lenny Traube, Samuel J Friedman, Shirley Herz |
 | Production Stage Manager | Chuck Smith |
 | Stage Manager | John Weaver |
+| press representative | Samuel J Friedman |
 | production stage manager | Chuck Smith |
 | stage manager | John Weaver |
 

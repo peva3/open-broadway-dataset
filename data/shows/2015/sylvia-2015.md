@@ -223,6 +223,12 @@ people:
       name: "Tom Osteen"
       person_id: "105545"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "casting"
+      name: "William Cantler CSA"
+      person_id: "110357"
     - role: "Production Properties Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
@@ -232,6 +238,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jereme Kyle Lewis"
       person_id: "pbp-jeremekylelewis"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "Press Representative"
+      name: "Dan Fortune"
+      person_id: "pbp-danfortune"
+    - role: "Press Representative"
+      name: "Hayley Hall"
+      person_id: "pbp-hayleyhall"
+    - role: "Press Representative"
+      name: "Rachael Singer"
+      person_id: "pbp-rachaelsinger"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -468,27 +513,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
 | Associate Producer | Adam Hess, Tom Osteen |
-| Casting | Telsey + Company, William Cantler |
-| Company Manager | Lizbeth Cone |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Jeffrey Richards Associates |
-| Marketing | Type A Marketing |
-| Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Rachael Singer |
 | Producer | Bellanca Smigel Rutter, Brannon Wiles, Daryl Roth, Deborah Barrera, Freitag-deRoy, Jane Bergère, Jay &amp; Cindy Gutterman/Caiola Productions, Jeffrey Richards, Jerry Frankel, Jessica Genick, Joan Raffe &amp; Jhett Tolentino, Kathleen K Johnson, Lang Entertainment Group/Big Beach, Louise L. Gund, Stewart F. Lane/Bonnie Comley, Will Trice |
 | associate producer | Tom Osteen |
-| casting | William Cantler CSA |
-| general manager | Ltd. 101 Productions |
 | producer | Brannon Wiles |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Assistant Stage Manager | Jereme Kyle Lewis |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Lizbeth Cone |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing | Type A Marketing |
+| Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Rachael Singer |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | James FitzSimmons |
+| casting | William Cantler CSA |
+| general manager | Ltd. 101 Productions |
 
 ## Orchestra
 

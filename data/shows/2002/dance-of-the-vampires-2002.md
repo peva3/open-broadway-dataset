@@ -761,12 +761,36 @@ people:
       name: "William Carrick"
       person_id: "pbp-williamcarrick"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
     - role: "assistant stage manager"
       name: "Bryan Scott Clark"
       person_id: "13312"
+    - role: "associate general manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "company manager"
+      name: "Elie Landau"
+      person_id: "29318"
+    - role: "assistant company manager"
+      name: "Gregg Arst"
+      person_id: "41927"
+    - role: "marketing"
+      name: "Hugh Hysell Communications"
+      person_id: "47681"
     - role: "stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Bonnie Panson"
       person_id: "12441"
@@ -779,6 +803,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bryan Scott Clark"
       person_id: "13312"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Elie Landau"
+      person_id: "29318"
+    - role: "Assistant Company Manager"
+      name: "Gregg Arst"
+      person_id: "41927"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Rob Finn"
+      person_id: "pbp-robfinn"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "keyboard 1"
       performer: "Adam Ben David"
@@ -1249,35 +1306,35 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Gregg Arst |
 | Associate Producer | Arielle Tepper, Clear Channel Entertainment, Kathryn Conway, LFG Holdings, Michael Fuchs, Morton Swinsky, Norman Brownstein, William Carrick |
-| Casting | Bernard Telsey |
-| Company Manager | Elie Landau |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Barlow Hartman |
-| Marketing | HHC Marketing |
-| Press Representative | John Barlow, Michael Hartman, Rob Finn, Wayne Wolfe |
 | Producer | Andrew Braunsberg, Bob Boyett, David Sonenberg, Lawrence Horowitz, Lexington Road Productions, Michael Gardner, Roy Furman, USA OSTAR Theatricals |
-| advertising | Inc. Spotco |
-| assistant company manager | Gregg Arst |
-| associate general manager | David Auster |
 | associate producer | Morton Swinsky |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Elie Landau |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Hugh Hysell Communications |
-| press representative | Barlow Hartman Public Relations |
 | producer | USA OSTAR Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Gregg Arst |
 | Assistant Stage Manager | Bryan Scott Clark, Jason Brouillard |
+| Casting | Bernard Telsey |
+| Company Manager | Elie Landau |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Barlow Hartman |
+| Marketing | HHC Marketing |
+| Press Representative | John Barlow, Michael Hartman, Rob Finn, Wayne Wolfe |
 | Production Stage Manager | Bonnie Panson |
 | Stage Manager | Michael J Passaro |
+| advertising | Inc. Spotco |
+| assistant company manager | Gregg Arst |
 | assistant stage manager | Bryan Scott Clark |
+| associate general manager | David Auster |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Elie Landau |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Hugh Hysell Communications |
+| press representative | Barlow Hartman Public Relations |
 | stage manager | Michael J Passaro |
 
 ## Orchestra

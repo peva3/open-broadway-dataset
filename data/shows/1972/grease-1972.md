@@ -459,12 +459,36 @@ people:
       name: "Maxine Fox"
       person_id: "pbp-maxinefox"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "company manager"
+      name: "Camille Ranson"
+      person_id: "14091"
     - role: "assistant stage manager"
       name: "Greg Zadikov"
       person_id: "41923"
+    - role: "assistant press representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "press associate"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "press representative"
+      name: "Maria Pucci"
+      person_id: "73141"
+    - role: "casting"
+      name: "Otto  Windsor"
+      person_id: "86337"
     - role: "production stage manager"
       name: "T Schuyler Smith"
       person_id: "102839"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Joe Calvan"
       person_id: "56263"
@@ -477,6 +501,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tom Harris"
       person_id: "105432"
+    - role: "General Manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "Company Manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Press Associate"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "Assistant Press Representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Assistant Stage Manager"
       name: "Greg Zadikov"
       person_id: "41923"
@@ -486,6 +534,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Langrall"
       person_id: "pbp-jimlangrall"
+    - role: "Casting"
+      name: "Otto &amp; Windsor"
+      person_id: "pbp-ottoampwindsor"
     - role: "Production Stage Manager"
       name: "Lynne Guerra"
       person_id: "70499"
@@ -504,6 +555,15 @@ people:
     - role: "Stage Manager"
       name: "Paul Bengston"
       person_id: "pbp-paulbengston"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
+    - role: "Company Manager"
+      name: "Camille Ranson"
+      person_id: "14091"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1130,24 +1190,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi, The Blaine Thompson Agency |
-| Assistant Press Representative | Harriett Trachtenberg |
-| Casting | Otto &amp; Windsor |
-| Company Manager | Camille Ranson, Leo K Cohen |
-| General Manager | Edward H Davis, Theatre Now, Inc. |
-| General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
-| Press Associate | Henry Luhrman |
-| Press Representative | Maria Cristina Pucci |
 | Producer | Kenneth Waissman, Maxine Fox |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant press representative | Harriett Trachtenberg |
 | assistant to the producer | Linda Scoullar |
-| casting | Otto  Windsor |
-| company manager | Camille Ranson |
-| general manager | Inc. Theatre Now |
-| general press representative | Betty Lee Hunt |
-| press associate | Henry Luhrman |
-| press representative | Maria Pucci |
 | producer | Kenneth Waissman |
 | producer (in association with) | Anthony D'Amato |
 
@@ -1155,10 +1199,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi, The Blaine Thompson Agency |
+| Assistant Press Representative | Harriett Trachtenberg |
 | Assistant Stage Manager | Greg Zadikov, Jim Langrall, John Fennessy, Tom Harris |
+| Casting | Otto &amp; Windsor |
+| Company Manager | Camille Ranson, Leo K Cohen |
+| General Manager | Edward H Davis, Theatre Now, Inc. |
+| General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
+| Press Associate | Henry Luhrman |
+| Press Representative | Maria Cristina Pucci |
 | Production Stage Manager | Gigi Cascio, Joe Calvan, Lynne Guerra, T Schuyler Smith |
 | Stage Manager | A. Robert Altshuler, Michael Martorella, Paul Bengston, Steven Beckler, T Schuyler Smith |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant press representative | Harriett Trachtenberg |
 | assistant stage manager | Greg Zadikov |
+| casting | Otto  Windsor |
+| company manager | Camille Ranson |
+| general manager | Inc. Theatre Now |
+| general press representative | Betty Lee Hunt |
+| press associate | Henry Luhrman |
+| press representative | Maria Pucci |
 | production stage manager | T Schuyler Smith |
 
 ## Orchestra

@@ -171,12 +171,18 @@ people:
       name: "Alan J Pakula"
       person_id: "1845"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "stage manager"
       name: "Hilmar Sallee"
       person_id: "47072"
     - role: "assistant stage manager"
       name: "John Dutra"
       person_id: "57333"
+    - role: "general manager"
+      name: "Robert Rapport"
+      person_id: "94706"
     - role: "Production Stage Manager"
       name: "Joseph Papp"
       person_id: "59906"
@@ -186,6 +192,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Dutra"
       person_id: "57333"
+    - role: "General Manager"
+      name: "Robert Rapport"
+      person_id: "94706"
+    - role: "Press Representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -349,11 +364,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Robert Rapport |
-| Press Representative | Ben Washer, Tom Trenkle |
 | Producer | Alan J Pakula, Cheryl Crawford |
-| general manager | Robert Rapport |
-| press representative | Ben Washer |
 | producer | Alan Pakula |
 
 ## Stage Crew
@@ -361,9 +372,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Dutra |
+| General Manager | Robert Rapport |
+| Press Representative | Ben Washer, Tom Trenkle |
 | Production Stage Manager | Joseph Papp |
 | Stage Manager | Hilmar Sallee |
 | assistant stage manager | John Dutra |
+| general manager | Robert Rapport |
+| press representative | Ben Washer |
 | stage manager | Hilmar Sallee |
 
 ## Orchestra

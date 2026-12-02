@@ -302,6 +302,15 @@ people:
       name: "Eleanore Saidenberg"
       person_id: "29228"
   crew:
+    - role: "associate press representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
+    - role: "press representative"
+      name: "Howard Newman"
+      person_id: "47494"
+    - role: "general manager"
+      name: "Irving Cooper"
+      person_id: "48733"
     - role: "stage manager"
       name: "Julian Barry"
       person_id: "61052"
@@ -314,6 +323,18 @@ people:
     - role: "Stage Manager"
       name: "Julian Barry"
       person_id: "61052"
+    - role: "General Manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
+    - role: "Associate Press Representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -541,21 +562,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Gertrude Kirschner |
-| General Manager | Irving Cooper |
-| Press Representative | Arthur Cantor, Howard Newman |
 | Producer | Eleanore Saidenberg, William Darrid |
-| associate press representative | Gertrude Kirschner |
-| general manager | Irving Cooper |
-| press representative | Howard Newman |
 | producer | Eleanore Saidenberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Gertrude Kirschner |
+| General Manager | Irving Cooper |
+| Press Representative | Arthur Cantor, Howard Newman |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Julian Barry |
+| associate press representative | Gertrude Kirschner |
+| general manager | Irving Cooper |
+| press representative | Howard Newman |
 | production stage manager | Mortimer Halpern |
 | stage manager | Julian Barry |
 

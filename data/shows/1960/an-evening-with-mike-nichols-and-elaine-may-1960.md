@@ -104,18 +104,30 @@ people:
       name: "Nine O'Clock Theatre"
       person_id: "84997"
   crew:
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "stage manager"
       name: "Harvey Medlinsky"
       person_id: "44587"
     - role: "production stage manager"
       name: "Joseph Brownstone"
       person_id: "59445"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "Production Stage Manager"
       name: "Joseph Brownstone"
       person_id: "59445"
     - role: "Stage Manager"
       name: "Harvey Medlinsky"
       person_id: "44587"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra:
     - instrument: "woodwinds"
       performer: "Howard Rittner"
@@ -282,13 +294,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Peter S Katz |
-| General Manager | Roy A Somlyo |
 | Original Producer | Nine O'Clock Theatre |
-| Press Representative | Harvey B Sabinson |
 | Producer | Alexander H Cohen |
 | associate producer | Peter S Katz |
-| general manager | Roy A Somlyo |
-| press representative | Harvey B Sabinson |
 | producer | Alexander H Cohen |
 | producer (original producer) | Nine O'Clock Theatre |
 
@@ -296,8 +304,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Roy A Somlyo |
+| Press Representative | Harvey B Sabinson |
 | Production Stage Manager | Joseph Brownstone |
 | Stage Manager | Harvey Medlinsky |
+| general manager | Roy A Somlyo |
+| press representative | Harvey B Sabinson |
 | production stage manager | Joseph Brownstone |
 | stage manager | Harvey Medlinsky |
 

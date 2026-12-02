@@ -358,6 +358,18 @@ people:
       name: "USA OSTAR Theatricals"
       person_id: "106380"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
@@ -367,6 +379,12 @@ people:
     - role: "production stage manager"
       name: "Leila Knox"
       person_id: "65846"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "company manager"
+      name: "Tom Senter"
+      person_id: "105610"
     - role: "Production Stage Manager"
       name: "Leila Knox"
       person_id: "65846"
@@ -376,6 +394,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jonathan Donahue"
       person_id: "59121"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "Tom Senter"
+      person_id: "105610"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Percussion"
       performer: "Bill Hayes"
@@ -903,30 +942,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Bernard Telsey |
-| Company Manager | Tom Senter |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Bill Evans &amp; Associates |
-| Marketing | The Nancy Richards Group |
-| Press Representative | Jim Randolph |
 | Producer | Jean Doumanian, The Shubert Organization, USA OSTAR Theatricals |
-| advertising | Inc. Serino Coyne |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Tom Senter |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Bill Evans +Associates |
 | producer | USA OSTAR Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Jonathan Donahue |
+| Casting | Bernard Telsey |
+| Company Manager | Tom Senter |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Bill Evans &amp; Associates |
+| Marketing | The Nancy Richards Group |
+| Press Representative | Jim Randolph |
 | Production Stage Manager | Leila Knox |
 | Stage Manager | David Sugarman |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Jonathan Donahue |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Tom Senter |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Bill Evans +Associates |
 | production stage manager | Leila Knox |
 | stage manager | David Sugarman |
 

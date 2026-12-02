@@ -281,24 +281,78 @@ people:
       name: "Amanda Watkins"
       person_id: "4206"
   crew:
+    - role: "company manager"
+      name: "Adam J Miller"
+      person_id: "788"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "David O'Brien"
       person_id: "22110"
+    - role: "general manager"
+      name: "\"ii\" David Turner"
+      person_id: "22367"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "stage manager (substitute)"
       name: "Kelly Glasgow"
       person_id: "63085"
+    - role: "casting"
+      name: "Melcap Casting"
+      person_id: "78067"
     - role: "stage manager"
       name: "Rachel Wolff"
       person_id: "90886"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "internet marketing"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
     - role: "Production Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
     - role: "Stage Manager"
       name: "Rachel Wolff"
       person_id: "90886"
+    - role: "Casting"
+      name: "Melcap Casting"
+      person_id: "78067"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "Associate General Manager"
+      name: "David Turner"
+      person_id: "22366"
+    - role: "Company Manager"
+      name: "Adam J Miller"
+      person_id: "788"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Internet Marketing"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -705,23 +759,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | David Turner |
-| Casting | David Caparelliotis, Melcap Casting |
-| Company Manager | Adam J Miller |
 | Executive Producer | Amanda Watkins |
-| Internet Marketing | The Araca Group |
-| Marketing | Type A Marketing |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Emily Meagher, Jackie Green |
 | Producer | Broadway+Across+America, Carl Moellenberg, Olympus Theatricals, Rodney Rigby, Stuart Thompson, The Araca Group, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| casting | Melcap Casting |
-| company manager | Adam J Miller |
 | executive producer | Amanda Watkins |
-| general manager | "ii" David Turner |
-| general press representative | Boneau  Bryan Brown |
-| internet marketing | The Araca Group |
-| marketing | Type A Marketing |
 | producer | Brian Zeilinger |
 | producer (in association with) | Spring Sirkin |
 
@@ -729,8 +769,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | David Turner |
+| Casting | David Caparelliotis, Melcap Casting |
+| Company Manager | Adam J Miller |
+| Internet Marketing | The Araca Group |
+| Marketing | Type A Marketing |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Emily Meagher, Jackie Green |
 | Production Stage Manager | David O'Brien |
 | Stage Manager | Rachel Wolff |
+| advertising | Inc. Serino Coyne |
+| casting | Melcap Casting |
+| company manager | Adam J Miller |
+| general manager | "ii" David Turner |
+| general press representative | Boneau  Bryan Brown |
+| internet marketing | The Araca Group |
+| marketing | Type A Marketing |
 | production manager | Juniper Street Productions |
 | production stage manager | David O'Brien |
 | stage manager | Rachel Wolff |

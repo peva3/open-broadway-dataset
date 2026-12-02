@@ -191,15 +191,51 @@ people:
     - role: "stage manager"
       name: "Ben Morse"
       person_id: "9261"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "general press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "general stage manager"
       name: "John Maxtone Graham"
       person_id: "58082"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "general manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "General Stage Manager"
       name: "John Maxtone Graham"
       person_id: "58082"
     - role: "Stage Manager"
       name: "Ben Morse"
       person_id: "9261"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -428,17 +464,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Casting | Terry Fay |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Harvey B Sabinson |
-| Press Representative | David Powers, Lila Glaser King, Ted Goldsmith |
 | Producer | Ben Edwards, Lewis Allen |
-| advertising | Lawrence Weiner |
-| casting | Terry Fay |
-| general manager | Oscar Olesen |
-| general press representative | Harvey B Sabinson |
-| press representative | David Powers |
 | producer | Ben Edwards |
 | producer (in association with) | Joseph I Levine |
 
@@ -446,9 +472,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Casting | Terry Fay |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Harvey B Sabinson |
 | General Stage Manager | John Maxtone Graham |
+| Press Representative | David Powers, Lila Glaser King, Ted Goldsmith |
 | Stage Manager | Ben Morse |
+| advertising | Lawrence Weiner |
+| casting | Terry Fay |
+| general manager | Oscar Olesen |
+| general press representative | Harvey B Sabinson |
 | general stage manager | John Maxtone Graham |
+| press representative | David Powers |
 | stage manager | Ben Morse |
 
 ## Orchestra

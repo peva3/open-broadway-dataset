@@ -626,12 +626,30 @@ people:
       name: "Center Theatre Group"
       person_id: "pbp-centertheatregroup"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
     - role: "stage manager"
       name: "Bernita Robinson"
       person_id: "9805"
+    - role: "press associate"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "press representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Stanley Soble"
+      person_id: "100963"
+    - role: "company manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
     - role: "Stage Manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
@@ -641,6 +659,27 @@ people:
     - role: "Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "Casting"
+      name: "Stanley Soble"
+      person_id: "100963"
+    - role: "Company Manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Marketing"
+      name: "Caroline Jones Advertising, Inc."
+      person_id: "pbp-carolinejonesadvertisinginc"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Press Associate"
+      name: "Carol R Fineman"
+      person_id: "14804"
   orchestra:
     - instrument: "Jelly's Red Hot Peppers - Banjo"
       performer: "Steve Bargonetti"
@@ -1753,24 +1792,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Dentsu Inc., New York, Marilyn Hall, Peggy Hill |
-| Casting | Hughes / Moss Casting, Stanley Soble |
-| Company Manager | Susan Gustafson |
 | Executive Producer | David, Strong, Warner, Inc. |
-| Marketing | Caroline Jones Advertising, Inc. |
 | Original Producer | Center Theatre Group |
-| Press Associate | Carol R Fineman |
-| Press Representative | Richard Kornberg &amp; Associates |
 | Producer | Margo Lion, Pamela Koslow |
-| advertising | Inc. Serino Coyne |
 | associate producer | Peggy Hill Rosenkranz |
-| casting | Stanley Soble |
-| company manager | Susan Gustafson |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press associate | Carol R Fineman |
-| press representative | Richard Kornberg +Associates |
 | producer | Margo Lion |
 | producer (in association with) | Hal Luftig |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1779,7 +1806,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Hughes / Moss Casting, Stanley Soble |
+| Company Manager | Susan Gustafson |
+| Marketing | Caroline Jones Advertising, Inc. |
+| Press Associate | Carol R Fineman |
+| Press Representative | Richard Kornberg &amp; Associates |
 | Stage Manager | Arturo E Porazzi, Bernita Robinson, Bonnie L Becker |
+| advertising | Inc. Serino Coyne |
+| casting | Stanley Soble |
+| company manager | Susan Gustafson |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press associate | Carol R Fineman |
+| press representative | Richard Kornberg +Associates |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Bernita Robinson |
 

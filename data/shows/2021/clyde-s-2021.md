@@ -204,6 +204,18 @@ people:
       name: "Second Stage Theater"
       person_id: "99201"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Destiny Lilly"
+      person_id: "pbp-destinylilly"
+    - role: "Casting"
+      name: "Karyn Casl"
+      person_id: "pbp-karyncasl"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
     - role: "Production Stage Manager"
       name: "Donald Fried"
       person_id: "24246"
@@ -213,6 +225,36 @@ people:
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "General Manager, Second Stage Theater"
+      name: "Reed Wilkerson"
+      person_id: "pbp-reedwilkerson"
+    - role: "Associate General Manager"
+      name: "Connor Davis"
+      person_id: "pbp-connordavis"
+    - role: "Company Manager"
+      name: "Lee Poulin"
+      person_id: "65707"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "General Press Representative"
+      name: "Emma Bird"
+      person_id: "pbp-emmabird"
+    - role: "General Press Representative"
+      name: "Lauren Duffy"
+      person_id: "pbp-laurenduffy"
+    - role: "General Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "General Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Press & Marketing Outreach"
+      name: "Linda J. Stewart"
+      person_id: "pbp-lindajstewart"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -679,6 +721,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Second Stage Theater |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | AKA |
 | Associate General Manager | Connor Davis |
 | Casting | Destiny Lilly, Karyn Casl, The Telsey Office, William Cantler |
@@ -686,12 +734,6 @@ No music credits recorded.
 | General Manager, Second Stage Theater | Reed Wilkerson |
 | General Press Representative | Emma Bird, Lauren Duffy, Matt Polk, Polk &amp; Co., Tom D'Ambrosio |
 | Press & Marketing Outreach | Linda J. Stewart |
-| Producer | Second Stage Theater |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
 | Production Stage Manager | Donald Fried |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Alexandra Hall |

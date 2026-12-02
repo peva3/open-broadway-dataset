@@ -241,12 +241,33 @@ people:
       name: "Arnold Saint Subber"
       person_id: "6740"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "press representative"
+      name: "Harry Nigro"
+      person_id: "44273"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "Production Stage Manager"
       name: "Harvey Medlinsky"
       person_id: "44587"
     - role: "Stage Manager"
       name: "Joseph Keating"
       person_id: "59720"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Harry Nigro"
+      person_id: "44273"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "Production Stage Manager"
       name: "Robert Merriman"
       person_id: "94536"
@@ -497,22 +518,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| General Manager | C Edwin Knill |
-| General Press Representative | Harvey B Sabinson |
-| Press Representative | Harry Nigro |
 | Producer | Arnold Saint Subber |
-| advertising | Ingram Ash |
-| general manager | C Edwin Knill |
-| press representative | Harry Nigro |
 | producer (in association with) | Inc. Ellen Enterprises |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Harry Nigro |
 | Production Stage Manager | Harvey Medlinsky, Robert Merriman |
 | Stage Manager | Joseph Keating |
+| advertising | Ingram Ash |
+| general manager | C Edwin Knill |
+| press representative | Harry Nigro |
 
 ## Orchestra
 

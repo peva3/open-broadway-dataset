@@ -292,9 +292,21 @@ people:
       name: "Dana Matthow"
       person_id: "20802"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "Johnna Murray"
       person_id: "58890"
+    - role: "casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
     - role: "production stage manager"
       name: "Tom Aberger"
       person_id: "105271"
@@ -304,6 +316,18 @@ people:
     - role: "Stage Manager"
       name: "Johnna Murray"
       person_id: "58890"
+    - role: "Casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "General Manager"
+      name: "Joseph P. Harris Associates"
+      person_id: "pbp-josephpharrisassociates"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -461,25 +485,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Dana Matthow |
-| Casting | Marjorie Martin |
-| General Manager | Joseph P. Harris Associates |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Elliot Martin |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Dana Matthow |
-| casting | Marjorie Martin |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Jeffrey Richards Associates |
 | producer | Elliot Martin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Marjorie Martin |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Tom Aberger |
 | Stage Manager | Johnna Murray |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Marjorie Martin |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Tom Aberger |
 | stage manager | Johnna Murray |
 

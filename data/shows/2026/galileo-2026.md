@@ -504,6 +504,12 @@ people:
       name: "Neil deGrasse Tyson"
       person_id: "pbp-neildegrassetyson"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Jason Thinger"
+      person_id: "pbp-jasonthinger"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -519,6 +525,45 @@ people:
     - role: "Production Props"
       name: "Matthew Frew"
       person_id: "pbp-matthewfrew"
+    - role: "General Manager"
+      name: "ShowTown Productions"
+      person_id: "pbp-showtownproductions"
+    - role: "General Manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "General Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "Associate General Manager"
+      name: "Siani Woods"
+      person_id: "pbp-sianiwoods"
+    - role: "Assistant General Manager"
+      name: "Ethan Hines"
+      person_id: "pbp-ethanhines"
+    - role: "Company Manager"
+      name: "Ryan Sweeney"
+      person_id: "pbp-ryansweeney"
+    - role: "Associate Company Manager"
+      name: "Thomas Bertron"
+      person_id: "pbp-thomasbertron"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Press Representative"
+      name: "Ellie Detweiler"
+      person_id: "pbp-elliedetweiler"
+    - role: "Press Representative"
+      name: "David Estabrooks"
+      person_id: "pbp-davidestabrooks"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Influencer Marketing"
+      name: "Our Time Influence"
+      person_id: "pbp-ourtimeinfluence"
   orchestra:
     - instrument: "Keyboard"
       performer: "Will Van+Dyke"
@@ -754,23 +799,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
-| Assistant General Manager | Ethan Hines |
-| Associate Company Manager | Thomas Bertron |
-| Associate General Manager | Siani Woods |
-| Casting | Jason Thinger, Jim Carnahan |
 | Co-Producer | Adam Weinstein/Artemis Rising Foundation, Alfred P. Sloan Foundation/Abby Miller Levy, Bill Nye, Bradford &amp; Melissa Coolidge/Brenda Brown Rever, Brunish-Hayes-Hui/Margot Astrachan, Carrie Brewer/Casey Box, Chloe Epstein/Constance Littman, Cordover Family Foundation/Cynthia Stroum, Creative Partners Productions, Danny Strong, David Millstone, Debi Wisch/Diane Nabatoff &amp; Marc Kamler, Diana &amp; Bruce Rauner, Dr. Mae Jemison, Easter Maynard/Geralyn White Dreyfous, Heather Baker, Indoor Kids, Iocane Productions/Jodi &amp; Adam Zotkow, Joel Maute &amp; Jonathan Trichter/Laurie Tisch &amp; Emily Tisch Sussman, John Gore Organization, Key to the City Productions, Lauren Kennedy Brady &amp; Michael Kennedy, Lizzie &amp; Jonathan Tisch, Margaret Munzer Loeb/Marni Grossman, Matthew J. Sycle, Nederlander Presentations Inc, Neil deGrasse Tyson, Nicole Eisenberg/Orfeh &amp; James Carpinello, Nicole Kastrinos, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Polly Hart/Practical Mayhem &amp; Son, Reservoir/Richard &amp; Heidi Sontag, Rick Steiner Productions/Second Set, ShowTown Productions, Suzanne Barton Grant/Willette Klausner, The Shubert Organization, Tracy Chutorian Semler |
-| Company Manager | Ryan Sweeney |
-| General Manager | Celina Lam, Nathan Gehan, ShowTown Productions |
-| Influencer Marketing | Our Time Influence |
-| Press Representative | David Estabrooks, Ellie Detweiler, Michael Jorgensen, Rick Miramontez |
 | Producer | Amanda Lipitz, Henry Tisch, Jordan Roth |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Assistant General Manager | Ethan Hines |
 | Assistant Stage Manager | Karen Evanouskas |
+| Associate Company Manager | Thomas Bertron |
+| Associate General Manager | Siani Woods |
+| Casting | Jason Thinger, Jim Carnahan |
+| Company Manager | Ryan Sweeney |
+| General Manager | Celina Lam, Nathan Gehan, ShowTown Productions |
+| Influencer Marketing | Our Time Influence |
+| Press Representative | David Estabrooks, Ellie Detweiler, Michael Jorgensen, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Props | Matthew Frew |
 | Production Stage Manager | Rick Steiger |

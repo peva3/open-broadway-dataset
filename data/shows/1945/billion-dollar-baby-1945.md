@@ -638,9 +638,18 @@ people:
       name: "Paul Feigay"
       person_id: "87600"
   crew:
+    - role: "general manager"
+      name: "Charles Harris"
+      person_id: "16448"
     - role: "assistant stage manager"
       name: "Dan Sattler"
       person_id: "20740"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "press representative"
+      name: "Martha Dreiblatt"
+      person_id: "75065"
     - role: "stage manager"
       name: "Robert Griffith"
       person_id: "94178"
@@ -653,6 +662,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Beverly Hume"
       person_id: "pbp-beverlyhume"
+    - role: "General Manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Thomas Barrows"
+      person_id: "104351"
+    - role: "Press Representative"
+      name: "Martha Dreiblatt"
+      person_id: "75065"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -919,21 +940,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Charles Harris |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Martha Dreiblatt, Thomas Barrows |
 | Producer | Oliver Smith, Paul Feigay |
-| general manager | Charles Harris |
-| general press representative | Karl Bernstein |
-| press representative | Martha Dreiblatt |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Beverly Hume, Dan W Sattler |
+| General Manager | Charles Harris |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Martha Dreiblatt, Thomas Barrows |
 | Stage Manager | Robert E Griffith |
 | assistant stage manager | Dan Sattler |
+| general manager | Charles Harris |
+| general press representative | Karl Bernstein |
+| press representative | Martha Dreiblatt |
 | stage manager | Robert Griffith |
 
 ## Orchestra

@@ -68,7 +68,10 @@ people:
     - role: "Producer"
       name: "Luben Vichey"
       person_id: "69725"
-  crew: []
+  crew:
+    - role: "General Press Representative"
+      name: "Gerald Goode"
+      person_id: "39879"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -112,7 +115,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -193,13 +195,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Gerald Goode |
 | Producer | Luben Vichey |
 | producer | Luben Vichey |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Press Representative | Gerald Goode |
 
 ## Orchestra
 
@@ -235,7 +238,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

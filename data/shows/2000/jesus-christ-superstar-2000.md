@@ -619,6 +619,12 @@ people:
       name: "Nederlander Producing Company of America, Inc."
       person_id: "pbp-nederlanderproducingcompanyofamericainc"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "Bonnie Panson"
       person_id: "12441"
@@ -628,6 +634,18 @@ people:
     - role: "assistant stage manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "press associate"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "company manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "casting"
+      name: "Tara Rubin"
+      person_id: "103088"
+    - role: "marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
     - role: "Production Manager"
       name: "Elisa Cardone"
       person_id: "pbp-elisacardone"
@@ -640,6 +658,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "Assistant General Manager"
+      name: "Matthew W Krawiec"
+      person_id: "76787"
+    - role: "Company Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative for Andrew Lloyd Webber and The Really Useful Group"
+      name: "Brown Lloyd James - Peter Brown"
+      person_id: "pbp-brownlloydjamespeterbrown"
+    - role: "Marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "trumpet / piccolo trumpet"
       performer: "Bob Millikan"
@@ -1172,22 +1226,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant General Manager | Matthew W Krawiec |
-| Casting | Johnson Liff Associates |
-| Company Manager | Susan Sampliner |
-| General Manager | Charlotte W Wilcox, The Charlotte Wilcox Company |
-| General Press Representative | Aperture Public Relations |
-| Marketing | The Karpel Group |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Matt Polk |
-| Press Representative for Andrew Lloyd Webber and The Really Useful Group | Brown Lloyd James - Peter Brown |
 | Producer | Nederlander Producing Company of America, Inc., The Really Useful White Company, Inc. |
-| casting | Tara Rubin |
-| company manager | Susan Sampliner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | The Karpel Group |
-| press associate | Matt Polk |
-| press representative | Boneau  Bryan Brown |
 | producer | Really Useful Superstar+Company |
 | producer (in association with) | Terry Allen Kramer |
 
@@ -1195,11 +1234,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant General Manager | Matthew W Krawiec |
 | Assistant Stage Manager | Kenneth J McGee |
+| Casting | Johnson Liff Associates |
+| Company Manager | Susan Sampliner |
+| General Manager | Charlotte W Wilcox, The Charlotte Wilcox Company |
+| General Press Representative | Aperture Public Relations |
+| Marketing | The Karpel Group |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Matt Polk |
+| Press Representative for Andrew Lloyd Webber and The Really Useful Group | Brown Lloyd James - Peter Brown |
 | Production Manager | Elisa Cardone |
 | Production Stage Manager | Bonnie Panson |
 | Stage Manager | Ira Mont |
 | assistant stage manager | Kenneth J McGee |
+| casting | Tara Rubin |
+| company manager | Susan Sampliner |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | The Karpel Group |
+| press associate | Matt Polk |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Bonnie Panson |
 | stage manager | Ira Mont |
 

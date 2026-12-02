@@ -453,6 +453,9 @@ people:
     - role: "stage manager"
       name: "Bert Gruver"
       person_id: "9865"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "production stage manager"
       name: "Richard Bender"
       person_id: "92513"
@@ -465,6 +468,18 @@ people:
     - role: "Stage Manager"
       name: "Eugene Stuckmann"
       person_id: "32454"
+    - role: "General Manager"
+      name: "George Banyai"
+      person_id: "38339"
+    - role: "Company Manager"
+      name: "Joseph Moss"
+      person_id: "59869"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -652,19 +667,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Joseph Moss |
-| General Manager | George Banyai |
-| Press Representative | Martin Shwartz, Richard Maney |
 | Producer | Gilbert Miller, Henry Sherek, Roger L Stevens |
-| press representative | Martin Shwartz |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph Moss |
+| General Manager | George Banyai |
+| Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Richard Bender |
 | Stage Manager | Elbert Gruver, Eugene Stuckmann |
+| press representative | Martin Shwartz |
 | production stage manager | Richard Bender |
 | stage manager | Bert Gruver |
 

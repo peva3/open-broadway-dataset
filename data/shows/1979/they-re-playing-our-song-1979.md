@@ -409,12 +409,36 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "press representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "press assistant"
+      name: "Claudia McAllister"
+      person_id: "18850"
     - role: "production stage manager"
       name: "Craig Jacobs"
       person_id: "19971"
+    - role: "advertising"
+      name: "Eugene Secunda"
+      person_id: "32445"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "assistant company manager"
+      name: "Linda Cohen"
+      person_id: "67729"
+    - role: "company manager"
+      name: "Maurice Schaded"
+      person_id: "77222"
     - role: "stage manager"
       name: "Pat Trott"
       person_id: "86876"
+    - role: "Press Assistant"
+      name: "Claudia McAllister"
+      person_id: "18850"
     - role: "Production Stage Manager"
       name: "Robert D Currie"
       person_id: "93951"
@@ -424,6 +448,39 @@ people:
     - role: "Stage Manager"
       name: "Bernard Pollack"
       person_id: "9666"
+    - role: "Casting"
+      name: "TNI Casting"
+      person_id: "102898"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Advertising"
+      name: "The Entertainment Group of J. W. Thompson"
+      person_id: "pbp-theentertainmentgroupofjwthompson"
+    - role: "Advertising"
+      name: "Eugene Secunda"
+      person_id: "32445"
+    - role: "Advertising"
+      name: "Dick Pell"
+      person_id: "pbp-dickpell"
+    - role: "Advertising"
+      name: "Regis Albrecht"
+      person_id: "pbp-regisalbrecht"
     - role: "Production Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
@@ -436,6 +493,12 @@ people:
     - role: "Stage Manager"
       name: "Pat Trott"
       person_id: "86876"
+    - role: "Company Manager"
+      name: "Maurice Schaded"
+      person_id: "77222"
+    - role: "Assistant Company Manager"
+      name: "Linda Cohen"
+      person_id: "67729"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -840,31 +903,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Dick Pell, Eugene Secunda, Regis Albrecht, The Entertainment Group of J. W. Thompson |
-| Assistant Company Manager | Linda Cohen |
-| Casting | Barry Moss, Julie Hughes, TNI Casting |
-| Company Manager | Maurice Schaded, Susan Bell |
-| General Manager | Jose Véga |
 | Multi-Image Producer | Wendall K Harrington |
-| Press Assistant | Claudia McAllister |
-| Press Representative | Bill Evans, Howard Atlee |
 | Producer | Emanuel Azenberg |
-| advertising | Eugene Secunda |
-| assistant company manager | Linda Cohen |
 | assistant to the producer | Leslie Butler |
-| casting | Barry Moss |
-| company manager | Maurice Schaded |
-| general manager | Jose Véga |
-| press assistant | Claudia McAllister |
-| press representative | Bill Evans |
 | producer | Emanuel Azenberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Dick Pell, Eugene Secunda, Regis Albrecht, The Entertainment Group of J. W. Thompson |
+| Assistant Company Manager | Linda Cohen |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| Company Manager | Maurice Schaded, Susan Bell |
+| General Manager | Jose Véga |
+| Press Assistant | Claudia McAllister |
+| Press Representative | Bill Evans, Howard Atlee |
 | Production Stage Manager | Craig Jacobs, Martin Herzer, Robert D Currie |
 | Stage Manager | Bernard Pollack, Michael William Schaefer, Pat Trott, Philip Cusack |
+| advertising | Eugene Secunda |
+| assistant company manager | Linda Cohen |
+| casting | Barry Moss |
+| company manager | Maurice Schaded |
+| general manager | Jose Véga |
+| press assistant | Claudia McAllister |
+| press representative | Bill Evans |
 | production stage manager | Craig Jacobs |
 | stage manager | Pat Trott |
 

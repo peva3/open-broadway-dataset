@@ -679,9 +679,18 @@ people:
       name: "Steven Yuhasz"
       person_id: "101733"
   crew:
+    - role: "press representative"
+      name: "Apollo Public Relations"
+      person_id: "6412"
+    - role: "advertising"
+      name: "Frank Verlizzo"
+      person_id: "36044"
     - role: "production stage manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "casting"
+      name: "Mark Simon"
+      person_id: "74804"
     - role: "Production Manager"
       name: "Patrick Weaver"
       person_id: "87273"
@@ -706,6 +715,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rhonda Picou"
       person_id: "pbp-rhondapicou"
+    - role: "Casting"
+      name: "Mark Simon"
+      person_id: "74804"
+    - role: "Press Representative"
+      name: "Chuck Mirarchi"
+      person_id: "18223"
+    - role: "Press Representative"
+      name: "Apollo Public Relations"
+      person_id: "6412"
+    - role: "Event Marketing"
+      name: "Adam Jay"
+      person_id: "792"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
+    - role: "Advertising"
+      name: "Jeff Matisoff"
+      person_id: "pbp-jeffmatisoff"
+    - role: "Advertising"
+      name: "Frank Verlizzo"
+      person_id: "36044"
   orchestra:
     - instrument: "Trombone"
       performer: "Charles Gordon"
@@ -992,24 +1022,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group, Frank Verlizzo, Jeff Matisoff |
-| Casting | Mark Simon |
-| Event Marketing | Adam Jay |
-| Press Representative | Apollo Public Relations, Chuck Mirarchi |
 | Producer | Steven Yuhasz, The Entertainment Community Fund, Tim Pinckney |
-| advertising | Frank Verlizzo |
-| casting | Mark Simon |
-| press representative | Apollo Public Relations |
 | producer | Steven Yuhasz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group, Frank Verlizzo, Jeff Matisoff |
 | Assistant Stage Manager | Kelly A Martindale, Rhonda Picou |
+| Casting | Mark Simon |
+| Event Marketing | Adam Jay |
+| Press Representative | Apollo Public Relations, Chuck Mirarchi |
 | Production Manager | Patrick Weaver |
 | Production Stage Manager | Lisa Iacucci |
 | Stage Manager | Andrea Cibelli, Betsy Ayer, Carol A. Sullivan, Sherry Cohen |
+| advertising | Frank Verlizzo |
+| casting | Mark Simon |
+| press representative | Apollo Public Relations |
 | production stage manager | Lisa Iacucci |
 
 ## Orchestra

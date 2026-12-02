@@ -645,9 +645,27 @@ people:
       name: "Martin Heinfling"
       person_id: "pbp-martinheinfling"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant company manager"
+      name: "Allan Williams"
+      person_id: "3730"
     - role: "assistant stage manager"
       name: "David Caine"
       person_id: "21590"
+    - role: "general manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "company manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
+    - role: "press associate"
+      name: "Sam Rudy"
+      person_id: "98184"
     - role: "Production Stage Manager"
       name: "Fritz Holt"
       person_id: "37199"
@@ -657,6 +675,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Caine"
       person_id: "21590"
+    - role: "Casting"
+      name: "Pulvino &amp; Howard, Ltd."
+      person_id: "pbp-pulvinoamphowardltd"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "General Manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Company Manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
+    - role: "Assistant Company Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "General Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "General Press Representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
     - role: "Stage Manager"
       name: "Robert Schear"
       person_id: "94783"
@@ -1929,23 +1983,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner |
-| Assistant Company Manager | Allan Williams |
 | Associate Producer | John J Pomerantz, Jonathan Farkas, Martin Heinfling |
-| Casting | Pulvino &amp; Howard, Ltd. |
 | Co-Producer | James M Nederlander, Kenneth D. Greenblatt, Martin Richards, Marvin A Krauss, Stewart F Lane |
-| Company Manager | Nina Skriloff |
 | Executive Producer | Barry M Brown, Fritz Holt |
-| General Manager | Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
-| General Press Representative | Peter Cromarty, Sam Rudy, Shirley Herz, Shirley+Herz+Associates |
 | Producer | Allan Carr |
-| advertising | Jon Wilner |
-| assistant company manager | Allan Williams |
 | assistant to the producer | John Rainwater |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Nina Skriloff |
-| general manager | Gary Gunas |
-| press associate | Sam Rudy |
 | producer | Martin Richards |
 | producer (in association with) | John J Pomerantz |
 
@@ -1953,10 +1995,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Assistant Company Manager | Allan Williams |
 | Assistant Stage Manager | David Caine, Jay Adler |
+| Casting | Pulvino &amp; Howard, Ltd. |
+| Company Manager | Nina Skriloff |
+| General Manager | Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
+| General Press Representative | Peter Cromarty, Sam Rudy, Shirley Herz, Shirley+Herz+Associates |
 | Production Stage Manager | Fritz Holt |
 | Stage Manager | James Pentecost, Robert Schear |
+| advertising | Jon Wilner |
+| assistant company manager | Allan Williams |
 | assistant stage manager | David Caine |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Nina Skriloff |
+| general manager | Gary Gunas |
+| press associate | Sam Rudy |
 
 ## Orchestra
 

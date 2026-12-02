@@ -80,7 +80,10 @@ people:
     - role: "producer"
       name: "Will Trice"
       person_id: "110056"
-  crew: []
+  crew:
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -287,7 +290,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -376,12 +378,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | associate producer | PJ Miller |
-| general manager richards / climan, inc. | Tamar Climan |
 | producer | Will Trice |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| general manager richards / climan, inc. | Tamar Climan |
 
 ## Orchestra
 
@@ -435,7 +438,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

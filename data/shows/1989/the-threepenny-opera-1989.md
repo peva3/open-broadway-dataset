@@ -277,6 +277,21 @@ people:
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
+    - role: "casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "company manager"
+      name: "Kathleen Lowe"
+      person_id: "62509"
+    - role: "advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
+    - role: "general manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -514,12 +529,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | LeDonne  Wilner |
 | associate producer | Hiroshi Sugawara |
-| casting | Johnson Liff  Zerman |
-| company manager | Kathleen Lowe |
-| general manager | Peter T Kulok |
-| general press representative | Shirley+Herz+Associates |
 | producer | Jerome Hellman |
 | producer (in association with) | James M Nederlander |
 
@@ -527,6 +537,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| advertising | LeDonne  Wilner |
+| casting | Johnson Liff  Zerman |
+| company manager | Kathleen Lowe |
+| general manager | Peter T Kulok |
+| general press representative | Shirley+Herz+Associates |
 | production stage manager | Bob Borod |
 | stage manager | Artie Gaffin |
 

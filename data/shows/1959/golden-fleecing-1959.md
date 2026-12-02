@@ -187,12 +187,36 @@ people:
     - role: "stage manager"
       name: "Charles Durand"
       person_id: "16204"
+    - role: "general manager"
+      name: "George Banyai"
+      person_id: "38339"
+    - role: "company manager"
+      name: "Jack Potter"
+      person_id: "50568"
+    - role: "press representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
     - role: "Stage Manager"
       name: "Charles Durand"
       person_id: "16204"
     - role: "Stage Manager"
       name: "Richard Bender"
       person_id: "92513"
+    - role: "General Manager"
+      name: "George Banyai"
+      person_id: "38339"
+    - role: "Company Manager"
+      name: "Jack Potter"
+      person_id: "50568"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Press Representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -333,20 +357,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Jack Potter |
-| General Manager | George Banyai |
-| Press Representative | Martin Shwartz, Richard Maney, Tom Trenkle |
 | Producer | Courtney Burr, Gilbert Miller |
 | assistant to the producers | Janet O'Morrison |
-| company manager | Jack Potter |
-| general manager | George Banyai |
-| press representative | Tom Trenkle |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jack Potter |
+| General Manager | George Banyai |
+| Press Representative | Martin Shwartz, Richard Maney, Tom Trenkle |
 | Stage Manager | Charles Durand, Richard Bender |
+| company manager | Jack Potter |
+| general manager | George Banyai |
+| press representative | Tom Trenkle |
 | stage manager | Charles Durand |
 
 ## Orchestra

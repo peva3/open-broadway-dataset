@@ -294,6 +294,9 @@ people:
     - role: "stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
@@ -303,6 +306,12 @@ people:
     - role: "Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "Press"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -458,18 +467,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press | James D Proctor |
-| Press Representative | Merle Debuskey |
 | Producer | David Merrick |
-| press representative | James D Proctor |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press | James D Proctor |
+| Press Representative | Merle Debuskey |
 | Production Stage Manager | Neil C Hartley |
 | Stage Manager | Ben Janney |
+| press representative | James D Proctor |
 | production stage manager | Neil Hartley |
 | stage manager | Ben Janney |
 

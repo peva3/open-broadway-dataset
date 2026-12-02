@@ -261,9 +261,21 @@ people:
     - role: "stage manager"
       name: "Elspeth Gaylor"
       person_id: "30461"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "Stage Manager"
       name: "Elspeth Gaylor"
       person_id: "30461"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -412,9 +424,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson, Lee Solters, Marilynn LeVine |
 | Producer | David Merrick |
-| press representative | Lee Solters |
 | producer | David Merrick |
 | producer (in association with) | Byron Goldman |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -423,7 +433,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters, Marilynn LeVine |
 | Stage Manager | Elspeth Gaylor |
+| press representative | Lee Solters |
 | stage manager | Elspeth Gaylor |
 
 ## Orchestra

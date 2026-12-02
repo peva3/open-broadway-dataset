@@ -201,18 +201,54 @@ people:
       name: "New York Shakespeare Festival"
       person_id: "pbp-newyorkshakespearefestival"
   crew:
+    - role: "nysf general manager"
+      name: "Bob MacDonald"
+      person_id: "12076"
     - role: "stage manager"
       name: "Buzz Cohen"
       person_id: "13614"
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "general press representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "nysf casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "company manager"
+      name: "Steven H David"
+      person_id: "101655"
     - role: "Production Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
     - role: "Stage Manager"
       name: "Buzz Cohen"
       person_id: "13614"
+    - role: "Casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "General Manager"
+      name: "Bob MacDonald"
+      person_id: "12076"
+    - role: "Company Manager"
+      name: "Steven H David"
+      person_id: "101655"
+    - role: "General Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -417,21 +453,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Jason Steven Cohen |
-| Casting | Nancy Piccione, Rosemarie Tichler |
-| Company Manager | Steven H David |
-| General Manager | Bob MacDonald |
-| General Press Representative | Richard Kornberg |
 | Original Producer | New York Shakespeare Festival |
 | Producer | Joseph Papp, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
 | associate producer | Jason Steven Cohen |
-| casting | Nancy Piccione |
-| company manager | Steven H David |
-| general press representative | Richard Kornberg |
-| nysf casting | Rosemarie Tichler |
-| nysf general manager | Bob MacDonald |
 | producer | Joseph Papp |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -439,8 +464,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Nancy Piccione, Rosemarie Tichler |
+| Company Manager | Steven H David |
+| General Manager | Bob MacDonald |
+| General Press Representative | Richard Kornberg |
 | Production Stage Manager | Karen Armstrong |
 | Stage Manager | Buzz Cohen |
+| advertising | Inc. Serino Coyne |
+| casting | Nancy Piccione |
+| company manager | Steven H David |
+| general press representative | Richard Kornberg |
+| nysf casting | Rosemarie Tichler |
+| nysf general manager | Bob MacDonald |
 | production stage manager | Karen Armstrong |
 | stage manager | Buzz Cohen |
 

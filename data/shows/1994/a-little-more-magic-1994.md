@@ -266,12 +266,36 @@ people:
       name: "Famous People Players"
       person_id: "pbp-famouspeopleplayers"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Gindi Theatrical Management"
+      person_id: "40609"
+    - role: "company manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
     - role: "stage manager"
       name: "Phil Chart"
       person_id: "89555"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Stage Manager"
       name: "Phil Chart"
       person_id: "89555"
+    - role: "General Manager"
+      name: "Gindi Theatrical Management"
+      person_id: "40609"
+    - role: "Company Manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -439,22 +463,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Company Manager | Peter Bogyo |
-| General Manager | Gindi Theatrical Management |
-| General Press Representative | Shirley+Herz+Associates |
 | Producer | Famous People Players |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Peter Bogyo |
-| general manager | Gindi Theatrical Management |
-| general press representative | Shirley+Herz+Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Peter Bogyo |
+| General Manager | Gindi Theatrical Management |
+| General Press Representative | Shirley+Herz+Associates |
 | Stage Manager | Phil Chart |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Peter Bogyo |
+| general manager | Gindi Theatrical Management |
+| general press representative | Shirley+Herz+Associates |
 | stage manager | Phil Chart |
 
 ## Orchestra

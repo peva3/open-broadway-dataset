@@ -300,6 +300,15 @@ people:
     - role: "stage manager"
       name: "Franklin Heller"
       person_id: "36174"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "press representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "company manager"
+      name: "Louis Epstein"
+      person_id: "69060"
     - role: "assistant stage manager"
       name: "Robert Downing"
       person_id: "93998"
@@ -309,6 +318,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "Company Manager"
+      name: "Louis Epstein"
+      person_id: "69060"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -475,22 +496,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Company Manager | Louis Epstein |
-| Press Representative | Frank Goodman, Lewis Harmon |
 | Producer | Michael Todd |
-| advertising | Lawrence Weiner |
-| company manager | Louis Epstein |
-| press representative | Lewis Harmon |
 | producer | Michael Todd |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Robert Downing |
+| Company Manager | Louis Epstein |
+| Press Representative | Frank Goodman, Lewis Harmon |
 | Stage Manager | Franklin Heller |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Robert Downing |
+| company manager | Louis Epstein |
+| press representative | Lewis Harmon |
 | stage manager | Franklin Heller |
 
 ## Orchestra

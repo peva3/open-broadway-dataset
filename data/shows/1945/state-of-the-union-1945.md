@@ -203,9 +203,15 @@ people:
       name: "Leland Hayward"
       person_id: "65886"
   crew:
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "assistant stage manager"
       name: "Howard Graham"
       person_id: "47418"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "stage manager"
       name: "Victor Sutherland"
       person_id: "107249"
@@ -215,6 +221,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Howard Graham"
       person_id: "47418"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -397,11 +415,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Herman Bernstein |
-| Press Representative | Leo Freedman, Richard Maney, Ted Goldsmith |
 | Producer | Leland Hayward |
-| general manager | Herman Bernstein |
-| press representative | Richard Maney |
 | producer | Leland Hayward |
 
 ## Stage Crew
@@ -409,8 +423,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Howard Graham |
+| General Manager | Herman Bernstein |
+| Press Representative | Leo Freedman, Richard Maney, Ted Goldsmith |
 | Stage Manager | Victor Sutherland |
 | assistant stage manager | Howard Graham |
+| general manager | Herman Bernstein |
+| press representative | Richard Maney |
 | stage manager | Victor Sutherland |
 
 ## Orchestra

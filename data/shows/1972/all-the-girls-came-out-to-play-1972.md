@@ -225,9 +225,18 @@ people:
     - role: "stage manager"
       name: "Don Simms"
       person_id: "24107"
+    - role: "press representative"
+      name: "Stanley F Kamkinsky"
+      person_id: "100866"
     - role: "Stage Manager"
       name: "Don Simms"
       person_id: "24107"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Press Representative"
+      name: "Stanley F Kamkinsky"
+      person_id: "100866"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -372,16 +381,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Mary Bryant, Stanley F Kamkinsky |
 | Producer | Daniel Hollywood, Richard T Johnson |
-| press representative | Stanley F Kamkinsky |
 | producer | Richard T Johnson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Mary Bryant, Stanley F Kamkinsky |
 | Stage Manager | Don Simms |
+| press representative | Stanley F Kamkinsky |
 | stage manager | Don Simms |
 
 ## Orchestra

@@ -184,6 +184,15 @@ people:
     - role: "Production Stage Manager"
       name: "Vincent Lynne"
       person_id: "107443"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Harry Nigro"
+      person_id: "44273"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -322,7 +331,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | George Platt |
-| Press Representative | Harry Nigro, Harvey B Sabinson, Lee Solters |
 | Producer | Hillard Elkins |
 | associate producer | George Platt |
 | producer | Hillard Elkins |
@@ -332,6 +340,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harry Nigro, Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Vincent Lynne |
 | production stage manager | Vincent Lynne |
 

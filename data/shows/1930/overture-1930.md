@@ -256,6 +256,9 @@ people:
     - role: "assistant stage manager"
       name: "Anthony Pawley"
       person_id: "6234"
+    - role: "company manager"
+      name: "LS Leavitt"
+      person_id: "64434"
     - role: "stage manager"
       name: "C. Stout"
       person_id: "96657"
@@ -265,6 +268,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Anthony Pawley"
       person_id: "6234"
+    - role: "Company Manager"
+      name: "LS Leavitt"
+      person_id: "64434"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -412,9 +418,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | LS Leavitt |
 | Producer | Bela Blau, Inc. |
-| company manager | LS Leavitt |
 | producer | Inc. Bela Blau |
 
 ## Stage Crew
@@ -422,8 +426,10 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Anthony Pawley |
+| Company Manager | LS Leavitt |
 | Stage Manager | Royal C. Stout |
 | assistant stage manager | Anthony Pawley |
+| company manager | LS Leavitt |
 | stage manager | C. Stout |
 
 ## Orchestra

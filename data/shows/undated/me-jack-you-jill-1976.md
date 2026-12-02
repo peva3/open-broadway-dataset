@@ -144,9 +144,27 @@ people:
       name: "Adela Holzer"
       person_id: "875"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "David Relyea"
+      person_id: "22195"
     - role: "assistant stage manager"
       name: "Jeffrey Danneman"
       person_id: "54285"
+    - role: "press representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "general manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "casting"
+      name: "Leonard Finger"
+      person_id: "66370"
+    - role: "general press representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
     - role: "production stage manager"
       name: "Tom Porter"
       person_id: "105566"
@@ -156,6 +174,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jeffrey Danneman"
       person_id: "54285"
+    - role: "Casting"
+      name: "Leonard Finger"
+      person_id: "66370"
+    - role: "General Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "Company Manager"
+      name: "David Relyea"
+      person_id: "22195"
+    - role: "General Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "General Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -290,28 +329,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Casting | Leonard Finger |
-| Company Manager | David Relyea |
-| General Manager | Leonard A Mulhern |
-| General Press Representative | Marilynn LeVine, Michael Alpert |
-| Press Representative | Joshua Ellis |
 | Producer | Adela Holzer |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Leonard Finger |
-| company manager | David Relyea |
-| general manager | Leonard A Mulhern |
-| general press representative | Marilynn LeVine |
-| press representative | Joshua Ellis |
 | producer | Adela Holzer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Jeffrey Danneman |
+| Casting | Leonard Finger |
+| Company Manager | David Relyea |
+| General Manager | Leonard A Mulhern |
+| General Press Representative | Marilynn LeVine, Michael Alpert |
+| Press Representative | Joshua Ellis |
 | Production Stage Manager | Tom Porter |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jeffrey Danneman |
+| casting | Leonard Finger |
+| company manager | David Relyea |
+| general manager | Leonard A Mulhern |
+| general press representative | Marilynn LeVine |
+| press representative | Joshua Ellis |
 | production stage manager | Tom Porter |
 
 ## Orchestra

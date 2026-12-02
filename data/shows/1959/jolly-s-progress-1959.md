@@ -231,18 +231,63 @@ people:
       name: "Arthur Loew"
       person_id: "7153"
   crew:
+    - role: "company manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
+    - role: "press representative"
+      name: "Dick Weaver"
+      person_id: "23542"
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "press associate"
+      name: "Marshall Young"
+      person_id: "75011"
+    - role: "general press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "general manager"
+      name: "Peter Davis"
+      person_id: "89097"
     - role: "assistant stage manager"
       name: "Peter Gumeny"
       person_id: "89195"
+    - role: "casting"
+      name: "Ruth Frankenstein"
+      person_id: "97158"
     - role: "Stage Manager"
       name: "Karl Nielsen"
       person_id: "61921"
     - role: "Assistant Stage Manager"
       name: "Peter Gumeny"
       person_id: "89195"
+    - role: "Casting"
+      name: "Ruth Frankenstein"
+      person_id: "97158"
+    - role: "General Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Company Manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
+    - role: "Press Representative"
+      name: "Dick Weaver"
+      person_id: "23542"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Associate"
+      name: "Warren Caro"
+      person_id: "pbp-warrencaro"
+    - role: "Press Associate"
+      name: "Philip Langner"
+      person_id: "89766"
+    - role: "Press Associate"
+      name: "Marshall Young"
+      person_id: "75011"
+    - role: "Press Associate"
+      name: "Frank Perry"
+      person_id: "35850"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -390,19 +435,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Ruth Frankenstein |
-| Company Manager | Arthur Waxman |
-| General Manager | Peter Davis |
-| General Press Representative | Nat N Dorfman |
-| Press Associate | Frank Perry, Marshall Young, Philip Langner, Warren Caro |
-| Press Representative | Dick Weaver |
 | Producer | Arthur Loew, The Theatre Guild |
-| casting | Ruth Frankenstein |
-| company manager | Arthur Waxman |
-| general manager | Peter Davis |
-| general press representative | Nat Dorfman |
-| press associate | Marshall Young |
-| press representative | Dick Weaver |
 | producer | Arthur Loew |
 
 ## Stage Crew
@@ -410,8 +443,20 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Peter Gumeny |
+| Casting | Ruth Frankenstein |
+| Company Manager | Arthur Waxman |
+| General Manager | Peter Davis |
+| General Press Representative | Nat N Dorfman |
+| Press Associate | Frank Perry, Marshall Young, Philip Langner, Warren Caro |
+| Press Representative | Dick Weaver |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Peter Gumeny |
+| casting | Ruth Frankenstein |
+| company manager | Arthur Waxman |
+| general manager | Peter Davis |
+| general press representative | Nat Dorfman |
+| press associate | Marshall Young |
+| press representative | Dick Weaver |
 | stage manager | Karl Nielsen |
 
 ## Orchestra

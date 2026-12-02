@@ -377,12 +377,30 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "general manager"
+      name: "\"ii\" David Turner"
+      person_id: "22367"
     - role: "production manager"
       name: "Hudson Theatrical Associates"
       person_id: "47629"
+    - role: "company manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "stage manager"
       name: "Thea Bradshaw Scott"
       person_id: "103965"
+    - role: "marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
@@ -392,6 +410,30 @@ people:
     - role: "Stage Manager"
       name: "Thea Bradshaw Scott"
       person_id: "103965"
+    - role: "Company Manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Marketing Direction"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Internet Marketing"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -849,26 +891,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Nathan Gehan |
-| Internet Marketing | The Araca Group |
-| Marketing Direction | Type A Marketing |
-| Press Representative | Aperture Public Relations, Chris Boneau, Christine Olver, Susanne Tighe |
 | Producer | Adam Zotovich, Broadway+Across+America, Jeffrey Finn, Jon B Platt, Joseph Deitch, Marisa Sechrest, Morton Swinsky, Olympus Theatricals, Orin Wolf, Robert G Bartner, Ruth Hendel, Shelter Island Enterprises, Sonia Friedman Productions, Stuart Thompson, The Araca Group, The Shubert Organization, Weinstein Live Entertainment |
-| advertising | Inc. Spotco |
-| casting | Cindy Tolan |
-| company manager | Nathan Gehan |
-| general manager | "ii" David Turner |
-| marketing | Type A Marketing |
-| press representative | Boneau  Bryan Brown |
 | producer | Stuart Thompson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Nathan Gehan |
+| Internet Marketing | The Araca Group |
+| Marketing Direction | Type A Marketing |
+| Press Representative | Aperture Public Relations, Chris Boneau, Christine Olver, Susanne Tighe |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Thea Bradshaw Scott |
+| advertising | Inc. Spotco |
+| casting | Cindy Tolan |
+| company manager | Nathan Gehan |
+| general manager | "ii" David Turner |
+| marketing | Type A Marketing |
+| press representative | Boneau  Bryan Brown |
 | production manager | Hudson Theatrical Associates |
 | production stage manager | William Joseph Barnes |
 | stage manager | Thea Bradshaw Scott |

@@ -262,18 +262,78 @@ people:
       name: "Geffen Playhouse"
       person_id: "37872"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "marketing and promotions"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press associate"
+      name: "Aaron Meier"
+      person_id: "491"
     - role: "stage manager"
       name: "Alex Lyu Volckhausen"
       person_id: "2514"
+    - role: "casting"
+      name: "Amy Christopher"
+      person_id: "4348"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "associate general manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "company manager"
+      name: "Elie Landau"
+      person_id: "29318"
     - role: "production stage manager"
       name: "Kelley Kirkpatrick"
       person_id: "63048"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Kelley Kirkpatrick"
       person_id: "63048"
     - role: "Stage Manager"
       name: "Alex Lyu Volckhausen"
       person_id: "2514"
+    - role: "Casting"
+      name: "Amy Christopher"
+      person_id: "4348"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Elie Landau"
+      person_id: "29318"
+    - role: "Associate Company Manager"
+      name: "Stuart Levy"
+      person_id: "101849"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Marketing"
+      name: "Pro-Marketing"
+      person_id: "pbp-promarketing"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -555,25 +615,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Stuart Levy |
 | Associate Producer | Cheryl Wiesenfeld, IOM Associates, Mary Lu Roffe, Temple Gill |
-| Casting | Amy Christopher |
-| Company Manager | Elie Landau |
-| General Manager | 101 Productions, Ltd. |
-| Marketing | Pro-Marketing |
 | Original Producer | Geffen Playhouse |
-| Press Representative | Aaron Meier, Adrian Bryan Brown, Aperture Public Relations, Ellen Levene, Jackie Green, Jim Byk |
 | Producer | Bob Boyett, Gallin Productions, Harriet Newman Leve, Randall L Wreghitt, USA OSTAR Theatricals |
-| advertising | Inc. Serino Coyne |
-| associate general manager | David Auster |
 | associate producer | Cheryl Wiesenfeld |
-| casting | Amy Christopher |
-| company manager | Elie Landau |
-| general manager | Ltd. 101 Productions |
-| marketing and promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press associate | Aaron Meier |
-| press representative | Boneau  Bryan Brown |
 | producer | Randall L Wreghitt |
 | producer (original producer) | Geffen Playhouse |
 
@@ -581,8 +626,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Stuart Levy |
+| Casting | Amy Christopher |
+| Company Manager | Elie Landau |
+| General Manager | 101 Productions, Ltd. |
+| Marketing | Pro-Marketing |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Aperture Public Relations, Ellen Levene, Jackie Green, Jim Byk |
 | Production Stage Manager | Kelley Kirkpatrick |
 | Stage Manager | Alex Lyu Volckhausen |
+| advertising | Inc. Serino Coyne |
+| associate general manager | David Auster |
+| casting | Amy Christopher |
+| company manager | Elie Landau |
+| general manager | Ltd. 101 Productions |
+| marketing and promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press associate | Aaron Meier |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Kelley Kirkpatrick |
 | stage manager | Alex Lyu Volckhausen |
 

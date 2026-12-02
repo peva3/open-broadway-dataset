@@ -570,6 +570,12 @@ people:
       name: "Christopher Chin"
       person_id: "pbp-christopherchin"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
@@ -579,12 +585,54 @@ people:
     - role: "Production Properties Supervisor"
       name: "Peter Sarafin"
       person_id: "pbp-petersarafin"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "Michelle Tamagawa"
+      person_id: "pbp-michelletamagawa"
+    - role: "Assistant Company Manager"
+      name: "Deirdre Murphy"
+      person_id: "pbp-deirdremurphy"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Scott Braun"
+      person_id: "pbp-scottbraun"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Branding & Marketing"
+      name: "The Social Edge"
+      person_id: "pbp-thesocialedge"
     - role: "Stage Manager"
       name: "Rachel Miller Davis"
       person_id: "90859"
     - role: "Assistant Stage Manager"
       name: "Lauren Juengel"
       person_id: "pbp-laurenjuengel"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "Press Representative"
+      name: "Emily McGill"
+      person_id: "pbp-emilymcgill"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Jeffrey Saver"
@@ -952,19 +1000,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Deirdre Murphy |
 | Associate Producer | Christopher Chin, Francis &amp; Vanessa Rementilla, Meryl Federman |
-| Branding & Marketing | The Social Edge |
-| Casting | Craig Burns, Telsey + Company |
-| Company Manager | Edward J Nelson, Michelle Tamagawa |
-| General Manager | The Charlotte Wilcox Company |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Emily McGill, Marie Bshara, Pete Sanders, Rick Miramontez, Scott Braun |
 | Producer | ATA, Andrew Treagus, Barbara Freitag/Eric &amp; Marsi Gardiner, David Hiatt Kraft, Elliott Masie, Gregory Rae/Mike Karns, Hunter Arnold, Karen Tanz, Ken Davenport, Lorenzo Thione, M. Bradley Calobrace, Mabuhay Productions, Mark Mugiishi/Hawaii HUI, Norm &amp; Diane Blumenthal, Sandi Moran, Sing Out, Louise! Productions, Valiant Ventures, Wendy Gillespie |
 | associate producer | Francis Rementilla |
-| casting | Telsey + Company |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Valiant Ventures |
 | producer (produced in association with) | Ron Polson |
 
@@ -972,10 +1010,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Deirdre Murphy |
 | Assistant Stage Manager | Lauren Juengel |
+| Branding & Marketing | The Social Edge |
+| Casting | Craig Burns, Telsey + Company |
+| Company Manager | Edward J Nelson, Michelle Tamagawa |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Emily McGill, Marie Bshara, Pete Sanders, Rick Miramontez, Scott Braun |
 | Production Properties Supervisor | Peter Sarafin |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Brian Bogin, Rachel Miller Davis |
+| casting | Telsey + Company |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 

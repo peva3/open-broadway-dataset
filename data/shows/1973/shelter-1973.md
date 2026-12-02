@@ -251,12 +251,21 @@ people:
     - role: "stage manager"
       name: "John Andrews"
       person_id: "56775"
+    - role: "press representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
     - role: "Production Manager"
       name: "John Actman"
       person_id: "56735"
     - role: "Stage Manager"
       name: "John Andrews"
       person_id: "56775"
+    - role: "Press Representative"
+      name: "Solters / Sabinson / Roskin Inc."
+      person_id: "pbp-solterssabinsonroskininc"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -452,18 +461,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Julie Hughes |
-| Press Representative | Marilynn LeVine, Solters / Sabinson / Roskin Inc. |
 | Producer | Peter Flood, Richard Fields |
 | associate producer | Julie Hughes |
-| press representative | Marilynn LeVine |
 | producer | Peter Flood |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Marilynn LeVine, Solters / Sabinson / Roskin Inc. |
 | Production Manager | John Actman |
 | Stage Manager | John Andrews |
+| press representative | Marilynn LeVine |
 | production manager | John Actman |
 | stage manager | John Andrews |
 

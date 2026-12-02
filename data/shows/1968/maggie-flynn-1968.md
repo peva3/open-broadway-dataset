@@ -533,12 +533,24 @@ people:
       name: "John Bowab"
       person_id: "56939"
   crew:
+    - role: "general manager"
+      name: "Joseph P Harris"
+      person_id: "59899"
     - role: "stage manager"
       name: "Lee Murray"
       person_id: "65687"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "assistant stage manager"
       name: "Nick Malekos"
       person_id: "84689"
+    - role: "casting"
+      name: "Paul Phillips"
+      person_id: "87907"
+    - role: "company manager"
+      name: "Seth L Schapiro"
+      person_id: "99341"
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
@@ -551,6 +563,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nick Malekos"
       person_id: "84689"
+    - role: "Casting"
+      name: "Paul Phillips"
+      person_id: "87907"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Seth L Schapiro"
+      person_id: "99341"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -771,15 +798,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Paul Phillips |
-| Company Manager | Seth L Schapiro |
-| General Manager | Joseph Harris |
-| Press Representative | Harvey B Sabinson, Lee Solters |
 | Producer | John Bowab |
-| casting | Paul Phillips |
-| company manager | Seth L Schapiro |
-| general manager | Joseph P Harris |
-| press representative | Lee Solters |
 | producer | John Bowab |
 | producer (in association with) | Levin Townsend Enterprises |
 
@@ -788,9 +807,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Nick Malekos |
+| Casting | Paul Phillips |
+| Company Manager | Seth L Schapiro |
+| General Manager | Joseph Harris |
+| Press Representative | Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Terence J. Little |
 | Stage Manager | Lee Murray |
 | assistant stage manager | Nick Malekos |
+| casting | Paul Phillips |
+| company manager | Seth L Schapiro |
+| general manager | Joseph P Harris |
+| press representative | Lee Solters |
 | production stage manager | Terence Little |
 | stage manager | Lee Murray |
 

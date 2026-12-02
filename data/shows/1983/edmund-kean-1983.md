@@ -112,15 +112,36 @@ people:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "press representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "company manager"
+      name: "Jodi Moss"
+      person_id: "56193"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "advertising"
+      name: "Scott Mauro"
+      person_id: "99021"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "Company Manager"
+      name: "Jodi Moss"
+      person_id: "56193"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Scott H. Mauro"
+      person_id: "pbp-scotthmauro"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -250,15 +271,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Scott H. Mauro |
-| Company Manager | Jodi Moss |
 | Coordinating Producer | Roy A Somlyo |
-| Press Representative | David Roggensack |
 | Producer | Alexander H Cohen, Hildy Parks |
-| advertising | Scott Mauro |
-| company manager | Jodi Moss |
 | coordinating producer | Roy A Somlyo |
-| press representative | David Roggensack |
 | producer | Hildy Parks |
 | producer (in association with) | Peter Wilson |
 
@@ -266,8 +281,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Scott H. Mauro |
+| Company Manager | Jodi Moss |
+| Press Representative | David Roggensack |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
+| advertising | Scott Mauro |
+| company manager | Jodi Moss |
+| press representative | David Roggensack |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 

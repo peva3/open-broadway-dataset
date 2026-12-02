@@ -380,15 +380,51 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Nichole Larson"
+      person_id: "84633"
     - role: "stage manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "roundabout general manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Production Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
     - role: "Stage Manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Associate General Manager/Company Manager"
+      name: "Nichole Larson"
+      person_id: "84633"
+    - role: "Associate Company Manager"
+      name: "Nancy Mulliner"
+      person_id: "83546"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -790,23 +826,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Associate Company Manager | Nancy Mulliner |
-| Associate General Manager/Company Manager | Nichole Larson |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jessica Johnson, Joe Perrotta, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| company manager | Nichole Larson |
-| press representative | Boneau  Bryan Brown |
 | producer | Roundabout Theatre Company |
-| roundabout general manager | Sydney Beers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate Company Manager | Nancy Mulliner |
+| Associate General Manager/Company Manager | Nichole Larson |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jessica Johnson, Joe Perrotta, Matt Polk |
 | Production Stage Manager | Jane Grey-Jones |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Philip Cusack |
+| company manager | Nichole Larson |
+| press representative | Boneau  Bryan Brown |
+| roundabout general manager | Sydney Beers |
 | stage manager | Philip Cusack |
 
 ## Orchestra

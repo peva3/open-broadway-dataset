@@ -280,6 +280,24 @@ people:
     - role: "Stage Manager"
       name: "Gregory T. Livoti"
       person_id: "pbp-gregorytlivoti"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Company Manager"
+      name: "Doug Gaeta"
+      person_id: "25579"
+    - role: "Press and Marketing"
+      name: "Kirmser Ponturo Group"
+      person_id: "pbp-kirmserponturogroup"
+    - role: "Press Representative"
+      name: "Fran Kirmser"
+      person_id: "34491"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing Outreach"
+      name: "Walk Tall Girl Productions"
+      person_id: "108793"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -482,13 +500,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Rachel Weinstein, Richard Redmond, William Bloom |
-| Casting | Telsey + Company |
-| Company Manager | Doug Gaeta |
-| Marketing Outreach | Walk Tall Girl Productions |
-| Press Representative | Fran Kirmser |
-| Press and Marketing | Kirmser Ponturo Group |
 | Producer | Fran Kirmser, Friends of Magic/Bird, Jeffrey Donovan, John Mara, Jr., Tamara Tunie, Tony Ponturo, W. Scott McGraw |
 | associate producer | Rachel Weinstein |
 | producer | Tony Ponturo |
@@ -498,6 +510,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Telsey + Company |
+| Company Manager | Doug Gaeta |
+| Marketing Outreach | Walk Tall Girl Productions |
+| Press Representative | Fran Kirmser |
+| Press and Marketing | Kirmser Ponturo Group |
 | Production Stage Manager | J Philip Bassett |
 | Stage Manager | Gregory T. Livoti |
 

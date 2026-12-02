@@ -312,6 +312,12 @@ people:
       name: "Jack Eidson"
       person_id: "pbp-jackeidson"
   crew:
+    - role: "US Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "US Casting"
+      name: "C12 Casting"
+      person_id: "pbp-c12casting"
     - role: "UK Production Manager"
       name: "Digby Robinson"
       person_id: "pbp-digbyrobinson"
@@ -327,6 +333,39 @@ people:
     - role: "Production Properties"
       name: "Emiliano Pares"
       person_id: "pbp-emilianopares"
+    - role: "General Manager"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "Associate General Manager"
+      name: "Ashley Berman"
+      person_id: "7467"
+    - role: "Company Manager"
+      name: "Daniel Hoyos"
+      person_id: "20949"
+    - role: "Assistant Company Manager"
+      name: "Ben Otten"
+      person_id: "pbp-benotten"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Angela Yamarone"
+      person_id: "pbp-angelayamarone"
+    - role: "Press Representative"
+      name: "Christopher Reyes"
+      person_id: "pbp-christopherreyes"
+    - role: "Advertising"
+      name: "The Pekoe Group"
+      person_id: "103860"
+    - role: "Marketing"
+      name: "The Pekoe Group"
+      person_id: "103860"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -712,28 +751,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Pekoe Group |
-| Assistant Company Manager | Ben Otten |
-| Associate General Manager | Ashley Berman |
 | Associate Producer | Jack Eidson |
 | Co-Producer | Bard Theatricals, Dean Roth/42nd.Club, Federman Batchelder, Greenleaf Productions, Jack Lane/John Yonover, Jamie deRoy, Ken and Rosemary Willman/Nicole Eisenberg, LAMS Productions/Ayal Miodovnik, Martian Entertainment/Daniel Radford, Tom Smedes &amp; Peter R. Stern/Thomas S. Perakos, TulchinBartner Productions |
-| Company Manager | Daniel Hoyos |
-| General Manager | John E Gendron |
-| General Press Representative | Aperture Public Relations |
-| Marketing | The Pekoe Group |
-| Press Representative | Adrian Bryan Brown, Angela Yamarone, Christopher Reyes, Jackie Green |
 | Producer | Catherine Schreiber, Kenny Wax, Kevin McCollum, Lucas McMahon, Mischief Worldwide Ltd., Stage Presence Ltd. |
-| US Casting | C12 Casting, Stephen Kopel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Pekoe Group |
+| Assistant Company Manager | Ben Otten |
 | Assistant Stage Manager | Monét Thibou |
+| Associate General Manager | Ashley Berman |
+| Company Manager | Daniel Hoyos |
+| General Manager | John E Gendron |
+| General Press Representative | Aperture Public Relations |
+| Marketing | The Pekoe Group |
+| Press Representative | Adrian Bryan Brown, Angela Yamarone, Christopher Reyes, Jackie Green |
 | Production Properties | Emiliano Pares |
 | Production Stage Manager | Adam John Hunter |
 | Stage Manager | Christine D'Amore |
 | UK Production Manager | Digby Robinson |
+| US Casting | C12 Casting, Stephen Kopel |
 
 ## Orchestra
 

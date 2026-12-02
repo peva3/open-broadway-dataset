@@ -188,9 +188,18 @@ people:
       name: "Herbert H Harris"
       person_id: "46618"
   crew:
+    - role: "general manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "company manager"
+      name: "Joseph Moss"
+      person_id: "59869"
     - role: "stage manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "press representative"
+      name: "Mary March"
+      person_id: "76056"
     - role: "assistant stage manager"
       name: "Stewart Stern"
       person_id: "101764"
@@ -200,6 +209,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stewart Stern"
       person_id: "101764"
+    - role: "General Manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Company Manager"
+      name: "Joseph Moss"
+      person_id: "59869"
+    - role: "Press Representative"
+      name: "Mary March"
+      person_id: "76056"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -340,13 +358,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Joseph Moss |
-| General Manager | Edward Choate |
-| Press Representative | Mary March |
 | Producer | Herbert H Harris |
-| company manager | Joseph Moss |
-| general manager | Edward Choate |
-| press representative | Mary March |
 | producer | Herbert H Harris |
 
 ## Stage Crew
@@ -354,8 +366,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Stewart Stern |
+| Company Manager | Joseph Moss |
+| General Manager | Edward Choate |
+| Press Representative | Mary March |
 | Stage Manager | Joseph Olney |
 | assistant stage manager | Stewart Stern |
+| company manager | Joseph Moss |
+| general manager | Edward Choate |
+| press representative | Mary March |
 | stage manager | Joseph Olney |
 
 ## Orchestra

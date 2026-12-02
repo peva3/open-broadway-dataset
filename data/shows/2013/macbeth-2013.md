@@ -628,15 +628,36 @@ people:
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - role: "assistant stage manager"
       name: "Jason Hindelang"
       person_id: "53129"
     - role: "production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "assistant company manager"
+      name: "Jessica Fried"
+      person_id: "55162"
+    - role: "general manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "company manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "associate general manager"
+      name: "Meghan Lantzy"
+      person_id: "77983"
     - role: "associate production manager"
       name: "Paul Smithyman"
       person_id: "87999"
+    - role: "general press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
     - role: "stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -649,6 +670,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Hindelang"
       person_id: "53129"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "LCT General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "LCT Associate General Manager"
+      name: "Meghan Lantzy"
+      person_id: "77983"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Assistant Company Manager"
+      name: "Jessica Fried"
+      person_id: "55162"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "LCT Press Associate"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing Promotion"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Major support provided by The Peter Jay Sharp Foundation's Special Fund for LCT"
       performer: "Peter Jay Sharp"
@@ -949,33 +997,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Jessica Fried |
+| Assistant Stage Manager | Jason Hindelang |
 | Casting | Daniel Swee |
 | Company Manager | Matthew Markoff |
 | LCT Associate General Manager | Meghan Lantzy |
 | LCT General Manager | Jessica Niebanck |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Press Associate | Amanda Kaus |
+| LCT Production Manager | Jeff Hamlin |
 | Marketing Promotion | Serino Coyne |
-| Producer | Lincoln Center Theater |
+| Stage Manager | Tripp Phillips |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Jessica Fried |
+| assistant stage manager | Jason Hindelang |
 | associate general manager | Meghan Lantzy |
+| associate production manager | Paul Smithyman |
 | casting | Daniel Swee |
 | company manager | Matthew Markoff |
 | general manager | Jessica Niebanck |
 | general press representative | Philip Rinaldi |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Jason Hindelang |
-| LCT Production Manager | Jeff Hamlin |
-| Stage Manager | Tripp Phillips |
-| assistant stage manager | Jason Hindelang |
-| associate production manager | Paul Smithyman |
 | production manager | Jeff Hamlin |
 | stage manager | Tripp Phillips |
 

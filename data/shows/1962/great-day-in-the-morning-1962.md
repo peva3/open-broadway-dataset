@@ -180,12 +180,18 @@ people:
     - role: "production stage manager"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "Production Stage Manager"
       name: "Elliot Martin"
       person_id: "30057"
     - role: "Stage Manager"
       name: "Don Garner"
       person_id: "23968"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -363,17 +369,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | James D Proctor |
 | Producer | George C Scott, Theatre of Michigan Company, Theodore Mann |
-| press representative | James D Proctor |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | James D Proctor |
 | Production Stage Manager | Elliot Martin |
 | Stage Manager | Don Garner |
+| press representative | James D Proctor |
 | production stage manager | Elliot Martin |
 | stage manager | Don Garner |
 

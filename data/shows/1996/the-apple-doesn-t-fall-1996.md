@@ -165,18 +165,57 @@ people:
       name: "Linda Vechery"
       person_id: "67834"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "production stage manager"
       name: "K Lee Harvey"
       person_id: "61655"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
     - role: "stage manager"
       name: "Robert Collins"
       person_id: "93899"
+    - role: "company manager"
+      name: "Steven M Levy"
+      person_id: "101681"
     - role: "Production Stage Manager"
       name: "K Lee Harvey"
       person_id: "61655"
     - role: "Stage Manager"
       name: "Robert Collins"
       person_id: "93899"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Company Manager"
+      name: "Steven M Levy"
+      person_id: "101681"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Advertising"
+      name: "Nappi / Eliran / Murphy, Ltd."
+      person_id: "pbp-nappieliranmurphyltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -316,28 +355,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran / Murphy, Ltd. |
 | Associate Producer | Linda Vechery |
-| Casting | Amy Schecter, Stuart Howard |
-| Company Manager | Steven M Levy |
-| General Manager | Leonard Soloway |
-| General Press Representative | Bill Evans &amp; Associates |
-| Press Representative | Jim Randolph, Tom D'Ambrosio |
 | Producer | Chase Mishkin, Jennie Blackton |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Linda Vechery |
-| casting | Amy Schecter |
-| company manager | Steven M Levy |
-| general manager | Leonard Soloway |
-| press representative | Bill Evans +Associates |
 | producer | Chase Mishkin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Steven M Levy |
+| General Manager | Leonard Soloway |
+| General Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Jim Randolph, Tom D'Ambrosio |
 | Production Stage Manager | K Lee Harvey |
 | Stage Manager | Robert Collins |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Amy Schecter |
+| company manager | Steven M Levy |
+| general manager | Leonard Soloway |
+| press representative | Bill Evans +Associates |
 | production stage manager | K Lee Harvey |
 | stage manager | Robert Collins |
 

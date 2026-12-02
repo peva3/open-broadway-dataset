@@ -200,6 +200,18 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "general manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "stage manager"
       name: "Timothy Semon"
       person_id: "105099"
@@ -212,6 +224,27 @@ people:
     - role: "Stage Manager"
       name: "Timothy R Semon"
       person_id: "105093"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -477,22 +510,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Bernard Telsey |
-| General Press Representative | The Publicity Office |
-| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Producer | David Stone, Marc Platt, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| casting | Inc. Bernard Telsey Casting |
-| general manager | James Triner |
-| press representative | The Publicity Office |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Bernard Telsey |
+| General Press Representative | The Publicity Office |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Timothy R Semon |
+| advertising | Inc. Serino Coyne |
+| casting | Inc. Bernard Telsey Casting |
+| general manager | James Triner |
+| press representative | The Publicity Office |
 | production manager | Aurora Productions |
 | production stage manager | William Joseph Barnes |
 | stage manager | Timothy Semon |

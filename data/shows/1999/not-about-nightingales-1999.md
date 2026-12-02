@@ -460,15 +460,54 @@ people:
       name: "Phyllis Wattis"
       person_id: "90118"
   crew:
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "casting"
+      name: "Elizabeth R Woodman"
+      person_id: "29720"
+    - role: "general manager"
+      name: "Florie Seery"
+      person_id: "34349"
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Michael Brunner"
       person_id: "78496"
     - role: "Assistant Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "Casting"
+      name: "Elizabeth R Woodman"
+      person_id: "29720"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1040,20 +1079,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Phyllis Wattis |
-| Casting | Elizabeth R Woodman |
-| Company Manager | Bruce Klinger |
-| General Manager | Florie Seery, Stuart Thompson Productions |
-| General Press Representative | Philip+Rinaldi+Publicity |
-| Press Representative | Barbara Carroll, Philip Rinaldi |
 | Producer | Carole Shorenstein Hays, Kelly Gonda, Marsha Garces Williams, Moving Theatre, National Theatre, Stuart Thompson, The Alley Theatre |
-| advertising | Inc. Spotco |
 | associate producer | Phyllis Wattis |
-| casting | Elizabeth R Woodman |
-| company manager | Bruce Klinger |
-| general manager | Florie Seery |
-| press representative | Philip+Rinaldi+Publicity |
 | producer | Marsha Garces Williams |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1061,8 +1089,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Lisa Iacucci |
+| Casting | Elizabeth R Woodman |
+| Company Manager | Bruce Klinger |
+| General Manager | Florie Seery, Stuart Thompson Productions |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Press Representative | Barbara Carroll, Philip Rinaldi |
 | Production Stage Manager | Michael Brunner |
+| advertising | Inc. Spotco |
+| casting | Elizabeth R Woodman |
+| company manager | Bruce Klinger |
+| general manager | Florie Seery |
+| press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Michael Brunner |
 
 ## Orchestra

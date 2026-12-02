@@ -947,24 +947,66 @@ people:
       name: "Oscar Hammerstein II"
       person_id: "86224"
   crew:
+    - role: "press associate"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "stage manager"
       name: "Beau Tilden"
       person_id: "8943"
     - role: "general stage manager"
       name: "Charles Atkin"
       person_id: "15912"
+    - role: "press representative"
+      name: "Helen Hoerle"
+      person_id: "45288"
+    - role: "casting"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "company manager"
+      name: "Maurice Winters"
+      person_id: "77252"
+    - role: "general press representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
     - role: "General Stage Manager"
       name: "Charles Atkin"
       person_id: "99413"
     - role: "Stage Manager"
       name: "Beau Tilden"
       person_id: "8943"
+    - role: "Casting"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Company Manager"
+      name: "Maurice Winters"
+      person_id: "77252"
+    - role: "General Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Press Associate"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "General Stage Manager"
       name: "William Hammerstein"
       person_id: "110796"
     - role: "Assistant Stage Manager"
       name: "Philip McEneny"
       person_id: "89791"
+    - role: "Press Representative"
+      name: "Helen Hoerle"
+      person_id: "45288"
   orchestra:
     - instrument: "music arrangements (piano)"
       performer: "Helmy Kresa"
@@ -1746,30 +1788,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Casting | John Fearnley |
-| Company Manager | Maurice Winters |
-| General Manager | Morris Jacobs |
-| General Press Representative | Michel Mok |
-| Press Associate | Abner D Klipstein |
-| Press Representative | Helen Hoerle |
 | Producer | Oscar Hammerstein II, Richard Rodgers |
-| advertising | Lawrence Weiner |
-| casting | John Fearnley |
-| company manager | Maurice Winters |
-| general manager | Morris Jacobs |
-| general press representative | Michel Mok |
-| press associate | Abner D Klipstein |
-| press representative | Helen Hoerle |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Philip McEneny |
+| Casting | John Fearnley |
+| Company Manager | Maurice Winters |
+| General Manager | Morris Jacobs |
+| General Press Representative | Michel Mok |
 | General Stage Manager | Charles Atkin, William Hammerstein |
+| Press Associate | Abner D Klipstein |
+| Press Representative | Helen Hoerle |
 | Stage Manager | Beau Tilden |
+| advertising | Lawrence Weiner |
+| casting | John Fearnley |
+| company manager | Maurice Winters |
+| general manager | Morris Jacobs |
+| general press representative | Michel Mok |
 | general stage manager | Charles Atkin |
+| press associate | Abner D Klipstein |
+| press representative | Helen Hoerle |
 | stage manager | Beau Tilden |
 
 ## Orchestra

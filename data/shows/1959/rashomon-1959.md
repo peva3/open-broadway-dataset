@@ -187,9 +187,15 @@ people:
       name: "Michael Abbott"
       person_id: "78405"
   crew:
+    - role: "press representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
     - role: "stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
     - role: "Production Stage Manager"
       name: "Jose Véga"
       person_id: "59334"
@@ -199,6 +205,15 @@ people:
     - role: "Stage Manager"
       name: "Robert Paschall"
       person_id: "94640"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -414,12 +429,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Michael Abbott |
-| General Manager | Joseph Harris |
-| Press Representative | Arthur Cantor, Gertrude Kirschner |
 | Producer | David Susskind, Hardy Smith |
 | associate producer | Michael Abbott |
-| general manager | Joseph Harris |
-| press representative | Gertrude Kirschner |
 | producer | David Susskind |
 | producer (by arrangement with) | Peter Cookson |
 
@@ -427,8 +438,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Joseph Harris |
+| Press Representative | Arthur Cantor, Gertrude Kirschner |
 | Production Stage Manager | Jose Véga |
 | Stage Manager | Fred Baker, Robert Paschall |
+| general manager | Joseph Harris |
+| press representative | Gertrude Kirschner |
 | stage manager | Jose Véga |
 
 ## Orchestra

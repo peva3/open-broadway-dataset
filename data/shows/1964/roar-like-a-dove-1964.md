@@ -205,6 +205,9 @@ people:
       name: "John Herman"
       person_id: "57709"
   crew:
+    - role: "press representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
     - role: "production stage manager"
       name: "Robert Linden"
       person_id: "94425"
@@ -214,6 +217,12 @@ people:
     - role: "Stage Manager"
       name: "Jonathan Frid"
       person_id: "59133"
+    - role: "General Manager"
+      name: "Richard Grayson"
+      person_id: "92775"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -354,18 +363,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Richard Grayson |
-| Press Representative | Betty Lee Hunt |
 | Producer | John Herman, Joseph Harris, Lawrence Carr, Robert Fryer |
-| press representative | Betty Lee Hunt |
 | producer | John Herman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Richard Grayson |
+| Press Representative | Betty Lee Hunt |
 | Production Stage Manager | Robert Linden |
 | Stage Manager | Jonathan Frid |
+| press representative | Betty Lee Hunt |
 | production stage manager | Robert Linden |
 
 ## Orchestra

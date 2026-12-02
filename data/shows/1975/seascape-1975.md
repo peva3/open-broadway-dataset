@@ -150,18 +150,54 @@ people:
       name: "Clinton Wilder"
       person_id: "19179"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "press associate"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "general manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "assistant general manager"
+      name: "Michael O'Rand"
+      person_id: "79025"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
     - role: "Production Stage Manager"
       name: "Mark Wright"
       person_id: "74847"
     - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "General Manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "Assistant General Manager"
+      name: "Michael O'Rand"
+      person_id: "79025"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Press Representative"
+      name: "Stanley F Kamkinsky"
+      person_id: "100866"
+    - role: "Press Associate"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -428,26 +464,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
-| Assistant General Manager | Michael O'Rand |
-| General Manager | Michael Kasdan |
-| General Press Representative | Betty Lee Hunt Associates, Inc. |
-| Press Associate | Maria Cristina Pucci |
-| Press Representative | Stanley F Kamkinsky |
 | Producer | Charles Woodward, Clinton Wilder, Richard Barr |
-| advertising | Mike Mones |
-| assistant general manager | Michael O'Rand |
-| general manager | Michael Kasdan |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press associate | Maria Cristina Pucci |
 | producer | Charles Woodward |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Assistant General Manager | Michael O'Rand |
+| General Manager | Michael Kasdan |
+| General Press Representative | Betty Lee Hunt Associates, Inc. |
+| Press Associate | Maria Cristina Pucci |
+| Press Representative | Stanley F Kamkinsky |
 | Production Stage Manager | Mark Wright |
 | Stage Manager | Charles Kindl |
+| advertising | Mike Mones |
+| assistant general manager | Michael O'Rand |
+| general manager | Michael Kasdan |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press associate | Maria Cristina Pucci |
 | production stage manager | Mark Wright |
 | stage manager | Charles Kindl |
 

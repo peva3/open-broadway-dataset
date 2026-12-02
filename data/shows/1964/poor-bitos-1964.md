@@ -206,12 +206,21 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "press representative"
+      name: "Louise Weiner"
+      person_id: "69655"
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
     - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Press Representative"
+      name: "Louise Weiner"
+      person_id: "69655"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -371,9 +380,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Louise Weiner, Mary Bryant |
 | Producer | Harold Prince |
-| press representative | Louise Weiner |
 | producer | Harold Prince |
 | producer (in association with) | Ltd. Pledon |
 
@@ -381,7 +388,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Louise Weiner, Mary Bryant |
 | Production Stage Manager | Ruth Mitchell |
+| press representative | Louise Weiner |
 | production stage manager | Ruth Mitchell |
 
 ## Orchestra

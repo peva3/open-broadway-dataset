@@ -307,18 +307,42 @@ people:
       name: "Concert Productions International"
       person_id: "pbp-concertproductionsinternational"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Jack Gianino"
       person_id: "50267"
     - role: "production stage manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "company manager"
+      name: "Julie Crosby"
+      person_id: "61159"
     - role: "Production Stage Manager"
       name: "Joe Lorden"
       person_id: "56387"
     - role: "Stage Manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "General Manager"
+      name: "Norman Rothstein &amp; Associates, Inc."
+      person_id: "pbp-normanrothsteinampassociatesinc"
+    - role: "Company Manager"
+      name: "Julie Crosby"
+      person_id: "61159"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "Nappi / Eliran Advertising, Ltd."
+      person_id: "pbp-nappieliranadvertisingltd"
   orchestra:
     - instrument: "Bass"
       performer: "Osvaldo Aulicino"
@@ -557,25 +581,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran Advertising, Ltd. |
-| Company Manager | Julie Crosby |
 | Executive Producer | Norman E Rothstein |
-| General Manager | Norman Rothstein &amp; Associates, Inc. |
-| General Press Representative | Aperture Public Relations |
 | Producer | Concert Productions International, Donald K Donald, Irving Schwartz, Mel Howard |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Julie Crosby |
 | executive producer | Norman E Rothstein |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Boneau  Bryan Brown |
 | producer | Irving Schwartz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Company Manager | Julie Crosby |
+| General Manager | Norman Rothstein &amp; Associates, Inc. |
+| General Press Representative | Aperture Public Relations |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Julie Crosby |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Boneau  Bryan Brown |
 | production stage manager | Joe Lorden |
 | stage manager | Jack Gianino |
 

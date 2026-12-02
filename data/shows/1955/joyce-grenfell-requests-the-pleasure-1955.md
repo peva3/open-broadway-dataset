@@ -139,12 +139,27 @@ people:
     - role: "stage manager"
       name: "Charles Pratt Jr."
       person_id: "16849"
+    - role: "press representative"
+      name: "Martin Schwartz"
+      person_id: "75354"
+    - role: "company manager"
+      name: "Norman Maibaum"
+      person_id: "85446"
     - role: "Stage Manager"
       name: "Charles Pratt Jr."
       person_id: "16849"
     - role: "Stage Manager"
       name: "Stephen Gardner"
       person_id: "101271"
+    - role: "Company Manager"
+      name: "Norman Maibaum"
+      person_id: "85446"
+    - role: "Press Representative"
+      name: "Martin Schwartz"
+      person_id: "75354"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -277,18 +292,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Norman Maibaum |
-| Press Representative | Barry Hyams, Martin Schwartz |
 | Producer | Lyn Austin, The Producers Theatre, Thomas Noyes |
-| company manager | Norman Maibaum |
-| press representative | Martin Schwartz |
 | producer | Producers Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Norman Maibaum |
+| Press Representative | Barry Hyams, Martin Schwartz |
 | Stage Manager | Charles Pratt Jr., Stephen Gardner |
+| company manager | Norman Maibaum |
+| press representative | Martin Schwartz |
 | stage manager | Charles Pratt Jr. |
 
 ## Orchestra

@@ -533,15 +533,27 @@ people:
       name: "Jordan Roth"
       person_id: "59264"
   crew:
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
     - role: "stage manager"
       name: "Brendan Smith"
       person_id: "12744"
     - role: "production stage manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "company manager"
+      name: "Eric Muratalla"
+      person_id: "31212"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "general manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "press representative"
+      name: "The Jacksina Company"
+      person_id: "103802"
     - role: "Production Stage Manager"
       name: "Brian Meister"
       person_id: "12913"
@@ -551,9 +563,45 @@ people:
     - role: "Stage Manager"
       name: "Marisha Ploski"
       person_id: "74269"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "General Manager"
+      name: "David W. Caldwell"
+      person_id: "pbp-davidwcaldwell"
+    - role: "Company Manager"
+      name: "Eric Muratalla"
+      person_id: "31212"
+    - role: "Associate Company Manager"
+      name: "Jackie Newman"
+      person_id: "50824"
+    - role: "General Press Representative"
+      name: "The Jacksina Company, Inc."
+      person_id: "pbp-thejacksinacompanyinc"
+    - role: "Press Representative"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "Press Representative"
+      name: "Heather Prince"
+      person_id: "pbp-heatherprince"
+    - role: "Press Representative"
+      name: "Laura Williams"
+      person_id: "pbp-laurawilliams"
+    - role: "Promotions/Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
   orchestra:
     - instrument: "drums"
       performer: "Clint de Ganon"
@@ -1324,20 +1372,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Jackie Newman |
-| Casting | Bernard Telsey |
-| Company Manager | Eric Muratalla, Penelope Daulton |
-| General Manager | David W. Caldwell, Richard Frankel Productions |
-| General Press Representative | The Jacksina Company, Inc. |
-| Press Representative | Heather Prince, Judy Jacksina, Laura Williams |
 | Producer | Jordan Roth |
-| Promotions/Marketing | TMG - The Marketing Group |
 | assistant to the producer | Greg Raby |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Eric Muratalla |
-| general manager | Richard Frankel Productions |
-| press representative | The Jacksina Company |
 | producer | Jordan Roth |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1345,8 +1381,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Jackie Newman |
+| Casting | Bernard Telsey |
+| Company Manager | Eric Muratalla, Penelope Daulton |
+| General Manager | David W. Caldwell, Richard Frankel Productions |
+| General Press Representative | The Jacksina Company, Inc. |
+| Press Representative | Heather Prince, Judy Jacksina, Laura Williams |
 | Production Stage Manager | Brian Meister, David Hyslop |
+| Promotions/Marketing | TMG - The Marketing Group |
 | Stage Manager | Brendan Smith, Marisha Ploski |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Eric Muratalla |
+| general manager | Richard Frankel Productions |
+| press representative | The Jacksina Company |
 | production manager | Peter Fulbright |
 | production stage manager | Brian Meister |
 | stage manager | Brendan Smith |

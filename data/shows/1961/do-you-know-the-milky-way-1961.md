@@ -116,12 +116,18 @@ people:
       name: "Dick Button"
       person_id: "pbp-dickbutton"
   crew:
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "production stage manager"
       name: "Joseph Keating"
       person_id: "59720"
     - role: "Production Stage Manager"
       name: "Joseph Keating"
       person_id: "59720"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -254,16 +260,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson |
 | Producer | Dick Button, Ninon Tallon, Paul Feigay |
-| press representative | Harvey B Sabinson |
 | producer | Ninon Tallon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson |
 | Production Stage Manager | Joseph Keating |
+| press representative | Harvey B Sabinson |
 | production stage manager | Joseph Keating |
 
 ## Orchestra

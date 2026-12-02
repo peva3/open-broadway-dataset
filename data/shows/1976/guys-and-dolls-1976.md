@@ -515,12 +515,33 @@ people:
       name: "Carmen F Zollo"
       person_id: "14615"
   crew:
+    - role: "press representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
     - role: "assistant stage manager"
       name: "Bonnie Sue Schloss"
       person_id: "12450"
     - role: "stage manager"
       name: "Clinton Jackson"
       person_id: "19164"
+    - role: "company manager"
+      name: "Donald Tirabassi"
+      person_id: "24390"
+    - role: "press assistant"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "general manager"
+      name: "Laurel Ann Wilson"
+      person_id: "65048"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "casting"
+      name: "Mikki Powell"
+      person_id: "79673"
     - role: "production stage manager"
       name: "R Derek Swire"
       person_id: "90648"
@@ -533,6 +554,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bonnie Sue Schloss"
       person_id: "12450"
+    - role: "Casting"
+      name: "Mikki Powell"
+      person_id: "79673"
+    - role: "General Manager"
+      name: "Laurel Ann Wilson"
+      person_id: "65048"
+    - role: "Company Manager"
+      name: "Donald Tirabassi"
+      person_id: "24390"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "Press Assistant"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "Stuart Roeder"
+      person_id: "pbp-stuartroeder"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -829,23 +877,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, Stuart Roeder, The Blaine Thompson Agency |
 | Associate Producer | Ashton Springer, Carmen F Zollo |
-| Casting | Mikki Powell |
-| Company Manager | Donald Tirabassi |
-| General Manager | Laurel Ann Wilson |
-| General Press Representative | Max Eisen |
-| Press Assistant | Judy Jacksina |
-| Press Representative | Barbara Glenn |
 | Producer | Moe Septee |
-| advertising | Matthew Serino |
 | associate producer | Carmen F Zollo |
-| casting | Mikki Powell |
-| company manager | Donald Tirabassi |
-| general manager | Laurel Ann Wilson |
-| general press representative | Max Eisen |
-| press assistant | Judy Jacksina |
-| press representative | Barbara Glenn |
 | producer | Moe Septee |
 | producer (in association with) | Victor H Potamkin, Victor Potamkin |
 
@@ -853,10 +887,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, Stuart Roeder, The Blaine Thompson Agency |
 | Assistant Stage Manager | Bonnie Sue Schloss |
+| Casting | Mikki Powell |
+| Company Manager | Donald Tirabassi |
+| General Manager | Laurel Ann Wilson |
+| General Press Representative | Max Eisen |
+| Press Assistant | Judy Jacksina |
+| Press Representative | Barbara Glenn |
 | Production Stage Manager | R Derek Swire |
 | Stage Manager | Clinton Jackson |
+| advertising | Matthew Serino |
 | assistant stage manager | Bonnie Sue Schloss |
+| casting | Mikki Powell |
+| company manager | Donald Tirabassi |
+| general manager | Laurel Ann Wilson |
+| general press representative | Max Eisen |
+| press assistant | Judy Jacksina |
+| press representative | Barbara Glenn |
 | production stage manager | R Derek Swire |
 | stage manager | Clinton Jackson |
 

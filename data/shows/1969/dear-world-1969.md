@@ -561,18 +561,54 @@ people:
       name: "Hildy Parks"
       person_id: "47057"
   crew:
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general press representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "casting"
+      name: "Linda Otto"
+      person_id: "67805"
     - role: "stage manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "assistant stage manager"
       name: "Sal Pernice"
       person_id: "97835"
+    - role: "company manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
+    - role: "press representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
     - role: "Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
     - role: "Assistant Stage Manager"
       name: "Sal Pernice"
       person_id: "97835"
+    - role: "Casting"
+      name: "Linda Otto"
+      person_id: "67805"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Company Manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
+    - role: "General Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Advertising Representative"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -826,30 +862,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising Representative | Ingram Ash |
 | Associate Producer | Hildy Parks |
-| Casting | Linda Otto |
-| Company Manager | Seymour Herscher |
-| General Manager | Roy A Somlyo |
-| General Press Representative | James D Proctor |
-| Press Representative | Ted Goldsmith |
 | Producer | Alexander H Cohen |
-| advertising | Ingram Ash |
 | associate producer | Hildy Parks |
-| casting | Linda Otto |
-| company manager | Seymour Herscher |
-| general manager | Roy A Somlyo |
-| general press representative | James D Proctor |
-| press representative | Ted Goldsmith |
 | producer | Alexander H Cohen |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Ingram Ash |
 | Assistant Stage Manager | Sal Pernice |
+| Casting | Linda Otto |
+| Company Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| General Press Representative | James D Proctor |
+| Press Representative | Ted Goldsmith |
 | Stage Manager | Robert L Borod |
+| advertising | Ingram Ash |
 | assistant stage manager | Sal Pernice |
+| casting | Linda Otto |
+| company manager | Seymour Herscher |
+| general manager | Roy A Somlyo |
+| general press representative | James D Proctor |
+| press representative | Ted Goldsmith |
 | stage manager | Robert L Borod |
 
 ## Orchestra

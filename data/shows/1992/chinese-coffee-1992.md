@@ -96,6 +96,15 @@ people:
     - role: "stage manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "casting"
+      name: "Judy Henderson"
+      person_id: "60791"
+    - role: "company manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
@@ -108,6 +117,21 @@ people:
     - role: "Stage Manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "Casting"
+      name: "Judy Henderson"
+      person_id: "60791"
+    - role: "Casting"
+      name: "Alycia Aumuller"
+      person_id: "pbp-alyciaaumuller"
+    - role: "Company Manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "Press"
+      name: "Maria Somma"
+      person_id: "73151"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -295,21 +319,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Golden Group |
-| Casting | Alycia Aumuller, Judy Henderson |
-| Company Manager | Susan Elrod |
-| Press | Maria Somma |
 | Producer | Circle in the Square |
-| advertising | The Golden Group |
-| casting | Judy Henderson |
-| company manager | Susan Elrod |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Alycia Aumuller, Judy Henderson |
+| Company Manager | Susan Elrod |
+| Press | Maria Somma |
 | Production Stage Manager | Wm. Hare |
 | Stage Manager | Jack Gianino, Joe Lorden |
+| advertising | The Golden Group |
+| casting | Judy Henderson |
+| company manager | Susan Elrod |
 | production stage manager | Hare |
 | stage manager | Joe Lorden |
 

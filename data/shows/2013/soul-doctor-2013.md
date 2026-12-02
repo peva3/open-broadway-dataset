@@ -604,6 +604,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "General Manager"
+      name: "Steve Dow"
+      person_id: "101508"
+    - role: "Company Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "Assistant Company Manager"
+      name: "Rebecca Azenberg"
+      person_id: "pbp-rebeccaazenberg"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Billy Zavelson"
+      person_id: "11641"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Danielle McGarry"
+      person_id: "pbp-daniellemcgarry"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Website/Interactive Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "General Manager, Circle in the Square"
+      name: "Susan Frankel"
+      person_id: "pbp-susanfrankel"
     - role: "Production Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
@@ -919,17 +955,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Assistant Company Manager | Rebecca Azenberg |
 | Associate Producer | Bernard Michael, Brian Murray, David Haft, Elaine Prager |
-| Company Manager | Kate Egan |
 | Executive Producer | Red Awning |
-| General Manager | Bespoke Theatricals, Steve Dow |
-| General Manager, Circle in the Square | Susan Frankel |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Press Representative | Billy Zavelson, Danielle McGarry, Don Summa, Richard Kornberg |
 | Producer | Danny Boy Productions, Edward Steinberg, Jeremy Chess, Jerome Levy, Joel Kahn, Robert Beckwitt |
-| Website/Interactive Marketing | SpotCo |
 | associate producer | Elaine Prager |
 | executive producer | Red Awning |
 | producer | Edward Steinberg |
@@ -938,9 +966,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | Rebecca Azenberg |
 | Assistant Stage Manager | Lisa Buxbaum, Sarah Testerman |
+| Company Manager | Kate Egan |
+| General Manager | Bespoke Theatricals, Steve Dow |
+| General Manager, Circle in the Square | Susan Frankel |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Press Representative | Billy Zavelson, Danielle McGarry, Don Summa, Richard Kornberg |
 | Production Stage Manager | Brian Bogin, Peter Wolf |
 | Stage Manager | Brian Bogin, Lisa Buxbaum |
+| Website/Interactive Marketing | SpotCo |
 | assistant stage manager | Lisa Buxbaum |
 | production stage manager | Peter Wolf |
 | stage manager | Brian Bogin |

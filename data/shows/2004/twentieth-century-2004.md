@@ -336,15 +336,57 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "general manager"
+      name: "Don Scott Cooper"
+      person_id: "24145"
     - role: "stage manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "casting"
+      name: "Mele Nagler"
+      person_id: "78071"
+    - role: "roundabout general manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
     - role: "Stage Manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "Casting"
+      name: "Mele Nagler"
+      person_id: "78071"
+    - role: "General Manager"
+      name: "Don Scott Cooper"
+      person_id: "24145"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -660,27 +702,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roundabout Theatre Company |
+| producer | Roundabout Theatre Company |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Eliran Murphy Group |
 | Casting | Mele Nagler |
 | Company Manager | Denys Baker |
 | General Manager | Don Scott Cooper |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Jessica Johnson, Matt Polk |
-| Producer | Roundabout Theatre Company |
+| Production Stage Manager | James Harker |
 | Roundabout General Manager | Sydney Beers |
+| Stage Manager | Leslie C Lyter |
 | casting | Mele Nagler |
 | company manager | Denys Baker |
 | general manager | Don Scott Cooper |
 | press representative | Boneau  Bryan Brown |
-| producer | Roundabout Theatre Company |
 | roundabout general manager | Sydney Davolos |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | James Harker |
-| Stage Manager | Leslie C Lyter |
 | stage manager | Leslie C Lyter |
 
 ## Orchestra

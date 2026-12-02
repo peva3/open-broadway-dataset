@@ -237,18 +237,69 @@ people:
       name: "Michael Crea"
       person_id: "78554"
   crew:
+    - role: "press representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
     - role: "stage manager"
       name: "Jillian M Oliver"
       person_id: "55426"
+    - role: "company manager"
+      name: "Mary Miller"
+      person_id: "76119"
     - role: "production stage manager"
       name: "Matthew Silver"
       person_id: "76773"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "interactive marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "Matthew Silver"
       person_id: "76773"
     - role: "Stage Manager"
       name: "Jillian M Oliver"
       person_id: "55426"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Mary Miller"
+      person_id: "76119"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Associate"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "Press Associate"
+      name: "Diana Rissetto"
+      person_id: "pbp-dianarissetto"
+    - role: "Interactive Marketing Agency"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -453,9 +504,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Assistant Producer | Michael Crea |
 | Associate Producer | Jeremy Scott Blaustein, Matthew Salloway, Shane Marshall Brown |
+| Producer | Avram Freedberg/Mary Beth Dale, Barry &amp; Carole Kaye, Black-Pereia, Debbie Bisno, Eva Price, Herbert Goldsmith, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Kelpie Arts, Kit Seidel, Larry Magid, MEP, Roger Kass, Terry Allen Kramer, Will Dombrowski |
+| associate producer | Shane Marshall Brown |
+| producer | Jeffrey Richards |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
+| Advertising | Serino Coyne |
 | Casting | Telsey + Company |
 | Company Manager | Mary Miller |
 | General Manager | RichardsCliman Inc |
@@ -463,23 +522,15 @@ No music credits recorded.
 | Interactive Marketing Agency | Situation Interactive |
 | Press Associate | Diana Rissetto, Elon Rutberg |
 | Press Representative | Alana Karpoff, Irene Gandy |
-| Producer | Avram Freedberg/Mary Beth Dale, Barry &amp; Carole Kaye, Black-Pereia, Debbie Bisno, Eva Price, Herbert Goldsmith, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Kelpie Arts, Kit Seidel, Larry Magid, MEP, Roger Kass, Terry Allen Kramer, Will Dombrowski |
+| Production Stage Manager | Matthew Silver |
+| Stage Manager | Jillian M Oliver |
 | advertising | Inc. Serino Coyne |
-| associate producer | Shane Marshall Brown |
 | casting | Telsey + Company |
 | company manager | Mary Miller |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | interactive marketing | Situation Marketing |
 | press representative | Alana Karpoff |
-| producer | Jeffrey Richards |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Matthew Silver |
-| Stage Manager | Jillian M Oliver |
 | production stage manager | Matthew Silver |
 | stage manager | Jillian M Oliver |
 

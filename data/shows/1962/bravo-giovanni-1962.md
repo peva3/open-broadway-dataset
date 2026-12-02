@@ -552,6 +552,12 @@ people:
     - role: "stage manager"
       name: "Gene Perlowin"
       person_id: "38015"
+    - role: "press"
+      name: "James B Proctor"
+      person_id: "51184"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "production stage manager"
       name: "Samuel Liff"
       person_id: "98381"
@@ -564,6 +570,9 @@ people:
     - role: "Stage Manager"
       name: "Mike Abel"
       person_id: "pbp-mikeabel"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -816,18 +825,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | James D Proctor |
 | Producer | Philip Rose |
-| press | James B Proctor |
-| press representative | James D Proctor |
 | producer | Philip Rose |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | James D Proctor |
 | Production Stage Manager | Samuel Liff |
 | Stage Manager | Gene Perlowin, Mike Abel |
+| press | James B Proctor |
+| press representative | James D Proctor |
 | production stage manager | Samuel Liff |
 | stage manager | Gene Perlowin |
 

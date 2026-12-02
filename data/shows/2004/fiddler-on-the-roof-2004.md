@@ -895,18 +895,36 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
     - role: "production stage manager"
       name: "David John O'Brien"
       person_id: "21889"
     - role: "production manager"
       name: "Gene O'Donovan"
       person_id: "38003"
+    - role: "associate company manager"
+      name: "Gregg Arst"
+      person_id: "41927"
     - role: "stage manager"
       name: "Jenny Dewar"
       person_id: "54645"
+    - role: "casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - role: "assistant stage manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
@@ -916,9 +934,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Associate Company Manager"
+      name: "Gregg Arst"
+      person_id: "41927"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Marketing"
+      name: "Wade Kirby"
+      person_id: "pbp-wadekirby"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Assistant Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "Company Manager"
+      name: "Gregg Arst"
+      person_id: "41927"
   orchestra:
     - instrument: "trombone/euphonium"
       performer: "Ben Harrington"
@@ -2254,32 +2308,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Gregg Arst |
-| Casting | Jim Carnahan |
-| Company Manager | Bruce Klinger, Gregg Arst |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Barlow Hartman |
-| Marketing | Wade Kirby |
 | Original Producer | Harold Prince |
-| Press Representative | Candi Adams, John Barlow, Michael Hartman, Wayne Wolfe |
 | Producer | Bob Boyett, Clear Channel Entertainment, Harbor Entertainment, James L Nederlander, Lawrence Horowitz, Stewart F. Lane/Bonnie Comley, Terry Allen Kramer |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Gregg Arst |
-| casting | Jim Carnahan |
-| company manager | Bruce Klinger |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Barlow Hartman Public Relations |
 | producer | James L Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Jon Krause, Matthew Aaron Stern |
+| Associate Company Manager | Gregg Arst |
+| Casting | Jim Carnahan |
+| Company Manager | Bruce Klinger, Gregg Arst |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Barlow Hartman |
+| Marketing | Wade Kirby |
+| Press Representative | Candi Adams, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Stage Manager | David O'Brien |
 | Stage Manager | Jenny Dewar |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Matthew Aaron Stern |
+| associate company manager | Gregg Arst |
+| casting | Jim Carnahan |
+| company manager | Bruce Klinger |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Barlow Hartman Public Relations |
 | production manager | Gene O'Donovan |
 | production stage manager | David John O'Brien |
 | stage manager | Jenny Dewar |

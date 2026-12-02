@@ -260,15 +260,39 @@ people:
     - role: "stage manager"
       name: "Jerry Adler"
       person_id: "54877"
+    - role: "press representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
+    - role: "general manager"
+      name: "Philip Adler"
+      person_id: "89649"
     - role: "production stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "press assistant"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Samuel Liff"
       person_id: "98381"
     - role: "Stage Manager"
       name: "Jerry Adler"
       person_id: "54877"
+    - role: "General Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Assistant"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Stage Manager"
       name: "Rex Partington"
       person_id: "92330"
@@ -438,21 +462,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Philip Adler |
-| Press Assistant | Seymour Krawitz |
-| Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
 | Producer | May Kirshner |
-| general manager | Philip Adler |
-| press assistant | Seymour Krawitz |
-| press representative | Peggy Phillips |
 | producer | M Kirshner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Philip Adler |
+| Press Assistant | Seymour Krawitz |
+| Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
 | Production Stage Manager | Samuel Liff |
 | Stage Manager | Jerry Adler, Rex Partington |
+| general manager | Philip Adler |
+| press assistant | Seymour Krawitz |
+| press representative | Peggy Phillips |
 | production stage manager | Samuel Liff |
 | stage manager | Jerry Adler |
 

@@ -265,9 +265,18 @@ people:
     - role: "assistant stage manager"
       name: "Andrew Laird"
       person_id: "4741"
+    - role: "general manager"
+      name: "Douglas Morris"
+      person_id: "25719"
+    - role: "general press representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
     - role: "stage manager"
       name: "Maurice Stewart"
       person_id: "77237"
+    - role: "company manager"
+      name: "Roy Parker"
+      person_id: "96597"
     - role: "production manager"
       name: "William Downing"
       person_id: "110516"
@@ -283,6 +292,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Wolfe Kaufman"
       person_id: "112078"
+    - role: "General Manager for S. Hurok"
+      name: "Wolfe Kaufman"
+      person_id: "112078"
+    - role: "General Manager"
+      name: "Douglas Morris"
+      person_id: "25719"
+    - role: "Company Manager"
+      name: "Roy Parker"
+      person_id: "96597"
+    - role: "General Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -443,14 +464,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Roy Parker |
-| General Manager | Douglas Morris |
-| General Manager for S. Hurok | Wolfe Kaufman |
-| General Press Representative | Martin Feinstein |
 | Producer | Arts Council of Great Britain, Old Vic Trust, Ltd., S Hurok |
-| company manager | Roy Parker |
-| general manager | Douglas Morris |
-| general press representative | Martin Feinstein |
 | producer | S Hurok |
 
 ## Stage Crew
@@ -458,9 +472,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Wolfe Kaufman |
+| Company Manager | Roy Parker |
+| General Manager | Douglas Morris |
+| General Manager for S. Hurok | Wolfe Kaufman |
+| General Press Representative | Martin Feinstein |
 | Production Manager | William Downing |
 | Stage Manager | Maurice Stewart, Peter Smith |
 | assistant stage manager | Andrew Laird |
+| company manager | Roy Parker |
+| general manager | Douglas Morris |
+| general press representative | Martin Feinstein |
 | production manager | William Downing |
 | stage manager | Maurice Stewart |
 

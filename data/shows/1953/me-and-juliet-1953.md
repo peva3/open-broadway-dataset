@@ -717,6 +717,24 @@ people:
     - role: "assistant stage manager"
       name: "James Hammerstein"
       person_id: "51616"
+    - role: "casting"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "company manager"
+      name: "Maurice Winters"
+      person_id: "77252"
+    - role: "general press representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "press representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
     - role: "General Stage Manager"
       name: "Charles Atkin"
       person_id: "99413"
@@ -726,6 +744,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Hammerstein"
       person_id: "51616"
+    - role: "Casting"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "Assistant Casting"
+      name: "Barbara Wolferman"
+      person_id: "8426"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "General Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -959,29 +998,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Assistant Casting | Barbara Wolferman |
-| Casting | John Fearnley |
-| General Manager | Morris Jacobs |
-| General Press Representative | Michel Mok |
-| Press Representative | Frank Goodman, Peggy Phillips |
 | Producer | Oscar Hammerstein II, Richard Rodgers |
-| advertising | Lawrence Weiner |
-| casting | John Fearnley |
-| company manager | Maurice Winters |
-| general manager | Morris Jacobs |
-| general press representative | Michel Mok |
-| press representative | Peggy Phillips |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Assistant Casting | Barbara Wolferman |
 | Assistant Stage Manager | James Hammerstein |
+| Casting | John Fearnley |
+| General Manager | Morris Jacobs |
+| General Press Representative | Michel Mok |
 | General Stage Manager | Charles Atkin |
+| Press Representative | Frank Goodman, Peggy Phillips |
 | Stage Manager | Beau Tilden |
+| advertising | Lawrence Weiner |
 | assistant stage manager | James Hammerstein |
+| casting | John Fearnley |
+| company manager | Maurice Winters |
+| general manager | Morris Jacobs |
+| general press representative | Michel Mok |
 | general stage manager | Charles Atkin |
+| press representative | Peggy Phillips |
 | stage manager | Beau Tilden |
 
 ## Orchestra

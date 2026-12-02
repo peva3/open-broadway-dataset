@@ -422,6 +422,12 @@ people:
       name: "Peter May"
       person_id: "pbp-petermay"
   crew:
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Xavier Rubiano"
+      person_id: "pbp-xavierrubiano"
     - role: "Production Manager"
       name: "Larry Morley"
       person_id: "64758"
@@ -440,6 +446,36 @@ people:
     - role: "Production Props"
       name: "Rich Klinger"
       person_id: "pbp-richklinger"
+    - role: "General Manager"
+      name: "Kyle Christopher"
+      person_id: "pbp-kylechristopher"
+    - role: "Company Manager"
+      name: "Mike McLinden"
+      person_id: "pbp-mikemclinden"
+    - role: "Assistant Company Manager"
+      name: "Anna Elisabeth Wheeler"
+      person_id: "pbp-annaelisabethwheeler"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Gerilyn Shur"
+      person_id: "pbp-gerilynshur"
+    - role: "Press Representative"
+      name: "Amanda Meyer"
+      person_id: "pbp-amandameyer"
+    - role: "Press Representative"
+      name: "Ellie Detweiler"
+      person_id: "pbp-elliedetweiler"
+    - role: "Press Representative"
+      name: "Evie Freeman"
+      person_id: "pbp-eviefreeman"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Keyboards"
       performer: "Justin Hornback"
@@ -874,21 +910,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Anna Elisabeth Wheeler |
-| Casting | The TRC Company, Xavier Rubiano |
 | Co-Producer | Bob Boyett, Carson Gleberman, Fran Kirmser &amp; Jodi Kaplan, Gary &amp; Marcia Nelson, Gregory Young, Hunter Arnold, James L Nederlander, Jay Alix &amp; Una Jackman, Julie Hess &amp; Tommy Hess, Kayla Greenspan, McCabe Ventures, Park West Productions, Peter May, Rodger Hess &amp; Michael Seago, The Fabulous Invalid, The Shubert Organization, Tim Forbes |
-| Company Manager | Mike McLinden |
-| General Manager | Kyle Christopher |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Amanda Meyer, Ellie Detweiler, Evie Freeman, Gerilyn Shur, Rick Miramontez |
 | Producer | Joey Parnes, Nicole Fosse |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Anna Elisabeth Wheeler |
 | Assistant Stage Manager | Colyn W. Fiendel |
+| Casting | The TRC Company, Xavier Rubiano |
+| Company Manager | Mike McLinden |
+| General Manager | Kyle Christopher |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Amanda Meyer, Ellie Detweiler, Evie Freeman, Gerilyn Shur, Rick Miramontez |
 | Production Manager | Larry Morley, Ryan Murphy |
 | Production Props | Rich Klinger |
 | Production Stage Manager | Beverly Jenkins |

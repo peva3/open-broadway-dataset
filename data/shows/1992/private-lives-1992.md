@@ -158,18 +158,48 @@ people:
       name: "Charles H Duggan"
       person_id: "16399"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
     - role: "stage manager"
       name: "Judith Binus"
       person_id: "60673"
+    - role: "company manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "Stage Manager"
       name: "Judith Binus"
       person_id: "60673"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Company Manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -346,17 +376,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Johnson Liff Associates |
-| Company Manager | Kim Sellon |
-| General Manager | Marvin A. Krauss Associates |
-| Press Representative | The Pete Sanders Group |
 | Producer | Charles H Duggan |
-| advertising | Inc. Serino Coyne |
-| casting | Johnson Liff  Zerman |
-| company manager | Kim Sellon |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Charles H Duggan |
 | producer (by arrangement with) | Michael Codron |
 
@@ -364,8 +384,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Johnson Liff Associates |
+| Company Manager | Kim Sellon |
+| General Manager | Marvin A. Krauss Associates |
+| Press Representative | The Pete Sanders Group |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Judith Binus |
+| advertising | Inc. Serino Coyne |
+| casting | Johnson Liff  Zerman |
+| company manager | Kim Sellon |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Franklin Keysar |
 | stage manager | Judith Binus |
 

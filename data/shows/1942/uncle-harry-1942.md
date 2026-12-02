@@ -202,6 +202,12 @@ people:
       name: "Lennie Hatten"
       person_id: "65969"
   crew:
+    - role: "press representative"
+      name: "J D Proctor"
+      person_id: "49351"
+    - role: "general manager"
+      name: "Milton Baron"
+      person_id: "80052"
     - role: "production stage manager"
       name: "Moe Hack"
       person_id: "81456"
@@ -214,6 +220,15 @@ people:
     - role: "Stage Manager"
       name: "Robert F Simon"
       person_id: "94080"
+    - role: "General Manager"
+      name: "Milton Baron"
+      person_id: "80052"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -357,11 +372,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Lennie Hatten |
-| General Manager | Milton Baron |
-| Press Representative | James D Proctor, Peggy Phillips |
 | Producer | Clifford Hayman |
-| general manager | Milton Baron |
-| press representative | J D Proctor |
 | producer | Clifford Hayman |
 | producer (in association with) | Lennie Hatten |
 
@@ -369,8 +380,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Milton Baron |
+| Press Representative | James D Proctor, Peggy Phillips |
 | Production Stage Manager | Moe Hack |
 | Stage Manager | Robert F Simon |
+| general manager | Milton Baron |
+| press representative | J D Proctor |
 | production stage manager | Moe Hack |
 | stage manager | Robert F Simon |
 

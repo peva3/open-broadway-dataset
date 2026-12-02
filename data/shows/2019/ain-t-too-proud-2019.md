@@ -610,6 +610,12 @@ people:
     - role: "production stage manager"
       name: "Molly Meg Legal"
       person_id: "81549"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Merri Sugarman"
+      person_id: "78282"
     - role: "Production Stage Manager"
       name: "Molly Meg Legal"
       person_id: "81549"
@@ -619,6 +625,51 @@ people:
     - role: "Assistant Stage Manager"
       name: "Karen Szpaller"
       person_id: "pbp-karenszpaller"
+    - role: "General Manager"
+      name: "Corker Group LLC"
+      person_id: "pbp-corkergroupllc"
+    - role: "General Manager"
+      name: "John S Corker"
+      person_id: "58481"
+    - role: "Company Manager"
+      name: "J Anthony Magner"
+      person_id: "49251"
+    - role: "Associate Company Manager"
+      name: "Rosa Taylor"
+      person_id: "pbp-rosataylor"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Press Representative"
+      name: "Sammy Wolfin"
+      person_id: "pbp-sammywolfin"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Press and Marketing Outreach"
+      name: "Linda J. Stewart"
+      person_id: "pbp-lindajstewart"
+    - role: "General Manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "Associate Company Manager"
+      name: "Katie Andrew"
+      person_id: "pbp-katieandrew"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Gerilyn Shur"
+      person_id: "pbp-gerilynshur"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Kenny Seymour"
@@ -1328,16 +1379,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Katie Andrew, Rosa Taylor |
 | Associate Producer | Melanie Bafitis |
-| Casting | Merri Sugarman, The TRC Company |
-| Company Manager | J Anthony Magner |
 | Executive Producer | Danielle Brooks, Otis Williams |
-| General Manager | Corker Group LLC, John S Corker, RCI Theatricals |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Briana Sanchez, Gerilyn Shur, Michael Jorgensen, Rick Miramontez, Sammy Wolfin |
-| Press and Marketing Outreach | Linda J. Stewart |
 | Producer | Alia Jones-Harvey, Berkeley Repertory Theatre, Cheryl Wiesenfeld, Christopher Maring, Darren Bagert, David Binder, David Mirvish, Deborah Barrera, EMI Music Publishing, Gabrielle Palitz, Get Lifted, Hani Farsi, Harriet Newman Leve, Ira Pittelman, Jeffrey Finn, John Gore Organization, Josh Berger, Karmazin-McCabe, Ken Schur, Koenigsberg-Krauss, Loraine Alterman Boyle, Marianne Mills, Mickey Liddell, Mike Evans, Mike Karns, No Guarantees Productions, Rashad V. Chambers, Robert Ahrens, Robyn &amp; Larry Gottesdiener, Ron Simons, Ruth &amp; Stephen Hendel, Sheldon Stone, SonyATV+Music+Publishing, Stacy Jacobs, Stephen &amp; Nancy Gabriel, Stephen C. Byrd, Stuart Weitzman, Susan Quint Gallin, The Araca Group, Tom Hulce, Universal Music Theatrical, Wendy Federman, Willette &amp; Manny Klausner, Zell/Kierstead, deRoy/Winkler |
 | associate producer | Melanie Bafitis |
 | producer | Inc. Emi Entertainment World |
@@ -1346,7 +1389,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Karen Szpaller |
+| Associate Company Manager | Katie Andrew, Rosa Taylor |
+| Casting | Merri Sugarman, The TRC Company |
+| Company Manager | J Anthony Magner |
+| General Manager | Corker Group LLC, John S Corker, RCI Theatricals |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Briana Sanchez, Gerilyn Shur, Michael Jorgensen, Rick Miramontez, Sammy Wolfin |
+| Press and Marketing Outreach | Linda J. Stewart |
 | Production Stage Manager | Molly Meg Legal |
 | Stage Manager | Jay Carey |
 | production stage manager | Molly Meg Legal |

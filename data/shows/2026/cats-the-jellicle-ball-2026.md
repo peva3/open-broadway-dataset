@@ -653,9 +653,45 @@ people:
     - role: "Production Props"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "Company Manager"
+      name: "Tyler Siems"
+      person_id: "pbp-tylersiems"
+    - role: "Associate Company Manager"
+      name: "Joshua Grace"
+      person_id: "pbp-joshuagrace"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Imani Punch"
+      person_id: "pbp-imanipunch"
+    - role: "Press Representative"
+      name: "Elda Kahssay"
+      person_id: "pbp-eldakahssay"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "The Season"
+      person_id: "pbp-theseason"
+    - role: "Publicity/Strategic Marketing"
+      name: "The Chamber Group"
+      person_id: "pbp-thechambergroup"
+    - role: "Website & Email Marketing"
+      name: "Flyer Web"
+      person_id: "pbp-flyerweb"
+    - role: "Influencer Marketing"
+      name: "Relay Influence"
+      person_id: "pbp-relayinfluence"
     - role: "Stage Manager"
       name: "Angela M. Griggs"
       person_id: "pbp-angelamgriggs"
+    - role: "Assistant Company Manager"
+      name: "Cate Celio"
+      person_id: "pbp-catecelio"
   orchestra:
     - instrument: "Keyboard 2"
       performer: "Rebekah Bruce"
@@ -1498,28 +1534,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Cate Celio |
-| Associate Company Manager | Joshua Grace |
 | Co-Producer | AEG Presents/Jay Marciano, Adam Kantor &amp; Charly Jaffe, Adam Riemer, Alex Levy &amp; Shari Redstone, Andy Jones, Bob Boyett, Chimney Town, Christina Isaly Liceaga, Cloth Fair Productions, Crooked Letter, Cynthia Erivo, DJD Productions, Debbie Ohanian, Duda Marcus, EK Productions, Gates McCaffrey, Gavin Kalin Productions, George Strus, Get Lifted, Grace Street Creative Group, Harris LaneDo Productions, Hill Steinfast, Jake Hine, Jeremy Pope, John Gore Organization, K Live Entertainment, Kevin Cahoon, Key to the City Productions, L + E + N + Z Entertainment, LBH Productions, LTJOF Productions, LaChanze, Law Roach, Lena Waithe, Lian Bloch Gill, Lindsay Holmes, Lisa Hane, Lucky Tea Productions, Mark Musico, MeoWZ Productions, Miranda Gohh, Mount Caperton Productions, Mumby Foung, Nederlander Presentations Inc, Nelson &amp; Tao, Origin Story Productions, Ryan Ratelle, Scott Mauro Entertainment/Leachman Feigelson Productions, Sean Nyberg, Second Set, TFLO Theatricals, The Brians, The Shubert Organization, The Theater Offensive, Theatre Producers of Color, Timothy Bloom/Martinez Grimmett Productions/Drama Club Productions, Willette Murphy Klausner, William Berlind, artEquity Acton |
 | Co-Producers | D’Angora Padgett Productions/Open Horizon |
-| Company Manager | Tyler Siems |
-| Influencer Marketing | Relay Influence |
-| Marketing | The Season |
 | Music Producer | Doug Schadt |
-| Press Representative | Aaron Meier, Elda Kahssay, Imani Punch, Rick Miramontez |
 | Producer | Lloyd Webber Harrison Musicals, Michael Harrison, Mike Bosner, Perelman Performing Arts Center |
-| Publicity/Strategic Marketing | The Chamber Group |
-| Website & Email Marketing | Flyer Web |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Cate Celio |
 | Assistant Stage Manager | Alex Luong, Kayla Uribe |
+| Associate Company Manager | Joshua Grace |
+| Company Manager | Tyler Siems |
+| Influencer Marketing | Relay Influence |
+| Marketing | The Season |
+| Press Representative | Aaron Meier, Elda Kahssay, Imani Punch, Rick Miramontez |
 | Production Props | Andrew Diaz |
 | Production Stage Manager | Cody Renard Richard |
+| Publicity/Strategic Marketing | The Chamber Group |
 | Stage Manager | Angela M. Griggs, Tiffany N. Robinson |
+| Website & Email Marketing | Flyer Web |
 
 ## Orchestra
 

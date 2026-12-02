@@ -578,9 +578,21 @@ people:
     - role: "stage manager"
       name: "Cliff Cothren"
       person_id: "19025"
+    - role: "general press representative"
+      name: "Dick Weaver"
+      person_id: "23542"
     - role: "production stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
+    - role: "casting"
+      name: "Lillian Stein"
+      person_id: "67556"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "company manager"
+      name: "Milton Pollack"
+      person_id: "80119"
     - role: "Production Stage Manager"
       name: "Kermit Kegley"
       person_id: "63554"
@@ -593,6 +605,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rico Froehlich"
       person_id: "93389"
+    - role: "Casting"
+      name: "Lillian Stein"
+      person_id: "67556"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Company Manager"
+      name: "Milton Pollack"
+      person_id: "80119"
+    - role: "General Press Representative"
+      name: "Dick Weaver"
+      person_id: "23542"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -897,15 +921,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Lillian Stein |
-| Company Manager | Milton Pollack |
-| General Manager | Max Allentuck |
-| General Press Representative | Dick Weaver |
 | Producer | Kermit Bloomgarden |
-| casting | Lillian Stein |
-| company manager | Milton Pollack |
-| general manager | Max Allentuck |
-| general press representative | Dick Weaver |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
@@ -913,9 +929,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Charles McDaniel, Rico Froehlich |
+| Casting | Lillian Stein |
+| Company Manager | Milton Pollack |
+| General Manager | Max Allentuck |
+| General Press Representative | Dick Weaver |
 | Production Stage Manager | Kermit Kegley |
 | Stage Manager | Clifford Cothren |
 | assistant stage manager | Charles McDaniel |
+| casting | Lillian Stein |
+| company manager | Milton Pollack |
+| general manager | Max Allentuck |
+| general press representative | Dick Weaver |
 | production stage manager | Kermit Kegley |
 | stage manager | Cliff Cothren |
 

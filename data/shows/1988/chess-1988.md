@@ -506,9 +506,21 @@ people:
       name: "Robert Fox Ltd"
       person_id: "94120"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "assistant company manager"
+      name: "Tom Domenici"
+      person_id: "105359"
     - role: "stage manager"
       name: "Zane Weiner"
       person_id: "112519"
@@ -524,6 +536,18 @@ people:
     - role: "Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "General Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra:
     - instrument: "clarinet, bass clarinet, flute"
       performer: "Charles Millard"
@@ -1076,25 +1100,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Johnson Liff Associates |
 | Executive Producer | Gatchell &amp; Neufeld, Ltd. |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Bill Evans |
 | Producer | 3 Knights Ltd., Robert Fox Ltd, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | Tom Domenici |
-| casting | Johnson Liff  Zerman |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Bill Evans +Associates |
 | producer | The Shubert Organization |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Bill Evans |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Jake Bell, Ruth E Rinklin, Zane Weiner |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | Tom Domenici |
+| casting | Johnson Liff  Zerman |
+| general press representative | Bill Evans +Associates |
 | production stage manager | Alan Hall |
 | stage manager | Zane Weiner |
 

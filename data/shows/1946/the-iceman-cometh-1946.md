@@ -240,9 +240,18 @@ people:
     - role: "stage manager"
       name: "Buford Armitage"
       person_id: "13456"
+    - role: "company manager"
+      name: "Dixie French"
+      person_id: "23655"
+    - role: "press representative"
+      name: "Phil Stevenson"
+      person_id: "89632"
     - role: "Stage Manager"
       name: "Buford Armitage"
       person_id: "13456"
+    - role: "Press Representative"
+      name: "Phil Stevenson"
+      person_id: "89632"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -416,18 +425,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Phil Stevenson |
 | Producer | The Theatre Guild |
 | associate producer | Armina Marshall |
-| company manager | Dixie French |
-| press representative | Phil Stevenson |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Phil Stevenson |
 | Stage Manager | Buford Armitage |
+| company manager | Dixie French |
+| press representative | Phil Stevenson |
 | stage manager | Buford Armitage |
 
 ## Orchestra

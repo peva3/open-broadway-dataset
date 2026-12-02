@@ -307,21 +307,45 @@ people:
       name: "Hiller Productions Ltd."
       person_id: "pbp-hillerproductionsltd"
   crew:
+    - role: "press representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
     - role: "stage manager"
       name: "Dick Via"
       person_id: "23537"
+    - role: "associate press representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
     - role: "assistant stage manager"
       name: "John Marriott"
       person_id: "58068"
     - role: "master carpenter"
       name: "John Walters"
       person_id: "58781"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "company manager"
+      name: "Leon Spachner"
+      person_id: "66276"
     - role: "production stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
     - role: "Production Stage Manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Leon Spachner"
+      person_id: "66276"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Associate Press Representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
     - role: "Assistant Stage Manager"
       name: "George Thorr"
       person_id: "pbp-georgethorr"
@@ -653,16 +677,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Gertrude Kirschner |
 | Co-Producer | Hiller Productions Ltd., Tamarack Productions Ltd. |
-| Company Manager | Leon Spachner |
-| General Manager | Joseph Harris |
-| Press Representative | Arthur Cantor |
 | Producer | Fred Coe |
-| associate press representative | Gertrude Kirschner |
-| company manager | Leon Spachner |
-| general manager | Joseph Harris |
-| press representative | Arthur Cantor |
 | producer | Fred Coe |
 | producer (co-producer) | Ltd. Tamarack Productions |
 
@@ -671,9 +687,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | George Thorr, Maury McGee |
+| Associate Press Representative | Gertrude Kirschner |
+| Company Manager | Leon Spachner |
+| General Manager | Joseph Harris |
+| Press Representative | Arthur Cantor |
 | Production Stage Manager | Porter Van Zandt |
 | assistant stage manager | John Marriott |
+| associate press representative | Gertrude Kirschner |
+| company manager | Leon Spachner |
+| general manager | Joseph Harris |
 | master carpenter | John Walters |
+| press representative | Arthur Cantor |
 | production stage manager | Porter Van Zandt |
 | stage manager | Dick Via |
 

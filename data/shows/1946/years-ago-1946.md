@@ -136,12 +136,33 @@ people:
       name: "Max Gordon"
       person_id: "77337"
   crew:
+    - role: "general manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "company manager"
+      name: "Charles Williams"
+      person_id: "17161"
     - role: "production stage manager"
       name: "George Greenberg"
       person_id: "38809"
+    - role: "press representative"
+      name: "Joe Phillips"
+      person_id: "56467"
     - role: "Production Stage Manager"
       name: "George Greenberg"
       person_id: "38809"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Company Manager"
+      name: "Charles Williams"
+      person_id: "17161"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Joe Phillips"
+      person_id: "56467"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -306,20 +327,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Charles Williams |
-| General Manager | Ben A Boyar |
-| Press Representative | Joe Phillips, Nat N Dorfman |
 | Producer | Max Gordon |
-| company manager | Charles Williams |
-| general manager | Ben A Boyar |
-| press representative | Joe Phillips |
 | producer | Max Gordon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Charles Williams |
+| General Manager | Ben A Boyar |
+| Press Representative | Joe Phillips, Nat N Dorfman |
 | Production Stage Manager | George Greenberg |
+| company manager | Charles Williams |
+| general manager | Ben A Boyar |
+| press representative | Joe Phillips |
 | production stage manager | George Greenberg |
 
 ## Orchestra

@@ -587,18 +587,60 @@ people:
       name: "Barbara Manocherian"
       person_id: "pbp-barbaramanocherian"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Alexandra Gushin"
+      person_id: "2748"
     - role: "stage manager"
       name: "Andrew Neal"
       person_id: "4769"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "casting"
+      name: "JV Mercanti"
+      person_id: "50004"
     - role: "production stage manager"
       name: "Marybeth Abel"
       person_id: "76381"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Marybeth Abel"
       person_id: "76381"
     - role: "Stage Manager"
       name: "Andrew Neal"
       person_id: "4769"
+    - role: "Casting"
+      name: "JV Mercanti"
+      person_id: "50004"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "Alexandra Gushin"
+      person_id: "2748"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Kevin Robak"
+      person_id: "pbp-kevinrobak"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "violin, mandolin, tin whistle, fife player, drums"
       performer: "Alexander Sovronsky"
@@ -957,26 +999,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | JV Mercanti |
-| Company Manager | Alexandra Gushin |
-| General Manager | The Charlotte Wilcox Company |
-| General Press Representative | Barlow Hartman |
-| Press Representative | John Barlow, Kevin Robak, Leslie Papa, Michael Hartman |
 | Producer | Barbara Manocherian, Bonnie Comley, James L Nederlander, Jon B Platt, Stephanie P McClelland, Stewart F Lane, Susan Bristow LLC, Terry Allen Kramer |
-| advertising | Inc. Spotco |
-| casting | JV Mercanti |
-| company manager | Alexandra Gushin |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Barlow Hartman Public Relations |
 | producer | Jon B Platt |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | JV Mercanti |
+| Company Manager | Alexandra Gushin |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Barlow Hartman |
+| Press Representative | John Barlow, Kevin Robak, Leslie Papa, Michael Hartman |
 | Production Stage Manager | Marybeth Abel |
 | Stage Manager | Andrew Neal |
+| advertising | Inc. Spotco |
+| casting | JV Mercanti |
+| company manager | Alexandra Gushin |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Marybeth Abel |
 | stage manager | Andrew Neal |
 

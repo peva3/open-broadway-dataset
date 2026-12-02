@@ -228,9 +228,21 @@ people:
       name: "Robert S Fishko"
       person_id: "94768"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "assistant stage manager"
       name: "Candy Darling"
       person_id: "14144"
+    - role: "general press representative"
+      name: "Front Page Enterprises"
+      person_id: "37232"
+    - role: "general manager"
+      name: "Harris Goldman"
+      person_id: "43648"
+    - role: "casting"
+      name: "Lois Planco"
+      person_id: "68372"
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -240,6 +252,21 @@ people:
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
+    - role: "Casting"
+      name: "Lois Planco"
+      person_id: "68372"
+    - role: "General Manager"
+      name: "Harris Goldman"
+      person_id: "43648"
+    - role: "General Press Representative"
+      name: "Front Page Enterprises"
+      person_id: "37232"
+    - role: "General Press Representative"
+      name: "Elizabeth Rodman"
+      person_id: "29734"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -389,26 +416,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Robert S Fishko |
-| Casting | Lois Planco |
-| General Manager | Harris Goldman |
-| General Press Representative | Elizabeth Rodman, Front Page Enterprises |
 | Producer | Eddie Kulukundis, Michael White |
-| advertising | Ash  LeDonne |
 | associate producer | Robert S Fishko |
-| casting | Lois Planco |
-| general manager | Harris Goldman |
-| general press representative | Front Page Enterprises |
 | producer | Michael White |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Candy Darling |
+| Casting | Lois Planco |
+| General Manager | Harris Goldman |
+| General Press Representative | Elizabeth Rodman, Front Page Enterprises |
 | Production Stage Manager | Steven Zweigbaum |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Candy Darling |
+| casting | Lois Planco |
+| general manager | Harris Goldman |
+| general press representative | Front Page Enterprises |
 | production stage manager | Steven Zweigbaum |
 
 ## Orchestra

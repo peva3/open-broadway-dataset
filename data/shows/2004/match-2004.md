@@ -223,15 +223,54 @@ people:
     - role: "production stage manager"
       name: "\"Spook\" Andrea Testani"
       person_id: "4561"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Julie Crosby"
+      person_id: "61159"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "stage manager"
       name: "Stephen M Kaus"
       person_id: "101330"
+    - role: "marketing"
+      name: "The Araca Group"
+      person_id: "103674"
     - role: "Production Stage Manager"
       name: "Andrea J Testani"
       person_id: "4585"
     - role: "Stage Manager"
       name: "Stephen M Kaus"
       person_id: "101330"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Marketing"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Company Manager"
+      name: "Julie Crosby"
+      person_id: "61159"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -505,20 +544,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Clint Bond Jr., Edward J Nelson |
-| Casting | Bernard Telsey |
-| Company Manager | Julie Crosby |
-| General Manager | The Araca Group |
-| General Press Representative | Aperture Public Relations |
-| Marketing | The Araca Group |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Joe Perrotta |
 | Producer | Carol Grose, Chase Mishkin, East of Doheny, Kit Sawyer, Ray Sawyer, The Araca Group |
-| advertising | Inc. Spotco |
 | associate producer | Edward Nelson |
-| company manager | Julie Crosby |
-| marketing | The Araca Group |
-| press representative | Boneau  Bryan Brown |
 | producer | Chase Mishkin |
 | producer (in association with) | Kit Sawyer |
 
@@ -526,8 +554,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Bernard Telsey |
+| Company Manager | Julie Crosby |
+| General Manager | The Araca Group |
+| General Press Representative | Aperture Public Relations |
+| Marketing | The Araca Group |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Joe Perrotta |
 | Production Stage Manager | Andrea J Testani |
 | Stage Manager | Stephen M Kaus |
+| advertising | Inc. Spotco |
+| company manager | Julie Crosby |
+| marketing | The Araca Group |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | "Spook" Andrea Testani |
 | stage manager | Stephen M Kaus |
 

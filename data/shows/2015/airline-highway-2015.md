@@ -319,9 +319,18 @@ people:
       name: "Barclay Stiff"
       person_id: "8440"
   crew:
+    - role: "casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
     - role: "production stage manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "original casting"
+      name: "Erica Daniels"
+      person_id: "31293"
+    - role: "general manager (manhattan theatre club)"
+      name: "Florie Seery"
+      person_id: "34349"
     - role: "stage manager"
       name: "Stephen Ravet"
       person_id: "101380"
@@ -343,6 +352,39 @@ people:
     - role: "Stage Manager"
       name: "Stephen Ravet"
       person_id: "101380"
+    - role: "Original Casting"
+      name: "Erica Daniels"
+      person_id: "31293"
+    - role: "New York Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Company Manager"
+      name: "Erin Moeller"
+      person_id: "31384"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -691,20 +733,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | Lindsey Sag |
-| Company Manager | Erin Moeller |
-| General Manager | Florie Seery |
-| General Press Representative | Aperture Public Relations |
 | MTC Artistic Line Producer | Barclay Stiff |
 | MTC Executive Producer | Barry Grove |
-| New York Casting | Caparelliotis Casting |
-| Original Casting | Erica Daniels |
-| Press Representative | Aaron Meier, Chris Boneau, Emily Meagher, Michelle Farabaugh |
 | Producer | Manhattan+Theatre+Club, Steppenwolf Theatre Company |
-| casting | Caparelliotis Casting |
-| general manager (manhattan theatre club) | Florie Seery |
-| original casting | Erica Daniels |
 | producer | Steppenwolf Theatre Company |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
 
@@ -712,11 +743,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Production Manager | Steven Dalton |
+| Associate General Manager | Lindsey Sag |
+| Company Manager | Erin Moeller |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
 | MTC Production Manager | Bethany Weinstein Stewert, Joshua Helman |
+| New York Casting | Caparelliotis Casting |
+| Original Casting | Erica Daniels |
+| Press Representative | Aaron Meier, Chris Boneau, Emily Meagher, Michelle Farabaugh |
 | Production Stage Manager | Diane DiVita |
 | Properties Supervisor | Scott Laule |
 | Stage Manager | Stephen Ravet |
+| casting | Caparelliotis Casting |
+| general manager (manhattan theatre club) | Florie Seery |
+| original casting | Erica Daniels |
 | production stage manager | Diane DiVita |
 | stage manager | Stephen Ravet |
 

@@ -926,9 +926,15 @@ people:
     - role: "general stage manager"
       name: "Frank Coletti"
       person_id: "35308"
+    - role: "general manager"
+      name: "Philip Adler"
+      person_id: "89649"
     - role: "assistant stage manager"
       name: "Richard Haas"
       person_id: "92786"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "General Stage Manager"
       name: "Frank Coletti"
       person_id: "35308"
@@ -938,6 +944,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Haas"
       person_id: "92786"
+    - role: "General Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1240,21 +1258,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Philip Adler |
-| Press Representative | Frank Goodman, Lewis Harmon, Richard Maney |
 | Producer | Herman Levin, Oliver Smith |
-| general manager | Philip Adler |
-| press representative | Richard Maney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Richard Haas |
+| General Manager | Philip Adler |
 | General Stage Manager | Frank Coletti |
+| Press Representative | Frank Goodman, Lewis Harmon, Richard Maney |
 | Stage Manager | David Jones |
 | assistant stage manager | Richard Haas |
+| general manager | Philip Adler |
 | general stage manager | Frank Coletti |
+| press representative | Richard Maney |
 | stage manager | David Jones |
 
 ## Orchestra

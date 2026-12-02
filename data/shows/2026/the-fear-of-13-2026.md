@@ -329,6 +329,9 @@ people:
       name: "Jason Flom"
       person_id: "pbp-jasonflom"
   crew:
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
     - role: "Production Stage Manager"
       name: "Richard A. Hodge"
       person_id: "pbp-richardahodge"
@@ -338,6 +341,33 @@ people:
     - role: "Production Props"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Company Manager"
+      name: "James Viggiano"
+      person_id: "52246"
+    - role: "Assistant Company Manager"
+      name: "Ziyue Yang"
+      person_id: "pbp-ziyueyang"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Evie Freeman"
+      person_id: "pbp-eviefreeman"
+    - role: "Press Representative"
+      name: "Maddy Regrut"
+      person_id: "pbp-maddyregrut"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -627,21 +657,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Ziyue Yang |
-| Casting | Caparelliotis Casting |
 | Co-Producer | Abrams Kleinman, Aron Bruess Przymusinski, Balsam Buchanan, Barbara Chiodo, BlueJay Productions, Cason Crane, Cousin Ben Productions, Creative Partners Productions, Diego Kolankowsky, Dominick LaRuffa, Jr., Fable House, Gary &amp; Marlene Cohen, Grace Street Creative Group, Jason Flom, Jessica Goldman Foung, John Gore Organization, Kater Gordon, Kierstead Laurence, Kim Kardashian, Mickey Liddell &amp; Pete Shilaimon, NHN Link Corporation, No Guarantees Productions, OHenry Nyberg, Rick Hendrix &amp; Shane Jordan, Stephanie P McClelland, Stephen C. Byrd, Steve Traxler, Tom Tuft, ZL Productions |
-| Company Manager | James Viggiano |
-| General Press Representative | DKC/O&amp;M |
-| Marketing | AKA |
 | Original Producer | The Donmar Warehouse |
-| Press Representative | Evie Freeman, Maddy Regrut, Marie Bshara, Rick Miramontez |
 | Producer | Gavin Kalin Productions, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Seaview, StoryKey Entertainment, Wessex Grove |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Ziyue Yang |
+| Casting | Caparelliotis Casting |
+| Company Manager | James Viggiano |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | AKA |
+| Press Representative | Evie Freeman, Maddy Regrut, Marie Bshara, Rick Miramontez |
 | Production Props | Buist Bickley |
 | Production Stage Manager | Richard A. Hodge |
 | Stage Manager | Vanessa M. Coakley |

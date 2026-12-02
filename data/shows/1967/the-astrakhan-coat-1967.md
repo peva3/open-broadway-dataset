@@ -181,6 +181,9 @@ people:
     - role: "stage manager"
       name: "Geoffrey Johnson"
       person_id: "38203"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -190,6 +193,15 @@ people:
     - role: "Stage Manager"
       name: "Geoffrey Johnson"
       person_id: "38203"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Jay Russell"
+      person_id: "53347"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -328,18 +340,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Samuel Liff |
-| Press Representative | Harvey B Sabinson, Jay Russell, Lee Solters |
 | Producer | David Merrick |
 | associate producer | Samuel Liff |
-| press representative | Lee Solters |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Jay Russell, Lee Solters |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | Geoffrey Johnson |
+| press representative | Lee Solters |
 | production stage manager | Mitchell Erickson |
 | stage manager | Geoffrey Johnson |
 

@@ -254,6 +254,12 @@ people:
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "general manager"
+      name: "Lewis J Deak"
+      person_id: "67032"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "assistant stage manager"
       name: "William Postance"
       person_id: "111330"
@@ -263,6 +269,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Postance"
       person_id: "111330"
+    - role: "General Manager"
+      name: "Lewis J Deak"
+      person_id: "67032"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -418,11 +433,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Lewis J Deak |
-| Press Representative | Richard Maney, Ted Goldsmith |
 | Producer | Edgar Selwyn |
-| general manager | Lewis J Deak |
-| press representative | Richard Maney |
 | producer | Edgar Selwyn |
 
 ## Stage Crew
@@ -430,8 +441,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Postance |
+| General Manager | Lewis J Deak |
+| Press Representative | Richard Maney, Ted Goldsmith |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | William Postance |
+| general manager | Lewis J Deak |
+| press representative | Richard Maney |
 | stage manager | Karl Nielsen |
 
 ## Orchestra

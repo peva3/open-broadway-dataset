@@ -212,6 +212,9 @@ people:
       name: "Mrs. Nat Cole"
       person_id: "pbp-mrsnatcole"
   crew:
+    - role: "press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
     - role: "stage manager"
       name: "Ed Cambridge"
       person_id: "26539"
@@ -224,6 +227,9 @@ people:
     - role: "Stage Manager"
       name: "Ed Cambridge"
       person_id: "26539"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -411,17 +417,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Dorothy Ross |
 | Producer | Mrs. Nat Cole |
-| press representative | Dorothy Ross |
 | producer | Nat Cole |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Dorothy Ross |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Ed Cambridge |
+| press representative | Dorothy Ross |
 | production stage manager | James Gelb |
 | stage manager | Ed Cambridge |
 

@@ -204,6 +204,12 @@ people:
     - role: "Stage Manager"
       name: "William H Batchelder"
       person_id: "110724"
+    - role: "Company Manager"
+      name: "Gertrude Macy"
+      person_id: "40294"
+    - role: "Press Representative"
+      name: "Isadora Bennett"
+      person_id: "49005"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -346,8 +352,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Gertrude Macy |
-| Press Representative | Isadora Bennett |
 | Producer | B. de Rothschild Foundation, Gertrude Macy |
 | producer | Gertrude Macy |
 
@@ -355,6 +359,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Gertrude Macy |
+| Press Representative | Isadora Bennett |
 | Stage Manager | Anne Sullivan, William H Batchelder |
 
 ## Orchestra

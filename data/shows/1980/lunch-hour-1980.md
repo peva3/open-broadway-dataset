@@ -141,9 +141,24 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "production stage manager"
       name: "Nina Seely"
       person_id: "84976"
+    - role: "general manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "press representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -153,6 +168,24 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Press Representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,25 +344,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Terry Fay |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Seymour Krawitz |
-| Press Representative | Patricia Krawitz, Warren Knowlton |
 | Producer | Robert Whitehead, Roger L Stevens |
-| advertising | Ash  LeDonne |
-| casting | Terry Fay |
-| general manager | Oscar E Olesen |
-| general press representative | Seymour Krawitz |
-| press representative | Patricia Krawitz |
 | producer | Robert Whitehead |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Terry Fay |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Patricia Krawitz, Warren Knowlton |
 | Production Stage Manager | Nina Seely |
 | Stage Manager | Wayne Carson |
+| advertising | Ash  LeDonne |
+| casting | Terry Fay |
+| general manager | Oscar E Olesen |
+| general press representative | Seymour Krawitz |
+| press representative | Patricia Krawitz |
 | production stage manager | Nina Seely |
 | stage manager | Wayne Carson |
 

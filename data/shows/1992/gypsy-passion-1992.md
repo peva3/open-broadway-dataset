@@ -226,7 +226,34 @@ people:
     - role: "Producer"
       name: "Roy A Somlyo"
       person_id: "96474"
-  crew: []
+  crew:
+    - role: "advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "company manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "press representative"
+      name: "Madelon Rosen"
+      person_id: "71378"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "General Manager for Andalucia Productions"
+      name: "Luis Perez"
+      person_id: "70137"
+    - role: "Company Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Madelon Rosen Solomon"
+      person_id: "71379"
+    - role: "Advertising"
+      name: "Great Scott Advertising"
+      person_id: "41864"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -304,7 +331,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -414,22 +440,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Great Scott Advertising |
-| Company Manager | Lisa M Poyer |
-| General Manager for Andalucia Productions | Luis Perez |
-| General Press Representative | Max Eisen |
-| Press Representative | Madelon Rosen Solomon |
 | Producer | Andalucia Productions, Roy A Somlyo |
-| advertising | Don Josephson |
-| company manager | Lisa M Poyer |
-| general press representative | Max Eisen |
-| press representative | Madelon Rosen |
 | producer | Roy A Somlyo |
 | producer (for the government of andalucia, spain) | Andalucia Productions |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Great Scott Advertising |
+| Company Manager | Lisa M Poyer |
+| General Manager for Andalucia Productions | Luis Perez |
+| General Press Representative | Max Eisen |
+| Press Representative | Madelon Rosen Solomon |
+| advertising | Don Josephson |
+| company manager | Lisa M Poyer |
+| general press representative | Max Eisen |
+| press representative | Madelon Rosen |
 
 ## Orchestra
 
@@ -479,7 +506,6 @@ No plot summary recorded.
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

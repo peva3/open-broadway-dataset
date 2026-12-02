@@ -227,6 +227,18 @@ people:
     - role: "Stage Manager"
       name: "Irving Sudrow"
       person_id: "48811"
+    - role: "Company Manager"
+      name: "George A Perper"
+      person_id: "38262"
+    - role: "Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
+    - role: "Press Representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
+    - role: "Press Representative"
+      name: "Margaret Hartigan"
+      person_id: "pbp-margarethartigan"
   orchestra:
     - instrument: "Drums"
       performer: "Julito Collazo"
@@ -393,8 +405,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | George A Perper |
-| Press Representative | Margaret Hartigan, Martin Feinstein, Michael Sweeley |
 | Producer | S Hurok |
 | producer | S Hurok |
 
@@ -402,6 +412,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | George A Perper |
+| Press Representative | Margaret Hartigan, Martin Feinstein, Michael Sweeley |
 | Stage Manager | Irving Sudrow |
 
 ## Orchestra

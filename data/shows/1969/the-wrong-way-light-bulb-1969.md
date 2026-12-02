@@ -320,12 +320,18 @@ people:
     - role: "production stage manager"
       name: "Ben D Kranz"
       person_id: "9162"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "Production Stage Manager"
       name: "Ben Kranz"
       person_id: "9237"
     - role: "Stage Manager"
       name: "Alfred Hinckley"
       person_id: "2970"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -485,9 +491,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Nat N Dorfman |
 | Producer | Elliot Martin |
-| press representative | Nat Dorfman |
 | producer | Elliot Martin |
 | producer (by arrangement with) | Bella Productions |
 
@@ -495,8 +499,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Nat N Dorfman |
 | Production Stage Manager | Ben Kranz |
 | Stage Manager | Alfred Hinckley |
+| press representative | Nat Dorfman |
 | production stage manager | Ben D Kranz |
 
 ## Orchestra

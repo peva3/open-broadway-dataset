@@ -118,12 +118,30 @@ people:
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew:
+    - role: "press representative"
+      name: "Elise Chisholm"
+      person_id: "29418"
+    - role: "general manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "business manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
     - role: "stage manager"
       name: "Joshua Logan"
       person_id: "60363"
     - role: "Stage Manager"
       name: "Joshua Logan"
       person_id: "60363"
+    - role: "General Manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "Business Manager"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
+    - role: "Press Representative"
+      name: "Elise Chisholm"
+      person_id: "29418"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -264,20 +282,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | John H. Del Bondio |
-| General Manager | Forrest C Haring |
-| Press Representative | Elise Chisholm |
 | Producer | Auriol Lee, Dwight Deere Wiman |
-| business manager | JH Del Bondio |
-| general manager | Forrest C Haring |
-| press representative | Elise Chisholm |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | John H. Del Bondio |
+| General Manager | Forrest C Haring |
+| Press Representative | Elise Chisholm |
 | Stage Manager | Joshua Logan |
+| business manager | JH Del Bondio |
+| general manager | Forrest C Haring |
+| press representative | Elise Chisholm |
 | stage manager | Joshua Logan |
 
 ## Orchestra

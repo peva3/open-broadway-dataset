@@ -591,6 +591,15 @@ people:
       name: "Adam Blanshay Productions/Judith Ann Abrams Productions"
       person_id: "pbp-adamblanshayproductionsjudithannabramsproductions"
   crew:
+    - role: "casting"
+      name: "Rachel Hoffman CSA"
+      person_id: "90847"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Rachel Hoffman"
+      person_id: "90846"
     - role: "Production Stage Manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
@@ -600,6 +609,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jennifer Kozumplik"
       person_id: "pbp-jenniferkozumplik"
+    - role: "Company Manager"
+      name: "Dave Ehle"
+      person_id: "21401"
+    - role: "Assistant Company Manager"
+      name: "David Barnathan"
+      person_id: "pbp-davidbarnathan"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Molly Wyatt"
+      person_id: "pbp-mollywyatt"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Advertising and Marketing"
+      name: "ARTHOUSE"
+      person_id: "pbp-arthouse"
+    - role: "Marketing Strategy and Direction"
+      name: "On the Rialto"
+      person_id: "86069"
     - role: "Assistant Stage Manager"
       name: "Sandra M. Franck"
       person_id: "pbp-sandramfranck"
@@ -609,6 +648,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sarah G. Harris"
       person_id: "pbp-sarahgharris"
+    - role: "Associate Company Manager"
+      name: "Laura Eichholz"
+      person_id: "64897"
+    - role: "Assistant Company Manager"
+      name: "Alex Stone"
+      person_id: "pbp-alexstone"
+    - role: "Assistant Company Manager"
+      name: "Heather Cloud"
+      person_id: "pbp-heathercloud"
+    - role: "Press Representative"
+      name: "Saidu Sinlah"
+      person_id: "pbp-saidusinlah"
+    - role: "Press Representative"
+      name: "Mary Parris"
+      person_id: "pbp-maryparris"
+    - role: "Press Representative"
+      name: "Nina Chae-Gordon"
+      person_id: "pbp-ninachaegordon"
+    - role: "Associate Company Manager"
+      name: "Joy Sims"
+      person_id: "pbp-joysims"
+    - role: "Associate Company Manager"
+      name: "David Barnathan"
+      person_id: "pbp-davidbarnathan"
   orchestra:
     - instrument: "Keyboard/Accordion/Harmonium"
       performer: "Ian Eisendrath"
@@ -2420,8 +2483,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Adam Blanshay Productions/Judith Ann Abrams Productions, Alhadeff Productions, Allan Detsky &amp; Rena Mendelson, Barbara Freitag, Bill &amp; Linda Potter/Rosemary &amp; Kenneth Willman, Carl &amp; Jennifer Pasbjerg, Cynthia Stroum, David Mirvish, Demos Bizar/Square 1 Theatrics, Gary &amp; Marlene Cohen, Gwen Arment/Molly Morris &amp; Terry McNicholas, Jerry Frankel, Joshua Goodman/Lauren Stevens, Junkyard+Dog+Productions, Just for Laughs Theatricals/Judith Ann Abrams Productions, LaJolla Playhouse, Latitude Link, Laura Little Productions, Lauren Doll, Maureen &amp; Joel Benoliel/Marjorie &amp; Ron Danz, Michael &amp; Ellise Coit, Michael Alden &amp; Nancy Nagel Gibbs, Michael Rubinoff, Pamela Cooper/Corey Brunish, Radio Mouse Entertainment, Richard &amp; Sherry Belkin, Richard Winkler, Rodney Rigby, Ronald Frankel, Sam Levy, Seattle Repertory Theatre, Sheri Biller &amp; Les Biller, Sheridan College, Smith &amp; Brant Theatricals, Spencer B. Ross, Steve &amp; Paula Reynolds, The Shubert Organization, TulchinBartner Productions, Wendy Gillespie, Yonge Street Theatricals |
+| producer | Richard Winkler |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | AKA |
 | Assistant Company Manager | Alex Stone, David Barnathan, Heather Cloud |
+| Assistant Stage Manager | Jennifer Kozumplik, Sandra M. Franck, Sarah G. Harris |
 | Associate Company Manager | David Barnathan, Joy Sims, Laura Eichholz |
 | Casting | Rachel Hoffman, Telsey + Company |
 | Company Manager | Dave Ehle |
@@ -2429,17 +2500,9 @@ No guest appearances recorded.
 | General Press Representative | Polk &amp; Co. |
 | Marketing Strategy and Direction | On the Rialto |
 | Press Representative | Colgan McNeil, Mary Parris, Matt Polk, Molly Wyatt, Nina Chae-Gordon, Saidu Sinlah, Wayne Wolfe |
-| Producer | Adam Blanshay Productions/Judith Ann Abrams Productions, Alhadeff Productions, Allan Detsky &amp; Rena Mendelson, Barbara Freitag, Bill &amp; Linda Potter/Rosemary &amp; Kenneth Willman, Carl &amp; Jennifer Pasbjerg, Cynthia Stroum, David Mirvish, Demos Bizar/Square 1 Theatrics, Gary &amp; Marlene Cohen, Gwen Arment/Molly Morris &amp; Terry McNicholas, Jerry Frankel, Joshua Goodman/Lauren Stevens, Junkyard+Dog+Productions, Just for Laughs Theatricals/Judith Ann Abrams Productions, LaJolla Playhouse, Latitude Link, Laura Little Productions, Lauren Doll, Maureen &amp; Joel Benoliel/Marjorie &amp; Ron Danz, Michael &amp; Ellise Coit, Michael Alden &amp; Nancy Nagel Gibbs, Michael Rubinoff, Pamela Cooper/Corey Brunish, Radio Mouse Entertainment, Richard &amp; Sherry Belkin, Richard Winkler, Rodney Rigby, Ronald Frankel, Sam Levy, Seattle Repertory Theatre, Sheri Biller &amp; Les Biller, Sheridan College, Smith &amp; Brant Theatricals, Spencer B. Ross, Steve &amp; Paula Reynolds, The Shubert Organization, TulchinBartner Productions, Wendy Gillespie, Yonge Street Theatricals |
-| casting | Rachel Hoffman CSA |
-| producer | Richard Winkler |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Jennifer Kozumplik, Sandra M. Franck, Sarah G. Harris |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Gary Mickelson, Mark Dobrow |
+| casting | Rachel Hoffman CSA |
 
 ## Orchestra
 

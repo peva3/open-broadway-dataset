@@ -187,18 +187,63 @@ people:
       name: "Sheilah Goldman"
       person_id: "pbp-sheilahgoldman"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Brent Peek Productions"
+      person_id: "12762"
+    - role: "company manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "casting"
+      name: "Elissa Myers"
+      person_id: "29459"
     - role: "production stage manager"
       name: "Kelley Kirkpatrick"
       person_id: "63048"
     - role: "stage manager"
       name: "Kirsten Mooney"
       person_id: "63943"
+    - role: "marketing"
+      name: "The Richards Group"
+      person_id: "103895"
     - role: "Production Stage Manager"
       name: "Kelley Kirkpatrick"
       person_id: "63048"
     - role: "Stage Manager"
       name: "Kirsten Mooney"
       person_id: "63943"
+    - role: "Casting"
+      name: "Elissa Myers"
+      person_id: "29459"
+    - role: "Casting"
+      name: "Paul Fouquet"
+      person_id: "pbp-paulfouquet"
+    - role: "General Manager"
+      name: "Brent Peek Productions"
+      person_id: "12762"
+    - role: "Company Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "General Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Press Representative"
+      name: "Ash Curtis"
+      person_id: "pbp-ashcurtis"
+    - role: "Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -380,6 +425,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Allen M Shore, Elsa Daspin Suisman, Martin Markinson, Norma Langworthy, Sheilah Goldman |
+| producer | Allen M Shore |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Casting | Elissa Myers, Paul Fouquet |
 | Company Manager | Chris Morey |
@@ -387,21 +439,14 @@ No music credits recorded.
 | General Press Representative | The Pete Sanders Group |
 | Marketing | The Nancy Richards Group |
 | Press Representative | Ash Curtis, Glenna Freedman |
-| Producer | Allen M Shore, Elsa Daspin Suisman, Martin Markinson, Norma Langworthy, Sheilah Goldman |
+| Production Stage Manager | Kelley Kirkpatrick |
+| Stage Manager | Kirsten Mooney |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Elissa Myers |
 | company manager | Chris Morey |
 | general manager | Brent Peek Productions |
 | marketing | The Richards Group |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer | Allen M Shore |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Kelley Kirkpatrick |
-| Stage Manager | Kirsten Mooney |
 | production stage manager | Kelley Kirkpatrick |
 | stage manager | Kirsten Mooney |
 

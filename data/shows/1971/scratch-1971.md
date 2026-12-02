@@ -275,6 +275,12 @@ people:
       name: "Stuart Ostrow"
       person_id: "101861"
   crew:
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "stage manager"
       name: "Lola Shumlin"
       person_id: "68439"
@@ -287,6 +293,24 @@ people:
     - role: "Stage Manager"
       name: "Lola Shumlin"
       person_id: "68439"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "Press Representative"
+      name: "Edie Kean"
+      person_id: "pbp-ediekean"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -441,19 +465,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Ira Bernstein, Joseph Harris |
-| Press Representative | Cheryl Sue Dolby, Edie Kean, Harvey B Sabinson, Lee Solters |
 | Producer | Stuart Ostrow |
-| general manager | Joseph Harris |
-| press representative | Lee Solters |
 | producer | Stuart Ostrow |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ira Bernstein, Joseph Harris |
+| Press Representative | Cheryl Sue Dolby, Edie Kean, Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Mark Healy |
 | Stage Manager | Lola Shumlin |
+| general manager | Joseph Harris |
+| press representative | Lee Solters |
 | production stage manager | Mark Healy |
 | stage manager | Lola Shumlin |
 

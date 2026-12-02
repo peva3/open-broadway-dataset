@@ -149,9 +149,27 @@ people:
       name: "The Coconut Grove Playhouse"
       person_id: "pbp-thecoconutgroveplayhouse"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting consultant"
+      name: "David Tochterman"
+      person_id: "22348"
     - role: "production stage manager"
       name: "Duane Mazey"
       person_id: "25865"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "press assistant"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "general press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "general manager"
+      name: "Sylrich Management"
+      person_id: "102590"
     - role: "stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -161,6 +179,18 @@ people:
     - role: "Stage Manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "General Manager"
+      name: "Sylrich Management"
+      person_id: "102590"
+    - role: "General Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -292,20 +322,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Ben Rosenberg, Milly Schoenbaum, Richard Seader |
-| General Manager | Sylrich Management |
-| General Press Representative | Milly Schoenbaum |
 | Original Producer | The Coconut Grove Playhouse |
-| Press Representative | Leo Stern |
 | Producer | Morton Gottlieb |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Richard Seader |
-| casting consultant | David Tochterman |
-| general manager | Sylrich Management |
-| general press representative | Milly Schoenbaum |
-| press assistant | Marc Routh |
-| press representative | Leo Stern |
 | producer | Morton Gottlieb |
 | producer (in association with) | Sally Sears |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -314,8 +334,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| General Manager | Sylrich Management |
+| General Press Representative | Milly Schoenbaum |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Duane F Mazey |
 | Stage Manager | Warren Crane |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting consultant | David Tochterman |
+| general manager | Sylrich Management |
+| general press representative | Milly Schoenbaum |
+| press assistant | Marc Routh |
+| press representative | Leo Stern |
 | production stage manager | Duane Mazey |
 | stage manager | Warren Crane |
 

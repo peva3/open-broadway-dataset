@@ -197,6 +197,18 @@ people:
     - role: "Stage Manager"
       name: "John Holden"
       person_id: "57738"
+    - role: "Company Manager"
+      name: "George Oshrin"
+      person_id: "39211"
+    - role: "Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
+    - role: "Press Representative"
+      name: "Stanley Seiden"
+      person_id: "100949"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -365,8 +377,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | George Oshrin |
-| Press Representative | Ben Kornzweig, CP Greneker, Stanley Seiden |
 | Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Albert De Courville |
@@ -375,6 +385,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | George Oshrin |
+| Press Representative | Ben Kornzweig, CP Greneker, Stanley Seiden |
 | Stage Manager | John Holden |
 
 ## Orchestra

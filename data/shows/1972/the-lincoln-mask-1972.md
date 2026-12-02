@@ -259,12 +259,18 @@ people:
     - role: "production stage manager"
       name: "Frank Hamilton"
       person_id: "35530"
+    - role: "general press representative"
+      name: "Inc. Gifford / Wallace"
+      person_id: "40427"
     - role: "Production Stage Manager"
       name: "Frank Hamilton"
       person_id: "35530"
     - role: "Stage Manager"
       name: "Alfred Leberfeld"
       person_id: "3001"
+    - role: "General Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -416,17 +422,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Gifford / Wallace, Inc. |
 | Producer | Albert Selden, Jerome Minskoff |
-| general press representative | Inc. Gifford / Wallace |
 | producer | Albert W Selden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Gifford / Wallace, Inc. |
 | Production Stage Manager | Frank Hamilton |
 | Stage Manager | Alfred Leberfeld |
+| general press representative | Inc. Gifford / Wallace |
 | production stage manager | Frank Hamilton |
 | stage manager | Al Leberfeld |
 

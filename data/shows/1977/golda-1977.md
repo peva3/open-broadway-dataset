@@ -492,9 +492,21 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "press representative"
+      name: "Joe Wolhandler"
+      person_id: "56553"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "assistant stage manager"
       name: "Peter Dowling"
       person_id: "89118"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -504,6 +516,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Peter Dowling"
       person_id: "89118"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Press Representative"
+      name: "Joe Wolhandler"
+      person_id: "56553"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -706,24 +730,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Casting | Terry Fay |
-| General Manager | Victor Samrock |
-| Press Representative | Joe Wolhandler |
 | Producer | The Theatre Guild |
-| advertising | Lawrence Weiner And Associates |
-| casting | Terry Fay |
-| general manager | Victor Samrock |
-| press representative | Joe Wolhandler |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Peter Dowling |
+| Casting | Terry Fay |
+| General Manager | Victor Samrock |
+| Press Representative | Joe Wolhandler |
 | Stage Manager | Wayne Carson |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Peter Dowling |
+| casting | Terry Fay |
+| general manager | Victor Samrock |
+| press representative | Joe Wolhandler |
 | stage manager | Wayne Carson |
 
 ## Orchestra

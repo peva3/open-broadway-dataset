@@ -697,6 +697,12 @@ people:
       name: "LaJolla Playhouse"
       person_id: "64469"
   crew:
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Xavier Rubiano"
+      person_id: "pbp-xavierrubiano"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
@@ -709,6 +715,36 @@ people:
     - role: "Production Props Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Associate General Manager"
+      name: "Rachel Kaufman"
+      person_id: "pbp-rachelkaufman"
+    - role: "Company Manager"
+      name: "Michael Altbaum"
+      person_id: "78412"
+    - role: "Associate Company Manager"
+      name: "Katie Andrew"
+      person_id: "pbp-katieandrew"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Jordan Goins"
+      person_id: "pbp-jordangoins"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Digital Advertising & Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Marketing Strategy & Direction"
+      name: "On the Rialto"
+      person_id: "86069"
     - role: "Production Stage Manager"
       name: "Cherie B. Tay"
       person_id: "pbp-cheriebtay"
@@ -721,6 +757,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matt J. Bur"
       person_id: "pbp-mattjbur"
+    - role: "Associate Company Manager"
+      name: "Eric Rothstein"
+      person_id: "pbp-ericrothstein"
+    - role: "Assistant Company Manager"
+      name: "Jenelle Russell"
+      person_id: "pbp-jenellerussell"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Influencer Marketing"
+      name: "Relay Influence"
+      person_id: "pbp-relayinfluence"
   orchestra:
     - instrument: "Keyboard"
       performer: "Matt Hinkley"
@@ -2442,27 +2490,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
-| Assistant Company Manager | Jenelle Russell |
-| Associate Company Manager | Eric Rothstein, Katie Andrew |
-| Associate General Manager | Rachel Kaufman |
-| Casting | The TRC Company, Xavier Rubiano |
 | Co-Producer | Becky Winkler, Belle Productions, Betsy Dollinger, Bob &amp; Claire Patterson, Casey &amp; Chelsea Baugh, Chas &amp; Jen Grossman, Cornice Productions, Cristina Marie Vivenzio, Deborah &amp; Dave Smith, Distant Rumble, Eric Stine, Galt &amp; Irvin Productions, Geffen Playhouse/Howard Tenenbaum/Linda B. Rubin, Green Leaf Partnership, Indelible InK, Independent Presenters Network, James L Nederlander, Jamestown Revival Theater, Jeffrey Finn, Jennifer &amp; Jonathan Allan Soros, Jim &amp; Emily Flautt, John Gore Organization, Jon L. Morris, Jonathan &amp; Michelle Clay, Kevin Ryan, LaChanze &amp; Marylee Fairbanks, LaJolla Playhouse, Leslie Kavanaugh, Lionheart Productions, Melissa Chamberlain &amp; Michael McCartney, Michael &amp; Elizabeth Venuti, Michael &amp; Molly Schroeder, Miranda &amp; Sahra Esmonde-White, Mistry Theatrical Ventures, Oddly Specific Productions, Paul and Margaret Liljenquist, Playhouse Square, Rachel Weinstein, Rob O'Neill &amp; Shane Snow, Rungnapa &amp; Jim Teague, Sony Music Masterworks, Starhawk Productions, Stephen Lindsay &amp; Brett Sirota, Sue Marks, Tamlyn Brooke Shusterman, Tanninger Entertainment, The Broadway Investor's Club, The Shubert Organization, Tulsa Clarks, Voltron Global Media, Warner Brothers Theatre Ventures, Wavelength Productions, William Moran Hickey Jr. &amp; William Moran Hickey III |
 | Co-Producers | Debra Martin Chase |
-| Company Manager | Michael Altbaum |
-| Digital Advertising & Marketing | Situation Interactive |
-| General Press Representative | Aperture Public Relations |
-| Influencer Marketing | Relay Influence |
-| Marketing Strategy & Direction | On the Rialto |
 | Original Producer | LaJolla Playhouse |
-| Press Representative | Adrian Bryan Brown, Heath Schwartz, Jordan Goins, Michelle Farabaugh |
 | Producer | American Zoetrope, Angelina Jolie, Olympus Theatricals, Sue Gilad &amp; Larry Rogowsky, The Araca Group |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Assistant Company Manager | Jenelle Russell |
 | Assistant Stage Manager | Emily Searles, Heather Hogan, Matt J. Bur |
+| Associate Company Manager | Eric Rothstein, Katie Andrew |
+| Associate General Manager | Rachel Kaufman |
+| Casting | The TRC Company, Xavier Rubiano |
+| Company Manager | Michael Altbaum |
+| Digital Advertising & Marketing | Situation Interactive |
+| General Press Representative | Aperture Public Relations |
+| Influencer Marketing | Relay Influence |
+| Marketing Strategy & Direction | On the Rialto |
+| Press Representative | Adrian Bryan Brown, Heath Schwartz, Jordan Goins, Michelle Farabaugh |
 | Production Props Supervisor | Buist Bickley |
 | Production Stage Manager | Beverly Jenkins, Cherie B. Tay |
 | Stage Manager | Heather Hogan, Mark Dobrow |

@@ -363,9 +363,21 @@ people:
       name: "Rory Rosegarten"
       person_id: "95898"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Brian A Kaufman"
       person_id: "12792"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "general press representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
+    - role: "casting"
+      name: "Linda Watson"
+      person_id: "67837"
     - role: "assistant stage manager"
       name: "Lorna Littleway"
       person_id: "68690"
@@ -381,6 +393,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lorna Littleway"
       person_id: "68690"
+    - role: "Casting"
+      name: "Lynda Watson"
+      person_id: "70383"
+    - role: "General Manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "General Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -579,25 +603,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Casting | Lynda Watson |
-| General Manager | Frank Scardino |
-| General Press Representative | Henry Luhrman |
 | Producer | Rory Rosegarten |
-| advertising | Grey Entertainment & Media |
-| casting | Linda Watson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Henry Luhrman Associates |
 | producer | Rory Rosegarten |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
 | Assistant Stage Manager | Lorna Littleway |
+| Casting | Lynda Watson |
+| General Manager | Frank Scardino |
+| General Press Representative | Henry Luhrman |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Brian A Kaufman |
+| advertising | Grey Entertainment & Media |
 | assistant stage manager | Lorna Littleway |
+| casting | Linda Watson |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Henry Luhrman Associates |
 | production stage manager | Mortimer Halpern |
 | stage manager | Brian A Kaufman |
 

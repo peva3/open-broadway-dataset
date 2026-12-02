@@ -240,9 +240,24 @@ people:
     - role: "stage manager"
       name: "Cynthia Bauer Espinosa"
       person_id: "20176"
+    - role: "company manager"
+      name: "Dan Swartz"
+      person_id: "20755"
     - role: "assistant stage manager"
       name: "David Dartley"
       person_id: "21660"
+    - role: "casting"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "general manager"
+      name: "Erich Hamner"
+      person_id: "31318"
+    - role: "general press representative"
+      name: "SpringerChicoine Public Relations"
+      person_id: "100714"
+    - role: "advertising"
+      name: "Wilner Advertising"
+      person_id: "111871"
     - role: "Production Manager"
       name: "Anita Ross"
       person_id: "5152"
@@ -255,6 +270,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Dartley"
       person_id: "21660"
+    - role: "Casting"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "Dan Swartz"
+      person_id: "20755"
+    - role: "Assistant Company Manager"
+      name: "Bill Ingino"
+      person_id: "pbp-billingino"
+    - role: "National Press Representation"
+      name: "SpringerChicoine Public Relations"
+      person_id: "100714"
+    - role: "Press Representative"
+      name: "Gary Springer"
+      person_id: "pbp-garyspringer"
+    - role: "Press Representative"
+      name: "Susan Chicoine"
+      person_id: "102057"
+    - role: "Press Representative"
+      name: "Ann Guzzi"
+      person_id: "pbp-annguzzi"
+    - role: "Press Representative"
+      name: "Charles J. Siedenburg"
+      person_id: "pbp-charlesjsiedenburg"
+    - role: "Press Representative"
+      name: "Brooke Olstein"
+      person_id: "pbp-brookeolstein"
+    - role: "Advertising"
+      name: "Wilner Advertising"
+      person_id: "111871"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -560,32 +608,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Wilner Advertising |
-| Assistant Company Manager | Bill Ingino |
-| Casting | Deborah Brown |
-| Company Manager | Dan Swartz |
 | Executive Producer | Manny Kladitis |
-| General Manager | Niko Companies, Ltd. |
-| National Press Representation | SpringerChicoine Public Relations |
-| Press Representative | Ann Guzzi, Brooke Olstein, Charles J. Siedenburg, Gary Springer, Susan Chicoine |
 | Producer | National Actors Theatre |
-| advertising | Wilner Advertising |
-| casting | Deborah Brown |
-| company manager | Dan Swartz |
 | executive producer | Manny Kladitis |
-| general manager | Erich Hamner |
-| general press representative | SpringerChicoine Public Relations |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Wilner Advertising |
+| Assistant Company Manager | Bill Ingino |
 | Assistant Stage Manager | David Dartley |
+| Casting | Deborah Brown |
+| Company Manager | Dan Swartz |
+| General Manager | Niko Companies, Ltd. |
+| National Press Representation | SpringerChicoine Public Relations |
+| Press Representative | Ann Guzzi, Brooke Olstein, Charles J. Siedenburg, Gary Springer, Susan Chicoine |
 | Production Manager | Anita Ross |
 | Production Stage Manager | Anne Keefe |
 | Stage Manager | Cynthia Bauer Espinosa |
+| advertising | Wilner Advertising |
 | assistant stage manager | David Dartley |
+| casting | Deborah Brown |
+| company manager | Dan Swartz |
+| general manager | Erich Hamner |
+| general press representative | SpringerChicoine Public Relations |
 | production manager | Anita Ross |
 | production stage manager | Anne Keefe |
 | stage manager | Cynthia Bauer Espinosa |

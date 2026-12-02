@@ -354,9 +354,24 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "lct casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "company manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "lct general press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "stage manager"
       name: "Susie Cordon"
       person_id: "102263"
@@ -372,6 +387,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Thom Widmann"
       person_id: "104316"
+    - role: "LCT Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "Casting Assistant"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Associate General Manager"
+      name: "Patrick Herold"
+      person_id: "pbp-patrickherold"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "Assistant Company Manager"
+      name: "Maia Yee"
+      person_id: "pbp-maiayee"
+    - role: "LCT General Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
     - role: "Assistant Stage Manager"
       name: "Alexis Shorter"
       person_id: "2820"
@@ -653,22 +692,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Assistant Company Manager | Maia Yee |
-| Associate General Manager | Patrick Herold |
-| Casting Assistant | Cindy Tolan |
-| Company Manager | Edward J Nelson |
-| LCT Casting | Daniel Swee |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Merle Debuskey |
 | Original Producer | National Theatre |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| company manager | Edward J Nelson |
-| lct casting | Daniel Swee |
-| lct general manager | Steven C Callahan |
-| lct general press agent | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -676,10 +702,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant Company Manager | Maia Yee |
 | Assistant Stage Manager | Alexis Shorter, Thom Widmann |
+| Associate General Manager | Patrick Herold |
+| Casting Assistant | Cindy Tolan |
+| Company Manager | Edward J Nelson |
+| LCT Casting | Daniel Swee |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Susie Cordon |
+| advertising | Russek Advertising |
 | assistant stage manager | Thom Widmann |
+| company manager | Edward J Nelson |
+| lct casting | Daniel Swee |
+| lct general manager | Steven C Callahan |
+| lct general press agent | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | stage manager | Susie Cordon |
 

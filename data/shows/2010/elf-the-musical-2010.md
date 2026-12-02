@@ -315,15 +315,36 @@ people:
       name: "Unique Features"
       person_id: "106428"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "website and online marketing"
+      name: "Art Meets Commerce"
+      person_id: "6792"
     - role: "assistant stage manager"
       name: "Brian Bogin"
       person_id: "12805"
+    - role: "company manager"
+      name: "Heidi Neven"
+      person_id: "44931"
     - role: "production stage manager"
       name: "Karen Moore"
       person_id: "61815"
+    - role: "associate company manager"
+      name: "Michael Bolgar"
+      person_id: "78479"
     - role: "stage manager"
       name: "Rachel S McCutchen"
       person_id: "90873"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "press representative"
+      name: "The Hartman Group"
+      person_id: "103794"
   orchestra:
     - instrument: "violin"
       performer: "Belinda Whitney"
@@ -521,24 +542,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Michael Bolgar |
-| casting | Telsey + Company |
-| company manager | Heidi Neven |
 | executive producer | Mark Kaufman |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | The Hartman Group |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Unique Features |
-| website and online marketing | Art Meets Commerce |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Brian Bogin |
+| associate company manager | Michael Bolgar |
+| casting | Telsey + Company |
+| company manager | Heidi Neven |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | The Hartman Group |
 | production stage manager | Karen Moore |
 | stage manager | Rachel S McCutchen |
+| website and online marketing | Art Meets Commerce |
 
 ## Orchestra
 

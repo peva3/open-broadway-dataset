@@ -317,18 +317,42 @@ people:
       name: "Stevens Productions, Inc."
       person_id: "pbp-stevensproductionsinc"
   crew:
+    - role: "advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
     - role: "stage manager"
       name: "Jack Woods"
       person_id: "50765"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Paul Foley"
       person_id: "87606"
     - role: "Stage Manager"
       name: "Jack Woods"
       person_id: "50765"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "Martin Beck Theatre General Manager"
+      name: "Louis A Lotito"
+      person_id: "68977"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -495,14 +519,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs |
-| Casting | Terry Fay |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Martin Beck Theatre General Manager | Louis A Lotito |
 | Producer | Allen-Hodgdon, Inc., Stevens Productions, Inc. |
-| advertising | Hy Jacobs |
-| casting | Terry Fay |
-| general press representative | Lee Solters |
 | producer | Inc. Stevens Productions |
 | producer (by arrangement with) | Robert Whitehead |
 
@@ -510,8 +527,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs |
+| Casting | Terry Fay |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Martin Beck Theatre General Manager | Louis A Lotito |
 | Production Stage Manager | Paul Foley |
 | Stage Manager | Jack Woods |
+| advertising | Hy Jacobs |
+| casting | Terry Fay |
+| general press representative | Lee Solters |
 | production stage manager | Paul A Foley |
 | stage manager | Jack Woods |
 

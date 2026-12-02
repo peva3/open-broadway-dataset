@@ -128,9 +128,21 @@ people:
     - role: "stage manager"
       name: "Edward McHugh"
       person_id: "28128"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "company manager"
+      name: "Tom Powers"
+      person_id: "105570"
     - role: "Stage Manager"
       name: "Edward McHugh"
       person_id: "28128"
+    - role: "Company Manager"
+      name: "Tom Powers"
+      person_id: "105570"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -262,17 +274,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Tom Powers |
-| Press Representative | Richard Maney |
 | Producer | Arthur Hopkins |
-| company manager | Tom Powers |
-| press representative | Richard Maney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Tom Powers |
+| Press Representative | Richard Maney |
 | Stage Manager | Edward McHugh |
+| company manager | Tom Powers |
+| press representative | Richard Maney |
 | stage manager | Edward McHugh |
 
 ## Orchestra

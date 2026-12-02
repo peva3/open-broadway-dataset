@@ -631,12 +631,24 @@ people:
       name: "Anthony Brady Farrell Productions"
       person_id: "pbp-anthonybradyfarrellproductions"
   crew:
+    - role: "general manager"
+      name: "BH Segal"
+      person_id: "7996"
     - role: "production manager"
       name: "Herbert Brodkin"
       person_id: "46539"
+    - role: "company manager"
+      name: "Hugo Schaaf"
+      person_id: "47779"
+    - role: "assistant press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
     - role: "production stage manager"
       name: "John Larson"
       person_id: "57950"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "assistant stage manager"
       name: "Ned Wertimer"
       person_id: "84071"
@@ -652,6 +664,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ned Wertimer"
       person_id: "84071"
+    - role: "General Manager"
+      name: "BH Segal"
+      person_id: "7996"
+    - role: "Company Manager"
+      name: "Hugo Schaaf"
+      person_id: "47779"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Assistant Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -977,25 +1004,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Irvin Dorfman |
-| Company Manager | Hugo Schaaf |
-| General Manager | BH Segal |
-| Press Representative | Nat N Dorfman, Reginald Denenholz |
 | Producer | Anthony Brady Farrell Productions, Studio Productions |
-| assistant press representative | Irvin Dorfman |
-| company manager | Hugo Schaaf |
-| general manager | BH Segal |
-| press representative | Nat Dorfman |
 | producer | Studio Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Irvin Dorfman |
 | Assistant Stage Manager | Alden Aldrich, Ned Wertimer |
+| Company Manager | Hugo Schaaf |
+| General Manager | BH Segal |
+| Press Representative | Nat N Dorfman, Reginald Denenholz |
 | Production Manager | Herbert Brodkin |
 | Production Stage Manager | John Larson |
+| assistant press representative | Irvin Dorfman |
 | assistant stage manager | Ned Wertimer |
+| company manager | Hugo Schaaf |
+| general manager | BH Segal |
+| press representative | Nat Dorfman |
 | production manager | Herbert Brodkin |
 | production stage manager | John Larson |
 

@@ -983,6 +983,24 @@ people:
     - role: "stage manager"
       name: "Jerome Whyte"
       person_id: "54862"
+    - role: "casting"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "general press representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "company manager"
+      name: "William G Norton"
+      person_id: "110652"
     - role: "Stage Manager"
       name: "Jerome Whyte"
       person_id: "90515"
@@ -992,9 +1010,30 @@ people:
     - role: "Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Company Manager"
+      name: "William G Norton"
+      person_id: "110652"
+    - role: "General Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "Assistant Stage Manager"
       name: "Edward Preston"
       person_id: "28222"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1953,26 +1992,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Company Manager | William G Norton |
-| General Manager | Morris Jacobs |
-| General Press Representative | Michel Mok |
-| Press Representative | Ben Kornzweig, John L Toohey, Peggy Phillips |
 | Producer | Rodgers &amp; Hammerstein |
-| advertising | Lawrence Weiner |
-| casting | John Fearnley |
-| company manager | William G Norton |
-| general manager | Morris Jacobs |
-| general press representative | Michel Mok |
-| press representative | John L Toohey |
 | producer | Richard Rodgers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Edward Preston |
+| Company Manager | William G Norton |
+| General Manager | Morris Jacobs |
+| General Press Representative | Michel Mok |
+| Press Representative | Ben Kornzweig, John L Toohey, Peggy Phillips |
 | Stage Manager | Jerome Whyte, John Cornell, Ruth Mitchell |
+| advertising | Lawrence Weiner |
+| casting | John Fearnley |
+| company manager | William G Norton |
+| general manager | Morris Jacobs |
+| general press representative | Michel Mok |
+| press representative | John L Toohey |
 | stage manager | Jerome Whyte |
 
 ## Orchestra

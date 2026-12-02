@@ -349,18 +349,69 @@ people:
       name: "Peter J Puleo"
       person_id: "89243"
   crew:
+    - role: "company manager"
+      name: "Brig Berney"
+      person_id: "12997"
     - role: "stage manager"
       name: "Jason Hindelang"
       person_id: "53129"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "press representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "production stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
     - role: "Production Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
     - role: "Stage Manager"
       name: "Jason Hindelang"
       person_id: "53129"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Billy Zavelson"
+      person_id: "11641"
+    - role: "Press Representative"
+      name: "Danielle McGarry"
+      person_id: "pbp-daniellemcgarry"
+    - role: "Marketing Services"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -717,22 +768,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Peter J Puleo |
-| Casting | Jack Bowdan, Jay Binder |
-| Company Manager | Brig Berney |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Marketing Services | Type A Marketing |
-| Press Representative | Billy Zavelson, Danielle McGarry, Don Summa, Richard Kornberg |
 | Producer | Anne Caruso, Brian Kapetanis, Frankie Grande, James P. MacGilvray, Philip Morgaman, Robert S Basso, Vincent Caruso |
-| advertising | Inc. Serino Coyne |
 | associate producer | Robert S Basso |
-| casting | Jay Binder |
-| company manager | Brig Berney |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| marketing | Type A Marketing |
-| press representative | Richard Kornberg +Associates |
 | producer | Philip Morgaman |
 | producer (in association with) | Peter J Puleo |
 
@@ -740,8 +778,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Brig Berney |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing Services | Type A Marketing |
+| Press Representative | Billy Zavelson, Danielle McGarry, Don Summa, Richard Kornberg |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Jason Hindelang |
+| advertising | Inc. Serino Coyne |
+| casting | Jay Binder |
+| company manager | Brig Berney |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| marketing | Type A Marketing |
+| press representative | Richard Kornberg +Associates |
 | production stage manager | Tripp Phillips |
 | stage manager | Jason Hindelang |
 

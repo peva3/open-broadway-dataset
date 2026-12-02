@@ -571,15 +571,42 @@ people:
       name: "Robert Driemeyer"
       person_id: "94002"
   crew:
+    - role: "general manager"
+      name: "BJ Holt"
+      person_id: "8000"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "assistant company manager"
+      name: "Dominic Schiach"
+      person_id: "23878"
+    - role: "casting"
+      name: "Duncan Stewart"
+      person_id: "25939"
     - role: "stage manager"
       name: "Glynn David Turner"
       person_id: "41180"
+    - role: "associate general manager"
+      name: "Hilary Hamilton"
+      person_id: "46955"
+    - role: "press associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "company manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
     - role: "production stage manager"
       name: "Kristen Harris"
       person_id: "64135"
     - role: "assistant stage manager"
       name: "Neveen Mahmoud"
       person_id: "84467"
+    - role: "general manager (uk)"
+      name: "Pam Skinner"
+      person_id: "86603"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -589,6 +616,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Neveen Mahmoud"
       person_id: "84467"
+    - role: "General Manager"
+      name: "BJ Holt"
+      person_id: "8000"
+    - role: "Associate General Manager"
+      name: "Hilary Hamilton"
+      person_id: "46955"
+    - role: "Company Manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "Assistant Company Manager"
+      name: "Dominic Shiach"
+      person_id: "pbp-dominicshiach"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Michael Strassheim"
+      person_id: "pbp-michaelstrassheim"
+    - role: "Website Design/Online Marketing Strategy"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Company Manager"
+      name: "Hilary Hamilton"
+      person_id: "46955"
   orchestra:
     - instrument: "trumpet"
       performer: "Don Downs"
@@ -1521,28 +1581,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Dominic Shiach |
-| Associate General Manager | Hilary Hamilton |
 | Associate Producer | Carlos Arana, Robert Driemeyer |
-| Company Manager | Hilary Hamilton, Kimberly Kelley |
 | Executive Producer | Alecia Parker |
-| General Manager | BJ Holt |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jim Byk, Michael Strassheim |
 | Producer | Allen Spivak, Arlene Scanlan, Barry &amp; Fran Weissler, Bat-Barry Productions, Broadway+Across+America, Chris Bensinger, David Babani, Deborah Barrera, Edwin W Schloss, Independent Presenters Network, Jane Bergère, Jerry Frankel, John O'Boyle, Matthew Mitchell, Nederlander Presentations Inc, Norman Tulchin, Olympus Theatricals, Pam Laudenslager, Raise the Roof 4, Richard Winkler, Robert G Bartner, Sonia Friedman Productions, Weinstein Live Entertainment |
-| Website Design/Online Marketing Strategy | SpotCo |
-| advertising | Inc. Spotco |
-| assistant company manager | Dominic Schiach |
-| associate general manager | Hilary Hamilton |
 | associate producer | Robert Driemeyer |
-| casting | Duncan Stewart |
-| company manager | Kimberly Kelley |
 | executive producer | Alecia Parker |
-| general manager | BJ Holt |
-| general manager (uk) | Pam Skinner |
-| general press representative | Boneau  Bryan Brown |
-| press associate | Jim Byk |
 | producer | INCHarvey Weinstein |
 | producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1550,10 +1593,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Dominic Shiach |
 | Assistant Stage Manager | Neveen Mahmoud |
+| Associate General Manager | Hilary Hamilton |
+| Company Manager | Hilary Hamilton, Kimberly Kelley |
+| General Manager | BJ Holt |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jim Byk, Michael Strassheim |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Glynn David Turner |
+| Website Design/Online Marketing Strategy | SpotCo |
+| advertising | Inc. Spotco |
+| assistant company manager | Dominic Schiach |
 | assistant stage manager | Neveen Mahmoud |
+| associate general manager | Hilary Hamilton |
+| casting | Duncan Stewart |
+| company manager | Kimberly Kelley |
+| general manager | BJ Holt |
+| general manager (uk) | Pam Skinner |
+| general press representative | Boneau  Bryan Brown |
+| press associate | Jim Byk |
 | production stage manager | Kristen Harris |
 | stage manager | Glynn David Turner |
 

@@ -290,12 +290,30 @@ people:
       name: "Samuel Liff"
       person_id: "98381"
   crew:
+    - role: "press representative"
+      name: "Bob Ullman"
+      person_id: "12171"
     - role: "production stage manager"
       name: "Charles Durand"
       person_id: "16204"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "casting"
+      name: "Linda Otto"
+      person_id: "67805"
     - role: "stage manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "company manager"
+      name: "Vince McKnight"
+      person_id: "107382"
     - role: "assistant stage manager"
       name: "Will Gregory"
       person_id: "109963"
@@ -311,6 +329,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Fairman"
       person_id: "78649"
+    - role: "Casting"
+      name: "Linda Otto"
+      person_id: "67805"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Vince McKnight"
+      person_id: "107382"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Production Stage Manager"
       name: "May Muth"
       person_id: "77741"
@@ -323,6 +365,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Norell"
       person_id: "pbp-michaelnorell"
+    - role: "Casting"
+      name: "Hugh Fordin"
+      person_id: "pbp-hughfordin"
+    - role: "Casting"
+      name: "Mitchell Erickson"
+      person_id: "81190"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -554,21 +602,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Associate Producer | Samuel Liff |
-| Casting | Hugh Fordin, Linda Otto, Mitchell Erickson |
-| Company Manager | Vince McKnight |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Bob Ullman |
 | Producer | David Merrick |
-| advertising | Fred Golden |
 | associate producer | Samuel Liff |
-| casting | Linda Otto |
-| company manager | Vince McKnight |
-| general manager | Jack Schlissel |
-| general press representative | Lee Solters |
-| press representative | Bob Ullman |
 | producer | David Merrick |
 | producer (in association with) | Ltd. Beresford Productions |
 
@@ -576,10 +612,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Donald Barton, Michael Fairman, Michael Norell, Will Gregory |
+| Casting | Hugh Fordin, Linda Otto, Mitchell Erickson |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Bob Ullman |
 | Production Stage Manager | Charles Durand, May Muth |
 | Stage Manager | Geoffrey Johnson, May Muth |
+| advertising | Fred Golden |
 | assistant stage manager | Will Gregory |
+| casting | Linda Otto |
+| company manager | Vince McKnight |
+| general manager | Jack Schlissel |
+| general press representative | Lee Solters |
+| press representative | Bob Ullman |
 | production stage manager | Charles Durand |
 | stage manager | May Muth |
 

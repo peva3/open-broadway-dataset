@@ -275,18 +275,60 @@ people:
       name: "Roger Berlind"
       person_id: "95353"
   crew:
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "production stage manager"
       name: "Jeff Lee"
       person_id: "54195"
     - role: "stage manager"
       name: "Julie Baldauff"
       person_id: "61136"
+    - role: "company manager"
+      name: "Kathleen Lowe"
+      person_id: "62509"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
     - role: "Production Stage Manager"
       name: "Jeff Lee"
       person_id: "54195"
     - role: "Stage Manager"
       name: "Julie Baldauff"
       person_id: "61136"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "Associate Company Manager"
+      name: "LA Glassburn"
+      person_id: "64413"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -450,6 +492,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roger Berlind |
+| producer | Roger Berlind |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Grey Entertainment, Inc. |
 | Associate Company Manager | LA Glassburn |
 | Casting | Jay Binder |
@@ -458,20 +507,13 @@ No music credits recorded.
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | Leanne Schanzer Promotions |
 | Press Representative | Jim Randolph, Tom D'Ambrosio |
-| Producer | Roger Berlind |
+| Production Stage Manager | Jeff Lee |
+| Stage Manager | Julie Baldauff |
 | advertising | Grey Entertainment & Media |
 | casting | Jay Binder |
 | company manager | Kathleen Lowe |
 | general manager | Marvin A Krauss |
 | press representative | Bill Evans +Associates |
-| producer | Roger Berlind |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Jeff Lee |
-| Stage Manager | Julie Baldauff |
 | production stage manager | Jeff Lee |
 | stage manager | Julie Baldauff |
 

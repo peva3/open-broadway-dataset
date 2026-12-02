@@ -104,12 +104,33 @@ people:
     - role: "stage manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "company manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "press representative"
+      name: "Larry Weinberg"
+      person_id: "64822"
     - role: "Production Manager"
       name: "Lisa Seidman"
       person_id: "pbp-lisaseidman"
     - role: "Production Stage Manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "General Press Representative"
+      name: "Larry Weinberg"
+      person_id: "64822"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -420,17 +441,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Henry Handler, Howard Weiss, JAM Theatricals |
-| Company Manager | Kathy Lowe |
 | Executive Producer | Fred Krohn, Jyll Rosenfeld |
-| General Manager | Joseph Harris |
-| General Press Representative | Larry Weinberg |
 | Producer | Jon Stoll, Raoul Lionel Felder |
 | associate producer | Howard Weiss |
-| company manager | Kathy Lowe |
-| general manager | Joseph Harris |
-| press representative | Larry Weinberg |
 | producer | Jyll Rosenfeld |
 | producer (co-producer) | Jon Stoll |
 
@@ -438,8 +452,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Kathy Lowe |
+| General Manager | Joseph Harris |
+| General Press Representative | Larry Weinberg |
 | Production Manager | Lisa Seidman |
 | Production Stage Manager | Don Myers |
+| company manager | Kathy Lowe |
+| general manager | Joseph Harris |
+| press representative | Larry Weinberg |
 | stage manager | Don Myers |
 
 ## Orchestra

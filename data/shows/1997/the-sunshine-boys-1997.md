@@ -200,18 +200,66 @@ people:
       name: "The Coconut Grove Playhouse"
       person_id: "pbp-thecoconutgroveplayhouse"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Anita Ross"
       person_id: "5152"
+    - role: "casting"
+      name: "Deborah Brown"
+      person_id: "22665"
     - role: "assistant stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "company manager"
+      name: "Rick Shulman"
+      person_id: "93357"
+    - role: "press representative"
+      name: "SpringerChicoine Public Relations"
+      person_id: "100714"
     - role: "Assistant Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "Production Stage Manager"
       name: "Anita Ross"
       person_id: "5152"
+    - role: "Casting"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "Rick Shulman"
+      person_id: "93357"
+    - role: "General Press Representative"
+      name: "SpringerChicoine Public Relations"
+      person_id: "100714"
+    - role: "Press Representative"
+      name: "Gary Springer"
+      person_id: "pbp-garyspringer"
+    - role: "Press Representative"
+      name: "Susan Chicoine"
+      person_id: "102057"
+    - role: "Press Representative"
+      name: "Ann Guzzi"
+      person_id: "pbp-annguzzi"
+    - role: "Press Representative"
+      name: "Charles J. Siedenburg"
+      person_id: "pbp-charlesjsiedenburg"
+    - role: "Press Representative"
+      name: "Brooke Olstein"
+      person_id: "pbp-brookeolstein"
+    - role: "Press Representative"
+      name: "Shameka Lawrence"
+      person_id: "pbp-shamekalawrence"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -534,21 +582,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Casting | Deborah Brown |
-| Company Manager | Rick Shulman |
 | Executive Producer | Manny Kladitis |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | SpringerChicoine Public Relations |
 | Original Producer | The Coconut Grove Playhouse |
-| Press Representative | Ann Guzzi, Brooke Olstein, Charles J. Siedenburg, Gary Springer, Shameka Lawrence, Susan Chicoine |
 | Producer | National Actors Theatre |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Deborah Brown |
-| company manager | Rick Shulman |
 | executive producer | Manny Kladitis |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | SpringerChicoine Public Relations |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -556,9 +593,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant Stage Manager | Mitchell Erickson |
+| Casting | Deborah Brown |
+| Company Manager | Rick Shulman |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | SpringerChicoine Public Relations |
+| Press Representative | Ann Guzzi, Brooke Olstein, Charles J. Siedenburg, Gary Springer, Shameka Lawrence, Susan Chicoine |
 | Production Stage Manager | Anita Ross |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Mitchell Erickson |
+| casting | Deborah Brown |
+| company manager | Rick Shulman |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | SpringerChicoine Public Relations |
 | production stage manager | Anita Ross |
 
 ## Orchestra

@@ -97,6 +97,12 @@ people:
       name: "Ronald S Lee"
       person_id: "95807"
   crew:
+    - role: "company manager"
+      name: "Charlie Willard"
+      person_id: "17245"
+    - role: "general press representative"
+      name: "David Rothenberg Associates"
+      person_id: "22221"
     - role: "stage manager"
       name: "Jack Doulin"
       person_id: "50205"
@@ -109,6 +115,12 @@ people:
     - role: "Stage Manager"
       name: "Jack Doulin"
       person_id: "50205"
+    - role: "Company Manager"
+      name: "Charlie Willard"
+      person_id: "17245"
+    - role: "General Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -300,19 +312,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Charlie Willard |
-| General Press Representative | David P Rothenberg |
 | Producer | Ronald S Lee |
-| company manager | Charlie Willard |
-| general press representative | David Rothenberg Associates |
 | producer | Ronald S Lee |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Charlie Willard |
+| General Press Representative | David P Rothenberg |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Jack Doulin |
+| company manager | Charlie Willard |
+| general press representative | David Rothenberg Associates |
 | production stage manager | Patrick Horrigan |
 | stage manager | Jack Doulin |
 

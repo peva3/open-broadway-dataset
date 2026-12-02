@@ -319,6 +319,18 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "casting"
+      name: "Bettina Cerf"
+      person_id: "10439"
+    - role: "press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "press associate"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
+    - role: "business manager"
+      name: "Peter Davis"
+      person_id: "89097"
     - role: "stage manager"
       name: "Thelma Chandler"
       person_id: "104016"
@@ -331,6 +343,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tom Hughes Sand"
       person_id: "105450"
+    - role: "Casting"
+      name: "Bettina Cerf"
+      person_id: "10439"
+    - role: "Business Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Press Associate"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
+    - role: "Business Manager"
+      name: "Edward Choate"
+      person_id: "27764"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -558,15 +588,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Edward Choate, Peter Davis |
-| Casting | Bettina Cerf |
-| Press Associate | Madelin Blitzstein |
-| Press Representative | Dorothy Ross, George Ross |
 | Producer | The Theatre Guild |
-| business manager | Peter Davis |
-| casting | Bettina Cerf |
-| press associate | Madelin Blitzstein |
-| press representative | Dorothy Ross |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -574,8 +596,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Tom Hughes Sand |
+| Business Manager | Edward Choate, Peter Davis |
+| Casting | Bettina Cerf |
+| Press Associate | Madelin Blitzstein |
+| Press Representative | Dorothy Ross, George Ross |
 | Stage Manager | Thelma Chandler |
 | assistant stage manager | Tom Hughes Sand |
+| business manager | Peter Davis |
+| casting | Bettina Cerf |
+| press associate | Madelin Blitzstein |
+| press representative | Dorothy Ross |
 | stage manager | Thelma Chandler |
 
 ## Orchestra

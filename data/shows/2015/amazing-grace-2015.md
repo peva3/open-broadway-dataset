@@ -626,6 +626,12 @@ people:
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
   crew:
+    - role: "general manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
+    - role: "casting"
+      name: "McCorkle Casting Ltd"
+      person_id: "77908"
     - role: "Production Stage Manager"
       name: "Paul J Smith"
       person_id: "87714"
@@ -638,6 +644,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "General Manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
+    - role: "Company Manager"
+      name: "Chris Aniello"
+      person_id: "17670"
+    - role: "Company Manager"
+      name: "Robert E. Schneider"
+      person_id: "pbp-roberteschneider"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing & Social Media"
+      name: "The Pekoe Group"
+      person_id: "103860"
   orchestra:
     - instrument: "keyboard programmer"
       performer: "Randy Cohen"
@@ -1029,25 +1062,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Chris Aniello, Robert E. Schneider |
-| General Manager | Marshall B Purdy |
-| General Press Representative | Aperture Public Relations |
-| Marketing & Social Media | The Pekoe Group |
 | Original Producer | The Goodspeed Opera House |
-| Press Representative | Aaron Meier, Amy Kass, Chris Boneau |
 | Producer | AG Funding LLC, Alexander Rankin, Carolyn Rossi Copeland |
-| casting | McCorkle Casting Ltd |
-| general manager | Marshall B Purdy |
 | producer | Alexander Rankin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Don Myers, Michael Rico Cohen |
+| Company Manager | Chris Aniello, Robert E. Schneider |
+| General Manager | Marshall B Purdy |
+| General Press Representative | Aperture Public Relations |
+| Marketing & Social Media | The Pekoe Group |
+| Press Representative | Aaron Meier, Amy Kass, Chris Boneau |
 | Production Stage Manager | Paul J Smith |
 | Stage Manager | Beverly Jenkins |
+| casting | McCorkle Casting Ltd |
+| general manager | Marshall B Purdy |
 
 ## Orchestra
 

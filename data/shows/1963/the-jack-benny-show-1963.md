@@ -109,6 +109,12 @@ people:
     - role: "Stage Manager"
       name: "Jerry Adler"
       person_id: "54877"
+    - role: "General Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "General Press Representative"
+      name: "Dick Williams"
+      person_id: "23544"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -236,7 +242,6 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Bill Doll, Dick Williams |
 | Producer | Irving Fein, The Theatre Guild |
 | producer | Irving Fein |
 
@@ -244,6 +249,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Bill Doll, Dick Williams |
 | Stage Manager | Jerry Adler |
 | stage manager | Jerry Adler |
 

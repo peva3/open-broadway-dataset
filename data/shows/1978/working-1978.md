@@ -455,12 +455,27 @@ people:
       name: "Joseph Harris"
       person_id: "59656"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "company manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "casting"
+      name: "Scott Rudin"
+      person_id: "99051"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -470,6 +485,33 @@ people:
     - role: "Stage Manager"
       name: "Richard Elkow"
       person_id: "92689"
+    - role: "Casting"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "General Manager"
+      name: "R. Tyler Gatchell, Jr."
+      person_id: "pbp-rtylergatchelljr"
+    - role: "General Manager"
+      name: "Peter Neufeld"
+      person_id: "89354"
+    - role: "Company Manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
+    - role: "General Press Representative"
+      name: "Hunt / Pucci Associates"
+      person_id: "pbp-huntpucciassociates"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "General Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -849,18 +891,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Joseph Harris |
-| Casting | Scott Rudin |
-| Company Manager | Douglas C Baker |
-| General Manager | Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
-| General Press Representative | Betty Lee Hunt, Hunt / Pucci Associates, Maria Cristina Pucci |
 | Producer | Irwin Meyer, Stephen R. Friedman |
-| advertising | Ash  LeDonne |
-| casting | Scott Rudin |
-| company manager | Douglas C Baker |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Irwin Meyer |
 | producer (in association with) | Joseph Harris |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -869,8 +901,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Scott Rudin |
+| Company Manager | Douglas C Baker |
+| General Manager | Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
+| General Press Representative | Betty Lee Hunt, Hunt / Pucci Associates, Maria Cristina Pucci |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Richard Elkow, Ruth E Rinklin |
+| advertising | Ash  LeDonne |
+| casting | Scott Rudin |
+| company manager | Douglas C Baker |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 

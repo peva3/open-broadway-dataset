@@ -412,6 +412,15 @@ people:
       name: "Marvet Britto"
       person_id: "75453"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Patrick Goodwin"
+      person_id: "87184"
+    - role: "Chicago Casting"
+      name: "Bob Mason"
+      person_id: "pbp-bobmason"
     - role: "Production Stage Manager"
       name: "Victoria Navarro"
       person_id: "pbp-victorianavarro"
@@ -427,6 +436,48 @@ people:
     - role: "Production Props Supervisor"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "General Manager"
+      name: "Theater Matters"
+      person_id: "pbp-theatermatters"
+    - role: "General Manager"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "General Manager"
+      name: "Ashley Berman"
+      person_id: "7467"
+    - role: "Company Manager"
+      name: "Michelle Tamagawa"
+      person_id: "pbp-michelletamagawa"
+    - role: "Associate Company Manager"
+      name: "Eric Rothstein"
+      person_id: "pbp-ericrothstein"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Colleen Donahue"
+      person_id: "pbp-colleendonahue"
+    - role: "Advertising"
+      name: "The Pekoe Group"
+      person_id: "103860"
+    - role: "Marketing"
+      name: "The Pekoe Group"
+      person_id: "103860"
+    - role: "Company Manager"
+      name: "Eric Rothstein"
+      person_id: "pbp-ericrothstein"
+    - role: "Assistant Company Manager"
+      name: "Hannah DelMonte"
+      person_id: "pbp-hannahdelmonte"
+    - role: "Assistant Company Manager"
+      name: "Kelley Ho"
+      person_id: "pbp-kelleyho"
   orchestra:
     - instrument: "Keyboard"
       performer: "Geoffrey Ko"
@@ -1035,25 +1086,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Pekoe Group |
-| Assistant Company Manager | Hannah DelMonte, Kelley Ho |
-| Associate Company Manager | Eric Rothstein |
 | Associate Producer | Marvet Britto, Warner Brothers Theatre Ventures |
-| Casting | Patrick Goodwin, The Telsey Office |
-| Chicago Casting | Bob Mason |
 | Co-Producer | Jack Eidson |
-| Company Manager | Eric Rothstein, Michelle Tamagawa |
-| General Manager | Ashley Berman, John E Gendron, Theater Matters |
-| General Press Representative | Aperture Public Relations |
-| Marketing | The Pekoe Group |
-| Press Representative | Adrian Bryan Brown, Colleen Donahue, Michelle Farabaugh |
 | Producer | Betsy Dollinger, Bob Boyett, EST Productions/LTD Productions, Emily Bock/Pam &amp; Stephen Della Pietra, Endeavor Content, Gavin Kalin, Hunter Arnold, Independent Presenters Network, Jamie Wilson, Kevin McCollum, Kurt Deutsch, LAMS Productions, Inc., Lucas McMahon, Nederlander Productions, Inc, Nicole Eisenberg, Roy Furman, Scott Abrams/Jonathan Corr/Leslie Mayer, Sing Out, Louise! Productions, Stella La Rue, Timothy Laczynski |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Pekoe Group |
+| Assistant Company Manager | Hannah DelMonte, Kelley Ho |
 | Assistant Stage Manager | Derric Nolte |
+| Associate Company Manager | Eric Rothstein |
+| Casting | Patrick Goodwin, The Telsey Office |
+| Chicago Casting | Bob Mason |
+| Company Manager | Eric Rothstein, Michelle Tamagawa |
+| General Manager | Ashley Berman, John E Gendron, Theater Matters |
+| General Press Representative | Aperture Public Relations |
+| Marketing | The Pekoe Group |
+| Press Representative | Adrian Bryan Brown, Colleen Donahue, Michelle Farabaugh |
 | Production Props Supervisor | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Victoria Navarro |
 | Stage Manager | Kelly Stillwell |

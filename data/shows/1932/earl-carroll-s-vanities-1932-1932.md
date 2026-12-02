@@ -778,9 +778,15 @@ people:
       name: "Earl Carroll"
       person_id: "26358"
   crew:
+    - role: "press representative"
+      name: "Charles Bochert"
+      person_id: "15989"
     - role: "stage manager"
       name: "Jack Kelly"
       person_id: "50376"
+    - role: "general manager"
+      name: "Norman Carroll"
+      person_id: "85372"
     - role: "assistant stage manager"
       name: "Wesley Spears"
       person_id: "109759"
@@ -790,6 +796,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Wesley Spears"
       person_id: "109759"
+    - role: "General Manager"
+      name: "Norman Carroll"
+      person_id: "85372"
+    - role: "Press Representative"
+      name: "Charles Bochert"
+      person_id: "15989"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1020,19 +1032,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Norman Carroll |
-| Press Representative | Charles Bochert |
 | Producer | Earl Carroll |
-| general manager | Norman Carroll |
-| press representative | Charles Bochert |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Wesley Spears |
+| General Manager | Norman Carroll |
+| Press Representative | Charles Bochert |
 | Stage Manager | Jack Kelly |
 | assistant stage manager | Wesley Spears |
+| general manager | Norman Carroll |
+| press representative | Charles Bochert |
 | stage manager | Jack Kelly |
 
 ## Orchestra

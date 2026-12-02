@@ -219,6 +219,12 @@ people:
       name: "Jule Styne"
       person_id: "60836"
   crew:
+    - role: "business manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
     - role: "assistant stage manager"
       name: "Lee Papell"
       person_id: "65696"
@@ -231,6 +237,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lee Papell"
       person_id: "65696"
+    - role: "Business Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -403,11 +418,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Carl Fisher |
-| Press Representative | Arthur Cantor, John L Toohey |
 | Producer | George Abbott, Jule Styne |
-| business manager | Carl Fisher |
-| press representative | John L Toohey |
 | producer | Jule Styne |
 
 ## Stage Crew
@@ -415,8 +426,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Lee Papell |
+| Business Manager | Carl Fisher |
+| Press Representative | Arthur Cantor, John L Toohey |
 | Stage Manager | Robert E Griffith |
 | assistant stage manager | Lee Papell |
+| business manager | Carl Fisher |
+| press representative | John L Toohey |
 | stage manager | Robert Griffith |
 
 ## Orchestra

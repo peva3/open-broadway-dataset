@@ -189,12 +189,21 @@ people:
     - role: "stage manager"
       name: "Robert W Chambers"
       person_id: "94939"
+    - role: "press representative"
+      name: "Sandra Manley"
+      person_id: "98497"
     - role: "Stage Manager"
       name: "Francis Brooks"
       person_id: "pbp-francisbrooks"
     - role: "Stage Manager"
       name: "Robert W Chambers"
       person_id: "94939"
+    - role: "Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Press Representative"
+      name: "Sandra Manley"
+      person_id: "98497"
   orchestra:
     - instrument: "flute"
       performer: "Kathryn Cation"
@@ -403,15 +412,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Sandra Manley, The Merlin Group, Ltd. |
-| press representative | Sandra Manley |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Sandra Manley, The Merlin Group, Ltd. |
 | Stage Manager | Francis Brooks, Robert W Chambers |
+| press representative | Sandra Manley |
 | stage manager | Robert W Chambers |
 
 ## Orchestra

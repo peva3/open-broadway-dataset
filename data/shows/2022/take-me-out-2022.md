@@ -289,6 +289,9 @@ people:
       name: "Second Stage Theater"
       person_id: "99201"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - role: "Production Stage Manager"
       name: "Barclay Stiff"
       person_id: "8440"
@@ -298,6 +301,33 @@ people:
     - role: "Production Props"
       name: "Dan Brown"
       person_id: "pbp-danbrown"
+    - role: "General Manager, Second Stage Theater"
+      name: "Reed Wilkerson"
+      person_id: "pbp-reedwilkerson"
+    - role: "Associate General Manager"
+      name: "Connor Davis"
+      person_id: "pbp-connordavis"
+    - role: "Company Manager"
+      name: "Lee Poulin"
+      person_id: "65707"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "General Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "General Press Representative"
+      name: "Lauren Duffy"
+      person_id: "pbp-laurenduffy"
+    - role: "General Press Representative"
+      name: "Emma Bird"
+      person_id: "pbp-emmabird"
+    - role: "General Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -845,18 +875,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Associate General Manager | Connor Davis |
-| Casting | Jim Carnahan |
-| Company Manager | Lee Poulin |
-| General Manager, Second Stage Theater | Reed Wilkerson |
-| General Press Representative | Emma Bird, Lauren Duffy, Matt Polk, Polk &amp; Co., Tom D'Ambrosio |
 | Producer | Second Stage Theater |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Associate General Manager | Connor Davis |
+| Casting | Jim Carnahan |
+| Company Manager | Lee Poulin |
+| General Manager, Second Stage Theater | Reed Wilkerson |
+| General Press Representative | Emma Bird, Lauren Duffy, Matt Polk, Polk &amp; Co., Tom D'Ambrosio |
 | Production Props | Dan Brown |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Kelly Levy |

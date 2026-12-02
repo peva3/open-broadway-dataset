@@ -482,6 +482,18 @@ people:
       name: "Robin De Levita"
       person_id: "95128"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
@@ -497,6 +509,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "Press Representative"
+      name: "Frimark &amp; Thibodeau Associates"
+      person_id: "pbp-frimarkampthibodeauassociates"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra:
     - instrument: "cello"
       performer: "Alvin McCall"
@@ -1000,17 +1024,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Casting | Hughes / Moss Casting |
 | Executive Producer | Robin De Levita |
-| General Manager | Peter T Kulok |
-| Press Representative | Frimark &amp; Thibodeau Associates |
 | Producer | Joop Van+Den+Ende |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | executive producer | Robin De Levita |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Joop Van+Den+Ende |
 | producer (in association with) | Peter T Kulok |
 
@@ -1018,9 +1034,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant Stage Manager | Jon Krause |
+| Casting | Hughes / Moss Casting |
+| General Manager | Peter T Kulok |
+| Press Representative | Frimark &amp; Thibodeau Associates |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | David O'Brien |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Bob Borod |
 | stage manager | David John O'Brien |
 

@@ -436,12 +436,33 @@ people:
     - role: "assistant stage manager"
       name: "Amy Jane London"
       person_id: "4380"
+    - role: "press representative"
+      name: "Phil Stevenson"
+      person_id: "89632"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "company manager"
+      name: "William Schneider"
+      person_id: "111462"
     - role: "Stage Manager"
       name: "Alan Anderson"
       person_id: "1747"
     - role: "Assistant Stage Manager"
       name: "Amy Jane London"
       person_id: "4380"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "William Schneider"
+      person_id: "111462"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Phil Stevenson"
+      person_id: "89632"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -635,13 +656,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Company Manager | William Schneider |
-| Press Representative | Phil Stevenson, William Fields |
 | Producer | The Playwrights' Company |
-| business manager | Victor Samrock |
-| company manager | William Schneider |
-| press representative | Phil Stevenson |
 | producer | Playwrights' Company |
 
 ## Stage Crew
@@ -649,8 +664,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Amy Jane London |
+| Business Manager | Victor Samrock |
+| Company Manager | William Schneider |
+| Press Representative | Phil Stevenson, William Fields |
 | Stage Manager | Alan Anderson |
 | assistant stage manager | Amy Jane London |
+| business manager | Victor Samrock |
+| company manager | William Schneider |
+| press representative | Phil Stevenson |
 | stage manager | Alan Anderson |
 
 ## Orchestra

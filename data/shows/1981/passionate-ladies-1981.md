@@ -78,12 +78,36 @@ people:
       name: "Andrea Shapiro"
       person_id: "4601"
   crew:
+    - role: "advertising"
+      name: "Betty Valdes"
+      person_id: "10836"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "assistant stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "general manager"
+      name: "Sherman Gross"
+      person_id: "99789"
     - role: "Assistant Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "General Manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
+    - role: "Advertising"
+      name: "Betty Valdes"
+      person_id: "10836"
+    - role: "Advertising"
+      name: "Interart"
+      person_id: "pbp-interart"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -208,23 +232,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Betty Valdes, Interart, Michael DeLuise |
 | Associate Producer | Andrea Shapiro |
-| General Manager | Sherman Gross |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Arthur Shafman, Shelly Maibaum |
-| advertising | Betty Valdes |
 | associate producer | Andrea Shapiro |
-| general manager | Sherman Gross |
-| general press representative | Jeffrey Richards Associates |
 | producer | Arthur Shafman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Betty Valdes, Interart, Michael DeLuise |
 | Assistant Stage Manager | John Handy |
+| General Manager | Sherman Gross |
+| General Press Representative | Jeffrey Richards Associates |
+| advertising | Betty Valdes |
 | assistant stage manager | John Handy |
+| general manager | Sherman Gross |
+| general press representative | Jeffrey Richards Associates |
 
 ## Orchestra
 

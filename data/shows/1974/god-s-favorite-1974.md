@@ -247,15 +247,60 @@ people:
       name: "Eugene V Wolsk"
       person_id: "32461"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Bud Westman"
+      person_id: "13392"
+    - role: "assistant general manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "company manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "assistant press representative"
+      name: "Nini Finkelstein"
+      person_id: "84999"
     - role: "stage manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "casting"
+      name: "Shirley Rich"
+      person_id: "99948"
     - role: "Production Stage Manager"
       name: "Tom Porter"
       person_id: "105566"
     - role: "Stage Manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "Casting"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Assistant General Manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
+    - role: "Company Manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "General Press Representative"
+      name: "Solters / Sabinson / Roskin Inc."
+      person_id: "pbp-solterssabinsonroskininc"
+    - role: "Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "Press"
+      name: "Bud Westman"
+      person_id: "13392"
+    - role: "Assistant Press Representative"
+      name: "Nini Finkelstein"
+      person_id: "84999"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -448,6 +493,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Emanuel Azenberg, Eugene V Wolsk |
+| producer | Eugene V Wolsk |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Assistant General Manager | Douglas C Baker |
 | Assistant Press Representative | Nini Finkelstein |
 | Casting | Shirley Rich |
@@ -456,7 +508,8 @@ No music credits recorded.
 | General Press Representative | Solters / Sabinson / Roskin Inc. |
 | Press | Bud Westman |
 | Press Representative | Milly Schoenbaum |
-| Producer | Emanuel Azenberg, Eugene V Wolsk |
+| Production Stage Manager | Tom Porter |
+| Stage Manager | Philip Cusack |
 | assistant general manager | Douglas C Baker |
 | assistant press representative | Nini Finkelstein |
 | casting | Shirley Rich |
@@ -464,14 +517,6 @@ No music credits recorded.
 | general manager | Jose Véga |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Bud Westman |
-| producer | Eugene V Wolsk |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Tom Porter |
-| Stage Manager | Philip Cusack |
 | stage manager | Philip Cusack |
 
 ## Orchestra

@@ -190,6 +190,15 @@ people:
     - role: "production stage manager"
       name: "Dan O'Neil"
       person_id: "20718"
+    - role: "press representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
+    - role: "business manager"
+      name: "Howard Schnebbe"
+      person_id: "47530"
+    - role: "company manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
     - role: "Production Stage Manager"
       name: "Dan O'Neil"
       person_id: "20718"
@@ -199,6 +208,15 @@ people:
     - role: "Stage Manager"
       name: "Allen Crane"
       person_id: "3753"
+    - role: "Business Manager"
+      name: "Howard Schnebbe"
+      person_id: "47530"
+    - role: "Company Manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
+    - role: "Press"
+      name: "Howard S Benedict"
+      person_id: "47526"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -346,21 +364,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Howard Schnebbe |
-| Company Manager | Lawrence Farrell |
-| Press | Howard S Benedict |
 | Producer | John C Wilson |
-| business manager | Howard Schnebbe |
-| company manager | Lawrence Farrell |
-| press representative | Howard S Benedict |
 | producer | John C Wilson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Howard Schnebbe |
+| Company Manager | Lawrence Farrell |
+| Press | Howard S Benedict |
 | Production Stage Manager | Dan O'Neil |
 | Stage Manager | Allen Crane, Ward Bishop |
+| business manager | Howard Schnebbe |
+| company manager | Lawrence Farrell |
+| press representative | Howard S Benedict |
 | production stage manager | Dan O'Neil |
 | stage manager | Allen Crane |
 

@@ -713,12 +713,33 @@ people:
       name: "Edwin W Schloss"
       person_id: "28604"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "associate company manager"
+      name: "Elie Landau"
+      person_id: "29318"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
     - role: "assistant stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "company manager"
+      name: "Ron Gubin"
+      person_id: "95629"
     - role: "stage manager"
       name: "Àra Marx"
       person_id: "112673"
@@ -731,9 +752,54 @@ people:
     - role: "Assistant Stage Manager"
       name: "Elaine Bayless"
       person_id: "pbp-elainebayless"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "General Manager"
+      name: "Wendy Orshan"
+      person_id: "109704"
+    - role: "General Manager"
+      name: "Jeffrey M Wilson"
+      person_id: "54328"
+    - role: "Company Manager"
+      name: "Ron Gubin"
+      person_id: "95629"
+    - role: "Associate Company Manager"
+      name: "Elie Landau"
+      person_id: "29318"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Assistant Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Press Associate"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
   orchestra:
     - instrument: "trombone"
       performer: "Bruce Eidem"
@@ -2244,9 +2310,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Elie Landau |
 | Associate Producer | Edwin W Schloss, Richard Godwin |
+| Producer | Roger Berlind, Roger Horchow |
+| associate producer | Edwin W Schloss |
+| producer | Roger Horchow |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Stage Manager | Elaine Bayless, Pat Sosnow |
+| Associate Company Manager | Elie Landau |
 | Casting | Johnson Liff Associates |
 | Company Manager | Bruce Klinger, Ron Gubin |
 | General Manager | 101 Productions, Ltd., Jeffrey M Wilson, Wendy Orshan |
@@ -2254,25 +2329,16 @@ No guest appearances recorded.
 | Marketing | TMG - The Marketing Group |
 | Press Associate | Amy Jacobs, Juliana Hannett |
 | Press Representative | Amy Jacobs, Chris Boneau, Matt Polk |
-| Producer | Roger Berlind, Roger Horchow |
+| Production Manager | Arthur P Siccardi |
+| Stage Manager | Àra Marx |
+| assistant stage manager | Pat Sosnow |
 | associate company manager | Elie Landau |
-| associate producer | Edwin W Schloss |
 | casting | Johnson Liff Associates |
 | company manager | Ron Gubin |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Amy Jacobs |
 | press representative | Boneau  Bryan Brown |
-| producer | Roger Horchow |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Elaine Bayless, Pat Sosnow |
-| Production Manager | Arthur P Siccardi |
-| Stage Manager | Àra Marx |
-| assistant stage manager | Pat Sosnow |
 | production manager | Arthur Siccardi |
 | stage manager | Àra Marx |
 

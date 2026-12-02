@@ -186,6 +186,15 @@ people:
       name: "Richard W Krakauer"
       person_id: "93230"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "company manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
@@ -195,6 +204,21 @@ people:
     - role: "Stage Manager"
       name: "William Callan"
       person_id: "110349"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Press Representative"
+      name: "Robert E Feinberg"
+      person_id: "94021"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -343,13 +367,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward Choate |
-| General Manager | Herman Bernstein |
-| Press Representative | Ben Kornzweig, Karl N Bernstein, Robert E Feinberg |
 | Producer | Richard W Krakauer |
-| company manager | Edward Choate |
-| general manager | Herman Bernstein |
-| press representative | Ben Kornzweig |
 | producer | Richard W Krakauer |
 | producer (in association with) | Louis D'Almeida |
 
@@ -357,8 +375,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward Choate |
+| General Manager | Herman Bernstein |
+| Press Representative | Ben Kornzweig, Karl N Bernstein, Robert E Feinberg |
 | Production Stage Manager | Herman Shapiro |
 | Stage Manager | William Callan |
+| company manager | Edward Choate |
+| general manager | Herman Bernstein |
+| press representative | Ben Kornzweig |
 | stage manager | Herman Shapiro |
 
 ## Orchestra

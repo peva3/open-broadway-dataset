@@ -271,9 +271,15 @@ people:
       name: "Gene Persson"
       person_id: "38016"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "company manager"
+      name: "Amy Beth Jacobs"
+      person_id: "4337"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -283,6 +289,15 @@ people:
     - role: "assistant stage manager"
       name: "Doan MacKenzie"
       person_id: "23683"
+    - role: "press associate"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "marketing"
+      name: "The Richards Group"
+      person_id: "103895"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -295,6 +310,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Doan MacKenzie"
       person_id: "23683"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Nina Lannan"
+      person_id: "84947"
+    - role: "Company Manager"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "reeds"
       performer: "Christine MacDonnell"
@@ -824,19 +869,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Jay Binder |
-| Company Manager | Amy Jacobs |
-| General Manager | Nina Lannan |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Marketing | The Nancy Richards Group |
-| Press Representative | Don Summa, Jim Byk, Richard Kornberg, Rick Miramontez |
 | Producer | Arthur Whitelaw, Fox Theatricals, Gene Persson, Jerry Frankel, Michael Leavitt |
-| casting | Jay Binder |
-| company manager | Amy Beth Jacobs |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | The Richards Group |
-| press associate | Don Summa |
 | producer | Arthur Whitelaw |
 | producer (in association with) | Larry Payton |
 
@@ -844,12 +877,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Doan MacKenzie |
+| Casting | Jay Binder |
+| Company Manager | Amy Jacobs |
+| General Manager | Nina Lannan |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | The Nancy Richards Group |
+| Press Representative | Don Summa, Jim Byk, Richard Kornberg, Rick Miramontez |
 | Production Manager | Arthur P Siccardi |
 | Production Stage Manager | James Harker |
 | Stage Manager | Allison Sommers |
 | assistant production manager | Christopher C Smith |
 | assistant stage manager | Doan MacKenzie |
+| casting | Jay Binder |
+| company manager | Amy Beth Jacobs |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | The Richards Group |
+| press associate | Don Summa |
 | production manager | Arthur Siccardi |
 | stage manager | Allison Sommers |
 

@@ -265,9 +265,18 @@ people:
     - role: "stage manager"
       name: "Jason Travis"
       person_id: "53203"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "press representative"
+      name: "Louise Ment"
+      person_id: "69553"
     - role: "production stage manager"
       name: "Martha Knight"
       person_id: "75109"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
     - role: "Production Stage Manager"
       name: "Martha Knight"
       person_id: "75109"
@@ -277,6 +286,27 @@ people:
     - role: "Stage Manager"
       name: "G Dean"
       person_id: "37291"
+    - role: "Casting"
+      name: "Erlinda Zetlin"
+      person_id: "31407"
+    - role: "General Manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -608,17 +638,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, Matthew Serino, The Blaine Thompson Agency |
 | Associate to the Producer | Sidney Annis |
-| Casting | Erlinda Zetlin |
-| General Manager | Jose Véga, Malcolm Allen |
-| Press Representative | Louise Weiner Ment |
 | Producer | Jeff Britton |
-| advertising | Matthew Serino |
 | assistant to the producer | Erlinda Zetlin |
 | associate to the producer | Sidney Annis |
-| general manager | Jose Véga |
-| press representative | Louise Ment |
 | producer | Jeff Britton |
 | producer (in association with) | Inc. Sagittarius Productions |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -627,9 +650,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, Matthew Serino, The Blaine Thompson Agency |
+| Casting | Erlinda Zetlin |
+| General Manager | Jose Véga, Malcolm Allen |
+| Press Representative | Louise Weiner Ment |
 | Production Stage Manager | Martha Knight |
 | Stage Manager | G Dean, Jason Travis |
+| advertising | Matthew Serino |
 | assistant stage manager | G Dean |
+| general manager | Jose Véga |
+| press representative | Louise Ment |
 | production stage manager | Martha Knight |
 | stage manager | Jason Travis |
 

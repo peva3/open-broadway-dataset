@@ -327,18 +327,78 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Bryce McDonald"
       person_id: "13334"
+    - role: "company manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "casting (additional)"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "casting (original)"
+      name: "Melcap Casting"
+      person_id: "78067"
+    - role: "general manager"
+      name: "Rebecca Habel"
+      person_id: "91870"
     - role: "production stage manager"
       name: "Richard C Rauscher"
       person_id: "92569"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "interactive marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "roundabout general manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Production Stage Manager"
       name: "Richard Rauscher"
       person_id: "93074"
     - role: "Stage Manager"
       name: "Bryce McDonald"
       person_id: "13334"
+    - role: "Original Casting"
+      name: "Melcap Casting"
+      person_id: "78067"
+    - role: "Additional Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "Rebecca Habel"
+      person_id: "91870"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Carly DiFulvio Allen"
+      person_id: "pbp-carlydifulvioallen"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Stage Manager"
       name: "Francesca Russell"
       person_id: "34916"
@@ -776,6 +836,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | Second Stage Theater |
+| Producer | Roundabout Theatre Company |
+| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Additional Casting | Jim Carnahan |
 | Advertising | SpotCo |
 | Company Manager | Carly DiFulvio Allen |
@@ -783,10 +852,10 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Original Casting | Melcap Casting |
-| Original Producer | Second Stage Theater |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
-| Producer | Roundabout Theatre Company |
+| Production Stage Manager | Richard Rauscher |
 | Roundabout General Manager | Sydney Beers |
+| Stage Manager | Bryce McDonald, Francesca Russell |
 | advertising | Inc. Spotco |
 | casting (additional) | Jim Carnahan C.S.A. |
 | casting (original) | Melcap Casting |
@@ -794,18 +863,9 @@ No guest appearances recorded.
 | general manager | Rebecca Habel |
 | general press representative | Boneau  Bryan Brown |
 | interactive marketing | Situation Interactive |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| roundabout general manager | Sydney Beers |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Richard Rauscher |
-| Stage Manager | Bryce McDonald, Francesca Russell |
 | production manager | Aurora Productions |
 | production stage manager | Richard C Rauscher |
+| roundabout general manager | Sydney Beers |
 | stage manager | Bryce McDonald |
 
 ## Orchestra

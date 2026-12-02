@@ -276,12 +276,45 @@ people:
       name: "Just+For+Laughs+Theatricals"
       person_id: "61553"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "casting"
+      name: "Anne McNulty CDG"
+      person_id: "5873"
     - role: "Production Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
     - role: "Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "U.K. Casting"
+      name: "Anne McNulty"
+      person_id: "5872"
+    - role: "U.S. Casting Consultant"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Company Manager"
+      name: "Thom Clay"
+      person_id: "104303"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing and Interactive"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -717,26 +750,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Just+For+Laughs+Theatricals |
-| Company Manager | Thom Clay |
-| General Press Representative | Aperture Public Relations |
-| Marketing and Interactive | Serino Coyne |
-| Press Representative | Adrian Bryan Brown, Christine Olver, Jim Byk |
 | Producer | Arielle Tepper, L.T.D. Productions, Martin McCallum, Michael Grandage Company, Scott M. Delman, Stacey Mindich, Starry Night Entertainment, Stephanie P McClelland, The Shubert Organization, Zeilinger Productions |
-| U.K. Casting | Anne McNulty |
-| U.S. Casting Consultant | Telsey + Company |
 | associate producer | Just+For+Laughs+Theatricals |
-| casting | Anne McNulty CDG |
-| general manager | Ltd. 101 Productions |
 | producer | Zeilinger Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Thom Clay |
+| General Press Representative | Aperture Public Relations |
+| Marketing and Interactive | Serino Coyne |
+| Press Representative | Adrian Bryan Brown, Christine Olver, Jim Byk |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Lisa Buxbaum |
+| U.K. Casting | Anne McNulty |
+| U.S. Casting Consultant | Telsey + Company |
+| casting | Anne McNulty CDG |
+| general manager | Ltd. 101 Productions |
 
 ## Orchestra
 

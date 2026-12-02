@@ -132,18 +132,36 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Clarence Sims II"
       person_id: "18655"
     - role: "production stage manager"
       name: "Howard Kolins"
       person_id: "47455"
+    - role: "company manager"
+      name: "Mark Johnson"
+      person_id: "74677"
+    - role: "general manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
     - role: "Production Stage Manager"
       name: "Howard Kolins"
       person_id: "47455"
     - role: "Assistant Stage Manager"
       name: "Clarence Sims II"
       person_id: "18655"
+    - role: "General Manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "Company Manager"
+      name: "Mark Johnson"
+      person_id: "74677"
+    - role: "General Press Representative"
+      name: "Susan Bloch &amp; Company"
+      person_id: "pbp-susanblochampcompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -367,13 +385,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Mark Johnson |
-| General Manager | Paul B Berkowsky |
-| General Press Representative | Susan Bloch &amp; Company |
 | Producer | Roundabout Theatre Company |
-| company manager | Mark Johnson |
-| general manager | Paul B Berkowsky |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -381,8 +393,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Clarence Sims II |
+| Company Manager | Mark Johnson |
+| General Manager | Paul B Berkowsky |
+| General Press Representative | Susan Bloch &amp; Company |
 | Production Stage Manager | Howard Kolins |
 | assistant stage manager | Clarence Sims II |
+| company manager | Mark Johnson |
+| general manager | Paul B Berkowsky |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Howard Kolins |
 
 ## Orchestra

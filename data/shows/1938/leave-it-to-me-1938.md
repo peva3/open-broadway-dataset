@@ -806,12 +806,33 @@ people:
       name: "Vinton Freedley"
       person_id: "107518"
   crew:
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "stage manager"
       name: "James W Carr"
       person_id: "52254"
+    - role: "business manager"
+      name: "John Yorke"
+      person_id: "58876"
+    - role: "press representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
     - role: "Stage Manager"
       name: "James W Carr"
       person_id: "52254"
+    - role: "Business Manager"
+      name: "John Yorke"
+      person_id: "58876"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1074,19 +1095,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Business Manager | John Yorke |
-| Press Representative | Karl N Bernstein |
 | Producer | Vinton Freedley |
-| advertising | Fred Golden |
-| business manager | John Yorke |
-| press representative | Karl N Bernstein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Business Manager | John Yorke |
+| Press Representative | Karl N Bernstein |
 | Stage Manager | James W Carr |
+| advertising | Fred Golden |
+| business manager | John Yorke |
+| press representative | Karl N Bernstein |
 | stage manager | James W Carr |
 
 ## Orchestra

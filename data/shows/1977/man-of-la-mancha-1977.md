@@ -343,9 +343,15 @@ people:
       name: "Eugene V Wolsk"
       person_id: "32461"
   crew:
+    - role: "company manager"
+      name: "Chuck Eisler"
+      person_id: "18213"
     - role: "stage manager"
       name: "Gregory Allen Hirsch"
       person_id: "41946"
+    - role: "national press representative"
+      name: "John A Prescott"
+      person_id: "56726"
     - role: "assistant stage manager"
       name: "Kay Vance"
       person_id: "62898"
@@ -361,6 +367,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kay Vance"
       person_id: "62898"
+    - role: "Casting Assistant"
+      name: "Kay Vance"
+      person_id: "62898"
+    - role: "Company Manager"
+      name: "Charles Eisler"
+      person_id: "pbp-charleseisler"
+    - role: "National Press Representative"
+      name: "John A Prescott"
+      person_id: "56726"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra:
     - instrument: "guitarist"
       performer: "Robin Polseno"
@@ -559,23 +577,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Casting Assistant | Kay Vance |
-| Company Manager | Charles Eisler |
-| National Press Representative | John A Prescott |
 | Producer | Eugene V Wolsk |
-| company manager | Chuck Eisler |
-| national press representative | John A Prescott |
 | producer | Eugene V Wolsk |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Kay Vance |
+| Casting Assistant | Kay Vance |
+| Company Manager | Charles Eisler |
+| National Press Representative | John A Prescott |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Gregory Allen Hirsch |
 | assistant stage manager | Kay Vance |
+| company manager | Chuck Eisler |
+| national press representative | John A Prescott |
 | production stage manager | Patrick Horrigan |
 | stage manager | Gregory Allen Hirsch |
 

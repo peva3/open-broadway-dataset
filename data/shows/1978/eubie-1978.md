@@ -386,12 +386,24 @@ people:
     - role: "stage manager"
       name: "Harrison Avery"
       person_id: "43666"
+    - role: "press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "company manager"
+      name: "Sheila R Phillips"
+      person_id: "99651"
+    - role: "Press Representative"
+      name: "Francine L Trevens"
+      person_id: "34945"
     - role: "Production Stage Manager"
       name: "Donald Christy"
       person_id: "24202"
     - role: "Stage Manager"
       name: "Harrison Avery"
       person_id: "43666"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
   orchestra:
     - instrument: "trombone"
       performer: "Arthur Hamilton"
@@ -792,11 +804,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | James Reese Europe, John N. Hart Jr. |
-| Press Representative | Francine L Trevens, Max Eisen |
 | Producer | Ashton Springer |
 | associate producer | John N. Hart Jr. |
-| company manager | Sheila R Phillips |
-| press representative | Max Eisen |
 | producer | Ashton Springer |
 | producer (in association with) | Frank C Pierson |
 
@@ -804,8 +813,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Francine L Trevens, Max Eisen |
 | Production Stage Manager | Donald Christy |
 | Stage Manager | Harrison Avery |
+| company manager | Sheila R Phillips |
+| press representative | Max Eisen |
 | production stage manager | Donald Christy |
 | stage manager | Harrison Avery |
 

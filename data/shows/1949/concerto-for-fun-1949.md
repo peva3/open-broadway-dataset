@@ -53,7 +53,16 @@ people:
     - role: "Producer"
       name: "Henry L Scott"
       person_id: "46223"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Louis Kalisky"
+      person_id: "pbp-louiskalisky"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -97,7 +106,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -174,13 +182,14 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Louis Kalisky |
-| Press Representative | Frank Goodman, Richard Maney |
 | Producer | Henry L Scott |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Louis Kalisky |
+| Press Representative | Frank Goodman, Richard Maney |
 
 ## Orchestra
 
@@ -214,7 +223,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

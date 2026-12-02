@@ -243,18 +243,54 @@ people:
       name: "Hildy Parks"
       person_id: "47057"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
     - role: "stage manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "company manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
     - role: "Stage Manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Company Manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "Associate Company Manager"
+      name: "Jessica R Jenen"
+      person_id: "55198"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -427,29 +463,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Associate Company Manager | Jessica R Jenen |
 | Associate Producer | Hildy Parks |
-| Casting | Meg Simon |
-| Company Manager | Kathy Lowe |
-| General Manager | Marvin A. Krauss Associates |
-| General Press Representative | Merle Debuskey |
-| Marketing | Leanne Schanzer Promotions |
 | Producer | Alexander H Cohen, Max Cooper |
-| advertising | Grey Entertainment & Media |
 | associate producer | Hildy Parks |
-| casting | Meg Simon |
-| company manager | Kathy Lowe |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Merle Debuskey |
 | producer | Max Cooper |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Company Manager | Jessica R Jenen |
+| Casting | Meg Simon |
+| Company Manager | Kathy Lowe |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Merle Debuskey |
+| Marketing | Leanne Schanzer Promotions |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Ira Mont |
+| advertising | Grey Entertainment & Media |
+| casting | Meg Simon |
+| company manager | Kathy Lowe |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Merle Debuskey |
 | production stage manager | Bob Borod |
 | stage manager | Ira Mont |
 

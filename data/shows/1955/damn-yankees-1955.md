@@ -634,12 +634,24 @@ people:
       name: "The Old Globe Theatre"
       person_id: "pbp-theoldglobetheatre"
   crew:
+    - role: "casting"
+      name: "Betty Wharton"
+      person_id: "10857"
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
     - role: "stage manager"
       name: "Dan Sattler"
       person_id: "20740"
     - role: "master carpenter"
       name: "Fred Feller"
       person_id: "36397"
+    - role: "press representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
+    - role: "company manager"
+      name: "Richard Horner"
+      person_id: "92828"
     - role: "Stage Manager"
       name: "James Hammerstein"
       person_id: "51616"
@@ -649,6 +661,27 @@ people:
     - role: "Stage Manager"
       name: "Robert Evans"
       person_id: "94070"
+    - role: "Casting"
+      name: "Judith Abbott"
+      person_id: "60666"
+    - role: "Casting"
+      name: "Betty Wharton"
+      person_id: "10857"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Company Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Press Representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
+    - role: "Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1053,17 +1086,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Betty Wharton, Judith Abbott |
-| Company Manager | Richard Horner |
-| General Manager | Carl Fisher |
 | Original Producer | The Old Globe Theatre |
-| Press Representative | Howard Newman, Reuben Rabinovitch |
 | Producer | Frederick Brisson, Harold Prince, Robert E Griffith |
-| casting | Betty Wharton |
-| company manager | Richard Horner |
-| general manager | Carl Fisher |
-| press representative | Reuben Rabinovitch |
 | producer | Harold S Prince |
 | producer (in association with) | Albert B Taylor |
 
@@ -1071,8 +1095,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Betty Wharton, Judith Abbott |
+| Company Manager | Richard Horner |
+| General Manager | Carl Fisher |
+| Press Representative | Howard Newman, Reuben Rabinovitch |
 | Stage Manager | Fred Hearn, James Hammerstein, Robert Evans |
+| casting | Betty Wharton |
+| company manager | Richard Horner |
+| general manager | Carl Fisher |
 | master carpenter | Fred Feller |
+| press representative | Reuben Rabinovitch |
 | stage manager | Dan Sattler |
 
 ## Orchestra

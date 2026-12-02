@@ -156,6 +156,15 @@ people:
     - role: "Production Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "General Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "General Press Representative"
+      name: "Richard O'Brien"
+      person_id: "93015"
+    - role: "General Press Representative"
+      name: "Jane Friedman"
+      person_id: "pbp-janefriedman"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -291,7 +300,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Max L. Raab |
-| General Press Representative | Dorothy Ross, Jane Friedman, Richard O'Brien |
 | Producer | Si Litvinoff |
 | producer | Si Litvinoff |
 | producer (by arrangement with) | Michael Codron |
@@ -301,6 +309,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Dorothy Ross, Jane Friedman, Richard O'Brien |
 | Production Stage Manager | Randall Brooks |
 | production stage manager | Randall Brooks |
 

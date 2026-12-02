@@ -226,9 +226,27 @@ people:
       name: "Joan Finkelstein"
       person_id: "55902"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "marketing"
+      name: "Inc. Fourfront"
+      person_id: "34472"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "company manager"
+      name: "Steven Chaikelson"
+      person_id: "101637"
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
@@ -238,6 +256,30 @@ people:
     - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "Robert Cole Productions, Inc."
+      person_id: "pbp-robertcoleproductionsinc"
+    - role: "Company Manager"
+      name: "Nick Kaledin"
+      person_id: "84676"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Roger Bean"
+      person_id: "pbp-rogerbean"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Marketing"
+      name: "FourFront, Inc."
+      person_id: "pbp-fourfrontinc"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -552,22 +594,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
 | Associate Producer | Joan Finkelstein, Neil J. Colvin, Orpheum Theatre, Robert Cole, The Goodman Theatre |
-| Casting | Telsey + Company |
-| Company Manager | Nick Kaledin |
-| General Manager | Robert Cole Productions, Inc. |
-| General Press Representative | Jeffrey Richards Associates |
-| Marketing | FourFront, Inc. |
-| Press Representative | Irene Gandy, Roger Bean |
 | Producer | Anita Waxman, David Richenthal, Jujamcyn Theaters |
-| advertising | Grey Entertainment & Media |
 | associate producer | Joan Levy Finkelstein |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Steven Chaikelson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Inc. Fourfront |
-| press representative | Jeffrey Richards Associates |
 | producer | Anita Waxman |
 | producer (in association with) | "i" Robert Cole |
 
@@ -575,8 +604,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Casting | Telsey + Company |
+| Company Manager | Nick Kaledin |
+| General Manager | Robert Cole Productions, Inc. |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing | FourFront, Inc. |
+| Press Representative | Irene Gandy, Roger Bean |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | John Handy |
+| advertising | Grey Entertainment & Media |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Steven Chaikelson |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Inc. Fourfront |
+| press representative | Jeffrey Richards Associates |
 | production stage manager | Susie Cordon |
 | stage manager | John Handy |
 

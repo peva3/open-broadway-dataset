@@ -229,18 +229,51 @@ people:
       name: "Norman E Rothstein"
       person_id: "85396"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting consultant"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ellen Zeisler"
+      person_id: "30029"
     - role: "stage manager"
       name: "Jack Gianino"
       person_id: "50267"
     - role: "production stage manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "company manager"
+      name: "Julie Crosby"
+      person_id: "61159"
     - role: "Production Stage Manager"
       name: "Joe Lorden"
       person_id: "56387"
     - role: "Stage Manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "General Manager"
+      name: "Norman Rothstein &amp; Associates, Inc."
+      person_id: "pbp-normanrothsteinampassociatesinc"
+    - role: "Company Manager"
+      name: "Julie Crosby"
+      person_id: "61159"
+    - role: "General Press Representative"
+      name: "Kevin P McAnarney"
+      person_id: "63696"
+    - role: "General Press Representative"
+      name: "Susan Bloch &amp; Company"
+      person_id: "pbp-susanblochampcompany"
+    - role: "General Press Representative"
+      name: "Ellen Zeisler"
+      person_id: "30029"
+    - role: "Advertising"
+      name: "Nappi / Eliran Advertising, Ltd."
+      person_id: "pbp-nappieliranadvertisingltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -405,18 +438,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran Advertising, Ltd. |
-| Company Manager | Julie Crosby |
 | Executive Producer | Norman E Rothstein |
-| General Manager | Norman Rothstein &amp; Associates, Inc. |
-| General Press Representative | Ellen Zeisler, Kevin P McAnarney, Susan Bloch &amp; Company |
 | Producer | Mel Howard |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Julie Crosby |
 | executive producer | Norman E Rothstein |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ellen Zeisler |
 | producer | Mel Howard |
 | producer (in association with) | Jean D Weill |
 
@@ -424,8 +448,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Company Manager | Julie Crosby |
+| General Manager | Norman Rothstein &amp; Associates, Inc. |
+| General Press Representative | Ellen Zeisler, Kevin P McAnarney, Susan Bloch &amp; Company |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Julie Crosby |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ellen Zeisler |
 | production stage manager | Joe Lorden |
 | stage manager | Jack Gianino |
 

@@ -472,6 +472,15 @@ people:
       name: "Taylor Tranfaglia"
       person_id: "pbp-taylortranfaglia"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "Casting"
+      name: "Kristian Charbonier"
+      person_id: "pbp-kristiancharbonier"
     - role: "Production Stage Manager"
       name: "Matthew Lacey"
       person_id: "76722"
@@ -487,6 +496,54 @@ people:
     - role: "Production Props"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "General Manager"
+      name: "TT Partners"
+      person_id: "pbp-ttpartners"
+    - role: "Assistant General Manager"
+      name: "Vivian Yining Cao"
+      person_id: "pbp-vivianyiningcao"
+    - role: "Company Manager"
+      name: "Carrie Jablansky"
+      person_id: "pbp-carriejablansky"
+    - role: "Assistant Company Manager"
+      name: "Abri Berg"
+      person_id: "pbp-abriberg"
+    - role: "General Press Representative"
+      name: "Rubenstein"
+      person_id: "pbp-rubenstein"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Nicole Suder"
+      person_id: "pbp-nicolesuder"
+    - role: "Press Representative"
+      name: "Nicole Abbattista"
+      person_id: "pbp-nicoleabbattista"
+    - role: "Press Representative"
+      name: "Sabrina Blandon"
+      person_id: "pbp-sabrinablandon"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
+    - role: "Associate General Manager"
+      name: "Vivian Yining Cao"
+      person_id: "pbp-vivianyiningcao"
+    - role: "Press Representative"
+      name: "Olivia Mink"
+      person_id: "pbp-oliviamink"
+    - role: "Press Representative"
+      name: "Nicholas Buchholz"
+      person_id: "pbp-nicholasbuchholz"
+    - role: "Press Representative"
+      name: "Kate Maniuszko"
+      person_id: "pbp-katemaniuszko"
+    - role: "Influencer Marketing"
+      name: "Our Time Influence"
+      person_id: "pbp-ourtimeinfluence"
   orchestra:
     - instrument: "Keyboard"
       performer: "Steven Malone"
@@ -1410,26 +1467,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Abri Berg |
-| Assistant General Manager | Vivian Yining Cao |
-| Associate General Manager | Vivian Yining Cao |
 | Associate Producer | Hannah Rowen, Taylor Tranfaglia |
-| Casting | Bernard Telsey, Kristian Charbonier, The Telsey Office |
 | Co-Producer | Andrew Singer, Apple TV, Broadway Video, Charles D. Urstadt, Cinco Paul, Donnelly Harris/Roth-Manella Productions, JMB Collective/Jillian Robbins, James L Nederlander, Jamie deRoy/TT Partners, Jeffrey Finn, John Gore Organization, Leah Bergoffen/Andrew Paradis, Marc David Levine/Jack Sullivan, Marylee Fairbanks, Melissa &amp; Bradford Coolidge, Sams Entertainment, Theatrical Rights Worldwide, Universal Theatrical Group, Wendy Bingham Cox &amp; Jodi Oh, Willette Klausner/Kolson-Prisand |
-| Company Manager | Carrie Jablansky |
-| Digital Marketing | SINE Digital |
-| General Manager | TT Partners |
-| General Press Representative | Rubenstein |
-| Influencer Marketing | Our Time Influence |
-| Press Representative | Amy Jacobs, Kate Maniuszko, Nicholas Buchholz, Nicole Abbattista, Nicole Suder, Olivia Mink, Sabrina Blandon |
 | Producer | Caroline Maroney, Lorne Michaels, Micah Frank, No Guarantees Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Abri Berg |
+| Assistant General Manager | Vivian Yining Cao |
 | Assistant Stage Manager | Michael Domue |
+| Associate General Manager | Vivian Yining Cao |
+| Casting | Bernard Telsey, Kristian Charbonier, The Telsey Office |
+| Company Manager | Carrie Jablansky |
+| Digital Marketing | SINE Digital |
+| General Manager | TT Partners |
+| General Press Representative | Rubenstein |
+| Influencer Marketing | Our Time Influence |
+| Press Representative | Amy Jacobs, Kate Maniuszko, Nicholas Buchholz, Nicole Abbattista, Nicole Suder, Olivia Mink, Sabrina Blandon |
 | Production Props | Buist Bickley |
 | Production Stage Manager | Matthew Lacey |
 | Rehearsal Stage Manager | Rodrigo Herrera |

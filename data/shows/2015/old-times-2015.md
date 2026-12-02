@@ -212,6 +212,9 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "general manager"
+      name: "Denise Cooper"
+      person_id: "22954"
     - role: "Production Props"
       name: "Buist Bickley"
       person_id: "13458"
@@ -221,6 +224,24 @@ people:
     - role: "Stage Manager"
       name: "Janet Takami"
       person_id: "52955"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Carly DiFulvio Allen"
+      person_id: "pbp-carlydifulvioallen"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "General Manager, Roundabout Theatre Company"
+      name: "Sydney Beers"
+      person_id: "102516"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -436,13 +457,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Carrie Gardner, Jim Carnahan |
-| Company Manager | Carly DiFulvio Allen |
-| General Manager | Denise Cooper |
-| General Manager, Roundabout Theatre Company | Sydney Beers |
-| General Press Representative | Polk &amp; Co. |
 | Producer | Roundabout Theatre Company |
-| general manager | Denise Cooper |
 | producer | Roundabout Theatre Company |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 
@@ -450,9 +465,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Carrie Gardner, Jim Carnahan |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Denise Cooper |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
 | Production Props | Buist Bickley |
 | Production Stage Manager | Nevin Hedley |
 | Stage Manager | Janet Takami |
+| general manager | Denise Cooper |
 
 ## Orchestra
 

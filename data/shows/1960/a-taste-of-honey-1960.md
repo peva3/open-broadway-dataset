@@ -192,15 +192,30 @@ people:
       name: "David Merrick"
       person_id: "22057"
   crew:
+    - role: "company manager"
+      name: "A Gino Giglio"
+      person_id: "198"
+    - role: "press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "assistant stage manager"
       name: "James Stark"
       person_id: "52175"
     - role: "stage manager"
       name: "Kathleen A Sullivan"
       person_id: "62431"
+    - role: "casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - role: "Production Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
@@ -210,9 +225,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Stark"
       person_id: "52175"
+    - role: "Casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Gino Giglio"
+      person_id: "40644"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Stage Manager"
       name: "James Stark"
       person_id: "52175"
+    - role: "Company Manager"
+      name: "Arthur M Brilant"
+      person_id: "7159"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -405,17 +441,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Casting | Michael Shurtleff |
-| Company Manager | Arthur M Brilant, Gino Giglio |
-| General Manager | Jack Schlissel |
-| Press Representative | Bill Doll |
 | Producer | David Merrick |
-| advertising | Fred Golden |
-| casting | Michael Shurtleff |
-| company manager | A Gino Giglio |
-| general manager | Jack Schlissel |
-| press representative | Bill Doll |
 | producer | David Merrick |
 | producer (by arrangement with) | Ltd. Oscar Lewenstein |
 
@@ -423,10 +449,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | James Stark |
+| Casting | Michael Shurtleff |
+| Company Manager | Arthur M Brilant, Gino Giglio |
+| General Manager | Jack Schlissel |
+| Press Representative | Bill Doll |
 | Production Stage Manager | Del Hughes |
 | Stage Manager | James Stark, Kathleen A Sullivan |
+| advertising | Fred Golden |
 | assistant stage manager | James Stark |
+| casting | Michael Shurtleff |
+| company manager | A Gino Giglio |
+| general manager | Jack Schlissel |
+| press representative | Bill Doll |
 | production stage manager | Del Hughes |
 | stage manager | Kathleen A Sullivan |
 

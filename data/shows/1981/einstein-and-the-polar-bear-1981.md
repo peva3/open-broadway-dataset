@@ -197,18 +197,42 @@ people:
       name: "Hartford Stage"
       person_id: "pbp-hartfordstage"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "stage manager"
       name: "Bill McIntyre"
       person_id: "11208"
     - role: "production stage manager"
       name: "Frank Marino"
       person_id: "35723"
+    - role: "casting"
+      name: "Marilyn Szatmary"
+      person_id: "73884"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "Production Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
     - role: "Stage Manager"
       name: "Bill McIntyre"
       person_id: "11208"
+    - role: "Casting"
+      name: "Marilyn Szatmary"
+      person_id: "73884"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -348,16 +372,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Marilyn Szatmary |
-| General Manager | Max Allentuck |
-| General Press Representative | Bill Evans &amp; Associates |
 | Original Producer | Hartford Stage |
 | Producer | Emanuel Azenberg, Max Allentuck, Ron Dante, Tommy Valando, Warner Theatre Productions, Inc., Wayne M Rogers |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Marilyn Szatmary |
-| general manager | Max Allentuck |
-| general press representative | Bill Evans +Associates |
 | producer | Tommy Valando |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -365,8 +381,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Marilyn Szatmary |
+| General Manager | Max Allentuck |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Bill McIntyre |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Marilyn Szatmary |
+| general manager | Max Allentuck |
+| general press representative | Bill Evans +Associates |
 | production stage manager | Frank Marino |
 | stage manager | Bill McIntyre |
 

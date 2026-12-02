@@ -142,6 +142,15 @@ people:
     - role: "stage manager"
       name: "Herbert J Biberman"
       person_id: "46633"
+    - role: "assistant press representative"
+      name: "Mark Barron"
+      person_id: "74572"
+    - role: "press representative"
+      name: "Robert Sisk"
+      person_id: "94821"
+    - role: "business manager"
+      name: "Warren P Munsell"
+      person_id: "109542"
     - role: "Stage Manager"
       name: "Herbert Biberman"
       person_id: "46530"
@@ -151,6 +160,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rupert Carr"
       person_id: "pbp-rupertcarr"
+    - role: "Business Manager"
+      name: "Warren P Munsell"
+      person_id: "109542"
+    - role: "Press Representative"
+      name: "Robert Sisk"
+      person_id: "94821"
+    - role: "Assistant Press Representative"
+      name: "Mark Barron"
+      person_id: "74572"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -291,22 +309,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Mark Barron |
-| Business Manager | Warren P Munsell |
-| Press Representative | Robert Sisk |
 | Producer | The Theatre Guild |
-| assistant press representative | Mark Barron |
-| business manager | Warren P Munsell |
-| press representative | Robert Sisk |
 | producer | Guild |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Mark Barron |
 | Assistant Stage Manager | George Freedley, Rupert Carr |
+| Business Manager | Warren P Munsell |
+| Press Representative | Robert Sisk |
 | Stage Manager | Herbert Biberman |
+| assistant press representative | Mark Barron |
 | assistant stage manager | George Freedley |
+| business manager | Warren P Munsell |
+| press representative | Robert Sisk |
 | stage manager | Herbert J Biberman |
 
 ## Orchestra

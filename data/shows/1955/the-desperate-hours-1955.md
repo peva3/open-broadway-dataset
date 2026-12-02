@@ -188,12 +188,24 @@ people:
     - role: "production manager"
       name: "Clayre Ribner"
       person_id: "18920"
+    - role: "press associate"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "advertising representative"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "production stage manager"
       name: "Howard Whitfield"
       person_id: "47567"
     - role: "assistant stage manager"
       name: "Joe Bishop"
       person_id: "56238"
+    - role: "press representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
+    - role: "general manager"
+      name: "SM Handelsman"
+      person_id: "97709"
     - role: "stage manager"
       name: "William Weaver"
       person_id: "111687"
@@ -209,6 +221,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joe Bishop"
       person_id: "56238"
+    - role: "General Manager"
+      name: "Sam Handelsman"
+      person_id: "98100"
+    - role: "Press Representative"
+      name: "Marian Byram"
+      person_id: "pbp-marianbyram"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
+    - role: "Press Associate"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising Representative"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Company Manager"
+      name: "Joseph Cohne"
+      person_id: "59493"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -410,27 +440,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising Representative | Fred Golden |
-| Company Manager | Joseph Cohne |
-| General Manager | Sam Handelsman |
-| Press Associate | David Powers |
-| Press Representative | Marian Byram, Phyllis Perlman |
 | Producer | Howard Erskine, Joseph Hayes |
-| advertising representative | Fred Golden |
-| general manager | SM Handelsman |
-| press associate | David Powers |
-| press representative | Phyllis Perlman |
 | producer | Joseph Hayes |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Fred Golden |
 | Assistant Stage Manager | Joe Bishop |
+| Company Manager | Joseph Cohne |
+| General Manager | Sam Handelsman |
+| Press Associate | David Powers |
+| Press Representative | Marian Byram, Phyllis Perlman |
 | Production Manager | Clayre Ribner |
 | Production Stage Manager | Howard Whitfield |
 | Stage Manager | William Weaver |
+| advertising representative | Fred Golden |
 | assistant stage manager | Joe Bishop |
+| general manager | SM Handelsman |
+| press associate | David Powers |
+| press representative | Phyllis Perlman |
 | production manager | Clayre Ribner |
 | production stage manager | Howard Whitfield |
 | stage manager | William Weaver |

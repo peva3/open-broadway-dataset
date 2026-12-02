@@ -151,18 +151,42 @@ people:
       name: "Sagittarius Entertainment"
       person_id: "pbp-sagittariusentertainment"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "James Walsh"
+      person_id: "52272"
     - role: "production stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
     - role: "stage manager"
       name: "Maureen Sadusk"
       person_id: "77088"
+    - role: "press representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
     - role: "Production Stage Manager"
       name: "Marnel Sumner"
       person_id: "74908"
     - role: "Stage Manager"
       name: "Maureen Sadusk"
       person_id: "77088"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "General Press Representative"
+      name: "Michael Alpert Public Relations"
+      person_id: "pbp-michaelalpertpublicrelations"
+    - role: "Press Representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -297,23 +321,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| General Manager | James Walsh |
-| General Press Representative | Michael Alpert Public Relations |
-| Press Representative | Warren Knowlton |
 | Producer | Edgar Bronfman Jr., Sagittarius Entertainment |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | James Walsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Warren Knowlton |
 | producer | Edgar Bronfman Jr. |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | James Walsh |
+| General Press Representative | Michael Alpert Public Relations |
+| Press Representative | Warren Knowlton |
 | Production Stage Manager | Marnel Sumner |
 | Stage Manager | Maureen Sadusk |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | James Walsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Warren Knowlton |
 | production stage manager | Marnel Sumner |
 | stage manager | Maureen Sadusk |
 

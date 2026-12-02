@@ -193,9 +193,24 @@ people:
       name: "American Repertory Theater"
       person_id: "pbp-americanrepertorytheater"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "production stage manager"
       name: "Craig Jacobs"
       person_id: "19971"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "company manager"
+      name: "Linda Cohen"
+      person_id: "67729"
+    - role: "casting"
+      name: "Marilyn Szatmary"
+      person_id: "73884"
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -205,6 +220,21 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Casting"
+      name: "Marilyn Szatmary"
+      person_id: "73884"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Company Manager"
+      name: "Linda Cohen"
+      person_id: "67729"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -376,18 +406,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Marilyn Szatmary |
-| Company Manager | Linda Cohen |
-| General Manager | Jose Véga |
-| General Press Representative | Bill Evans &amp; Associates |
 | Original Producer | American Repertory Theater |
 | Producer | Emanuel Azenberg, Mike Nichols |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Marilyn Szatmary |
-| company manager | Linda Cohen |
-| general manager | Jose Véga |
-| general press representative | Bill Evans +Associates |
 | producer | Mike Nichols |
 | producer (in association with) | Wayne M Rogers |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -396,8 +416,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Marilyn Szatmary |
+| Company Manager | Linda Cohen |
+| General Manager | Jose Véga |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Craig Jacobs |
 | Stage Manager | Wayne Carson |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Marilyn Szatmary |
+| company manager | Linda Cohen |
+| general manager | Jose Véga |
+| general press representative | Bill Evans +Associates |
 | production stage manager | Craig Jacobs |
 | stage manager | Wayne Carson |
 

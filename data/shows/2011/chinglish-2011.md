@@ -354,18 +354,72 @@ people:
       name: "Michael Crea"
       person_id: "78554"
   crew:
+    - role: "general press representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "interactive marketing"
+      name: "Broadway's+Best+Shows"
+      person_id: "13043"
+    - role: "company manager"
+      name: "Elizabeth M Talmage"
+      person_id: "29664"
     - role: "stage manager"
       name: "Jillian M Oliver"
       person_id: "55426"
+    - role: "casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "online marketing"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "production stage manager"
       name: "Stephen M Kaus"
       person_id: "101330"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Stephen M Kaus"
       person_id: "101330"
     - role: "Stage Manager"
       name: "Jillian M Oliver"
       person_id: "55426"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "Casting"
+      name: "Adam Belcuore"
+      person_id: "pbp-adambelcuore"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Elizabeth M Talmadge"
+      person_id: "29663"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Ryan Hallett"
+      person_id: "pbp-ryanhallett"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -675,23 +729,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Assistant Producer | Michael Crea |
 | Associate Producer | Jeremy Scott Blaustein |
-| Casting | Adam Belcuore, Heidi Griffiths, Jordan Thaler, Telsey + Company |
-| Company Manager | Elizabeth M Talmadge |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | Jeffrey Richards Associates |
-| Press Representative | Alana Karpoff, Irene Gandy, Ryan Hallett |
 | Producer | Barry &amp; Carole Kaye, Cathy Chernoff, Chris Bensinger, Dasha Epstein, David &amp; Barbara Stoller, Heni Koenigsberg, Herbert Goldsmith, Hunter Arnold, JAM Theatricals, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Ken Davenport, Lily Fan, Marc Frankel, Mary Casey, Mary Lu Roffe, Matthew &amp; Joseph Deitch, Michael Filerman, Olympus Theatricals, Playful Productions, Ronald Frankel, Roy Gottlieb, The Broadway Consortium |
 | associate producer | Jeremy Scott Blaustein |
-| casting | Jordan Thaler |
-| company manager | Elizabeth M Talmage |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| general press representative | Alana Karpoff |
-| interactive marketing | Broadway's+Best+Shows |
-| online marketing | Inc. Serino Coyne |
 | producer | JAM Theatricals |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (originally premiered on june 18, 2011) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -700,8 +741,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Adam Belcuore, Heidi Griffiths, Jordan Thaler, Telsey + Company |
+| Company Manager | Elizabeth M Talmadge |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Alana Karpoff, Irene Gandy, Ryan Hallett |
 | Production Stage Manager | Stephen M Kaus |
 | Stage Manager | Jillian M Oliver |
+| casting | Jordan Thaler |
+| company manager | Elizabeth M Talmage |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| general press representative | Alana Karpoff |
+| interactive marketing | Broadway's+Best+Shows |
+| online marketing | Inc. Serino Coyne |
 | production stage manager | Stephen M Kaus |
 | stage manager | Jillian M Oliver |
 

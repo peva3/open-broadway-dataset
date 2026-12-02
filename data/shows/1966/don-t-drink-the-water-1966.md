@@ -342,9 +342,21 @@ people:
       name: "Samuel Liff"
       person_id: "98381"
   crew:
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "press representative"
+      name: "Jay Russell"
+      person_id: "53347"
     - role: "production manager"
       name: "Jim Stevenson"
       person_id: "55568"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "company manager"
+      name: "Richard Osorio"
+      person_id: "93028"
     - role: "Production Manager"
       name: "Ross Bowman"
       person_id: "96385"
@@ -357,12 +369,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Luke Andreas"
       person_id: "70160"
+    - role: "Company Manager"
+      name: "Richard Osorio"
+      person_id: "93028"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Jay Russell"
+      person_id: "53347"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Production Manager"
       name: "Jim Stevenson"
       person_id: "55568"
     - role: "Stage Manager"
       name: "John Hallow"
       person_id: "57641"
+    - role: "Company Manager"
+      name: "Martin Cohen"
+      person_id: "75233"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -548,17 +581,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Associate Producer | Samuel Liff |
-| Company Manager | Martin Cohen, Richard Osorio |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Jay Russell |
 | Producer | David Merrick |
-| advertising | Fred Golden |
 | associate producer | Samuel Liff |
-| company manager | Richard Osorio |
-| general press representative | Lee Solters |
-| press representative | Jay Russell |
 | producer | David Merrick |
 | producer (in association with) | Jack Rollins |
 
@@ -566,9 +591,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | John Hallow, Luke Andreas |
+| Company Manager | Martin Cohen, Richard Osorio |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Jay Russell |
 | Production Manager | Jim Stevenson, Ross Bowman |
 | Stage Manager | Jim Stevenson, John Hallow |
+| advertising | Fred Golden |
+| company manager | Richard Osorio |
+| general press representative | Lee Solters |
+| press representative | Jay Russell |
 | production manager | Jim Stevenson |
 
 ## Orchestra

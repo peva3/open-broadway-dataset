@@ -55,7 +55,13 @@ people:
     - role: "Original Producer"
       name: "New Zealand Maori Co., Ltd"
       person_id: "pbp-newzealandmaoricoltd"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -101,7 +107,6 @@ gaps:
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -175,15 +180,16 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | New Zealand Maori Co., Ltd |
-| Press Representative | Karl N Bernstein |
 | Producer | Irving Sudrow |
-| press representative | Karl Bernstein |
 | producer | Irving Sudrow |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Karl N Bernstein |
+| press representative | Karl Bernstein |
 
 ## Orchestra
 
@@ -217,7 +223,6 @@ No plot summary recorded.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

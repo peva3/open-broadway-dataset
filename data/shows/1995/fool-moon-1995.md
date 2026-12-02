@@ -123,6 +123,18 @@ people:
       name: "Dori Berinstein"
       person_id: "pbp-doriberinstein"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "associate company manager"
+      name: "Steven Chaikelson"
+      person_id: "101637"
     - role: "stage manager"
       name: "Tami Toon"
       person_id: "103009"
@@ -132,6 +144,21 @@ people:
     - role: "Stage Manager"
       name: "Tami Toon"
       person_id: "103009"
+    - role: "General Manager"
+      name: "Fremont Associates"
+      person_id: "pbp-fremontassociates"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Associate Company Manager"
+      name: "Steven Chaikelson"
+      person_id: "101637"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -280,18 +307,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Associate Company Manager | Steven Chaikelson |
 | Associate Producer | Daniel F Kearns |
-| General Manager | Fremont Associates, Robert Kamlot |
-| General Press Representative | Aperture Public Relations |
 | Original Producer | Dori Berinstein, James B Freydberg, Jeffrey Ash, Kenneth Feld |
 | Producer | Pachyderm Entertainment |
-| advertising | Grey Entertainment & Media |
-| associate company manager | Steven Chaikelson |
 | associate producer | Daniel F Kearns |
-| general manager | Robert Kamlot |
-| general press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | James B Freydberg |
 
@@ -299,8 +318,16 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Company Manager | Steven Chaikelson |
+| General Manager | Fremont Associates, Robert Kamlot |
+| General Press Representative | Aperture Public Relations |
 | Production Stage Manager | Nancy Harrington |
 | Stage Manager | Tami Toon |
+| advertising | Grey Entertainment & Media |
+| associate company manager | Steven Chaikelson |
+| general manager | Robert Kamlot |
+| general press representative | Boneau  Bryan Brown |
 | stage manager | Tami Toon |
 
 ## Orchestra

@@ -102,6 +102,9 @@ people:
       name: "Scott Sanders"
       person_id: "99053"
   crew:
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "stage manager"
       name: "Tracey Freeman"
       person_id: "106046"
@@ -111,6 +114,15 @@ people:
     - role: "Stage Manager"
       name: "Tracey Freeman"
       person_id: "106046"
+    - role: "General Manager"
+      name: "Ann Marie Wilkins"
+      person_id: "5350"
+    - role: "General Press Representative"
+      name: "Radio City Music Hall Productions"
+      person_id: "pbp-radiocitymusichallproductions"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "bass"
       performer: "Benjamin Jonah Wolfe"
@@ -321,12 +333,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Executive Producer | Ann Marie Wilkins |
-| General Manager | Ann Marie Wilkins |
-| General Press Representative | Radio City Music Hall Productions |
 | Producer | Edward J. Micone, Jr., James L Nederlander, Radio City Music Hall Productions, Scott Sanders |
-| advertising | Inc. Serino Coyne |
 | executive producer | Ann Marie Wilkins |
 | producer | James L Nederlander |
 | producer (exec. vp at radio city) | Scott Sanders |
@@ -336,8 +344,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| General Manager | Ann Marie Wilkins |
+| General Press Representative | Radio City Music Hall Productions |
 | Stage Manager | Tracey Freeman |
 | Wardrobe | Alexander Julian |
+| advertising | Inc. Serino Coyne |
 | stage manager | Tracey Freeman |
 
 ## Orchestra

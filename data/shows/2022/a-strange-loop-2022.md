@@ -318,6 +318,15 @@ people:
       name: "Billy Porter"
       person_id: "11600"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Destiny Lilly"
+      person_id: "pbp-destinylilly"
+    - role: "Casting"
+      name: "Alaine Alldaffer"
+      person_id: "1738"
     - role: "Production Stage Manager"
       name: "Erin Gioia Albrecht"
       person_id: "pbp-eringioiaalbrecht"
@@ -330,6 +339,48 @@ people:
     - role: "Production Props Supervisor"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "Associate General Manager"
+      name: "Rachel Kaufman"
+      person_id: "pbp-rachelkaufman"
+    - role: "Company Manager"
+      name: "Spencer Smith"
+      person_id: "pbp-spencersmith"
+    - role: "Associate Company Manager"
+      name: "Eric Armstrong"
+      person_id: "pbp-ericarmstrong"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Lilly Claar"
+      person_id: "pbp-lillyclaar"
+    - role: "Press Representative"
+      name: "Nina Chae-Gordon"
+      person_id: "pbp-ninachaegordon"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Cultural Press"
+      name: "Cheryl Duncan &amp; Company"
+      person_id: "pbp-cherylduncanampcompany"
+    - role: "Press Representative"
+      name: "Alimah Boyd"
+      person_id: "pbp-alimahboyd"
+    - role: "Press Representative"
+      name: "Cheryl Duncan"
+      person_id: "pbp-cherylduncan"
+    - role: "Advertising & Social Media"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Digital Marketing"
+      name: "Biz Chica Media"
+      person_id: "pbp-bizchicamedia"
     - role: "Assistant Stage Manager"
       name: "John C. Moore"
       person_id: "pbp-johncmoore"
@@ -339,6 +390,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andie Burns"
       person_id: "pbp-andieburns"
+    - role: "Company Manager"
+      name: "Eric Armstrong"
+      person_id: "pbp-ericarmstrong"
   orchestra:
     - instrument: "Reeds"
       performer: "Chris Reza"
@@ -994,23 +1048,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Social Media | RPM |
-| Associate Company Manager | Eric Armstrong |
-| Associate General Manager | Rachel Kaufman |
-| Casting | Alaine Alldaffer, Destiny Lilly, The Telsey Office |
 | Co-Producer | A Choir Full Productions, Alan Cumming, Alex Levy &amp; James Achilles, Annapurna Theatre, Billy Porter, Cody Renard Richard, Creative Partners Productions, Dodge Hall Productions/JJ Maley, Don Cheadle &amp; Bridgid Coulter Cheadle, Frank Marshall, Grove Entertainment, Hunter Arnold, Ilana Glazer, James L Nederlander, Jennifer Hudson, Jimmy Wilson, Joey Monda, John Gore Organization, Kayla Greenspan, Kuhn, Lewis &amp; Scott, Laurie Tisch, Marc Platt &amp; Debra Martin Chase, Marcia Goldberg, Maximum Effort Productions Inc., Mindy Kaling, Osh Ashruf, Pasek, Paul &amp; Stafford, Paul Oakley Stovall, Phenomenal Media &amp; Meena Harris, Richard Mumby, Robyn Coles/TRATE Productions, Robyn Gottesdiener, RuPaul, The Shubert Organization, Yonge Street Theatricals |
-| Company Manager | Eric Armstrong, Spencer Smith |
-| Cultural Press | Cheryl Duncan &amp; Company |
-| Digital Marketing | Biz Chica Media |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alimah Boyd, Cheryl Duncan, Jessica Johnson, Lilly Claar, Matt Polk, Nina Chae-Gordon, Wayne Wolfe |
 | Producer | Barbara Whitman, Page 73 Productions, Playwrights Horizons, Woolly Mammoth Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Social Media | RPM |
 | Assistant Stage Manager | Andie Burns, John C. Moore, Victoria Whooper |
+| Associate Company Manager | Eric Armstrong |
+| Associate General Manager | Rachel Kaufman |
+| Casting | Alaine Alldaffer, Destiny Lilly, The Telsey Office |
+| Company Manager | Eric Armstrong, Spencer Smith |
+| Cultural Press | Cheryl Duncan &amp; Company |
+| Digital Marketing | Biz Chica Media |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alimah Boyd, Cheryl Duncan, Jessica Johnson, Lilly Claar, Matt Polk, Nina Chae-Gordon, Wayne Wolfe |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | Erin Gioia Albrecht |
 | Stage Manager | Becky Fleming, Cherie B. Tay |

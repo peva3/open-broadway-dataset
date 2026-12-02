@@ -202,6 +202,9 @@ people:
       name: "Jack Schlissel"
       person_id: "50635"
   crew:
+    - role: "press representative"
+      name: "Bud Westman"
+      person_id: "13392"
     - role: "stage manager"
       name: "May Muth"
       person_id: "77741"
@@ -214,6 +217,12 @@ people:
     - role: "Stage Manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "Press Representative"
+      name: "Solters / Sabinson / Roskin Inc."
+      person_id: "pbp-solterssabinsonroskininc"
+    - role: "Press"
+      name: "Bud Westman"
+      person_id: "13392"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -373,19 +382,19 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jack Schlissel |
-| Press | Bud Westman |
-| Press Representative | Solters / Sabinson / Roskin Inc. |
 | Producer | David Merrick |
 | associate producer | Jack Schlissel |
-| press representative | Bud Westman |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press | Bud Westman |
+| Press Representative | Solters / Sabinson / Roskin Inc. |
 | Production Stage Manager | Murray Gitlin |
 | Stage Manager | May Muth |
+| press representative | Bud Westman |
 | production stage manager | Murray Gitlin |
 | stage manager | May Muth |
 

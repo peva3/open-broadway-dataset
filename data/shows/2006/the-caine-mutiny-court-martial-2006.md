@@ -358,9 +358,27 @@ people:
       name: "Barry Weisbord"
       person_id: "8607"
   crew:
+    - role: "general manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "marketing"
+      name: "Brothers and Sisters"
+      person_id: "13103"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "associate press representative"
+      name: "Eric Sanders"
+      person_id: "31241"
     - role: "assistant stage manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "production stage manager"
       name: "Steve Beckler"
       person_id: "101480"
@@ -370,6 +388,45 @@ people:
     - role: "Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "Casting"
+      name: "Paul Hardt"
+      person_id: "pbp-paulhardt"
+    - role: "General Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "General Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Marketing"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Adam Farabee"
+      person_id: "pbp-adamfarabee"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Eric Sanders"
+      person_id: "31241"
+    - role: "Marketing"
+      name: "Brothers and Sisters Marketing"
+      person_id: "pbp-brothersandsistersmarketing"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -699,22 +756,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Assistant Producer | Alana Karpoff |
-| Casting | Amy Schecter, Paul Hardt, Stuart Howard |
-| Company Manager | Bruce Klinger |
-| General Manager | Albert Poland |
-| General Press Representative | Irene Gandy, Jeffrey Richards Associates |
-| Marketing | Brothers and Sisters Marketing, Irene Gandy |
-| Press Representative | Adam Farabee, Alana Karpoff, Eric Sanders |
 | Producer | Barry Weisbord, Debra Black, Jeffrey Richards, Jerry Frankel, Roger Berlind, Ronald Frankel, Sheldon Stein, Terry Schnuck |
-| advertising | Inc. Spotco |
 | assistant producer | Alana Karpoff |
-| associate press representative | Eric Sanders |
-| casting | Amy Schecter |
-| company manager | Bruce Klinger |
-| general manager | Albert Poland |
-| marketing | Brothers and Sisters |
 | producer | Barry Weisbord |
 | producer (in association with) | Roy Furman |
 
@@ -722,9 +766,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Amy Schecter, Paul Hardt, Stuart Howard |
+| Company Manager | Bruce Klinger |
+| General Manager | Albert Poland |
+| General Press Representative | Irene Gandy, Jeffrey Richards Associates |
+| Marketing | Brothers and Sisters Marketing, Irene Gandy |
+| Press Representative | Adam Farabee, Alana Karpoff, Eric Sanders |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Lisa Dawn Cave |
+| advertising | Inc. Spotco |
 | assistant stage manager | Lisa Dawn Cave |
+| associate press representative | Eric Sanders |
+| casting | Amy Schecter |
+| company manager | Bruce Klinger |
+| general manager | Albert Poland |
+| marketing | Brothers and Sisters |
 | production stage manager | Steve Beckler |
 
 ## Orchestra

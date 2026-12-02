@@ -688,6 +688,12 @@ people:
     - role: "stage manager"
       name: "Bruce Savan"
       person_id: "13244"
+    - role: "press representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "general manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
     - role: "Production Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
@@ -697,6 +703,15 @@ people:
     - role: "Stage Manager"
       name: "Perry Bruskin"
       person_id: "88929"
+    - role: "General Manager"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Press Representative"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -936,18 +951,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | John H. Del Bondio |
-| Press Representative | George Ross, Madelin Blitzstein |
 | Producer | Shepard Traube |
-| general manager | JH Del Bondio |
-| press representative | George Ross |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | John H. Del Bondio |
+| Press Representative | George Ross, Madelin Blitzstein |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Bruce Savan, Perry Bruskin |
+| general manager | JH Del Bondio |
+| press representative | George Ross |
 | production stage manager | Bill Ross |
 | stage manager | Bruce Savan |
 

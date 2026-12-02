@@ -326,15 +326,30 @@ people:
       name: "Elliot Martin"
       person_id: "30057"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "company manager"
+      name: "John Larson"
+      person_id: "57950"
+    - role: "general press representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
     - role: "production stage manager"
       name: "Robert L Borod"
       person_id: "94362"
     - role: "assistant stage manager"
       name: "Scott Palmer"
       person_id: "99034"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -344,6 +359,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Scott Palmer"
       person_id: "99034"
+    - role: "Casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "John Larson"
+      person_id: "57950"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "General Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "Press Representative"
+      name: "Jim Sapp"
+      person_id: "55552"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -516,18 +552,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Marjorie Martin |
-| Company Manager | John Larson |
-| General Manager | Victor Samrock |
-| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
-| Press Representative | Jim Sapp |
 | Producer | Elliot Martin |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Marjorie Martin |
-| company manager | John Larson |
-| general manager | Victor Samrock |
-| general press representative | Maria Cristina Pucci |
 | producer | Elliot Martin |
 | producer (in association with) | Columbia Pictures |
 
@@ -535,10 +560,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Scott Palmer |
+| Casting | Marjorie Martin |
+| Company Manager | John Larson |
+| General Manager | Victor Samrock |
+| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
+| Press Representative | Jim Sapp |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | John Handy |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Scott Palmer |
+| casting | Marjorie Martin |
+| company manager | John Larson |
+| general manager | Victor Samrock |
+| general press representative | Maria Cristina Pucci |
 | production stage manager | Robert L Borod |
 | stage manager | John Handy |
 

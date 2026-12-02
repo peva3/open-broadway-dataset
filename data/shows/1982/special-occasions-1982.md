@@ -126,15 +126,45 @@ people:
       name: "Morton Gottlieb"
       person_id: "81933"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Kate Pollock"
       person_id: "62110"
+    - role: "company manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "general press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "press associate"
+      name: "Warren Knowlton"
+      person_id: "109521"
     - role: "Production Stage Manager"
       name: "Warren Crane"
       person_id: "109491"
     - role: "Stage Manager"
       name: "Kate Pollock"
       person_id: "62110"
+    - role: "General Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Company Manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "General Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "Press Associate"
+      name: "Warren Knowlton"
+      person_id: "109521"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -263,18 +293,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Martin Cohen, Milly Schoenbaum |
-| Company Manager | Martin Cohen |
-| General Manager | Ben Rosenberg |
-| General Press Representative | Milly Schoenbaum, Solters / Roskin / Friedman, Inc. |
-| Press Associate | Warren Knowlton |
 | Producer | Ben Rosenberg, Morton Gottlieb, Warren Crane |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Dasha Epstein |
-| company manager | Martin Cohen |
-| general press representative | Milly Schoenbaum |
-| press associate | Warren Knowlton |
 | producer | Ben Rosenberg |
 | producer (in association with) | Thornhill Productions Inc |
 
@@ -282,8 +303,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Martin Cohen |
+| General Manager | Ben Rosenberg |
+| General Press Representative | Milly Schoenbaum, Solters / Roskin / Friedman, Inc. |
+| Press Associate | Warren Knowlton |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Kate Pollock |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Martin Cohen |
+| general press representative | Milly Schoenbaum |
+| press associate | Warren Knowlton |
 | stage manager | Kate Pollock |
 
 ## Orchestra

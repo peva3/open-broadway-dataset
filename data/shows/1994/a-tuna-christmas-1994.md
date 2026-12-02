@@ -139,6 +139,15 @@ people:
       name: "Drew Dennett"
       person_id: "pbp-drewdennett"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Carla McQueen"
+      person_id: "14432"
     - role: "production manager"
       name: "J A Reedquist"
       person_id: "49229"
@@ -148,6 +157,9 @@ people:
     - role: "assistant stage manager"
       name: "Robert Tolaro"
       person_id: "94901"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "J A Reedquist"
       person_id: "49229"
@@ -157,6 +169,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Tolaro"
       person_id: "94901"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "General Manager"
+      name: "Shyrl Ponder"
+      person_id: "100006"
+    - role: "Company Manager"
+      name: "Carla McQueen"
+      person_id: "14432"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -338,25 +368,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Carla McQueen |
-| General Manager | Marvin A Krauss, Shyrl Ponder |
-| Press Representative | Pete Sanders, The Pete Sanders Group |
 | Producer | Charles H Duggan, Drew Dennett |
-| advertising | Inc. Serino Coyne |
-| company manager | Carla McQueen |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Charles H Duggan |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Robert Tolaro |
+| Company Manager | Carla McQueen |
+| General Manager | Marvin A Krauss, Shyrl Ponder |
+| Press Representative | Pete Sanders, The Pete Sanders Group |
 | Production Manager | J A Reedquist |
 | Production Stage Manager | Peter A Still |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Robert Tolaro |
+| company manager | Carla McQueen |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | J A Reedquist |
 | production stage manager | Peter A Still |
 

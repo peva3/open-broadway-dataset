@@ -542,9 +542,18 @@ people:
       name: "Jack Hylton"
       person_id: "50350"
   crew:
+    - role: "press representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
+    - role: "company manager"
+      name: "Gino Giglio"
+      person_id: "40644"
     - role: "stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "Production Manager"
       name: "Jean Barrere"
       person_id: "53430"
@@ -563,6 +572,18 @@ people:
     - role: "Stage Manager"
       name: "Gian Pace"
       person_id: "40408"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Company Manager"
+      name: "Gino Giglio"
+      person_id: "40644"
+    - role: "Company Manager"
+      name: "Carlo Saviotti"
+      person_id: "pbp-carlosaviotti"
+    - role: "Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -766,21 +787,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Carlo Saviotti, Gino Giglio |
-| General Manager | Roy A Somlyo |
-| Press Representative | David P Rothenberg |
 | Producer | Alexander H Cohen, Jack Hylton |
-| company manager | Gino Giglio |
-| general manager | Roy A Somlyo |
-| press representative | David P Rothenberg |
 | producer | Jack Hylton |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Carlo Saviotti, Gino Giglio |
+| General Manager | Roy A Somlyo |
+| Press Representative | David P Rothenberg |
 | Production Manager | Carlo Maresti, Jean Barrere |
 | Stage Manager | Carlo Maresti, Gian Pace, Harry Young, Jack Harrold |
+| company manager | Gino Giglio |
+| general manager | Roy A Somlyo |
+| press representative | David P Rothenberg |
 | stage manager | Harry Young |
 
 ## Orchestra

@@ -831,6 +831,9 @@ people:
     - role: "stage manager"
       name: "Perry Bruskin"
       person_id: "88929"
+    - role: "casting"
+      name: "Viola Rubber"
+      person_id: "107597"
     - role: "Production Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
@@ -843,6 +846,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "Casting"
+      name: "Viola Rubber"
+      person_id: "107597"
+    - role: "General Manager"
+      name: "Clifford Hayman"
+      person_id: "19081"
+    - role: "Press"
+      name: "Lenny Traube"
+      person_id: "65982"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1163,21 +1175,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Clifford Hayman |
-| Casting | Viola Rubber |
-| General Manager | Clifford Hayman |
-| Press | Lenny Traube |
 | Producer | James Russo, Michael Ellis |
 | associate producer | Clifford Hayman |
-| casting | Viola Rubber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Howard Graham, May Muth |
+| Casting | Viola Rubber |
+| General Manager | Clifford Hayman |
+| Press | Lenny Traube |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Perry Bruskin |
 | assistant stage manager | May Muth |
+| casting | Viola Rubber |
 | production stage manager | Bill Ross |
 | stage manager | Perry Bruskin |
 

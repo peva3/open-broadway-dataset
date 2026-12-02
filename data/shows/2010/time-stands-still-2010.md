@@ -285,12 +285,24 @@ people:
       name: "Kenneth Teaton"
       person_id: "63456"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Florie Seery"
+      person_id: "34349"
     - role: "production manager"
       name: "Kurt Gardner"
       person_id: "64216"
     - role: "production stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
     - role: "stage manager"
       name: "Shanna Spinello"
       person_id: "99481"
@@ -303,9 +315,51 @@ people:
     - role: "Stage Manager"
       name: "Shanna Spinello"
       person_id: "99481"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "MTC Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Company Manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "General Manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "Company Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Website Design/New Media Marketing"
+      name: "Art Meets Commerce"
+      person_id: "6792"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -605,23 +659,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Kenneth Teaton |
-| Casting | Nancy Piccione |
-| Company Manager | Chris Morey, Seth Shepsle |
-| General Manager | Peter Bogyo |
-| General Press Representative | Aperture Public Relations |
-| MTC Associate General Manager | Lindsey Sag |
 | MTC Executive Producer | Barry Grove |
-| MTC General Manager | Florie Seery |
-| Marketing | AKA |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
 | Producer | Bud Martin, Manhattan+Theatre+Club, Mari Nakachi, Max Cooper, Nelle Nugent, Susanne Adamski, Ted Snowdon, Wendy Federman |
-| Website Design/New Media Marketing | Art Meets Commerce |
-| advertising | Inc. Spotco |
-| company manager | Seth Shepsle |
-| general manager | Florie Seery |
-| general press representative | Boneau  Bryan Brown |
 | producer (by special arrangement with) | Nelle NugentWendy Federman |
 | producer (originally commissioned & produced by) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -629,9 +669,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Nancy Piccione |
+| Company Manager | Chris Morey, Seth Shepsle |
+| General Manager | Peter Bogyo |
+| General Press Representative | Aperture Public Relations |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC General Manager | Florie Seery |
 | MTC Production Manager | Kurt Gardner |
+| Marketing | AKA |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
 | Production Stage Manager | Robert Bennett |
 | Stage Manager | Denise Yaney, Shanna Spinello |
+| Website Design/New Media Marketing | Art Meets Commerce |
+| advertising | Inc. Spotco |
+| company manager | Seth Shepsle |
+| general manager | Florie Seery |
+| general press representative | Boneau  Bryan Brown |
 | production manager | Kurt Gardner |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Shanna Spinello |

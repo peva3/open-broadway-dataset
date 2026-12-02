@@ -258,15 +258,30 @@ people:
       name: "Ronnie Planalp"
       person_id: "pbp-ronnieplanalp"
   crew:
+    - role: "company manager"
+      name: "Adam Miller"
+      person_id: "807"
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Dana Sherman"
+      person_id: "20810"
+    - role: "casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - role: "production stage manager"
       name: "Evan Ensign"
       person_id: "32703"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -276,6 +291,33 @@ people:
     - role: "Stage Manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "Dana Sherman"
+      person_id: "20810"
+    - role: "Company Manager"
+      name: "Adam J Miller"
+      person_id: "788"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "trumpeter"
       performer: "Scott Harrell"
@@ -712,19 +754,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Ronnie Planalp |
-| Casting | Daniel Swee |
-| Company Manager | Adam J Miller |
-| General Manager | Dana Sherman, Stuart Thompson Productions |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Christine Olver, Susanne Tighe |
 | Producer | Carole Winter, Daniel Sparrow, Howard Panter, John Frost, Jon B Platt, Michael Edwards, Mike Walsh, Norton Herrick, Robert Fox, Scott Rudin, Stuart Thompson, The Shubert Organization, TulchinBartner Productions, Weinstein Live Entertainment |
-| advertising | Inc. Spotco |
-| casting | Daniel Swee |
-| company manager | Adam Miller |
-| general manager | Dana Sherman |
-| general press representative | Boneau  Bryan Brown |
 | producer | Carole Winter |
 | producer/commissioner (original) | Malthouse Melbourne |
 
@@ -732,9 +763,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Daniel Swee |
+| Company Manager | Adam J Miller |
+| General Manager | Dana Sherman, Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Christine Olver, Susanne Tighe |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Evan Ensign |
 | Stage Manager | Jim Woolley |
+| advertising | Inc. Spotco |
+| casting | Daniel Swee |
+| company manager | Adam Miller |
+| general manager | Dana Sherman |
+| general press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Evan Ensign |
 | stage manager | Jim Woolley |

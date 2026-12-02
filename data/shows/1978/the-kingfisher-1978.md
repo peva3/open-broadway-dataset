@@ -148,9 +148,27 @@ people:
       name: "Hinks Shimberg"
       person_id: "47078"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "production stage manager"
       name: "Bill Weaver"
       person_id: "11315"
+    - role: "press representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "company manager"
+      name: "Robert H Wallner"
+      person_id: "94194"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "stage manager"
       name: "Wally Peterson"
       person_id: "108881"
@@ -160,6 +178,27 @@ people:
     - role: "Stage Manager"
       name: "Wally Peterson"
       person_id: "108881"
+    - role: "Casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Rob Wallner"
+      person_id: "93631"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,19 +350,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Marjorie Martin |
-| Company Manager | Rob Wallner |
-| General Manager | Victor Samrock |
-| General Press Representative | Seymour Krawitz |
-| Press Representative | Louise Weiner Ment, Patricia Krawitz |
 | Producer | Elliot Martin, Hinks Shimberg |
-| advertising | Ash  LeDonne |
-| casting | Marjorie Martin |
-| company manager | Robert H Wallner |
-| general manager | Victor Samrock |
-| general press representative | Seymour Krawitz |
-| press representative | Louise Weiner Ment |
 | producer | Hinks Shimberg |
 | producer (in association with) | John Gale |
 
@@ -331,8 +358,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Marjorie Martin |
+| Company Manager | Rob Wallner |
+| General Manager | Victor Samrock |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Louise Weiner Ment, Patricia Krawitz |
 | Production Stage Manager | Bill Weaver |
 | Stage Manager | Wally Peterson |
+| advertising | Ash  LeDonne |
+| casting | Marjorie Martin |
+| company manager | Robert H Wallner |
+| general manager | Victor Samrock |
+| general press representative | Seymour Krawitz |
+| press representative | Louise Weiner Ment |
 | production stage manager | Bill Weaver |
 | stage manager | Wally Peterson |
 

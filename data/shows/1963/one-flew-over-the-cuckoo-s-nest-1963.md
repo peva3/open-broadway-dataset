@@ -288,12 +288,24 @@ people:
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "Production Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
     - role: "Stage Manager"
       name: "Clifford Cothren"
       person_id: "19065"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -459,9 +471,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson, Lee Solters, Walter Alford |
 | Producer | David Merrick, Edward Lewis |
-| press representative | Lee Solters |
 | producer | David Merrick |
 | producer (in association with) | Eric Prods |
 
@@ -469,8 +479,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters, Walter Alford |
 | Production Stage Manager | Del Hughes |
 | Stage Manager | Clifford Cothren |
+| press representative | Lee Solters |
 | production stage manager | Del Hughes |
 | stage manager | Clifford Cothren |
 

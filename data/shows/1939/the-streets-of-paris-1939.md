@@ -525,6 +525,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jack Bell"
       person_id: "pbp-jackbell"
+    - role: "Company Manager"
+      name: "David Finestone"
+      person_id: "21732"
+    - role: "General Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
+    - role: "Press Representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -723,9 +732,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | David Finestone |
-| General Press Representative | CP Greneker |
-| Press Representative | Reuben Rabinovitch |
 | Producer | Messrs Shubert |
 
 ## Stage Crew
@@ -733,6 +739,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jack Bell, Morry Efron |
+| Company Manager | David Finestone |
+| General Press Representative | CP Greneker |
+| Press Representative | Reuben Rabinovitch |
 | Stage Manager | Archie Thomson |
 
 ## Orchestra

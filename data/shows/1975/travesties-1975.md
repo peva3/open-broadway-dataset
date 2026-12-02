@@ -222,6 +222,9 @@ people:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "press representative"
+      name: "Bud Westman"
+      person_id: "13392"
     - role: "stage manager"
       name: "Susie Cordon"
       person_id: "102263"
@@ -231,6 +234,12 @@ people:
     - role: "Stage Manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "Press Representative"
+      name: "Solters &amp; Roskin, Inc."
+      person_id: "pbp-soltersamproskininc"
+    - role: "Press Representative"
+      name: "Bud Westman"
+      person_id: "13392"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -484,9 +493,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bud Westman, Solters &amp; Roskin, Inc. |
 | Producer | Burry Fredrik, David Merrick, Doris Cole Abrahams |
-| press representative | Bud Westman |
 | producer | David Merrick |
 | producer (in association with) | Eddie Kulukundis |
 
@@ -494,8 +501,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bud Westman, Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Susie Cordon |
+| press representative | Bud Westman |
 | production stage manager | Alan Hall |
 | stage manager | Susie Cordon |
 

@@ -416,12 +416,27 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
+    - role: "advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
     - role: "stage manager"
       name: "Ian Stuart"
       person_id: "47959"
+    - role: "company manager"
+      name: "James Mennen"
+      person_id: "51914"
     - role: "assistant stage manager"
       name: "Joseph Scalzo"
       person_id: "59997"
+    - role: "general press representative"
+      name: "Maria Pucci"
+      person_id: "73141"
+    - role: "casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "general manager"
+      name: "Maurice Schaded"
+      person_id: "77222"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
@@ -440,6 +455,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Delahanty"
       person_id: "pbp-richarddelahanty"
+    - role: "Casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "General Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "General Manager"
+      name: "Maurice Schaded"
+      person_id: "77222"
+    - role: "Company Manager"
+      name: "James Mennen"
+      person_id: "51914"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "General Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "Advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -624,17 +663,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
-| Casting | Marjorie Martin |
-| Company Manager | James Mennen |
-| General Manager | Leonard A Mulhern, Maurice Schaded |
-| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Producer | Elliot Martin, Gladys Nederlander, The John F. Kennedy Center for the Performing Arts |
-| advertising | Hy Jacobs |
-| casting | Marjorie Martin |
-| company manager | James Mennen |
-| general manager | Maurice Schaded |
-| general press representative | Maria Pucci |
 | producer | Gladys Rackmil |
 | producer (in association with) | James M Nederlander |
 
@@ -642,10 +671,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
 | Assistant Stage Manager | Joseph Scalzo, Richard Delahanty |
+| Casting | Marjorie Martin |
+| Company Manager | James Mennen |
+| General Manager | Leonard A Mulhern, Maurice Schaded |
+| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Ian Stuart, Michael Schaefer |
+| advertising | Hy Jacobs |
 | assistant stage manager | Joseph Scalzo |
+| casting | Marjorie Martin |
+| company manager | James Mennen |
+| general manager | Maurice Schaded |
+| general press representative | Maria Pucci |
 | production stage manager | William Dodds |
 | stage manager | Ian Stuart |
 

@@ -365,6 +365,9 @@ people:
       name: "Hannah Rosenthal"
       person_id: "pbp-hannahrosenthal"
   crew:
+    - role: "Casting Consultant"
+      name: "Taylor Williams"
+      person_id: "103146"
     - role: "Production Stage Manager"
       name: "Thomas J Gates"
       person_id: "104552"
@@ -377,6 +380,36 @@ people:
     - role: "Props Design"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "Assistant General Manager"
+      name: "Marty McGuire"
+      person_id: "pbp-martymcguire"
+    - role: "Company Manager"
+      name: "Tyler Siems"
+      person_id: "pbp-tylersiems"
+    - role: "Assistant Company Manager"
+      name: "Emmy Steele"
+      person_id: "pbp-emmysteele"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Lilly Claar"
+      person_id: "pbp-lillyclaar"
+    - role: "Press Representative"
+      name: "Nicolette Carcaldi"
+      person_id: "pbp-nicolettecarcaldi"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
     - role: "Stage Manager"
       name: "Janet Takami"
       person_id: "52955"
@@ -891,22 +924,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Emmy Steele |
-| Assistant General Manager | Marty McGuire |
 | Associate Producer | Hannah Rosenthal |
-| Casting Consultant | Taylor Williams |
-| Company Manager | Tyler Siems |
 | Executive Producer | Nate Koch, TT Partners |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Jessica Johnson, Lilly Claar, Matt Polk, Nicolette Carcaldi |
 | Producer | Arktype/Thomas O. Kriegsmann, Chase &amp; F.K.R., Chicago Shakespeare Theater, David Binder, David F. Schwartz, Diamond &amp; Melvin, Elysabeth Kleinhans, Emily Blavatnik, GJJJM Productions, James L Nederlander, John Gore Organization, John Styles, Jon B Platt, Mary Jo and Ted Shen, Nelson &amp; Tao, Orin Wolf, Park Avenue Armory, Patrick Catullo, Putnam &amp; Thau, Ruth Hendel, Seaview, Steve &amp; Leticia Trauber, Susan R. Rose, Tim Forbes |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Emmy Steele |
+| Assistant General Manager | Marty McGuire |
 | Assistant Stage Manager | Narissa Agustin |
+| Casting Consultant | Taylor Williams |
+| Company Manager | Tyler Siems |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Jessica Johnson, Lilly Claar, Matt Polk, Nicolette Carcaldi |
 | Production Stage Manager | Christopher Munnell, Thomas J Gates |
 | Props Design | Andrew Diaz |
 | Stage Manager | Christopher Munnell, Janet Takami, Jeff Brancato |

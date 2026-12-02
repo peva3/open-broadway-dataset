@@ -236,18 +236,42 @@ people:
       name: "Roy A Somlyo"
       person_id: "96474"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "assistant stage manager"
       name: "Brian FAIZUL Khan"
       person_id: "12851"
+    - role: "company manager"
+      name: "Joel Wyman"
+      person_id: "56634"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
     - role: "production stage manager"
       name: "Nina Seely"
       person_id: "84976"
+    - role: "press representative"
+      name: "Richard Hummler"
+      person_id: "92836"
     - role: "Production Stage Manager"
       name: "Nina Seely"
       person_id: "84976"
     - role: "Assistant Stage Manager"
       name: "Faizul Khan"
       person_id: "pbp-faizulkhan"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Company Manager"
+      name: "Joel Wyman"
+      person_id: "56634"
+    - role: "Press Representative"
+      name: "Richard Hummler"
+      person_id: "92836"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -600,16 +624,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Meg Simon |
 | Co-Producer | Hildy Parks, Roy A Somlyo |
-| Company Manager | Joel Wyman |
-| Press Representative | Richard Hummler |
 | Producer | Alexander H Cohen |
-| advertising | Ash  LeDonne |
-| casting | Meg Simon |
-| company manager | Joel Wyman |
-| press representative | Richard Hummler |
 | producer | Alexander H Cohen |
 | producer (co-producer) | Roy A Somlyo |
 | producer (in association with) | Edward L Schuman |
@@ -618,9 +634,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Faizul Khan |
+| Casting | Meg Simon |
+| Company Manager | Joel Wyman |
+| Press Representative | Richard Hummler |
 | Production Stage Manager | Nina Seely |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Brian FAIZUL Khan |
+| casting | Meg Simon |
+| company manager | Joel Wyman |
+| press representative | Richard Hummler |
 | production stage manager | Nina Seely |
 
 ## Orchestra

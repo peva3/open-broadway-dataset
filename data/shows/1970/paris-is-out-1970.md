@@ -201,9 +201,21 @@ people:
     - role: "stage manager"
       name: "Bert Wood"
       person_id: "9941"
+    - role: "press representative"
+      name: "Ruth D Smuckler"
+      person_id: "97115"
     - role: "Stage Manager"
       name: "Bert Wood"
       person_id: "9941"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "Press Representative"
+      name: "Ruth D Smuckler"
+      person_id: "97115"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -353,9 +365,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Betty Lee Hunt, Henry Luhrman, Ruth D Smuckler |
 | Producer | David Black |
-| press representative | Ruth D Smuckler |
 | producer | David Black |
 | producer (in association with) | Donald J Trump |
 
@@ -363,7 +373,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Betty Lee Hunt, Henry Luhrman, Ruth D Smuckler |
 | Stage Manager | Bert Wood |
+| press representative | Ruth D Smuckler |
 | stage manager | Bert Wood |
 
 ## Orchestra

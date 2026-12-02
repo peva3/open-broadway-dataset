@@ -256,15 +256,30 @@ people:
       name: "Tad Danielewski"
       person_id: "102921"
   crew:
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "company manager"
+      name: "Irving L Cone"
+      person_id: "48770"
     - role: "stage manager"
       name: "Jon Richards"
       person_id: "59059"
+    - role: "press representative"
+      name: "Nat Dorfman Associates"
+      person_id: "83718"
     - role: "Stage Manager"
       name: "Karl Nielsen"
       person_id: "61921"
     - role: "Stage Manager"
       name: "Jon Richards"
       person_id: "59059"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -434,12 +449,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Al Goldin |
-| Press Representative | Nat N Dorfman |
 | Producer | Tad Danielewski |
-| company manager | Irving L Cone |
-| general manager | Al Goldin |
-| press representative | Nat Dorfman Associates |
 | producer | Tad Danielewski |
 | producer (in association with) | Morris Feld |
 
@@ -447,7 +457,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Al Goldin |
+| Press Representative | Nat N Dorfman |
 | Stage Manager | Jon Richards, Karl Nielsen |
+| company manager | Irving L Cone |
+| general manager | Al Goldin |
+| press representative | Nat Dorfman Associates |
 | stage manager | Jon Richards |
 
 ## Orchestra

@@ -177,12 +177,24 @@ people:
     - role: "stage manager"
       name: "George Murdock"
       person_id: "39166"
+    - role: "press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "Production Stage Manager"
       name: "Peter Marko"
       person_id: "pbp-petermarko"
     - role: "Stage Manager"
       name: "George Murdock"
       person_id: "39166"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Press Representative"
+      name: "Midori Tsuji"
+      person_id: "79523"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -320,9 +332,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bill Doll, Midori Tsuji, Shirley Herz |
 | Producer | Worley Thorne |
-| press representative | Shirley Herz |
 | producer | Worley Thorne |
 | producer (in association with) | Susan Davis |
 
@@ -330,8 +340,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll, Midori Tsuji, Shirley Herz |
 | Production Stage Manager | Peter Marko |
 | Stage Manager | George Murdock |
+| press representative | Shirley Herz |
 | stage manager | George Murdock |
 
 ## Orchestra

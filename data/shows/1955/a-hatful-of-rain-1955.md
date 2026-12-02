@@ -148,6 +148,15 @@ people:
     - role: "stage manager"
       name: "Edward Julien"
       person_id: "28029"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - role: "production stage manager"
       name: "Len Bedsow"
       person_id: "65918"
@@ -163,6 +172,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Steve Gravers"
       person_id: "101521"
+    - role: "General Manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -379,13 +400,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Irving Cooper |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | David Powers, Harvey B Sabinson |
 | Producer | Jay Julien |
-| general manager | Irving Cooper |
-| general press representative | Karl Bernstein |
-| press representative | Harvey B Sabinson |
 | producer | Jay Julien |
 
 ## Stage Crew
@@ -393,9 +408,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Steve Gravers |
+| General Manager | Irving Cooper |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | David Powers, Harvey B Sabinson |
 | Production Stage Manager | Len Bedsow |
 | Stage Manager | Edward Julien |
 | assistant stage manager | Steve Gravers |
+| general manager | Irving Cooper |
+| general press representative | Karl Bernstein |
+| press representative | Harvey B Sabinson |
 | production stage manager | Len Bedsow |
 | stage manager | Edward Julien |
 

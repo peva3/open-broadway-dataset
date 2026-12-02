@@ -172,6 +172,9 @@ people:
       name: "Philip Rose"
       person_id: "89832"
   crew:
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "production stage manager"
       name: "Leonard Auerbach"
       person_id: "66337"
@@ -184,6 +187,12 @@ people:
     - role: "Stage Manager"
       name: "Norman Shelly"
       person_id: "85494"
+    - role: "Press"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -331,18 +340,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press | James D Proctor |
-| Press Representative | Merle Debuskey |
 | Producer | Philip Rose |
-| press representative | James D Proctor |
 | producer | Philip Rose |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press | James D Proctor |
+| Press Representative | Merle Debuskey |
 | Production Stage Manager | Leonard Auerbach |
 | Stage Manager | Norman Shelly |
+| press representative | James D Proctor |
 | production stage manager | Leonard Auerbach |
 | stage manager | Norman Shelly |
 

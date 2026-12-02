@@ -356,12 +356,57 @@ people:
     - role: "Production Props Supervision"
       name: "Addison Heeren"
       person_id: "pbp-addisonheeren"
+    - role: "General Manager"
+      name: "ShowTown Theatricals"
+      person_id: "pbp-showtowntheatricals"
+    - role: "General Manager"
+      name: "Rebecca Crigler"
+      person_id: "pbp-rebeccacrigler"
+    - role: "Associate General Manager"
+      name: "Jessica Morrow"
+      person_id: "pbp-jessicamorrow"
+    - role: "Company Manager"
+      name: "Wes Haskell"
+      person_id: "pbp-weshaskell"
+    - role: "Assistant Company Manager"
+      name: "Andrew McLaughlin"
+      person_id: "pbp-andrewmclaughlin"
+    - role: "General Press Representative"
+      name: "grapevine pr"
+      person_id: "pbp-grapevinepr"
+    - role: "Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Press Representative"
+      name: "Chelsea Nachman"
+      person_id: "pbp-chelseanachman"
+    - role: "Press Representative"
+      name: "Amanda Marie Miller"
+      person_id: "pbp-amandamariemiller"
+    - role: "Advertising & Marketing"
+      name: "RPM"
+      person_id: "pbp-rpm"
     - role: "Production Stage Manager"
       name: "John C. Moore"
       person_id: "pbp-johncmoore"
     - role: "Assistant Stage Manager"
       name: "Lilian McGrail"
       person_id: "pbp-lilianmcgrail"
+    - role: "Associate General Manager"
+      name: "Miguel Ortiz"
+      person_id: "pbp-miguelortiz"
+    - role: "Company Manager"
+      name: "Andrew McLaughlin"
+      person_id: "pbp-andrewmclaughlin"
+    - role: "Associate Company Manager"
+      name: "Andrew McLaughlin"
+      person_id: "pbp-andrewmclaughlin"
+    - role: "Company Manager"
+      name: "Katie Pope"
+      person_id: "62773"
+    - role: "Interim Associate Company Manager"
+      name: "Eric Armstrong"
+      person_id: "pbp-ericarmstrong"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1325,23 +1370,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | RPM |
-| Assistant Company Manager | Andrew McLaughlin |
-| Associate Company Manager | Andrew McLaughlin |
-| Associate General Manager | Jessica Morrow, Miguel Ortiz |
 | Co-Producer | Bob Boyett, Irony Point, Jay Marcus &amp; George Strus, Jean Doumanian, Nelson &amp; Tao, Nicole Eisenberg, Palomares Miller &amp; Rosenberg, Richard Batchelder/Bradley Reynolds, ShowTown Productions, The Council, Tyler Mount/Tommy Doyle |
-| Company Manager | Andrew McLaughlin, Katie Pope, Wes Haskell |
-| General Manager | Rebecca Crigler, ShowTown Theatricals |
-| General Press Representative | grapevine pr |
-| Interim Associate Company Manager | Eric Armstrong |
-| Press Representative | Amanda Marie Miller, Chelsea Nachman, Molly Barnett |
 | Producer | Carlee Briglia, Kevin McCollum, Lucas McMahon, Mike Lavoie |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | RPM |
+| Assistant Company Manager | Andrew McLaughlin |
 | Assistant Stage Manager | Lilian McGrail, Ryan Patrick Kane |
+| Associate Company Manager | Andrew McLaughlin |
+| Associate General Manager | Jessica Morrow, Miguel Ortiz |
+| Company Manager | Andrew McLaughlin, Katie Pope, Wes Haskell |
+| General Manager | Rebecca Crigler, ShowTown Theatricals |
+| General Press Representative | grapevine pr |
+| Interim Associate Company Manager | Eric Armstrong |
+| Press Representative | Amanda Marie Miller, Chelsea Nachman, Molly Barnett |
 | Production Props Supervision | Addison Heeren |
 | Production Stage Manager | Bryan Bauer, John C. Moore |
 

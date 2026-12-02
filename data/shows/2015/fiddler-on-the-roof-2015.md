@@ -604,6 +604,12 @@ people:
       name: "James Forbes Sheehan"
       person_id: "51522"
   crew:
+    - role: "general manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Manager"
       name: "Hudson Theatrical Associates"
       person_id: "47629"
@@ -619,6 +625,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Katherine Shea"
       person_id: "62381"
+    - role: "Casting"
+      name: "Abbie Brady-Dalton"
+      person_id: "pbp-abbiebradydalton"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Alexandra Agosta"
+      person_id: "pbp-alexandraagosta"
+    - role: "Assistant Company Manager"
+      name: "Kendall Booher"
+      person_id: "63254"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Dan Fortune"
+      person_id: "pbp-danfortune"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Rachael Singer"
+      person_id: "pbp-rachaelsinger"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
+    - role: "Press Representative"
+      name: "Hayley Hall"
+      person_id: "pbp-hayleyhall"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "Advertising/Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
     - role: "Production Stage Manager"
       name: "Ana M Garcia"
       person_id: "4466"
@@ -628,6 +673,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Olivia Gunderson"
       person_id: "pbp-oliviagunderson"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Assistant Company Manager"
+      name: "Kimberly Shaw"
+      person_id: "63863"
   orchestra:
     - instrument: "producer (president, the nederlander organization)"
       performer: "James L Nederlander"
@@ -1641,28 +1692,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | AKA |
-| Assistant Company Manager | Kendall Booher, Kimberly Shaw |
 | Associate Producer | James Forbes Sheehan, John Frost |
-| Casting | Abbie Brady-Dalton |
-| Company Manager | Alexandra Agosta, Bruce Klinger |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | Jeffrey Richards Associates |
-| Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Rachael Singer, Thomas Raynor |
 | Producer | Healy Theatricals, Jeffrey Richards, Jerry Frankel, TenTex Partners |
 | associate producer | James Forbes Sheehan |
-| general manager | RichardsCliman Inc |
-| general manager richards / climan, inc. | Tamar Climan |
 | producer | Orin Wolf |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
+| Assistant Company Manager | Kendall Booher, Kimberly Shaw |
 | Assistant Stage Manager | Katherine Shea, Olivia Gunderson, Suzanne Apicella |
+| Casting | Abbie Brady-Dalton |
+| Company Manager | Alexandra Agosta, Bruce Klinger |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Rachael Singer, Thomas Raynor |
 | Production Manager | Hudson Theatrical Associates |
 | Production Stage Manager | Ana M Garcia, Bess Marie Glorioso |
 | Stage Manager | Ana M Garcia, Katherine Shea |
+| general manager | RichardsCliman Inc |
+| general manager richards / climan, inc. | Tamar Climan |
 
 ## Orchestra
 

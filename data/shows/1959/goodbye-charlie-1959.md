@@ -115,18 +115,36 @@ people:
       name: "Leland Hayward"
       person_id: "65886"
   crew:
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "production stage manager"
       name: "David Gray Jr."
       person_id: "21791"
     - role: "stage manager"
       name: "Frank Roberts"
       person_id: "35903"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "company manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
     - role: "Production Stage Manager"
       name: "David Gray Jr."
       person_id: "21791"
     - role: "Stage Manager"
       name: "Frank Roberts"
       person_id: "35903"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -282,21 +300,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Michael Goldreyer |
-| General Manager | Herman Bernstein |
-| Press Representative | Abner D Klipstein |
 | Producer | Leland Hayward |
-| company manager | Michael Goldreyer |
-| general manager | Herman Bernstein |
-| press representative | Abner D Klipstein |
 | producer | Leland Hayward |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Michael Goldreyer |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein |
 | Production Stage Manager | David Gray Jr. |
 | Stage Manager | Frank Roberts |
+| company manager | Michael Goldreyer |
+| general manager | Herman Bernstein |
+| press representative | Abner D Klipstein |
 | production stage manager | David Gray Jr. |
 | stage manager | Frank Roberts |
 

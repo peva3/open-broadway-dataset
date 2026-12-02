@@ -151,6 +151,42 @@ people:
     - role: "Head Props"
       name: "Emily Scanlan"
       person_id: "pbp-emilyscanlan"
+    - role: "Associate General Manager"
+      name: "Christopher Taggart"
+      person_id: "18160"
+    - role: "Company Manager"
+      name: "Katie Andrew"
+      person_id: "pbp-katieandrew"
+    - role: "U.K. Press"
+      name: "Story House"
+      person_id: "pbp-storyhouse"
+    - role: "U.K. Press Representative"
+      name: "David Bloom"
+      person_id: "pbp-davidbloom"
+    - role: "U.S. Press Representative"
+      name: "The Press Room"
+      person_id: "pbp-thepressroom"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Press Representative"
+      name: "Louisa Pancoast"
+      person_id: "pbp-louisapancoast"
+    - role: "Press Representative"
+      name: "Nina Ward"
+      person_id: "pbp-ninaward"
+    - role: "U.K. Marketing"
+      name: "Alain Airth"
+      person_id: "pbp-alainairth"
+    - role: "U.S. Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "U.S. Marketing"
+      name: "Elizabeth Furze"
+      person_id: "pbp-elizabethfurze"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -522,25 +558,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate General Manager | Christopher Taggart |
 | Co-Producer | Barbara Broccoli, Broadway+Across+America, Caiola Productions, Dale Franzen, Echo Lake Productions, Eilene Davidson Productions, Eleanor Lloyd Productions, Elizabeth Armstrong, Faliro House, FilmNation Entertainment, Holly Anderson Levow, Kristin Caskey, L.T.D. Productions, Olympus Theatricals, Rachel Sussman, Stephanie P McClelland, The Shubert Organization |
-| Company Manager | Katie Andrew |
-| Press Representative | Jim Byk, Kelly Guiod, Louisa Pancoast, Nina Ward |
 | Producer | Empire Street Productions |
-| U.K. Marketing | Alain Airth |
-| U.K. Press | Story House |
-| U.K. Press Representative | David Bloom |
 | U.S. Associate Producer | Kerrise Stewart |
-| U.S. Marketing | AKA, Elizabeth Furze |
-| U.S. Press Representative | The Press Room |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Georgia Bird |
+| Associate General Manager | Christopher Taggart |
+| Company Manager | Katie Andrew |
 | Head Props | Emily Scanlan |
+| Press Representative | Jim Byk, Kelly Guiod, Louisa Pancoast, Nina Ward |
 | Production Stage Manager | Diane DiVita |
+| U.K. Marketing | Alain Airth |
+| U.K. Press | Story House |
+| U.K. Press Representative | David Bloom |
+| U.S. Marketing | AKA, Elizabeth Furze |
+| U.S. Press Representative | The Press Room |
 
 ## Orchestra
 

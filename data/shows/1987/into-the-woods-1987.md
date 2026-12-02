@@ -600,15 +600,33 @@ people:
       name: "The Old Globe Theatre"
       person_id: "pbp-theoldglobetheatre"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "casting consultant"
+      name: "Ira Weitzman"
+      person_id: "48377"
     - role: "assistant stage manager"
       name: "James Dawson"
       person_id: "51399"
+    - role: "casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
     - role: "stage manager"
       name: "Johnna Murray"
       person_id: "58890"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "company manager"
+      name: "Sandra Carlson"
+      person_id: "98469"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -621,6 +639,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Dawson"
       person_id: "51399"
+    - role: "Casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "General Manager"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Company Manager"
+      name: "Sandra Carlson"
+      person_id: "98469"
+    - role: "General Press Representative"
+      name: "The Joshua Ellis Office"
+      person_id: "pbp-thejoshuaellisoffice"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
     - role: "Stage Manager"
       name: "Marianne Cane"
       person_id: "73274"
@@ -630,6 +663,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "Casting Consultant"
+      name: "John Lyons"
+      person_id: "58013"
+    - role: "Casting Consultant"
+      name: "Ira Weitzman"
+      person_id: "48377"
+    - role: "Advertising"
+      name: "Fisher / LeDonne / Wilner"
+      person_id: "pbp-fisherledonnewilner"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "Advertising"
+      name: "Peter LeDonne"
+      person_id: "pbp-peterledonne"
   orchestra:
     - instrument: "cello"
       performer: "Eileen Folson"
@@ -1913,24 +1961,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher / LeDonne / Wilner, Jon Wilner, Peter LeDonne, Serino, Coyne &amp; Nappi |
 | Associate Producer | David B. Brode, Fifth Avenue Productions, Greg C. Mosher, Paula Fisher, The Mutual Benefit Companies |
-| Casting | Joanna Merlin |
-| Casting Consultant | Ira Weitzman, John Lyons |
-| Company Manager | Sandra Carlson |
 | Executive Producer | Michael David |
-| General Manager | David, Strong, Warner, Inc. |
-| General Press Representative | The Joshua Ellis Office |
 | Original Producer | The Old Globe Theatre |
 | Producer | Frederic H Mayerson, Heidi Ettinger, Jujamcyn Theaters, M. Anthony Fisher, Rick Steiner, Rocco Landesman |
-| advertising | Jon Wilner |
 | associate producer | Fifth Avenue Productions |
-| casting | Joanna Merlin |
-| casting consultant | Ira Weitzman |
-| company manager | Sandra Carlson |
 | executive producer | Michael David |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Rick Steiner |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1938,10 +1974,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / LeDonne / Wilner, Jon Wilner, Peter LeDonne, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Donna A Drake, James Dawson, Karen Armstrong, Marianne Cane |
+| Casting | Joanna Merlin |
+| Casting Consultant | Ira Weitzman, John Lyons |
+| Company Manager | Sandra Carlson |
+| General Manager | David, Strong, Warner, Inc. |
+| General Press Representative | The Joshua Ellis Office |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Johnna Murray, Marianne Cane |
+| advertising | Jon Wilner |
 | assistant stage manager | James Dawson |
+| casting | Joanna Merlin |
+| casting consultant | Ira Weitzman |
+| company manager | Sandra Carlson |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Frank Hartenstein |
 | stage manager | Johnna Murray |
 

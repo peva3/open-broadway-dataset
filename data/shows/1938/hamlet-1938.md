@@ -437,12 +437,18 @@ people:
       name: "Maurice Evans"
       person_id: "77141"
   crew:
+    - role: "general manager"
+      name: "Edgar Runkle"
+      person_id: "26947"
     - role: "general stage manager"
       name: "Edward P Dimond"
       person_id: "28188"
     - role: "assistant stage manager"
       name: "Rhys Williams"
       person_id: "92400"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -630,8 +636,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Maurice Evans |
-| general manager | Edgar Runkle |
-| press representative | Richard Maney |
 | producer | Maurice Evans |
 | producer (in association with) | Boris Said |
 
@@ -640,7 +644,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | assistant stage manager | Rhys Williams |
+| general manager | Edgar Runkle |
 | general stage manager | Edward P Dimond |
+| press representative | Richard Maney |
 
 ## Orchestra
 

@@ -2533,15 +2533,27 @@ people:
     - role: "production manager"
       name: "Irving P. Lazar"
       person_id: "81"
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "assistant company manager"
+      name: "Paul Vroom"
+      person_id: "19943"
     - role: "stage manager"
       name: "Jerome Whyte"
       person_id: "90515"
+    - role: "general press representative"
+      name: "Joseph Heidt"
+      person_id: "90523"
     - role: "1st assistant stage manager"
       name: "Charles Atkin"
       person_id: "99413"
     - role: "assistant stage manager"
       name: "Irving Pincus"
       person_id: "99431"
+    - role: "company manager"
+      name: "Sidney Goldman"
+      person_id: "99443"
     - role: "Production Manager"
       name: "Irving Paul Lazar"
       person_id: "pbp-irvingpaullazar"
@@ -2578,6 +2590,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Pvt. Alfred Ashley"
       person_id: "pbp-pvtalfredashley"
+    - role: "Company Manager"
+      name: "Sgt. Sidney Goldman"
+      person_id: "pbp-sgtsidneygoldman"
+    - role: "Assistant Company Manager"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "General Press Representative"
+      name: "Joseph Heidt"
+      person_id: "90523"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
   orchestra:
     - instrument: "assistant to sgt. harry horner"
       performer: "John Blankenchip"
@@ -3067,15 +3091,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Company Manager | Paul Vroom |
-| Company Manager | Sgt. Sidney Goldman |
-| General Press Representative | Joseph Heidt |
-| Press Representative | Abner D Klipstein |
 | Producer | The U.S. Army Air Forces |
-| assistant company manager | Paul Vroom |
-| company manager | Sidney Goldman |
-| general press representative | Joseph Heidt |
-| press representative | Abner D Klipstein |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -3084,10 +3100,18 @@ No guest appearances recorded.
 | --- | --- |
 | 1st Assistant Stage Manager | Charles Atkin |
 | 1st assistant stage manager | Charles Atkin |
+| Assistant Company Manager | Paul Vroom |
 | Assistant Stage Manager | Emery Battis, Gant Gaither, Herman Kantor, Pvt. Alfred Ashley, Pvt. Alfred Moscowitz, Pvt. Martin Mellon, Pvt. Russell Hinchliffe, Sgt. Irving Pincus |
+| Company Manager | Sgt. Sidney Goldman |
+| General Press Representative | Joseph Heidt |
+| Press Representative | Abner D Klipstein |
 | Production Manager | 1st. Lt. Benjamin Landis, Irving Paul Lazar |
 | Stage Manager | Jerome Whyte |
+| assistant company manager | Paul Vroom |
 | assistant stage manager | Irving Pincus |
+| company manager | Sidney Goldman |
+| general press representative | Joseph Heidt |
+| press representative | Abner D Klipstein |
 | production manager | Irving P. Lazar |
 | stage manager | Jerome Whyte |
 

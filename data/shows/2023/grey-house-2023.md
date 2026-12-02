@@ -325,6 +325,18 @@ people:
       name: "Evan Schild"
       person_id: "pbp-evanschild"
   crew:
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "Casting"
+      name: "Joseph Grey"
+      person_id: "pbp-josephgrey"
+    - role: "Casting Consultant"
+      name: "Danielle Pretsfelder Demchick"
+      person_id: "pbp-daniellepretsfelderdemchick"
     - role: "Production Stage Manager"
       name: "William Joseph Barnes"
       person_id: "110967"
@@ -334,12 +346,48 @@ people:
     - role: "Production Props Supervisor"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "General Manager"
+      name: "Lane Marsh"
+      person_id: "64572"
+    - role: "Associate General Manager"
+      name: "Devon Miller"
+      person_id: "pbp-devonmiller"
+    - role: "Associate General Manager"
+      name: "Alexandra Wolfe"
+      person_id: "pbp-alexandrawolfe"
+    - role: "Company Manager"
+      name: "Michael Altbaum"
+      person_id: "78412"
+    - role: "Assistant Company Manager"
+      name: "Jared Pereida"
+      person_id: "pbp-jaredpereida"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Chaliece Dillon"
+      person_id: "pbp-chaliecedillon"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Devin Day"
       person_id: "pbp-devinday"
     - role: "Stage Manager"
       name: "Brian Lynn"
       person_id: "pbp-brianlynn"
+    - role: "Assistant Company Manager"
+      name: "Bianca Jean-Charles"
+      person_id: "pbp-biancajeancharles"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -656,17 +704,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Bianca Jean-Charles, Jared Pereida |
-| Associate General Manager | Alexandra Wolfe, Devon Miller |
 | Associate Producer for Robert Ahrens Productions | Evan Schild |
-| Casting | Caparelliotis Casting, David Caparelliotis, Joseph Grey |
-| Casting Consultant | Danielle Pretsfelder Demchick |
 | Co-Producer | BlumeSilver Productions/Carmen A. Quiñones, Burba Hayes/Gary DiMauro, Burnt Umber Productions/Barbara Freitag, Chris Aniello, Eric Passmore, Excelsior Entertainment, Grace Street Creative Group, Haley Swindal, JAS Theatricals Limited/Robson Entertainment, James L Nederlander, Jay Alix &amp; Una Jackman, John Gore Organization/HunterJohnsonXpedition, Kors Le Pere Theatricals LLC, M. Kilburg Reedy, MatPat &amp; Stephanie Patrick, Morris Berchard/Ken &amp; Mady Kades, No Guarantees Productions, Paz Joeyen-Waldorf Productions/MAGR Productions, Peter Askin, Peter May/Silva Theatrical Group, Richard Batchelder/HaffnerWright Theatricals, Roy Putrino/Ted Snowdon, Salman Al-Rashid/Jamie deRoy, Seriff Productions LLC, Susan Goulet, The Shubert Organization, Wild Oak Media, Willette Murphy Klausner |
-| Company Manager | Michael Altbaum |
-| General Manager | Lane Marsh |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Matt Polk |
 | Producer | Robert Ahrens, Tom Kirdahy |
 | Senior Associate Producer for Tom Kirdahy Productions | Cynthia J. Tong |
 
@@ -674,6 +713,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Bianca Jean-Charles, Jared Pereida |
+| Associate General Manager | Alexandra Wolfe, Devon Miller |
+| Casting | Caparelliotis Casting, David Caparelliotis, Joseph Grey |
+| Casting Consultant | Danielle Pretsfelder Demchick |
+| Company Manager | Michael Altbaum |
+| General Manager | Lane Marsh |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Matt Polk |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | Devin Day, William Joseph Barnes |
 | Stage Manager | Brian Lynn, Devin Day |

@@ -291,18 +291,75 @@ people:
       name: "Broadway+Across+America"
       person_id: "13039"
   crew:
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "associate general manager"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "company manager"
+      name: "Jolie Gabler"
+      person_id: "59002"
     - role: "stage manager"
       name: "Lois Griffing"
       person_id: "68329"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
     - role: "production stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
     - role: "Stage Manager"
       name: "Lois Griffing"
       person_id: "68329"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Associate General Manager"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "Company Manager"
+      name: "Jolie Gabler"
+      person_id: "59002"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Press Representative"
+      name: "Diana Rissetto"
+      person_id: "pbp-dianarissetto"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -570,24 +627,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | John E Gendron |
 | Associate Producer | Broadway+Across+America |
-| Casting | Telsey + Company |
-| Company Manager | Jolie Gabler |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | Jeffrey Richards Associates |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg, Irene Gandy, Shane Marshall Brown |
 | Producer | Alan D. Marks, Amy Danis, Bat-Barry Productions, Daryl Roth, Eric Falkenstein, Jack Thomas, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Judith Resnick, Mark Johannes, Michael Fuchs, Morris Berchard, Morton Swinsky, Norton Herrick, Ronald Frankel, Scott M. Delman, Steve Traxler, Weinstein Live Entertainment |
-| advertising | Inc. Spotco |
-| associate general manager | John E Gendron |
 | associate producer | Broadway+Across+America |
-| casting | Telsey + Company |
-| company manager | Jolie Gabler |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| general press representative | Jeffrey Richards Associates |
 | producer | Steve Traxler |
 | producer (in association with) | JAM Theatricals |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -596,8 +638,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | John E Gendron |
+| Casting | Telsey + Company |
+| Company Manager | Jolie Gabler |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg, Irene Gandy, Shane Marshall Brown |
 | Production Stage Manager | Robert Bennett |
 | Stage Manager | Lois Griffing |
+| advertising | Inc. Spotco |
+| associate general manager | John E Gendron |
+| casting | Telsey + Company |
+| company manager | Jolie Gabler |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Lois Griffing |
 

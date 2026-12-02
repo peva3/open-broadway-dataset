@@ -268,15 +268,30 @@ people:
       name: "Zev Buffman"
       person_id: "pbp-zevbuffman"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Diana Shumlin"
+      person_id: "23320"
     - role: "production stage manager"
       name: "Edward Julien"
       person_id: "28029"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "company manager"
+      name: "Irving Cone"
+      person_id: "48732"
     - role: "assistant stage manager"
       name: "Jan DeVries"
       person_id: "52386"
     - role: "stage manager"
       name: "Lola Shumlin"
       person_id: "68439"
+    - role: "press representative"
+      name: "Midori Lederer"
+      person_id: "79521"
     - role: "Production Stage Manager"
       name: "Edward Julien"
       person_id: "28029"
@@ -286,6 +301,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jan DeVries"
       person_id: "52386"
+    - role: "General Manager"
+      name: "Diana Shumlin"
+      person_id: "23320"
+    - role: "Company Manager"
+      name: "Irving Cone"
+      person_id: "48732"
+    - role: "General Press Representative"
+      name: "Bill Doll &amp; Company, Inc."
+      person_id: "pbp-billdollampcompanyinc"
+    - role: "Press Representative"
+      name: "Midori Lederer"
+      person_id: "79521"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Press Representative"
+      name: "Virginia Holden"
+      person_id: "107902"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Production Stage Manager"
       name: "Daniel Broun"
       person_id: "20871"
@@ -473,17 +509,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| Company Manager | Irving Cone |
-| General Manager | Diana Shumlin |
-| General Press Representative | Bill Doll &amp; Company, Inc. |
-| Press Representative | Midori Lederer, Ted Goldsmith, Virginia Holden |
 | Producer | Zev Buffman |
-| advertising | Fred Golden |
-| company manager | Irving Cone |
-| general manager | Diana Shumlin |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Midori Lederer |
 | producer | Zev Bufman |
 | producer (in association with) | James Riley |
 
@@ -491,10 +517,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Jan DeVries |
+| Company Manager | Irving Cone |
+| General Manager | Diana Shumlin |
+| General Press Representative | Bill Doll &amp; Company, Inc. |
+| Press Representative | Midori Lederer, Ted Goldsmith, Virginia Holden |
 | Production Stage Manager | Daniel Broun, Edward Julien |
 | Stage Manager | Lola Shumlin |
+| advertising | Fred Golden |
 | assistant stage manager | Jan DeVries |
+| company manager | Irving Cone |
+| general manager | Diana Shumlin |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Midori Lederer |
 | production stage manager | Edward Julien |
 | stage manager | Lola Shumlin |
 

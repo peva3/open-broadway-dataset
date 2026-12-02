@@ -524,12 +524,24 @@ people:
     - role: "production stage manager"
       name: "George Thorn"
       person_id: "39476"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "Production Stage Manager"
       name: "Jake Hamilton"
       person_id: "51093"
     - role: "Production Stage Manager"
       name: "George Thorn"
       person_id: "39476"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "General Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "General Press Representative"
+      name: "Robert Larkin"
+      person_id: "94390"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -733,10 +745,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Roy A Somlyo |
-| General Press Representative | James D Proctor, Robert Larkin |
 | Producer | Alexander H Cohen |
-| general manager | Roy A Somlyo |
 | producer | Alexander H Cohen |
 | producer (in association with) | Joseph Wishy |
 
@@ -744,7 +753,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Roy A Somlyo |
+| General Press Representative | James D Proctor, Robert Larkin |
 | Production Stage Manager | George Thorn, Jake Hamilton |
+| general manager | Roy A Somlyo |
 | production stage manager | George Thorn |
 
 ## Orchestra

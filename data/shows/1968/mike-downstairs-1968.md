@@ -325,6 +325,12 @@ people:
     - role: "Stage Manager"
       name: "Carol Raymont"
       person_id: "14807"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "General Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -493,7 +499,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Philip Turk |
-| General Press Representative | Betty Lee Hunt, Henry Luhrman |
 | Producer | Abe Margolies, Edward A. Franck, Zev Buffman |
 | producer | Abe Margolies |
 
@@ -501,6 +506,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Betty Lee Hunt, Henry Luhrman |
 | Production Stage Manager | William Krot |
 | Stage Manager | Carol Raymont |
 | production stage manager | William Krot |

@@ -135,12 +135,24 @@ people:
       name: "Nan Pearlman"
       person_id: "83374"
   crew:
+    - role: "company manager"
+      name: "Al J Isaac"
+      person_id: "1607"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "press representative"
+      name: "Inc. Gifford / Wallace"
+      person_id: "40427"
     - role: "production stage manager"
       name: "Herb Vogler"
       person_id: "46505"
     - role: "stage manager"
       name: "Joel Tropper"
       person_id: "56625"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
     - role: "Production Stage Manager"
       name: "Herb Vogler"
       person_id: "46505"
@@ -150,6 +162,24 @@ people:
     - role: "Stage Manager"
       name: "Joel Tropper"
       person_id: "56625"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "Al J Isaac"
+      person_id: "1607"
+    - role: "Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
+    - role: "Press Representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
+    - role: "Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -427,25 +457,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Nan Pearlman |
-| Company Manager | Al J Isaac |
-| General Manager | Marvin A Krauss |
-| Press Representative | Gifford / Wallace, Inc., Glenna Freedman, Tom Trenkle |
 | Producer | Edgar Lansbury, Joseph Beruh |
-| advertising | Ash  LeDonne |
 | associate producer | Nan Pearlman |
-| company manager | Al J Isaac |
-| general manager | Marvin A Krauss |
-| press representative | Inc. Gifford / Wallace |
 | producer | Edgar Lansbury |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Company Manager | Al J Isaac |
+| General Manager | Marvin A Krauss |
+| Press Representative | Gifford / Wallace, Inc., Glenna Freedman, Tom Trenkle |
 | Production Stage Manager | Herb Vogler |
 | Stage Manager | Herb Vogler, Joel Tropper |
+| advertising | Ash  LeDonne |
+| company manager | Al J Isaac |
+| general manager | Marvin A Krauss |
+| press representative | Inc. Gifford / Wallace |
 | production stage manager | Herb Vogler |
 | stage manager | Joel Tropper |
 

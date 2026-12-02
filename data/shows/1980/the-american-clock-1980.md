@@ -336,9 +336,24 @@ people:
       name: "Harold Clurman Theater"
       person_id: "43236"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Al Isaac"
+      person_id: "1606"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "stage manager"
       name: "Jane Neufeld"
       person_id: "52705"
+    - role: "general press representative"
+      name: "Joe Wolhandler Associates"
+      person_id: "56554"
+    - role: "casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
     - role: "production stage manager"
       name: "Robert LoBianco"
       person_id: "94434"
@@ -348,6 +363,24 @@ people:
     - role: "Stage Manager"
       name: "Jane E Neufeld"
       person_id: "52548"
+    - role: "Casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "General Manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
+    - role: "Company Manager"
+      name: "Al J Isaac"
+      person_id: "1607"
+    - role: "General Press Representative"
+      name: "Joe Wolhandler"
+      person_id: "56553"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -534,18 +567,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Lynn Kressel |
-| Company Manager | Al J Isaac |
-| General Manager | Jack Schlissel, Jay Kingwill |
-| General Press Representative | Joe Wolhandler |
 | Original Producer | Harold Clurman Theater |
 | Producer | Herbert Wasserman, Jack Garfein, Warner Theatre Productions, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Lynn Kressel |
-| company manager | Al Isaac |
-| general manager | Jack Schlissel |
-| general press representative | Joe Wolhandler Associates |
 | producer | Herbert Wasserman |
 | producer (original producer) | Harold Clurman Theater |
 
@@ -553,8 +576,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Lynn Kressel |
+| Company Manager | Al J Isaac |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| General Press Representative | Joe Wolhandler |
 | Production Stage Manager | Robert LoBianco |
 | Stage Manager | Jane E Neufeld |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Lynn Kressel |
+| company manager | Al Isaac |
+| general manager | Jack Schlissel |
+| general press representative | Joe Wolhandler Associates |
 | production stage manager | Robert LoBianco |
 | stage manager | Jane Neufeld |
 

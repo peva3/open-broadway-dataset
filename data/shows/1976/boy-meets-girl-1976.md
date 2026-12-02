@@ -296,9 +296,21 @@ people:
       name: "The Phoenix Theatre"
       person_id: "103864"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "casting"
+      name: "Bonnie Golub"
+      person_id: "12418"
+    - role: "press representative"
+      name: "Inc. Gifford / Wallace"
+      person_id: "40427"
     - role: "stage manager"
       name: "Jonathan Penzner"
       person_id: "59176"
+    - role: "general manager"
+      name: "Marilyn S Miller"
+      person_id: "73876"
     - role: "production manager"
       name: "Robert Beard"
       person_id: "93751"
@@ -311,6 +323,18 @@ people:
     - role: "Stage Manager"
       name: "Peter DeNicola"
       person_id: "89106"
+    - role: "Casting"
+      name: "Bonnie Golub"
+      person_id: "12418"
+    - role: "General Manager"
+      name: "Marilyn S Miller"
+      person_id: "73876"
+    - role: "Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -479,23 +503,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Bonnie Golub |
-| General Manager | Marilyn S Miller |
-| Press Representative | Gifford / Wallace, Inc. |
 | Producer | The Phoenix Theatre |
-| advertising | Ash  LeDonne |
-| casting | Bonnie Golub |
-| general manager | Marilyn S Miller |
-| press representative | Inc. Gifford / Wallace |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Bonnie Golub |
+| General Manager | Marilyn S Miller |
+| Press Representative | Gifford / Wallace, Inc. |
 | Production Manager | Robert Beard |
 | Stage Manager | Jonathan Penzner, Peter DeNicola |
+| advertising | Ash  LeDonne |
+| casting | Bonnie Golub |
+| general manager | Marilyn S Miller |
+| press representative | Inc. Gifford / Wallace |
 | production manager | Robert Beard |
 | stage manager | Jonathan Penzner |
 

@@ -309,6 +309,12 @@ people:
     - role: "Stage Manager"
       name: "Bill Callan"
       person_id: "pbp-billcallan"
+    - role: "General Press Representative"
+      name: "Mike Merrick"
+      person_id: "79616"
+    - role: "General Press Representative"
+      name: "Nancy Love"
+      person_id: "pbp-nancylove"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -477,7 +483,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard King |
-| General Press Representative | Mike Merrick, Nancy Love |
 | Producer | Lee Guber, Shelly Gross |
 | producer | Lee Guber |
 
@@ -485,6 +490,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Mike Merrick, Nancy Love |
 | Stage Manager | Bill Callan |
 
 ## Orchestra

@@ -228,12 +228,18 @@ people:
     - role: "stage manager"
       name: "Edward Julien"
       person_id: "28029"
+    - role: "press representative"
+      name: "George Ross"
+      person_id: "39330"
     - role: "Production Stage Manager"
       name: "Doris S Einstein"
       person_id: "24746"
     - role: "Stage Manager"
       name: "Edward Julien"
       person_id: "28029"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -378,9 +384,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | George Ross |
 | Producer | Dick Randall, Jerome Rudolph, Play Producers, Inc. |
-| press representative | George Ross |
 | producer | Jerome Rudolph |
 | producer (by arrangement with) | Morgan Wilson |
 
@@ -388,8 +392,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | George Ross |
 | Production Stage Manager | Doris S Einstein |
 | Stage Manager | Edward Julien |
+| press representative | George Ross |
 | production stage manager | Doris S Einstein |
 | stage manager | Edward Julien |
 

@@ -369,12 +369,33 @@ people:
       name: "Cathy Pinsky"
       person_id: "pbp-cathypinsky"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "associate company manager"
+      name: "Charlissa Jackson"
+      person_id: "17254"
+    - role: "casting"
+      name: "Dave Clemmons"
+      person_id: "21395"
     - role: "stage manager"
       name: "Jason Trubitt"
       person_id: "53204"
     - role: "production stage manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Seth Marquette"
+      person_id: "99343"
+    - role: "web design/internet marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
     - role: "assistant stage manager"
       name: "Thomas Gates"
       person_id: "104480"
@@ -387,6 +408,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Thomas J Gates"
       person_id: "104552"
+    - role: "Casting"
+      name: "Dave Clemmons"
+      person_id: "21395"
+    - role: "General Manager"
+      name: "Ken Denison"
+      person_id: "pbp-kendenison"
+    - role: "Company Manager"
+      name: "Seth Marquette"
+      person_id: "99343"
+    - role: "Associate Company Manager"
+      name: "Charlissa Jackson"
+      person_id: "17254"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Stage Manager"
       name: "Jennifer Marik"
       person_id: "54568"
@@ -864,39 +915,39 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Charlissa Jackson |
 | Associate Producer | Cathy Pinsky, Charlie Maffei, Douglas R. Feurring, Gary Maffei, Jonathan Pinsky, Ken Denison |
-| Casting | Dave Clemmons |
 | Co-Producer | Dallas Summer Musicals, Danny Seraphine, Rick Wolkenberg, Robert G Bartner |
 | Co-Producers | Sibling Entertainment |
-| Company Manager | Seth Marquette |
-| General Manager | Ken Denison |
-| Marketing | TMG - The Marketing Group |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jessica Johnson, Matt Polk |
 | Producer | Gutterman Productions, Jeff Calhoun, John McDaniel, Leiter /Levine, Producers Four, Scott Prisand |
-| advertising | Inc. Spotco |
-| associate company manager | Charlissa Jackson |
 | associate producer | Jonathan Pinsky |
-| casting | Dave Clemmons |
-| company manager | Seth Marquette |
 | coordinating producer | Lauren Doll |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Boneau  Bryan Brown |
 | producer | Gutterman Productions |
 | producer (in association with) | Dallas Summer Musicals, Rick Wolkenberg |
-| web design/internet marketing | Situation Marketing |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Thomas J Gates |
+| Associate Company Manager | Charlissa Jackson |
+| Casting | Dave Clemmons |
+| Company Manager | Seth Marquette |
+| General Manager | Ken Denison |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Kimberly Russell |
 | Stage Manager | Jason Trubitt, Jennifer Marik |
+| advertising | Inc. Spotco |
 | assistant stage manager | Thomas Gates |
+| associate company manager | Charlissa Jackson |
+| casting | Dave Clemmons |
+| company manager | Seth Marquette |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Kimberly Russell |
 | stage manager | Jason Trubitt |
+| web design/internet marketing | Situation Marketing |
 
 ## Orchestra
 

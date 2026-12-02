@@ -127,6 +127,18 @@ people:
     - role: "Stage Manager"
       name: "Jim Oyster"
       person_id: "55533"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -256,8 +268,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Victor Samrock |
-| Press Representative | Bob Ullman, Harvey B Sabinson, Lee Solters |
 | Producer | Martin Gabel |
 | producer | Martin Gabel |
 
@@ -265,6 +275,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Victor Samrock |
+| Press Representative | Bob Ullman, Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Paul Foley |
 | Stage Manager | Jim Oyster |
 | production stage manager | Paul A Foley |

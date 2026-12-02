@@ -282,9 +282,24 @@ people:
       name: "John Roberdeau"
       person_id: "58441"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Cindy Valk"
+      person_id: "18271"
     - role: "assistant stage manager"
       name: "David Silber"
       person_id: "22288"
+    - role: "assistant company manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -300,6 +315,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Silber"
       person_id: "22288"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Kingwill &amp; Goossen, Inc."
+      person_id: "pbp-kingwillampgoosseninc"
+    - role: "Assistant Company Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "Cindy Valk"
+      person_id: "18271"
+    - role: "General Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "General Press Representative"
+      name: "Keith Sherman"
+      person_id: "63021"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -532,19 +574,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Assistant Company Manager | Susan Sampliner |
 | Associate Producer | John Roberdeau, Robert Michael Geisler |
-| Casting | Hughes / Moss Casting |
-| General Manager | Kingwill &amp; Goossen, Inc. |
-| General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
 | Producer | Bryan Bantry, Douglas Urbanski, James M Nederlander, Karl Allison |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | Susan Sampliner |
 | associate producer | John Roberdeau |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Cindy Valk |
 | producer | Douglas Urbanski |
 | producer (in association with) | Duncan C Weldon |
 
@@ -552,10 +584,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Susan Sampliner |
 | Assistant Stage Manager | David Silber |
+| Casting | Hughes / Moss Casting |
+| General Manager | Kingwill &amp; Goossen, Inc. |
+| General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | William Weaver |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | Susan Sampliner |
 | assistant stage manager | David Silber |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Cindy Valk |
 | production stage manager | Warren Crane |
 | stage manager | William Weaver |
 

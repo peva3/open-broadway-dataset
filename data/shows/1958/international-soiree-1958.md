@@ -70,6 +70,18 @@ people:
     - role: "Stage Manager"
       name: "Milton Stern"
       person_id: "80149"
+    - role: "Company Manager"
+      name: "Herman Light"
+      person_id: "pbp-hermanlight"
+    - role: "General Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "General Press Representative"
+      name: "Jane Randall"
+      person_id: "52723"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -190,8 +202,6 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Herman Light |
-| General Press Representative | Irvin Dorfman, Jane Randall, Nat N Dorfman |
 | Producer | Arthur Lesser |
 | producer | Arthur Lesser |
 
@@ -199,6 +209,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Herman Light |
+| General Press Representative | Irvin Dorfman, Jane Randall, Nat N Dorfman |
 | Stage Manager | Milton Stern |
 
 ## Orchestra

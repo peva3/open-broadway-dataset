@@ -205,15 +205,33 @@ people:
     - role: "stage manager"
       name: "Edward P Dimond"
       person_id: "28188"
+    - role: "general manager"
+      name: "Gertrude Macy"
+      person_id: "40294"
     - role: "assistant stage manager"
       name: "Peter Boyne"
       person_id: "89041"
+    - role: "press representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "company manager"
+      name: "William Tisdale"
+      person_id: "111605"
     - role: "Stage Manager"
       name: "Edward P Dimond"
       person_id: "28188"
     - role: "Assistant Stage Manager"
       name: "Peter Boyne"
       person_id: "89041"
+    - role: "General Manager"
+      name: "Gertrude Macy"
+      person_id: "40294"
+    - role: "Company Manager"
+      name: "William G Tisdale"
+      person_id: "110655"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -361,13 +379,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William G Tisdale |
-| General Manager | Gertrude Macy |
-| Press Representative | Walter Alford |
 | Producer | Katharine Cornell |
-| company manager | William Tisdale |
-| general manager | Gertrude Macy |
-| press representative | Walter Alford |
 | producer | Katharine Cornell |
 
 ## Stage Crew
@@ -375,8 +387,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Peter Boyne |
+| Company Manager | William G Tisdale |
+| General Manager | Gertrude Macy |
+| Press Representative | Walter Alford |
 | Stage Manager | Edward P Dimond |
 | assistant stage manager | Peter Boyne |
+| company manager | William Tisdale |
+| general manager | Gertrude Macy |
+| press representative | Walter Alford |
 | stage manager | Edward P Dimond |
 
 ## Orchestra

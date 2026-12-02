@@ -237,18 +237,36 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "circle in the square press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
     - role: "production stage manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
     - role: "stage manager"
       name: "Robert O'Rourke"
       person_id: "94616"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Production Stage Manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
     - role: "Stage Manager"
       name: "Robert O'Rourke"
       person_id: "94616"
+    - role: "Casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Circle in the Square Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -442,21 +460,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Lynn Kressel |
-| Circle in the Square Press Representative | Leo Stern |
-| Company Manager | William Conn |
 | Producer | Circle in the Square |
-| casting | Lynn Kressel |
-| circle in the square press representative | Leo Stern |
-| company manager | William Conn |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Lynn Kressel |
+| Circle in the Square Press Representative | Leo Stern |
+| Company Manager | William Conn |
 | Production Stage Manager | Nicholas Russiyan |
 | Stage Manager | Robert O'Rourke |
+| casting | Lynn Kressel |
+| circle in the square press representative | Leo Stern |
+| company manager | William Conn |
 | production stage manager | Nicholas Russiyan |
 | stage manager | Robert O'Rourke |
 

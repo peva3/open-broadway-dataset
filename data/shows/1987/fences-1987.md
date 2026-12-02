@@ -240,9 +240,24 @@ people:
       name: "Carole Shorenstein Hays"
       person_id: "14881"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "company manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "advertising"
+      name: "Spier  BBDO"
+      person_id: "100699"
     - role: "stage manager"
       name: "Terrence J Witter"
       person_id: "103490"
@@ -252,6 +267,27 @@ people:
     - role: "Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "Casting"
+      name: "Simon &amp; Kumin Casting, Inc."
+      person_id: "pbp-simonampkumincastinginc"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "Reva Cooper"
+      person_id: "pbp-revacooper"
+    - role: "General Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising"
+      name: "Spier  BBDO"
+      person_id: "100699"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1033,17 +1069,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Spier  BBDO |
-| Casting | Simon &amp; Kumin Casting, Inc. |
-| Company Manager | Lisa M Poyer |
-| General Manager | Robert Kamlot |
-| General Press Representative | Adrian Bryan Brown, Joshua Ellis, Reva Cooper |
 | Producer | Carole Shorenstein Hays |
-| advertising | Spier  BBDO |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Lisa M Poyer |
-| general manager | Robert Kamlot |
-| general press representative | Joshua Ellis |
 | producer | Carole Shorenstein Hays |
 | producer (in association with) | Yale Repertory Theatre |
 
@@ -1051,8 +1077,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Spier  BBDO |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | Lisa M Poyer |
+| General Manager | Robert Kamlot |
+| General Press Representative | Adrian Bryan Brown, Joshua Ellis, Reva Cooper |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Terrence J Witter |
+| advertising | Spier  BBDO |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Lisa M Poyer |
+| general manager | Robert Kamlot |
+| general press representative | Joshua Ellis |
 | production stage manager | Martin Gold |
 | stage manager | Terrence J Witter |
 

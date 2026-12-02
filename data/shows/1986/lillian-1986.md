@@ -148,18 +148,42 @@ people:
       name: "Kenneth Feld"
       person_id: "pbp-kennethfeld"
   crew:
+    - role: "general manager"
+      name: "Alan C Wasser"
+      person_id: "1777"
+    - role: "assistant to the general managers"
+      name: "Beth Riedmann"
+      person_id: "10337"
     - role: "stage manager"
       name: "David Malvin"
       person_id: "22026"
+    - role: "general press representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "production stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "advertising"
+      name: "Norman Weiner"
+      person_id: "85517"
     - role: "Production Stage Manager"
       name: "Dianne Trulock"
       person_id: "23429"
     - role: "Stage Manager"
       name: "David Malvin"
       person_id: "22026"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Norman Weiner"
+      person_id: "85517"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -332,15 +356,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Norman Weiner |
 | Co - Producer | Bob Shanks, Kenneth Feld |
-| General Manager | Alan Wasser, Douglas C Baker |
-| General Press Representative | David Powers |
 | Producer | Ann Shanks, Ronald S Lee, The John F. Kennedy Center for the Performing Arts |
-| advertising | Norman Weiner |
-| assistant to the general managers | Beth Riedmann |
-| general manager | Alan C Wasser |
-| general press representative | David Powers |
 | producer | Ann Shanks |
 | producer (co-producer) | Bob Shanks |
 
@@ -348,8 +365,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Norman Weiner |
+| General Manager | Alan Wasser, Douglas C Baker |
+| General Press Representative | David Powers |
 | Production Stage Manager | Dianne Trulock |
 | Stage Manager | David Malvin |
+| advertising | Norman Weiner |
+| assistant to the general managers | Beth Riedmann |
+| general manager | Alan C Wasser |
+| general press representative | David Powers |
 | production stage manager | Dianne Trulock |
 | stage manager | David Malvin |
 

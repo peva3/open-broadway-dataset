@@ -408,18 +408,45 @@ people:
       name: "Manny Kladitis"
       person_id: "71881"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "David R Richards"
+      person_id: "22170"
     - role: "production stage manager"
       name: "Maureen F Gibson"
       person_id: "77067"
     - role: "stage manager"
       name: "Richard Costabile"
       person_id: "92620"
+    - role: "general press representative"
+      name: "Inc. Springer Associates"
+      person_id: "100713"
     - role: "Production Stage Manager"
       name: "Maureen F Gibson"
       person_id: "77067"
     - role: "Stage Manager"
       name: "Richard Costabile"
       person_id: "92620"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "David R Richards"
+      person_id: "22170"
+    - role: "General Press Representative"
+      name: "Springer Associates PR"
+      person_id: "pbp-springerassociatespr"
+    - role: "Press Representative"
+      name: "John Springer"
+      person_id: "58588"
+    - role: "Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Press Representative"
+      name: "Ann Guzzi"
+      person_id: "pbp-annguzzi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -646,17 +673,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | John Miller Stephany |
-| Company Manager | David R Richards |
 | Executive Producer | Manny Kladitis |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Springer Associates PR |
-| Press Representative | Ann Guzzi, Candi Adams, John Springer |
 | Producer | National Actors Theatre |
 | associate producer | John Miller Stephany |
-| company manager | David R Richards |
 | executive producer | Manny Kladitis |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Inc. Springer Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -665,8 +685,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | David R Richards |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR |
+| Press Representative | Ann Guzzi, Candi Adams, John Springer |
 | Production Stage Manager | Maureen F Gibson |
 | Stage Manager | Richard Costabile |
+| company manager | David R Richards |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Inc. Springer Associates |
 | production stage manager | Maureen F Gibson |
 | stage manager | Richard Costabile |
 

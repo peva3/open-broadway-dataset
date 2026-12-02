@@ -567,15 +567,33 @@ people:
       name: "Susan MacNair"
       person_id: "102138"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "David Taylor"
       person_id: "22335"
     - role: "production stage manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "general manager"
+      name: "Maurice Schaded"
+      person_id: "77222"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "assistant stage manager"
       name: "Pat Trott"
       person_id: "86876"
+    - role: "company manager"
+      name: "Sally Campbell"
+      person_id: "97899"
+    - role: "casting"
+      name: "Shirley Rich"
+      person_id: "99948"
     - role: "Production Stage Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -585,6 +603,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Pat Trott"
       person_id: "86876"
+    - role: "Casting"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "General Manager"
+      name: "Maurice Schaded"
+      person_id: "77222"
+    - role: "Company Manager"
+      name: "Sally Campbell Morse"
+      person_id: "97900"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra:
     - instrument: "Drums"
       performer: "Ted Sommer"
@@ -1044,30 +1080,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Shirley Rich |
 | Co-Producer | Bernard Gersten, Bob Avian, Susan MacNair |
-| Company Manager | Sally Campbell Morse |
-| General Manager | Maurice Schaded |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Leo Stern |
 | Producer | Michael Bennett |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Shirley Rich |
-| company manager | Sally Campbell |
-| general manager | Maurice Schaded |
-| general press representative | Merle Debuskey |
-| press representative | Leo Stern |
 | producer (co-producer) | Susan MacNair |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Pat Trott |
+| Casting | Shirley Rich |
+| Company Manager | Sally Campbell Morse |
+| General Manager | Maurice Schaded |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Jeff Hamlin |
 | Stage Manager | David Taylor |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Pat Trott |
+| casting | Shirley Rich |
+| company manager | Sally Campbell |
+| general manager | Maurice Schaded |
+| general press representative | Merle Debuskey |
+| press representative | Leo Stern |
 | production stage manager | Jeff Hamlin |
 | stage manager | David Taylor |
 

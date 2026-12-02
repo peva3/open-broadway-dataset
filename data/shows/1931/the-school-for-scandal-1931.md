@@ -234,9 +234,21 @@ people:
     - role: "stage manager"
       name: "Ed A McHugh"
       person_id: "26518"
+    - role: "press representative"
+      name: "Frank McGrann"
+      person_id: "35755"
+    - role: "company manager"
+      name: "Lewis Newman"
+      person_id: "67047"
     - role: "Stage Manager"
       name: "Ed A McHugh"
       person_id: "26518"
+    - role: "Company Manager"
+      name: "Lewis Newman"
+      person_id: "67047"
+    - role: "Press"
+      name: "Frank McGrann"
+      person_id: "35755"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -392,18 +404,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Lewis Newman |
-| Press | Frank McGrann |
 | Producer | Lee Shubert |
-| company manager | Lewis Newman |
-| press representative | Frank McGrann |
 | producer | Lee Shubert |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lewis Newman |
+| Press | Frank McGrann |
 | Stage Manager | Ed A McHugh |
+| company manager | Lewis Newman |
+| press representative | Frank McGrann |
 | stage manager | Ed A McHugh |
 
 ## Orchestra

@@ -87,6 +87,9 @@ people:
       name: "Charles Kasher"
       person_id: "16552"
   crew:
+    - role: "press representative"
+      name: "Barry Kobrin"
+      person_id: "8554"
     - role: "production stage manager"
       name: "Thomas Bohdanetzky"
       person_id: "104363"
@@ -99,6 +102,12 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Press Representative"
+      name: "The Mike Merrick Company"
+      person_id: "pbp-themikemerrickcompany"
+    - role: "Press Representative"
+      name: "Barry Kobrin"
+      person_id: "8554"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -253,17 +262,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Barry Kobrin, The Mike Merrick Company |
 | Producer | Bill Freedman, Charles Kasher |
-| press representative | Barry Kobrin |
 | producer | Charles Kasher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Barry Kobrin, The Mike Merrick Company |
 | Production Stage Manager | Thomas Bohdanetzky |
 | Stage Manager | Wayne Carson |
+| press representative | Barry Kobrin |
 | production stage manager | Thomas Bohdanetzky |
 | stage manager | Wayne Carson |
 

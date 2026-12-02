@@ -240,9 +240,24 @@ people:
       name: "Barry Grove"
       person_id: "8536"
   crew:
+    - role: "press associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denise Cooper"
+      person_id: "22954"
     - role: "stage manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "mtc general manager"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - role: "casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
@@ -255,6 +270,30 @@ people:
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "MTC General Manager"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - role: "MTC Associate General Manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "Company Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Marketing Consultant"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -538,27 +577,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Denise Cooper |
-| MTC Associate General Manager | Seth Shepsle |
 | MTC Executive Producer | Barry Grove |
-| MTC General Manager | Harold Wolpert |
-| Marketing Consultant | TMG - The Marketing Group |
-| Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Jim Byk |
 | Producer | Manhattan+Theatre+Club |
-| casting | Nancy Piccione |
-| company manager | Denise Cooper |
-| mtc general manager | Harold Wolpert |
-| press associate | Aaron Meier |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Denise Cooper |
+| MTC Associate General Manager | Seth Shepsle |
+| MTC General Manager | Harold Wolpert |
 | MTC Production Manager | Michael R Moody |
+| Marketing Consultant | TMG - The Marketing Group |
+| Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Jim Byk |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
+| casting | Nancy Piccione |
+| company manager | Denise Cooper |
+| mtc general manager | Harold Wolpert |
+| press associate | Aaron Meier |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 

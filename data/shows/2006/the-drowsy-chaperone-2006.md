@@ -562,6 +562,18 @@ people:
       name: "Mariano Tolentino Jr."
       person_id: "73297"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "Karen Moore"
       person_id: "61815"
@@ -571,6 +583,15 @@ people:
     - role: "assistant stage manager"
       name: "Rachel S McCutchen"
       person_id: "90873"
+    - role: "assistant company manager"
+      name: "Robert E Jones"
+      person_id: "94025"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Seth Marquette"
+      person_id: "99343"
     - role: "Production Stage Manager"
       name: "Karen Moore"
       person_id: "61815"
@@ -580,6 +601,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rachel S McCutchen"
       person_id: "90873"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "Seth Marquette"
+      person_id: "99343"
+    - role: "Assistant Company Manager"
+      name: "Robert Jones"
+      person_id: "94315"
+    - role: "General Press Representation"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Company Manager"
+      name: "Bruce Kagel"
+      person_id: "13194"
+    - role: "Assistant Company Manager"
+      name: "Elizabeth M Talmadge"
+      person_id: "29663"
   orchestra:
     - instrument: "percussion"
       performer: "\"ii\" Bill Hayes"
@@ -2058,24 +2115,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Elizabeth M Talmadge, Robert Jones |
 | Associate Producer | Mariano Tolentino Jr., Sonny Everett |
-| Casting | Telsey + Company |
-| Company Manager | Bruce Kagel, Seth Marquette |
-| General Manager | The Charlotte Wilcox Company |
-| General Press Representation | Aperture Public Relations |
-| Marketing | TMG - The Marketing Group |
-| Press Representative | Chris Boneau, Heath Schwartz, Joe Perrotta |
 | Producer | Barbara Freitag, Bob Boyett, Jill Furman, Kevin McCollum, Ostar Productions, Roy Miller, Stephanie P McClelland |
-| advertising | Inc. Spotco |
-| assistant company manager | Robert E Jones |
 | associate producer | Mariano Tolentino Jr. |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Seth Marquette |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Boneau  Bryan Brown |
 | producer | Boyett Ostar Productions |
 | producer (by special arrangement) | Paul Mack |
 
@@ -2083,10 +2125,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Elizabeth M Talmadge, Robert Jones |
 | Assistant Stage Manager | Rachel S McCutchen |
+| Casting | Telsey + Company |
+| Company Manager | Bruce Kagel, Seth Marquette |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representation | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Chris Boneau, Heath Schwartz, Joe Perrotta |
 | Production Stage Manager | Karen Moore |
 | Stage Manager | Joshua Halperin |
+| advertising | Inc. Spotco |
+| assistant company manager | Robert E Jones |
 | assistant stage manager | Rachel S McCutchen |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Seth Marquette |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Karen Moore |
 | stage manager | Peter Wolf |
 

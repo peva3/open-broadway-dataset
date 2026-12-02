@@ -495,12 +495,21 @@ people:
       name: "Lawrence Carr"
       person_id: "65265"
   crew:
+    - role: "press representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "general manager"
+      name: "Ben F Stein"
+      person_id: "9173"
     - role: "stage manager"
       name: "Duane Camp"
       person_id: "25859"
     - role: "assistant stage manager"
       name: "Frank Roberts"
       person_id: "35903"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "master carpenter"
       name: "Joseph Harbach"
       person_id: "59652"
@@ -522,6 +531,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frank Roberts"
       person_id: "35903"
+    - role: "General Manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -806,24 +824,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| General Manager | Ben F Stein |
-| Press Representative | Arthur Cantor |
 | Producer | Lawrence Carr, Robert Fryer |
-| advertising | Fred Golden |
-| general manager | Ben F Stein |
-| press representative | Arthur Cantor |
 | producer | Robert Fryer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Frank Roberts, Wally Mohr, Walter Riemer |
+| General Manager | Ben F Stein |
+| Press Representative | Arthur Cantor |
 | Production Manager | Robert Linden |
 | Stage Manager | Duane Camp |
+| advertising | Fred Golden |
 | assistant stage manager | Frank Roberts |
+| general manager | Ben F Stein |
 | master carpenter | Joseph Harbach |
+| press representative | Arthur Cantor |
 | production manager | Robert Linden |
 | stage manager | Duane Camp |
 

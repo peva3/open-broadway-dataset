@@ -237,15 +237,57 @@ people:
       name: "Spring Sirkin"
       person_id: "100712"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Alan Filderman"
+      person_id: "1812"
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
     - role: "production stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "general manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
     - role: "Production Stage Manager"
       name: "Dianne Trulock"
       person_id: "23429"
     - role: "Assistant Stage Manager"
       name: "Linda Barnes"
       person_id: "pbp-lindabarnes"
+    - role: "Casting"
+      name: "Alan Filderman"
+      person_id: "1812"
+    - role: "Casting Associate"
+      name: "Cindi Rush"
+      person_id: "pbp-cindirush"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Press Representative"
+      name: "Terry M. Lilly"
+      person_id: "pbp-terrymlilly"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1002,27 +1044,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Casting | Alan Filderman |
-| Casting Associate | Cindi Rush |
-| Company Manager | Bruce Klinger |
-| General Manager | Stuart Thompson Productions |
-| General Press Representative | Bill Evans |
-| Press Representative | Jim Randolph, Terry M. Lilly, Tom D'Ambrosio |
 | Producer | Lewis Allen, Robert Whitehead, Spring Sirkin |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Alan Filderman |
-| company manager | Bruce Klinger |
-| general manager | Stuart Thompson Productions |
-| press representative | Bill Evans +Associates |
 | producer | Robert Whitehead |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant Stage Manager | Linda Barnes |
+| Casting | Alan Filderman |
+| Casting Associate | Cindi Rush |
+| Company Manager | Bruce Klinger |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Bill Evans |
+| Press Representative | Jim Randolph, Terry M. Lilly, Tom D'Ambrosio |
 | Production Stage Manager | Dianne Trulock |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Alan Filderman |
+| company manager | Bruce Klinger |
+| general manager | Stuart Thompson Productions |
+| press representative | Bill Evans +Associates |
 | production stage manager | Dianne Trulock |
 
 ## Orchestra

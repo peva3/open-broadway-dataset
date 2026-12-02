@@ -746,12 +746,30 @@ people:
     - role: "stage manager"
       name: "Amber Wedin"
       person_id: "4228"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "production stage manager"
       name: "Beverly Jenkins"
       person_id: "10941"
+    - role: "company manager"
+      name: "Brig Berney"
+      person_id: "12997"
     - role: "assistant stage manager"
       name: "Heather Hogan"
       person_id: "44865"
+    - role: "general manager"
+      name: "John S Corker"
+      person_id: "58481"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "marketing"
+      name: "Scott A Moore"
+      person_id: "98924"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
@@ -761,6 +779,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Heather Hogan"
       person_id: "44865"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "John S Corker"
+      person_id: "58481"
+    - role: "General Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Melissa Bixler"
+      person_id: "pbp-melissabixler"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
@@ -770,6 +818,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael T. Clarkston"
       person_id: "pbp-michaeltclarkston"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
   orchestra:
     - instrument: "keyboard 1"
       performer: "Alex Lacamoire"
@@ -2269,31 +2320,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Hal Newman, Ruth Hendel |
-| Casting | Telsey + Company |
-| Company Manager | Brig Berney |
-| General Manager | John S Corker, Lizbeth Cone |
-| General Press Representative | Barlow Hartman |
-| Press Representative | John Barlow, Matt Ross, Melissa Bixler, Michael Hartman, Wayne Wolfe |
 | Producer | Jeffrey Seller, Jill Furman, Kevin McCollum, Michael Skipper, Peter Fine, Robyn Goodman, Sander Jacobs, Sonny Everett, Walter Grossman |
-| advertising | Inc. Spotco |
 | associate producer | Harold Newman |
-| casting | Telsey + Company |
-| company manager | Brig Berney |
-| general manager | John S Corker |
-| marketing | Scott A Moore |
-| press representative | Barlow Hartman Public Relations |
 | producer | Mike Skipper |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Heather Hogan, Michael T. Clarkston |
+| Casting | Telsey + Company |
+| Company Manager | Brig Berney |
+| General Manager | John S Corker, Lizbeth Cone |
+| General Press Representative | Barlow Hartman |
+| Press Representative | John Barlow, Matt Ross, Melissa Bixler, Michael Hartman, Wayne Wolfe |
 | Production Stage Manager | Beverly Jenkins, J Philip Bassett |
 | Stage Manager | Amber White, Kenneth J McGee |
+| advertising | Inc. Spotco |
 | assistant stage manager | Heather Hogan |
+| casting | Telsey + Company |
+| company manager | Brig Berney |
+| general manager | John S Corker |
+| marketing | Scott A Moore |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Beverly Jenkins |
 | stage manager | Amber Wedin |
 

@@ -81,12 +81,33 @@ people:
       name: "Arthur Shafman International, Ltd."
       person_id: "pbp-arthurshafmaninternationalltd"
   crew:
+    - role: "press representative"
+      name: "C George Willard"
+      person_id: "13742"
     - role: "stage manager"
       name: "Ernie Guderjahn"
       person_id: "31643"
     - role: "Stage Manager"
       name: "Ernie Guderjahn"
       person_id: "31643"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Press Representative"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "Press Representative"
+      name: "Ben Morse"
+      person_id: "9261"
+    - role: "Press Representative"
+      name: "Ted Killmer"
+      person_id: "103230"
+    - role: "Press Representative"
+      name: "Helen Stern"
+      person_id: "45617"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -213,16 +234,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ben Morse, C George Willard, Helen Stern, Jeffrey Richards Associates, Robert Ganshaw, Ted Killmer |
 | Producer | Arthur Shafman International, Ltd. |
-| press representative | C George Willard |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Morse, C George Willard, Helen Stern, Jeffrey Richards Associates, Robert Ganshaw, Ted Killmer |
 | Stage Manager | Ernie Guderjahn |
+| press representative | C George Willard |
 | stage manager | Ernie Guderjahn |
 
 ## Orchestra

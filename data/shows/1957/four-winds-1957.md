@@ -138,12 +138,21 @@ people:
     - role: "production stage manager"
       name: "Keene Curtis"
       person_id: "62943"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "Production Stage Manager"
       name: "Keene Curtis"
       person_id: "62943"
     - role: "Stage Manager"
       name: "Howard Morton"
       person_id: "47491"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -285,17 +294,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Martin Shwartz, Richard Maney |
 | Producer | Kenneth Wagg, Worthington Miner |
-| press representative | Martin Shwartz |
 | producer | Kenneth Wagg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Keene Curtis |
 | Stage Manager | Howard Morton |
+| press representative | Martin Shwartz |
 | production stage manager | Keene Curtis |
 
 ## Orchestra

@@ -244,12 +244,27 @@ people:
     - role: "assistant stage manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "stage manager"
       name: "Bernard Pollock"
       person_id: "9667"
+    - role: "general manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "production stage manager"
       name: "Robert D Currie"
       person_id: "93951"
+    - role: "casting"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "company manager"
+      name: "Susan Bell"
+      person_id: "102029"
     - role: "Assistant Stage Manager"
       name: "Gerald R. Teijelo, Jr."
       person_id: "pbp-geraldrteijelojr"
@@ -259,6 +274,21 @@ people:
     - role: "Stage Manager"
       name: "Bernard Pollock"
       person_id: "9667"
+    - role: "Casting"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -437,29 +467,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Robert Feiden |
-| Casting | Shirley Rich |
-| Company Manager | Susan Bell |
-| General Manager | James Walsh |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | 20th Century Fox, Clive Davis, Francois de Menil, Harris Maslansky |
-| advertising | Ash  LeDonne |
 | associate producer | Robert Feiden |
-| casting | Shirley Rich |
-| company manager | Susan Bell |
-| general manager | James Walsh |
-| general press representative | Jeffrey Richards Associates |
 | producer | Francois de Menil |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Gerald R. Teijelo, Jr. |
+| Casting | Shirley Rich |
+| Company Manager | Susan Bell |
+| General Manager | James Walsh |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Robert D Currie |
 | Stage Manager | Bernard Pollock |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Shirley Rich |
+| company manager | Susan Bell |
+| general manager | James Walsh |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Robert D Currie |
 | stage manager | Bernard Pollock |
 

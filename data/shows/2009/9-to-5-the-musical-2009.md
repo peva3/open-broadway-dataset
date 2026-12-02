@@ -776,6 +776,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kathryn L McKee"
       person_id: "62646"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "Company Manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "Associate Company Manager"
+      name: "Adam Jackson"
+      person_id: "789"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Melissa Bixler"
+      person_id: "pbp-melissabixler"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "keyboard 2 and organ"
       performer: "Matt Gallagher"
@@ -1528,8 +1564,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Assistant Producer | Brian Salb |
+| Producer | Bud Martin, Center Theatre Group, Dede Harris, Edgar Dobie, GFOUR Productions, Green State Productions, Independent Presenters Network, JAM Theatricals, James L Nederlander, Joan Stein, John McColgan, Matthew C. Blank, Michael Watt, Moya Doherty, Norton Herrick, Richard Levi, Robert Greenblatt, Sonia Friedman Productions, Terry Allen Kramer, Toni Dowgiallo, Weinstein Live Entertainment |
+| producer | Robert Greenblatt |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
+| Advertising | SpotCo |
+| Assistant Stage Manager | Chris Zaccardi, Kathryn L McKee |
 | Associate Company Manager | Adam Jackson |
 | Casting | Telsey + Company |
 | Company Manager | Kimberly Kelley |
@@ -1538,14 +1582,6 @@ No guest appearances recorded.
 | Interactive Marketing | Situation Interactive |
 | Marketing | Type A Marketing |
 | Press Representative | John Barlow, Melissa Bixler, Michael Hartman, Wayne Wolfe |
-| Producer | Bud Martin, Center Theatre Group, Dede Harris, Edgar Dobie, GFOUR Productions, Green State Productions, Independent Presenters Network, JAM Theatricals, James L Nederlander, Joan Stein, John McColgan, Matthew C. Blank, Michael Watt, Moya Doherty, Norton Herrick, Richard Levi, Robert Greenblatt, Sonia Friedman Productions, Terry Allen Kramer, Toni Dowgiallo, Weinstein Live Entertainment |
-| producer | Robert Greenblatt |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Chris Zaccardi, Kathryn L McKee |
 | Production Stage Manager | C Randall White |
 | Stage Manager | Timothy R Semon |
 

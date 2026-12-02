@@ -49,9 +49,39 @@ people:
       name: "Arthur Cantor"
       person_id: "6901"
   crew:
+    - role: "general press representative"
+      name: "Arthur Solomon"
+      person_id: "7311"
+    - role: "general manager"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "press representative"
+      name: "Marguerite Wolfe"
+      person_id: "73031"
     - role: "Production Stage Manager"
       name: "Robert Crawley"
       person_id: "93930"
+    - role: "General Manager"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "Company Manager"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "General Press Representative"
+      name: "Arthur Solomon"
+      person_id: "7311"
+    - role: "Press Representative"
+      name: "Marguerite Wolfe"
+      person_id: "73031"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -168,23 +198,23 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner |
-| Company Manager | Arthur Cantor |
-| General Manager | Harvey Elliott |
-| General Press Representative | Arthur Solomon |
-| Press Representative | Marguerite Wolfe |
 | Producer | Arthur Cantor |
-| advertising | Jon Wilner |
-| general manager | Harvey Elliott |
-| general press representative | Arthur Solomon |
-| press representative | Marguerite Wolfe |
 | producer | Arthur Cantor |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Company Manager | Arthur Cantor |
+| General Manager | Harvey Elliott |
+| General Press Representative | Arthur Solomon |
+| Press Representative | Marguerite Wolfe |
 | Production Stage Manager | Robert Crawley |
+| advertising | Jon Wilner |
+| general manager | Harvey Elliott |
+| general press representative | Arthur Solomon |
+| press representative | Marguerite Wolfe |
 
 ## Orchestra
 

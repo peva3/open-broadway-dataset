@@ -364,12 +364,21 @@ people:
       name: "Robert Weiner"
       person_id: "94979"
   crew:
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "assistant stage manager"
       name: "Edmund Williams"
       person_id: "27359"
     - role: "stage manager"
       name: "Edward Nayor"
       person_id: "28169"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "production stage manager"
       name: "Michael Thoma"
       person_id: "79226"
@@ -382,6 +391,24 @@ people:
     - role: "Stage Manager"
       name: "Edward Nayor"
       person_id: "28169"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -574,22 +601,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, Ingram Ash |
-| General Manager | Herman Bernstein |
-| Press Representative | Abner D Klipstein, Lewis Harmon, Sol Jacobson |
 | Producer | Emmett Rogers, Robert Weiner |
-| advertising | Fred Golden |
-| general manager | Herman Bernstein |
-| press representative | Abner D Klipstein |
 | producer | Robert Weiner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, Ingram Ash |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Michael Thoma |
 | Stage Manager | Edward Nayor, Richard Franchot |
+| advertising | Fred Golden |
 | assistant stage manager | Edmund Williams |
+| general manager | Herman Bernstein |
+| press representative | Abner D Klipstein |
 | production stage manager | Michael Thoma |
 | stage manager | Edward Nayor |
 

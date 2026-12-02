@@ -414,9 +414,24 @@ people:
     - role: "stage manager"
       name: "George Thorn"
       person_id: "39476"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "press representative"
+      name: "Jay Russell"
+      person_id: "53347"
     - role: "production stage manager"
       name: "Jerry Adler"
       person_id: "54877"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - role: "Production Stage Manager"
       name: "Jerry Adler"
       person_id: "54877"
@@ -429,9 +444,33 @@ people:
     - role: "Stage Manager"
       name: "Joseph Dooley"
       person_id: "59549"
+    - role: "Casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Harry Nigro"
+      person_id: "44273"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "Production Stage Manager"
       name: "George Thorn"
       person_id: "39476"
+    - role: "Press Representative"
+      name: "Jay Russell"
+      person_id: "53347"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -744,25 +783,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Casting | Michael Shurtleff |
-| General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Harry Nigro, Jay Russell |
 | Producer | Stuart Ostrow |
-| advertising | Ingram Ash |
-| casting | Michael Shurtleff |
-| general manager | Joseph Harris |
-| general press representative | Lee Solters |
-| press representative | Jay Russell |
 | producer | Stuart Ostrow |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Michael Shurtleff |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Harry Nigro, Jay Russell |
 | Production Stage Manager | George Thorn, Jerry Adler |
 | Stage Manager | George Thorn, Joseph Dooley, Tom Porter |
+| advertising | Ingram Ash |
+| casting | Michael Shurtleff |
+| general manager | Joseph Harris |
+| general press representative | Lee Solters |
+| press representative | Jay Russell |
 | production stage manager | Jerry Adler |
 | stage manager | George Thorn |
 

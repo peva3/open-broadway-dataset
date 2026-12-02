@@ -735,6 +735,15 @@ people:
     - role: "production stage manager"
       name: "Judith Schoenfeld"
       person_id: "60736"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Lindsay Levine"
+      person_id: "pbp-lindsaylevine"
     - role: "Production Stage Manager"
       name: "Judith Schoenfeld"
       person_id: "60736"
@@ -747,9 +756,48 @@ people:
     - role: "Production Properties Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Associate General Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "Company Manager"
+      name: "Katrina Elliott"
+      person_id: "pbp-katrinaelliott"
+    - role: "Assistant Company Manager"
+      name: "Katie Titley"
+      person_id: "pbp-katietitley"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Chelsea Nachman"
+      person_id: "pbp-chelseanachman"
+    - role: "Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Marketing Partnerships"
+      name: "Rose Polidoro"
+      person_id: "96210"
+    - role: "Casting"
+      name: "Kevin Metzger-Timson"
+      person_id: "pbp-kevinmetzgertimson"
     - role: "Assistant Stage Manager"
       name: "J E Nash"
       person_id: "49379"
+    - role: "Casting"
+      name: "Xavier Rubiano"
+      person_id: "pbp-xavierrubiano"
     - role: "Stage Manager"
       name: "Brendan M. Fay"
       person_id: "pbp-brendanmfay"
@@ -759,6 +807,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Melissa M Spengler"
       person_id: "78105"
+    - role: "General Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "Company Manager"
+      name: "Michael Leibring"
+      person_id: "pbp-michaelleibring"
+    - role: "Assistant Company Manager"
+      name: "Michael Leibring"
+      person_id: "pbp-michaelleibring"
+    - role: "Associate Company Manager"
+      name: "Michael Leibring"
+      person_id: "pbp-michaelleibring"
+    - role: "Associate Company Manager"
+      name: "Katie Andrew"
+      person_id: "pbp-katieandrew"
+    - role: "Assistant Company Manager"
+      name: "Bryana Barry"
+      person_id: "pbp-bryanabarry"
+    - role: "Press Representative"
+      name: "Sammy Wolfin"
+      person_id: "pbp-sammywolfin"
+    - role: "Press Representative"
+      name: "Kendall Edwards"
+      person_id: "pbp-kendalledwards"
+    - role: "Press Representative"
+      name: "grapevine pr"
+      person_id: "pbp-grapevinepr"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Holly Sutton"
+      person_id: "47160"
   orchestra:
     - instrument: "Keyboard"
       performer: "Ben Cohn"
@@ -2417,23 +2498,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Advertising & Marketing | Serino Coyne |
-| Assistant Company Manager | Bryana Barry, Katie Titley, Michael Leibring |
-| Associate Company Manager | Katie Andrew, Michael Leibring |
-| Associate General Manager | Chris Morey |
 | Associate Producer | Jayne Hong, Rachel Weinstein |
-| Casting | Kevin Metzger-Timson, Lindsay Levine, The TRC Company, Xavier Rubiano |
-| Company Manager | Holly Sutton, Katrina Elliott, Michael Leibring |
-| Digital Marketing | Situation Interactive |
 | Executive Producer | 101 Productions, Ltd., Jeffrey M Wilson, Wendy Orshan |
-| General Manager | 101 Productions, Ltd., Chris Morey |
-| General Press Representative | DKC/O&amp;M |
-| Marketing Partnerships | Rose Polidoro |
-| Press Representative | Chelsea Nachman, Kendall Edwards, Molly Barnett, Rick Miramontez, Sammy Wolfin, grapevine pr |
 | Producer | ATG Entertainment, Adam Zotovich, Arielle Tepper, Bob Boyett, Bonnie &amp; Kenneth Feld, Caiola Productions, Caitlin Clements, Colin Callender, Dante Di Loreto, Darren Bagert, David Mirvish, Double Gemini Productions, Eric and Marsi Gardiner, Eva Price, Fakston Productions, FickStern Productions, Freddy De Mann, Harris Karma Productions, Hunter Arnold, Independent Presenters Network, Jeremiah J. Harris &amp; Darren P. Deverna, John Gore Organization, Mickey Liddell, Mike Kriak, On Your Marks Group, Robert Greenblatt, Roger &amp; William Berlind, Roy Furman, Stacey Mindich, The Shubert Organization, Zeilinger Productions |
 | associate producer | Rachel Weinstein |
-| casting | Tara Rubin Casting |
 | executive producer | Ltd. 101 Productions |
 | producer | Adam Zotovich |
 
@@ -2441,10 +2509,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Advertising & Marketing | Serino Coyne |
+| Assistant Company Manager | Bryana Barry, Katie Titley, Michael Leibring |
 | Assistant Stage Manager | Danielle Buccino, J E Nash, Melissa M Spengler |
+| Associate Company Manager | Katie Andrew, Michael Leibring |
+| Associate General Manager | Chris Morey |
+| Casting | Kevin Metzger-Timson, Lindsay Levine, The TRC Company, Xavier Rubiano |
+| Company Manager | Holly Sutton, Katrina Elliott, Michael Leibring |
+| Digital Marketing | Situation Interactive |
+| General Manager | 101 Productions, Ltd., Chris Morey |
+| General Press Representative | DKC/O&amp;M |
+| Marketing Partnerships | Rose Polidoro |
+| Press Representative | Chelsea Nachman, Kendall Edwards, Molly Barnett, Rick Miramontez, Sammy Wolfin, grapevine pr |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Judith Schoenfeld |
 | Stage Manager | Brendan M. Fay, Kelly Stillwell, Michael McGoff |
+| casting | Tara Rubin Casting |
 | production stage manager | Judith Schoenfeld |
 
 ## Orchestra

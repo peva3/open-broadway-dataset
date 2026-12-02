@@ -167,12 +167,27 @@ people:
     - role: "production stage manager"
       name: "Gerald O'Brien"
       person_id: "39920"
+    - role: "press representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
     - role: "Production Stage Manager"
       name: "Gerald O'Brien"
       person_id: "39920"
     - role: "Stage Manager"
       name: "Bigelow Green"
       person_id: "11015"
+    - role: "Company Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Press Representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Press Representative"
+      name: "Stanley F. Kaminsky"
+      person_id: "pbp-stanleyfkaminsky"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -307,10 +322,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lyn Austin, Victor Samrock |
-| Company Manager | Ben Rosenberg |
-| Press Representative | Samuel Lurie, Shirley Herz, Stanley F. Kaminsky |
 | Producer | Roger L Stevens, Sam Wanamaker |
-| press representative | Samuel Lurie |
 | producer | Sam Wanamaker |
 | producer (in association with) | Victor Samrock |
 
@@ -318,8 +330,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ben Rosenberg |
+| Press Representative | Samuel Lurie, Shirley Herz, Stanley F. Kaminsky |
 | Production Stage Manager | Gerald O'Brien |
 | Stage Manager | Bigelow Green |
+| press representative | Samuel Lurie |
 | production stage manager | Gerald O'Brien |
 | stage manager | Bigelow Green |
 

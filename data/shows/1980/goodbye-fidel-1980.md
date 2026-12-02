@@ -366,9 +366,24 @@ people:
       name: "Bill Barnes"
       person_id: "pbp-billbarnes"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Jonathan Penzner"
       person_id: "59176"
+    - role: "company manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
+    - role: "casting"
+      name: "Mervyn Nelson"
+      person_id: "78319"
     - role: "production stage manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
@@ -378,6 +393,30 @@ people:
     - role: "Stage Manager"
       name: "Jonathan Penzner"
       person_id: "59176"
+    - role: "Casting"
+      name: "Faye Bergman"
+      person_id: "pbp-fayebergman"
+    - role: "Casting"
+      name: "Mervyn Nelson"
+      person_id: "78319"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
+    - role: "General Press Representative"
+      name: "Hunt / Pucci Associates"
+      person_id: "pbp-huntpucciassociates"
+    - role: "Press Representative"
+      name: "Robert Larkin"
+      person_id: "94390"
+    - role: "Press Representative"
+      name: "Jim Sapp"
+      person_id: "55552"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -563,18 +602,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Faye Bergman, Mervyn Nelson |
-| Company Manager | Leo K Cohen |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Hunt / Pucci Associates |
-| Press Representative | Jim Sapp, Robert Larkin |
 | Producer | Bill Barnes, Martin Richards, Mary Lea Johnson, The Producer Circle Company |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Mervyn Nelson |
-| company manager | Leo K Cohen |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Martin Richards |
 | producer (in association with) | Allen Litke |
 
@@ -582,8 +610,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Faye Bergman, Mervyn Nelson |
+| Company Manager | Leo K Cohen |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Hunt / Pucci Associates |
+| Press Representative | Jim Sapp, Robert Larkin |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Jonathan Penzner |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Mervyn Nelson |
+| company manager | Leo K Cohen |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Steve Zweigbaum |
 | stage manager | Jonathan Penzner |
 

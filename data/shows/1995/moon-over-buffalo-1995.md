@@ -273,9 +273,21 @@ people:
       name: "James R. Jundt"
       person_id: "pbp-jamesrjundt"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "company manager"
+      name: "Richard Biederman"
+      person_id: "92525"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "stage manager"
       name: "Tom Capps"
       person_id: "105321"
@@ -291,6 +303,33 @@ people:
     - role: "Stage Manager"
       name: "Tom Capps"
       person_id: "105321"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Richard Biederman"
+      person_id: "92525"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "James Sapp"
+      person_id: "pbp-jamessapp"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -714,29 +753,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Jack Cullen, James R. Jundt |
-| Company Manager | Richard Biederman |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
-| Marketing Consultant | Margery Singer |
-| Press Representative | Adrian Bryan Brown, Bob Fennell, Jackie Green, James Sapp |
 | Producer | DLT Entertainment, Elizabeth Williams, Hal Luftig, Heidi Ettinger, Jujamcyn Theaters |
-| advertising | Inc. Serino Coyne |
 | associate producer | James J Jundt |
-| company manager | Richard Biederman |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing consultant | Margery Singer |
 | producer | Elizabeth Williams |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Production Manager | Robert W. Shuck |
+| Company Manager | Richard Biederman |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Adrian Bryan Brown, Bob Fennell, Jackie Green, James Sapp |
 | Production Manager | Peter Fulbright |
 | Production Properties | Laura Koch |
 | Stage Manager | Tom Capps |
+| advertising | Inc. Serino Coyne |
+| company manager | Richard Biederman |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing consultant | Margery Singer |
 | production manager | Peter Fulbright |
 | stage manager | Tom Capps |
 

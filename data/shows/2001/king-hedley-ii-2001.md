@@ -242,18 +242,57 @@ people:
       name: "Alice Chebba Walsh"
       person_id: "3197"
   crew:
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "company manager"
+      name: "Chris Morey"
+      person_id: "17745"
     - role: "stage manager"
       name: "Cynthia Kocher"
       person_id: "20211"
     - role: "production stage manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "general manager"
+      name: "Roger Alan Gindi"
+      person_id: "95340"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
     - role: "Stage Manager"
       name: "Cynthia Kocher"
       person_id: "20211"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Roger Alan Gindi"
+      person_id: "95340"
+    - role: "Company Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -670,20 +709,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Alice Chebba Walsh |
-| Casting | Barry Moss |
-| Company Manager | Chris Morey |
-| General Manager | Roger Alan Gindi |
-| General Press Representative | Barlow Hartman |
-| Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
 | Producer | 52nd Street Productions, Benjamin Mordecai, Jujamcyn Theaters, Kardana Productions, Manhattan+Theatre+Club, Peggy Hill, Sageworks, Spring Sirkin |
-| advertising | Inc. Serino Coyne |
 | associate producer | Alice Chebba Walsh |
-| casting | Barry Moss |
-| company manager | Chris Morey |
-| general manager | Roger Alan Gindi |
-| press representative | Barlow Hartman Public Relations |
 | producer | Spring Sirkin |
 | producer (in association with) | Kardana Swinsky Productions |
 
@@ -691,8 +719,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Barry Moss |
+| Company Manager | Chris Morey |
+| General Manager | Roger Alan Gindi |
+| General Press Representative | Barlow Hartman |
+| Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Stage Manager | Diane DiVita |
 | Stage Manager | Cynthia Kocher |
+| advertising | Inc. Serino Coyne |
+| casting | Barry Moss |
+| company manager | Chris Morey |
+| general manager | Roger Alan Gindi |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Diane DiVita |
 | stage manager | Cynthia Kocher |
 

@@ -144,15 +144,51 @@ people:
     - role: "stage manager"
       name: "Ian Thomson"
       person_id: "47961"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "production stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "general manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "press representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "press assistant"
+      name: "Scott Mauro"
+      person_id: "99021"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Marnel Sumner"
       person_id: "74908"
     - role: "Stage Manager"
       name: "Ian Thomson"
       person_id: "47961"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Press Assistant"
+      name: "Scott H. Mauro"
+      person_id: "pbp-scotthmauro"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -364,27 +400,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Casting | Terry Fay |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Seymour Krawitz |
-| Press Assistant | Scott H. Mauro |
-| Press Representative | Patricia Krawitz |
 | Producer | James M Nederlander, Robert Whitehead, Roger L Stevens |
-| advertising | Lawrence Weiner And Associates |
-| casting | Terry Fay |
-| general manager | Oscar E Olesen |
-| general press representative | Seymour Krawitz |
-| press assistant | Scott Mauro |
-| press representative | Patricia Krawitz |
 | producer | Robert Whitehead |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Terry Fay |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
+| Press Assistant | Scott H. Mauro |
+| Press Representative | Patricia Krawitz |
 | Production Stage Manager | Marnel Sumner |
 | Stage Manager | Ian Thomson |
+| advertising | Lawrence Weiner And Associates |
+| casting | Terry Fay |
+| general manager | Oscar E Olesen |
+| general press representative | Seymour Krawitz |
+| press assistant | Scott Mauro |
+| press representative | Patricia Krawitz |
 | production stage manager | Marnel Sumner |
 | stage manager | Ian Thomson |
 

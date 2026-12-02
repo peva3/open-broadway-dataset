@@ -682,12 +682,33 @@ people:
       name: "Ken Harper"
       person_id: "63160"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press"
+      name: "Elizabeth Rodman"
+      person_id: "29734"
+    - role: "general manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
     - role: "stage manager"
       name: "Henry Velez"
       person_id: "46426"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
     - role: "production stage manager"
       name: "Robert Currie"
       person_id: "93943"
+    - role: "press representative"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "company manager"
+      name: "Susan Bell"
+      person_id: "102029"
     - role: "wardrobe supervisor"
       name: "Yvonne Stoney"
       person_id: "112443"
@@ -700,6 +721,27 @@ people:
     - role: "Stage Manager"
       name: "Jerry Laws"
       person_id: "54963"
+    - role: "General Manager"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "General Manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Press Representative"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Production Stage Manager"
       name: "Thomas A Kelly"
       person_id: "104325"
@@ -712,6 +754,12 @@ people:
     - role: "Stage Manager"
       name: "Donald Christy"
       person_id: "24202"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "Press Associate"
+      name: "Patt Dale"
+      person_id: "87326"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1381,6 +1429,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ken Harper |
+| producer | Ken Harper |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Casting | Johnson Liff Associates |
 | Company Manager | Susan Bell |
@@ -1388,7 +1443,8 @@ No guest appearances recorded.
 | General Press Representative | The Merlin Group, Ltd. |
 | Press Associate | Patt Dale |
 | Press Representative | Sandra Manley |
-| Producer | Ken Harper |
+| Production Stage Manager | Charles Blackwell, Robert D Currie, Thomas A Kelly |
+| Stage Manager | Bob Burland, Donald Christy, Henry Velez, Jerry Laws |
 | advertising | Matthew Serino |
 | casting | Johnson Liff Associates |
 | company manager | Susan Bell |
@@ -1396,14 +1452,6 @@ No guest appearances recorded.
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press | Elizabeth Rodman |
 | press representative | Sandra Manley |
-| producer | Ken Harper |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Charles Blackwell, Robert D Currie, Thomas A Kelly |
-| Stage Manager | Bob Burland, Donald Christy, Henry Velez, Jerry Laws |
 | production stage manager | Robert Currie |
 | stage manager | Henry Velez |
 | wardrobe supervisor | Yvonne Stoney |

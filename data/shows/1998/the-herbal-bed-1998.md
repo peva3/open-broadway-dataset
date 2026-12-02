@@ -245,9 +245,24 @@ people:
       name: "Nancy Myers"
       person_id: "83547"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "press representative"
+      name: "David Rothenberg Associates"
+      person_id: "22221"
+    - role: "company manager"
+      name: "Kim Sellon"
+      person_id: "63820"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
@@ -257,6 +272,27 @@ people:
     - role: "Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Company Manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "General Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
+    - role: "Press Representative"
+      name: "David Gersten"
+      person_id: "21766"
+    - role: "Marketing"
+      name: "Pro-Marketing"
+      person_id: "pbp-promarketing"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -439,22 +475,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
 | Associate Producer | Edward Schor, Nancy Myers |
-| Casting | Bernard Telsey |
 | Co-Producer | Hildy Parks |
-| Company Manager | Kim Sellon |
-| General Manager | Marvin A. Krauss Associates |
-| General Press Representative | David P Rothenberg |
-| Marketing | Pro-Marketing |
-| Press Representative | David Gersten |
 | Producer | Alexander H Cohen, Anne Strickland Squadron, Chase Mishkin, Duncan C Weldon, Max Cooper |
 | associate producer | Edward Schor |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Kim Sellon |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | David Rothenberg Associates |
 | producer | Anne Strickland Squadron |
 | producer (by arrangement with) | Duncan C Weldon |
 | producer (co-producer) | Hildy Parks |
@@ -463,8 +487,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Casting | Bernard Telsey |
+| Company Manager | Kim Sellon |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | David P Rothenberg |
+| Marketing | Pro-Marketing |
+| Press Representative | David Gersten |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Kim Sellon |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | David Rothenberg Associates |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 

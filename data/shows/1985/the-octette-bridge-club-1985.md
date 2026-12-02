@@ -198,18 +198,51 @@ people:
       name: "Lou Kramer"
       person_id: "68900"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Hans Hortig"
+      person_id: "43107"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
     - role: "stage manager"
       name: "Lynne Guerra"
       person_id: "70499"
     - role: "production stage manager"
       name: "Steve Beckler"
       person_id: "101480"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
     - role: "Stage Manager"
       name: "Lynne Guerra"
       person_id: "70499"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "General Manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "Company Manager"
+      name: "Hans Hortig"
+      person_id: "43107"
+    - role: "General Press Representative"
+      name: "Hunt / Pucci Associates"
+      person_id: "pbp-huntpucciassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -424,17 +457,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Johnson Liff Associates |
-| Company Manager | Hans Hortig |
-| General Manager | Edward H Davis, Theatre Now, Inc. |
-| General Press Representative | Hunt / Pucci Associates |
 | Producer | Kenneth Waissman, Lou Kramer |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Johnson Liff Associates |
-| company manager | Hans Hortig |
-| general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Kenneth Waissman |
 | producer (in association with) | Inc. Mtm Enterprises |
 
@@ -442,8 +465,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| Company Manager | Hans Hortig |
+| General Manager | Edward H Davis, Theatre Now, Inc. |
+| General Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Lynne Guerra |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Johnson Liff Associates |
+| company manager | Hans Hortig |
+| general manager | Inc. Theatre Now |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Steve Beckler |
 | stage manager | Lynne Guerra |
 

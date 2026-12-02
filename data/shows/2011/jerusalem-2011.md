@@ -398,21 +398,72 @@ people:
       name: "Adam Blanshay"
       person_id: "pbp-adamblanshay"
   crew:
+    - role: "casting (uk)"
+      name: "Amy Ball"
+      person_id: "4335"
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "press associate"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "company manager"
+      name: "Christopher D'Angelo"
+      person_id: "18053"
+    - role: "general manager"
+      name: "\"ii\" David Turner"
+      person_id: "22367"
     - role: "production stage manager"
       name: "Jill Cordle"
       person_id: "55376"
+    - role: "casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
     - role: "stage manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "general manager (uk)"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
     - role: "Production Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
     - role: "Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "UK Casting"
+      name: "Amy Ball"
+      person_id: "4335"
+    - role: "General Manager"
+      name: "David Turner"
+      person_id: "22366"
+    - role: "Company Manager"
+      name: "Christopher D'Angelo"
+      person_id: "18053"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Digital & Interactive Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -855,14 +906,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | The Royal Court Theatre |
+| Producer | 1001 Nights Productions, Adam Blanshay, Alice Tulchin, Broadway+Across+America, Carole L. Haber, Dede Harris, Incidental Colman Tod, Jacki Barlia Florin, Jon B Platt, M. Beverly Bartner, Richard Willis, Roger Berlind, Rupert Gavin, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, Stuart Thompson, The Royal Court Theatre |
+| producer | Stuart Thompson |
+| producer (2009 original presenter) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | AKA |
 | Casting | Jim Carnahan |
 | Company Manager | Christopher D'Angelo |
 | Digital & Interactive Marketing | AKA |
 | General Manager | David Turner |
-| Original Producer | The Royal Court Theatre |
 | Press Representative | Aperture Public Relations, Chris Boneau, Christine Olver, Jim Byk |
-| Producer | 1001 Nights Productions, Adam Blanshay, Alice Tulchin, Broadway+Across+America, Carole L. Haber, Dede Harris, Incidental Colman Tod, Jacki Barlia Florin, Jon B Platt, M. Beverly Bartner, Richard Willis, Roger Berlind, Rupert Gavin, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, Stuart Thompson, The Royal Court Theatre |
+| Production Stage Manager | Jill Cordle |
+| Stage Manager | Kenneth J McGee |
 | UK Casting | Amy Ball |
 | casting | Jim Carnahan C.S.A. |
 | casting (uk) | Amy Ball |
@@ -871,15 +931,6 @@ No guest appearances recorded.
 | general manager (uk) | Sonia Friedman Productions |
 | press associate | Christine Olver |
 | press representative | Boneau  Bryan Brown |
-| producer | Stuart Thompson |
-| producer (2009 original presenter) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Jill Cordle |
-| Stage Manager | Kenneth J McGee |
 | production manager | Aurora Productions |
 | production stage manager | Jill Cordle |
 | stage manager | Kenneth J McGee |

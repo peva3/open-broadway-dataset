@@ -426,6 +426,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "James E Wall"
       person_id: "51458"
+    - role: "Company Manager"
+      name: "Joseph Moss"
+      person_id: "59869"
+    - role: "General Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "General Press Representative"
+      name: "Louis Sheaffer"
+      person_id: "69264"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -639,8 +648,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Joseph Moss |
-| General Press Representative | Ben Washer, Louis Sheaffer |
 | Producer | Cheryl Crawford, Robert Lewis |
 
 ## Stage Crew
@@ -648,6 +655,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Alan Shayne, James E Wall |
+| Company Manager | Joseph Moss |
+| General Press Representative | Ben Washer, Louis Sheaffer |
 | Production Stage Manager | John Effrat |
 | assistant stage manager | James E Wall |
 | production stage manager | John Effrat |

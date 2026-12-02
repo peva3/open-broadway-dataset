@@ -260,18 +260,48 @@ people:
       name: "E. Gregg Wallace, Jr."
       person_id: "pbp-egreggwallacejr"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Alpert  LeVine"
+      person_id: "4025"
+    - role: "general manager"
+      name: "Buckley  Urbanski"
+      person_id: "13363"
     - role: "production stage manager"
       name: "Frank Marino"
       person_id: "35723"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
     - role: "stage manager"
       name: "Judith Binus"
       person_id: "60673"
+    - role: "company manager"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "Production Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
     - role: "Stage Manager"
       name: "Judith Binus"
       person_id: "60673"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Buckley &amp; Urbanski"
+      person_id: "pbp-buckleyampurbanski"
+    - role: "Company Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "General Press Representative"
+      name: "Alpert  LeVine"
+      person_id: "4025"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -466,25 +496,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Johnson Liff Associates |
-| Company Manager | Max Allentuck |
-| General Manager | Buckley &amp; Urbanski |
-| General Press Representative | Alpert  LeVine |
 | Producer | Douglas Urbanski, E. Gregg Wallace, Jr., Robert A Buckley |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Johnson Liff Associates |
-| company manager | Max Allentuck |
-| general manager | Buckley  Urbanski |
-| general press representative | Alpert  LeVine |
 | producer | Douglas Urbanski |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| Company Manager | Max Allentuck |
+| General Manager | Buckley &amp; Urbanski |
+| General Press Representative | Alpert  LeVine |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Judith Binus |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Johnson Liff Associates |
+| company manager | Max Allentuck |
+| general manager | Buckley  Urbanski |
+| general press representative | Alpert  LeVine |
 | production stage manager | Frank Marino |
 | stage manager | Judith Binus |
 

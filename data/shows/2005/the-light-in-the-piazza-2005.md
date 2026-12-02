@@ -439,15 +439,36 @@ people:
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
+    - role: "lct general manager"
+      name: "Adam Siegel"
+      person_id: "824"
     - role: "properties"
       name: "Christopher Schneider"
       person_id: "18146"
+    - role: "casting"
+      name: "Janet Foster"
+      person_id: "52858"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "assistant company manager"
+      name: "Jessica Perlmeter Cochrane"
+      person_id: "55195"
+    - role: "associate company manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "company manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
     - role: "assistant stage manager"
       name: "Matthew Melchiorre"
       person_id: "76736"
+    - role: "general press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "stage manager"
       name: "Thom Widmann"
       person_id: "104316"
@@ -463,12 +484,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Claudia Lynch"
       person_id: "18849"
+    - role: "Casting"
+      name: "Janet Foster"
+      person_id: "52858"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "Associate General Manager"
+      name: "Melanie Weinraub"
+      person_id: "78052"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Associate Company Manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "LCT Press Associate"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
     - role: "Assistant Stage Manager"
       name: "Matthew Melchoirre"
       person_id: "76737"
+    - role: "Assistant Company Manager"
+      name: "Jessica Perlmeter Cochrane"
+      person_id: "55195"
   orchestra:
     - instrument: "mandolin"
       performer: "Andrew Schwartz"
@@ -1662,25 +1710,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Jessica Perlmeter Cochrane |
-| Associate Company Manager | Josh Lowenthal |
-| Associate General Manager | Melanie Weinraub |
-| Casting | Janet Foster |
-| Company Manager | Matthew Markoff |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi |
 | LCT Musical Theater Associate Producer | Ira Weitzman |
-| LCT Press Associate | Barbara Carroll |
 | Producer | Lincoln Center Theater |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Jessica Perlmeter Cochrane |
-| associate company manager | Josh Lowenthal |
-| casting | Janet Foster |
-| company manager | Matthew Markoff |
-| general press representative | Philip Rinaldi |
-| lct general manager | Adam Siegel |
 | lct musical theatre associate producer | Ira Weitzman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1688,12 +1720,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jessica Perlmeter Cochrane |
 | Assistant Stage Manager | Claudia Lynch, Matthew Melchoirre |
+| Associate Company Manager | Josh Lowenthal |
+| Associate General Manager | Melanie Weinraub |
 | Associate Production Manager | Chris Akins |
+| Casting | Janet Foster |
+| Company Manager | Matthew Markoff |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Press Associate | Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Thom Widmann |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Jessica Perlmeter Cochrane |
 | assistant stage manager | Matthew Melchiorre |
+| associate company manager | Josh Lowenthal |
+| casting | Janet Foster |
+| company manager | Matthew Markoff |
+| general press representative | Philip Rinaldi |
+| lct general manager | Adam Siegel |
 | lct production manager | Jeff Hamlin |
 | properties | Christopher Schneider |
 | stage manager | Thom Widmann |

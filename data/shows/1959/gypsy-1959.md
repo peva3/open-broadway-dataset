@@ -634,6 +634,12 @@ people:
       name: "Leland Hayward"
       person_id: "65886"
   crew:
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "assistant stage manager"
       name: "James Bronson"
       person_id: "51256"
@@ -643,6 +649,12 @@ people:
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "company manager"
+      name: "Vince McKnight"
+      person_id: "107382"
     - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -652,12 +664,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Bronson"
       person_id: "51256"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Vince McKnight"
+      person_id: "107382"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Production Stage Manager"
       name: "Lo Hardin"
       person_id: "68270"
     - role: "Stage Manager"
       name: "Edward P Dimond"
       person_id: "28188"
+    - role: "Company Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1096,26 +1129,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Company Manager | Roy A Somlyo, Vince McKnight |
-| General Manager | Jack Schlissel |
-| Press Representative | Frank Goodman, Seymour Krawitz |
 | Producer | David Merrick, Leland Hayward |
-| advertising | Fred Golden |
 | assistant to the producer | Edward Fuller |
-| company manager | Vince McKnight |
-| general manager | Jack Schlissel |
-| press representative | Seymour Krawitz |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | James Bronson |
+| Company Manager | Roy A Somlyo, Vince McKnight |
+| General Manager | Jack Schlissel |
+| Press Representative | Frank Goodman, Seymour Krawitz |
 | Production Stage Manager | Lo Hardin, Ruth Mitchell |
 | Stage Manager | Edward P Dimond, Lo Hardin |
+| advertising | Fred Golden |
 | assistant stage manager | James Bronson |
+| company manager | Vince McKnight |
+| general manager | Jack Schlissel |
+| press representative | Seymour Krawitz |
 | production stage manager | Ruth Mitchell |
 | stage manager | Lo Hardin |
 

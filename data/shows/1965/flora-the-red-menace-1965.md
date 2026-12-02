@@ -536,12 +536,18 @@ people:
     - role: "production stage manager"
       name: "John Allen"
       person_id: "56762"
+    - role: "press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
     - role: "Production Stage Manager"
       name: "John Allen"
       person_id: "56762"
     - role: "Stage Manager"
       name: "Frank Gero"
       person_id: "35480"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -753,17 +759,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Mary Bryant |
 | Producer | Harold Prince |
-| press representative | Mary Bryant |
 | producer | Harold Prince |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Mary Bryant |
 | Production Stage Manager | John Allen |
 | Stage Manager | Frank Gero |
+| press representative | Mary Bryant |
 | production stage manager | John Allen |
 | stage manager | Frank Gero |
 

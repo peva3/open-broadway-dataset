@@ -187,6 +187,9 @@ people:
       name: "Edward Friedman"
       person_id: "27895"
   crew:
+    - role: "press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
@@ -199,6 +202,9 @@ people:
     - role: "Stage Manager"
       name: "Pierre Epstein"
       person_id: "90168"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -345,17 +351,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bill Doll |
 | Producer | Billy Baxter, Edward Friedman |
-| press representative | Bill Doll |
 | producer | Edward Friedman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Pierre Epstein |
+| press representative | Bill Doll |
 | production stage manager | James Gelb |
 | stage manager | Pierre Epstein |
 

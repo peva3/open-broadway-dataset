@@ -111,18 +111,42 @@ people:
       name: "Ned Davis"
       person_id: "pbp-neddavis"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "production stage manager"
       name: "Christine Devereux"
       person_id: "17913"
     - role: "assistant stage manager"
       name: "David Higlen"
       person_id: "21846"
+    - role: "company manager"
+      name: "Delman Hendricks"
+      person_id: "22878"
+    - role: "general press representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
+    - role: "general manager"
+      name: "Jeff Evans"
+      person_id: "54169"
     - role: "Production Stage Manager"
       name: "Christine Devereux"
       person_id: "17913"
     - role: "Assistant Stage Manager"
       name: "David Higlen"
       person_id: "21846"
+    - role: "General Manager"
+      name: "Jeff Evans"
+      person_id: "54169"
+    - role: "Company Manager"
+      name: "Delman Hendricks"
+      person_id: "22878"
+    - role: "General Press Representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -251,15 +275,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Company Manager | Delman Hendricks |
-| General Manager | Jeff Evans |
-| General Press Representative | Jacksina and Freedman |
 | Producer | Gretl Prods, Inc, Ned Davis |
-| advertising | Ash  LeDonne |
-| company manager | Delman Hendricks |
-| general manager | Jeff Evans |
-| general press representative | Jacksina and Freedman |
 | producer | Inc Gretl Prods |
 | producer (in association with) | Boyd Ralph |
 
@@ -267,9 +283,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | David Higlen |
+| Company Manager | Delman Hendricks |
+| General Manager | Jeff Evans |
+| General Press Representative | Jacksina and Freedman |
 | Production Stage Manager | Christine Devereux |
+| advertising | Ash  LeDonne |
 | assistant stage manager | David Higlen |
+| company manager | Delman Hendricks |
+| general manager | Jeff Evans |
+| general press representative | Jacksina and Freedman |
 | production stage manager | Christine Devereux |
 
 ## Orchestra

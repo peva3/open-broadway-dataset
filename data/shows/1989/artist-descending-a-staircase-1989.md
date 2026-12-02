@@ -204,12 +204,27 @@ people:
       name: "Michael Brandman"
       person_id: "78487"
   crew:
+    - role: "company manager"
+      name: "Abby Evans"
+      person_id: "534"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "stage manager"
       name: "Don Judge"
       person_id: "24002"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
     - role: "production manager"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -219,6 +234,21 @@ people:
     - role: "Stage Manager"
       name: "Don Judge"
       person_id: "24002"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -432,27 +462,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Michael Brandman |
-| Casting | Fran Kumin, Meg Simon |
-| General Manager | Leonard Soloway |
-| General Press Representative | Bill Evans &amp; Associates |
 | Producer | Dennis Grimaldi, Dick Button, Emanuel Azenberg, Kathy Levin, Robert Whitehead, Roger Berlind, Roger L Stevens |
-| advertising | Inc. Serino Coyne |
 | associate producer | Michael Brandman |
-| casting | Meg Simon |
-| company manager | Abby Evans |
-| general manager | Leonard Soloway |
-| general press representative | Bill Evans +Associates |
 | producer | Dennis Grimaldi |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Fran Kumin, Meg Simon |
+| General Manager | Leonard Soloway |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Manager | Peter Lawrence |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Don Judge |
+| advertising | Inc. Serino Coyne |
+| casting | Meg Simon |
+| company manager | Abby Evans |
+| general manager | Leonard Soloway |
+| general press representative | Bill Evans +Associates |
 | production manager | Peter Lawrence |
 | stage manager | Don Judge |
 

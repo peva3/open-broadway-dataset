@@ -336,9 +336,27 @@ people:
       name: "Jay M Coggan"
       person_id: "53313"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Deborah Brown"
+      person_id: "22665"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "company manager"
+      name: "Rob Wallner"
+      person_id: "93631"
+    - role: "general press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "press representative"
+      name: "Ted Killmer"
+      person_id: "103230"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "stage manager"
       name: "Tracy B Cohen"
       person_id: "106061"
@@ -348,6 +366,24 @@ people:
     - role: "Stage Manager"
       name: "Tracy B Cohen"
       person_id: "106061"
+    - role: "Casting"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Rob Wallner"
+      person_id: "93631"
+    - role: "General Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Press Representative"
+      name: "Ted Killmer"
+      person_id: "103230"
+    - role: "Advertising"
+      name: "Ash / LeDonne / Fisher"
+      person_id: "pbp-ashledonnefisher"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -599,21 +635,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash / LeDonne / Fisher |
 | Associate Producer | Jay M Coggan |
-| Casting | Deborah Brown |
-| Company Manager | Rob Wallner |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Susan L Schulman |
-| Press Representative | Ted Killmer |
 | Producer | Ivan Bloch, Ken Butler, Walter Barnett, Zev Buffman |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Jay M Coggan |
-| casting | Deborah Brown |
-| company manager | Rob Wallner |
-| general manager | Inc. Theatre Now |
-| general press representative | Susan L Schulman |
-| press representative | Ted Killmer |
 | producer | Ken Butler |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -622,8 +646,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash / LeDonne / Fisher |
+| Casting | Deborah Brown |
+| Company Manager | Rob Wallner |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Susan L Schulman |
+| Press Representative | Ted Killmer |
 | Production Stage Manager | James Harker |
 | Stage Manager | Tracy B Cohen |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Deborah Brown |
+| company manager | Rob Wallner |
+| general manager | Inc. Theatre Now |
+| general press representative | Susan L Schulman |
+| press representative | Ted Killmer |
 | production stage manager | James Harker |
 | stage manager | Tracy B Cohen |
 

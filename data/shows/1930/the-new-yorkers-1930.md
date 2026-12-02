@@ -841,6 +841,9 @@ people:
     - role: "assistant stage manager"
       name: "Billy Culloo"
       person_id: "11490"
+    - role: "business manager"
+      name: "Leon Spachner"
+      person_id: "66276"
     - role: "stage manager"
       name: "Murray Jay Queen"
       person_id: "83041"
@@ -853,6 +856,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Culloo"
       person_id: "110453"
+    - role: "Business Manager"
+      name: "Leon Spachner"
+      person_id: "66276"
+    - role: "Publicity Representative"
+      name: "Marc Lachmann"
+      person_id: "72021"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1099,18 +1108,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Leon Spachner |
 | Producer | E Ray Goetz |
-| Publicity Representative | Marc Lachmann |
-| business manager | Leon Spachner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ward Arnold, William Culloo |
+| Business Manager | Leon Spachner |
+| Publicity Representative | Marc Lachmann |
 | Stage Manager | Murray Jay Queen |
 | assistant stage manager | Billy Culloo |
+| business manager | Leon Spachner |
 | stage manager | Murray Jay Queen |
 
 ## Orchestra

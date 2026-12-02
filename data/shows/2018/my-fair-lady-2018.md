@@ -797,6 +797,12 @@ people:
     - role: "production stage manager"
       name: "Jennifer Rae Moore"
       person_id: "54587"
+    - role: "general manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Manager"
       name: "Paul Smithyman"
       person_id: "87999"
@@ -809,9 +815,36 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Katie Stevens"
       person_id: "pbp-katiestevens"
+    - role: "General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Associate General Manager"
+      name: "Meghan Lantzy"
+      person_id: "77983"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Assistant Company Manager"
+      name: "Wes Haskell"
+      person_id: "pbp-weshaskell"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Associate"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Press Assistant"
+      name: "Nicholas Buchholz"
+      person_id: "pbp-nicholasbuchholz"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "2nd Assistant Stage Manager"
       name: "Anne McPherson"
       person_id: "pbp-annemcpherson"
+    - role: "Press Associate"
+      name: "Rachael Singer"
+      person_id: "pbp-rachaelsinger"
   orchestra:
     - instrument: "Viola"
       performer: "Will Curry"
@@ -2055,6 +2088,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
+| producer (in association with) | Nederlander Presentations Inc |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
+| 1st Assistant Stage Manager | Lisa Ann Chernoff |
+| 2nd Assistant Stage Manager | Anne McPherson, Katie Stevens |
 | Advertising | SpotCo |
 | Assistant Company Manager | Wes Haskell |
 | Associate General Manager | Meghan Lantzy |
@@ -2064,18 +2106,9 @@ No guest appearances recorded.
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Press Assistant | Nicholas Buchholz |
 | Press Associate | Amanda Kaus, Rachael Singer |
-| Producer | Lincoln Center Theater |
-| general manager | Jessica Niebanck |
-| producer (in association with) | Nederlander Presentations Inc |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| 1st Assistant Stage Manager | Lisa Ann Chernoff |
-| 2nd Assistant Stage Manager | Anne McPherson, Katie Stevens |
 | Production Manager | Paul Smithyman |
 | Production Stage Manager | Jennifer Rae Moore |
+| general manager | Jessica Niebanck |
 | production stage manager | Jennifer Rae Moore |
 
 ## Orchestra

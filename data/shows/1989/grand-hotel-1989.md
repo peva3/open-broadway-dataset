@@ -745,9 +745,27 @@ people:
       name: "Kim Poster"
       person_id: "63814"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "David Wolfe"
       person_id: "22432"
+    - role: "assistant company manager"
+      name: "Jeff Capitola"
+      person_id: "54151"
+    - role: "general manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "general press representative"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "company manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Stage Manager"
       name: "Bruce Lumpkin"
       person_id: "13209"
@@ -757,6 +775,27 @@ people:
     - role: "Stage Manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "General Manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Company Manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
+    - role: "Assistant Company Manager"
+      name: "Jeff Capitola"
+      person_id: "54151"
+    - role: "General Press Representative"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "bass trombone"
       performer: "Alan Ralph"
@@ -1667,21 +1706,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Jeff Capitola |
 | Associate Producer | Kim Poster, Martin R. Kaufman, Sandra B. Greenblatt |
-| Casting | Hughes / Moss Casting |
-| Company Manager | Nina Skriloff |
-| General Manager | Joey Parnes, Marvin A. Krauss Associates |
-| General Press Representative | Judy Jacksina |
 | Producer | Jujamcyn Theaters, Kenneth D. Greenblatt, Martin Richards, Mary Lea Johnson, Paramount Pictures Corporation, Sam Crothers, Sander Jacobs |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Jeff Capitola |
 | associate producer | Kim Poster |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Nina Skriloff |
-| general manager | Joey Parnes |
-| general press representative | Judy Jacksina |
 | producer | Martin Richards |
 | producer (by arrangement with) | Turner Entertainment Co |
 | producer (in association with) | Marvin A Krauss |
@@ -1690,7 +1717,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jeff Capitola |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Nina Skriloff |
+| General Manager | Joey Parnes, Marvin A. Krauss Associates |
+| General Press Representative | Judy Jacksina |
 | Stage Manager | Bruce Lumpkin, David Wolfe, Robert Kellogg |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Jeff Capitola |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Nina Skriloff |
+| general manager | Joey Parnes |
+| general press representative | Judy Jacksina |
 | stage manager | David Wolfe |
 
 ## Orchestra

@@ -273,15 +273,33 @@ people:
       name: "John Haggott"
       person_id: "57634"
   crew:
+    - role: "general press representative"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
     - role: "assistant stage manager"
       name: "John Ireys"
       person_id: "57783"
+    - role: "company manager"
+      name: "John Yorke"
+      person_id: "58876"
+    - role: "associate press representative"
+      name: "June Greenwall"
+      person_id: "61430"
     - role: "Assistant Stage Manager"
       name: "Rosalind Fradkin"
       person_id: "pbp-rosalindfradkin"
     - role: "Assistant Stage Manager"
       name: "John Ireys"
       person_id: "57783"
+    - role: "Company Manager"
+      name: "John Yorke"
+      person_id: "58876"
+    - role: "General Press Representative"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
+    - role: "Associate Press Representative"
+      name: "June Greenwall"
+      person_id: "61430"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -450,15 +468,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | June Greenwall |
 | Associate Producer | John Haggott |
-| Company Manager | John Yorke |
-| General Press Representative | Alfred H Tamarin |
 | Producer | The Theatre Guild |
-| associate press representative | June Greenwall |
 | associate producer | John Haggott |
-| company manager | John Yorke |
-| general press representative | Alfred H Tamarin |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -466,7 +478,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Ireys, Rosalind Fradkin |
+| Associate Press Representative | June Greenwall |
+| Company Manager | John Yorke |
+| General Press Representative | Alfred H Tamarin |
 | assistant stage manager | John Ireys |
+| associate press representative | June Greenwall |
+| company manager | John Yorke |
+| general press representative | Alfred H Tamarin |
 
 ## Orchestra
 

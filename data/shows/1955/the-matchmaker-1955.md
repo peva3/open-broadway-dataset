@@ -221,18 +221,60 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "general press representative"
+      name: "Dick Weaver"
+      person_id: "23542"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "stage manager"
       name: "Rex Partington"
       person_id: "92330"
+    - role: "assistant company manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "production stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "company manager"
+      name: "Tom Powers"
+      person_id: "105570"
     - role: "Production Stage Manager"
       name: "Samuel Liff"
       person_id: "98381"
     - role: "Stage Manager"
       name: "Rex Partington"
       person_id: "92330"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Tom Powers"
+      person_id: "105570"
+    - role: "Company Manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "Assistant Company Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "General Press Representative"
+      name: "Dick Weaver"
+      person_id: "23542"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Production Stage Manager"
       name: "Rex Partington"
       person_id: "92330"
@@ -245,6 +287,9 @@ people:
     - role: "Stage Manager"
       name: "Edward Diamond"
       person_id: "pbp-edwarddiamond"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -459,26 +504,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | David Merrick, The Theatre Guild |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Company Manager | Roy A Somlyo |
 | Company Manager | Harold Kusell, Tom Powers |
 | General Manager | Jack Schlissel |
 | General Press Representative | Dick Weaver |
 | Press Representative | Harvey B Sabinson, Max Eisen |
-| Producer | David Merrick, The Theatre Guild |
+| Production Stage Manager | Rex Partington, Samuel Liff |
+| Stage Manager | Earl Simmons, Edward Diamond, Howard Stone, Rex Partington |
 | advertising | Fred Golden |
 | assistant company manager | Roy A Somlyo |
 | company manager | Tom Powers |
 | general manager | Jack Schlissel |
 | general press representative | Dick Weaver |
 | press representative | Harvey B Sabinson |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Rex Partington, Samuel Liff |
-| Stage Manager | Earl Simmons, Edward Diamond, Howard Stone, Rex Partington |
 | production stage manager | Samuel Liff |
 | stage manager | Rex Partington |
 

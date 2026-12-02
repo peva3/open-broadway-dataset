@@ -381,18 +381,45 @@ people:
       name: "National Actors Theatre"
       person_id: "pbp-nationalactorstheatre"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Donna A Drake"
       person_id: "24428"
+    - role: "company manager"
+      name: "Erich Hamner"
+      person_id: "31318"
+    - role: "casting"
+      name: "Georgianne Walken"
+      person_id: "39777"
     - role: "production stage manager"
       name: "Glen Gardali"
       person_id: "40919"
+    - role: "general press representative"
+      name: "Inc. Springer Associates"
+      person_id: "100713"
     - role: "Production Stage Manager"
       name: "Glen Gardali"
       person_id: "40919"
     - role: "Stage Manager"
       name: "Donna A Drake"
       person_id: "24428"
+    - role: "Casting"
+      name: "Georgianne Walken"
+      person_id: "39777"
+    - role: "Casting"
+      name: "Sheila Jaffe"
+      person_id: "pbp-sheilajaffe"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "Erich Hamner"
+      person_id: "31318"
+    - role: "General Press Representative"
+      name: "Springer Associates PR"
+      person_id: "pbp-springerassociatespr"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -612,25 +639,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Georgianne Walken, Sheila Jaffe |
-| Company Manager | Erich Hamner |
 | Executive Producer | Manny Kladitis |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Springer Associates PR |
 | Producer | National Actors Theatre |
-| casting | Georgianne Walken |
-| company manager | Erich Hamner |
 | executive producer | Manny Kladitis |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Inc. Springer Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Georgianne Walken, Sheila Jaffe |
+| Company Manager | Erich Hamner |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR |
 | Production Stage Manager | Glen Gardali |
 | Stage Manager | Donna A Drake |
+| casting | Georgianne Walken |
+| company manager | Erich Hamner |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Inc. Springer Associates |
 | production stage manager | Glen Gardali |
 | stage manager | Donna A Drake |
 

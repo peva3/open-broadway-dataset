@@ -235,18 +235,39 @@ people:
       name: "Blackstone Magik Enterprises, inc."
       person_id: "pbp-blackstonemagikenterprisesinc"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Alpert  LeVine"
+      person_id: "4025"
+    - role: "company manager"
+      name: "Hans Hortig"
+      person_id: "43107"
     - role: "production stage manager"
       name: "Sam Clester"
       person_id: "98058"
     - role: "assistant stage manager"
       name: "Stephen Nimmer"
       person_id: "101356"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Sam Clester"
       person_id: "98058"
     - role: "Assistant Stage Manager"
       name: "Stephen Nimmer"
       person_id: "101356"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "General Press Representative"
+      name: "Alpert  LeVine"
+      person_id: "4025"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -430,23 +451,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Alpert  LeVine |
 | Producer | Blackstone Magik Enterprises, inc., The Columbia Concerts Corporation |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Hans Hortig |
-| general manager | Inc. Theatre Now |
-| general press representative | Alpert  LeVine |
 | producer | Inc. Columbia Artist Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Stephen Nimmer |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Alpert  LeVine |
 | Production Stage Manager | Sam Clester |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Stephen Nimmer |
+| company manager | Hans Hortig |
+| general manager | Inc. Theatre Now |
+| general press representative | Alpert  LeVine |
 | production stage manager | Sam Clester |
 
 ## Orchestra

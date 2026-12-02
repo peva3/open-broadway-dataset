@@ -713,10 +713,19 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "press representative"
+      name: "Dick Weaver"
+      person_id: "23542"
+    - role: "company manager"
+      name: "Harry Essex"
+      person_id: "43945"
     - role: "assistant stage manager"
       name: "Jules Racine"
       person_id: "60884"
     - role: "Production Manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "Company Manager"
       name: "Harry Essex"
       person_id: "43945"
     - role: "Stage Manager"
@@ -728,6 +737,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jules Racine"
       person_id: "60884"
+    - role: "Press Representative"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
+    - role: "Press Representative"
+      name: "Dick Weaver"
+      person_id: "23542"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -946,11 +961,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harry Essex |
-| Press Representative | Alfred H Tamarin, Dick Weaver |
 | Producer | The Theatre Guild |
-| company manager | Harry Essex |
-| press representative | Dick Weaver |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -958,9 +969,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jules Racine, Mortimer V Halpern |
+| Company Manager | Harry Essex |
+| Press Representative | Alfred H Tamarin, Dick Weaver |
 | Production Manager | Harry Essex |
 | Stage Manager | Peter Lawrence |
 | assistant stage manager | Jules Racine |
+| company manager | Harry Essex |
+| press representative | Dick Weaver |
 
 ## Orchestra
 

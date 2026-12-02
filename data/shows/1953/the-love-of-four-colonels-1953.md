@@ -128,18 +128,45 @@ people:
       name: "Meyers"
       person_id: "82408"
   crew:
+    - role: "casting"
+      name: "Bettina Cerf"
+      person_id: "10439"
+    - role: "general manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
     - role: "assistant stage manager"
       name: "Haim Winant"
       person_id: "42852"
+    - role: "press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
     - role: "production stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "company manager"
+      name: "Peter Davis"
+      person_id: "89097"
     - role: "Production Stage Manager"
       name: "Karl Nielsen"
       person_id: "61921"
     - role: "Assistant Stage Manager"
       name: "Haim Winant"
       person_id: "42852"
+    - role: "Casting"
+      name: "Bettina Cerf"
+      person_id: "10439"
+    - role: "General Manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
+    - role: "Company Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -309,15 +336,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Bettina Cerf |
-| Company Manager | Peter Davis |
-| General Manager | Chandos Sweet |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | Aldrich, Meyers, The Theatre Guild |
-| casting | Bettina Cerf |
-| company manager | Peter Davis |
-| general manager | Chandos Sweet |
-| press representative | Irvin Dorfman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -325,8 +344,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Haim Winant |
+| Casting | Bettina Cerf |
+| Company Manager | Peter Davis |
+| General Manager | Chandos Sweet |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Production Stage Manager | Karl Nielsen |
 | assistant stage manager | Haim Winant |
+| casting | Bettina Cerf |
+| company manager | Peter Davis |
+| general manager | Chandos Sweet |
+| press representative | Irvin Dorfman |
 | production stage manager | Karl Nielsen |
 
 ## Orchestra

@@ -518,6 +518,9 @@ people:
       name: "Cyma Rubin"
       person_id: "20171"
   crew:
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
@@ -530,6 +533,9 @@ people:
     - role: "Stage Manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -797,17 +803,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Powers |
 | Producer | Cyma Rubin |
-| press representative | David Powers |
 | producer | Cyma Rubin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Powers |
 | Production Stage Manager | Michael Turque |
 | Stage Manager | Marnel Sumner |
+| press representative | David Powers |
 | production stage manager | Michael Turque |
 | stage manager | Marnel Sumner |
 

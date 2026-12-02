@@ -170,12 +170,36 @@ people:
     - role: "stage manager"
       name: "George Petrarca"
       person_id: "39241"
+    - role: "general manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "advertising representative"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "press representative"
+      name: "Louis Sheaffer"
+      person_id: "69264"
     - role: "Production Stage Manager"
       name: "Elliot Martin"
       person_id: "30057"
     - role: "Stage Manager"
       name: "George Petrarca"
       person_id: "39241"
+    - role: "General Manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Louis Sheaffer"
+      person_id: "69264"
+    - role: "Advertising Representative"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -517,21 +541,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising Representative | Lawrence Weiner |
-| General Manager | Irving Cooper |
-| Press Representative | Arthur Cantor, Louis Sheaffer, Ted Goldsmith |
 | Producer | José Quintero, Leigh Connell, Theodore Mann |
-| advertising representative | Lawrence Weiner |
-| general manager | Irving Cooper |
-| press representative | Louis Sheaffer |
 | producer | José Quintero |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Lawrence Weiner |
+| General Manager | Irving Cooper |
+| Press Representative | Arthur Cantor, Louis Sheaffer, Ted Goldsmith |
 | Production Stage Manager | Elliot Martin |
 | Stage Manager | George Petrarca |
+| advertising representative | Lawrence Weiner |
+| general manager | Irving Cooper |
+| press representative | Louis Sheaffer |
 | production stage manager | Elliot Martin |
 | stage manager | George Petrarca |
 

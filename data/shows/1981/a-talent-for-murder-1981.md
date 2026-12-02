@@ -143,9 +143,24 @@ people:
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "company manager"
+      name: "David Hedges"
+      person_id: "21831"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
     - role: "production stage manager"
       name: "Robert Townsend"
       person_id: "94905"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -279,17 +294,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Lawrence Weiner And Associates |
-| casting | Meg Simon |
-| company manager | David Hedges |
-| general manager | Victor Samrock |
-| general press representative | Jeffrey Richards Associates |
 | producer | Edwin S Lowe |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| advertising | Lawrence Weiner And Associates |
+| casting | Meg Simon |
+| company manager | David Hedges |
+| general manager | Victor Samrock |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Robert Townsend |
 | stage manager | Charles Kindl |
 

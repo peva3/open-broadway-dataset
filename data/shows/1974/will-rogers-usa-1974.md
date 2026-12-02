@@ -71,9 +71,18 @@ people:
     - role: "production stage manager"
       name: "Bernard Pollack"
       person_id: "9666"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Bernard Pollack"
       person_id: "9666"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -205,9 +214,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Patricia Krawitz, Seymour Krawitz |
 | Producer | George Spota |
-| press representative | Seymour Krawitz |
 | producer | George Spota |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -215,7 +222,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Patricia Krawitz, Seymour Krawitz |
 | Production Stage Manager | Bernard Pollack |
+| press representative | Seymour Krawitz |
 | production stage manager | Bernard Pollack |
 
 ## Orchestra

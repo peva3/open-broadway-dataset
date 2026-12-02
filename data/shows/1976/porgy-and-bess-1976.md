@@ -701,9 +701,18 @@ people:
       name: "The Houston Grand Opera"
       person_id: "pbp-thehoustongrandopera"
   crew:
+    - role: "company manager"
+      name: "Bill Liberman"
+      person_id: "11191"
     - role: "production stage manager"
       name: "Helaine Head"
       person_id: "44958"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "general manager"
+      name: "Robert A Buckley"
+      person_id: "93662"
     - role: "stage manager"
       name: "Sally McCravey"
       person_id: "97958"
@@ -719,6 +728,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Gammon"
       person_id: "110660"
+    - role: "General Manager"
+      name: "Robert A Buckley"
+      person_id: "93662"
+    - role: "Company Manager"
+      name: "Bill Liberman"
+      person_id: "11191"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1214,13 +1232,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Company Manager | Bill Liberman |
-| General Manager | Robert A Buckley |
 | Producer | Sherwin M Goldman, The Houston Grand Opera |
-| advertising | Lawrence Weiner And Associates |
-| company manager | Bill Liberman |
-| general manager | Robert A Buckley |
 | producer | Sherwin M Goldman |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1228,10 +1240,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | William Gammon |
+| Company Manager | Bill Liberman |
+| General Manager | Robert A Buckley |
 | Production Stage Manager | Helaine Head |
 | Stage Manager | Sally McCravey |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | William Gammon |
+| company manager | Bill Liberman |
+| general manager | Robert A Buckley |
 | production stage manager | Helaine Head |
 | stage manager | Sally McCravey |
 

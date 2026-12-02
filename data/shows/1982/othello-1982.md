@@ -336,9 +336,24 @@ people:
     - role: "stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
+    - role: "company manager"
+      name: "James A Gerald"
+      person_id: "51126"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
     - role: "assistant stage manager"
       name: "Neil Einleger"
       person_id: "84118"
+    - role: "press representative"
+      name: "Robert W Larkin"
+      person_id: "94944"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "production stage manager"
       name: "Thomas Kelly"
       person_id: "104583"
@@ -351,6 +366,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Neil Einleger"
       person_id: "84118"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "National Artists Management Company"
+      person_id: "pbp-nationalartistsmanagementcompany"
+    - role: "Company Manager"
+      name: "James A Gerald"
+      person_id: "51126"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Press Representative"
+      name: "Robert Larkin"
+      person_id: "94390"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -628,19 +670,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
-| Casting | Fran Kumin, Meg Simon |
-| Company Manager | James A Gerald |
-| General Manager | National Artists Management Company |
-| General Press Representative | Seymour Krawitz |
 | Original Producer | The American Shakespeare Theatre |
-| Press Representative | Patricia Krawitz, Robert Larkin |
 | Producer | Barry &amp; Fran Weissler |
-| advertising | Hy Jacobs |
-| casting | Meg Simon |
-| company manager | James A Gerald |
-| general press representative | Seymour Krawitz |
-| press representative | Robert W Larkin |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Don Gregory |
 | producer (in association with) | CBS Video Enterprises |
@@ -650,10 +681,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
 | Assistant Stage Manager | Neil Einleger |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | James A Gerald |
+| General Manager | National Artists Management Company |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Patricia Krawitz, Robert Larkin |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Dianne Trulock |
+| advertising | Hy Jacobs |
 | assistant stage manager | Neil Einleger |
+| casting | Meg Simon |
+| company manager | James A Gerald |
+| general press representative | Seymour Krawitz |
+| press representative | Robert W Larkin |
 | production stage manager | Thomas Kelly |
 | stage manager | Dianne Trulock |
 

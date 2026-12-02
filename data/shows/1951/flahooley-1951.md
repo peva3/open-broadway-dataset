@@ -667,12 +667,18 @@ people:
       name: "Cheryl Crawford"
       person_id: "17495"
   crew:
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "production stage manager"
       name: "Andy Anderson"
       person_id: "4854"
     - role: "assistant stage manager"
       name: "Clifford Fearl"
       person_id: "19076"
+    - role: "general manager"
+      name: "John Yorke"
+      person_id: "58876"
     - role: "stage manager"
       name: "Perry Bruskin"
       person_id: "88929"
@@ -685,6 +691,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Clifford Fearl"
       person_id: "19076"
+    - role: "General Manager"
+      name: "John Yorke"
+      person_id: "58876"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -921,11 +933,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | John Yorke |
-| Press Representative | Abner D Klipstein |
 | Producer | Cheryl Crawford |
-| general manager | John Yorke |
-| press representative | Abner D Klipstein |
 | producer | Cheryl Crawford |
 | producer (in association with) | E Y Harburg |
 
@@ -934,9 +942,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Clifford Fearl |
+| General Manager | John Yorke |
+| Press Representative | Abner D Klipstein |
 | Production Stage Manager | Andy Anderson |
 | Stage Manager | Perry Bruskin |
 | assistant stage manager | Clifford Fearl |
+| general manager | John Yorke |
+| press representative | Abner D Klipstein |
 | production stage manager | Andy Anderson |
 | stage manager | Perry Bruskin |
 

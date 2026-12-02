@@ -153,6 +153,39 @@ people:
       name: "Maxine Fox"
       person_id: "pbp-maxinefox"
   crew:
+    - role: "advertising"
+      name: "Jeff Ash"
+      person_id: "54137"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "press representative"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "Press Secretary"
+      name: "Edie Kean"
+      person_id: "pbp-ediekean"
+    - role: "Advertising"
+      name: "Jeffrey Ash"
+      person_id: "pbp-jeffreyash"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Stage Manager"
       name: "James Haire"
       person_id: "51610"
@@ -329,17 +362,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Jeffrey Ash, The Blaine Thompson Agency |
-| General Manager | Ralph Roseman |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Sandra Manley |
-| Press Secretary | Edie Kean |
 | Producer | James B McKenzie, Kenneth Waissman, Maxine Fox, Seth L Schapiro, Spofford J. Beadle |
-| advertising | Jeff Ash |
 | assistant to the producer | Linda Ford |
-| general manager | Ralph Roseman |
-| general press representative | Lee Solters |
-| press representative | Sandra Manley |
 | producer | Kenneth Waissman |
 | producer (in association with) | Gordon Crowe |
 
@@ -347,7 +371,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jeffrey Ash, The Blaine Thompson Agency |
+| General Manager | Ralph Roseman |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Sandra Manley |
+| Press Secretary | Edie Kean |
 | Stage Manager | James Haire |
+| advertising | Jeff Ash |
+| general manager | Ralph Roseman |
+| general press representative | Lee Solters |
+| press representative | Sandra Manley |
 
 ## Orchestra
 

@@ -250,9 +250,24 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "general manager"
+      name: "Ellen Richard"
+      person_id: "29995"
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "roundabout artistic associate / casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - role: "stage manager"
       name: "Julie Baldauff"
       person_id: "61136"
@@ -262,6 +277,39 @@ people:
     - role: "Stage Manager"
       name: "Julie Baldauff"
       person_id: "61136"
+    - role: "Roundabout Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting Consultant"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "Roundabout General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "Roundabout Business Manager"
+      name: "Amy McPherson"
+      person_id: "pbp-amymcpherson"
+    - role: "Assistant Business Manager"
+      name: "Bill Sheldon"
+      person_id: "pbp-billsheldon"
+    - role: "Company Manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Erin Dunn"
+      person_id: "pbp-erindunn"
+    - role: "Press Representative"
+      name: "Paula Mallino"
+      person_id: "pbp-paulamallino"
+    - role: "Advertising"
+      name: "Nappi / Eliran / Murphy, Ltd."
+      person_id: "pbp-nappieliranmurphyltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -527,30 +575,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roundabout Theatre Company |
+| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Nappi / Eliran / Murphy, Ltd. |
 | Assistant Business Manager | Bill Sheldon |
 | Casting Consultant | Pat McCorkle |
 | Company Manager | Denys Baker |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Erin Dunn, Paula Mallino |
-| Producer | Roundabout Theatre Company |
+| Production Stage Manager | Jay Adler |
 | Roundabout Business Manager | Amy McPherson |
 | Roundabout Casting | Jim Carnahan |
 | Roundabout General Manager | Ellen Richard |
+| Stage Manager | Julie Baldauff |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Denys Baker |
 | general manager | Ellen Richard |
 | press representative | Boneau  Bryan Brown |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| roundabout artistic associate / casting | Jim Carnahan |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Jay Adler |
-| Stage Manager | Julie Baldauff |
 | production stage manager | Jay Adler |
+| roundabout artistic associate / casting | Jim Carnahan |
 | stage manager | Julie Baldauff |
 
 ## Orchestra

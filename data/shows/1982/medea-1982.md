@@ -254,18 +254,51 @@ people:
       name: "Barry &amp; Fran Weissler"
       person_id: "pbp-barryampfranweissler"
   crew:
+    - role: "assistant general manager"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "general press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "stage manager"
       name: "Stephen Nasuta"
       person_id: "101355"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "press representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
     - role: "Production Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "Stage Manager"
       name: "Stephen Nasuta"
       person_id: "101355"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Assistant General Manager"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "Press Representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -558,17 +591,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant General Manager | Alecia Parker |
-| Casting | Terry Fay |
-| General Manager | Max Allentuck |
-| General Press Representative | David Powers |
-| Press Representative | Barbara Carroll, Tom Trenkle |
 | Producer | Barry &amp; Fran Weissler |
-| assistant general manager | Alecia Parker |
-| casting | Terry Fay |
-| general manager | Max Allentuck |
-| general press representative | David Powers |
-| press representative | Tom Trenkle |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Bunny Austin |
 
@@ -576,8 +599,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant General Manager | Alecia Parker |
+| Casting | Terry Fay |
+| General Manager | Max Allentuck |
+| General Press Representative | David Powers |
+| Press Representative | Barbara Carroll, Tom Trenkle |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | Stephen Nasuta |
+| assistant general manager | Alecia Parker |
+| casting | Terry Fay |
+| general manager | Max Allentuck |
+| general press representative | David Powers |
+| press representative | Tom Trenkle |
 | production stage manager | Mitchell Erickson |
 | stage manager | Stephen Nasuta |
 

@@ -529,12 +529,21 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
     - role: "production manager"
       name: "Michael Curry"
       person_id: "78568"
+    - role: "company manager"
+      name: "Peilin Chou"
+      person_id: "88735"
     - role: "production stage manager"
       name: "Perry Cline"
       person_id: "88933"
@@ -547,6 +556,24 @@ people:
     - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "Company Manager"
+      name: "Peilin Chou"
+      person_id: "88735"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Erin Dunn"
+      person_id: "pbp-erindunn"
+    - role: "Press Representative"
+      name: "Lisa Arkin"
+      person_id: "pbp-lisaarkin"
+    - role: "Advertising"
+      name: "Nappi / Eliran / Murphy, Ltd."
+      person_id: "pbp-nappieliranmurphyltd"
   orchestra:
     - instrument: "woodwind"
       performer: "Dan Willis"
@@ -1054,23 +1081,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran / Murphy, Ltd. |
-| Company Manager | Peilin Chou |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Erin Dunn, Lisa Arkin |
 | Producer | Roundabout Theatre Company |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Peilin Chou |
-| press representative | Boneau  Bryan Brown |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Company Manager | Peilin Chou |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Erin Dunn, Lisa Arkin |
 | Production Manager | Michael Curry |
 | Production Stage Manager | Perry Cline |
 | Stage Manager | David Sugarman |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Peilin Chou |
+| press representative | Boneau  Bryan Brown |
 | production manager | Michael Curry |
 | production stage manager | Perry Cline |
 | stage manager | David Sugarman |

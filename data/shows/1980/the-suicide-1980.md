@@ -355,9 +355,27 @@ people:
       name: "Rich Irvine"
       person_id: "pbp-richirvine"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "associate general manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "company manager"
+      name: "Mark Andrews"
+      person_id: "74564"
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -373,6 +391,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sarah Whitham"
       person_id: "98824"
+    - role: "Casting"
+      name: "TNI Casting"
+      person_id: "102898"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Associate General Manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
+    - role: "Company Manager"
+      name: "Mark Andrews"
+      person_id: "74564"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -579,24 +621,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Associate General Manager | Douglas C Baker |
 | Associate Producer | Peter Neufeld, R. Tyler Gatchell, Jr. |
-| Casting | Barry Moss, Julie Hughes, TNI Casting |
-| Company Manager | Mark Andrews |
 | Executive Producer | James L Stewart, Rich Irvine |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Jeffrey Richards Associates |
 | Original Producer | Trinity Square Repertory Company |
 | Producer | Bill Dyer, Richard De+Benidictis, The Aurora StageWing, Inc. |
-| advertising | Ash  LeDonne |
-| associate general manager | Douglas C Baker |
 | associate producer | Peter Neufeld |
-| casting | Barry Moss |
-| company manager | Mark Andrews |
 | executive producer | James L Stewart |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Jeffrey Richards Associates |
 | producer | Bill Dyer |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -604,10 +634,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Sarah Whitham |
+| Associate General Manager | Douglas C Baker |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| Company Manager | Mark Andrews |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Sarah Whitham |
+| associate general manager | Douglas C Baker |
+| casting | Barry Moss |
+| company manager | Mark Andrews |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
 

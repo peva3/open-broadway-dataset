@@ -138,9 +138,18 @@ people:
     - role: "assistant stage manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "company manager"
+      name: "Harris Goldman"
+      person_id: "43648"
     - role: "production stage manager"
       name: "Michael J Frank"
       person_id: "78791"
+    - role: "general press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -283,16 +292,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Ash  LeDonne |
-| company manager | Harris Goldman |
-| general press representative | Milly Schoenbaum |
 | producer | Donald Warfield |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Harris Goldman |
+| general press representative | Milly Schoenbaum |
 | production stage manager | Michael J Frank |
 
 ## Orchestra

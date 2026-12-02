@@ -620,9 +620,18 @@ people:
       name: "Hunt Stromberg Jr."
       person_id: "47799"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
     - role: "assistant stage manager"
       name: "Erle Waltman"
       person_id: "31406"
+    - role: "general manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "company manager"
+      name: "John Tuerk"
+      person_id: "58702"
     - role: "stage manager"
       name: "Marvin Kline"
       person_id: "75470"
@@ -632,6 +641,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Erle Waltman"
       person_id: "31406"
+    - role: "General Manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "Company Manager"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -846,13 +867,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John Tuerk |
-| General Manager | Irving Cooper |
-| Press Representative | Bernard Simon, Dorothy Ross |
 | Producer | Hunt Stromberg Jr., Paula Stone |
-| company manager | John Tuerk |
-| general manager | Irving Cooper |
-| press representative | Bernard Simon |
 | producer | Hunt Stromberg Jr. |
 
 ## Stage Crew
@@ -860,8 +875,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Erle Waltman |
+| Company Manager | John Tuerk |
+| General Manager | Irving Cooper |
+| Press Representative | Bernard Simon, Dorothy Ross |
 | Stage Manager | Marvin Kline |
 | assistant stage manager | Erle Waltman |
+| company manager | John Tuerk |
+| general manager | Irving Cooper |
+| press representative | Bernard Simon |
 | stage manager | Marvin Kline |
 
 ## Orchestra

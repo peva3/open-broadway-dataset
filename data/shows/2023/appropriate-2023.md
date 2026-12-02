@@ -318,6 +318,12 @@ people:
       name: "Bee Carrozzini"
       person_id: "pbp-beecarrozzini"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Alexandre Bleau"
+      person_id: "pbp-alexandrebleau"
     - role: "Production Stage Manager"
       name: "Barclay Stiff"
       person_id: "8440"
@@ -327,9 +333,54 @@ people:
     - role: "Production Props Supervisor"
       name: "Matthew Frew"
       person_id: "pbp-matthewfrew"
+    - role: "General Manager, Second Stage Theater"
+      name: "Chris McGinnis"
+      person_id: "pbp-chrismcginnis"
+    - role: "Associate General Manager"
+      name: "Mickey Lee Nelson"
+      person_id: "pbp-mickeyleenelson"
+    - role: "Hayes Company Manager"
+      name: "Ashlyn Smith"
+      person_id: "pbp-ashlynsmith"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Lauren Duffy"
+      person_id: "pbp-laurenduffy"
+    - role: "Press Representative"
+      name: "Emma Bird"
+      person_id: "pbp-emmabird"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Chief Marketing Officer, Second Stage Theater"
+      name: "Laura DiLorenzo"
+      person_id: "pbp-lauradilorenzo"
     - role: "Stage Manager"
       name: "Kelly Levy"
       person_id: "pbp-kellylevy"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "General Manager"
+      name: "Jeff Klein"
+      person_id: "54190"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "Press Representative"
+      name: "Kathryn Weakland"
+      person_id: "pbp-kathrynweakland"
+    - role: "Interim Associate General Manager"
+      name: "Jeremy Ehlinger"
+      person_id: "pbp-jeremyehlinger"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1002,11 +1053,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Co-Producer | Arielle Tepper, Barbara Whitman, Bee Carrozzini, Burnt Umber Productions, Corey Steinfast, Daryl Roth, Eastern Standard Time, Edgewood Entertainment, Elizabeth Armstrong, Eric Christian, Ethereal Entertainment, FutureHome Demar, Gabrielle Palitz, HSN Newport, Haffner-Wright Theatricals, Hal Luftig Productions, HudsonMann, Ken and Janet Schur, Kim &amp; Alan Hartman, Kristin Caskey, Marcia Goldberg, Mike Isaacson, Nathaniel Hill, Nicole Eisenberg, Robertson Turchin |
+| Producer | ATG Entertainment, Amanda Dubois, Annapurna Theatre, Bad Robot Live, Second Stage Theater |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | AKA |
+| Assistant Stage Manager | Kelly Levy |
 | Associate General Manager | Mickey Lee Nelson |
 | Casting | Alexandre Bleau, Jim Carnahan |
 | Chief Marketing Officer, Second Stage Theater | Laura DiLorenzo |
-| Co-Producer | Arielle Tepper, Barbara Whitman, Bee Carrozzini, Burnt Umber Productions, Corey Steinfast, Daryl Roth, Eastern Standard Time, Edgewood Entertainment, Elizabeth Armstrong, Eric Christian, Ethereal Entertainment, FutureHome Demar, Gabrielle Palitz, HSN Newport, Haffner-Wright Theatricals, Hal Luftig Productions, HudsonMann, Ken and Janet Schur, Kim &amp; Alan Hartman, Kristin Caskey, Marcia Goldberg, Mike Isaacson, Nathaniel Hill, Nicole Eisenberg, Robertson Turchin |
 | Company Manager | Edward J Nelson |
 | General Manager | 101 Productions, Ltd., Jeff Klein |
 | General Manager, Second Stage Theater | Chris McGinnis |
@@ -1014,13 +1072,6 @@ No music credits recorded.
 | Hayes Company Manager | Ashlyn Smith |
 | Interim Associate General Manager | Jeremy Ehlinger |
 | Press Representative | Emma Bird, Kathryn Weakland, Lauren Duffy, Matt Polk, Tom D'Ambrosio |
-| Producer | ATG Entertainment, Amanda Dubois, Annapurna Theatre, Bad Robot Live, Second Stage Theater |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Kelly Levy |
 | Production Props Supervisor | Matthew Frew |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Kelly Levy |

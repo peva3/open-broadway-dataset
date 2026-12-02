@@ -144,12 +144,36 @@ people:
       name: "Charles Blum"
       person_id: "pbp-charlesblum"
   crew:
+    - role: "press representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "general manager"
+      name: "Jerry Arrow"
+      person_id: "54882"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "production stage manager"
       name: "Murray Gitlin"
       person_id: "83035"
     - role: "Production Stage Manager"
       name: "Murray Gitlin"
       person_id: "83035"
+    - role: "General Manager"
+      name: "Jerry Arrow"
+      person_id: "54882"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -308,24 +332,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
 | Associate Producer | Charles Blum, William King |
-| General Manager | Jerry Arrow |
-| General Press Representative | Max Eisen |
-| Press Representative | Barbara Glenn |
 | Producer | Courtney Burr, Nancy Rosenthal |
-| advertising | Lawrence Weiner And Associates |
 | associate producer | "ii" William King |
-| general manager | Jerry Arrow |
-| general press representative | Max Eisen |
-| press representative | Barbara Glenn |
 | producer | Nancy Rosenthal |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| General Manager | Jerry Arrow |
+| General Press Representative | Max Eisen |
+| Press Representative | Barbara Glenn |
 | Production Stage Manager | Murray Gitlin |
+| advertising | Lawrence Weiner And Associates |
+| general manager | Jerry Arrow |
+| general press representative | Max Eisen |
+| press representative | Barbara Glenn |
 | production stage manager | Murray Gitlin |
 
 ## Orchestra

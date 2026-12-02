@@ -435,6 +435,21 @@ people:
       name: "James Cresson"
       person_id: "51372"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "casting consultant"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "associate to general managers"
+      name: "Nancy Simmons"
+      person_id: "83590"
     - role: "assistant stage manager"
       name: "Nick Malekos"
       person_id: "84689"
@@ -456,6 +471,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nick Malekos"
       person_id: "84689"
+    - role: "Casting Consultant"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Associate to General Managers"
+      name: "Nancy Simmons"
+      person_id: "83590"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Stage Manager"
       name: "Craig Jacobs"
       person_id: "19971"
@@ -908,17 +941,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Associate to General Managers | Nancy Simmons |
-| Casting Consultant | Michael Shurtleff |
-| General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | The Merlin Group, Ltd. |
 | Producer | James Cresson, Robert Fryer |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| associate to general managers | Nancy Simmons |
-| casting consultant | Michael Shurtleff |
-| general manager | Joseph Harris |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Robert Fryer |
 | producer (in association with) | Martin Richards |
 
@@ -926,10 +949,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Nick Malekos |
+| Associate to General Managers | Nancy Simmons |
+| Casting Consultant | Michael Shurtleff |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | The Merlin Group, Ltd. |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Craig Jacobs, Paul Phillips, Robert Corpora |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Nick Malekos |
+| associate to general managers | Nancy Simmons |
+| casting consultant | Michael Shurtleff |
+| general manager | Joseph Harris |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Phil Friedman |
 | stage manager | Paul Phillips |
 

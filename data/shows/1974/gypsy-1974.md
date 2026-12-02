@@ -518,9 +518,21 @@ people:
       name: "Joseph Beruh"
       person_id: "59423"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Charles Willard"
+      person_id: "17160"
     - role: "production stage manager"
       name: "Kathleen A Sullivan"
       person_id: "62431"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
     - role: "stage manager"
       name: "Moose Peting"
       person_id: "81770"
@@ -536,6 +548,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Serhij Bohdan"
       person_id: "99322"
+    - role: "Casting"
+      name: "Amos Abrams"
+      person_id: "4319"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "Charles Willard"
+      person_id: "82672"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -865,26 +895,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
-| Casting | Amos Abrams |
-| Company Manager | Charles Willard |
-| General Manager | Marvin A Krauss |
-| General Press Representative | The Merlin Group, Ltd. |
 | Producer | Barry M Brown, Edgar Lansbury, Fritz Holt, Joseph Beruh |
-| advertising | Matthew Serino |
-| company manager | Charles Willard |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Edgar Lansbury |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Serhij Bohdan |
+| Casting | Amos Abrams |
+| Company Manager | Charles Willard |
+| General Manager | Marvin A Krauss |
+| General Press Representative | The Merlin Group, Ltd. |
 | Production Stage Manager | Kathleen A Sullivan |
 | Stage Manager | Moose Peting |
+| advertising | Matthew Serino |
 | assistant stage manager | Serhij Bohdan |
+| company manager | Charles Willard |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Kathleen A Sullivan |
 | stage manager | Moose Peting |
 

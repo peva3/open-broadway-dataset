@@ -697,15 +697,30 @@ people:
       name: "Danny Kreitzberg"
       person_id: "21184"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "assistant stage manager"
       name: "Gina Ramsel"
       person_id: "40599"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "stage manager"
       name: "Jay Schlossberg Cohen"
       person_id: "53349"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "company manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
     - role: "production stage manager"
       name: "Paul Phillips"
       person_id: "87907"
+    - role: "press representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
     - role: "Production Stage Manager"
       name: "Paul Phillips"
       person_id: "87907"
@@ -715,9 +730,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gina Ramsel"
       person_id: "40599"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "General Manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
+    - role: "Company Manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "Assistant Stage Manager"
       name: "Nancy Lynch"
       person_id: "83533"
+    - role: "Company Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "Press Representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
   orchestra:
     - instrument: "bass"
       performer: "Pinada"
@@ -1358,19 +1394,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Bonnie Champion |
-| Company Manager | Leonard A Mulhern, Malcolm Allen |
-| General Manager | Jack Schlissel, Jay Kingwill |
-| General Press Representative | Jeffrey Richards |
 | Original Producer | Entermedia Theatre |
-| Press Representative | Warren Knowlton |
 | Producer | Danny Kreitzberg, Stevie Phillips, Universal Theatrical Group |
-| advertising | Ash  LeDonne |
-| company manager | Leonard A Mulhern |
-| general manager | Jack Schlissel |
-| general press representative | Jeffrey Richards Associates |
-| press representative | Warren Knowlton |
 | producer | Universal Pictures |
 | producer (original producer) | Entermedia Theatre |
 
@@ -1378,10 +1404,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Gina Ramsel, Nancy Lynch |
+| Company Manager | Leonard A Mulhern, Malcolm Allen |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| General Press Representative | Jeffrey Richards |
+| Press Representative | Warren Knowlton |
 | Production Stage Manager | Paul Phillips |
 | Stage Manager | Jay Schlossberg Cohen |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Gina Ramsel |
+| company manager | Leonard A Mulhern |
+| general manager | Jack Schlissel |
+| general press representative | Jeffrey Richards Associates |
+| press representative | Warren Knowlton |
 | production stage manager | Paul Phillips |
 | stage manager | Jay Schlossberg Cohen |
 

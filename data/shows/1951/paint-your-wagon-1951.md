@@ -701,18 +701,36 @@ people:
     - role: "assistant stage manager"
       name: "John Schmidt"
       person_id: "58518"
+    - role: "general manager"
+      name: "John Yorke"
+      person_id: "58876"
+    - role: "press assistant"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "stage manager"
       name: "Stone Widney"
       person_id: "101784"
     - role: "production stage manager"
       name: "Ward Bishop"
       person_id: "109429"
+    - role: "general press representative"
+      name: "Wolfe Kaufman"
+      person_id: "112078"
     - role: "Production Stage Manager"
       name: "Ward Bishop"
       person_id: "109429"
     - role: "Stage Manager"
       name: "Stone Widney"
       person_id: "101784"
+    - role: "General Manager"
+      name: "John Yorke"
+      person_id: "58876"
+    - role: "General Press Representative"
+      name: "Wolfe Kaufman"
+      person_id: "112078"
+    - role: "Press Assistant"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1091,21 +1109,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | John Yorke |
-| General Press Representative | Wolfe Kaufman |
-| Press Assistant | Merle Debuskey |
 | Producer | Cheryl Crawford |
-| general manager | John Yorke |
-| general press representative | Wolfe Kaufman |
-| press assistant | Merle Debuskey |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | John Yorke |
+| General Press Representative | Wolfe Kaufman |
+| Press Assistant | Merle Debuskey |
 | Production Stage Manager | Ward Bishop |
 | Stage Manager | Stone Widney |
 | assistant stage manager | John Schmidt |
+| general manager | John Yorke |
+| general press representative | Wolfe Kaufman |
+| press assistant | Merle Debuskey |
 | production stage manager | Ward Bishop |
 | stage manager | Stone Widney |
 

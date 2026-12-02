@@ -320,18 +320,57 @@ people:
       name: "Valentina Fratti"
       person_id: "106554"
   crew:
+    - role: "general manager"
+      name: "Albert Poland"
+      person_id: "2197"
     - role: "stage manager"
       name: "Bob E Gasper"
       person_id: "11978"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "assistant company manager"
+      name: "Cheryl Rizzo"
+      person_id: "17512"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "company manager"
+      name: "Peter Boygo"
+      person_id: "89038"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "Stage Manager"
       name: "Bob E Gasper"
       person_id: "11978"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Company Manager"
+      name: "Peter Boygo"
+      person_id: "89038"
+    - role: "Assistant Company Manager"
+      name: "Cheryl Rizzo"
+      person_id: "17512"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1113,29 +1152,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc., Jon Bierman |
-| Assistant Company Manager | Cheryl Rizzo |
 | Associate Producer | Valentina Fratti |
-| Casting | Jay Binder |
-| Company Manager | Peter Boygo |
-| General Manager | Albert Poland |
-| Press Representative | Aperture Public Relations |
 | Producer | Jane Harmon, Liz Oliver, Nina Keneally |
-| advertising | Grey Entertainment & Media |
-| assistant company manager | Cheryl Rizzo |
 | associate producer | Valentina Fratti |
-| casting | Jay Binder |
-| company manager | Peter Boygo |
-| general manager | Albert Poland |
-| general press representative | Boneau  Bryan Brown |
 | producer | Liz Oliver |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
+| Assistant Company Manager | Cheryl Rizzo |
+| Casting | Jay Binder |
+| Company Manager | Peter Boygo |
+| General Manager | Albert Poland |
+| Press Representative | Aperture Public Relations |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Bob E Gasper |
+| advertising | Grey Entertainment & Media |
+| assistant company manager | Cheryl Rizzo |
+| casting | Jay Binder |
+| company manager | Peter Boygo |
+| general manager | Albert Poland |
+| general press representative | Boneau  Bryan Brown |
 | production stage manager | Franklin Keysar |
 | stage manager | Bob E Gasper |
 

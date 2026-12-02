@@ -363,12 +363,30 @@ people:
     - role: "assistant stage manager"
       name: "Douglas F Goodman"
       person_id: "25659"
+    - role: "general manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
     - role: "production stage manager"
       name: "Frank Marino"
       person_id: "35723"
+    - role: "company manager"
+      name: "Gino Giglio"
+      person_id: "40644"
+    - role: "general press representative"
+      name: "John Springer Associates"
+      person_id: "58589"
     - role: "stage manager"
       name: "Judith Binus"
       person_id: "60673"
+    - role: "press representative"
+      name: "Louis Sica"
+      person_id: "69266"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "casting"
+      name: "Shirley Rich"
+      person_id: "99948"
     - role: "Production Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
@@ -378,6 +396,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Douglas F Goodman"
       person_id: "25659"
+    - role: "Casting"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "General Manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "Company Manager"
+      name: "Gino Giglio"
+      person_id: "40644"
+    - role: "General Press Representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "Press Representative"
+      name: "Louis Sica"
+      person_id: "69266"
+    - role: "Press Representative"
+      name: "Suzanne Salter"
+      person_id: "pbp-suzannesalter"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -552,29 +594,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
-| Casting | Shirley Rich |
-| Company Manager | Gino Giglio |
-| General Manager | Eugene V Wolsk |
-| General Press Representative | John Springer Associates |
-| Press Representative | Louis Sica, Suzanne Salter |
 | Producer | Dore Schary |
-| advertising | Mike Mones |
-| casting | Shirley Rich |
-| company manager | Gino Giglio |
-| general manager | Eugene V Wolsk |
-| general press representative | John Springer Associates |
-| press representative | Louis Sica |
 | producer | Dore Schary |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
 | Assistant Stage Manager | Douglas F Goodman |
+| Casting | Shirley Rich |
+| Company Manager | Gino Giglio |
+| General Manager | Eugene V Wolsk |
+| General Press Representative | John Springer Associates |
+| Press Representative | Louis Sica, Suzanne Salter |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Judith Binus |
+| advertising | Mike Mones |
 | assistant stage manager | Douglas F Goodman |
+| casting | Shirley Rich |
+| company manager | Gino Giglio |
+| general manager | Eugene V Wolsk |
+| general press representative | John Springer Associates |
+| press representative | Louis Sica |
 | production stage manager | Frank Marino |
 | stage manager | Judith Binus |
 

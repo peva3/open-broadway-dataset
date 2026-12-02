@@ -189,6 +189,9 @@ people:
       name: "New York Stage and Film Company"
       person_id: "pbp-newyorkstageandfilmcompany"
   crew:
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -198,6 +201,18 @@ people:
     - role: "stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "company manager"
+      name: "Nick Kaledin"
+      person_id: "84676"
+    - role: "general press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "general manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Manager"
       name: "Jack O'Connor"
       person_id: "50542"
@@ -207,6 +222,30 @@ people:
     - role: "Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Company Manager"
+      name: "Nick Kaledin"
+      person_id: "84676"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -454,19 +493,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | New York Stage and Film Company, Roy Gabay |
-| Casting | Amy Schecter, Stuart Howard |
-| Company Manager | Nick Kaledin |
-| General Manager | Roy Gabay |
-| General Press Representative | Philip+Rinaldi+Publicity |
-| Press Representative | Barbara Carroll, Philip Rinaldi |
 | Producer | Marcus Viscidi, Ron Kastner |
-| advertising | Inc. Spotco |
-| casting | Amy Schecter |
-| company manager | Nick Kaledin |
-| general manager | Roy Gabay |
-| general press representative | Philip+Rinaldi+Publicity |
 | producer | Marcus Viscidi |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -474,9 +502,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Nick Kaledin |
+| General Manager | Roy Gabay |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Press Representative | Barbara Carroll, Philip Rinaldi |
 | Production Manager | Jack O'Connor |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Karen Armstrong |
+| advertising | Inc. Spotco |
+| casting | Amy Schecter |
+| company manager | Nick Kaledin |
+| general manager | Roy Gabay |
+| general press representative | Philip+Rinaldi+Publicity |
 | production manager | Jack O'Connor |
 | production stage manager | Frank Hartenstein |
 | stage manager | Karen Armstrong |

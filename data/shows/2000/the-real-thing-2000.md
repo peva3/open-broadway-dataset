@@ -243,18 +243,81 @@ people:
       name: "Randall L Wreghitt"
       person_id: "91297"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "Bonnie L Becker"
       person_id: "12426"
+    - role: "associate general manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "company manager"
+      name: "Judith Drasner"
+      person_id: "60687"
     - role: "stage manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "assistant company manager"
+      name: "Todd Shotz"
+      person_id: "105252"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
     - role: "Stage Manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "UK Casting"
+      name: "Anne McNulty"
+      person_id: "5872"
+    - role: "US Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Associate General Manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "Associate General Manager"
+      name: "Ron Gubin"
+      person_id: "95629"
+    - role: "Company Manager"
+      name: "Judith Drasner"
+      person_id: "60687"
+    - role: "UK Company Manager"
+      name: "Wyn Howard-Thomas"
+      person_id: "pbp-wynhowardthomas"
+    - role: "Assistant Company Manager"
+      name: "Todd Shotz"
+      person_id: "105252"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Brian Rubin"
+      person_id: "12940"
+    - role: "Press Representative"
+      name: "Kila Packett"
+      person_id: "pbp-kilapackett"
+    - role: "Marketing"
+      name: "Pro-Marketing"
+      person_id: "pbp-promarketing"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -732,27 +795,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Todd Shotz |
-| Associate General Manager | David Auster, Ron Gubin |
 | Associate Producer | ACT Productions, Randall L Wreghitt |
-| Company Manager | Judith Drasner |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Pro-Marketing |
 | Original Producer | The Donmar Warehouse |
-| Press Representative | Adrian Bryan Brown, Brian Rubin, Jackie Green, Kila Packett |
 | Producer | Anita Waxman, Elizabeth Williams, Miramax Films, Ron Kastner |
-| UK Casting | Anne McNulty |
-| UK Company Manager | Wyn Howard-Thomas |
-| US Casting | Jim Carnahan |
-| assistant company manager | Todd Shotz |
-| associate general manager | David Auster |
 | associate producer | Randall L Wreghitt |
-| company manager | Judith Drasner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Boneau  Bryan Brown |
 | producer | Elizabeth Williams |
 | producer (original producer) | The Donmar Warehouse |
 
@@ -760,8 +806,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Todd Shotz |
+| Associate General Manager | David Auster, Ron Gubin |
+| Company Manager | Judith Drasner |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Pro-Marketing |
+| Press Representative | Adrian Bryan Brown, Brian Rubin, Jackie Green, Kila Packett |
 | Production Stage Manager | Bonnie L Becker |
 | Stage Manager | Kimberly Russell |
+| UK Casting | Anne McNulty |
+| UK Company Manager | Wyn Howard-Thomas |
+| US Casting | Jim Carnahan |
+| assistant company manager | Todd Shotz |
+| associate general manager | David Auster |
+| company manager | Judith Drasner |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Bonnie L Becker |
 | stage manager | Kimberly Russell |
 

@@ -652,6 +652,15 @@ people:
     - role: "stage manager"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "press representative"
+      name: "Harry Nigro"
+      person_id: "44273"
+    - role: "general press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
@@ -664,6 +673,18 @@ people:
     - role: "Stage Manager"
       name: "Ralph Linn"
       person_id: "91110"
+    - role: "Casting Assistant"
+      name: "Edith Hamlin"
+      person_id: "pbp-edithhamlin"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Harry Nigro"
+      person_id: "44273"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -897,21 +918,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting Assistant | Edith Hamlin |
-| General Manager | Joseph Harris |
-| General Press Representative | Harvey B Sabinson |
-| Press Representative | Harry Nigro |
 | Producer | Stuart Ostrow |
-| general manager | Joseph Harris |
-| general press representative | Harvey B Sabinson |
-| press representative | Harry Nigro |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting Assistant | Edith Hamlin |
+| General Manager | Joseph Harris |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Harry Nigro |
 | Production Stage Manager | Terence J. Little |
 | Stage Manager | Arthur Rubin, Ralph Linn |
+| general manager | Joseph Harris |
+| general press representative | Harvey B Sabinson |
+| press representative | Harry Nigro |
 | production stage manager | Terence Little |
 | stage manager | Arthur Rubin |
 

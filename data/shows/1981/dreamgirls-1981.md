@@ -710,9 +710,27 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Diane Judge"
+      person_id: "23385"
+    - role: "general manager"
+      name: "Gary Gunas"
+      person_id: "37708"
     - role: "production stage manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "casting consultant"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "stage manager"
       name: "Zane Weiner"
       person_id: "112519"
@@ -725,6 +743,33 @@ people:
     - role: "Stage Manager"
       name: "Frank di Filia"
       person_id: "36119"
+    - role: "Casting"
+      name: "OLAIYA"
+      person_id: "pbp-olaiya"
+    - role: "Casting Consultant"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "General Manager"
+      name: "Eric M. Angelson"
+      person_id: "pbp-ericmangelson"
+    - role: "General Manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Diane Judge"
+      person_id: "23385"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra:
     - instrument: "drums"
       performer: "Brian Brake"
@@ -1518,26 +1563,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bob Avian, Geffen Records, Michael Bennett, The Shubert Organization |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino, Coyne &amp; Nappi |
 | Casting | OLAIYA |
 | Casting Consultant | Johnson Liff Associates |
 | General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Diane Judge |
-| Producer | Bob Avian, Geffen Records, Michael Bennett, The Shubert Organization |
+| Production Stage Manager | Jeff Hamlin |
+| Stage Manager | Frank di Filia, Zane Weiner |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Johnson Liff Associates |
 | general manager | Gary Gunas |
 | general press representative | Merle Debuskey |
 | press representative | Diane Judge |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Jeff Hamlin |
-| Stage Manager | Frank di Filia, Zane Weiner |
 | production stage manager | Jeff Hamlin |
 | stage manager | Zane Weiner |
 

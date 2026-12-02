@@ -361,9 +361,21 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denys Baker"
+      person_id: "23102"
     - role: "stage manager"
       name: "Julie Baldauff"
       person_id: "61136"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
@@ -373,6 +385,33 @@ people:
     - role: "Stage Manager"
       name: "Julie Baldauff"
       person_id: "61136"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "Business Manager"
+      name: "Amy McPherson"
+      person_id: "pbp-amymcpherson"
+    - role: "Company Manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Erin Dunn"
+      person_id: "pbp-erindunn"
+    - role: "Press Representative"
+      name: "Stephen Pitalo"
+      person_id: "101370"
+    - role: "Advertising"
+      name: "Nappi / Eliran / Murphy, Ltd."
+      person_id: "pbp-nappieliranmurphyltd"
+    - role: "Roundabout General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -603,26 +642,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran / Murphy, Ltd. |
-| Business Manager | Amy McPherson |
-| Casting | Pat McCorkle |
-| Company Manager | Denys Baker |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Erin Dunn, Stephen Pitalo |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Ellen Richard |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Pat McCorkle |
-| company manager | Denys Baker |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Business Manager | Amy McPherson |
+| Casting | Pat McCorkle |
+| Company Manager | Denys Baker |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Erin Dunn, Stephen Pitalo |
 | Production Stage Manager | Roy Harris |
+| Roundabout General Manager | Ellen Richard |
 | Stage Manager | Julie Baldauff |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Pat McCorkle |
+| company manager | Denys Baker |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Roy Harris |
 | stage manager | Julie Baldauff |
 

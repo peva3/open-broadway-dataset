@@ -642,18 +642,42 @@ people:
       name: "Carol R Fineman"
       person_id: "14804"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
     - role: "assistant stage manager"
       name: "Cody Renard Richard"
       person_id: "19253"
+    - role: "associate general manager"
+      name: "\"ii\" David Roth"
+      person_id: "22219"
+    - role: "company manager"
+      name: "Doug Gaeta"
+      person_id: "25579"
     - role: "production manager"
       name: "Hudson Theatrical Associates"
       person_id: "47629"
     - role: "production stage manager"
       name: "Kim Vernace"
       person_id: "63829"
+    - role: "casting"
+      name: "Laura Stanczyk C.S.A."
+      person_id: "65014"
+    - role: "marketing & press outreach"
+      name: "Linda Stewart"
+      person_id: "67825"
     - role: "stage manager"
       name: "Megan Schneid"
       person_id: "77973"
+    - role: "press representative"
+      name: "OM Co"
+      person_id: "85590"
+    - role: "assistant company manager"
+      name: "Reeve Pierson"
+      person_id: "91963"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Kim Vernace"
       person_id: "63829"
@@ -663,6 +687,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cody Renard Richard"
       person_id: "19253"
+    - role: "Casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
+    - role: "Associate General Manager"
+      name: "David Roth"
+      person_id: "pbp-davidroth"
+    - role: "Company Manager"
+      name: "Doug Gaeta"
+      person_id: "25579"
+    - role: "Assistant Company Manager"
+      name: "Reeve Pierson"
+      person_id: "91963"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Press Representative"
+      name: "Andrew Esposito"
+      person_id: "pbp-andrewesposito"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing & Press Outreach"
+      name: "Linda J. Stewart"
+      person_id: "pbp-lindajstewart"
+    - role: "Press Representative"
+      name: "Jaron Caldwell"
+      person_id: "pbp-jaroncaldwell"
   orchestra:
     - instrument: "piano"
       performer: "Adam Birnbaum"
@@ -1554,23 +1614,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Assistant Company Manager | Reeve Pierson |
-| Associate General Manager | David Roth |
-| Casting | Laura Stanczyk |
-| Company Manager | Doug Gaeta |
-| General Press Representative | DKC/O&amp;M |
-| Marketing & Press Outreach | Linda J. Stewart |
-| Press Representative | Andrew Esposito, Jaron Caldwell, Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
 | Producer | Adam S. Gordon, Allan S. Gordon, Candy Spelling, Carol R Fineman, Catherine Adler, Frederick R. Adler, Hal Newman, James Fantaci, James L Nederlander, Jeffrey Bolton, Robert Appel, Robert K. Kraft, Roy Furman, Sandy Block, Scott M. Delman, Scott Sanders, Starry Night Entertainment, Stephanie P McClelland, Ted Liebowitz, Wynton Marsalis |
-| advertising | Inc. Spotco |
-| assistant company manager | Reeve Pierson |
-| associate general manager | "ii" David Roth |
-| casting | Laura Stanczyk C.S.A. |
-| company manager | Doug Gaeta |
-| general manager | Bespoke Theatricals |
-| marketing & press outreach | Linda Stewart |
-| press representative | OM Co |
 | producer | Candy Spelling |
 | producer (in association with) | Ruth Hendel, Thomas Kirdahy |
 
@@ -1578,10 +1622,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | Reeve Pierson |
 | Assistant Stage Manager | Cody Renard Richard |
+| Associate General Manager | David Roth |
+| Casting | Laura Stanczyk |
+| Company Manager | Doug Gaeta |
+| General Press Representative | DKC/O&amp;M |
+| Marketing & Press Outreach | Linda J. Stewart |
+| Press Representative | Andrew Esposito, Jaron Caldwell, Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
 | Production Stage Manager | Kim Vernace |
 | Stage Manager | Megan Schneid |
+| advertising | Inc. Spotco |
+| assistant company manager | Reeve Pierson |
 | assistant stage manager | Cody Renard Richard |
+| associate general manager | "ii" David Roth |
+| casting | Laura Stanczyk C.S.A. |
+| company manager | Doug Gaeta |
+| general manager | Bespoke Theatricals |
+| marketing & press outreach | Linda Stewart |
+| press representative | OM Co |
 | production manager | Hudson Theatrical Associates |
 | production stage manager | Kim Vernace |
 | stage manager | Megan Schneid |

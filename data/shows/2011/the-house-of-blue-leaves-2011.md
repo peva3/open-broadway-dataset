@@ -340,15 +340,60 @@ people:
     - role: "production stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Chris Morey"
+      person_id: "17745"
     - role: "stage manager"
       name: "Kelly Beaulieu"
       person_id: "63071"
+    - role: "general manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
+    - role: "casting"
+      name: "Melcap Casting"
+      person_id: "78067"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Barclay Stiff"
       person_id: "8440"
     - role: "Stage Manager"
       name: "Kelly Beaulieu"
       person_id: "63071"
+    - role: "Casting"
+      name: "Melcap Casting"
+      person_id: "78067"
+    - role: "General Manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
+    - role: "Company Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Michael Strassheim"
+      person_id: "pbp-michaelstrassheim"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital and Interactive Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -688,6 +733,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jean Doumanian, Jon B Platt, Mary Lu Roffe, Rodger Hess, Roy Furman, Ruth Hendel, Scott Landis, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stuart Thompson, Susan Quint Gallin, The Araca Group |
+| producer | Stuart Thompson |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
 | Casting | Melcap Casting |
 | Company Manager | Chris Morey |
@@ -695,20 +747,13 @@ No music credits recorded.
 | General Manager | Marshall B Purdy |
 | Marketing | AKA |
 | Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Michael Strassheim |
-| Producer | Jean Doumanian, Jon B Platt, Mary Lu Roffe, Rodger Hess, Roy Furman, Ruth Hendel, Scott Landis, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stuart Thompson, Susan Quint Gallin, The Araca Group |
+| Production Stage Manager | Barclay Stiff |
+| Stage Manager | Kelly Beaulieu |
 | advertising | Inc. Serino Coyne |
 | casting | Melcap Casting |
 | company manager | Chris Morey |
 | general manager | Marshall B Purdy |
 | press representative | Boneau  Bryan Brown |
-| producer | Stuart Thompson |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Barclay Stiff |
-| Stage Manager | Kelly Beaulieu |
 | production manager | Aurora Productions |
 | production stage manager | Barclay Stiff |
 | stage manager | Kelly Beaulieu |

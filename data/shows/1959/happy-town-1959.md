@@ -623,6 +623,9 @@ people:
     - role: "production stage manager"
       name: "Lawrence Kasha"
       person_id: "65327"
+    - role: "press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "Production Stage Manager"
       name: "Lawrence Kasha"
       person_id: "65327"
@@ -632,6 +635,12 @@ people:
     - role: "Stage Manager"
       name: "Donald L. Jackson"
       person_id: "pbp-donaldljackson"
+    - role: "General Manager"
+      name: "John Yorke"
+      person_id: "58876"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -871,18 +880,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | John Yorke |
-| Press Representative | Shirley Herz |
 | Producer | B &amp; M Productions |
-| press representative | Shirley Herz |
 | producer | Mitchell May |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | John Yorke |
+| Press Representative | Shirley Herz |
 | Production Stage Manager | Lawrence Kasha |
 | Stage Manager | Donald L. Jackson, Jim Cavanaugh |
+| press representative | Shirley Herz |
 | production stage manager | Lawrence Kasha |
 | stage manager | Jim Cavanaugh |
 

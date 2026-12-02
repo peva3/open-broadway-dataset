@@ -244,9 +244,30 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "press associate"
+      name: "Danielle Crinnion"
+      person_id: "21113"
+    - role: "general manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
     - role: "stage manager"
       name: "\"i\" Mary Macleod"
       person_id: "76036"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "production stage manager"
       name: "Steve Beckler"
       person_id: "101480"
@@ -259,6 +280,36 @@ people:
     - role: "Stage Manager"
       name: "Mary Macleod"
       person_id: "76042"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Danielle Crinnion"
+      person_id: "21113"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -528,13 +579,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bob Boyett, Daryl Roth, Debra Black, Maberry Theatricals, Roger Berlind, Scott Rudin, Stuart Thompson, Susan Dietz, The Shubert Organization |
+| producer | Stuart Thompson |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
 | Casting | Telsey + Company |
 | Company Manager | Brig Berney |
 | General Manager | James Triner, Stuart Thompson Productions |
 | Marketing | Leanne Schanzer Promotions |
 | Press Representative | Aperture Public Relations, Chris Boneau, Danielle Crinnion, Jim Byk |
-| Producer | Bob Boyett, Daryl Roth, Debra Black, Maberry Theatricals, Roger Berlind, Scott Rudin, Stuart Thompson, Susan Dietz, The Shubert Organization |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Steven Beckler |
+| Stage Manager | Mary Macleod |
 | advertising | Inc. Spotco |
 | casting | Bernard Telsey |
 | company manager | Brig Berney |
@@ -542,15 +602,6 @@ No music credits recorded.
 | marketing | Leanne Schanzer Promotions |
 | press associate | Danielle Crinnion |
 | press representative | Boneau  Bryan Brown |
-| producer | Stuart Thompson |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Manager | Aurora Productions |
-| Production Stage Manager | Steven Beckler |
-| Stage Manager | Mary Macleod |
 | production manager | Aurora Productions |
 | production stage manager | Steve Beckler |
 | stage manager | "i" Mary Macleod |

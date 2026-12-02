@@ -416,7 +416,10 @@ people:
     - role: "Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
-  crew: []
+  crew:
+    - role: "Business Manager"
+      name: "Edgar Runkle"
+      person_id: "26947"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -483,7 +486,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -629,14 +631,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Edgar Runkle |
 | Producer | The Theatre Guild |
 | producer | Guild |
 | producer (in association with) | Brian Doherty |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Business Manager | Edgar Runkle |
 
 ## Orchestra
 
@@ -694,7 +697,6 @@ Back in Scotland, Macbeth learns of the approaching English army and has a docto
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 

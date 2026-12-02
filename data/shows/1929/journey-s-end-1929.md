@@ -129,7 +129,13 @@ people:
     - role: "Associated Producer"
       name: "Maurice Browne"
       person_id: "77109"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Lodewick Vroom"
+      person_id: "68275"
+    - role: "General Manager"
+      name: "Lodewick Vroom"
+      person_id: "68275"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -172,7 +178,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -270,15 +275,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Maurice Browne |
-| General Manager | Lodewick Vroom |
 | Producer | Gilbert Miller |
-| general manager | Lodewick Vroom |
 | producer | Gilbert Miller |
 | producer (by arrangement with) | Maurice Browne |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Lodewick Vroom |
+| general manager | Lodewick Vroom |
 
 ## Orchestra
 
@@ -327,7 +333,6 @@ Tuesday, 19 March 1918: afternoon. In a meeting with the Sergeant Major it is an
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

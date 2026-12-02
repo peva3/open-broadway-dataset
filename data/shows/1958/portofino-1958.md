@@ -343,6 +343,9 @@ people:
       name: "Richard Ney"
       person_id: "pbp-richardney"
   crew:
+    - role: "press representative"
+      name: "David Lipsky"
+      person_id: "21997"
     - role: "production stage manager"
       name: "Jerry Leider"
       person_id: "54964"
@@ -358,6 +361,15 @@ people:
     - role: "Stage Manager"
       name: "Webb Tilton"
       person_id: "109635"
+    - role: "General Manager"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "Company Manager"
+      name: "Lee Martinec"
+      person_id: "65665"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -534,18 +546,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Lee Martinec |
-| General Manager | Paul Vroom |
-| Press Representative | David Lipsky |
 | Producer | Richard Ney |
-| press representative | David Lipsky |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lee Martinec |
+| General Manager | Paul Vroom |
+| Press Representative | David Lipsky |
 | Production Stage Manager | Jerry Leider |
 | Stage Manager | Morgan James, Webb Tilton |
+| press representative | David Lipsky |
 | production stage manager | Jerry Leider |
 | stage manager | "ii" Morgan James |
 

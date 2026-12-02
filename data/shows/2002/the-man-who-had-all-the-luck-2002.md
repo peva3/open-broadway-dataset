@@ -299,18 +299,57 @@ people:
       name: "Michael Ritchie"
       person_id: "79112"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Amy Christopher"
+      person_id: "4348"
     - role: "production stage manager"
       name: "Andrea J Testani"
       person_id: "4585"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Brendan Smith"
       person_id: "12744"
+    - role: "company manager"
+      name: "Jean Haring"
+      person_id: "53582"
+    - role: "roundabout general manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
     - role: "Production Stage Manager"
       name: "Andrea J Testani"
       person_id: "4585"
     - role: "Stage Manager"
       name: "Brendan Smith"
       person_id: "12744"
+    - role: "Casting"
+      name: "Amy Christopher"
+      person_id: "4348"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Jean Haring"
+      person_id: "53582"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Amy Dinnerman"
+      person_id: "pbp-amydinnerman"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -577,27 +616,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Casting | Amy Christopher |
-| Company Manager | Jean Haring |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Amy Dinnerman, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
 | Williamstown Theatre Festival Producer | Michael Ritchie |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Amy Christopher |
-| company manager | Jean Haring |
-| press representative | Boneau  Bryan Brown |
-| roundabout general manager | Sydney Davolos |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Amy Christopher |
+| Company Manager | Jean Haring |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Amy Dinnerman, Matt Polk |
 | Production Stage Manager | Andrea J Testani |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Brendan Smith |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Amy Christopher |
+| company manager | Jean Haring |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Andrea J Testani |
+| roundabout general manager | Sydney Davolos |
 | stage manager | Brendan Smith |
 
 ## Orchestra

@@ -180,6 +180,15 @@ people:
     - role: "Stage Manager"
       name: "Carl Harms"
       person_id: "14291"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Press Representative"
+      name: "Tony Geiss"
+      person_id: "105893"
+    - role: "Press Representative"
+      name: "Arthur Solomon"
+      person_id: "7311"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -318,8 +327,6 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Ira Bernstein |
-| Press Representative | Arthur Solomon, Tony Geiss |
 | Producer | Arthur Cantor, Joseph Harris |
 | producer | Joseph Harris |
 
@@ -327,6 +334,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ira Bernstein |
+| Press Representative | Arthur Solomon, Tony Geiss |
 | Stage Manager | Carl Harms |
 
 ## Orchestra

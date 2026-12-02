@@ -255,9 +255,27 @@ people:
     - role: "stage manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "company manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "general manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "press representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
     - role: "production stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -267,6 +285,51 @@ people:
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "General Manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "Company Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Billy Zavelson"
+      person_id: "11641"
+    - role: "Press Representative"
+      name: "Alyssa Hart"
+      person_id: "pbp-alyssahart"
+    - role: "Website Design and Internet Marketing"
+      name: "Bay+Bridge+Productions"
+      person_id: "8699"
+    - role: "Marketing"
+      name: "Walk Tall Girl Productions"
+      person_id: "108793"
+    - role: "Marketing"
+      name: "Marcia Pendelton"
+      person_id: "72182"
+    - role: "Marketing"
+      name: "Creativelink Inc."
+      person_id: "pbp-creativelinkinc"
+    - role: "Marketing"
+      name: "Blanca Lasalle"
+      person_id: "11722"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -437,22 +500,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Bob Reich, David Jaroslawicz, David O. Leiwant, Kenneth Teaton, Sharon A. Carr |
-| Casting | Marjorie Martin |
-| Company Manager | Lisa M Poyer |
-| General Manager | Peter Bogyo |
-| Marketing | Blanca Lasalle, Creativelink Inc., Leanne Schanzer Promotions, Marcia Pendelton, Walk Tall Girl Productions |
-| Press Representative | Alyssa Hart, Billy Zavelson, Don Summa, Richard Kornberg, Richard Kornberg &amp; Associates |
 | Producer | Ben Sprecher, Bozeman Group LLC, Bryan Bantry, Elliot Martin, Jay H. Harris, Karl Sydow, Ken Wydro, Louise Forlenza, Max Cooper, Max Weitzenhoffer, Michael S Rosenberg, Nelle Nugent, Nica Burns, Norton Herrick, Oscar Joyner, Ray Larsen, Stewart F. Lane/Bonnie Comley, Vy Higginsen, Wendy Federman, William Franzblau |
-| Website Design and Internet Marketing | Bay+Bridge+Productions |
-| advertising | Inc. Serino Coyne |
 | associate producer | Kenneth Teaton |
-| casting | Marjorie Martin |
-| company manager | Lisa M Poyer |
-| general manager | Peter Bogyo |
-| marketing | Leanne Schanzer Promotions |
-| press representative | Richard Kornberg +Associates |
 | producer | Ken Wydro |
 | producer (in association with) | Norton Herrick |
 
@@ -460,9 +510,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Marjorie Martin |
+| Company Manager | Lisa M Poyer |
+| General Manager | Peter Bogyo |
+| Marketing | Blanca Lasalle, Creativelink Inc., Leanne Schanzer Promotions, Marcia Pendelton, Walk Tall Girl Productions |
+| Press Representative | Alyssa Hart, Billy Zavelson, Don Summa, Richard Kornberg, Richard Kornberg &amp; Associates |
 | Production Stage Manager | Robert Bennett |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Denise Yaney |
+| Website Design and Internet Marketing | Bay+Bridge+Productions |
+| advertising | Inc. Serino Coyne |
+| casting | Marjorie Martin |
+| company manager | Lisa M Poyer |
+| general manager | Peter Bogyo |
+| marketing | Leanne Schanzer Promotions |
+| press representative | Richard Kornberg +Associates |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Denise Yaney |
 

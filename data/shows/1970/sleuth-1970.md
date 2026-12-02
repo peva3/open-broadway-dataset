@@ -159,12 +159,24 @@ people:
       name: "Michael White"
       person_id: "79289"
   crew:
+    - role: "general manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
     - role: "assistant stage manager"
       name: "Henry Raymond"
       person_id: "46337"
+    - role: "press representative"
+      name: "Herb Striesfield"
+      person_id: "46503"
     - role: "stage manager"
       name: "John Stephen"
       person_id: "58607"
+    - role: "company manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -177,6 +189,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Henry Raymond"
       person_id: "46337"
+    - role: "General Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Company Manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Press Representative"
+      name: "Herb Striesfield"
+      person_id: "46503"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
     - role: "Stage Manager"
       name: "Felicity Spring"
       person_id: "pbp-felicityspring"
@@ -472,25 +502,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, Matthew Serino |
-| Company Manager | Martin Cohen |
-| General Manager | Ben Rosenberg |
-| Press Representative | Dorothy Ross, Herb Striesfield |
 | Producer | Helen Bonfils, Michael White, Morton Gottlieb |
-| advertising | Matthew Serino |
-| company manager | Martin Cohen |
-| general manager | Ben Rosenberg |
-| press representative | Herb Striesfield |
 | producer | Michael White |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, Matthew Serino |
 | Assistant Stage Manager | Henry Raymond |
+| Company Manager | Martin Cohen |
+| General Manager | Ben Rosenberg |
+| Press Representative | Dorothy Ross, Herb Striesfield |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Felicity Spring, John Stephen |
+| advertising | Matthew Serino |
 | assistant stage manager | Henry Raymond |
+| company manager | Martin Cohen |
+| general manager | Ben Rosenberg |
+| press representative | Herb Striesfield |
 | production stage manager | Warren Crane |
 | stage manager | John Stephen |
 

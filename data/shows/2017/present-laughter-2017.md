@@ -287,12 +287,54 @@ people:
       name: "Red Awning"
       person_id: "91923"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "company manager"
+      name: "Thom Clay"
+      person_id: "104303"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Adam Caldwell"
+      person_id: "760"
     - role: "Production Stage Manager"
       name: "James FitzSimmons"
       person_id: "51515"
     - role: "Assistant Stage Manager"
       name: "Jereme Kyle Lewis"
       person_id: "pbp-jeremekylelewis"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Company Manager"
+      name: "Thom Clay"
+      person_id: "104303"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Press Representative"
+      name: "Scott Braun"
+      person_id: "pbp-scottbraun"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Beverly Edwards"
+      person_id: "10930"
+    - role: "Press Representative"
+      name: "Collin Yarusso"
+      person_id: "pbp-collinyarusso"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -738,18 +780,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Adam Caldwell, Telsey + Company |
-| Company Manager | Beverly Edwards, Thom Clay |
 | Executive Producer | Red Awning |
-| General Manager | Bespoke Theatricals |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Collin Yarusso, Michael Jorgensen, Rick Miramontez, Scott Braun |
 | Producer | A.C. Orange International, Bruce Robert Harris and Jack W. Batman, Daryl Roth, Eric Falkenstein, Grove Entertainment, Harbor Entertainment, Joe Everett Michaels/Robert F. Ryan, Jordan Roth, Jujamcyn Theaters, Spencer B. Ross, Stephanie P McClelland |
-| casting | Telsey + Company |
-| company manager | Thom Clay |
 | executive producer | Nicole Kastrinos |
-| general manager | Bespoke Theatricals |
 | producer | Robert Ryan |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
 | producer (president emeritus, jujamcyn theaters) | Rocco Landesman |
@@ -759,8 +792,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Jereme Kyle Lewis |
+| Casting | Adam Caldwell, Telsey + Company |
+| Company Manager | Beverly Edwards, Thom Clay |
+| General Manager | Bespoke Theatricals |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Collin Yarusso, Michael Jorgensen, Rick Miramontez, Scott Braun |
 | Production Stage Manager | James FitzSimmons |
+| casting | Telsey + Company |
+| company manager | Thom Clay |
+| general manager | Bespoke Theatricals |
 
 ## Orchestra
 

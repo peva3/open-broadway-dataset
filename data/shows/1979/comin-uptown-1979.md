@@ -610,9 +610,27 @@ people:
       name: "Kimako"
       person_id: "pbp-kimako"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "general manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "assistant stage manager"
       name: "Lisa Blackwell"
       person_id: "67961"
+    - role: "company manager"
+      name: "Louise M Bayer"
+      person_id: "69534"
+    - role: "casting"
+      name: "Lynda Watson"
+      person_id: "70383"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
@@ -628,6 +646,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Blackwell"
       person_id: "67961"
+    - role: "Casting"
+      name: "Lynda Watson"
+      person_id: "70383"
+    - role: "General Manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
+    - role: "Company Manager"
+      name: "Louise M Bayer"
+      person_id: "69534"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -851,21 +887,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Anthony Weymouth, Kimako, Leslie K. Bullock |
-| Casting | Lynda Watson |
-| Company Manager | Louise M Bayer |
-| General Manager | Jay Kingwill |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Leo Stern |
 | Producer | Albert Selden, Ridgely Bullock |
-| advertising | Ash  LeDonne |
 | associate producer | Anthony Weymouth |
-| casting | Lynda Watson |
-| company manager | Louise M Bayer |
-| general manager | Jay Kingwill |
-| general press representative | Merle Debuskey |
-| press representative | Leo Stern |
 | producer | Albert W Selden |
 | producer (in association with) | Columbia Pictures |
 
@@ -873,10 +897,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Lisa Blackwell |
+| Casting | Lynda Watson |
+| Company Manager | Louise M Bayer |
+| General Manager | Jay Kingwill |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Nate Barnett |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Lisa Blackwell |
+| casting | Lynda Watson |
+| company manager | Louise M Bayer |
+| general manager | Jay Kingwill |
+| general press representative | Merle Debuskey |
+| press representative | Leo Stern |
 | production stage manager | Mortimer Halpern |
 | stage manager | Nate Barnett |
 

@@ -162,18 +162,42 @@ people:
       name: "Paul Levine"
       person_id: "87780"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Burnham Callaghan Associates"
+      person_id: "13515"
     - role: "production stage manager"
       name: "Frank Marino"
       person_id: "35723"
     - role: "stage manager"
       name: "John Actman"
       person_id: "56735"
+    - role: "casting"
+      name: "Laura Gleason"
+      person_id: "64911"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
     - role: "Stage Manager"
       name: "John Actman"
       person_id: "56735"
+    - role: "Casting"
+      name: "Laura Gleason"
+      person_id: "64911"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "General Press Representative"
+      name: "Burnham Callaghan Associates"
+      person_id: "13515"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,25 +335,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Paul Levine |
-| Casting | Laura Gleason |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Burnham Callaghan Associates |
 | Producer | James Conley |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Paul Levine |
-| casting | Laura Gleason |
-| general manager | Inc. Theatre Now |
-| general press representative | Burnham Callaghan Associates |
 | producer | James Conley |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Laura Gleason |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Burnham Callaghan Associates |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | John Actman |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Laura Gleason |
+| general manager | Inc. Theatre Now |
+| general press representative | Burnham Callaghan Associates |
 | production stage manager | Frank Marino |
 | stage manager | John Actman |
 

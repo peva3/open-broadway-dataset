@@ -65,7 +65,22 @@ people:
     - role: "Producer"
       name: "Jason Stone"
       person_id: "53193"
-  crew: []
+  crew:
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Tour Press Representative"
+      name: "Victoria Varela"
+      person_id: "pbp-victoriavarela"
   orchestra:
     - instrument: "Saxophone/Flute"
       performer: "Rick Keller"
@@ -149,7 +164,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -228,15 +242,16 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Kelly Stotmeister, Matt Polk, Wayne Wolfe |
 | Producer | Eva Price, Jason Stone, Live Nation, MEP |
-| Tour Press Representative | Victoria Varela |
 | producer | Jason Stone |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Kelly Stotmeister, Matt Polk, Wayne Wolfe |
+| Tour Press Representative | Victoria Varela |
 
 ## Orchestra
 
@@ -300,7 +315,6 @@ No plot summary recorded.
 
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

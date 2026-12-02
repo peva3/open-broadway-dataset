@@ -258,12 +258,27 @@ people:
     - role: "assistant stage manager"
       name: "Hal Resner"
       person_id: "42928"
+    - role: "company manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
     - role: "Production Stage Manager"
       name: "Ben Ross Berenberg"
       person_id: "9284"
     - role: "Assistant Stage Manager"
       name: "Hal Resner"
       person_id: "42928"
+    - role: "Company Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "Publicity"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "Publicity"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Publicity Assistant"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -473,11 +488,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Michael Goldreyer |
 | Producer | John Houseman, William R Katzell |
-| Publicity | Samuel J Friedman, Ted Goldsmith |
-| Publicity Assistant | Harvey B Sabinson |
-| company manager | Michael Goldreyer |
 | producer | William R Katzell |
 
 ## Stage Crew
@@ -485,8 +496,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Hal Resner |
+| Company Manager | Michael Goldreyer |
 | Production Stage Manager | Ben Ross Berenberg |
+| Publicity | Samuel J Friedman, Ted Goldsmith |
+| Publicity Assistant | Harvey B Sabinson |
 | assistant stage manager | Hal Resner |
+| company manager | Michael Goldreyer |
 | production stage manager | Ben Ross Berenberg |
 
 ## Orchestra

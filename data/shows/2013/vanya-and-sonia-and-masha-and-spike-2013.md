@@ -333,6 +333,24 @@ people:
     - role: "Stage Manager"
       name: "M A Howard"
       person_id: "70549"
+    - role: "Company Manager"
+      name: "Kit Ingui"
+      person_id: "63958"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Press Representative"
+      name: "Marie Pace"
+      person_id: "pbp-mariepace"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -857,10 +875,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Company Manager | Kit Ingui |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Andy Snyder, Marie Pace, Rick Miramontez |
 | Producer | Barbara Manocherian, Catherine Adler, Cheryl Wiesenfeld, Cricket Hooper Jiranek, David Elliott, Hugh Hysell, Jamie deRoy, Joan Raffe &amp; Jhett Tolentino, Joey Parnes, John Johnson, John O'Boyle, Joshua Goodman, Larry Hirschhorn, Mark S. Golub &amp; David S. Golub, Martin Platt, Mary Cossette, Megan Savage, Meredith Lynsey Schade, Michael Palitz, Patricia Flicker Addiss, Radio Mouse Entertainment, Richard Jordan, Richard Winkler, ShadowCatcher Entertainment, Simon Says Entertainment, Sue Wagner |
 | producer | Richard Winkler |
 | producer (executive producer, lincoln center theater) | Bernard Gersten |
@@ -870,6 +884,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Company Manager | Kit Ingui |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Andy Snyder, Marie Pace, Rick Miramontez |
 | Production Stage Manager | Denise Yaney |
 | Stage Manager | M A Howard |
 

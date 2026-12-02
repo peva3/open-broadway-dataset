@@ -121,18 +121,36 @@ people:
       name: "John C Wilson"
       person_id: "57054"
   crew:
+    - role: "company manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "general manager"
+      name: "C W Hobbs"
+      person_id: "13858"
     - role: "assistant stage manager"
       name: "Robert Calley"
       person_id: "93844"
     - role: "stage manager"
       name: "Ward Bishop"
       person_id: "109429"
+    - role: "press representative"
+      name: "Willard Keefe"
+      person_id: "110103"
     - role: "Stage Manager"
       name: "Ward Bishop"
       person_id: "109429"
     - role: "Assistant Stage Manager"
       name: "Robert Calley"
       person_id: "93844"
+    - role: "General Manager"
+      name: "C W Hobbs"
+      person_id: "13858"
+    - role: "Company Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -288,13 +306,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | C Edwin Knill |
-| General Manager | C W Hobbs |
-| Press Representative | Willard Keefe |
 | Producer | John C Wilson |
-| company manager | C Edwin Knill |
-| general manager | C W Hobbs |
-| press representative | Willard Keefe |
 | producer | John C Wilson |
 
 ## Stage Crew
@@ -302,8 +314,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Robert Calley |
+| Company Manager | C Edwin Knill |
+| General Manager | C W Hobbs |
+| Press Representative | Willard Keefe |
 | Stage Manager | Ward Bishop |
 | assistant stage manager | Robert Calley |
+| company manager | C Edwin Knill |
+| general manager | C W Hobbs |
+| press representative | Willard Keefe |
 | stage manager | Ward Bishop |
 
 ## Orchestra

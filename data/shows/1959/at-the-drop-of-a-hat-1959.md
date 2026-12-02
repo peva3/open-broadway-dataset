@@ -128,12 +128,30 @@ people:
     - role: "stage manager"
       name: "Irving Vincent"
       person_id: "48812"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "general manager"
+      name: "Robert Alex Baron"
+      person_id: "93681"
     - role: "Stage Manager"
       name: "Irving Vincent"
       person_id: "48812"
     - role: "Assistant Stage Manager"
       name: "David Lindsey"
       person_id: "21995"
+    - role: "General Manager"
+      name: "Robert Alex Baron"
+      person_id: "93681"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Press Representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -274,12 +292,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Seymour Herscher |
-| General Manager | Robert Alex Baron |
-| Press Representative | Martin Shwartz, Richard Maney, Tom Trenkle |
 | Producer | Alexander H Cohen |
 | associate producer | Seymour Herscher |
-| general manager | Robert Alex Baron |
-| press representative | Martin Shwartz |
 | producer | Alexander H Cohen |
 | producer (in association with) | Joseph I Levine |
 
@@ -288,8 +302,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Lindsey |
+| General Manager | Robert Alex Baron |
+| Press Representative | Martin Shwartz, Richard Maney, Tom Trenkle |
 | Stage Manager | Irving Vincent |
 | assistant stage manager | David Lindsey |
+| general manager | Robert Alex Baron |
+| press representative | Martin Shwartz |
 | stage manager | Irving Vincent |
 
 ## Orchestra

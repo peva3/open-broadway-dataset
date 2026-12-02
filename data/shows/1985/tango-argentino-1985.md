@@ -229,12 +229,42 @@ people:
       name: "Donald K Donald"
       person_id: "24288"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Daniel Kearns"
+      person_id: "20964"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "press representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
     - role: "stage manager"
       name: "Otto von Breuning"
       person_id: "86386"
     - role: "Stage Manager"
       name: "Otto von Breuning"
       person_id: "86386"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Company Manager"
+      name: "Daniel F Kearns"
+      person_id: "20913"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Press Representative"
+      name: "Meg Gordean"
+      person_id: "77942"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra:
     - instrument: "violincello"
       performer: "Dino Carlos Quarleri"
@@ -637,21 +667,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner |
-| Company Manager | Daniel F Kearns |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| Press Representative | Marilynn LeVine, Meg Gordean |
 | Producer | Donald K Donald, Mel Howard |
-| advertising | Jon Wilner |
-| company manager | Daniel Kearns |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Marilynn LeVine |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Company Manager | Daniel F Kearns |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| Press Representative | Marilynn LeVine, Meg Gordean |
 | Stage Manager | Otto von Breuning |
+| advertising | Jon Wilner |
+| company manager | Daniel Kearns |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Marilynn LeVine |
 | stage manager | Otto von Breuning |
 
 ## Orchestra

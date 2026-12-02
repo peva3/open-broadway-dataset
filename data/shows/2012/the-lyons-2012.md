@@ -246,12 +246,33 @@ people:
       name: "Jonathan Tessero"
       person_id: "59208"
   crew:
+    - role: "press associate"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
     - role: "Production Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
     - role: "Stage Manager"
       name: "Lois Griffing"
       person_id: "68329"
+    - role: "Casting"
+      name: "Henry Russell Bergstein"
+      person_id: "pbp-henryrussellbergstein"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "General Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Advertising and Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -587,23 +608,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising and Marketing | AKA |
 | Associate Producer | Jonathan Tessero |
-| Casting | Henry Russell Bergstein |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Sam+Rudy+Media+Relations |
-| Press Representative | Sam Rudy, Shane Marshall Brown |
 | Producer | Kathleen K Johnson |
 | associate producer | Jonathan Tessero |
-| press associate | Shane Marshall Brown |
 | producer | Kathleen K Johnson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | AKA |
+| Casting | Henry Russell Bergstein |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Press Representative | Sam Rudy, Shane Marshall Brown |
 | Production Stage Manager | Robert Bennett |
 | Stage Manager | Lois Griffing |
+| press associate | Shane Marshall Brown |
 
 ## Orchestra
 

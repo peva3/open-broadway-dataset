@@ -459,6 +459,15 @@ people:
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
   crew:
+    - role: "general manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "general press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -471,6 +480,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Christopher Munnell"
       person_id: "pbp-christophermunnell"
+    - role: "LCT General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "LCT Associate General Manager"
+      name: "Meghan Lantzy"
+      person_id: "77983"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Assistant Company Manager"
+      name: "Jessica Fried"
+      person_id: "55162"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Advertising, Marketing, Digital"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -888,25 +921,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising, Marketing, Digital | SpotCo |
-| Assistant Company Manager | Jessica Fried |
-| Casting | Daniel Swee |
-| Company Manager | Matthew Markoff |
-| General Press Representative | Philip+Rinaldi+Publicity |
-| LCT Associate General Manager | Meghan Lantzy |
-| LCT General Manager | Jessica Niebanck |
-| Press Representative | Amanda Kaus, Philip Rinaldi |
 | Producer | Lincoln Center Theater |
-| general manager | Jessica Niebanck |
-| general press representative | Philip Rinaldi |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising, Marketing, Digital | SpotCo |
+| Assistant Company Manager | Jessica Fried |
 | Assistant Stage Manager | Christopher Munnell, Janet Takami |
+| Casting | Daniel Swee |
+| Company Manager | Matthew Markoff |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| LCT Associate General Manager | Meghan Lantzy |
+| LCT General Manager | Jessica Niebanck |
 | LCT Production Manager | Jeff Hamlin |
+| Press Representative | Amanda Kaus, Philip Rinaldi |
 | Production Stage Manager | Rick Steiger |
+| general manager | Jessica Niebanck |
+| general press representative | Philip Rinaldi |
 
 ## Orchestra
 

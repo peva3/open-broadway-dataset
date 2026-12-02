@@ -733,9 +733,15 @@ people:
       name: "Seth Rudetsky"
       person_id: "99346"
   crew:
+    - role: "marketing"
+      name: "Adam Jay"
+      person_id: "792"
     - role: "assistant stage manager"
       name: "Alissa Zulvergold"
       person_id: "3618"
+    - role: "press representative"
+      name: "Chuck Mirarchi"
+      person_id: "18223"
     - role: "production manager"
       name: "Patrick Weaver"
       person_id: "87273"
@@ -781,6 +787,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Patrick Rinn"
       person_id: "pbp-patrickrinn"
+    - role: "Press Representative"
+      name: "Chuck Mirarchi"
+      person_id: "18223"
+    - role: "Event Marketing"
+      name: "Adam Jay"
+      person_id: "792"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra:
     - instrument: "sax/clarinet/flute"
       performer: "Dave Reikenberg"
@@ -1085,25 +1100,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
 | Artistic Producer | Seth Rudetsky |
-| Event Marketing | Adam Jay |
-| Press Representative | Chuck Mirarchi |
 | Producer | Steven Yuhasz, The Entertainment Community Fund, Tim Pinckney |
-| marketing | Adam Jay |
-| press representative | Chuck Mirarchi |
 | producer | Steven Yuhasz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
 | Assistant Stage Manager | Alissa Zulvergold, Bryan Rountree, Connie Baker Sabo, Jeffery Wain, Patrick Rinn, Ryan Mekenian, Scott Koonce, Thomas Recktenwald |
+| Event Marketing | Adam Jay |
+| Press Representative | Chuck Mirarchi |
 | Production Manager | Patrick Weaver |
 | Production Stage Manager | Michael T. Clarkston |
 | Props | Jerry Marshall |
 | Stage Manager | Robert Levinstein, Scott Rowen |
 | assistant stage manager | Alissa Zulvergold |
+| marketing | Adam Jay |
+| press representative | Chuck Mirarchi |
 | production manager | Patrick Weaver |
 | stage manager | Scott Rowen |
 

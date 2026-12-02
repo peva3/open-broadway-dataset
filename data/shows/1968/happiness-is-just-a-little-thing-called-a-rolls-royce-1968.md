@@ -184,6 +184,12 @@ people:
     - role: "Stage Manager"
       name: "Joe Calvan"
       person_id: "56263"
+    - role: "General Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "General Press Representative"
+      name: "Gary Stevens"
+      person_id: "37773"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -332,7 +338,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Bernard Simon, Gary Stevens |
 | Producer | Anamark Productions |
 | producer | Anamark Productions |
 
@@ -340,6 +345,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Bernard Simon, Gary Stevens |
 | Production Stage Manager | Don Doherty |
 | Stage Manager | Joe Calvan |
 | production stage manager | Don Doherty |

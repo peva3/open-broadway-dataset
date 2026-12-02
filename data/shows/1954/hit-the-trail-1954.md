@@ -429,6 +429,12 @@ people:
       name: "Elizabeth Miele"
       person_id: "29678"
   crew:
+    - role: "general manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
     - role: "stage manager"
       name: "John Moorehead"
       person_id: "58191"
@@ -444,6 +450,15 @@ people:
     - role: "Stage Manager"
       name: "John Moorehead"
       person_id: "58191"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -623,19 +638,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Ben A Boyar |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | Elizabeth Miele |
-| general manager | Ben A Boyar |
-| press representative | Irvin Dorfman |
 | producer | Elizabeth Miele |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ben A Boyar |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Production Stage Manager | Neil C Hartley |
 | Stage Manager | John Moorehead, Philip E.Schrager |
+| general manager | Ben A Boyar |
+| press representative | Irvin Dorfman |
 | production stage manager | Neil Hartley |
 | stage manager | John Moorehead |
 

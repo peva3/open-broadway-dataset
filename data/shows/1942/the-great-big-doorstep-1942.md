@@ -149,9 +149,24 @@ people:
     - role: "stage manager"
       name: "Coby Ruskin"
       person_id: "19244"
+    - role: "general manager"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Stage Manager"
       name: "Coby Ruskin"
       person_id: "19244"
+    - role: "General Manager"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -286,17 +301,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Kermit Bloomgarden |
-| Press Representative | Richard Maney, Ted Goldsmith |
 | Producer | Herman Shumlin |
-| general manager | Kermit Bloomgarden |
-| press representative | Richard Maney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Kermit Bloomgarden |
+| Press Representative | Richard Maney, Ted Goldsmith |
 | Stage Manager | Coby Ruskin |
+| general manager | Kermit Bloomgarden |
+| press representative | Richard Maney |
 | stage manager | Coby Ruskin |
 
 ## Orchestra

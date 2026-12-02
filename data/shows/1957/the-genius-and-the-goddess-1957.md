@@ -114,6 +114,9 @@ people:
       name: "Courtney Burr"
       person_id: "19901"
   crew:
+    - role: "press representative"
+      name: "George Ross"
+      person_id: "39330"
     - role: "stage manager"
       name: "Jose Véga"
       person_id: "59334"
@@ -123,6 +126,15 @@ people:
     - role: "Stage Manager"
       name: "Robert Paschall"
       person_id: "94640"
+    - role: "General Manager"
+      name: "Richard E French"
+      person_id: "92682"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Press Representative"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -252,10 +264,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Richard E French |
-| Press Representative | George Ross, Madelin Blitzstein |
 | Producer | Courtney Burr |
-| press representative | George Ross |
 | producer | Courtney Burr |
 | producer (by arrangement with) | Malcolm Pearson |
 | producer (in association with) | Liska March |
@@ -264,7 +273,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Richard E French |
+| Press Representative | George Ross, Madelin Blitzstein |
 | Stage Manager | Jose Véga, Robert Paschall |
+| press representative | George Ross |
 | stage manager | Jose Véga |
 
 ## Orchestra

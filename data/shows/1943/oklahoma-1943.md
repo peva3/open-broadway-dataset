@@ -1088,9 +1088,21 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "casting assistant"
+      name: "Bettina Cerf"
+      person_id: "10439"
+    - role: "press representative"
+      name: "Dick Weaver"
+      person_id: "23542"
     - role: "assistant stage manager"
       name: "Herbert Rissman"
       person_id: "46701"
+    - role: "associate press representative"
+      name: "June Greenwall"
+      person_id: "61430"
+    - role: "company manager"
+      name: "Max A Meyer"
+      person_id: "77287"
     - role: "general stage manager"
       name: "Reginald Hammerstein"
       person_id: "92043"
@@ -1115,9 +1127,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Herbert Rissman"
       person_id: "46701"
+    - role: "Company Manager"
+      name: "Max A Meyer"
+      person_id: "77287"
+    - role: "Press Representative"
+      name: "Joseph Heidt"
+      person_id: "90523"
+    - role: "Press Representative"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
+    - role: "Press Representative"
+      name: "Dick Weaver"
+      person_id: "23542"
     - role: "Stage Manager"
       name: "Jerome Whyte"
       person_id: "90515"
+    - role: "Casting Assistant"
+      name: "Bettina Cerf"
+      person_id: "10439"
+    - role: "Associate Press Representative"
+      name: "June Greenwall"
+      person_id: "61430"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1813,15 +1843,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | June Greenwall |
-| Casting Assistant | Bettina Cerf |
-| Company Manager | Max A Meyer |
-| Press Representative | Alfred H Tamarin, Dick Weaver, Joseph Heidt |
 | Producer | The Theatre Guild |
-| associate press representative | June Greenwall |
-| casting assistant | Bettina Cerf |
-| company manager | Max A Meyer |
-| press representative | Dick Weaver |
 | producer | Guild |
 
 ## Stage Crew
@@ -1830,11 +1852,19 @@ No guest appearances recorded.
 | --- | --- |
 | 2nd Assistant Stage Manager | Peggy Opdycke |
 | Assistant Stage Manager | Elaine Anderson, Herbert Rissman |
+| Associate Press Representative | June Greenwall |
+| Casting Assistant | Bettina Cerf |
+| Company Manager | Max A Meyer |
 | General Stage Manager | Reginald Hammerstein |
+| Press Representative | Alfred H Tamarin, Dick Weaver, Joseph Heidt |
 | Production Manager | John Haggott |
 | Stage Manager | Jerome Whyte, Ted Hammerstein |
 | assistant stage manager | Herbert Rissman |
+| associate press representative | June Greenwall |
+| casting assistant | Bettina Cerf |
+| company manager | Max A Meyer |
 | general stage manager | Reginald Hammerstein |
+| press representative | Dick Weaver |
 | stage manager | Ted Hammerstein |
 
 ## Orchestra

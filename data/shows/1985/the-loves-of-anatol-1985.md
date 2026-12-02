@@ -294,18 +294,48 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "circle in the square senior press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
     - role: "stage manager"
       name: "Ted William Sowa"
       person_id: "103310"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "circle in the square press representative"
+      name: "William Schelble"
+      person_id: "111459"
     - role: "Production Stage Manager"
       name: "Michael Ritchie"
       person_id: "79112"
     - role: "Stage Manager"
       name: "Ted William Sowa"
       person_id: "103310"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Circle in the Square Senior Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Circle in the Square Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -482,25 +512,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Golden Group |
-| Casting | Hughes / Moss Casting |
-| Circle in the Square Press Representative | William Schelble |
-| Circle in the Square Senior Press Agent | Merle Debuskey |
-| Company Manager | William Conn |
 | Producer | Circle in the Square |
-| advertising | The Golden Group |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| circle in the square press representative | William Schelble |
-| circle in the square senior press agent | Merle Debuskey |
-| company manager | William Conn |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Hughes / Moss Casting |
+| Circle in the Square Press Representative | William Schelble |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
+| Company Manager | William Conn |
 | Production Stage Manager | Michael Ritchie |
 | Stage Manager | Ted William Sowa |
+| advertising | The Golden Group |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| circle in the square press representative | William Schelble |
+| circle in the square senior press agent | Merle Debuskey |
+| company manager | William Conn |
 | production stage manager | Michael F Ritchie |
 | stage manager | Ted William Sowa |
 

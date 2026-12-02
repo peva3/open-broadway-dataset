@@ -193,12 +193,30 @@ people:
     - role: "nysf production manager"
       name: "Andrew Mihok"
       person_id: "4766"
+    - role: "nysf general manager"
+      name: "David Black"
+      person_id: "21550"
+    - role: "nysf advertising"
+      name: "Don Josephson"
+      person_id: "24001"
     - role: "production stage manager"
       name: "Jason Steven Cohen"
       person_id: "53192"
     - role: "stage manager"
       name: "John Beven"
       person_id: "56904"
+    - role: "nysf general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "nysf at lincoln center company manager"
+      name: "Patricia Carney"
+      person_id: "86942"
+    - role: "nysf at lincoln center general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "nysf casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -208,6 +226,27 @@ people:
     - role: "Stage Manager"
       name: "John Beven"
       person_id: "56904"
+    - role: "NYSF Casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "NYSF at Lincoln Center General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "NYSF General Manager"
+      name: "David Black"
+      person_id: "21551"
+    - role: "NYSF at Lincoln Center Company Manager"
+      name: "Patricia Carney"
+      person_id: "86942"
+    - role: "NYSF General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "NYSF Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "NYSF Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -349,29 +388,29 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard Gersten |
-| NYSF Advertising | Don Josephson, The Blaine Thompson Agency |
-| NYSF Casting | Rosemarie Tichler |
-| NYSF General Manager | David Black |
-| NYSF General Press Representative | Merle Debuskey |
-| NYSF at Lincoln Center Company Manager | Patricia Carney |
-| NYSF at Lincoln Center General Manager | Robert Kamlot |
 | Producer | New York Shakespeare Festival |
 | associate producer | Bernard Gersten |
-| nysf advertising | Don Josephson |
-| nysf at lincoln center company manager | Patricia Carney |
-| nysf at lincoln center general manager | Robert Kamlot |
-| nysf casting | Rosemarie Tichler |
-| nysf general manager | David Black |
-| nysf general press representative | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| NYSF Advertising | Don Josephson, The Blaine Thompson Agency |
+| NYSF Casting | Rosemarie Tichler |
+| NYSF General Manager | David Black |
+| NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| NYSF at Lincoln Center Company Manager | Patricia Carney |
+| NYSF at Lincoln Center General Manager | Robert Kamlot |
 | Production Stage Manager | Jason Steven Cohen |
 | Stage Manager | John Beven |
+| nysf advertising | Don Josephson |
+| nysf at lincoln center company manager | Patricia Carney |
+| nysf at lincoln center general manager | Robert Kamlot |
+| nysf casting | Rosemarie Tichler |
+| nysf general manager | David Black |
+| nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
 | production stage manager | Jason Steven Cohen |
 | stage manager | John Beven |

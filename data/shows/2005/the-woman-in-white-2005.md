@@ -585,15 +585,30 @@ people:
       name: "Stage Entertainment"
       person_id: "pbp-stageentertainment"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "assistant stage manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
     - role: "stage manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "assistant company manager"
+      name: "Megan Trice"
+      person_id: "77975"
+    - role: "company manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Rick Steiger"
       person_id: "93363"
@@ -603,6 +618,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "Assistant Company Manager"
+      name: "Megan Trice"
+      person_id: "77975"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "percussion"
       performer: "Daniel Haskins"
@@ -1119,21 +1167,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Megan Trice |
 | Associate Producer | Stage Entertainment |
-| Casting | Jim Carnahan |
-| Company Manager | Penelope Daulton |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Barlow Hartman |
-| Marketing | HHC Marketing |
-| Press Representative | Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
 | Producer | Bernard Abrams, Bill Rollnick, Bob Boyett, Clear Channel Entertainment, Jon Avnet, Lawrence Horowitz, Michael Speyer, Nederlander Presentations Inc, Ostar Productions, Ralph Guild, Sonia Friedman Productions, The Really Useful White Company, Inc. |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Megan Trice |
-| company manager | Penelope Daulton |
-| general manager | Ltd. 101 Productions |
-| press representative | Barlow Hartman Public Relations |
 | producer | Michael Speyer |
 | producer (in association with) | Clear Channel Entertainment |
 
@@ -1141,10 +1176,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Megan Trice |
 | Assistant Stage Manager | Kevin Bertolacci |
+| Casting | Jim Carnahan |
+| Company Manager | Penelope Daulton |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Barlow Hartman |
+| Marketing | HHC Marketing |
+| Press Representative | Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Lisa Dawn Cave |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Megan Trice |
 | assistant stage manager | Kevin Bertolacci |
+| company manager | Penelope Daulton |
+| general manager | Ltd. 101 Productions |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Rick Steiger |
 | stage manager | Lisa Dawn Cave |
 

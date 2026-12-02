@@ -220,9 +220,18 @@ people:
       name: "Max Gordon"
       person_id: "77337"
   crew:
+    - role: "general manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
     - role: "stage manager"
       name: "David M Pardoll"
       person_id: "22017"
+    - role: "advertising"
+      name: "Kenneth Gray"
+      person_id: "63347"
+    - role: "press representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
     - role: "assistant stage manager"
       name: "William Harmon"
       person_id: "110810"
@@ -232,6 +241,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Harmon"
       person_id: "110810"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Advertising"
+      name: "Kenneth Gray"
+      person_id: "63347"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -549,22 +567,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Kenneth Gray |
-| General Manager | Ben A Boyar |
-| Press Representative | Nat N Dorfman |
 | Producer | Max Gordon |
-| advertising | Kenneth Gray |
-| general manager | Ben A Boyar |
-| press representative | Nat N Dorfman |
 | producer | Max Gordon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Kenneth Gray |
 | Assistant Stage Manager | William Harmon |
+| General Manager | Ben A Boyar |
+| Press Representative | Nat N Dorfman |
 | Stage Manager | David M Pardoll |
+| advertising | Kenneth Gray |
 | assistant stage manager | William Harmon |
+| general manager | Ben A Boyar |
+| press representative | Nat N Dorfman |
 | stage manager | David M Pardoll |
 
 ## Orchestra

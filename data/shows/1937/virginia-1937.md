@@ -1138,12 +1138,21 @@ people:
       name: "The Center Theatre"
       person_id: "pbp-thecentertheatre"
   crew:
+    - role: "press associate"
+      name: "Lorella Val Mery"
+      person_id: "68534"
+    - role: "general manager"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - role: "stage manager"
       name: "Paul Porter"
       person_id: "87919"
     - role: "assistant stage manager"
       name: "Richard Whales"
       person_id: "93258"
+    - role: "press representative"
+      name: "Willard Keefe"
+      person_id: "110103"
     - role: "Stage Manager"
       name: "Paul Porter"
       person_id: "87919"
@@ -1156,6 +1165,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Whales"
       person_id: "93258"
+    - role: "General Manager"
+      name: "Louis A Lotito"
+      person_id: "68977"
+    - role: "Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - role: "Press Associate"
+      name: "Lorella Val Mery"
+      person_id: "68534"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1435,13 +1453,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Louis A Lotito |
-| Press Associate | Lorella Val Mery |
-| Press Representative | Willard Keefe |
 | Producer | The Center Theatre |
-| general manager | Louis A Lotito |
-| press associate | Lorella Val Mery |
-| press representative | Willard Keefe |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -1449,8 +1461,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Burton McEvilly, Richard Whales, William Torpey |
+| General Manager | Louis A Lotito |
+| Press Associate | Lorella Val Mery |
+| Press Representative | Willard Keefe |
 | Stage Manager | Paul Porter |
 | assistant stage manager | Richard Whales |
+| general manager | Louis A Lotito |
+| press associate | Lorella Val Mery |
+| press representative | Willard Keefe |
 | stage manager | Paul Porter |
 
 ## Orchestra

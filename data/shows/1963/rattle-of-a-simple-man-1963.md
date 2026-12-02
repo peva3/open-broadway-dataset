@@ -139,12 +139,33 @@ people:
     - role: "production stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "Production Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
     - role: "Stage Manager"
       name: "Edward Claymore"
       person_id: "pbp-edwardclaymore"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Richard Highley"
+      person_id: "92819"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Harry Nigro"
+      person_id: "44273"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -285,11 +306,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Richard Highley |
-| General Manager | Jack Schlissel |
-| Press Representative | David Powers, Harry Nigro, Harvey B Sabinson, Lee Solters |
 | Producer | David Merrick |
-| press representative | Lee Solters |
 | producer | David Merrick |
 | producer (in association with) | Michael Codron |
 
@@ -297,8 +314,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Highley |
+| General Manager | Jack Schlissel |
+| Press Representative | David Powers, Harry Nigro, Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Charles Blackwell |
 | Stage Manager | Edward Claymore |
+| press representative | Lee Solters |
 | production stage manager | Charles Blackwell |
 
 ## Orchestra

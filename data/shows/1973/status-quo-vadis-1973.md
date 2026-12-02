@@ -217,12 +217,21 @@ people:
       name: "Jack Lenny"
       person_id: "50415"
   crew:
+    - role: "press representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
     - role: "production stage manager"
       name: "Murray Gitlin"
       person_id: "83035"
     - role: "Production Stage Manager"
       name: "Murray Gitlin"
       person_id: "83035"
+    - role: "Press Representative"
+      name: "Solters / Sabinson / Roskin Inc."
+      person_id: "pbp-solterssabinsonroskininc"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -384,16 +393,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Marilynn LeVine, Solters / Sabinson / Roskin Inc. |
 | Producer | George Keathley, Jack Lenny |
-| press representative | Marilynn LeVine |
 | producer | Jack Lenny |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Marilynn LeVine, Solters / Sabinson / Roskin Inc. |
 | Production Stage Manager | Murray Gitlin |
+| press representative | Marilynn LeVine |
 | production stage manager | Murray Gitlin |
 
 ## Orchestra

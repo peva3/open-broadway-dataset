@@ -173,18 +173,42 @@ people:
       name: "Nick Scandalios"
       person_id: "84711"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "stage manager"
       name: "Denise Yaney"
       person_id: "22988"
     - role: "production stage manager"
       name: "Fred Reinglas"
       person_id: "36607"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "company manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
     - role: "Production Stage Manager"
       name: "Fred Reinglas"
       person_id: "36607"
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "General Manager"
+      name: "Mordecai / Cole Productions"
+      person_id: "pbp-mordecaicoleproductions"
+    - role: "Company Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -460,25 +484,25 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Nick Scandalios, Susan Sampliner |
-| Casting | Meg Simon |
-| Company Manager | Susan Sampliner |
-| General Manager | Mordecai / Cole Productions |
 | Original Producer | The Circle Repertory Company |
-| Press Representative | Bill Evans |
 | Producer | Benjamin Mordecai, Deborah D Mathews, James D Stern, James M Nederlander, Robert Cole, The Circle Repertory Company, William P Suter |
 | associate producer | Nick Scandalios |
-| casting | Meg Simon |
-| company manager | Susan Sampliner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Bill Evans +Associates |
 | producer | William P Suter |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Meg Simon |
+| Company Manager | Susan Sampliner |
+| General Manager | Mordecai / Cole Productions |
+| Press Representative | Bill Evans |
 | Production Stage Manager | Fred Reinglas |
 | Stage Manager | Denise Yaney |
+| casting | Meg Simon |
+| company manager | Susan Sampliner |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Bill Evans +Associates |
 | production stage manager | Fred Reinglas |
 | stage manager | Denise Yaney |
 

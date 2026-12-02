@@ -605,6 +605,12 @@ people:
       name: "Lucas McMahon"
       person_id: "69742"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
     - role: "Production Stage Manager"
       name: "Adam John Hunter"
       person_id: "794"
@@ -614,12 +620,51 @@ people:
     - role: "Assistant Stage Manager"
       name: "Noah Silva"
       person_id: "pbp-noahsilva"
+    - role: "Associate General Manager"
+      name: "Susie Brant"
+      person_id: "pbp-susiebrant"
+    - role: "Associate General Manager"
+      name: "Reeve Pierson"
+      person_id: "91963"
+    - role: "Company Manager"
+      name: "Kendall Booher"
+      person_id: "63254"
+    - role: "Assistant Company Manager"
+      name: "Claire Manning"
+      person_id: "pbp-clairemanning"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Angela Yamarone"
+      person_id: "pbp-angelayamarone"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising & Marketing"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Marketing Consultant"
+      name: "BD Productions"
+      person_id: "pbp-bdproductions"
     - role: "Assistant Stage Manager"
       name: "Christine D'Amore"
       person_id: "pbp-christinedamore"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Stage Manager"
       name: "Michael Rico Cohen"
       person_id: "pbp-michaelricocohen"
+    - role: "Company Manager"
+      name: "Susan Keappock"
+      person_id: "102116"
+    - role: "Assistant Company Manager"
+      name: "Eric Rothstein"
+      person_id: "pbp-ericrothstein"
   orchestra:
     - instrument: "Keyboards"
       performer: "Zachary Dietz"
@@ -1239,21 +1284,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | RPM |
-| Assistant Company Manager | Claire Manning, Eric Rothstein |
-| Associate General Manager | Reeve Pierson, Susie Brant |
-| Casting | Craig Burns, Telsey + Company, The Telsey Office |
-| Company Manager | Kendall Booher, Susan Keappock |
-| General Press Representative | Aperture Public Relations |
-| Marketing Consultant | BD Productions |
-| Press Representative | Adrian Bryan Brown, Angela Yamarone, Jackie Green |
 | Producer | Ayal Miodovnik, Barbara Freitag, Bard Theatricals/Yuri Musatov, Bob Cohen, Boyett/Miller, Cecilia Lin/Sing Out Louise, Crossroads Live, Gavin Kalin Productions, Hunter Arnold, Independent Presenters Network, Isaac Hurwitz, Jamie Wilson, Kevin McCollum, Kilimanjaro Theatricals/Broadway Factor NYC, LAMS Productions, Inc., Lucas McMahon, Option Up Entertainment, Todd &amp; Katie Boehly |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | RPM |
+| Assistant Company Manager | Claire Manning, Eric Rothstein |
 | Assistant Stage Manager | Christine D'Amore, Noah Silva |
+| Associate General Manager | Reeve Pierson, Susie Brant |
+| Casting | Craig Burns, Telsey + Company, The Telsey Office |
+| Company Manager | Kendall Booher, Susan Keappock |
+| General Press Representative | Aperture Public Relations |
+| Marketing Consultant | BD Productions |
+| Press Representative | Adrian Bryan Brown, Angela Yamarone, Jackie Green |
 | Production Stage Manager | Adam John Hunter |
 | Stage Manager | Christine D'Amore, Michael Rico Cohen |
 

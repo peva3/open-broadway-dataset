@@ -636,12 +636,21 @@ people:
       name: "Ben Segal"
       person_id: "9293"
   crew:
+    - role: "press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
     - role: "stage manager"
       name: "Jerry Adler"
       person_id: "54877"
     - role: "general stage manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "general manager"
+      name: "Paul Groll"
+      person_id: "87651"
     - role: "assistant stage manager"
       name: "Tom Wells"
       person_id: "105671"
@@ -651,6 +660,18 @@ people:
     - role: "Stage Manager"
       name: "Jerry Adler"
       person_id: "54877"
+    - role: "General Manager"
+      name: "Paul Groll"
+      person_id: "87651"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -902,23 +923,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| General Manager | Paul Groll |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | Ben Segal, Chandler Cowles |
-| advertising | Lawrence Weiner |
-| general manager | Paul Groll |
-| press representative | Irvin Dorfman |
 | producer | Ben Segal |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| General Manager | Paul Groll |
 | General Stage Manager | Joseph Olney |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Stage Manager | Jerry Adler |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Tom Wells |
+| general manager | Paul Groll |
 | general stage manager | Joseph Olney |
+| press representative | Irvin Dorfman |
 | stage manager | Jerry Adler |
 
 ## Orchestra

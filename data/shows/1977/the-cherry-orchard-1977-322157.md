@@ -376,6 +376,12 @@ people:
     - role: "nysf production manager"
       name: "Andrew Mihok"
       person_id: "4766"
+    - role: "nysf at lincoln center press representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "nysf general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -385,6 +391,21 @@ people:
     - role: "Stage Manager"
       name: "Stephen McCorkle"
       person_id: "101339"
+    - role: "NYSF Casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "NYSF General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "NYSF General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "NYSF at Lincoln Center Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "Advertising"
+      name: "Case &amp; McGrath"
+      person_id: "pbp-caseampmcgrath"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -685,25 +706,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Case &amp; McGrath |
 | Associate Producer | Bernard Gersten |
-| NYSF Casting | Rosemarie Tichler |
-| NYSF General Manager | Robert Kamlot |
-| NYSF General Press Representative | Merle Debuskey |
-| NYSF at Lincoln Center Press Representative | Faith Geer |
 | Producer | New York Shakespeare Festival |
 | associate producer | Bernard Gersten |
-| nysf at lincoln center press representative | Faith Geer |
-| nysf general press representative | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Case &amp; McGrath |
+| NYSF Casting | Rosemarie Tichler |
+| NYSF General Manager | Robert Kamlot |
+| NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| NYSF at Lincoln Center Press Representative | Faith Geer |
 | Production Stage Manager | Julia Gillett |
 | Stage Manager | Stephen McCorkle |
+| nysf at lincoln center press representative | Faith Geer |
+| nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
 
 ## Orchestra

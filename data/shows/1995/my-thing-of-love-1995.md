@@ -169,9 +169,24 @@ people:
       name: "Alecia Parker"
       person_id: "2406"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "general manager"
+      name: "Barbara Darwall"
+      person_id: "8195"
     - role: "production stage manager"
       name: "Jane E Neufeld"
       person_id: "52548"
+    - role: "company manager"
+      name: "Judith Drasner"
+      person_id: "60687"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "assistant stage manager"
       name: "Terrence J Witter"
       person_id: "103490"
@@ -181,6 +196,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "General Manager"
+      name: "Barbara Darwall"
+      person_id: "8195"
+    - role: "Company Manager"
+      name: "Judith Drasner"
+      person_id: "60687"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -340,28 +376,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Alecia Parker |
-| Casting | Amy Schecter, Stuart Howard |
-| Company Manager | Judith Drasner |
-| General Manager | Barbara Darwall |
-| Press Representative | Pete Sanders, The Pete Sanders Group |
 | Producer | Barry &amp; Fran Weissler, Jujamcyn Theaters |
-| advertising | Inc. Serino Coyne |
 | associate producer | Alecia Parker |
-| casting | Amy Schecter |
-| company manager | Judith Drasner |
-| general manager | Barbara Darwall |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Terrence J Witter |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Judith Drasner |
+| General Manager | Barbara Darwall |
+| Press Representative | Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Jane E Neufeld |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Terrence J Witter |
+| casting | Amy Schecter |
+| company manager | Judith Drasner |
+| general manager | Barbara Darwall |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Jane E Neufeld |
 
 ## Orchestra

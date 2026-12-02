@@ -715,9 +715,18 @@ people:
       name: "Virginia Hymes"
       person_id: "107909"
   crew:
+    - role: "general press representative"
+      name: "Inc. Gifford / Wallace"
+      person_id: "40427"
+    - role: "company manager"
+      name: "Herbert Scholder"
+      person_id: "46715"
     - role: "production stage manager"
       name: "John Actman"
       person_id: "56735"
+    - role: "general manager"
+      name: "Mario De Maria"
+      person_id: "73921"
     - role: "second assistant stage manager"
       name: "Richert Easley"
       person_id: "93292"
@@ -982,9 +991,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | associate producer | Virginia Hymes |
-| company manager | Herbert Scholder |
-| general manager | Mario De Maria |
-| general press representative | Inc. Gifford / Wallace |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -992,6 +998,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| company manager | Herbert Scholder |
+| general manager | Mario De Maria |
+| general press representative | Inc. Gifford / Wallace |
 | production stage manager | John Actman |
 | second assistant stage manager | Richert Easley |
 

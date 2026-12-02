@@ -640,15 +640,30 @@ people:
     - role: "stage manager"
       name: "Frank Hall"
       person_id: "35527"
+    - role: "press representative"
+      name: "Martha Dreiblatt"
+      person_id: "75065"
     - role: "assistant stage manager"
       name: "Mildred Sherman"
       person_id: "79879"
+    - role: "general manager"
+      name: "Rube Bernstein"
+      person_id: "96694"
     - role: "Stage Manager"
       name: "Frank Hall"
       person_id: "35527"
     - role: "Assistant Stage Manager"
       name: "Mildred Sherman"
       person_id: "79879"
+    - role: "General Manager"
+      name: "Rube Bernstein"
+      person_id: "96694"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Martha Dreiblatt"
+      person_id: "75065"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -858,11 +873,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Rube Bernstein |
-| Press Representative | Karl N Bernstein, Martha Dreiblatt |
 | Producer | W Horace Schmidlapp |
-| general manager | Rube Bernstein |
-| press representative | Martha Dreiblatt |
 | producer | W Horace Schmidlapp |
 | producer (in association with) | Harry Bloomfield |
 
@@ -871,8 +882,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Mildred Sherman |
+| General Manager | Rube Bernstein |
+| Press Representative | Karl N Bernstein, Martha Dreiblatt |
 | Stage Manager | Frank Hall |
 | assistant stage manager | Mildred Sherman |
+| general manager | Rube Bernstein |
+| press representative | Martha Dreiblatt |
 | stage manager | Frank Hall |
 
 ## Orchestra

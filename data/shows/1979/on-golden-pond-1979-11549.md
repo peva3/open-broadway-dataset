@@ -125,15 +125,36 @@ people:
       name: "Nicholas Paleologos"
       person_id: "pbp-nicholaspaleologos"
   crew:
+    - role: "press representative"
+      name: "C George Willard"
+      person_id: "13742"
     - role: "production stage manager"
       name: "Daniel Morris"
       person_id: "21012"
+    - role: "general manager"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "company manager"
+      name: "Jim Fiore"
+      person_id: "55478"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
     - role: "stage manager"
       name: "Judith Elizabeth Lowry"
       person_id: "60690"
     - role: "Production Stage Manager"
       name: "Daniel Morris"
       person_id: "21012"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "General Press Representative"
+      name: "Jan Greenberg"
+      person_id: "pbp-jangreenberg"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -269,13 +290,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Jon Wilner |
-| General Press Representative | Jan Greenberg, Shirley Herz |
 | Producer | Frank Gero, Frederick Zollo, Mark Gero, Nicholas Paleologos |
-| advertising | Jon Wilner |
-| company manager | Jim Fiore |
-| general manager | Harvey Elliott |
-| press representative | C George Willard |
 | producer | Frederick M Zollo |
 | producer (in association with) | Budd Block |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -284,7 +299,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jon Wilner |
+| General Press Representative | Jan Greenberg, Shirley Herz |
 | Production Stage Manager | Daniel Morris |
+| advertising | Jon Wilner |
+| company manager | Jim Fiore |
+| general manager | Harvey Elliott |
+| press representative | C George Willard |
 | production stage manager | Daniel Morris |
 | stage manager | Judith Elizabeth Lowry |
 

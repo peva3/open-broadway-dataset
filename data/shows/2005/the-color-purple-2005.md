@@ -874,18 +874,39 @@ people:
       name: "Todd Johnson"
       person_id: "pbp-toddjohnson"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "assistant company manager"
+      name: "Doug Gaeta"
+      person_id: "25579"
     - role: "stage manager"
       name: "Glynn David Turner"
       person_id: "41180"
     - role: "assistant stage manager"
       name: "Kelly Stillwell"
       person_id: "63109"
+    - role: "company manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
     - role: "production stage manager"
       name: "Kristen Harris"
       person_id: "64135"
+    - role: "general manager"
+      name: "Neveen Mahmoud"
+      person_id: "84467"
     - role: "production manager"
       name: "Patrick Sullivan"
       person_id: "87261"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "web design/online marketing strategy"
+      name: "Situation Marketing"
+      person_id: "100363"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -901,12 +922,63 @@ people:
     - role: "Assistant Stage Manager"
       name: "Neveen Mahmoud"
       person_id: "84467"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "General Manager"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Company Manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "Assistant Company Manager"
+      name: "Doug Gaeta"
+      person_id: "25579"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Website Design & Online Marketing Strategy"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
     - role: "Assistant Stage Manager"
       name: "Kelly Stillwell"
       person_id: "63109"
+    - role: "Company Manager"
+      name: "Tony Magner"
+      person_id: "pbp-tonymagner"
+    - role: "Assistant Company Manager"
+      name: "Elizabeth M Talmadge"
+      person_id: "29663"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Kevin Robak"
+      person_id: "pbp-kevinrobak"
   orchestra:
     - instrument: "bass"
       performer: "Ben Brown"
@@ -2399,39 +2471,39 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Doug Gaeta, Elizabeth M Talmadge |
-| Casting | Bernard Telsey |
-| Company Manager | Kimberly Kelley, Tony Magner |
-| General Manager | Amy Jacobs, Nina Lannan Associates |
-| General Press Representative | Barlow Hartman |
 | Lead Producer | Scott Sanders |
-| Marketing | TMG - The Marketing Group |
-| Press Representative | Carol R Fineman, John Barlow, Kevin Robak, Leslie Papa, Michael Hartman, Wayne Wolfe |
 | Producer | Adam Zotovich, Andrew Asnes, Anna Fantaci, Bob Weinstein, Cheryl Lachowicz, Creative Battery, David Lowy, Gary Winnick, Harvey Weinstein, Independent Presenters Network, Jan Kallish, Nederlander Presentations Inc, Oprah Winfrey, Quincy Jones, Roy Furman, Stephanie P McClelland, Todd Johnson |
-| Website Design & Online Marketing Strategy | Situation Interactive |
-| advertising | Inc. Spotco |
-| assistant company manager | Doug Gaeta |
-| company manager | Kimberly Kelley |
-| general manager | Neveen Mahmoud |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Barlow Hartman Public Relations |
 | producer | Adam Zotovich |
 | producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| web design/online marketing strategy | Situation Marketing |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Doug Gaeta, Elizabeth M Talmadge |
 | Assistant Stage Manager | Kelly Stillwell, Neveen Mahmoud |
+| Casting | Bernard Telsey |
+| Company Manager | Kimberly Kelley, Tony Magner |
+| General Manager | Amy Jacobs, Nina Lannan Associates |
+| General Press Representative | Barlow Hartman |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Carol R Fineman, John Barlow, Kevin Robak, Leslie Papa, Michael Hartman, Wayne Wolfe |
 | Production Manager | Arthur P Siccardi, Patrick Sullivan |
 | Production Stage Manager | Kristen Harris, Lisa Dawn Cave |
 | Stage Manager | Glynn David Turner |
+| Website Design & Online Marketing Strategy | Situation Interactive |
+| advertising | Inc. Spotco |
+| assistant company manager | Doug Gaeta |
 | assistant stage manager | Kelly Stillwell |
+| company manager | Kimberly Kelley |
+| general manager | Neveen Mahmoud |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Barlow Hartman Public Relations |
 | production manager | Patrick Sullivan |
 | production stage manager | Kristen Harris |
 | stage manager | Glynn David Turner |
+| web design/online marketing strategy | Situation Marketing |
 
 ## Orchestra
 

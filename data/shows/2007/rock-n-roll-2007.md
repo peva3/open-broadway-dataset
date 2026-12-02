@@ -371,12 +371,36 @@ people:
       name: "Tim Levy"
       person_id: "104963"
   crew:
+    - role: "general manager (u.s.)"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
     - role: "stage manager"
       name: "Alexis Shorter"
       person_id: "2820"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting (uk)"
+      name: "Lisa Makin"
+      person_id: "68023"
+    - role: "press associate"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "uk general manager (for sonia friedman productions)"
+      name: "Matthew Gordon"
+      person_id: "76697"
+    - role: "company manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "casting (ted lefevre)"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
     - role: "Production Manager"
       name: "Paul Handley"
       person_id: "pbp-paulhandley"
@@ -386,6 +410,33 @@ people:
     - role: "Stage Manager"
       name: "Alexis Shorter"
       person_id: "2820"
+    - role: "U.S. Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "U.K. Casting"
+      name: "Lisa Makin"
+      person_id: "68023"
+    - role: "U.S. General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -813,41 +864,41 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Carole Shorenstein Hays |
 | Associate Producer for RBT | Tim Levy |
-| Company Manager | Penelope Daulton |
-| General Press Representative | Aperture Public Relations |
 | LCT Executive Producer | Bernard Gersten |
 | Original Producer | The Royal Court Theatre |
-| Press Representative | Adrian Bryan Brown, Jim Byk, Matt Ross |
 | Producer | Aubrey Dan, Bob Boyett, Dancap Productions, Inc., Douglas Smith, JAM Theatricals, Ostar Productions, Roger Berlind, Sonia Friedman Productions, TulchinBartner Productions, Weinstein Live Entertainment |
+| associate producer | Carole Shorenstein Hays |
+| associate producer (for rbt) | Tim Levy |
+| producer | JAM Theatricals |
+| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Penelope Daulton |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jim Byk, Matt Ross |
+| Production Manager | Paul Handley |
+| Production Stage Manager | Rick Steiger |
+| Stage Manager | Alexis Shorter |
 | U.K. Casting | Lisa Makin |
 | U.S. Casting | The TRC Company |
 | U.S. General Manager | 101 Productions, Ltd. |
 | advertising | Inc. Spotco |
-| associate producer | Carole Shorenstein Hays |
-| associate producer (for rbt) | Tim Levy |
 | casting (ted lefevre) | Tara Rubin Casting |
 | casting (uk) | Lisa Makin |
 | company manager | Penelope Daulton |
 | general manager (u.s.) | Ltd. 101 Productions |
 | press associate | Matt Ross |
 | press representative | Boneau  Bryan Brown |
-| producer | JAM Theatricals |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| uk general manager (for sonia friedman productions) | Matthew Gordon |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Manager | Paul Handley |
-| Production Stage Manager | Rick Steiger |
-| Stage Manager | Alexis Shorter |
 | production stage manager | Rick Steiger |
 | stage manager | Alexis Shorter |
+| uk general manager (for sonia friedman productions) | Matthew Gordon |
 
 ## Orchestra
 

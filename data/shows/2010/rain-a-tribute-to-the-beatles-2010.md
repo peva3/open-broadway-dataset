@@ -310,9 +310,21 @@ people:
       name: "SonyATV+Music+Publishing"
       person_id: "100578"
   crew:
+    - role: "company manager"
+      name: "Jesse White"
+      person_id: "55135"
     - role: "production stage manager"
       name: "Lurie Horns Pfeffer"
       person_id: "70235"
+    - role: "press representative"
+      name: "Merle Frimark Associates"
+      person_id: "78264"
+    - role: "general manager"
+      name: "Niko Companies"
+      person_id: "84857"
+    - role: "interactive online marketing strategy"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "production manager"
       name: "Scott Christensen"
       person_id: "98945"
@@ -322,6 +334,33 @@ people:
     - role: "Production Stage Manager"
       name: "Lurie Horns Pfeffer"
       person_id: "70235"
+    - role: "Company Manager"
+      name: "Jesse White"
+      person_id: "55135"
+    - role: "Press/Marketing Representative"
+      name: "Merle Frimark Associates"
+      person_id: "78264"
+    - role: "Interactive/Online Marketing Strategy"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Company Manager"
+      name: "Robert Tevyaw"
+      person_id: "94889"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Frances White"
+      person_id: "34874"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -695,25 +734,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Jesse White, Robert Tevyaw |
-| General Press Representative | The Hartman Group |
-| Interactive/Online Marketing Strategy | SpotCo |
-| Press Representative | Frances White, Juliana Hannett, Michael Hartman |
-| Press/Marketing Representative | Merle Frimark Associates |
 | Producer | Annerin Productions, Magic Arts &amp; Entertainment, Nederlander Presentations Inc, NewSpace Entertainment, RAIN, SonyATV+Music+Publishing, Tix Productions |
-| company manager | Jesse White |
-| general manager | Niko Companies |
-| interactive online marketing strategy | Inc. Spotco |
-| press representative | Merle Frimark Associates |
 | producer | Annerin Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Jesse White, Robert Tevyaw |
+| General Press Representative | The Hartman Group |
+| Interactive/Online Marketing Strategy | SpotCo |
+| Press Representative | Frances White, Juliana Hannett, Michael Hartman |
+| Press/Marketing Representative | Merle Frimark Associates |
 | Production Manager | Scott Christensen |
 | Production Stage Manager | Lurie Horns Pfeffer |
+| company manager | Jesse White |
+| general manager | Niko Companies |
+| interactive online marketing strategy | Inc. Spotco |
+| press representative | Merle Frimark Associates |
 | production manager | Scott Christensen |
 | production stage manager | Lurie Horns Pfeffer |
 

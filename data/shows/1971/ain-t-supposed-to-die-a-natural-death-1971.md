@@ -231,6 +231,9 @@ people:
       name: "Howard Friedman"
       person_id: "47409"
   crew:
+    - role: "press representative"
+      name: "Faith Greer"
+      person_id: "33382"
     - role: "stage manager"
       name: "Helaine Head"
       person_id: "44958"
@@ -243,6 +246,12 @@ people:
     - role: "Stage Manager"
       name: "Helaine Head"
       person_id: "44958"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Faith Greer"
+      person_id: "33382"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -585,18 +594,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Howard Friedman |
-| Press Representative | Faith Greer, Merle Debuskey |
 | Producer | Charles Blackwell, Emanuel Azenberg, Eugene V Wolsk, Robert Malina |
 | associate producer | Howard Friedman |
-| press representative | Faith Greer |
 | producer | Eugene V Wolsk |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Faith Greer, Merle Debuskey |
 | Production Stage Manager | Nate Barnett |
 | Stage Manager | Helaine Head |
+| press representative | Faith Greer |
 | production stage manager | Nate Barnett |
 | stage manager | Helaine Head |
 

@@ -122,15 +122,36 @@ people:
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
+    - role: "company manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "production stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "Production Stage Manager"
       name: "Leonard Patrick"
       person_id: "66432"
     - role: "Stage Manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Company Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -268,21 +289,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Jack Schlissel |
-| General Manager | Max Allentuck |
-| Press Representative | James D Proctor, Peggy Phillips |
 | Producer | Kermit Bloomgarden |
-| company manager | Jack Schlissel |
-| general manager | Max Allentuck |
-| press representative | James D Proctor |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jack Schlissel |
+| General Manager | Max Allentuck |
+| Press Representative | James D Proctor, Peggy Phillips |
 | Production Stage Manager | Leonard Patrick |
 | Stage Manager | Leonard Patrick |
+| company manager | Jack Schlissel |
+| general manager | Max Allentuck |
+| press representative | James D Proctor |
 | production stage manager | Leonard Patrick |
 
 ## Orchestra

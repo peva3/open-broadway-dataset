@@ -304,6 +304,12 @@ people:
       name: "Robert Joseph"
       person_id: "94316"
   crew:
+    - role: "company manager"
+      name: "George Oshrin"
+      person_id: "39211"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
@@ -313,6 +319,9 @@ people:
     - role: "stage manager"
       name: "Louis Criss"
       person_id: "69028"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
@@ -322,6 +331,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joanne Taylor"
       person_id: "56142"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "George Oshrin"
+      person_id: "39211"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Company Manager"
+      name: "Morry Efron"
+      person_id: "81900"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -594,15 +621,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Company Manager | George Oshrin, Morry Efron |
 | Original Producer | Robert Joseph |
-| Press Representative | David Powers, Harvey B Sabinson, Karl N Bernstein |
 | Producer | The Playwrights' Company |
 | assistant to the producer | Malcolm Wells |
-| business manager | Victor Samrock |
-| company manager | George Oshrin |
-| press representative | Harvey B Sabinson |
 | producer | The Playwrights' Company |
 | producer (in association with) | Henry M Margolis |
 | producer (original producer) | Robert Joseph |
@@ -612,9 +633,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Joanne Taylor |
+| Business Manager | Victor Samrock |
+| Company Manager | George Oshrin, Morry Efron |
+| Press Representative | David Powers, Harvey B Sabinson, Karl N Bernstein |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Louis Criss |
 | assistant stage manager | Joanne Taylor |
+| business manager | Victor Samrock |
+| company manager | George Oshrin |
+| press representative | Harvey B Sabinson |
 | production stage manager | James Gelb |
 | stage manager | Louis Criss |
 

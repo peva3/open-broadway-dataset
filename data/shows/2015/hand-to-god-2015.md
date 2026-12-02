@@ -273,15 +273,60 @@ people:
       name: "Lucas McMahon"
       person_id: "69742"
   crew:
+    - role: "general manager"
+      name: "Llc Corker Group"
+      person_id: "19790"
     - role: "Production Stage Manager"
       name: "James FitzSimmons"
       person_id: "51515"
     - role: "Assistant Stage Manager"
       name: "Jenn McNeil"
       person_id: "54413"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "General Manager"
+      name: "Corker Group LLC"
+      person_id: "pbp-corkergroupllc"
+    - role: "General Manager"
+      name: "John S Corker"
+      person_id: "58481"
+    - role: "Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Scott Braun"
+      person_id: "pbp-scottbraun"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Press Representative"
+      name: "Andrew Esposito"
+      person_id: "pbp-andrewesposito"
+    - role: "Press Representative"
+      name: "Lily Robinson"
+      person_id: "pbp-lilyrobinson"
+    - role: "Advertising/Marketing/Insights"
+      name: "AKA"
+      person_id: "pbp-aka"
     - role: "Production Stage Manager"
       name: "Charles M. Turner III"
       person_id: "16671"
+    - role: "Company Manager"
+      name: "Jim Brady"
+      person_id: "pbp-jimbrady"
+    - role: "Company Manager"
+      name: "Jeff Klein"
+      person_id: "54190"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -779,24 +824,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing/Insights | AKA |
 | Associate Producer | Lucas McMahon |
-| Casting | Telsey + Company, William Cantler |
-| Company Manager | Brig Berney, Jeff Klein, Jim Brady |
-| General Manager | Corker Group LLC, John S Corker |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Andrew Esposito, Lily Robinson, Michael Jorgensen, Rick Miramontez, Scott Braun |
 | Producer | Ayal Miodovnik, Broadway Global Ventures, CMC, DeSimone/Winkler, JAM Theatricals, Joan Raffe &amp; Jhett Tolentino, Kevin McCollum, LAMS Productions, Inc., Lily Fan, MCC Theater, Mariano Tolentino Jr., Morris Berchard, Stephanie Kramer, The Ensemble Studio Theatre, Timothy Laczynski |
 | associate producer | Lucas McMahon |
-| general manager | Llc Corker Group |
 | producer | Broadway Global Ventures |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing/Insights | AKA |
 | Assistant Stage Manager | Jenn McNeil |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Brig Berney, Jeff Klein, Jim Brady |
+| General Manager | Corker Group LLC, John S Corker |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Andrew Esposito, Lily Robinson, Michael Jorgensen, Rick Miramontez, Scott Braun |
 | Production Stage Manager | Charles M. Turner III, James FitzSimmons |
+| general manager | Llc Corker Group |
 
 ## Orchestra
 

@@ -276,6 +276,12 @@ people:
       name: "TOHO Co., LTD."
       person_id: "pbp-tohocoltd"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
     - role: "Production Stage Manager"
       name: "Judith Schoenfeld"
       person_id: "60736"
@@ -288,6 +294,33 @@ people:
     - role: "Production Props Supervisor"
       name: "Denise J. Grillo"
       person_id: "pbp-denisejgrillo"
+    - role: "General Manager"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "General Manager"
+      name: "Ashley Berman"
+      person_id: "7467"
+    - role: "Company Manager"
+      name: "Wes Haskell"
+      person_id: "pbp-weshaskell"
+    - role: "Assistant Company Manager"
+      name: "Andrew McLaughlin"
+      person_id: "pbp-andrewmclaughlin"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Angela Yamarone"
+      person_id: "pbp-angelayamarone"
+    - role: "Advertising & Marketing"
+      name: "The Pekoe Group"
+      person_id: "103860"
   orchestra:
     - instrument: "Reeds"
       performer: "Vito Chiavuzzo"
@@ -744,21 +777,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | The Pekoe Group |
-| Assistant Company Manager | Andrew McLaughlin |
 | Associate Producer | Jack Eidson |
-| Casting | Craig Burns, The Telsey Office |
-| Company Manager | Wes Haskell |
-| General Manager | Ashley Berman, John E Gendron |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Angela Yamarone, Chris Boneau, Susanne Tighe |
 | Producer | Atlantic Theater Company, Bob Boyett, Emily Bock/Mary J. Davis, Kevin McCollum, Lucas McMahon, Mark Cortale, Nederlander Presentations Inc, Robert Greenblatt, Score3 Partners/Creative Canopy, Sing Out, Louise! Productions, TOHO Co., LTD., Wild Oak Media, Willette &amp; Manny Klausner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | The Pekoe Group |
+| Assistant Company Manager | Andrew McLaughlin |
 | Assistant Stage Manager | Eric Nolan Mattingly |
+| Casting | Craig Burns, The Telsey Office |
+| Company Manager | Wes Haskell |
+| General Manager | Ashley Berman, John E Gendron |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Angela Yamarone, Chris Boneau, Susanne Tighe |
 | Production Props Supervisor | Denise J. Grillo |
 | Production Stage Manager | Judith Schoenfeld |
 | Stage Manager | J E Nash |

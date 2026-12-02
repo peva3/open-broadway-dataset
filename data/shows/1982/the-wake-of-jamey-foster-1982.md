@@ -201,9 +201,24 @@ people:
       name: "Arla Sorkin Manson"
       person_id: "6554"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "general manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "company manager"
+      name: "Susan Bell"
+      person_id: "102029"
     - role: "stage manager"
       name: "Wendy Chapin"
       person_id: "109688"
@@ -213,6 +228,21 @@ people:
     - role: "Stage Manager"
       name: "Wendy Chapin"
       person_id: "109688"
+    - role: "Casting"
+      name: "McCorkle/Sturtevant"
+      person_id: "pbp-mccorklesturtevant"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -353,27 +383,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Arla Sorkin Manson |
-| Casting | McCorkle/Sturtevant |
-| Company Manager | Susan Bell |
-| General Manager | James Walsh |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Elliot Martin, FDM Productions, Nan Pearlman, Ulu Grosbard, Warner Theatre Productions, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Arla Sorkin Manson |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Susan Bell |
-| general manager | James Walsh |
-| general press representative | Jeffrey Richards Associates |
 | producer | FDM Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | McCorkle/Sturtevant |
+| Company Manager | Susan Bell |
+| General Manager | James Walsh |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Wendy Chapin |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Susan Bell |
+| general manager | James Walsh |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Franklin Keysar |
 | stage manager | Wendy Chapin |
 

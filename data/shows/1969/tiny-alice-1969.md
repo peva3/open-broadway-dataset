@@ -152,6 +152,18 @@ people:
     - role: "Stage Manager"
       name: "Mark Rodgers"
       person_id: "pbp-markrodgers"
+    - role: "Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Press Representative"
+      name: "Stanley F. Kaminsky"
+      person_id: "pbp-stanleyfkaminsky"
+    - role: "Press Representative"
+      name: "Dennis Powers"
+      person_id: "pbp-dennispowers"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -293,7 +305,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Roggensack, Dennis Powers, Howard Atlee, Stanley F. Kaminsky |
 | Producer | Alfred De Liagre, Jr., Jean Dalrymple, The American National Theatre and Academy |
 | producer | Jean Dalrymple |
 
@@ -301,6 +312,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Roggensack, Dennis Powers, Howard Atlee, Stanley F. Kaminsky |
 | Stage Manager | Mark Rodgers |
 
 ## Orchestra

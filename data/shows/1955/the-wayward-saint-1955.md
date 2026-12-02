@@ -160,15 +160,42 @@ people:
     - role: "general stage manager"
       name: "Charles Durand"
       person_id: "16204"
+    - role: "associate press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "advertising representative"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "stage manager"
       name: "Murray Queen"
       person_id: "83056"
+    - role: "press representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
+    - role: "general manager"
+      name: "Richard E French"
+      person_id: "92682"
     - role: "General Stage Manager"
       name: "Charles Durand"
       person_id: "16204"
     - role: "Stage Manager"
       name: "Murray Queen"
       person_id: "83056"
+    - role: "General Manager"
+      name: "Richard E French"
+      person_id: "92682"
+    - role: "Press Representative"
+      name: "Marian Byram"
+      person_id: "pbp-marianbyram"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
+    - role: "Associate Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising Representative"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -323,15 +350,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising Representative | Fred Golden |
-| Associate Press Representative | David Powers |
-| General Manager | Richard E French |
-| Press Representative | Marian Byram, Phyllis Perlman |
 | Producer | Courtney Burr, John Byram |
-| advertising representative | Fred Golden |
-| associate press representative | David Powers |
-| general manager | Richard E French |
-| press representative | Phyllis Perlman |
 | producer | John Byram |
 | producer (in association with) | Elliott Nugent |
 
@@ -339,9 +358,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Fred Golden |
+| Associate Press Representative | David Powers |
+| General Manager | Richard E French |
 | General Stage Manager | Charles Durand |
+| Press Representative | Marian Byram, Phyllis Perlman |
 | Stage Manager | Murray Queen |
+| advertising representative | Fred Golden |
+| associate press representative | David Powers |
+| general manager | Richard E French |
 | general stage manager | Charles Durand |
+| press representative | Phyllis Perlman |
 | stage manager | Murray Queen |
 
 ## Orchestra

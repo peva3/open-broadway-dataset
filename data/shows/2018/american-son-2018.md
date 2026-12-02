@@ -268,6 +268,15 @@ people:
       name: "Barrington Stage Company"
       person_id: "pbp-barringtonstagecompany"
   crew:
+    - role: "general manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
     - role: "Production Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
@@ -280,6 +289,36 @@ people:
     - role: "Associate Props Supervisor"
       name: "John Estep"
       person_id: "pbp-johnestep"
+    - role: "General Manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Assistant Company Manager"
+      name: "Kimberly Jack"
+      person_id: "pbp-kimberlyjack"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Alexander Kaufman"
+      person_id: "pbp-alexanderkaufman"
+    - role: "Press Representative"
+      name: "Lauren Murphy"
+      person_id: "pbp-laurenmurphy"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Press Representative"
+      name: "Alex Seeley"
+      person_id: "pbp-alexseeley"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -537,28 +576,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Kimberly Jack |
 | Associate Producer | Jacob Soroken Porter |
-| Casting | Telsey + Company, William Cantler |
-| Company Manager | Bruce Klinger |
-| General Manager | RCI Theatricals |
-| General Press Representative | Polk &amp; Co. |
 | Originating Producer | Barrington Stage Company |
-| Press Representative | Alex Seeley, Alexander Kaufman, Jessica Johnson, Lauren Murphy, Matt Polk |
 | Producer | Act 4 Entertainment, Alia Jones-Harvey, Bellanca Smigel Rutter, Bruce Robert Harris and Jack W. Batman, Carl &amp; Robin Washington, Dominick LaRuffa, Jr. &amp; Co., Dwyane Wade, Gabrielle Palitz, Gabrielle Union-Wade, Greenleaf Productions, Jada Pinkett Smith, Jayne Baron Sherman, Jeffrey Richards, Lu-Shawn Thompson, Nnamdi Asomugha, Rebecca Gold, Salmira &amp; Son, Shonda Rhimes, Simpson Street, Stephen C. Byrd, Steven Toll, The Miami Group, The Shubert Organization, UnitedMasters, Van Kaplan, Will Trice, Willette &amp; Manny Klausner |
 | associate producer | Jacob Soroken Porter |
-| general manager | RCI Theatricals |
 | producer | Robin Washington |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Kimberly Jack |
 | Associate Props Supervisor | John Estep |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Bruce Klinger |
+| General Manager | RCI Theatricals |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alex Seeley, Alexander Kaufman, Jessica Johnson, Lauren Murphy, Matt Polk |
 | Production Stage Manager | Jane Grey-Jones |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Kamra A. Jacobs |
+| general manager | RCI Theatricals |
 
 ## Orchestra
 

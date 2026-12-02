@@ -643,6 +643,18 @@ people:
     - role: "stage manager"
       name: "Barry Ryan"
       person_id: "8590"
+    - role: "casting"
+      name: "Howard Hoyt"
+      person_id: "47435"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "company manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
@@ -664,6 +676,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Reed Allyn"
       person_id: "91939"
+    - role: "Casting"
+      name: "Howard Hoyt"
+      person_id: "47435"
+    - role: "Company Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "Stage Manager"
       name: "John Kheun"
       person_id: "pbp-johnkheun"
@@ -1295,15 +1319,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Casting | Howard Hoyt |
-| Company Manager | Michael Goldreyer |
-| Press Representative | John L Toohey |
 | Producer | Jule Styne, Leonard Key |
-| advertising | Lawrence Weiner |
-| casting | Howard Hoyt |
-| company manager | Michael Goldreyer |
-| press representative | John L Toohey |
 | producer | Jule Styne |
 | producer (in association with) | Anthony B Farrell |
 
@@ -1311,11 +1327,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Reed Allyn |
+| Casting | Howard Hoyt |
+| Company Manager | Michael Goldreyer |
+| Press Representative | John L Toohey |
 | Production Manager | Rose Goldstein |
 | Production Stage Manager | Neil C Hartley |
 | Stage Manager | Barry Ryan, John Kheun |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Reed Allyn |
+| casting | Howard Hoyt |
+| company manager | Michael Goldreyer |
+| press representative | John L Toohey |
 | production manager | Rose Goldstein |
 | production stage manager | Neil Hartley |
 | stage manager | Barry Ryan |

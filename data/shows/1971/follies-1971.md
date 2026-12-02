@@ -661,12 +661,27 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
     - role: "assistant stage manager"
       name: "Donald Weissmuller"
       person_id: "24400"
     - role: "production stage manager"
       name: "Fritz Holt"
       person_id: "37199"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "company manager"
+      name: "John Caruso"
+      person_id: "57095"
+    - role: "press representative"
+      name: "Sadie Stein"
+      person_id: "97797"
     - role: "Production Stage Manager"
       name: "Fritz Holt"
       person_id: "37199"
@@ -676,9 +691,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Grigas"
       person_id: "57594"
+    - role: "Casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Press Representative"
+      name: "Stanley F Kamkinsky"
+      person_id: "100866"
+    - role: "Press Representative"
+      name: "Sadie Stein"
+      person_id: "97797"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "Assistant Stage Manager"
       name: "Donald Weissmuller"
       person_id: "24400"
+    - role: "Company Manager"
+      name: "John Caruso"
+      person_id: "57095"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1341,27 +1380,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Casting | Joanna Merlin |
-| Company Manager | John Caruso |
-| General Manager | Carl Fisher |
-| Press Representative | Mary Bryant, Sadie Stein, Stanley F Kamkinsky, Susan L Schulman |
 | Producer | Harold Prince |
-| advertising | Ingram Ash |
-| casting | Joanna Merlin |
-| company manager | John Caruso |
-| general manager | Carl Fisher |
-| press representative | Sadie Stein |
 | producer (in association with) | Ruth Mitchell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Donald Weissmuller, John Grigas |
+| Casting | Joanna Merlin |
+| Company Manager | John Caruso |
+| General Manager | Carl Fisher |
+| Press Representative | Mary Bryant, Sadie Stein, Stanley F Kamkinsky, Susan L Schulman |
 | Production Stage Manager | Fritz Holt |
 | Stage Manager | George Martin |
+| advertising | Ingram Ash |
 | assistant stage manager | Donald Weissmuller |
+| casting | Joanna Merlin |
+| company manager | John Caruso |
+| general manager | Carl Fisher |
+| press representative | Sadie Stein |
 | production stage manager | Fritz Holt |
 
 ## Orchestra

@@ -229,6 +229,9 @@ people:
     - role: "production stage manager"
       name: "Dyanne Hochman"
       person_id: "25996"
+    - role: "press"
+      name: "Faith Geer"
+      person_id: "33381"
     - role: "stage manager"
       name: "Osborne E. Scott Jr."
       person_id: "86194"
@@ -238,6 +241,12 @@ people:
     - role: "Stage Manager"
       name: "Osborne E. Scott Jr."
       person_id: "86194"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
   orchestra:
     - instrument: "Vocalist and Keyboards"
       performer: "Sam Waymon"
@@ -460,18 +469,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard Gersten |
-| Press Representative | Faith Geer, Merle Debuskey |
 | Producer | New York Shakespeare Festival |
 | associate producer | Bernard Gersten |
-| press | Faith Geer |
 | producer | Joseph Papp |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Faith Geer, Merle Debuskey |
 | Production Stage Manager | Dyanne Hochman |
 | Stage Manager | Osborne E. Scott Jr. |
+| press | Faith Geer |
 | production stage manager | Dyanne Hochman |
 | stage manager | Osborne E. Scott Jr. |
 

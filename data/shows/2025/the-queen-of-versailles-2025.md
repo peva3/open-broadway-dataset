@@ -478,6 +478,15 @@ people:
       name: "Johnnie Raines"
       person_id: "pbp-johnnieraines"
   crew:
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "Casting"
+      name: "C12 Casting"
+      person_id: "pbp-c12casting"
     - role: "Production Stage Manager"
       name: "Clarissa Marie Ligon"
       person_id: "pbp-clarissamarieligon"
@@ -496,6 +505,39 @@ people:
     - role: "Props"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "Associate General Manager"
+      name: "Beth Renoni"
+      person_id: "pbp-bethrenoni"
+    - role: "Assistant General Manager"
+      name: "Charlie Sirmaian"
+      person_id: "pbp-charliesirmaian"
+    - role: "Company Manager"
+      name: "James Viggiano"
+      person_id: "52246"
+    - role: "Associate Company Manager"
+      name: "Nicole Parlamas"
+      person_id: "pbp-nicoleparlamas"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Evie Freeman"
+      person_id: "pbp-eviefreeman"
+    - role: "Press Representative"
+      name: "Maddy Regrut"
+      person_id: "pbp-maddyregrut"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Marketing Strategy"
+      name: "On the Rialto"
+      person_id: "86069"
     - role: "Stage Manager"
       name: "Jessica R. Aguilar"
       person_id: "pbp-jessicaraguilar"
@@ -789,24 +831,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
-| Assistant General Manager | Charlie Sirmaian |
-| Associate Company Manager | Nicole Parlamas |
-| Associate General Manager | Beth Renoni |
 | Associate Producer | Johnnie Raines |
-| Casting | C12 Casting, Carrie Gardner, Stephen Kopel |
 | Co-Producer | ATG Entertainment, Beautiful People Productions, Chema Verduzco, Creative Partners Productions, Dave &amp; Lori Boor, Doménica Feraud, D’Angora Padgett Productions, Elisabeth Murdoch, Erin &amp; Bo Knapheide, Glass Stone, Hunter Johnson, Hunter Regian, JAMV Productions, Jack Lane, James Bolosh/Hillary Wyatt, James Sears Bryant &amp; Jesse Murphy, John Gore Organization, John McIlwee, Lauren Greenfield &amp; Francis Evers, Marc Kamler, Mosbacher Wenzel, Nederlander Presentations Inc, Nelda Yaw Buckman/Natasha Davison/Dori Berinstein, No Guarantees Productions, Oren Michels, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Ross Lonow Astrow, Ryan Waymire &amp; Kevin Lum, Scott H. Mauro, Sony Music Masterworks, Squiggly Productions, Tanninger Entertainment, The Shubert Organization, Tom Tuft, Willette &amp; Manny Klausner, You Should Smile More Productions |
-| Company Manager | James Viggiano |
-| General Press Representative | DKC/O&amp;M |
-| Marketing Strategy | On the Rialto |
-| Press Representative | Evie Freeman, Maddy Regrut, Marie Bshara, Rick Miramontez |
 | Producer | Antonio Marion, Bill Damaschke, Diva Worldwide Entertainment, Seaview, Sonia Friedman Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Assistant General Manager | Charlie Sirmaian |
 | Assistant Stage Manager | Alden Kennedy, Jessica R. Aguilar, Thomas Dieter |
+| Associate Company Manager | Nicole Parlamas |
+| Associate General Manager | Beth Renoni |
+| Casting | C12 Casting, Carrie Gardner, Stephen Kopel |
+| Company Manager | James Viggiano |
+| General Press Representative | DKC/O&amp;M |
+| Marketing Strategy | On the Rialto |
+| Press Representative | Evie Freeman, Maddy Regrut, Marie Bshara, Rick Miramontez |
 | Production Stage Manager | Clarissa Marie Ligon |
 | Props | JR Goodman, Ray Wetmore |
 | Stage Manager | Jessica R. Aguilar, Jillian M Oliver |

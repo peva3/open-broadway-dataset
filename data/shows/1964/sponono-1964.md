@@ -326,6 +326,9 @@ people:
       name: "Mary K Frank"
       person_id: "75937"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "stage manager"
       name: "Meshack Mosia"
       person_id: "78332"
@@ -335,6 +338,9 @@ people:
     - role: "Stage Manager"
       name: "Meshack Mosia"
       person_id: "78332"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -495,16 +501,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ben Washer |
 | Producer | Mary K Frank |
-| press representative | Ben Washer |
 | producer | Mary K Frank |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Washer |
 | Stage Manager | Ben Janney, Meshack Mosia |
+| press representative | Ben Washer |
 | stage manager | Meshack Mosia |
 
 ## Orchestra

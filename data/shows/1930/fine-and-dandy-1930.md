@@ -1094,9 +1094,21 @@ people:
     - role: "stage manager"
       name: "Sam Weiser"
       person_id: "98230"
+    - role: "general manager"
+      name: "Saul Abraham"
+      person_id: "98861"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Stage Manager"
       name: "Sam Weiser"
       person_id: "98230"
+    - role: "General Manager"
+      name: "Saul Abraham"
+      person_id: "98861"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1391,18 +1403,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Saul Abraham |
-| Press Representative | William Fields |
 | Producer | Lewis E Gensler, Morris Green |
-| general manager | Saul Abraham |
-| press representative | William Fields |
 | producer | Morris Green |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Saul Abraham |
+| Press Representative | William Fields |
 | Stage Manager | Sam Weiser |
+| general manager | Saul Abraham |
+| press representative | William Fields |
 | stage manager | Sam Weiser |
 
 ## Orchestra

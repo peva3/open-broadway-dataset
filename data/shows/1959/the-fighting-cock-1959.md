@@ -198,6 +198,9 @@ people:
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
+    - role: "press representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
     - role: "production stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
@@ -213,6 +216,21 @@ people:
     - role: "Stage Manager"
       name: "Don Doherty"
       person_id: "23946"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Company Manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
+    - role: "Press Representative"
+      name: "Tony Geiss"
+      person_id: "105893"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -380,19 +398,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward Choate |
-| General Manager | Max Allentuck |
-| Press Representative | Arthur Cantor, Gertrude Kirschner, Tony Geiss |
 | Producer | Kermit Bloomgarden |
-| press representative | Arthur Cantor |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward Choate |
+| General Manager | Max Allentuck |
+| Press Representative | Arthur Cantor, Gertrude Kirschner, Tony Geiss |
 | Production Stage Manager | Kermit Kegley |
 | Stage Manager | Don Doherty, Walter Neal |
+| press representative | Arthur Cantor |
 | production stage manager | Kermit Kegley |
 | stage manager | Walter Neal |
 

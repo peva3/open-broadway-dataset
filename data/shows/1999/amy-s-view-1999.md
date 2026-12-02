@@ -222,6 +222,15 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "general manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
@@ -234,6 +243,30 @@ people:
     - role: "Stage Manager"
       name: "Thom Widmann"
       person_id: "104316"
+    - role: "U.S. Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "General Manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Company Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Colleen Hughes"
+      person_id: "pbp-colleenhughes"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -608,16 +641,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | James Triner |
-| General Manager | Stuart Thompson |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Colleen Hughes, John Barlow |
 | Producer | ABC, Inc., Joan Cullman, National Theatre, Robert Fox, Roger Berlind, Scott Rudin, The Shubert Organization |
-| U.S. Casting | Daniel Swee |
-| company manager | James Triner |
-| general manager | Stuart Thompson |
-| general press representative | Boneau  Bryan Brown |
 | producer | Scott Rudin |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -625,8 +649,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | James Triner |
+| General Manager | Stuart Thompson |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Colleen Hughes, John Barlow |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Thom Widmann |
+| U.S. Casting | Daniel Swee |
+| company manager | James Triner |
+| general manager | Stuart Thompson |
+| general press representative | Boneau  Bryan Brown |
 | production stage manager | Susie Cordon |
 | stage manager | Thom Widmann |
 

@@ -203,18 +203,39 @@ people:
       name: "Charles Bowden"
       person_id: "15994"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "production stage manager"
       name: "Heinz Hohenwald"
       person_id: "44951"
+    - role: "general manager"
+      name: "Irving Cooper"
+      person_id: "48733"
     - role: "stage manager"
       name: "John Maxtone Graham"
       person_id: "58082"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "Production Stage Manager"
       name: "Heinz Hohenwald"
       person_id: "44951"
     - role: "Stage Manager"
       name: "John Maxtone Graham"
       person_id: "58082"
+    - role: "General Manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "Stage Manager"
       name: "Henry Garrard"
       person_id: "46140"
@@ -458,13 +479,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| General Manager | Irving Cooper |
-| Press Representative | Ben Washer, Frank Goodman |
 | Producer | Charles Bowden |
-| advertising | Lawrence Weiner And Associates |
-| general manager | Irving Cooper |
-| press representative | Ben Washer |
 | producer | Charles Bowden |
 | producer (in association with) | Viola Rubber |
 
@@ -472,8 +487,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| General Manager | Irving Cooper |
+| Press Representative | Ben Washer, Frank Goodman |
 | Production Stage Manager | Heinz Hohenwald |
 | Stage Manager | Henry Garrard, John Maxtone Graham |
+| advertising | Lawrence Weiner And Associates |
+| general manager | Irving Cooper |
+| press representative | Ben Washer |
 | production stage manager | Heinz Hohenwald |
 | stage manager | John Maxtone Graham |
 

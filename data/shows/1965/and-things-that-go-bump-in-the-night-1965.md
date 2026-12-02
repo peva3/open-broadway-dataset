@@ -174,9 +174,21 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Lawrence Belling"
+      person_id: "pbp-lawrencebelling"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -321,16 +333,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lawrence Belling, Merle Debuskey, Seymour Krawitz |
 | Producer | Joseph E Levine, Theodore Mann |
-| press representative | Seymour Krawitz |
 | producer | Katzka Berne Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lawrence Belling, Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Ben Janney |
+| press representative | Seymour Krawitz |
 | production stage manager | Ben Janney |
 
 ## Orchestra

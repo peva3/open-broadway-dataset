@@ -328,6 +328,18 @@ people:
     - role: "Stage Manager"
       name: "Lew Shoskes"
       person_id: "pbp-lewshoskes"
+    - role: "Company Manager"
+      name: "Jack Weiser"
+      person_id: "pbp-jackweiser"
+    - role: "General Press Representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
+    - role: "General Press Representative"
+      name: "David Shearer"
+      person_id: "pbp-davidshearer"
+    - role: "General Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -514,8 +526,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Jack Weiser |
-| General Press Representative | David Lipsky, David Shearer, Phillip Bloom |
 | Producer | Gordon W Pollock |
 | producer | Gordon W Pollock |
 
@@ -523,6 +533,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jack Weiser |
+| General Press Representative | David Lipsky, David Shearer, Phillip Bloom |
 | General Stage Manager | William Weaver |
 | Stage Manager | Arthur Barkow, Lew Shoskes |
 | general stage manager | William Weaver |

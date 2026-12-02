@@ -649,6 +649,12 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "press representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
     - role: "production stage manager"
       name: "Kim Vernace"
       person_id: "63829"
@@ -658,6 +664,15 @@ people:
     - role: "stage manager"
       name: "Paul J Smith"
       person_id: "87714"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "casting"
+      name: "StanczykCherpakov Casting"
+      person_id: "100818"
+    - role: "company manager"
+      name: "Thom Clay"
+      person_id: "104303"
     - role: "Production Manager"
       name: "David Benken"
       person_id: "21536"
@@ -670,6 +685,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew Melchoirre"
       person_id: "76737"
+    - role: "Casting"
+      name: "StanczykCherpakov Casting"
+      person_id: "100818"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Thom Clay"
+      person_id: "104303"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "General Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "General Press Representative"
+      name: "Ian Bjorklund"
+      person_id: "pbp-ianbjorklund"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "violin"
       performer: "Dale Stuckenbruck"
@@ -1189,20 +1231,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | StanczykCherpakov Casting |
 | Co-Producer | Bill Rollnick, CPI Entertainment, Harriet Newman Leve, JAM Theatricals, Jamie deRoy, Laurence Braun, Nancy Ellison Rollnick, Ron Nicynski |
-| Company Manager | Thom Clay |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Adrian Bryan Brown, Aperture Public Relations, Ian Bjorklund, Joe Perrotta |
-| Marketing | HHC Marketing |
 | Original Producer | National Theatre |
 | Producer | Allan S. Gordon, Bob Boyett, Daryl Roth, Debra Black, Elan McAllister, Eric Falkenstein, Lawrence Horowitz, Ostar Productions, Ralph Guild, Roy Furman, Stephanie P McClelland, The Shubert Organization |
-| advertising | Inc. Spotco |
-| casting | StanczykCherpakov Casting |
-| company manager | Thom Clay |
-| general manager | Ltd. 101 Productions |
-| press representative | Joe Perrotta |
 | producer | Daryl Roth |
 | producer (in association with) | JAM Theatricals |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1211,11 +1242,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Matthew Melchoirre |
+| Casting | StanczykCherpakov Casting |
+| Company Manager | Thom Clay |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Adrian Bryan Brown, Aperture Public Relations, Ian Bjorklund, Joe Perrotta |
+| Marketing | HHC Marketing |
 | Production Manager | David Benken |
 | Production Stage Manager | Kim Vernace |
 | Stage Manager | Paul J Smith |
+| advertising | Inc. Spotco |
 | assistant stage manager | Matthew Melchoirre |
+| casting | StanczykCherpakov Casting |
+| company manager | Thom Clay |
+| general manager | Ltd. 101 Productions |
+| press representative | Joe Perrotta |
 | production stage manager | Kim Vernace |
 | stage manager | Paul J Smith |
 

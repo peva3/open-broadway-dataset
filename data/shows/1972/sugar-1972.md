@@ -551,9 +551,24 @@ people:
     - role: "production stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "casting"
+      name: "Geri Windsor"
+      person_id: "40064"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "stage manager"
       name: "Henry Velez"
       person_id: "46426"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "company manager"
+      name: "Vince McKnight"
+      person_id: "107382"
     - role: "Production Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
@@ -563,6 +578,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert St Clair"
       person_id: "94833"
+    - role: "Casting"
+      name: "Geri Windsor"
+      person_id: "40064"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Vince McKnight"
+      person_id: "107382"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra:
     - instrument: "Drums"
       performer: "Pamela Blair"
@@ -943,27 +979,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Casting | Geri Windsor |
-| Company Manager | Vince McKnight |
-| General Manager | Jack Schlissel |
-| Press Representative | Harvey B Sabinson, Sandra Manley |
 | Producer | David Merrick |
-| advertising | Fred Golden |
-| casting | Geri Windsor |
-| company manager | Vince McKnight |
-| general manager | Jack Schlissel |
-| press representative | Harvey B Sabinson |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Robert St Clair |
+| Casting | Geri Windsor |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| Press Representative | Harvey B Sabinson, Sandra Manley |
 | Production Stage Manager | Charles Blackwell |
 | Stage Manager | Henry Velez |
+| advertising | Fred Golden |
 | assistant stage manager | Bob St Clair |
+| casting | Geri Windsor |
+| company manager | Vince McKnight |
+| general manager | Jack Schlissel |
+| press representative | Harvey B Sabinson |
 | production stage manager | Charles Blackwell |
 | stage manager | Henry Velez |
 

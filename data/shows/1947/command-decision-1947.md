@@ -220,9 +220,18 @@ people:
     - role: "stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "casting"
+      name: "Jane Broder"
+      person_id: "52490"
     - role: "assistant stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
@@ -232,6 +241,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "West Hooker"
       person_id: "109768"
+    - role: "Casting"
+      name: "Jane Broder"
+      person_id: "52490"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -468,13 +489,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Jane Broder |
-| General Manager | Max Allentuck |
-| Press Representative | Frank Goodman, Richard Maney |
 | Producer | Kermit Bloomgarden |
-| casting | Jane Broder |
-| general manager | Max Allentuck |
-| press representative | Richard Maney |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
@@ -482,8 +497,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Leonard Patrick, West Hooker |
+| Casting | Jane Broder |
+| General Manager | Max Allentuck |
+| Press Representative | Frank Goodman, Richard Maney |
 | Stage Manager | Del Hughes |
 | assistant stage manager | Leonard Patrick |
+| casting | Jane Broder |
+| general manager | Max Allentuck |
+| press representative | Richard Maney |
 | stage manager | Del Hughes |
 
 ## Orchestra

@@ -506,6 +506,12 @@ people:
     - role: "production stage manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "general manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "press representative"
+      name: "Saul Richman"
+      person_id: "98874"
     - role: "Production Stage Manager"
       name: "Michael Thoma"
       person_id: "79226"
@@ -515,6 +521,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lee Welling"
       person_id: "65762"
+    - role: "General Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Press Representative"
+      name: "Saul Richman"
+      person_id: "98874"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -710,12 +722,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Marvin A Krauss |
-| General Manager | Philip Adler |
-| Press Representative | Saul Richman |
 | Producer | Frank Ford, Lee Guber, Shelly Gross |
 | associate producer | Marvin A Krauss |
-| general manager | Philip Adler |
-| press representative | Saul Richman |
 | producer | Lee Guber |
 
 ## Stage Crew
@@ -723,9 +731,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Lee Welling |
+| General Manager | Philip Adler |
+| Press Representative | Saul Richman |
 | Production Stage Manager | Michael Thoma |
 | Stage Manager | John Actman |
 | assistant stage manager | Lee Welling |
+| general manager | Philip Adler |
+| press representative | Saul Richman |
 | production stage manager | Michael Thoma |
 | stage manager | John Actman |
 

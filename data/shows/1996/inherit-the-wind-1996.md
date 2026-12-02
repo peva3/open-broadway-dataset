@@ -582,9 +582,21 @@ people:
       name: "Manny Kladitis"
       person_id: "71881"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "David R Richards"
+      person_id: "22170"
+    - role: "casting"
+      name: "Deborah Brown"
+      person_id: "22665"
     - role: "stage manager"
       name: "Jill Rendall"
       person_id: "55404"
+    - role: "general press representative"
+      name: "Inc. Springer Associates"
+      person_id: "100713"
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
@@ -594,6 +606,27 @@ people:
     - role: "Stage Manager"
       name: "Jill Rendall"
       person_id: "55404"
+    - role: "Casting"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "Company Manager"
+      name: "David R Richards"
+      person_id: "22170"
+    - role: "General Press Representative"
+      name: "Springer Associates PR"
+      person_id: "pbp-springerassociatespr"
+    - role: "General Press Representative"
+      name: "Gary Springer"
+      person_id: "pbp-garyspringer"
+    - role: "General Press Representative"
+      name: "John Springer"
+      person_id: "58588"
+    - role: "General Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "General Press Representative"
+      name: "Ann Guzzi"
+      person_id: "pbp-annguzzi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -937,24 +970,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Deborah Brown |
-| Company Manager | David R Richards |
 | Executive Producer | Manny Kladitis |
-| General Press Representative | Ann Guzzi, Candi Adams, Gary Springer, John Springer, Springer Associates PR |
 | Producer | National Actors Theatre |
-| casting | Deborah Brown |
-| company manager | David R Richards |
 | executive producer | Manny Kladitis |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Inc. Springer Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Deborah Brown |
+| Company Manager | David R Richards |
+| General Press Representative | Ann Guzzi, Candi Adams, Gary Springer, John Springer, Springer Associates PR |
 | Production Stage Manager | Wm. Hare |
 | Stage Manager | Jill Rendall |
+| casting | Deborah Brown |
+| company manager | David R Richards |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Inc. Springer Associates |
 | production stage manager | Hare |
 | stage manager | Jill Rendall |
 

@@ -852,12 +852,36 @@ people:
     - role: "assistant stage manager"
       name: "Amy Marsico"
       person_id: "4401"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "David Lober"
       person_id: "22000"
+    - role: "general manager"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "marketing manager"
+      name: "Jessica Morris"
+      person_id: "55185"
+    - role: "casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
     - role: "production stage manager"
       name: "Kelly A Martindale"
       person_id: "63068"
+    - role: "company manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "assistant company manager"
+      name: "Michael Altbaum"
+      person_id: "78412"
+    - role: "marketing assistant"
+      name: "Tony Lance"
+      person_id: "105916"
     - role: "Production Stage Manager"
       name: "Kelly A Martindale"
       person_id: "63068"
@@ -870,6 +894,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Amy Marsico"
       person_id: "4401"
+    - role: "General Manager"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "Company Manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "Assistant Company Manager"
+      name: "Michael Altbaum"
+      person_id: "78412"
+    - role: "National Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
     - role: "Production Stage Manager"
       name: "David Lober"
       person_id: "22000"
@@ -894,6 +951,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Carolyn Kelson"
       person_id: "15026"
+    - role: "Company Manager"
+      name: "Tim Sulka"
+      person_id: "105002"
+    - role: "Company Manager"
+      name: "Michael Altbaum"
+      person_id: "78412"
+    - role: "Associate Company Manager"
+      name: "Michael Altbaum"
+      person_id: "78412"
   orchestra:
     - instrument: "trumpet 2"
       performer: "CJ Camerieri"
@@ -3026,26 +3092,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Michael Altbaum |
-| Associate Company Manager | Michael Altbaum |
-| Company Manager | Kimberly Kelley, Michael Altbaum, Tim Sulka |
-| Digital Marketing | AKA |
 | Executive Producer | André Ptaszynski, Denise Wood |
-| General Manager | Dodger Management Group |
-| Marketing | Dodger Marketing |
-| National Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod, Michelle Farabaugh |
 | Producer | The Royal Shakespeare Company, The+Dodgers |
-| assistant company manager | Michael Altbaum |
-| casting | Jim Carnahan C.S.A. |
-| company manager | Kimberly Kelley |
 | executive producer | Denise Wood |
-| general manager | Dodger Management Group |
-| marketing | Dodger Marketing |
-| marketing assistant | Tony Lance |
-| marketing manager | Jessica Morris |
-| press representative | Boneau  Bryan Brown |
 | producer | The+Dodgers |
 | producer (commissioned show, first produced in stratford-upon-avon) | Artistic Director; Catherine The Royal Shakespeare Company (gregory D |
 
@@ -3053,10 +3102,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Michael Altbaum |
 | Assistant Stage Manager | Amy Marsico, Andrew C. Gottlieb, Carolyn Kelson, Katelynn Cooper, Melissa M Spengler, Michael Krug, Samantha Preiss |
+| Associate Company Manager | Michael Altbaum |
+| Company Manager | Kimberly Kelley, Michael Altbaum, Tim Sulka |
+| Digital Marketing | AKA |
+| General Manager | Dodger Management Group |
+| Marketing | Dodger Marketing |
+| National Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod, Michelle Farabaugh |
 | Production Stage Manager | David Lober, Kelly A Martindale |
 | Stage Manager | Andrew C. Gottlieb, David Lober, Michael Krug |
+| assistant company manager | Michael Altbaum |
 | assistant stage manager | Amy Marsico |
+| casting | Jim Carnahan C.S.A. |
+| company manager | Kimberly Kelley |
+| general manager | Dodger Management Group |
+| marketing | Dodger Marketing |
+| marketing assistant | Tony Lance |
+| marketing manager | Jessica Morris |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Kelly A Martindale |
 | stage manager | David Lober |
 

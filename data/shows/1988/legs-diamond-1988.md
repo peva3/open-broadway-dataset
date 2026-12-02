@@ -629,15 +629,30 @@ people:
       name: "Marvin A Krauss"
       person_id: "75455"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Gary M Zabinski"
       person_id: "37736"
+    - role: "general manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
+    - role: "company manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
     - role: "production stage manager"
       name: "Peter B Mumford"
       person_id: "89005"
     - role: "assistant stage manager"
       name: "Robert B Gould"
       person_id: "93713"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Production Stage Manager"
       name: "Peter B Mumford"
       person_id: "89005"
@@ -647,6 +662,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert B Gould"
       person_id: "93713"
+    - role: "Casting"
+      name: "Simon &amp; Kumin Casting, Inc."
+      person_id: "pbp-simonampkumincastinginc"
+    - role: "General Manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "General Manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Company Manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Advertising"
+      name: "LeDonne &amp; Wilner"
+      person_id: "pbp-ledonneampwilner"
   orchestra:
     - instrument: "concertmaster"
       performer: "Bernard Zeller"
@@ -1156,21 +1189,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
 | Associate Producer | Kathleen Raitt |
-| Casting | Simon &amp; Kumin Casting, Inc. |
-| Company Manager | Nina Skriloff |
 | Executive Producer | Marvin A Krauss |
-| General Manager | Gary Gunas, Joey Parnes |
-| General Press Representative | Shirley+Herz+Associates |
 | Producer | Arthur Rubin, George M. Steinbrenner III, James L Nederlander, James M Nederlander, The Entertainment Group |
-| advertising | LeDonne  Wilner |
 | associate producer | Kathleen Raitt |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Nina Skriloff |
 | executive producer | Marvin A Krauss |
-| general manager | Joey Parnes |
-| general press representative | Shirley+Herz+Associates |
 | producer | George M. Steinbrenner III |
 | producer (in association with) | Jonathan Farkas |
 
@@ -1178,10 +1201,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
 | Assistant Stage Manager | Robert B Gould |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | Nina Skriloff |
+| General Manager | Gary Gunas, Joey Parnes |
+| General Press Representative | Shirley+Herz+Associates |
 | Production Stage Manager | Peter B Mumford |
 | Stage Manager | Gary M Zabinski |
+| advertising | LeDonne  Wilner |
 | assistant stage manager | Robert B Gould |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Nina Skriloff |
+| general manager | Joey Parnes |
+| general press representative | Shirley+Herz+Associates |
 | production stage manager | Peter B Mumford |
 | stage manager | Gary M Zabinski |
 

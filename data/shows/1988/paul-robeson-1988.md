@@ -125,12 +125,51 @@ people:
       name: "Eric Krebs"
       person_id: "31183"
   crew:
+    - role: "advertising"
+      name: "Inc. Attisano Levine"
+      person_id: "7556"
+    - role: "press representative"
+      name: "David Roggensack"
+      person_id: "22206"
     - role: "stage manager"
       name: "Doug Hosney"
       person_id: "25586"
+    - role: "company manager"
+      name: "Gail Galvani Bell"
+      person_id: "37517"
+    - role: "associate general manager"
+      name: "Paul Morer"
+      person_id: "87851"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "general manager"
+      name: "Inc. Whitbell Productions"
+      person_id: "109788"
     - role: "Stage Manager"
       name: "Doug Hosney"
       person_id: "25586"
+    - role: "General Manager"
+      name: "Eric Krebs Theatrical Management, Inc."
+      person_id: "pbp-erickrebstheatricalmanagementinc"
+    - role: "General Manager"
+      name: "Whitbell Productions, Inc."
+      person_id: "pbp-whitbellproductionsinc"
+    - role: "Associate General Manager"
+      name: "Paul Morer"
+      person_id: "87851"
+    - role: "Company Manager"
+      name: "Gail Bell"
+      person_id: "pbp-gailbell"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Advertising"
+      name: "Attisano Levine, Inc."
+      person_id: "pbp-attisanolevineinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -291,19 +330,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Attisano Levine, Inc. |
-| Associate General Manager | Paul Morer |
-| Company Manager | Gail Bell |
-| General Manager | Eric Krebs Theatrical Management, Inc., Whitbell Productions, Inc. |
-| General Press Representative | Shirley+Herz+Associates |
-| Press Representative | David Roggensack |
 | Producer | Eric Krebs |
-| advertising | Inc. Attisano Levine |
-| associate general manager | Paul Morer |
-| company manager | Gail Galvani Bell |
-| general manager | Inc. Whitbell Productions |
-| general press representative | Shirley+Herz+Associates |
-| press representative | David Roggensack |
 | producer | Eric Krebs |
 | producer (in association with) | South Street Theater |
 
@@ -311,7 +338,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| Associate General Manager | Paul Morer |
+| Company Manager | Gail Bell |
+| General Manager | Eric Krebs Theatrical Management, Inc., Whitbell Productions, Inc. |
+| General Press Representative | Shirley+Herz+Associates |
+| Press Representative | David Roggensack |
 | Stage Manager | Doug Hosney |
+| advertising | Inc. Attisano Levine |
+| associate general manager | Paul Morer |
+| company manager | Gail Galvani Bell |
+| general manager | Inc. Whitbell Productions |
+| general press representative | Shirley+Herz+Associates |
+| press representative | David Roggensack |
 | stage manager | Doug Hosney |
 
 ## Orchestra

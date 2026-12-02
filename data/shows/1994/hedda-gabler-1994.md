@@ -215,9 +215,39 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "roundabout general manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "casting"
+      name: "McCorkleCole Casting"
+      person_id: "77910"
+    - role: "advertising"
+      name: "Ltd. Nappi / Eliran /murphy"
+      person_id: "83697"
     - role: "Production Stage Manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "Casting"
+      name: "McCorkleCole Casting"
+      person_id: "77910"
+    - role: "Roundabout General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "Company Manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "Nappi / Eliran Advertising, Ltd."
+      person_id: "pbp-nappieliranadvertisingltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -422,24 +452,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran Advertising, Ltd. |
-| Casting | McCorkleCole Casting |
-| Company Manager | Denys Baker |
-| Press Representative | Aperture Public Relations |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Ellen Richard |
-| advertising | Ltd. Nappi / Eliran /murphy |
-| casting | McCorkleCole Casting |
-| company manager | Denys Baker |
-| press representative | Boneau  Bryan Brown |
 | producer | Roundabout Theatre Company |
-| roundabout general manager | Ellen Richard |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Casting | McCorkleCole Casting |
+| Company Manager | Denys Baker |
+| Press Representative | Aperture Public Relations |
 | Production Stage Manager | Jay Adler |
+| Roundabout General Manager | Ellen Richard |
+| advertising | Ltd. Nappi / Eliran /murphy |
+| casting | McCorkleCole Casting |
+| company manager | Denys Baker |
+| press representative | Boneau  Bryan Brown |
+| roundabout general manager | Ellen Richard |
 
 ## Orchestra
 

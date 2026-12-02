@@ -294,6 +294,36 @@ people:
     - role: "Stage Manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -599,13 +629,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | The TRC Company |
-| Company Manager | Bobby Driggers, Penelope Daulton |
 | Executive Producer | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Serino Coyne |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Heath Schwartz, Matt Polk |
 | Producer | Caiola Productions, Eric Schmidt, Jill Furman, Jim Herbert, Jon B Platt, Jujamcyn Theaters, Margo Lion, Paula Wagner, Rachel Weinstein, Ricardo Hornos, Roy Furman, Stacey Mindich, Stephanie P McClelland, Ted Liebowitz |
 | executive producer | Ltd. 101 Productions |
 | producer | Rachel Weinstein |
@@ -617,6 +641,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | The TRC Company |
+| Company Manager | Bobby Driggers, Penelope Daulton |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Serino Coyne |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Heath Schwartz, Matt Polk |
 | Production Manager | Peter Fulbright, Tech Production Services, Inc. |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Jamie Greathouse |

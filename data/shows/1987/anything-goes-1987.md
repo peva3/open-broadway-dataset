@@ -754,6 +754,18 @@ people:
     - role: "stage manager"
       name: "Leslie Loeb"
       person_id: "66721"
+    - role: "lct company manager"
+      name: "Lynn Landis"
+      person_id: "70447"
+    - role: "lct general press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -766,6 +778,21 @@ people:
     - role: "Stage Manager"
       name: "Leslie Loeb"
       person_id: "66721"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "LCT Company Manager"
+      name: "Lynn Landis"
+      person_id: "70447"
+    - role: "LCT General Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Associate Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1900,26 +1927,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Associate Press Representative | William Schelble |
-| LCT Company Manager | Lynn Landis |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Merle Debuskey |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| lct company manager | Lynn Landis |
-| lct general manager | Steven C Callahan |
-| lct general press agent | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Associate Press Representative | William Schelble |
+| LCT Company Manager | Lynn Landis |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | George Darveris |
 | Stage Manager | Chet Leaming, Leslie Loeb |
+| advertising | Russek Advertising |
+| lct company manager | Lynn Landis |
+| lct general manager | Steven C Callahan |
+| lct general press agent | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | George Darveris |
 | stage manager | Leslie Loeb |

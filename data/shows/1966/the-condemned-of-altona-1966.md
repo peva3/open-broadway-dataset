@@ -262,6 +262,15 @@ people:
     - role: "Stage Manager"
       name: "David Sullivan"
       person_id: "22328"
+    - role: "General Manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press Representative"
+      name: "Susan Bloch"
+      person_id: "102039"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -419,8 +428,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Stanley Gilkey |
-| Press Representative | Barry Hyams, Susan Bloch |
 | Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -428,6 +435,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Stanley Gilkey |
+| Press Representative | Barry Hyams, Susan Bloch |
 | Production Stage Manager | James Kershaw |
 | Stage Manager | David Sullivan, Russell McGrath, Tim Ward |
 | production stage manager | James Kershaw |

@@ -594,6 +594,18 @@ people:
     - role: "associate stage manager"
       name: "Dave Weinstein"
       person_id: "21458"
+    - role: "press representative"
+      name: "Elise Chisholm"
+      person_id: "29418"
+    - role: "general manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "assistant press representative"
+      name: "Howard Newman"
+      person_id: "47494"
+    - role: "business manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
     - role: "Stage Manager"
       name: "Andy Anderson"
       person_id: "4854"
@@ -606,6 +618,18 @@ people:
     - role: "Associate Stage Manager"
       name: "Ambrose Costello"
       person_id: "4234"
+    - role: "General Manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "Business Manager"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
+    - role: "Press Representative"
+      name: "Elise Chisholm"
+      person_id: "29418"
+    - role: "Assistant Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -813,24 +837,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Howard Newman |
-| Business Manager | John H. Del Bondio |
-| General Manager | Forrest C Haring |
-| Press Representative | Elise Chisholm |
 | Producer | Dwight Deere Wiman |
-| assistant press representative | Howard Newman |
-| business manager | JH Del Bondio |
-| general manager | Forrest C Haring |
-| press representative | Elise Chisholm |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Howard Newman |
 | Associate Stage Manager | Ambrose Costello, Dave Weinstein, Robert Bentzen |
+| Business Manager | John H. Del Bondio |
+| General Manager | Forrest C Haring |
+| Press Representative | Elise Chisholm |
 | Stage Manager | Andy Anderson |
+| assistant press representative | Howard Newman |
 | associate stage manager | Dave Weinstein |
+| business manager | JH Del Bondio |
+| general manager | Forrest C Haring |
+| press representative | Elise Chisholm |
 | stage manager | Andy Anderson |
 
 ## Orchestra

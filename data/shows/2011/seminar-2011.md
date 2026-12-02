@@ -254,6 +254,30 @@ people:
     - role: "Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Casting"
+      name: "Melcap Casting"
+      person_id: "78067"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "Company Manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -594,13 +618,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
 | Associate Producer | Ben Limberg, Charlie Stone, Jamie Kaye-Phillips, Matthew Schneider, Wake Up Marconi |
-| Casting | David Caparelliotis, Melcap Casting |
-| Company Manager | Barbara Crompton |
 | Executive Producer/General Manager | 101 Productions, Ltd. |
-| General Press Representative | The Publicity Office |
-| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski |
 | Producer | Amy Nauiokas, David Ian, David Mirvish, James Spry, Jeffrey Finn, Jill Furman, John N. Hart Jr., Patrick Milling-Smith, Roy Furman |
 | associate producer | Charles Stone |
 | producer | James Spry |
@@ -609,6 +628,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Casting | David Caparelliotis, Melcap Casting |
+| Company Manager | Barbara Crompton |
+| General Press Representative | The Publicity Office |
+| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski |
 | Production Manager | Peter Fulbright, Tech Production Services, Inc. |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Lisa Buxbaum |

@@ -123,9 +123,21 @@ people:
       name: "Porter Van Zandt"
       person_id: "90351"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Edward H Davis"
+      person_id: "27936"
     - role: "stage manager"
       name: "John Actman"
       person_id: "56735"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "company manager"
+      name: "Oliver W Nicoll"
+      person_id: "86000"
     - role: "production stage manager"
       name: "Philip Mandelker"
       person_id: "89785"
@@ -141,6 +153,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Foltz"
       person_id: "92725"
+    - role: "General Manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "Company Manager"
+      name: "Oliver W Nicoll"
+      person_id: "86000"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Robert Larkin"
+      person_id: "94390"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -277,27 +307,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
 | Associate Producer | Porter Van Zandt |
-| Company Manager | Oliver W Nicoll |
-| General Manager | Edward H Davis |
-| Press Representative | Harvey B Sabinson, Lee Solters, Robert Larkin |
 | Producer | Michael Prods, Robert Leder |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Porter Van Zandt |
-| company manager | Oliver W Nicoll |
-| general manager | Edward H Davis |
-| press representative | Lee Solters |
 | producer | Michael Prods |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Richard Foltz |
+| Company Manager | Oliver W Nicoll |
+| General Manager | Edward H Davis |
+| Press Representative | Harvey B Sabinson, Lee Solters, Robert Larkin |
 | Production Stage Manager | Philip Mandelker |
 | Stage Manager | John Actman |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Richard Foltz |
+| company manager | Oliver W Nicoll |
+| general manager | Edward H Davis |
+| press representative | Lee Solters |
 | production stage manager | Philip Mandelker |
 | stage manager | John Actman |
 

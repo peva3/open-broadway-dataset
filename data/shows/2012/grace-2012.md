@@ -232,12 +232,48 @@ people:
       name: "Megan Larche Dominick"
       person_id: "pbp-meganlarchedominick"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
     - role: "Stage Manager"
       name: "Bethany Russell"
       person_id: "10363"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Company Manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Press Representative"
+      name: "Scott Braun"
+      person_id: "pbp-scottbraun"
+    - role: "Press Representative"
+      name: "Sarah Babin"
+      person_id: "pbp-sarahbabin"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Website Design & Online Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "Above+The+Title+Entertainment"
+      person_id: "607"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -494,18 +530,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Dr. Judith Page, Megan Larche Dominick, Roberta Pereira |
-| Casting | Caparelliotis Casting |
-| Company Manager | Bobby Driggers |
-| General Press Representative | DKC/O&amp;M |
-| Marketing | Above+The+Title+Entertainment |
-| Press Representative | Molly Barnett, Rick Miramontez, Sarah Babin, Scott Braun |
 | Producer | Christian Chadd Taylor, Debbie Bisno, Fox Theatricals, Jed Bernstein, Jessica Genick, Karen Pritzker, Paula Wagner, Peter May |
-| Website Design & Online Marketing | SpotCo |
 | associate producer | Roberta Pereira |
-| casting | Caparelliotis Casting |
-| general manager | Ltd. 101 Productions |
 | producer | Paula Wagner |
 | producer (in association with) | Christian Chadd Taylor |
 
@@ -513,8 +540,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Caparelliotis Casting |
+| Company Manager | Bobby Driggers |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | Above+The+Title+Entertainment |
+| Press Representative | Molly Barnett, Rick Miramontez, Sarah Babin, Scott Braun |
 | Production Stage Manager | James Harker |
 | Stage Manager | Bethany Russell |
+| Website Design & Online Marketing | SpotCo |
+| casting | Caparelliotis Casting |
+| general manager | Ltd. 101 Productions |
 
 ## Orchestra
 

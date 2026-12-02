@@ -227,6 +227,9 @@ people:
     - role: "stage manager"
       name: "Casey Walters"
       person_id: "15247"
+    - role: "press"
+      name: "Midori Tsuji"
+      person_id: "79523"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -381,13 +384,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| press | Midori Tsuji |
 | producer | L Sladee Brown |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| press | Midori Tsuji |
 | stage manager | Casey Walters |
 
 ## Orchestra

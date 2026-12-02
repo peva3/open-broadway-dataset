@@ -311,15 +311,33 @@ people:
       name: "Barry Grove"
       person_id: "8536"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Bryce McDonald"
       person_id: "13334"
+    - role: "casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "mtc general manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "press associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
     - role: "production manager"
       name: "Kurt Gardner"
       person_id: "64216"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
     - role: "Production Manager"
       name: "Kurt Gardner"
       person_id: "64216"
@@ -329,6 +347,33 @@ people:
     - role: "Stage Manager"
       name: "Bryce McDonald"
       person_id: "13334"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Company Manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -626,28 +671,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| MTC Executive Producer | Barry Grove |
+| Producer | Manhattan+Theatre+Club |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
 | Casting | David Caparelliotis |
 | Company Manager | Seth Shepsle |
 | General Press Representative | Aperture Public Relations |
-| MTC Executive Producer | Barry Grove |
 | MTC General Manager | Florie Seery |
 | Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Heath Schwartz |
-| Producer | Manhattan+Theatre+Club |
+| Production Manager | Kurt Gardner |
+| Production Stage Manager | James FitzSimmons |
+| Stage Manager | Bryce McDonald |
 | advertising | Inc. Spotco |
 | casting | David Caparelliotis |
 | company manager | Seth Shepsle |
 | mtc general manager | Florie Seery |
 | press associate | Heath Schwartz |
 | press representative | Boneau  Bryan Brown |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Manager | Kurt Gardner |
-| Production Stage Manager | James FitzSimmons |
-| Stage Manager | Bryce McDonald |
 | production manager | Kurt Gardner |
 | production stage manager | James FitzSimmons |
 | stage manager | Bryce McDonald |

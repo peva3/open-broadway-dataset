@@ -269,6 +269,12 @@ people:
     - role: "production stage manager"
       name: "Daniel S Broun"
       person_id: "21054"
+    - role: "business manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "press representative"
+      name: "George Ross"
+      person_id: "39330"
     - role: "stage manager"
       name: "Malcolm Marmorstein"
       person_id: "71774"
@@ -281,6 +287,12 @@ people:
     - role: "Stage Manager"
       name: "Malcolm Marmorstein"
       person_id: "71774"
+    - role: "Business Manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
     - role: "Production Stage Manager"
       name: "Walter Neal"
       person_id: "109225"
@@ -445,20 +457,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Edward Choate |
-| Press Representative | George Ross |
 | Producer | Haila Stoddard, Helen Bonfils, Michael Davis |
-| business manager | Edward Choate |
-| press representative | George Ross |
 | producer | Haila Stoddard |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Edward Choate |
+| Press Representative | George Ross |
 | Production Stage Manager | Daniel Broun, Walter Neal |
 | Stage Manager | Malcolm Marmorstein |
 | assistant stage manager | Sherwood Goozee |
+| business manager | Edward Choate |
+| press representative | George Ross |
 | production stage manager | Daniel S Broun |
 | stage manager | Malcolm Marmorstein |
 

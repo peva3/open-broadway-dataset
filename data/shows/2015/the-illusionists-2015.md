@@ -240,9 +240,24 @@ people:
       name: "Road Show Theatrical"
       person_id: "93573"
   crew:
+    - role: "general manager"
+      name: "MagicSpace Entertainment"
+      person_id: "71662"
+    - role: "company manager"
+      name: "Susan Guszynski"
+      person_id: "102101"
     - role: "Production Stage Manager"
       name: "Mark Dobrow"
       person_id: "74617"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "National Publicity"
+      name: "DKC"
+      person_id: "pbp-dkc"
+    - role: "Advertising/Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -400,23 +415,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | AKA |
 | Creative Producer | Neil Dorward, Simon Painter |
 | Executive Producer | Tim Lawson |
-| General Press Representative | Aperture Public Relations |
-| National Publicity | DKC |
 | Producer | MagicSpace Entertainment, Road Show Theatrical |
 | associate producer | Hollie Sanford |
-| company manager | Susan Guszynski |
 | executive producer | Tim Lawson |
-| general manager | MagicSpace Entertainment |
 | producer | Road Show Theatrical |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
+| General Press Representative | Aperture Public Relations |
+| National Publicity | DKC |
 | Production Stage Manager | Mark Dobrow |
+| company manager | Susan Guszynski |
+| general manager | MagicSpace Entertainment |
 
 ## Orchestra
 

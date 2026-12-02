@@ -338,12 +338,30 @@ people:
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "assistant company manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
     - role: "stage manager"
       name: "Jamie Greathouse"
       person_id: "52342"
     - role: "stage manager (substitute)"
       name: "Kelly Glasgow"
       person_id: "63085"
+    - role: "company manager"
+      name: "Nichole Jennino"
+      person_id: "84632"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -353,6 +371,36 @@ people:
     - role: "Stage Manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Nichole Jennino"
+      person_id: "84632"
+    - role: "Assistant Company Manager"
+      name: "Carly DiFulvio Allen"
+      person_id: "pbp-carlydifulvioallen"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -861,29 +909,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Carly DiFulvio Allen |
-| Casting | Carrie Gardner |
-| Company Manager | Nichole Jennino |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| advertising | Inc. Spotco |
-| assistant company manager | Carly DiFulvio |
-| casting | Carrie Gardner |
-| company manager | Nichole Jennino |
-| general manager | Sydney Beers |
-| press representative | Boneau  Bryan Brown |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Carly DiFulvio Allen |
+| Casting | Carrie Gardner |
+| Company Manager | Nichole Jennino |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Arthur Gaffin |
 | Properties Coordinator | Kathy FabianPropstar |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Jamie Greathouse |
+| advertising | Inc. Spotco |
+| assistant company manager | Carly DiFulvio |
+| casting | Carrie Gardner |
+| company manager | Nichole Jennino |
+| general manager | Sydney Beers |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Arthur Gaffin |
 | stage manager | Jamie Greathouse |
 | stage manager (substitute) | Kelly Glasgow |

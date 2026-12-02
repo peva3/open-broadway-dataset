@@ -342,18 +342,69 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "assistant company manager"
+      name: "Bonnie Burke"
+      person_id: "12405"
+    - role: "company manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "casting (us)"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "press associate"
+      name: "Juliana Hannett"
+      person_id: "61120"
     - role: "stage manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "U.S. Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "Assistant Company Manager"
+      name: "Bonnie Burke"
+      person_id: "12405"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "drums"
       performer: "James Saporito"
@@ -743,16 +794,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | National Theatre |
+| Producer | Arielle Tepper, Bob Boyett, Freddy De Mann, Jean Doumanian, Nederlander Presentations Inc, Ostar Productions, Stephanie P McClelland |
+| producer | Boyett Ostar Productions |
+| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
 | Assistant Company Manager | Bonnie Burke |
 | Company Manager | Brig Berney |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
-| Original Producer | National Theatre |
 | Press Associate | Jim Byk, Juliana Hannett |
 | Press Representative | Adrian Bryan Brown |
-| Producer | Arielle Tepper, Bob Boyett, Freddy De Mann, Jean Doumanian, Nederlander Presentations Inc, Ostar Productions, Stephanie P McClelland |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | Laurie Goldfeder |
 | U.S. Casting | Jim Carnahan |
 | advertising | Inc. Spotco |
 | assistant company manager | Bonnie Burke |
@@ -761,15 +821,6 @@ No guest appearances recorded.
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Juliana Hannett |
 | press representative | Boneau  Bryan Brown |
-| producer | Boyett Ostar Productions |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Arthur Gaffin |
-| Stage Manager | Laurie Goldfeder |
 | production stage manager | Arthur Gaffin |
 | stage manager | Laurie Goldfeder |
 

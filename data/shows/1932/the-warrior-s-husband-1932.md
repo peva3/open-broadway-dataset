@@ -340,9 +340,15 @@ people:
       name: "Harry Moses"
       person_id: "44258"
   crew:
+    - role: "company manager"
+      name: "4Leaf+Music+Productions"
+      person_id: "90"
     - role: "production manager"
       name: "Brewster Morgan"
       person_id: "12791"
+    - role: "press representative"
+      name: "Milton Raison"
+      person_id: "80124"
     - role: "stage manager"
       name: "Phyllis Loughton"
       person_id: "90073"
@@ -358,6 +364,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Thaddeus Clancy"
       person_id: "103635"
+    - role: "Company Manager"
+      name: "Richard Berger"
+      person_id: "pbp-richardberger"
+    - role: "Press Representative"
+      name: "Milton Raison"
+      person_id: "80124"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -529,11 +541,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Richard Berger |
-| Press Representative | Milton Raison |
 | Producer | Harry Moses |
-| company manager | 4Leaf+Music+Productions |
-| press representative | Milton Raison |
 | producer | Harry Moses |
 
 ## Stage Crew
@@ -541,9 +549,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Thaddeus Clancy |
+| Company Manager | Richard Berger |
+| Press Representative | Milton Raison |
 | Production Manager | Brewster Morgan |
 | Stage Manager | Phyllis Loughton |
 | assistant stage manager | Thaddeus Clancy |
+| company manager | 4Leaf+Music+Productions |
+| press representative | Milton Raison |
 | production manager | Brewster Morgan |
 | stage manager | Phyllis Loughton |
 

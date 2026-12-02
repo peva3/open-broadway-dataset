@@ -214,6 +214,12 @@ people:
     - role: "assistant stage manager"
       name: "David Sallade"
       person_id: "22247"
+    - role: "press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "general manager"
+      name: "Richard Horner"
+      person_id: "92828"
     - role: "production manager"
       name: "Walter Neal"
       person_id: "109225"
@@ -226,6 +232,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Sallade"
       person_id: "22247"
+    - role: "General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -379,11 +391,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Richard Horner |
-| Press Representative | Dorothy Ross |
 | Producer | Robert Lantz |
-| general manager | Richard Horner |
-| press representative | Dorothy Ross |
 | producer | Robert Lantz |
 
 ## Stage Crew
@@ -391,9 +399,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Sallade |
+| General Manager | Richard Horner |
+| Press Representative | Dorothy Ross |
 | Production Manager | Walter Neal |
 | Stage Manager | Allan Mankoff |
 | assistant stage manager | David Sallade |
+| general manager | Richard Horner |
+| press representative | Dorothy Ross |
 | production manager | Walter Neal |
 | stage manager | Allan Mankoff |
 

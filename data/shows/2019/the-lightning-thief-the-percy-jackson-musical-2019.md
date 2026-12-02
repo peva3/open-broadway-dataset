@@ -276,6 +276,15 @@ people:
       name: "Stewart F. Lane/Bonnie Comley/Leah Lane"
       person_id: "pbp-stewartflanebonniecomleyleahlane"
   crew:
+    - role: "Casting"
+      name: "StewartWhitley"
+      person_id: "101770"
+    - role: "Casting"
+      name: "Duncan Stewart"
+      person_id: "25939"
+    - role: "Casting"
+      name: "Benton Whitley"
+      person_id: "9517"
     - role: "Production Manager"
       name: "Brian Lynch"
       person_id: "12898"
@@ -288,6 +297,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Hollace Jeffords"
       person_id: "pbp-hollacejeffords"
+    - role: "Company Manager"
+      name: "Jim Brady"
+      person_id: "pbp-jimbrady"
+    - role: "Assistant Company Managerr"
+      name: "Michael Guariglia"
+      person_id: "pbp-michaelguariglia"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Imani Punch"
+      person_id: "pbp-imanipunch"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising and Marketing"
+      name: "The Pekoe Group"
+      person_id: "103860"
+    - role: "Marketing and Promotions"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
   orchestra:
     - instrument: "Keyboard"
       performer: "Wiley DeWeese"
@@ -551,21 +584,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising and Marketing | The Pekoe Group |
-| Assistant Company Managerr | Michael Guariglia |
-| Casting | Benton Whitley, Duncan Stewart, StewartWhitley |
 | Co-Producer | Cara Talty, Fisher/Jacobs Baker/Masotti/Prince, Jennifer Doyle &amp; Roy Lennox, Lisa Chanel, O'Hara/Rae/Zurcher, SJGH Productions, Schroeder Shapiro Productions/Retsios Boghosian, Stewart F. Lane/Bonnie Comley/Leah Lane, Tosha Martin, Van Dean/Meredith Lucio, Victoria Lang, Wei-Hwa Huang |
-| Company Manager | Jim Brady |
-| General Press Representative | Aperture Public Relations |
-| Marketing and Promotions | Leanne Schanzer Promotions |
-| Press Representative | Adrian Bryan Brown, Imani Punch, Michelle Farabaugh |
 | Producer | Martian Entertainment, TheaterWorks USA |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | The Pekoe Group |
+| Assistant Company Managerr | Michael Guariglia |
 | Assistant Stage Manager | Hollace Jeffords |
+| Casting | Benton Whitley, Duncan Stewart, StewartWhitley |
+| Company Manager | Jim Brady |
+| General Press Representative | Aperture Public Relations |
+| Marketing and Promotions | Leanne Schanzer Promotions |
+| Press Representative | Adrian Bryan Brown, Imani Punch, Michelle Farabaugh |
 | Production Manager | Brian Lynch |
 | Production Stage Manager | Veronica Aglow |
 | Stage Manager | T.J. Kearney |

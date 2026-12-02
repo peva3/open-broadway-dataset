@@ -270,15 +270,66 @@ people:
       name: "Scott Nederlander"
       person_id: "99031"
   crew:
+    - role: "general manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "marketing"
+      name: "Inc. Fourfront"
+      person_id: "34472"
+    - role: "press representative"
+      name: "James LL Morrison"
+      person_id: "51774"
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "casting (additional casting)"
+      name: "Samantha Eden Casting"
+      person_id: "98247"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Michael Brunner"
       person_id: "78496"
     - role: "Stage Manager"
       name: "Linda Barnes"
       person_id: "pbp-lindabarnes"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Additional Casting"
+      name: "Samantha Eden Casting"
+      person_id: "98247"
+    - role: "General Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "James LL Morrison"
+      person_id: "51774"
+    - role: "Press Representative"
+      name: "James LL Morrison"
+      person_id: "51774"
+    - role: "Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Marketing"
+      name: "FourFront, Inc."
+      person_id: "pbp-fourfrontinc"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -507,24 +558,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | Samantha Eden Casting |
-| Advertising | Serino Coyne |
 | Associate Producer | Olympia Entertainment, Scott Nederlander |
-| Casting | Telsey + Company |
-| Company Manager | Bruce Klinger |
-| General Manager | Albert Poland |
-| General Press Representative | James LL Morrison |
-| Marketing | FourFront, Inc. |
-| Press Representative | Candi Adams, James LL Morrison, Tom D'Ambrosio |
 | Producer | Alan N Lichtenstein, Gregory Young, Jon B Platt, Liz Oliver, Robert L. Young, Rodger Hess, Stewart F Lane |
-| advertising | Inc. Serino Coyne |
 | assistant to the producer | Bonnie Comley |
-| casting | Inc. Bernard Telsey Casting |
-| casting (additional casting) | Samantha Eden Casting |
-| company manager | Bruce Klinger |
-| general manager | Albert Poland |
-| marketing | Inc. Fourfront |
-| press representative | James LL Morrison |
 | producer | Gregory Young |
 | producer (in association with) | Olympia Entertainment |
 
@@ -532,8 +568,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Samantha Eden Casting |
+| Advertising | Serino Coyne |
+| Casting | Telsey + Company |
+| Company Manager | Bruce Klinger |
+| General Manager | Albert Poland |
+| General Press Representative | James LL Morrison |
+| Marketing | FourFront, Inc. |
+| Press Representative | Candi Adams, James LL Morrison, Tom D'Ambrosio |
 | Production Stage Manager | Michael Brunner |
 | Stage Manager | Linda Barnes |
+| advertising | Inc. Serino Coyne |
+| casting | Inc. Bernard Telsey Casting |
+| casting (additional casting) | Samantha Eden Casting |
+| company manager | Bruce Klinger |
+| general manager | Albert Poland |
+| marketing | Inc. Fourfront |
+| press representative | James LL Morrison |
 | production stage manager | Michael Brunner |
 
 ## Orchestra

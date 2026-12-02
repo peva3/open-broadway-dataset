@@ -341,6 +341,15 @@ people:
       name: "John J Wildberg"
       person_id: "57825"
   crew:
+    - role: "general manager"
+      name: "Charles Stewart"
+      person_id: "17009"
+    - role: "company manager"
+      name: "Clarence Jacobson"
+      person_id: "18624"
+    - role: "press representative"
+      name: "Jean Dalrymple"
+      person_id: "53503"
     - role: "assistant stage manager"
       name: "Robert Williams"
       person_id: "95003"
@@ -353,6 +362,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Williams"
       person_id: "95003"
+    - role: "General Manager"
+      name: "Charles Stewart"
+      person_id: "17009"
+    - role: "Company Manager"
+      name: "Clarence Jacobson"
+      person_id: "18624"
+    - role: "Press Representative"
+      name: "Jean Dalrymple"
+      person_id: "53503"
     - role: "Stage Manager"
       name: "William Richardson"
       person_id: "111392"
@@ -532,14 +550,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | John J Wildberg |
-| Company Manager | Clarence Jacobson |
-| General Manager | Charles Stewart |
-| Press Representative | Jean Dalrymple |
 | Producer | Cheryl Crawford |
 | associate producer | John J Wildberg |
-| company manager | Clarence Jacobson |
-| general manager | Charles Stewart |
-| press representative | Jean Dalrymple |
 | producer | Cheryl Crawford |
 
 ## Stage Crew
@@ -547,8 +559,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Paul Du+Pont, Robert Williams |
+| Company Manager | Clarence Jacobson |
+| General Manager | Charles Stewart |
+| Press Representative | Jean Dalrymple |
 | Stage Manager | Al West, William Richardson |
 | assistant stage manager | Robert Williams |
+| company manager | Clarence Jacobson |
+| general manager | Charles Stewart |
+| press representative | Jean Dalrymple |
 
 ## Orchestra
 

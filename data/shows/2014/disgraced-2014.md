@@ -255,6 +255,9 @@ people:
       name: "Marisa Sechrest"
       person_id: "74265"
   crew:
+    - role: "general manager"
+      name: "Allan Williams"
+      person_id: "3730"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -264,6 +267,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Strategic Marketing"
+      name: "On the Rialto"
+      person_id: "86069"
+    - role: "Company Manager"
+      name: "Eduardo Castro"
+      person_id: "27618"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -575,28 +611,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Gregg Christenson |
-| Casting | Caparelliotis Casting |
-| Company Manager | Eduardo Castro, Edward J Nelson |
 | Executive Producer | Marisa Sechrest |
-| General Manager | Allan Williams, Foresight Theatrical |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jackie Green |
 | Producer | Alden &amp; Bergson/Rachel Weinstein, Amanda Watkins, Carl Levin/Ashley DeSimone/TNTDynamite Productions, David Merrick Arts Foundation, Greenleaf Productions, Jenifer Evans, Jeremiah J. Harris &amp; Darren P. Deverna, Jessica Genick, Jonathan Reinis, Lincoln Center Theater, Richard Winkler, Rodger Hess, Stephanie P McClelland, Steven Suskin, The Araca Group, The Shubert Organization, TulchinBartner Productions |
-| Strategic Marketing | On the Rialto |
 | associate producer | Gregg Christenson |
 | executive producer | Marisa Sechrest |
-| general manager | Allan Williams |
 | producer | Richard Winkler |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Laurie Goldfeder |
+| Casting | Caparelliotis Casting |
+| Company Manager | Eduardo Castro, Edward J Nelson |
+| General Manager | Allan Williams, Foresight Theatrical |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jackie Green |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | William Joseph Barnes |
+| Strategic Marketing | On the Rialto |
+| general manager | Allan Williams |
 
 ## Orchestra
 

@@ -139,12 +139,21 @@ people:
     - role: "production stage manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "Production Stage Manager"
       name: "Jean Barrere"
       person_id: "53430"
     - role: "Stage Manager"
       name: "Arthur Marlowe"
       person_id: "7171"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -277,17 +286,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson, Lee Solters |
 | Producer | Joel Schenker |
-| press representative | Lee Solters |
 | producer | Joel W Schenker |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Jean Barrere |
 | Stage Manager | Arthur Marlowe |
+| press representative | Lee Solters |
 | production stage manager | Jean Barrere |
 | stage manager | Arthur Marlowe |
 

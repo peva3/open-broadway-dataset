@@ -160,15 +160,60 @@ people:
     - role: "stage manager"
       name: "Arlene Grayson"
       person_id: "6573"
+    - role: "associate general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
     - role: "production stage manager"
       name: "Gary Ware"
       person_id: "37782"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "assistant company manager"
+      name: "Kathryn Frawley"
+      person_id: "62618"
+    - role: "general manager"
+      name: "Norman E Rothstein"
+      person_id: "85396"
+    - role: "general press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
     - role: "Production Stage Manager"
       name: "Gary Ware"
       person_id: "37782"
     - role: "Stage Manager"
       name: "Arlene Grayson"
       person_id: "6573"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "General Manager"
+      name: "William C. Cohen"
+      person_id: "pbp-williamccohen"
+    - role: "General Manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "General Manager"
+      name: "Norman E Rothstein"
+      person_id: "85396"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Associate General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "Assistant Company Manager"
+      name: "Kathryn Frawley"
+      person_id: "62618"
+    - role: "General Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra:
     - instrument: "Keyboards"
       performer: "Keith Thompson"
@@ -322,25 +367,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner |
-| Assistant Company Manager | Kathryn Frawley |
-| Associate General Manager | Charlotte W Wilcox |
-| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
-| General Press Representative | Susan L Schulman |
 | Producer | Up Front Prods |
-| advertising | Jon Wilner |
-| assistant company manager | Kathryn Frawley |
-| associate general manager | Charlotte W Wilcox |
-| general manager | Norman E Rothstein |
-| general press representative | Susan L Schulman |
 | producer | Up Front Prods |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Assistant Company Manager | Kathryn Frawley |
+| Associate General Manager | Charlotte W Wilcox |
+| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
+| General Press Representative | Susan L Schulman |
 | Production Stage Manager | Gary Ware |
 | Stage Manager | Arlene Grayson |
+| advertising | Jon Wilner |
+| assistant company manager | Kathryn Frawley |
+| associate general manager | Charlotte W Wilcox |
+| general manager | Norman E Rothstein |
+| general press representative | Susan L Schulman |
 | production stage manager | Gary Ware |
 | stage manager | Arlene Grayson |
 

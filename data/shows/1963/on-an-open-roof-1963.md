@@ -158,6 +158,12 @@ people:
     - role: "Stage Manager"
       name: "Robert Keegan"
       person_id: "94333"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -292,7 +298,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Merle Debuskey, Seymour Krawitz |
 | Producer | Current Productions, Milton Katselas, Ridgely Bullock |
 | producer | Current Productions |
 | producer (in association with) | W Clement Stone |
@@ -301,6 +306,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Lo Hardin |
 | Stage Manager | Robert Keegan |
 | production stage manager | Lo Hardin |

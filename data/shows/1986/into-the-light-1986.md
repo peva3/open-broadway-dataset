@@ -379,12 +379,27 @@ people:
       name: "Jerrold Perenchio"
       person_id: "54875"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Darwall Associates"
+      person_id: "21355"
+    - role: "casting"
+      name: "Dennis D'Amico"
+      person_id: "23022"
+    - role: "company manager"
+      name: "Mitzi Harder"
+      person_id: "81233"
     - role: "assistant stage manager"
       name: "Paul Reid Roman"
       person_id: "87934"
     - role: "stage manager"
       name: "Steven Shaw"
       person_id: "101708"
+    - role: "general press representative"
+      name: "The Jacksina Company"
+      person_id: "103802"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
@@ -397,6 +412,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Paul Reid Roman"
       person_id: "87934"
+    - role: "Casting"
+      name: "Dennis D'Amico"
+      person_id: "23022"
+    - role: "General Manager"
+      name: "Darwall Associates"
+      person_id: "21355"
+    - role: "Company Manager"
+      name: "Mitzi C Harder"
+      person_id: "81224"
+    - role: "General Press Representative"
+      name: "The Jacksina Company, Inc."
+      person_id: "pbp-thejacksinacompanyinc"
+    - role: "Advertising"
+      name: "Fisher / LeDonne / Wilner"
+      person_id: "pbp-fisherledonnewilner"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -594,27 +624,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher / LeDonne / Wilner |
-| Casting | Dennis D'Amico |
-| Company Manager | Mitzi C Harder |
-| General Manager | Darwall Associates |
-| General Press Representative | The Jacksina Company, Inc. |
 | Producer | Jerrold Perenchio, Joseph Z. Nederlander, Richard Kughn |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Dennis D'Amico |
-| company manager | Mitzi Harder |
-| general manager | Darwall Associates |
-| general press representative | The Jacksina Company |
 | producer | Jerrold Perenchio |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / LeDonne / Wilner |
 | Assistant Stage Manager | Paul Reid Roman |
+| Casting | Dennis D'Amico |
+| Company Manager | Mitzi C Harder |
+| General Manager | Darwall Associates |
+| General Press Representative | The Jacksina Company, Inc. |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Steven Shaw |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Paul Reid Roman |
+| casting | Dennis D'Amico |
+| company manager | Mitzi Harder |
+| general manager | Darwall Associates |
+| general press representative | The Jacksina Company |
 | production stage manager | William Dodds |
 | stage manager | Steven Shaw |
 

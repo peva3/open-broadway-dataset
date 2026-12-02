@@ -72,12 +72,24 @@ people:
       name: "S Hurok"
       person_id: "97617"
   crew:
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "stage manager"
       name: "John Christopher"
       person_id: "57119"
+    - role: "press representative"
+      name: "Walter Alford"
+      person_id: "108912"
     - role: "Stage Manager"
       name: "John Christopher"
       person_id: "57119"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -201,11 +213,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Herman Bernstein |
-| Press Representative | Walter Alford |
 | Producer | S Hurok |
-| general manager | Herman Bernstein |
-| press representative | Walter Alford |
 | producer | S Hurok |
 | producer (by arrangement with) | Norma Millay |
 
@@ -213,7 +221,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Herman Bernstein |
+| Press Representative | Walter Alford |
 | Stage Manager | John Christopher |
+| general manager | Herman Bernstein |
+| press representative | Walter Alford |
 | stage manager | John Christopher |
 
 ## Orchestra

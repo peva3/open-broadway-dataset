@@ -325,6 +325,9 @@ people:
     - role: "stage manager"
       name: "Allen Kramer"
       person_id: "3782"
+    - role: "press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "production stage manager"
       name: "Howard Stone"
       person_id: "47546"
@@ -334,6 +337,9 @@ people:
     - role: "Stage Manager"
       name: "Allen Kramer"
       person_id: "3782"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -495,17 +501,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bill Doll |
 | Producer | David Merrick, George Skaff, Max Perkins |
-| press representative | Bill Doll |
 | producer | George Skaff |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll |
 | Production Stage Manager | Howard Stone |
 | Stage Manager | Allen Kramer |
+| press representative | Bill Doll |
 | production stage manager | Howard Stone |
 | stage manager | Allen Kramer |
 

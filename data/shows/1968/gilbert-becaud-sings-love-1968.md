@@ -79,12 +79,27 @@ people:
       name: "Marcel Akselrod"
       person_id: "pbp-marcelakselrod"
   crew:
+    - role: "press assistant"
+      name: "Abby Hirsch"
+      person_id: "535"
+    - role: "press representative"
+      name: "Frank Goodman"
+      person_id: "35496"
     - role: "production stage manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "general manager"
+      name: "Sherman Gross"
+      person_id: "99789"
     - role: "Production Stage Manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "General Manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra:
     - instrument: "bass"
       performer: "Herbert Tissier"
@@ -228,12 +243,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Sherman Gross |
-| Press Representative | Frank Goodman |
 | Producer | Marcel Akselrod, Norman Twain |
-| general manager | Sherman Gross |
-| press assistant | Abby Hirsch |
-| press representative | Frank Goodman |
 | producer | Norman Twain |
 | producer (by arrangement with) | Felix Marouani |
 
@@ -241,7 +251,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Sherman Gross |
+| Press Representative | Frank Goodman |
 | Production Stage Manager | Michael Thoma |
+| general manager | Sherman Gross |
+| press assistant | Abby Hirsch |
+| press representative | Frank Goodman |
 | production stage manager | Michael Thoma |
 
 ## Orchestra

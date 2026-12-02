@@ -156,12 +156,24 @@ people:
       name: "William Deering"
       person_id: "pbp-williamdeering"
   crew:
+    - role: "company manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
     - role: "stage manager"
       name: "Neylon Harris"
       person_id: "84508"
+    - role: "press representative"
+      name: "Zac Freedman"
+      person_id: "112456"
     - role: "Stage Manager"
       name: "Neylon Harris"
       person_id: "84508"
+    - role: "Company Manager"
+      name: "Chandos Sweet"
+      person_id: "15803"
+    - role: "Press"
+      name: "Zac Freedman"
+      person_id: "112456"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -297,17 +309,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Chandos Sweet |
-| Press | Zac Freedman |
 | Producer | Alexander Kirkland, William Deering |
-| company manager | Chandos Sweet |
-| press representative | Zac Freedman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Chandos Sweet |
+| Press | Zac Freedman |
 | Stage Manager | Neylon Harris |
+| company manager | Chandos Sweet |
+| press representative | Zac Freedman |
 | stage manager | Neylon Harris |
 
 ## Orchestra

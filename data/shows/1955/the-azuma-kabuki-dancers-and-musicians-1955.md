@@ -76,6 +76,18 @@ people:
     - role: "Stage Manager"
       name: "Gene Perlowin"
       person_id: "38015"
+    - role: "Company Manager"
+      name: "George A Perper"
+      person_id: "38262"
+    - role: "General Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
+    - role: "General Press Representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
+    - role: "General Press Representative"
+      name: "Mary Ward"
+      person_id: "76325"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -199,14 +211,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | George A Perper |
-| General Press Representative | Martin Feinstein, Mary Ward, Michael Sweeley |
 | Producer | HIH Prince Takamatsu, S Hurok, The Japanese Ministry of Foreign Affairs |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | George A Perper |
+| General Press Representative | Martin Feinstein, Mary Ward, Michael Sweeley |
 | Stage Manager | Gene Perlowin |
 
 ## Orchestra

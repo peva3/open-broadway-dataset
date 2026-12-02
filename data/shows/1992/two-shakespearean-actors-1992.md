@@ -441,12 +441,27 @@ people:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "casting"
+      name: "Billy Hopkins"
+      person_id: "11537"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
     - role: "stage manager"
       name: "Deborah Clelland"
       person_id: "22671"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "lct general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -456,6 +471,24 @@ people:
     - role: "Stage Manager"
       name: "Deborah Clelland"
       person_id: "22671"
+    - role: "Casting"
+      name: "Risa Bramon"
+      person_id: "pbp-risabramon"
+    - role: "Casting"
+      name: "Billy Hopkins"
+      person_id: "11537"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "LCT General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
     - role: "Assistant Stage Manager"
       name: "Eric Eligator"
       person_id: "pbp-ericeligator"
@@ -822,29 +855,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Casting | Billy Hopkins, Risa Bramon |
-| Company Manager | Bruce Klinger |
 | First Producer | The Royal Shakespeare Company |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Representative | Merle Debuskey |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| casting | Billy Hopkins |
-| company manager | Bruce Klinger |
-| lct general manager | Steven C Callahan |
-| lct general press representative | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
 | Assistant Stage Manager | Eric Eligator |
+| Casting | Billy Hopkins, Risa Bramon |
+| Company Manager | Bruce Klinger |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Deborah Clelland |
+| advertising | Russek Advertising |
+| casting | Billy Hopkins |
+| company manager | Bruce Klinger |
+| lct general manager | Steven C Callahan |
+| lct general press representative | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Alan Hall |
 | stage manager | Deborah Clelland |

@@ -402,12 +402,57 @@ people:
       name: "Cecilia Herbert"
       person_id: "15667"
   crew:
+    - role: "general manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Karyn Casl"
+      person_id: "pbp-karyncasl"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "Casting"
+      name: "Adam Caldwell"
+      person_id: "760"
     - role: "Production Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
     - role: "Assistant Stage Manager"
       name: "Jereme Kyle Lewis"
       person_id: "pbp-jeremekylelewis"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Assistant Company Manager"
+      name: "Andrew Lieberman"
+      person_id: "4748"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Lauren Murphy"
+      person_id: "pbp-laurenmurphy"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra:
     - instrument: "Percussionist and Accordionist"
       performer: "Jianpeng Feng"
@@ -647,19 +692,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Andrew Lieberman |
 | Associate Producer | Cecilia Herbert |
-| Casting | Adam Caldwell, Karyn Casl, Telsey + Company, William Cantler |
-| Company Manager | Bruce Klinger |
-| Digital Marketing | Situation Interactive |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Producer | Benjamin Feldman, Doug Morris, Hunter Arnold, JAM Theatricals, Jim Kierstead, Kenneth Teaton, Nelle Nugent, Spencer B. Ross, Steve Traxler, Sue Gilad &amp; Larry Rogowsky |
 | associate producer | Cecilia Herbert |
-| general manager | RichardsCliman Inc |
-| general manager richards / climan, inc. | Tamar Climan |
 | producer | Steve Traxler |
 | producer (in association with) | Jeffrey Sosnick |
 
@@ -667,8 +702,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Andrew Lieberman |
 | Assistant Stage Manager | Jereme Kyle Lewis |
+| Casting | Adam Caldwell, Karyn Casl, Telsey + Company, William Cantler |
+| Company Manager | Bruce Klinger |
+| Digital Marketing | Situation Interactive |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Production Stage Manager | Robert Bennett |
+| general manager | RichardsCliman Inc |
+| general manager richards / climan, inc. | Tamar Climan |
 
 ## Orchestra
 

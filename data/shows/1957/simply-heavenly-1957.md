@@ -210,6 +210,9 @@ people:
       name: "Vincent Cerow"
       person_id: "pbp-vincentcerow"
   crew:
+    - role: "press representative"
+      name: "David Lipsky"
+      person_id: "21997"
     - role: "production stage manager"
       name: "Larry Parker"
       person_id: "64767"
@@ -219,6 +222,12 @@ people:
     - role: "Stage Manager"
       name: "Laurence Olvin"
       person_id: "pbp-laurenceolvin"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -374,16 +383,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Lipsky, Phillip Bloom |
 | Producer | Abe Enklewitz, Vincent Cerow |
-| press representative | David Lipsky |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Lipsky, Phillip Bloom |
 | Production Stage Manager | Larry Parker |
 | Stage Manager | Laurence Olvin |
+| press representative | David Lipsky |
 | production stage manager | Larry Parker |
 
 ## Orchestra

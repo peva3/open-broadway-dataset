@@ -391,7 +391,19 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
-  crew: []
+  crew:
+    - role: "general press representative"
+      name: "C P Greneker"
+      person_id: "13812"
+    - role: "company manager"
+      name: "Edward Scanlon"
+      person_id: "28274"
+    - role: "Company Manager"
+      name: "Edward Scanlon"
+      person_id: "28274"
+    - role: "General Press Representative"
+      name: "Claude Greneker"
+      person_id: "pbp-claudegreneker"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -446,7 +458,6 @@ flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -590,16 +601,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward Scanlon |
-| General Press Representative | Claude Greneker |
 | Producer | Messrs Shubert |
-| company manager | Edward Scanlon |
-| general press representative | C P Greneker |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Edward Scanlon |
+| General Press Representative | Claude Greneker |
+| company manager | Edward Scanlon |
+| general press representative | C P Greneker |
 
 ## Orchestra
 
@@ -649,7 +661,6 @@ No cast recordings, film or television adaptations recorded yet.
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.

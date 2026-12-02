@@ -592,9 +592,21 @@ people:
     - role: "production manager"
       name: "Duane Camp"
       person_id: "25859"
+    - role: "general manager"
+      name: "Frank Hopkins"
+      person_id: "35572"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "assistant stage manager"
       name: "Ralph Farnworth"
       person_id: "91056"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "press representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
     - role: "stage manager"
       name: "Tony Manzi"
       person_id: "105924"
@@ -607,6 +619,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ralph Farnworth"
       person_id: "91056"
+    - role: "General Manager"
+      name: "Frank Hopkins"
+      person_id: "35572"
+    - role: "Company Manager"
+      name: "Frank Hopkins"
+      person_id: "35572"
+    - role: "General Manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -863,28 +896,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
 | Associate Producer | Dorian Granowski, Stephen Harmon |
-| Company Manager | Frank Hopkins |
-| General Manager | Frank Hopkins, Sherman Gross |
-| General Press Representative | Merle Debuskey, Seymour Krawitz |
-| Press Representative | Ted Goldsmith |
 | Producer | Carroll Masterson, Edward Padula, Harris Masterson, Norman Twain |
-| advertising | Ingram Ash |
 | associate producer | Stephen Harmon |
-| general manager | Frank Hopkins |
-| general press representative | Seymour Krawitz |
-| press representative | Ted Goldsmith |
 | producer | Norman Twain |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Ralph Farnworth |
+| Company Manager | Frank Hopkins |
+| General Manager | Frank Hopkins, Sherman Gross |
+| General Press Representative | Merle Debuskey, Seymour Krawitz |
+| Press Representative | Ted Goldsmith |
 | Production Manager | Duane Camp |
 | Stage Manager | Tony Manzi |
+| advertising | Ingram Ash |
 | assistant stage manager | Ralph Farnworth |
+| general manager | Frank Hopkins |
+| general press representative | Seymour Krawitz |
+| press representative | Ted Goldsmith |
 | production manager | Duane Camp |
 | stage manager | Tony Manzi |
 

@@ -209,6 +209,9 @@ people:
     - role: "stage manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "press representative"
+      name: "Louise Ment"
+      person_id: "69553"
     - role: "production stage manager"
       name: "May Muth"
       person_id: "77741"
@@ -218,6 +221,12 @@ people:
     - role: "Stage Manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -374,9 +383,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Louise Weiner Ment, Samuel J Friedman |
 | Producer | Gordon Crowe |
-| press representative | Louise Ment |
 | producer | Gordon Crowe |
 | producer (in association with) | J Robert Breton |
 
@@ -384,8 +391,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Louise Weiner Ment, Samuel J Friedman |
 | Production Stage Manager | May Muth |
 | Stage Manager | Herman Magidson |
+| press representative | Louise Ment |
 | production stage manager | May Muth |
 | stage manager | Herman Magidson |
 

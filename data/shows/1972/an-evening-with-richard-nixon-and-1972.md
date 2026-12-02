@@ -292,9 +292,18 @@ people:
       name: "George Platt"
       person_id: "39251"
   crew:
+    - role: "general manager"
+      name: "Bill Liberman"
+      person_id: "11191"
+    - role: "company manager"
+      name: "G Warren McClane"
+      person_id: "37392"
     - role: "stage manager"
       name: "John Actman"
       person_id: "56735"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
     - role: "assistant stage manager"
       name: "Victor Straus"
       person_id: "107248"
@@ -304,6 +313,21 @@ people:
     - role: "Stage Manager"
       name: "John Actman"
       person_id: "56735"
+    - role: "General Manager"
+      name: "Bill Liberman"
+      person_id: "11191"
+    - role: "Company Manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -481,25 +505,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Associate Producer | George Platt |
-| Company Manager | G Warren McClane |
-| General Manager | Bill Liberman |
-| Press Representative | Samuel J Friedman |
 | Producer | Hillard Elkins |
-| advertising | Matthew Serino |
 | associate producer | George Platt |
-| company manager | G Warren McClane |
-| general manager | Bill Liberman |
 | producer | Hillard Elkins |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Victor Straus |
+| Company Manager | G Warren McClane |
+| General Manager | Bill Liberman |
+| Press Representative | Samuel J Friedman |
 | Stage Manager | John Actman |
+| advertising | Matthew Serino |
 | assistant stage manager | Victor Straus |
+| company manager | G Warren McClane |
+| general manager | Bill Liberman |
 | stage manager | John Actman |
 
 ## Orchestra

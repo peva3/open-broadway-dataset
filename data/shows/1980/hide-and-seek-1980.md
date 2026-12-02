@@ -233,18 +233,51 @@ people:
       name: "Bill McCutcheon"
       person_id: "11204"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "company manager"
+      name: "Peter H Russell"
+      person_id: "89199"
     - role: "assistant stage manager"
       name: "Robert Townsend"
       person_id: "94905"
+    - role: "casting"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
     - role: "Assistant Stage Manager"
       name: "Robert Townsend"
       person_id: "94905"
+    - role: "Casting"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Peter H Russell"
+      person_id: "89199"
+    - role: "General Press Representative"
+      name: "Hunt / Pucci Associates"
+      person_id: "pbp-huntpucciassociates"
+    - role: "Press Representative"
+      name: "Robert Larkin"
+      person_id: "94390"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -409,18 +442,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Shirley Rich |
-| Company Manager | Peter H Russell |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Hunt / Pucci Associates |
-| Press Representative | Robert Larkin |
 | Producer | Bill McCutcheon, Michael Frazier |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Shirley Rich |
-| company manager | Peter H Russell |
-| general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Bill McCutchen |
 | producer (in association with) | Susan Madden Samson |
 
@@ -428,9 +450,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Robert Townsend |
+| Casting | Shirley Rich |
+| Company Manager | Peter H Russell |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Hunt / Pucci Associates |
+| Press Representative | Robert Larkin |
 | Production Stage Manager | Frank Hartenstein |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Robert Townsend |
+| casting | Shirley Rich |
+| company manager | Peter H Russell |
+| general manager | Inc. Theatre Now |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Frank Hartenstein |
 
 ## Orchestra

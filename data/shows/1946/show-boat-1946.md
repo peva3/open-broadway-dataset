@@ -1358,6 +1358,18 @@ people:
       name: "Jerome Kern"
       person_id: "54814"
   crew:
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "press representative"
+      name: "Mary Ward"
+      person_id: "76325"
+    - role: "general press representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "general manager"
+      name: "Robert Milford"
+      person_id: "94544"
     - role: "stage manager"
       name: "William Hammerstein"
       person_id: "110796"
@@ -1373,6 +1385,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Paul Shiers"
       person_id: "87982"
+    - role: "General Manager"
+      name: "Robert Milford"
+      person_id: "94544"
+    - role: "General Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Press Representative"
+      name: "Mary Ward"
+      person_id: "76325"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1772,24 +1796,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| General Manager | Robert Milford |
-| General Press Representative | Michel Mok |
-| Press Representative | Mary Ward |
 | Producer | Jerome Kern, Oscar Hammerstein II |
-| advertising | Lawrence Weiner |
-| general manager | Robert Milford |
-| general press representative | Michel Mok |
-| press representative | Mary Ward |
 | producer | Jerome Kern |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Paul Shiers, William Torpey |
+| General Manager | Robert Milford |
+| General Press Representative | Michel Mok |
+| Press Representative | Mary Ward |
 | Stage Manager | William Hammerstein |
+| advertising | Lawrence Weiner |
 | assistant stage manager | William Torpey |
+| general manager | Robert Milford |
+| general press representative | Michel Mok |
+| press representative | Mary Ward |
 | stage manager | William Hammerstein |
 
 ## Orchestra

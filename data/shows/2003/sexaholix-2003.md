@@ -83,12 +83,39 @@ people:
     - role: "production stage manager"
       name: "Arabella Powell"
       person_id: "6431"
+    - role: "advertising"
+      name: "Jim Weiner"
+      person_id: "55588"
+    - role: "marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
     - role: "Production Stage Manager"
       name: "Arabella Powell"
       person_id: "6431"
     - role: "Stage Manager"
       name: "Arabella Powell"
       person_id: "6431"
+    - role: "General Manager"
+      name: "Paul Morer"
+      person_id: "87851"
+    - role: "Company Manager"
+      name: "Jill Bowman"
+      person_id: "55369"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
+    - role: "Advertising"
+      name: "Jim Weiner"
+      person_id: "55588"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -234,23 +261,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Jim Weiner, Lawrence Weiner And Associates |
-| Company Manager | Jill Bowman |
-| General Manager | Paul Morer |
-| General Press Representative | Bill Evans &amp; Associates |
-| Marketing | The Karpel Group |
-| Press Representative | Jim Randolph |
 | Producer | Tate Entertainment Group |
-| advertising | Jim Weiner |
-| marketing | The Karpel Group |
 | producer | Tate Entertainment Group |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jim Weiner, Lawrence Weiner And Associates |
+| Company Manager | Jill Bowman |
+| General Manager | Paul Morer |
+| General Press Representative | Bill Evans &amp; Associates |
+| Marketing | The Karpel Group |
+| Press Representative | Jim Randolph |
 | Production Stage Manager | Arabella Powell |
 | Stage Manager | Arabella Powell |
+| advertising | Jim Weiner |
+| marketing | The Karpel Group |
 | production stage manager | Arabella Powell |
 
 ## Orchestra

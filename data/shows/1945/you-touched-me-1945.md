@@ -119,12 +119,33 @@ people:
     - role: "assistant stage manager"
       name: "James McMahon"
       person_id: "51903"
+    - role: "press representative"
+      name: "Lorella Val Mery"
+      person_id: "68534"
+    - role: "general manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
+    - role: "company manager"
+      name: "William Tisdale"
+      person_id: "111605"
     - role: "Stage Manager"
       name: "Freeman Hammond"
       person_id: "37135"
     - role: "Assistant Stage Manager"
       name: "James McMahon"
       person_id: "51903"
+    - role: "General Manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
+    - role: "Company Manager"
+      name: "William G Tisdale"
+      person_id: "110655"
+    - role: "Press Representative"
+      name: "Frances Robinson"
+      person_id: "34801"
+    - role: "Press Representative"
+      name: "Lorella Val Mery"
+      person_id: "68534"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -253,13 +274,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William G Tisdale |
-| General Manager | Stanley Gilkey |
-| Press Representative | Frances Robinson, Lorella Val Mery |
 | Producer | Guthrie McClintic, Lee Shubert |
-| company manager | William Tisdale |
-| general manager | Stanley Gilkey |
-| press representative | Lorella Val Mery |
 | producer | Guthrie McClintic |
 | producer (in association with) | Lee Shubert |
 
@@ -268,8 +283,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | James McMahon |
+| Company Manager | William G Tisdale |
+| General Manager | Stanley Gilkey |
+| Press Representative | Frances Robinson, Lorella Val Mery |
 | Stage Manager | Freeman Hammond |
 | assistant stage manager | James McMahon |
+| company manager | William Tisdale |
+| general manager | Stanley Gilkey |
+| press representative | Lorella Val Mery |
 | stage manager | Freeman Hammond |
 
 ## Orchestra

@@ -335,18 +335,54 @@ people:
       name: "Edgar Bronfman Jr."
       person_id: "26882"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "D W Koehler"
       person_id: "20376"
     - role: "stage manager"
       name: "Frank di Filia"
       person_id: "36119"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "company manager"
+      name: "Nancy Simmons"
+      person_id: "83590"
+    - role: "casting"
+      name: "Scott Rudin"
+      person_id: "99051"
     - role: "Stage Manager"
       name: "D W Koehler"
       person_id: "20376"
     - role: "Stage Manager"
       name: "Frank di Filia"
       person_id: "36119"
+    - role: "Casting"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Company Manager"
+      name: "Nancy Simmons"
+      person_id: "83590"
+    - role: "General Press Representative"
+      name: "Hunt / Pucci Associates"
+      person_id: "pbp-huntpucciassociates"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -512,24 +548,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner |
-| Casting | Scott Rudin |
-| Company Manager | Nancy Simmons |
-| General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | Hunt / Pucci Associates |
 | Producer | Edgar Bronfman Jr., Stuart Ostrow |
-| advertising | Jon Wilner |
-| casting | Scott Rudin |
-| company manager | Nancy Simmons |
-| general manager | Joseph Harris |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Stuart Ostrow |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Casting | Scott Rudin |
+| Company Manager | Nancy Simmons |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Hunt / Pucci Associates |
 | Stage Manager | D W Koehler, Frank di Filia |
+| advertising | Jon Wilner |
+| casting | Scott Rudin |
+| company manager | Nancy Simmons |
+| general manager | Joseph Harris |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | D W Koehler |
 | stage manager | Frank di Filia |
 

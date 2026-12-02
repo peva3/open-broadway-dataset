@@ -359,21 +359,63 @@ people:
       name: "TBS Services, Inc."
       person_id: "pbp-tbsservicesinc"
   crew:
+    - role: "general manager"
+      name: "Alan Williams"
+      person_id: "1963"
+    - role: "marketing"
+      name: "Allied Live"
+      person_id: "3854"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "assistant stage manager"
       name: "Carolyn Kelson"
       person_id: "15026"
+    - role: "company manager"
+      name: "Jolie Gabler"
+      person_id: "59002"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "production stage manager"
       name: "Robert Witherow"
       person_id: "95008"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "Robert Witherow"
       person_id: "95008"
     - role: "Assistant Stage Manager"
       name: "Carolyn Kelson"
       person_id: "15026"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Company Manager"
+      name: "Jolie Gabler"
+      person_id: "59002"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Marketing"
+      name: "Allied Live"
+      person_id: "3854"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Assistant Stage Manager"
       name: "Erik Hayden"
       person_id: "31341"
@@ -1033,22 +1075,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer for Broadway Across America | Jennifer Costello, Sara Skolnick |
-| Casting | Telsey + Company |
-| Company Manager | Jolie Gabler |
-| General Press Representative | Aperture Public Relations |
 | Japan Consulting Producer | TBS Services, Inc. |
-| Marketing | Allied Live |
-| Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass |
 | Producer | American Pop Anthology, Broadway+Across+America, James L Nederlander, John Cossette Productions, Relevant Theatricals |
 | UK Consulting Producers | Michael McCabeJoseph Smith |
-| advertising | Inc. Spotco |
-| casting | Telsey + Company |
-| company manager | Jolie Gabler |
-| general manager | Alan Williams |
-| general press representative | Boneau  Bryan Brown |
-| marketing | Allied Live |
 | producer | Relevant Theatricals |
 | producer (developer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1057,9 +1087,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Carolyn Kelson, Erik Hayden |
+| Casting | Telsey + Company |
+| Company Manager | Jolie Gabler |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Allied Live |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass |
 | Production Stage Manager | Robert Witherow |
+| advertising | Inc. Spotco |
 | assistant stage manager | Carolyn Kelson |
+| casting | Telsey + Company |
+| company manager | Jolie Gabler |
+| general manager | Alan Williams |
+| general press representative | Boneau  Bryan Brown |
+| marketing | Allied Live |
 | production manager | Juniper Street Productions |
 | production stage manager | Robert Witherow |
 

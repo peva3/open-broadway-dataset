@@ -322,12 +322,24 @@ people:
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
   crew:
+    - role: "press representative"
+      name: "Louise Weiner"
+      person_id: "69655"
     - role: "production stage manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
     - role: "Production Stage Manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
+    - role: "Press Representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "Press Representative"
+      name: "Louise Weiner"
+      person_id: "69655"
+    - role: "Press Representative"
+      name: "Howard Haines"
+      person_id: "47424"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -497,16 +509,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Howard Haines, John Springer Associates, Louise Weiner |
 | Producer | Alfred De Liagre, Jr., The American National Theatre and Academy |
-| press representative | Louise Weiner |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Howard Haines, John Springer Associates, Louise Weiner |
 | Production Stage Manager | Nicholas Russiyan |
+| press representative | Louise Weiner |
 | production stage manager | Nicholas Russiyan |
 
 ## Orchestra

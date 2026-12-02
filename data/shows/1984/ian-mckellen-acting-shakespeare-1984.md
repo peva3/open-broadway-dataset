@@ -69,12 +69,30 @@ people:
       name: "Rebecca Kuehn"
       person_id: "pbp-rebeccakuehn"
   crew:
+    - role: "general press representative"
+      name: "Arthur Cantor Associates"
+      person_id: "6902"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "General Manager"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "Company Manager"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "General Press Representative"
+      name: "Arthur Cantor Associates"
+      person_id: "6902"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -228,22 +246,22 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Harvey Elliott |
-| Company Manager | Harvey Elliott |
-| General Manager | Harvey Elliott |
-| General Press Representative | Arthur Cantor Associates |
 | Producer | Arthur Cantor, Bonnie Nelson Schwartz, Rebecca Kuehn |
-| advertising | Ash  LeDonne |
 | associate producer | Harvey Elliott |
-| general press representative | Arthur Cantor Associates |
 | producer | Bonnie Nelson Schwartz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Company Manager | Harvey Elliott |
+| General Manager | Harvey Elliott |
+| General Press Representative | Arthur Cantor Associates |
 | Stage Manager | Mitchell Erickson |
+| advertising | Ash  LeDonne |
+| general press representative | Arthur Cantor Associates |
 | stage manager | Mitchell Erickson |
 
 ## Orchestra

@@ -952,6 +952,15 @@ people:
       name: "Clear Channel Entertainment"
       person_id: "18943"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "production stage manager"
       name: "Bonnie L Becker"
       person_id: "12426"
@@ -961,6 +970,18 @@ people:
     - role: "assistant stage manager"
       name: "Charles Underhill"
       person_id: "17069"
+    - role: "assistant company manager"
+      name: "Dean Strober"
+      person_id: "22596"
+    - role: "casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "company manager"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "production manager"
       name: "Theatresmith Inc"
       person_id: "103998"
@@ -976,9 +997,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Charles Underhill"
       person_id: "17069"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "Company Manager"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Associate Company Manager"
+      name: "Dean Strober"
+      person_id: "22596"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Charlene Speyerer"
       person_id: "15846"
+    - role: "Company Manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "Associate Company Manager"
+      name: "Seth Marquette"
+      person_id: "99343"
   orchestra:
     - instrument: "Piano"
       performer: "Lawrence Goldberg"
@@ -2605,26 +2662,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Dean Strober, Seth Marquette |
 | Associate Producer | Clear Channel Entertainment, Kristin Caskey, Mike Isaacson |
-| Casting | Jim Carnahan |
-| Company Manager | Jim Brandeberry, Ken Davenport |
-| General Manager | Nina Lannan Associates |
-| General Press Representative | Barlow Hartman |
-| Marketing | TMG - The Marketing Group |
 | Original Producer | LaJolla Playhouse |
-| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
 | Producer | Dori Berinstein, Dramatic Forces, Fox Theatricals, Hal Luftig, Independent Presenters Network, James L Nederlander, Jennifer Manocherian, John York Noble, Libby Adler Mages, Mari Glick, Michael Leavitt, Stewart F Lane, Whoopi Goldberg |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Dean Strober |
 | assistant to the producer | Bonnie Comley |
 | associate producer | Mike Isaacson |
-| casting | Jim Carnahan |
-| company manager | Ken Davenport |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Barlow Hartman Public Relations |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Fox Theatricals |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -2632,11 +2674,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Charles Underhill |
+| Associate Company Manager | Dean Strober, Seth Marquette |
+| Casting | Jim Carnahan |
+| Company Manager | Jim Brandeberry, Ken Davenport |
+| General Manager | Nina Lannan Associates |
+| General Press Representative | Barlow Hartman |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Manager | Smitty/Theatersmith, Inc. |
 | Production Stage Manager | Bonnie L Becker |
 | Stage Manager | Charlene Speyerer, Pat Sosnow |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Dean Strober |
 | assistant stage manager | Charles Underhill |
+| casting | Jim Carnahan |
+| company manager | Ken Davenport |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Barlow Hartman Public Relations |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Theatresmith Inc |
 | production stage manager | Bonnie L Becker |
 | stage manager | Charlene Speyerer |

@@ -587,6 +587,15 @@ people:
       name: "Jack Schlissel"
       person_id: "50635"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Bud Westman"
+      person_id: "13392"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "production stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
@@ -596,6 +605,9 @@ people:
     - role: "stage manager"
       name: "Tony Manzi"
       person_id: "105924"
+    - role: "Casting"
+      name: "Lucia Victor"
+      person_id: "69772"
     - role: "Production Stage Manager"
       name: "Marnel Sumner"
       person_id: "74908"
@@ -605,6 +617,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Pat Trott"
       person_id: "86876"
+    - role: "Casting"
+      name: "Howard Feuer"
+      person_id: "47405"
+    - role: "Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "Press Representative"
+      name: "Bud Westman"
+      person_id: "13392"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -856,15 +883,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Associate Producer | Jack Schlissel |
-| Casting | Howard Feuer, Lucia Victor |
-| Press Representative | Bud Westman, Joshua Ellis |
 | Producer | David Merrick |
-| advertising | Fred Golden |
 | associate producer | Jack Schlissel |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Bud Westman |
 | producer | David Merrick |
 | producer (in association with) | Edwin H Morris |
 
@@ -872,10 +893,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Pat Trott |
+| Casting | Howard Feuer, Lucia Victor |
+| Press Representative | Bud Westman, Joshua Ellis |
 | Production Stage Manager | Marnel Sumner |
 | Stage Manager | Tony Manzi |
+| advertising | Fred Golden |
 | assistant stage manager | Pat Trott |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Bud Westman |
 | production stage manager | Marnel Sumner |
 | stage manager | Tony Manzi |
 

@@ -140,9 +140,21 @@ people:
       name: "John C Wilson"
       person_id: "57054"
   crew:
+    - role: "company manager"
+      name: "James Miller"
+      person_id: "51920"
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "general press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "general manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "business manager"
+      name: "Peter Davis"
+      person_id: "89097"
     - role: "assistant stage manager"
       name: "Rhoderick Walker"
       person_id: "92391"
@@ -152,6 +164,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rhoderick Walker"
       person_id: "92391"
+    - role: "General Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Business Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Associate Business Manager"
+      name: "Sara Greenspan"
+      person_id: "pbp-saragreenspan"
+    - role: "Company Manager"
+      name: "James Miller"
+      person_id: "51920"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -293,17 +323,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Business Manager | Sara Greenspan |
-| Business Manager | Peter Davis |
-| Company Manager | James Miller |
-| General Manager | Peter Davis |
-| General Press Representative | Nat N Dorfman |
-| Press Representative | Irvin Dorfman |
 | Producer | John C Wilson, The Theatre Guild |
-| business manager | Peter Davis |
-| company manager | James Miller |
-| general manager | Peter Davis |
-| general press representative | Nat Dorfman |
 | producer | John C Wilson |
 
 ## Stage Crew
@@ -311,8 +331,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Rhoderick Walker |
+| Associate Business Manager | Sara Greenspan |
+| Business Manager | Peter Davis |
+| Company Manager | James Miller |
+| General Manager | Peter Davis |
+| General Press Representative | Nat N Dorfman |
+| Press Representative | Irvin Dorfman |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Rhoderick Walker |
+| business manager | Peter Davis |
+| company manager | James Miller |
+| general manager | Peter Davis |
+| general press representative | Nat Dorfman |
 | stage manager | Karl Nielsen |
 
 ## Orchestra

@@ -308,9 +308,18 @@ people:
       name: "Meyer Ackerman"
       person_id: "78361"
   crew:
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "company manager"
+      name: "Matt Rimmer"
+      person_id: "76620"
     - role: "stage manager"
       name: "William Gilinsky"
       person_id: "110679"
@@ -320,6 +329,33 @@ people:
     - role: "Stage Manager"
       name: "William Gilinsky"
       person_id: "110679"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "Casting"
+      name: "Howard Meltzer"
+      person_id: "pbp-howardmeltzer"
+    - role: "General Manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "Company Manager"
+      name: "Matthew Rimmer"
+      person_id: "pbp-matthewrimmer"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Matthew Brookshire"
+      person_id: "76669"
+    - role: "Press Representative"
+      name: "Brett Kristofferson"
+      person_id: "pbp-brettkristofferson"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -539,25 +575,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
 | Associate Producer | Meyer Ackerman |
-| Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
-| Company Manager | Matthew Rimmer |
-| General Manager | 321 Theatrical Management |
-| Press Representative | Brett Kristofferson, Jeffrey Richards Associates, Matthew Brookshire |
 | Producer | Darren Bagert, Hal Luftig, Jon B Platt, Julian Schlossberg, Maidstone Productions, Mark S. Golub &amp; David S. Golub, Ted Tulchin |
 | associate producer | Meyer Ackerman |
-| casting | Amy Schecter |
-| company manager | Matt Rimmer |
-| press representative | Jeffrey Richards Associates |
 | producer | Ted Tulchin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
+| Company Manager | Matthew Rimmer |
+| General Manager | 321 Theatrical Management |
+| Press Representative | Brett Kristofferson, Jeffrey Richards Associates, Matthew Brookshire |
 | Production Stage Manager | Jane Grey-Jones |
 | Stage Manager | William Gilinsky |
+| casting | Amy Schecter |
+| company manager | Matt Rimmer |
+| press representative | Jeffrey Richards Associates |
 | production stage manager | Jane Grey |
 | stage manager | William Gilinsky |
 

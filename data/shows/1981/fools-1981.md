@@ -199,15 +199,30 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "associate general manager"
+      name: "Bruce Birkenhead"
+      person_id: "13127"
     - role: "stage manager"
       name: "Cathy B Blaser"
       person_id: "15512"
     - role: "assistant stage manager"
       name: "Jeff Abbott"
       person_id: "54135"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
     - role: "production stage manager"
       name: "Martin Herzer"
       person_id: "75273"
+    - role: "casting"
+      name: "TNI Casting"
+      person_id: "102898"
     - role: "Production Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
@@ -217,6 +232,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jeff Abbott"
       person_id: "54135"
+    - role: "Casting"
+      name: "TNI Casting"
+      person_id: "102898"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Associate General Manager"
+      name: "Bruce Birkenhead"
+      person_id: "13127"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -385,27 +415,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Associate General Manager | Bruce Birkenhead |
-| Casting | TNI Casting |
-| General Manager | Jose Véga |
-| General Press Representative | Bill Evans &amp; Associates |
 | Producer | Emanuel Azenberg |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| associate general manager | Bruce Birkenhead |
-| casting | TNI Casting |
-| general manager | Jose Véga |
-| general press representative | Bill Evans +Associates |
 | producer | Emanuel Azenberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Jeff Abbott |
+| Associate General Manager | Bruce Birkenhead |
+| Casting | TNI Casting |
+| General Manager | Jose Véga |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Martin Herzer |
 | Stage Manager | Cathy B Blaser |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jeff Abbott |
+| associate general manager | Bruce Birkenhead |
+| casting | TNI Casting |
+| general manager | Jose Véga |
+| general press representative | Bill Evans +Associates |
 | production stage manager | Martin Herzer |
 | stage manager | Cathy B Blaser |
 

@@ -418,15 +418,30 @@ people:
       name: "Joseph Verner Reed"
       person_id: "60079"
   crew:
+    - role: "general manager"
+      name: "Berenice Weiler"
+      person_id: "9529"
+    - role: "press associate"
+      name: "Ellen Levene"
+      person_id: "29959"
     - role: "stage manager"
       name: "Nikos Kafkalis"
       person_id: "84878"
+    - role: "Press Associate"
+      name: "Ellen Levene"
+      person_id: "29959"
     - role: "Stage Manager"
       name: "Nikos Kafkalis"
       person_id: "84878"
     - role: "Stage Manager"
       name: "Lo Hardin"
       person_id: "68270"
+    - role: "General Manager"
+      name: "Berenice Weiler"
+      person_id: "9529"
+    - role: "Press Associate"
+      name: "Reginald Denenholz"
+      person_id: "92034"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -612,12 +627,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joseph Verner Reed |
-| General Manager | Berenice Weiler |
 | Managing Producer | Berenice Weiler |
-| Press Associate | Ellen Levene, Reginald Denenholz |
 | executive producer | Joseph Verner Reed |
-| general manager | Berenice Weiler |
-| press associate | Ellen Levene |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -625,7 +636,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Berenice Weiler |
+| Press Associate | Ellen Levene, Reginald Denenholz |
 | Stage Manager | Lo Hardin, Nikos Kafkalis |
+| general manager | Berenice Weiler |
+| press associate | Ellen Levene |
 | stage manager | Nikos Kafkalis |
 
 ## Orchestra

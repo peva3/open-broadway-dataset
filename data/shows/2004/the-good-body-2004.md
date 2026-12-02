@@ -151,12 +151,54 @@ people:
     - role: "stage manager"
       name: "Elisa Guthertz"
       person_id: "29382"
+    - role: "company manager"
+      name: "Julie Crosby"
+      person_id: "61159"
+    - role: "general manager"
+      name: "Leve Productions"
+      person_id: "66908"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "marketing"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Stage Manager"
       name: "Arabella Powell"
       person_id: "6431"
     - role: "Assistant Stage Manager"
       name: "Elisa Guthertz"
       person_id: "29382"
+    - role: "General Manager"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Marketing"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "General Manager"
+      name: "Leve Productions"
+      person_id: "66908"
+    - role: "Company Manager"
+      name: "Julie Crosby"
+      person_id: "61159"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -337,20 +379,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Allison Prouty, Clint Bond Jr., Edward J Nelson, Laura Wagner |
-| Company Manager | Julie Crosby |
-| General Manager | Leve Productions, The Araca Group |
-| General Press Representative | The Publicity Office |
-| Marketing | The Araca Group |
-| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski |
 | Producer | East of Doheny, Harriet Newman Leve, The Araca Group |
-| advertising | Inc. Spotco |
 | associate producer | Laura Wagner |
-| company manager | Julie Crosby |
-| general manager | Leve Productions |
-| marketing | The Araca Group |
-| press representative | The Publicity Office |
 | producer | Harriet Newman Leve |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -358,8 +389,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Elisa Guthertz |
+| Company Manager | Julie Crosby |
+| General Manager | Leve Productions, The Araca Group |
+| General Press Representative | The Publicity Office |
+| Marketing | The Araca Group |
+| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski |
 | Production Stage Manager | Arabella Powell |
+| advertising | Inc. Spotco |
+| company manager | Julie Crosby |
+| general manager | Leve Productions |
+| marketing | The Araca Group |
+| press representative | The Publicity Office |
 | production stage manager | Arabella Powell |
 | stage manager | Elisa Guthertz |
 

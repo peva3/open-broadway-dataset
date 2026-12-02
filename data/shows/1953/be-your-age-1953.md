@@ -204,12 +204,24 @@ people:
     - role: "stage manager"
       name: "Gerald O'Brien"
       person_id: "39920"
+    - role: "press representative"
+      name: "Lenny Traube"
+      person_id: "65982"
+    - role: "general manager"
+      name: "Philip Adler"
+      person_id: "89649"
     - role: "Stage Manager"
       name: "Gerald O'Brien"
       person_id: "39920"
     - role: "Assistant Stage Manager"
       name: "Bill Story"
       person_id: "11294"
+    - role: "General Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Press Representative"
+      name: "Lenny Traube"
+      person_id: "65982"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -357,12 +369,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Philip Adler |
-| Press Representative | Lenny Traube |
 | Producer | Alexander H Cohen, Joseph Kipness |
 | assistant to the producers | Clayre Ribner |
-| general manager | Philip Adler |
-| press representative | Lenny Traube |
 | producer | Joseph Kipness |
 | producer (in association with) | Morris K Bauer |
 
@@ -371,8 +379,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bill Story |
+| General Manager | Philip Adler |
+| Press Representative | Lenny Traube |
 | Stage Manager | Gerald O'Brien |
 | assistant stage manager | Bill Story |
+| general manager | Philip Adler |
+| press representative | Lenny Traube |
 | stage manager | Gerald O'Brien |
 
 ## Orchestra

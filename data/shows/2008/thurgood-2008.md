@@ -193,9 +193,18 @@ people:
       name: "Amy Nederlander"
       person_id: "pbp-amynederlander"
   crew:
+    - role: "general manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "advertising"
+      name: "Barbara Eliran"
+      person_id: "8205"
     - role: "stage manager"
       name: "Bernita Robinson"
       person_id: "9805"
+    - role: "company manager"
+      name: "Dwayne Mann"
+      person_id: "25962"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -211,6 +220,33 @@ people:
     - role: "Stage Manager"
       name: "Bernita Robinson"
       person_id: "9805"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Company Manager"
+      name: "Dwayne Mann"
+      person_id: "25962"
+    - role: "General Press Representative"
+      name: "Fifteen Minutes Public Relations"
+      person_id: "pbp-fifteenminutespublicrelations"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Cory Martin"
+      person_id: "pbp-corymartin"
+    - role: "Press Representative"
+      name: "Clifton Guterman"
+      person_id: "pbp-cliftonguterman"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -520,16 +556,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Company Manager | Dwayne Mann |
-| General Manager | Alan Wasser, Allan Williams |
-| General Press Representative | Fifteen Minutes Public Relations |
-| Marketing | Type A Marketing |
-| Press Representative | Clifton Guterman, Cory Martin, Pete Sanders |
 | Producer | Amy Nederlander, Bill Rollnick, Daryl Roth, Debra Black, Eric Falkenstein, JAM Theatricals, James D'Orta, Jamie deRoy, Lawrence Horowitz, Matt Murphy, Max OnStage, Nancy Ellison Rollnick, Roy Furman, The Shubert Organization, Vernon Jordan |
-| advertising | Barbara Eliran |
-| company manager | Dwayne Mann |
-| general manager | Allan Williams |
 | producer | JAM Theatricals |
 | producer (in association with) | Ostar Productions |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -538,9 +565,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Dwayne Mann |
+| General Manager | Alan Wasser, Allan Williams |
+| General Press Representative | Fifteen Minutes Public Relations |
+| Marketing | Type A Marketing |
+| Press Representative | Clifton Guterman, Cory Martin, Pete Sanders |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Marti McIntosh |
 | Stage Manager | Bernita Robinson |
+| advertising | Barbara Eliran |
+| company manager | Dwayne Mann |
+| general manager | Allan Williams |
 | production manager | Juniper Street Productions |
 | production stage manager | Marti McIntosh |
 | stage manager | Bernita Robinson |

@@ -52,12 +52,24 @@ people:
       name: "S Hurok"
       person_id: "97617"
   crew:
+    - role: "press representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
     - role: "stage manager"
       name: "Robert Abbot"
       person_id: "93673"
     - role: "Stage Manager"
       name: "Robert Abbot"
       person_id: "93673"
+    - role: "Company Manager"
+      name: "Robert Hector"
+      person_id: "94233"
+    - role: "Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
+    - role: "Press Representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -191,10 +203,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Robert Hector |
-| Press Representative | Martin Feinstein, Michael Sweeley |
 | Producer | S Hurok |
-| press representative | Martin Feinstein |
 | producer | S Hurok |
 | producer (in association with) | Roger L Stevens |
 
@@ -202,7 +211,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Robert Hector |
+| Press Representative | Martin Feinstein, Michael Sweeley |
 | Stage Manager | Robert Abbot |
+| press representative | Martin Feinstein |
 | stage manager | Robert Abbot |
 
 ## Orchestra

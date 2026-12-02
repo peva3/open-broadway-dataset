@@ -118,9 +118,21 @@ people:
     - role: "stage manager"
       name: "Edward P Dimond"
       person_id: "28188"
+    - role: "press representative"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - role: "company manager"
+      name: "William Tisdale"
+      person_id: "111605"
     - role: "Stage Manager"
       name: "Edward P Dimond"
       person_id: "28188"
+    - role: "Company Manager"
+      name: "William G Tisdale"
+      person_id: "110655"
+    - role: "Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -252,18 +264,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William G Tisdale |
-| Press Representative | Willard Keefe |
 | Producer | John C Wilson, Katharine Cornell |
-| company manager | William Tisdale |
-| press representative | Willard Keefe |
 | producer | John C Wilson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William G Tisdale |
+| Press Representative | Willard Keefe |
 | Stage Manager | Edward P Dimond |
+| company manager | William Tisdale |
+| press representative | Willard Keefe |
 | stage manager | Edward P Dimond |
 
 ## Orchestra

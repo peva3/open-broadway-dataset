@@ -598,6 +598,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Company Manager"
+      name: "Doug Gaeta"
+      person_id: "25579"
+    - role: "Associate Company Manager"
+      name: "Roseanna Sharrow"
+      person_id: "pbp-roseannasharrow"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "General Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "General Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Ryan Hallett"
+      person_id: "pbp-ryanhallett"
+    - role: "Press Representative"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "Website Design/Online Marketing Strategy"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Piano"
       performer: "Jason Howland"
@@ -1069,24 +1099,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Assistant Producer | Michael Crea |
-| Associate Company Manager | Roseanna Sharrow |
-| Casting | Telsey + Company |
-| Company Manager | Doug Gaeta |
-| General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
-| Press Representative | Elon Rutberg, Ryan Hallett |
 | Producer | Albert Podell, Barry &amp; Carole Kaye, Barry Satchwell Smith, Bazinet &amp; Company, Bernard Abrams, Brisa Trinchero, Corey Brunish, Dale Badway, Howard Caplan, Howard Kagan, Jeffrey Richards, Jeremy Scott Blaustein, Jerry Frankel, Kathleen Raitt, Ken Mahoney, Michael A. Alden, Michael Jenkins, Michael Speyer, Nederlander Presentations Inc, Patty Baker, Terry Schnuck, The Broadway Consortium, UniteUs Entertainment |
-| Website Design/Online Marketing Strategy | Situation Interactive |
 | producer | Irving Welzer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Jason Brouillard |
+| Associate Company Manager | Roseanna Sharrow |
+| Casting | Telsey + Company |
+| Company Manager | Doug Gaeta |
+| General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
+| Press Representative | Elon Rutberg, Ryan Hallett |
 | Production Stage Manager | Paul J Smith |
 | Stage Manager | Megan Schneid |
+| Website Design/Online Marketing Strategy | Situation Interactive |
 
 ## Orchestra
 

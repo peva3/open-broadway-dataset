@@ -130,6 +130,9 @@ people:
     - role: "production stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "stage manager"
       name: "Robert Hewitt"
       person_id: "94243"
@@ -139,6 +142,15 @@ people:
     - role: "Stage Manager"
       name: "Robert Hewitt"
       person_id: "94243"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Press Representative"
+      name: "Ruth Cage"
+      person_id: "97082"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -269,17 +281,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Frank Goodman, Martin Shwartz, Ruth Cage |
 | Producer | Theodore R Brauer |
-| press representative | Martin Shwartz |
 | producer | Theodore R Brauer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Frank Goodman, Martin Shwartz, Ruth Cage |
 | Production Stage Manager | Harry Young |
 | Stage Manager | Robert Hewitt |
+| press representative | Martin Shwartz |
 | production stage manager | Harry Young |
 | stage manager | Robert Hewitt |
 

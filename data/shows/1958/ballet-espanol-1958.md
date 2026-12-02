@@ -257,12 +257,27 @@ people:
       name: "S Hurok"
       person_id: "97617"
   crew:
+    - role: "company manager"
+      name: "Alfred Fischer"
+      person_id: "2930"
     - role: "stage manager"
       name: "George Bardyguine"
       person_id: "38342"
+    - role: "press representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
     - role: "Stage Manager"
       name: "George Bardyguine"
       person_id: "38342"
+    - role: "Company Manager"
+      name: "Alfred Fischer"
+      person_id: "2930"
+    - role: "Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
+    - role: "Press Representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
   orchestra:
     - instrument: "guitarist"
       performer: "Felix De Utrera"
@@ -416,18 +431,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Alfred Fischer |
-| Press Representative | Martin Feinstein, Michael Sweeley |
 | Producer | S Hurok |
-| company manager | Alfred Fischer |
-| press representative | Michael Sweeley |
 | producer | S Hurok |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Alfred Fischer |
+| Press Representative | Martin Feinstein, Michael Sweeley |
 | Stage Manager | George Bardyguine |
+| company manager | Alfred Fischer |
+| press representative | Michael Sweeley |
 | stage manager | George Bardyguine |
 
 ## Orchestra

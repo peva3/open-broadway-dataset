@@ -140,12 +140,18 @@ people:
       name: "K. G. Prods Ltd."
       person_id: "pbp-kgprodsltd"
   crew:
+    - role: "press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "production stage manager"
       name: "Robert LoBianco"
       person_id: "94434"
     - role: "Production Stage Manager"
       name: "Robert LoBianco"
       person_id: "94434"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -287,9 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Max Eisen |
 | Producer | K. G. Prods Ltd. |
-| press representative | Max Eisen |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Mark Segal |
 
@@ -297,7 +301,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Max Eisen |
 | Production Stage Manager | Robert LoBianco |
+| press representative | Max Eisen |
 | production stage manager | Robert LoBianco |
 
 ## Orchestra

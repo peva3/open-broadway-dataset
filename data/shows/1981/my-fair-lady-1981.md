@@ -716,12 +716,33 @@ people:
       name: "Dome Productions"
       person_id: "pbp-domeproductions"
   crew:
+    - role: "general manager"
+      name: "Arthur Anagnostou"
+      person_id: "6820"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
     - role: "stage manager"
       name: "Jack Welles"
       person_id: "50740"
+    - role: "assistant company manager"
+      name: "Kathryn Frawley"
+      person_id: "62618"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "company manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "press representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
     - role: "assistant stage manager"
       name: "Paul Schneeberger"
       person_id: "87973"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Stage Manager"
       name: "Jack Welles"
       person_id: "50740"
@@ -734,6 +755,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Scott Harris"
       person_id: "98989"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Arthur Anagnostou"
+      person_id: "6820"
+    - role: "Company Manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "Assistant Company Manager"
+      name: "Kathryn Frawley"
+      person_id: "62618"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -981,33 +1026,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Assistant Company Manager | Kathryn Frawley |
 | Associate Producer | Dome Productions |
-| Casting | Barry Moss, Julie Hughes |
-| Company Manager | Martin Cohen |
-| General Manager | Arthur Anagnostou |
-| General Press Representative | Seymour Krawitz |
-| Press Representative | Patricia Krawitz |
 | Producer | Don Gregory, Mike Merrick |
-| advertising | Lawrence Weiner And Associates |
-| assistant company manager | Kathryn Frawley |
 | assistant to the producer | Ruthann M Barshop |
 | associate producer | Dome  Cutler Herman |
-| casting | Barry Moss |
-| company manager | Martin Cohen |
-| general manager | Arthur Anagnostou |
-| general press representative | Seymour Krawitz |
-| press representative | Patricia McLean Krawitz |
 | producer | Mike Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Assistant Company Manager | Kathryn Frawley |
 | Assistant Stage Manager | Paul Schneeberger, Scott Harris |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Martin Cohen |
+| General Manager | Arthur Anagnostou |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Patricia Krawitz |
 | Stage Manager | Jack Welles, William Weaver |
+| advertising | Lawrence Weiner And Associates |
+| assistant company manager | Kathryn Frawley |
 | assistant stage manager | Paul Schneeberger |
+| casting | Barry Moss |
+| company manager | Martin Cohen |
+| general manager | Arthur Anagnostou |
+| general press representative | Seymour Krawitz |
+| press representative | Patricia McLean Krawitz |
 | stage manager | Jack Welles |
 
 ## Orchestra

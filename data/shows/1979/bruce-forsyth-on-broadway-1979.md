@@ -71,12 +71,39 @@ people:
       name: "Music Fair Productions, Inc."
       person_id: "pbp-musicfairproductionsinc"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "stage manager"
       name: "Ian Wilson"
       person_id: "47970"
+    - role: "general press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "press representative"
+      name: "Rima Corben"
+      person_id: "93414"
+    - role: "general manager"
+      name: "Stephen H Arnold"
+      person_id: "101284"
     - role: "Stage Manager"
       name: "Ian Wilson"
       person_id: "47970"
+    - role: "General Manager"
+      name: "Stephen H Arnold"
+      person_id: "101284"
+    - role: "General Press Representative"
+      name: "Solters &amp; Roskin, Inc."
+      person_id: "pbp-soltersamproskininc"
+    - role: "General Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "Press Representative"
+      name: "Rima Corben"
+      person_id: "93414"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -199,22 +226,22 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| General Manager | Stephen H Arnold |
-| General Press Representative | Milly Schoenbaum, Solters &amp; Roskin, Inc. |
-| Press Representative | Rima Corben |
 | Producer | Lee Guber, Music Fair Productions, Inc., Shelly Gross |
-| advertising | Ash  LeDonne |
-| general manager | Stephen H Arnold |
-| general press representative | Milly Schoenbaum |
-| press representative | Rima Corben |
 | producer | Lee Guber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| General Manager | Stephen H Arnold |
+| General Press Representative | Milly Schoenbaum, Solters &amp; Roskin, Inc. |
+| Press Representative | Rima Corben |
 | Stage Manager | Ian Wilson |
+| advertising | Ash  LeDonne |
+| general manager | Stephen H Arnold |
+| general press representative | Milly Schoenbaum |
+| press representative | Rima Corben |
 | stage manager | Ian Wilson |
 
 ## Orchestra

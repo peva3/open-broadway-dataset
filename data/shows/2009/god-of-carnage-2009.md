@@ -256,12 +256,27 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "general manager"
+      name: "\"ii\" David Turner"
+      person_id: "22367"
     - role: "production stage manager"
       name: "Jill Cordle"
       person_id: "55376"
     - role: "stage manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -271,9 +286,45 @@ people:
     - role: "Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "David Turner"
+      person_id: "22366"
+    - role: "Company Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Justin Scribner"
       person_id: "61599"
+    - role: "Company Manager"
+      name: "Doug Gaeta"
+      person_id: "25579"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -914,27 +965,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Daniel Swee |
-| Company Manager | Chris Morey, Doug Gaeta |
-| General Manager | David Turner, Stuart Thompson Productions |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Aperture Public Relations, Chris Boneau, Christine Olver, Kelly Guiod, Susanne Tighe |
 | Producer | Dafydd Rogers, David Pugh, Jon B Platt, Robert Fox, Scott Rudin, Stuart Thompson, The Shubert Organization, Weinstein Live Entertainment |
-| advertising | Inc. Serino Coyne |
-| casting | Daniel Swee |
-| company manager | Chris Morey |
-| general manager | "ii" David Turner |
-| general press representative | Boneau  Bryan Brown |
 | producer | Stuart Thompson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Daniel Swee |
+| Company Manager | Chris Morey, Doug Gaeta |
+| General Manager | David Turner, Stuart Thompson Productions |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Aperture Public Relations, Chris Boneau, Christine Olver, Kelly Guiod, Susanne Tighe |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Justin Scribner, Kenneth J McGee |
+| advertising | Inc. Serino Coyne |
+| casting | Daniel Swee |
+| company manager | Chris Morey |
+| general manager | "ii" David Turner |
+| general press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Jill Cordle |
 | stage manager | Kenneth J McGee |

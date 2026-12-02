@@ -350,12 +350,21 @@ people:
       name: "Katharine Cornell"
       person_id: "62156"
   crew:
+    - role: "general manager"
+      name: "Gertrude Macy"
+      person_id: "40294"
     - role: "assistant stage manager"
       name: "James Grudier"
       person_id: "51586"
     - role: "general stage manager"
       name: "James Neilson"
       person_id: "51964"
+    - role: "press representative"
+      name: "Lorella Val Mery"
+      person_id: "68534"
+    - role: "company manager"
+      name: "William G Tisdale"
+      person_id: "110655"
     - role: "stage manager"
       name: "Windsor Lewis"
       person_id: "111919"
@@ -368,6 +377,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Grudier"
       person_id: "51586"
+    - role: "General Manager"
+      name: "Gertrude Macy"
+      person_id: "40294"
+    - role: "Company Manager"
+      name: "William G Tisdale"
+      person_id: "110655"
+    - role: "Press Representative"
+      name: "Lorella Val Mery"
+      person_id: "68534"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -588,13 +606,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William G Tisdale |
-| General Manager | Gertrude Macy |
-| Press Representative | Lorella Val Mery |
 | Producer | Katharine Cornell |
-| company manager | William G Tisdale |
-| general manager | Gertrude Macy |
-| press representative | Lorella Val Mery |
 | producer | Katharine Cornell |
 
 ## Stage Crew
@@ -602,10 +614,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | James Grudier |
+| Company Manager | William G Tisdale |
+| General Manager | Gertrude Macy |
 | General Stage Manager | James Neilson |
+| Press Representative | Lorella Val Mery |
 | Stage Manager | Windsor Lewis |
 | assistant stage manager | James Grudier |
+| company manager | William G Tisdale |
+| general manager | Gertrude Macy |
 | general stage manager | James Neilson |
+| press representative | Lorella Val Mery |
 | stage manager | Windsor Lewis |
 
 ## Orchestra

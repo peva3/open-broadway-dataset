@@ -231,12 +231,33 @@ people:
     - role: "production stage manager"
       name: "David Rubinstein"
       person_id: "22225"
+    - role: "casting"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
+    - role: "press associate"
+      name: "Herb Striesfield"
+      person_id: "46503"
+    - role: "company manager"
+      name: "James Fiore"
+      person_id: "51513"
+    - role: "general press representative"
+      name: "Les Schecter Associates"
+      person_id: "66610"
+    - role: "advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
     - role: "stage manager"
       name: "Ron Nash"
       person_id: "95659"
     - role: "production manager"
       name: "Sam Stickler"
       person_id: "98209"
+    - role: "assistant general manager"
+      name: "Tobias Beckwith"
+      person_id: "105181"
+    - role: "Press Associate"
+      name: "Herb Striesfield"
+      person_id: "46503"
     - role: "Production Manager"
       name: "Sam Stickler"
       person_id: "98209"
@@ -246,12 +267,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Maria Di Dia"
       person_id: "73078"
+    - role: "Casting"
+      name: "Feuer &amp; Ritzer"
+      person_id: "pbp-feuerampritzer"
+    - role: "General Manager"
+      name: "Norman Kean"
+      person_id: "85425"
+    - role: "Company Manager"
+      name: "James Fiore"
+      person_id: "51513"
+    - role: "General Press Representative"
+      name: "Les Schecter Associates"
+      person_id: "66610"
+    - role: "Advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Stage Manager"
       name: "Ron Nash"
       person_id: "95659"
     - role: "Stage Manager"
       name: "Maria Di Dia"
       person_id: "73078"
+    - role: "General Manager"
+      name: "Doris J. Buberl"
+      person_id: "pbp-dorisjbuberl"
+    - role: "Company Manager"
+      name: "Doris J. Buberl"
+      person_id: "pbp-dorisjbuberl"
+    - role: "Assistant General Manager"
+      name: "Tobias Beckwith"
+      person_id: "105181"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1608,32 +1656,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Michael DeLuise, The Blaine Thompson Agency |
-| Assistant General Manager | Tobias Beckwith |
-| Casting | Feuer &amp; Ritzer |
-| Company Manager | Doris J. Buberl, James Fiore |
 | Executive Producer | Maria Di Dia |
-| General Manager | Doris J. Buberl, Norman Kean |
-| General Press Representative | Les Schecter Associates |
-| Press Associate | Herb Striesfield |
 | Producer | Hillard Elkins, Norman Kean, Robert S Fishko |
-| advertising | Michael DeLuise |
-| assistant general manager | Tobias Beckwith |
-| casting | Feuer  Ritzer |
-| company manager | James Fiore |
 | executive producer | Maria Di Dia |
-| general press representative | Les Schecter Associates |
-| press associate | Herb Striesfield |
 | producer | Norman Kean |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Michael DeLuise, The Blaine Thompson Agency |
+| Assistant General Manager | Tobias Beckwith |
 | Assistant Stage Manager | Maria Di Dia |
+| Casting | Feuer &amp; Ritzer |
+| Company Manager | Doris J. Buberl, James Fiore |
+| General Manager | Doris J. Buberl, Norman Kean |
+| General Press Representative | Les Schecter Associates |
+| Press Associate | Herb Striesfield |
 | Production Manager | Sam Stickler |
 | Production Stage Manager | David Rubinstein |
 | Stage Manager | Maria Di Dia, Ron Nash |
+| advertising | Michael DeLuise |
+| assistant general manager | Tobias Beckwith |
+| casting | Feuer  Ritzer |
+| company manager | James Fiore |
+| general press representative | Les Schecter Associates |
+| press associate | Herb Striesfield |
 | production manager | Sam Stickler |
 | production stage manager | David Rubinstein |
 | stage manager | Ron Nash |

@@ -549,12 +549,24 @@ people:
       name: "Reginald Hammerstein"
       person_id: "92043"
   crew:
+    - role: "general press representative"
+      name: "George Ross"
+      person_id: "39330"
     - role: "stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "general manager"
+      name: "Jesse Long"
+      person_id: "55119"
     - role: "Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "General Manager"
+      name: "Jesse Long"
+      person_id: "55119"
+    - role: "General Press Representative"
+      name: "George Ross"
+      person_id: "39330"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -808,18 +820,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Jesse Long |
-| General Press Representative | George Ross |
 | Producer | Fred F Finklehoffe, Howard Hoyt, Reginald Hammerstein |
-| general manager | Jesse Long |
-| general press representative | George Ross |
 | producer | Howard Hoyt |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Jesse Long |
+| General Press Representative | George Ross |
 | Stage Manager | Herman Shapiro |
+| general manager | Jesse Long |
+| general press representative | George Ross |
 | stage manager | Herman Shapiro |
 
 ## Orchestra

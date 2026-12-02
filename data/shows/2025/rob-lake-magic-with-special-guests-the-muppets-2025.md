@@ -276,6 +276,39 @@ people:
     - role: "House Properties"
       name: "Robert W. Dowling II"
       person_id: "pbp-robertwdowlingii"
+    - role: "General Manager"
+      name: "Wagner Johnson Productions"
+      person_id: "pbp-wagnerjohnsonproductions"
+    - role: "General Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Associate General Manager"
+      name: "Dylan Glen"
+      person_id: "pbp-dylanglen"
+    - role: "Company Manager"
+      name: "Weiyi Liang"
+      person_id: "pbp-weiyiliang"
+    - role: "Associate Company Manager"
+      name: "Mikayla Bump"
+      person_id: "pbp-mikaylabump"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Press Representative"
+      name: "Elda Kahssay"
+      person_id: "pbp-eldakahssay"
+    - role: "Advertising"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Social Media & Influencer Marketing"
+      name: "Our Time Influence"
+      person_id: "pbp-ourtimeinfluence"
   orchestra:
     - instrument: "Marketing Dirctor, Organic Social Media & Partnerships"
       performer: "Table 7 Strategy"
@@ -436,26 +469,26 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Situation Interactive |
-| Associate Company Manager | Mikayla Bump |
-| Associate General Manager | Dylan Glen |
 | Co-Producer | Alexander "Sandy" Marshall, Annaleise Loxton, Backstreets Productions, Ben Frimmer, Brown Bartholomew &amp; James Garnett, Elmwood Street Productions, Kevin Kulp, Key to the City Productions, Oliver Indictor, Victoria Weinberg, Willette &amp; Manny Klausner |
-| Company Manager | Weiyi Liang |
 | Executive Producer | Jillian Robbins, John Johnson, Sue Wagner |
-| General Manager | Megan Curren, Wagner Johnson Productions |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Briana Sanchez, Elda Kahssay, Rick Miramontez |
 | Producer | Glass Half Full Productions, Joe Quenqua, Rob Lake |
-| Social Media & Influencer Marketing | Our Time Influence |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Situation Interactive |
 | Assistant Stage Manager | Anita Shastri |
+| Associate Company Manager | Mikayla Bump |
+| Associate General Manager | Dylan Glen |
+| Company Manager | Weiyi Liang |
+| General Manager | Megan Curren, Wagner Johnson Productions |
+| General Press Representative | DKC/O&amp;M |
 | House Properties | Robert W. Dowling II |
+| Press Representative | Briana Sanchez, Elda Kahssay, Rick Miramontez |
 | Production Manager | Luke Ricca, what iF we Productions |
 | Production Stage Manager | Thomas Recktenwald |
+| Social Media & Influencer Marketing | Our Time Influence |
 | Stage Manager | Derek Michael DiGregorio |
 
 ## Orchestra

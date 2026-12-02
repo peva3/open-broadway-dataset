@@ -168,18 +168,48 @@ people:
       name: "Robert Whitehead"
       person_id: "94992"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "David Roggensack"
+      person_id: "22206"
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
     - role: "stage manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "general press representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "general manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
     - role: "Stage Manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "General Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -389,18 +419,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Casting | Terry Fay |
-| General Manager | Oscar E Olesen |
-| General Press Representative | James D Proctor |
-| Press Representative | David Roggensack |
 | Producer | Robert Whitehead |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Malcolm Wells |
-| casting | Terry Fay |
-| general manager | Oscar E Olesen |
-| general press representative | James D Proctor |
-| press representative | David Roggensack |
 | producer | Robert Whitehead |
 | producer (in association with) | Robert W Dowling |
 
@@ -408,8 +428,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Casting | Terry Fay |
+| General Manager | Oscar E Olesen |
+| General Press Representative | James D Proctor |
+| Press Representative | David Roggensack |
 | Production Stage Manager | Del Hughes |
 | Stage Manager | Howard Fischer |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Terry Fay |
+| general manager | Oscar E Olesen |
+| general press representative | James D Proctor |
+| press representative | David Roggensack |
 | production stage manager | Del Hughes |
 | stage manager | Howard Fischer |
 

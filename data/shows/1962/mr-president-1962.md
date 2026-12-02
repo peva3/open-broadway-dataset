@@ -768,9 +768,18 @@ people:
     - role: "stage manager"
       name: "Fred Hearn"
       person_id: "36440"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "production stage manager"
       name: "Howard Whitfield"
       person_id: "47567"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "company manager"
+      name: "Warren O'Hara"
+      person_id: "109539"
     - role: "Production Stage Manager"
       name: "Howard Whitfield"
       person_id: "47567"
@@ -783,6 +792,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bob LaCrosse"
       person_id: "12059"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Warren O'Hara"
+      person_id: "109539"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1111,13 +1132,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Warren O'Hara |
-| General Manager | Herman Bernstein |
-| Press Representative | Martin Shwartz, Richard Maney |
 | Producer | Leland Hayward |
-| company manager | Warren O'Hara |
-| general manager | Herman Bernstein |
-| press representative | Martin Shwartz |
 | producer | Leland Hayward |
 
 ## Stage Crew
@@ -1125,9 +1140,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Beau Tilden, Bob LaCrosse |
+| Company Manager | Warren O'Hara |
+| General Manager | Herman Bernstein |
+| Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Howard Whitfield |
 | Stage Manager | Fred Hearn |
 | assistant stage manager | Beau Tilden |
+| company manager | Warren O'Hara |
+| general manager | Herman Bernstein |
+| press representative | Martin Shwartz |
 | production stage manager | Howard Whitfield |
 | stage manager | Fred Hearn |
 

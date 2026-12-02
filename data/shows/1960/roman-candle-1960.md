@@ -211,6 +211,9 @@ people:
       name: "Ethel Reiner"
       person_id: "32170"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "production stage manager"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -226,6 +229,18 @@ people:
     - role: "Stage Manager"
       name: "Chester Doherty"
       person_id: "17537"
+    - role: "General Manager"
+      name: "Milton Baron"
+      person_id: "80052"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Press Representative"
+      name: "Ruth Cage"
+      person_id: "97082"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -370,18 +385,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Milton Baron |
-| Press Representative | Ben Washer, Frank Goodman, Ruth Cage |
 | Producer | Ethel Reiner |
-| press representative | Ben Washer |
 | producer | Ethel Linder Reiner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Milton Baron |
+| Press Representative | Ben Washer, Frank Goodman, Ruth Cage |
 | Production Stage Manager | Bernard Gersten |
 | Stage Manager | Chester Doherty, Leon Gersten |
+| press representative | Ben Washer |
 | production stage manager | Bernard Gersten |
 | stage manager | Leon Gersten |
 

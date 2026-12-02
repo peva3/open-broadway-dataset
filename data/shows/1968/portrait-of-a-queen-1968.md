@@ -223,12 +223,36 @@ people:
       name: "Hal James"
       person_id: "42905"
   crew:
+    - role: "company manager"
+      name: "James Awe"
+      person_id: "51166"
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "press representative"
+      name: "Violet Welles"
+      person_id: "107733"
+    - role: "general manager"
+      name: "Walter Fried"
+      person_id: "109066"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Company Manager"
+      name: "James Awe"
+      person_id: "51166"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -399,20 +423,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | James Awe |
-| General Manager | Walter Fried |
-| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
 | Producer | Albert Selden, H Clay Blaney, Hal James |
-| company manager | James Awe |
-| general manager | Walter Fried |
-| press representative | Violet Welles |
 | producer | Albert W Selden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | James Awe |
+| General Manager | Walter Fried |
+| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
 | Production Stage Manager | James S Gelb |
+| company manager | James Awe |
+| general manager | Walter Fried |
+| press representative | Violet Welles |
 | production stage manager | James Gelb |
 
 ## Orchestra

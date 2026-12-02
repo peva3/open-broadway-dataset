@@ -104,12 +104,21 @@ people:
       name: "Vancouver East Cultural Center"
       person_id: "pbp-vancouvereastculturalcenter"
   crew:
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "production stage manager"
       name: "George Gracey"
       person_id: "38801"
     - role: "Stage Manager"
       name: "George Gracey"
       person_id: "38801"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Barbara Carroll"
+      person_id: "8167"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -247,9 +256,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Vancouver East Cultural Center |
-| Press Representative | Barbara Carroll, David Powers |
 | Producer | Lewis Allen, Mike Nichols |
-| press representative | David Powers |
 | producer | Mike Nichols |
 | producer (co-producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -257,7 +264,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Barbara Carroll, David Powers |
 | Stage Manager | George Gracey |
+| press representative | David Powers |
 | production stage manager | George Gracey |
 
 ## Orchestra

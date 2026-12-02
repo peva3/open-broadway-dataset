@@ -257,18 +257,69 @@ people:
       name: "Jane Bergère"
       person_id: "pbp-janebergere"
   crew:
+    - role: "marketing"
+      name: "Above+The+Title+Entertainment"
+      person_id: "607"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "casting"
+      name: "Dave Clemmons Casting"
+      person_id: "21396"
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
     - role: "stage manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "press representative"
+      name: "OM Co"
+      person_id: "85590"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
     - role: "Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "Casting"
+      name: "Dave Clemmons"
+      person_id: "21395"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Press Representative"
+      name: "Elizabeth Wagner"
+      person_id: "pbp-elizabethwagner"
+    - role: "Marketing Services"
+      name: "Above+The+Title+Entertainment"
+      person_id: "607"
+    - role: "Website/Interactive Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -580,6 +631,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Adam Zotovich, Al Nocciolino, Beth Kloiber, Carl Moellenberg, Daryl Roth, Elizabeth I McCann, Jane Bergère, Jed Bernstein, Jon B Platt, Larry Hirschhorn, Roger Berlind, Ruth Hendel, Shawn Emamjomeh, Spring Sirkin, StylesFour Productions, Wendy Federman |
+| producer | Adam Zotovich |
+| producer (in association with) | Michael Filerman |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
 | Casting | Dave Clemmons |
 | Company Manager | Bruce Klinger |
@@ -587,7 +646,8 @@ No guest appearances recorded.
 | General Press Representative | DKC/O&amp;M |
 | Marketing Services | Above+The+Title+Entertainment |
 | Press Representative | Elizabeth Wagner, Molly Barnett, Rick Miramontez |
-| Producer | Adam Zotovich, Al Nocciolino, Beth Kloiber, Carl Moellenberg, Daryl Roth, Elizabeth I McCann, Jane Bergère, Jed Bernstein, Jon B Platt, Larry Hirschhorn, Roger Berlind, Ruth Hendel, Shawn Emamjomeh, Spring Sirkin, StylesFour Productions, Wendy Federman |
+| Production Stage Manager | Karen Armstrong |
+| Stage Manager | Matthew Farrell |
 | Website/Interactive Marketing | SpotCo |
 | advertising | Inc. Spotco |
 | casting | Dave Clemmons Casting |
@@ -596,15 +656,6 @@ No guest appearances recorded.
 | general manager richards / climan, inc. | Tamar Climan |
 | marketing | Above+The+Title+Entertainment |
 | press representative | OM Co |
-| producer | Adam Zotovich |
-| producer (in association with) | Michael Filerman |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Karen Armstrong |
-| Stage Manager | Matthew Farrell |
 | production stage manager | Karen Armstrong |
 | stage manager | Matthew Farrell |
 

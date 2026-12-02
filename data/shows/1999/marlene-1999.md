@@ -215,18 +215,60 @@ people:
       name: "Herbert Goldsmith"
       person_id: "pbp-herbertgoldsmith"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Albert Poland"
+      person_id: "2197"
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "company manager"
+      name: "Frank Lott"
+      person_id: "35692"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "casting"
+      name: "Ilene Starger"
+      person_id: "48133"
+    - role: "marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "Casting"
+      name: "Ilene Starger"
+      person_id: "48133"
+    - role: "General Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Company Manager"
+      name: "Frank Lott"
+      person_id: "35692"
+    - role: "General Press Representative"
+      name: "James LL Morrison"
+      person_id: "51774"
+    - role: "Press Representative"
+      name: "James LL Morrison"
+      person_id: "51774"
+    - role: "Press Representative"
+      name: "Faith Wilson"
+      person_id: "pbp-faithwilson"
+    - role: "Marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra:
     - instrument: "Piano"
       performer: "Kevin Amos"
@@ -459,30 +501,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
 | Associate Producer | Alice Chebba Walsh, Anne L. Bernstein, Herbert Goldsmith, Jennifer Lee, Kimberly Vaughn, Mary Ellen Glass, Richard Samson |
-| Casting | Ilene Starger |
-| Company Manager | Frank Lott |
-| General Manager | Albert Poland |
-| General Press Representative | James LL Morrison |
-| Marketing | The Karpel Group |
-| Press Representative | Faith Wilson, James LL Morrison |
 | Producer | Frederic B. Vogel, Ric Wanetik |
-| advertising | Grey Entertainment & Media |
 | associate producer | Alice Chebba Walsh |
-| casting | Ilene Starger |
-| company manager | Frank Lott |
-| general manager | Albert Poland |
-| marketing | The Karpel Group |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ric Wanetik |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Casting | Ilene Starger |
+| Company Manager | Frank Lott |
+| General Manager | Albert Poland |
+| General Press Representative | James LL Morrison |
+| Marketing | The Karpel Group |
+| Press Representative | Faith Wilson, James LL Morrison |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | David Sugarman |
+| advertising | Grey Entertainment & Media |
+| casting | Ilene Starger |
+| company manager | Frank Lott |
+| general manager | Albert Poland |
+| marketing | The Karpel Group |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
 

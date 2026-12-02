@@ -229,18 +229,51 @@ people:
       name: "Susan MacNair"
       person_id: "102138"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "assistant company manager"
+      name: "Brian Dunbar"
+      person_id: "12843"
+    - role: "casting"
+      name: "Ellen Lewis"
+      person_id: "29960"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "company manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
     - role: "Stage Manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Casting"
+      name: "Ellen Lewis"
+      person_id: "29960"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -698,28 +731,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Susan MacNair |
-| Casting | Ellen Lewis |
-| Company Manager | Leonard Soloway |
-| General Manager | Robert Kamlot |
-| General Press Representative | Bill Evans &amp; Associates |
 | Producer | David Geffen, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | Brian Dunbar |
 | associate producer | Susan MacNair |
-| casting | Ellen Lewis |
-| company manager | Leonard Soloway |
-| general manager | Robert Kamlot |
-| general press representative | Bill Evans +Associates |
 | producer | David Geffen |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Ellen Lewis |
+| Company Manager | Leonard Soloway |
+| General Manager | Robert Kamlot |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | Brian Dunbar |
+| casting | Ellen Lewis |
+| company manager | Leonard Soloway |
+| general manager | Robert Kamlot |
+| general press representative | Bill Evans +Associates |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
 

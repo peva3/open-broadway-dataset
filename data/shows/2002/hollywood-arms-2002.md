@@ -308,15 +308,36 @@ people:
       name: "Ostar Productions"
       person_id: "86294"
   crew:
+    - role: "associate general manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "general manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "stage manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "marketing"
+      name: "Hugh Hysell Communications"
+      person_id: "47681"
+    - role: "company manager"
+      name: "Lane Marsh"
+      person_id: "64572"
     - role: "production stage manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "casting"
+      name: "Mark Simon"
+      person_id: "74804"
     - role: "assistant stage manager"
       name: "Matthew Leiner"
       person_id: "76726"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
@@ -326,6 +347,33 @@ people:
     - role: "Stage Manager"
       name: "Matthew Leiner"
       person_id: "76726"
+    - role: "Casting"
+      name: "Mark Simon"
+      person_id: "74804"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "Associate General Manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Company Manager"
+      name: "Lane Marsh"
+      person_id: "64572"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Rob Finn"
+      person_id: "pbp-robfinn"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -578,24 +626,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | Aaron Lustbader |
 | Associate Producer | Ostar Productions |
-| Casting | Mark Simon |
-| Company Manager | Lane Marsh |
-| General Manager | Alan Wasser Associates |
-| General Press Representative | Barlow Hartman |
-| Marketing | HHC Marketing |
-| Press Representative | Rob Finn, Wayne Wolfe |
 | Producer | Arielle Tepper, Harold Prince |
-| advertising | Inc. Spotco |
-| associate general manager | Aaron Lustbader |
 | associate producer | OSTAR Enterprises |
-| casting | Mark Simon |
-| company manager | Lane Marsh |
-| general manager | Alan Wasser Associates |
-| marketing | Hugh Hysell Communications |
-| press representative | Barlow Hartman Public Relations |
 | producer | Harold Prince |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -603,9 +636,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Aaron Lustbader |
+| Casting | Mark Simon |
+| Company Manager | Lane Marsh |
+| General Manager | Alan Wasser Associates |
+| General Press Representative | Barlow Hartman |
+| Marketing | HHC Marketing |
+| Press Representative | Rob Finn, Wayne Wolfe |
 | Production Stage Manager | Lisa Dawn Cave |
 | Stage Manager | Brian Meister, Matthew Leiner |
+| advertising | Inc. Spotco |
 | assistant stage manager | Matthew Leiner |
+| associate general manager | Aaron Lustbader |
+| casting | Mark Simon |
+| company manager | Lane Marsh |
+| general manager | Alan Wasser Associates |
+| marketing | Hugh Hysell Communications |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Lisa Dawn Cave |
 | stage manager | Brian Meister |
 

@@ -652,18 +652,54 @@ people:
       name: "Dome Productions"
       person_id: "pbp-domeproductions"
   crew:
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
     - role: "assistant stage manager"
       name: "Cathy Rice"
       person_id: "15526"
+    - role: "company manager"
+      name: "James Awe"
+      person_id: "51166"
     - role: "stage manager"
       name: "Jonathan Weiss"
       person_id: "59220"
+    - role: "advertising"
+      name: "Norman Weiner"
+      person_id: "85517"
+    - role: "press representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Stage Manager"
       name: "Jonathan Weiss"
       person_id: "59220"
     - role: "Assistant Stage Manager"
       name: "Cathy Rice"
       person_id: "15526"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "Company Manager"
+      name: "James Awe"
+      person_id: "51166"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Advertising"
+      name: "Norman Weiner"
+      person_id: "85517"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -887,19 +923,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates, Norman Weiner |
 | Associate Producer | Dome Productions |
-| Casting | Barry Moss, Julie Hughes |
-| Company Manager | James Awe |
-| General Press Representative | Seymour Krawitz |
-| Press Representative | Patricia Krawitz |
 | Producer | Don Gregory, Mike Merrick |
-| advertising | Norman Weiner |
 | associate producer | Dome  Cutler Herman |
-| casting | Barry Moss |
-| company manager | James Awe |
-| general press representative | Seymour Krawitz |
-| press representative | Patricia McLean Krawitz |
 | producer | Mike Merrick |
 | producer (by arrangement with) | James M Nederlander |
 
@@ -907,9 +933,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates, Norman Weiner |
 | Assistant Stage Manager | Cathy Rice |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | James Awe |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Patricia Krawitz |
 | Stage Manager | Jonathan Weiss |
+| advertising | Norman Weiner |
 | assistant stage manager | Cathy Rice |
+| casting | Barry Moss |
+| company manager | James Awe |
+| general press representative | Seymour Krawitz |
+| press representative | Patricia McLean Krawitz |
 | stage manager | Jonathan Weiss |
 
 ## Orchestra

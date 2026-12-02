@@ -260,15 +260,24 @@ people:
       name: "The Royal Shakespeare Company"
       person_id: "pbp-theroyalshakespearecompany"
   crew:
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "assistant stage manager"
       name: "John Watts"
       person_id: "58798"
+    - role: "press associate"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "stage manager"
       name: "Roger Gregory"
       person_id: "95389"
     - role: "general stage manager"
       name: "Roger Howells"
       person_id: "95397"
+    - role: "company manager"
+      name: "Vince McKnight"
+      person_id: "107382"
     - role: "General Stage Manager"
       name: "Roger Howells"
       person_id: "95397"
@@ -284,6 +293,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Watts"
       person_id: "58798"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Vince McKnight"
+      person_id: "107382"
+    - role: "Press Associate"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Associate"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Associate"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Press Associate"
+      name: "Edie Kean"
+      person_id: "pbp-ediekean"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -523,13 +550,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Vince McKnight |
-| General Manager | Jack Schlissel |
-| Press Associate | Edie Kean, Harvey B Sabinson, Lee Solters, Leo Stern |
 | Producer | David Merrick Arts Foundation, The Royal Shakespeare Company |
-| company manager | Vince McKnight |
-| general manager | Jack Schlissel |
-| press associate | Leo Stern |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -537,10 +558,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Watts, Julian Beech |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
 | General Stage Manager | Roger Howells |
+| Press Associate | Edie Kean, Harvey B Sabinson, Lee Solters, Leo Stern |
 | Stage Manager | Lawrence Burns, Roger Gregory |
 | assistant stage manager | John Watts |
+| company manager | Vince McKnight |
+| general manager | Jack Schlissel |
 | general stage manager | Roger Howells |
+| press associate | Leo Stern |
 | stage manager | Roger Gregory |
 
 ## Orchestra

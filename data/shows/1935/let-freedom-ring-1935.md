@@ -530,9 +530,18 @@ people:
     - role: "assistant stage manager"
       name: "Douglas Parkhurst"
       person_id: "25725"
+    - role: "assistant press representative"
+      name: "George Ammerman"
+      person_id: "38292"
     - role: "stage manager"
       name: "Leslie Urbach"
       person_id: "66786"
+    - role: "press representative"
+      name: "Martha Dreiblatt"
+      person_id: "75065"
+    - role: "company manager"
+      name: "Zelda Dorfman"
+      person_id: "112540"
     - role: "Production Manager"
       name: "Charles Friedman"
       person_id: "16313"
@@ -542,6 +551,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Douglas Parkhurst"
       person_id: "25725"
+    - role: "Company Manager"
+      name: "Zelda Dorfman"
+      person_id: "112540"
+    - role: "Press Representative"
+      name: "Martha Dreiblatt"
+      person_id: "75065"
+    - role: "Assistant Press Representative"
+      name: "George Ammerman"
+      person_id: "38292"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -759,23 +777,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | George Ammerman |
-| Company Manager | Zelda Dorfman |
-| Press Representative | Martha Dreiblatt |
 | Producer | Albert Bein, Jack Goldsmith |
-| assistant press representative | George Ammerman |
-| company manager | Zelda Dorfman |
-| press representative | Martha Dreiblatt |
 | producer | Jack Goldsmith |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | George Ammerman |
 | Assistant Stage Manager | Douglas Parkhurst |
+| Company Manager | Zelda Dorfman |
+| Press Representative | Martha Dreiblatt |
 | Production Manager | Charles Friedman |
 | Stage Manager | Leslie Urbach |
+| assistant press representative | George Ammerman |
 | assistant stage manager | Douglas Parkhurst |
+| company manager | Zelda Dorfman |
+| press representative | Martha Dreiblatt |
 | production manager | Charles Friedman |
 | stage manager | Leslie Urbach |
 

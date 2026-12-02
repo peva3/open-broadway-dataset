@@ -234,9 +234,30 @@ people:
     - role: "stage manager"
       name: "Jimmy McDonnell"
       person_id: "55681"
+    - role: "press representative"
+      name: "Langan Communications"
+      person_id: "64582"
+    - role: "company manager"
+      name: "Martin Whelan"
+      person_id: "75391"
+    - role: "advertising"
+      name: "Ronald Pine"
+      person_id: "95792"
     - role: "Stage Manager"
       name: "Jimmy McDonnell"
       person_id: "55681"
+    - role: "Company Manager"
+      name: "Martin Whelan"
+      person_id: "75391"
+    - role: "Press Representative"
+      name: "Langan Communications"
+      person_id: "64582"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Ronald Pine"
+      person_id: "95792"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -383,20 +404,20 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Ronald Pine |
-| Company Manager | Martin Whelan |
-| Press Representative | Langan Communications |
 | Producer | Brannigan-Eisler Performing Arts International |
-| advertising | Ronald Pine |
-| company manager | Martin Whelan |
-| press representative | Langan Communications |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Ronald Pine |
+| Company Manager | Martin Whelan |
+| Press Representative | Langan Communications |
 | Stage Manager | Jimmy McDonnell |
+| advertising | Ronald Pine |
+| company manager | Martin Whelan |
+| press representative | Langan Communications |
 | stage manager | Jimmy McDonnell |
 
 ## Orchestra

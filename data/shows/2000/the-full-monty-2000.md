@@ -550,12 +550,27 @@ people:
       name: "Thomas Hall"
       person_id: "pbp-thomashall"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "casting"
+      name: "Liz Woodman Casting"
+      person_id: "68148"
     - role: "assistant stage manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
+    - role: "company manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
     - role: "production stage manager"
       name: "Nancy Harrington"
       person_id: "83494"
+    - role: "marketing"
+      name: "The Walton Group"
+      person_id: "103955"
     - role: "Production Stage Manager"
       name: "Nancy Harrington"
       person_id: "83494"
@@ -565,9 +580,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
+    - role: "Casting"
+      name: "Liz Woodman Casting"
+      person_id: "68148"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "Dave Harris"
+      person_id: "21407"
+    - role: "Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Marketing"
+      name: "The Walton Group"
+      person_id: "103955"
     - role: "Stage Manager"
       name: "Stephen R Gruse"
       person_id: "101378"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
   orchestra:
     - instrument: "Keyboards"
       performer: "Zane Mark"
@@ -1854,17 +1893,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Liz Woodman Casting |
-| Company Manager | Dave Harris, Matthew Markoff |
-| General Manager | The Charlotte Wilcox Company |
-| Marketing | The Walton Group |
-| Press Representative | Barlow Hartman, Michael Hartman, Wayne Wolfe |
 | Producer | Fox Searchlight Pictures, Lindsay Law, Thomas Hall |
-| casting | Liz Woodman Casting |
-| company manager | Matthew Markoff |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | The Walton Group |
-| press representative | Barlow Hartman Public Relations |
 | producer | Fox Searchlight Pictures |
 
 ## Stage Crew
@@ -1872,9 +1901,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Matthew Aaron Stern |
+| Casting | Liz Woodman Casting |
+| Company Manager | Dave Harris, Matthew Markoff |
+| General Manager | The Charlotte Wilcox Company |
+| Marketing | The Walton Group |
+| Press Representative | Barlow Hartman, Michael Hartman, Wayne Wolfe |
 | Production Stage Manager | Nancy Harrington |
 | Stage Manager | Julie Baldauff, Stephen R Gruse |
 | assistant stage manager | Matthew Aaron Stern |
+| casting | Liz Woodman Casting |
+| company manager | Matthew Markoff |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | The Walton Group |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Nancy Harrington |
 
 ## Orchestra

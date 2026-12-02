@@ -714,12 +714,36 @@ people:
       name: "LaJolla Playhouse"
       person_id: "64469"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "associate general manager"
+      name: "Jennifer F Vaughan"
+      person_id: "54520"
     - role: "assistant stage manager"
       name: "Rachel Wolff"
       person_id: "90886"
     - role: "production stage manager"
       name: "Richard Hester"
       person_id: "92816"
+    - role: "company manager"
+      name: "Sandra Carlson"
+      person_id: "98469"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting (west coast)"
+      name: "Sherry Thomas"
+      person_id: "99837"
+    - role: "casting (east coast)"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "assistant company manager"
+      name: "Tim Sulka"
+      person_id: "105002"
     - role: "Production Stage Manager"
       name: "Richard Hester"
       person_id: "92816"
@@ -732,6 +756,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michelle Reupert"
       person_id: "pbp-michellereupert"
+    - role: "East Coast Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "West Coast Casting"
+      name: "Sharon Bialy"
+      person_id: "pbp-sharonbialy"
+    - role: "West Coast Casting"
+      name: "Sherry Thomas"
+      person_id: "99837"
+    - role: "Associate General Manager"
+      name: "Jennifer F Vaughan"
+      person_id: "54520"
+    - role: "Company Manager"
+      name: "Sandra Carlson"
+      person_id: "98469"
+    - role: "Assistant Company Manager"
+      name: "Tim Sulka"
+      person_id: "105002"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Manager"
       name: "Jeff Parvin"
       person_id: "54211"
@@ -771,6 +831,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jeff Siebert"
       person_id: "54224"
+    - role: "East Coast Casting"
+      name: "Merri Sugarman"
+      person_id: "78282"
+    - role: "Senior Associate General Manager"
+      name: "Jennifer F Vaughan"
+      person_id: "54520"
+    - role: "Associate General Manager"
+      name: "Flora Johnstone"
+      person_id: "pbp-florajohnstone"
+    - role: "Associate Company Manager"
+      name: "Tim Sulka"
+      person_id: "105002"
   orchestra:
     - instrument: "reed 1 (alto/tenor sax, clarinet, flute, oboe)"
       performer: "Ben Kono"
@@ -4722,31 +4794,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Tim Sulka |
-| Associate Company Manager | Tim Sulka |
-| Associate General Manager | Flora Johnstone, Jennifer F Vaughan |
 | Associate Producer | Lauren Mitchell, Rhoda Mayerson, Stage Entertainment |
-| Company Manager | Sandra Carlson |
-| East Coast Casting | Merri Sugarman, The TRC Company |
 | Executive Producer | Sally Campbell Morse |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Dodger Marketing |
 | Original Producer | LaJolla Playhouse |
-| Press Representative | Adrian Bryan Brown, Heath Schwartz, Susanne Tighe |
 | Producer | Joseph J. Grano, Kevin and Tamara Kinsella, The Pelican Group, The+Dodgers |
-| Senior Associate General Manager | Jennifer F Vaughan |
-| West Coast Casting | Sharon Bialy, Sherry Thomas |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Tim Sulka |
-| associate general manager | Jennifer F Vaughan |
 | associate producer | Lauren Mitchell |
-| casting (east coast) | Tara Rubin Casting |
-| casting (west coast) | Sherry Thomas |
-| company manager | Sandra Carlson |
 | executive producer | Sally Campbell Morse |
-| marketing | Dodger Marketing |
-| press representative | Boneau  Bryan Brown |
 | producer | Dodger Theatricals |
 | producer (in association with) | Rick Steiner |
 | producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -4755,11 +4808,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Tim Sulka |
 | Assistant Stage Manager | Brendan M. Fay, Jay Carey, Jeff Siebert, Michael T. Clarkston, Michelle Reupert, Molly Meg Legal, Pamela Remler, Rachel Wolff |
+| Associate Company Manager | Tim Sulka |
+| Associate General Manager | Flora Johnstone, Jennifer F Vaughan |
+| Company Manager | Sandra Carlson |
+| East Coast Casting | Merri Sugarman, The TRC Company |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Press Representative | Adrian Bryan Brown, Heath Schwartz, Susanne Tighe |
 | Production Manager | Jeff Parvin |
 | Production Stage Manager | Michelle Bosch, Molly Meg Legal, Richard Hester |
+| Senior Associate General Manager | Jennifer F Vaughan |
 | Stage Manager | Brendan M. Fay, Chad Lewis, Jason Brouillard, Michael T. Clarkston, Michelle Bosch |
+| West Coast Casting | Sharon Bialy, Sherry Thomas |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Tim Sulka |
 | assistant stage manager | Rachel Wolff |
+| associate general manager | Jennifer F Vaughan |
+| casting (east coast) | Tara Rubin Casting |
+| casting (west coast) | Sherry Thomas |
+| company manager | Sandra Carlson |
+| marketing | Dodger Marketing |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Richard Hester |
 
 ## Orchestra

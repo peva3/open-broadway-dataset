@@ -281,15 +281,24 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Becky Garrett"
       person_id: "8979"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "Gary Mickelson"
       person_id: "37743"
     - role: "production manager"
       name: "Michael Curry"
       person_id: "78568"
+    - role: "company manager"
+      name: "Peilin Chou"
+      person_id: "88735"
     - role: "Production Manager"
       name: "Michael Curry"
       person_id: "78569"
@@ -299,6 +308,30 @@ people:
     - role: "Stage Manager"
       name: "Becky Garrett"
       person_id: "8979"
+    - role: "Company Manager"
+      name: "Peilin Chou"
+      person_id: "88735"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Erin Dunn"
+      person_id: "pbp-erindunn"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Johnny Woodnal"
+      person_id: "pbp-johnnywoodnal"
+    - role: "Advertising"
+      name: "Nappi / Eliran / Murphy, Ltd."
+      person_id: "pbp-nappieliranmurphyltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -560,23 +593,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran / Murphy, Ltd. |
-| Company Manager | Peilin Chou |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Chris Boneau, Erin Dunn, Jackie Green, Johnny Woodnal |
 | Producer | Roundabout Theatre Company |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Peilin Chou |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Company Manager | Peilin Chou |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Chris Boneau, Erin Dunn, Jackie Green, Johnny Woodnal |
 | Production Manager | Michael Curry |
 | Production Stage Manager | Gary Mickelson |
 | Stage Manager | Becky Garrett |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Peilin Chou |
+| press representative | Boneau  Bryan Brown |
 | production manager | Michael Curry |
 | production stage manager | Gary Mickelson |
 | stage manager | Becky Garrett |

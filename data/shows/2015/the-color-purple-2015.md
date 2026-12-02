@@ -485,6 +485,9 @@ people:
       name: "Quincy Jones"
       person_id: "pbp-quincyjones"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
     - role: "Production Properties Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
@@ -497,6 +500,51 @@ people:
     - role: "Assistant Stage Manager"
       name: "Phoenix Best"
       person_id: "89985"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Justin Huff"
+      person_id: "61572"
+    - role: "General Manager"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Company Manager"
+      name: "Doug Gaeta"
+      person_id: "25579"
+    - role: "Assistant Company Manager"
+      name: "Susan Cody"
+      person_id: "pbp-susancody"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Lauren Murphy"
+      person_id: "pbp-laurenmurphy"
+    - role: "Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Marketing and Press Outreach"
+      name: "Linda J. Stewart"
+      person_id: "pbp-lindajstewart"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "Elyce Henkin"
+      person_id: "pbp-elycehenkin"
   orchestra:
     - instrument: "Keyboards"
       performer: "Jason Michael Webb"
@@ -1331,28 +1379,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Susan Cody |
-| Casting | Justin Huff, Telsey + Company |
-| Company Manager | Doug Gaeta |
-| General Manager | Amy Jacobs |
-| General Press Representative | Polk &amp; Co. |
-| Marketing | AKA, Elyce Henkin, Type A Marketing |
-| Marketing and Press Outreach | Linda J. Stewart |
 | Original Producer | The Menier Chocolate Factory |
-| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Producer | Adam S. Gordon, Adam Zotovich, Caiola Productions, Candy Spelling, Carol R Fineman, Darren Bagert, David Babani, Eric Falkenstein/Morris Berchard, Independent Presenters Network, JAM Theatricals, James Fantaci, James L Nederlander, Just For Laughs Theatricals/Tanya Link Productions, Kelsey Grammer, Oprah Winfrey, Quincy Jones, Roy Furman, Sandy Block, Scott Sanders, Stephanie P McClelland, Ted Liebowitz, Tom Siracusa |
-| general manager | Bespoke Theatricals |
 | producer | Adam Zotovich |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Susan Cody |
 | Assistant Stage Manager | Phoenix Best |
+| Casting | Justin Huff, Telsey + Company |
+| Company Manager | Doug Gaeta |
+| General Manager | Amy Jacobs |
+| General Press Representative | Polk &amp; Co. |
+| Marketing | AKA, Elyce Henkin, Type A Marketing |
+| Marketing and Press Outreach | Linda J. Stewart |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Matt DiCarlo |
 | Stage Manager | Sharika Niles |
+| general manager | Bespoke Theatricals |
 
 ## Orchestra
 

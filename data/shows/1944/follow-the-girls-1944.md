@@ -848,6 +848,12 @@ people:
     - role: "assistant stage manager"
       name: "Frank Kreig"
       person_id: "35645"
+    - role: "general manager"
+      name: "Thomas V Bodkin"
+      person_id: "104784"
+    - role: "press representative"
+      name: "Zac Freedman"
+      person_id: "112456"
     - role: "Stage Manager"
       name: "Edward Scanlon"
       person_id: "28274"
@@ -857,6 +863,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Kirland"
       person_id: "94352"
+    - role: "General Manager"
+      name: "Thomas V Bodkin"
+      person_id: "104784"
+    - role: "Press Representative"
+      name: "Zac Freedman"
+      person_id: "112456"
     - role: "Stage Manager"
       name: "Paul Porter"
       person_id: "87919"
@@ -1369,11 +1381,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Albert Borde |
-| General Manager | Thomas V Bodkin |
-| Press Representative | Zac Freedman |
 | Producer | Albert Borde, David J Wolper |
-| general manager | Thomas V Bodkin |
-| press representative | Zac Freedman |
 | producer | Dave Wolper |
 
 ## Stage Crew
@@ -1381,8 +1389,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Frank Kreig, Robert Kirland |
+| General Manager | Thomas V Bodkin |
+| Press Representative | Zac Freedman |
 | Stage Manager | Edward Scanlon, Paul Porter |
 | assistant stage manager | Frank Kreig |
+| general manager | Thomas V Bodkin |
+| press representative | Zac Freedman |
 | stage manager | Edward Scanlon |
 
 ## Orchestra

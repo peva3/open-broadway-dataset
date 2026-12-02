@@ -552,12 +552,33 @@ people:
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
     - role: "production stage manager"
       name: "Bryan Young"
       person_id: "13320"
     - role: "assistant stage manager"
       name: "Jeffrey M Markowitz"
       person_id: "54326"
+    - role: "production company manager"
+      name: "\"ii\" Kathleen Turner"
+      person_id: "62559"
+    - role: "company manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "assistant company manager"
+      name: "Mary K Witte"
+      person_id: "75940"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Bryan Young"
       person_id: "13320"
@@ -567,6 +588,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Becky Garrett"
       person_id: "8979"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "Assistant Company Manager"
+      name: "Mary K Witte"
+      person_id: "75940"
+    - role: "Production Company Manager"
+      name: "Kathleen Turner"
+      person_id: "62558"
+    - role: "National Press Representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "National Tour Press Representative"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Keyboards"
       performer: "Anne Shuttlesworth"
@@ -1027,37 +1075,37 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Mary K Witte |
 | Associate Producer | Herbert Goldsmith, Tamar Climan |
-| Casting | Amy Schecter, Stuart Howard |
-| Company Manager | Kim Sellon |
-| General Manager | Marvin A Krauss |
-| National Press Representative | Peter Cromarty |
-| National Tour Press Representative | TMG - The Marketing Group |
 | Original Producer | The Goodspeed Opera House |
 | Producer | Al Nocciolino, Jujamcyn Theaters, Rodger Hess, Terri B. Childs, Timothy Childs |
-| Production Company Manager | Kathleen Turner |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Mary K Witte |
 | associate producer | Herb Goldsmith |
-| casting | Amy Schecter |
-| company manager | Kim Sellon |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Champion Five Inc |
 | producer (in association with) | Al Nocciolino |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| production company manager | "ii" Kathleen Turner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Mary K Witte |
 | Assistant Stage Manager | Becky Garrett |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Kim Sellon |
+| General Manager | Marvin A Krauss |
+| National Press Representative | Peter Cromarty |
+| National Tour Press Representative | TMG - The Marketing Group |
+| Production Company Manager | Kathleen Turner |
 | Production Stage Manager | Bryan Young |
 | Stage Manager | Jeffrey M Markowitz |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Mary K Witte |
 | assistant stage manager | Jeffrey M Markowitz |
+| casting | Amy Schecter |
+| company manager | Kim Sellon |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production company manager | "ii" Kathleen Turner |
 | production stage manager | Bryan Young |
 
 ## Orchestra

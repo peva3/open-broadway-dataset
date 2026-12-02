@@ -160,12 +160,24 @@ people:
     - role: "stage manager"
       name: "Louis Kosman"
       person_id: "69155"
+    - role: "press representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
     - role: "Production Stage Manager"
       name: "Jeb Schary"
       person_id: "54119"
     - role: "Stage Manager"
       name: "Louis Kosman"
       person_id: "69155"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -309,17 +321,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Irvin Dorfman, Nat N Dorfman, Ted Goldsmith |
 | Producer | Dore Schary |
-| press representative | Ted Goldsmith |
 | producer | Dore Schary |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Irvin Dorfman, Nat N Dorfman, Ted Goldsmith |
 | Production Stage Manager | Jeb Schary |
 | Stage Manager | Louis Kosman |
+| press representative | Ted Goldsmith |
 | production stage manager | Jeb Schary |
 | stage manager | Louis Kosman |
 

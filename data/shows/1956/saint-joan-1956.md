@@ -521,6 +521,12 @@ people:
       name: "Jerome Friedman"
       person_id: "pbp-jeromefriedman"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "press associate"
+      name: "Robert Ganshaw"
+      person_id: "94139"
     - role: "production stage manager"
       name: "Robert Woods"
       person_id: "95014"
@@ -533,6 +539,18 @@ people:
     - role: "Stage Manager"
       name: "Stark Hesseltine"
       person_id: "100993"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Company Manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Press Associate"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -732,13 +750,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harold Kusell |
-| General Manager | Carl Fisher |
-| Press Associate | Robert Ganshaw |
-| Press Representative | Ben Kornzweig |
 | Producer | Jerome Friedman, MBM, Roger L Stevens, The Phoenix Theatre |
-| press associate | Robert Ganshaw |
-| press representative | Ben Kornzweig |
 | producer | Roger L Stevens |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -746,8 +758,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harold Kusell |
+| General Manager | Carl Fisher |
+| Press Associate | Robert Ganshaw |
+| Press Representative | Ben Kornzweig |
 | Production Stage Manager | Robert Woods |
 | Stage Manager | Stark Hesseltine |
+| press associate | Robert Ganshaw |
+| press representative | Ben Kornzweig |
 | production stage manager | Robert Woods |
 | stage manager | Stark Hesseltine |
 

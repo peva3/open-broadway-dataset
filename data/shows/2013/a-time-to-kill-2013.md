@@ -395,6 +395,27 @@ people:
     - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Company Manager"
+      name: "Jennifer Hindman Kemp"
+      person_id: "54541"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Scott Braun"
+      person_id: "pbp-scottbraun"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -605,12 +626,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
-| Casting | The TRC Company |
 | Co-Producer | Avram Freedberg/Mary Beth Dale, Bryan K.L. Byrd III, David Bryant, Elliott Masie, Jayne Baron Sherman, Jonathan Mann, Judith Ann Abrams, Martian Entertainment, Peter May, Philip M. Meissner, Rock Candy Theatricals, Sara Beth Zivitz, Slosberg Productions, Tanninger Entertainment, The StoryLine Project |
-| Company Manager | Jennifer Hindman Kemp |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Pete Sanders, Rick Miramontez, Scott Braun |
 | Producer | Daryl Roth, Eva Price |
 | producer | Sara Beth Zivitz |
 
@@ -618,6 +634,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Casting | The TRC Company |
+| Company Manager | Jennifer Hindman Kemp |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Pete Sanders, Rick Miramontez, Scott Braun |
 | Production Stage Manager | James Latus |
 | Stage Manager | David Sugarman |
 

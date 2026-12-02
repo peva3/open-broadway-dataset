@@ -518,12 +518,27 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "company manager"
+      name: "Bruce Birkenhead"
+      person_id: "13127"
     - role: "2nd assistant stage manager"
       name: "John Hillner"
       person_id: "57727"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
     - role: "assistant stage manager"
       name: "Lani Sundsten"
       person_id: "64597"
+    - role: "casting"
+      name: "Marilyn Szatmary"
+      person_id: "73884"
     - role: "production manager"
       name: "Martin Herzer"
       person_id: "75273"
@@ -542,6 +557,21 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "John Hillner"
       person_id: "57727"
+    - role: "Casting"
+      name: "Marilyn Szatmary"
+      person_id: "73884"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Company Manager"
+      name: "Bruce Birkenhead"
+      person_id: "13127"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -789,17 +819,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Marilyn Szatmary |
-| Company Manager | Bruce Birkenhead |
-| General Manager | Jose Véga |
-| General Press Representative | Bill Evans &amp; Associates |
 | Producer | David Krebs, Emanuel Azenberg, McLaughlin, Piven, Inc., Ron Dante, Steven E Leber, Warner Theatre Productions, Inc., Wayne M Rogers |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Marilyn Szatmary |
-| company manager | Bruce Birkenhead |
-| general manager | Jose Véga |
-| general press representative | Bill Evans +Associates |
 | producer | Wayne Rogers |
 
 ## Stage Crew
@@ -808,10 +828,20 @@ No guest appearances recorded.
 | --- | --- |
 | 2nd Assistant Stage Manager | John Hillner |
 | 2nd assistant stage manager | John Hillner |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Lani Sundsten |
+| Casting | Marilyn Szatmary |
+| Company Manager | Bruce Birkenhead |
+| General Manager | Jose Véga |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Manager | Martin Herzer |
 | Stage Manager | Robert LoBianco |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Lani Sundsten |
+| casting | Marilyn Szatmary |
+| company manager | Bruce Birkenhead |
+| general manager | Jose Véga |
+| general press representative | Bill Evans +Associates |
 | production manager | Martin Herzer |
 | stage manager | Robert LoBianco |
 

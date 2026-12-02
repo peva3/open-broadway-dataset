@@ -281,15 +281,27 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "Charles Means"
       person_id: "16737"
     - role: "stage manager"
       name: "Elizabeth Moloney"
       person_id: "29683"
+    - role: "mtc general manager"
+      name: "Florie Seery"
+      person_id: "34349"
     - role: "production manager"
       name: "Kurt Gardner"
       person_id: "64216"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
     - role: "MTC Production Manager"
       name: "Kurt Gardner"
       person_id: "64216"
@@ -299,6 +311,33 @@ people:
     - role: "Stage Manager"
       name: "Elizabeth Moloney"
       person_id: "29683"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "MTC Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Company Manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -531,21 +570,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Seth Shepsle |
-| General Press Representative | Aperture Public Relations |
 | MTC Artistic Line Producer | Lisa McNulty |
-| MTC Associate General Manager | Lindsey Sag |
 | MTC Executive Producer | Barry Grove |
-| MTC General Manager | Florie Seery |
 | Original Co-Producer | Live Theatre, Newcastle, National Theatre |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
 | Producer | Manhattan+Theatre+Club |
-| advertising | Inc. Spotco |
-| company manager | Seth Shepsle |
-| general press representative | Boneau  Bryan Brown |
 | mtc artistic line producer | Lisa McNulty |
-| mtc general manager | Florie Seery |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement with) | Bob Boyett |
 | producer (original) | Newcastle Theatre |
@@ -554,9 +583,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Seth Shepsle |
+| General Press Representative | Aperture Public Relations |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC General Manager | Florie Seery |
 | MTC Production Manager | Kurt Gardner |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Elizabeth Moloney |
+| advertising | Inc. Spotco |
+| company manager | Seth Shepsle |
+| general press representative | Boneau  Bryan Brown |
+| mtc general manager | Florie Seery |
 | production manager | Kurt Gardner |
 | production stage manager | Charles Means |
 | stage manager | Elizabeth Moloney |

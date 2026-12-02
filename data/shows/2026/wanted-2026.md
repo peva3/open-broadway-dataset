@@ -588,6 +588,15 @@ people:
       name: "Alecia Parker"
       person_id: "2406"
   crew:
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Kevin Metzger-Timson"
+      person_id: "pbp-kevinmetzgertimson"
+    - role: "Casting"
+      name: "Olivia Paige West"
+      person_id: "pbp-oliviapaigewest"
     - role: "Production Manager"
       name: "Stewert Productions"
       person_id: "pbp-stewertproductions"
@@ -603,6 +612,33 @@ people:
     - role: "Production Props"
       name: "Lauren Page Russell"
       person_id: "pbp-laurenpagerussell"
+    - role: "General Manager"
+      name: "BJ Holt"
+      person_id: "8000"
+    - role: "Associate General Manager"
+      name: "Dave Harris"
+      person_id: "21407"
+    - role: "Company Manager"
+      name: "Dave Ehle"
+      person_id: "21401"
+    - role: "Assistant Company Manager"
+      name: "Jessica Sandler"
+      person_id: "pbp-jessicasandler"
+    - role: "General Press Representative"
+      name: "Rubenstein"
+      person_id: "pbp-rubenstein"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Nicholas Buchholz"
+      person_id: "pbp-nicholasbuchholz"
+    - role: "Advertising & Marketing"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Influencer Marketing"
+      name: "Relay Influence"
+      person_id: "pbp-relayinfluence"
   orchestra:
     - instrument: "Keyboard"
       performer: "Paul Byssainthe Jr."
@@ -868,25 +904,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | RPM |
-| Assistant Company Manager | Jessica Sandler |
-| Associate General Manager | Dave Harris |
 | Associate Producer | Pua Patu-Tanielu |
-| Casting | Kevin Metzger-Timson, Olivia Paige West, The TRC Company |
 | Co-Producer | Adam Rodner, Angelica Nwandu, Anne Keating, Ashley Howe &amp; David Peacock, Be Forward Productions, Chappell Hill Productions, Charles D. Urstadt, CloseUp Productions, Cody Lassen, Cook Koenig Rooney Segal, Cynthia L. Dorsey, Dale A. Mott, David Alperson/April Hartmann, David Everett, Donald Smith &amp; Terry Brown, Emily Tisch Sussman &amp; Breion Allen, Equal Justice Initiative, Erika K. Turner, Film FiftySix, Fiona &amp; Eric Rudin, Gates Shea Feder Ahmad-Llewellyn, Gina Maria Leonetti/Peter Trevisani, Greg Field, Haffner-Wright Theatricals, Jocelyn Moore/Drama Club, John Gore Organization, Kaisha Huguley, Kerry &amp; Donna Hill Staton, Kris &amp; Cory Sandrock, Ladybug Productions, Laila Blavatnik, Laurie Tisch, MacPac Entertainment, Marvet Britto, Nathalie Kaplan &amp; David Einhorn, Nederlander Presentations Inc, New Ventures Entertainment, Parks Corstoria, Paul Gavriani, RB3 Productions, RR Fund 2, Racquel Chevremont, Rick Feldman/IPN, Robyn Gottesdiener, Rubin Alter Kramer Semler, SVD Theatricals/Kelvin Dale, Second Set, Terry H. Morgenthaler, The Apollo, The Mooreheads/Beverly Dale, The Shubert Organization, Thompson Creative Group, Tom Tuft, Tomkat Foundation, Valencia Yearwood/Canara S. Price, Vance Thompson &amp; Breezy Wynn II, Wesley Rose, Willette Murphy Klausner, World Wide Wes &amp; Wynn Wesley/Brooke Rose, Wright &amp; Cathy Lassiter, Yvette Nicole Brown |
-| Company Manager | Dave Ehle |
 | Executive Producer | Alecia Parker, Barry Weissler |
-| General Manager | BJ Holt |
-| General Press Representative | Rubenstein |
-| Influencer Marketing | Relay Influence |
-| Press Representative | Amy Jacobs, Nicholas Buchholz |
 | Producer | P3 Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | RPM |
+| Assistant Company Manager | Jessica Sandler |
 | Assistant Stage Manager | Angela Dogani |
+| Associate General Manager | Dave Harris |
+| Casting | Kevin Metzger-Timson, Olivia Paige West, The TRC Company |
+| Company Manager | Dave Ehle |
+| General Manager | BJ Holt |
+| General Press Representative | Rubenstein |
+| Influencer Marketing | Relay Influence |
+| Press Representative | Amy Jacobs, Nicholas Buchholz |
 | Production Manager | Stewert Productions |
 | Production Props | Lauren Page Russell |
 | Production Stage Manager | Mary Macleod |

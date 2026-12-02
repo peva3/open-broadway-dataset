@@ -320,6 +320,12 @@ people:
       name: "Chris Morey"
       person_id: "17745"
   crew:
+    - role: "Casting"
+      name: "Stephanie Yankwitt"
+      person_id: "101181"
+    - role: "Casting"
+      name: "Stephanie Yankwitt &amp; Company"
+      person_id: "pbp-stephanieyankwittampcompany"
     - role: "Production Stage Manager"
       name: "Erin Gioia Albrecht"
       person_id: "pbp-eringioiaalbrecht"
@@ -329,6 +335,27 @@ people:
     - role: "Production Props Supervisor"
       name: "Matthew Frew"
       person_id: "pbp-matthewfrew"
+    - role: "Company Manager"
+      name: "Eric Armstrong"
+      person_id: "pbp-ericarmstrong"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Evie Freeman"
+      person_id: "pbp-eviefreeman"
+    - role: "Press Representative"
+      name: "Haley Herman"
+      person_id: "pbp-haleyherman"
+    - role: "Advertising & Marketing"
+      name: "RPM"
+      person_id: "pbp-rpm"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -489,20 +516,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | RPM |
 | Associate Producer | Katie Wagner, Midnight Theatricals, Zena Hinds |
-| Casting | Stephanie Yankwitt, Stephanie Yankwitt &amp; Company |
 | Co-Producer | Alexander Robertson, Barbara and Rodgin Cohen, Botwin-Ignal, CGMP Productions, Catherine Schreiber, Dale M. Cendali/Carson Gleberman, Elizabeth Armstrong, Frankly Spoken Productions, Gilbert and DeeDee Garcia, Haffner-Wright Theatricals, Heni Koenigsberg/Doc Zorthian, Hershel Kleinberg/D’Angora Padgett, J.J. Powell, Jamie deRoy/Marvin Rosen, Jeffrey A. Sine, Jonah Platt, Kathy &amp; Gene Bernstein, Kay &amp; Bill Gurtin, Kyle Valentine/NextStage Productions, Linda Bernstein Rubin, Maya Post/Silva Theatrical Group, Michael L. Lamon, No Guarantees Productions, Patty Baker/Good Productions, Paul F. Burchett/Brunish-Dress, Ruth Hendel, Sonia Friedman Productions, Stephanie P McClelland, Stephen Soucy/Joseph Johnson, Theatre Truths, Tiliarts, Timothy C. Wu, Winkler &amp; Smalberg |
-| Company Manager | Eric Armstrong |
 | Executive Producer | 101 Productions, Ltd., Chris Morey |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Evie Freeman, Haley Herman, Rick Miramontez |
 | Producer | Brian &amp; Dayna Lee, Bruce Roberts, Michael Hormel, Ricky Stevens, Sue Vaccaro, Tectonic Theater Project |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | RPM |
+| Casting | Stephanie Yankwitt, Stephanie Yankwitt &amp; Company |
+| Company Manager | Eric Armstrong |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Evie Freeman, Haley Herman, Rick Miramontez |
 | Production Props Supervisor | Matthew Frew |
 | Production Stage Manager | Erin Gioia Albrecht, Jacob Russell |
 

@@ -354,12 +354,42 @@ people:
       name: "Mark Berger"
       person_id: "74581"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "James Calleri"
+      person_id: "51304"
     - role: "Production Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
     - role: "Stage Manager"
       name: "Rachel Wolff"
       person_id: "90886"
+    - role: "Casting"
+      name: "James Calleri"
+      person_id: "51304"
+    - role: "Company Manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Production Stage Manager"
       name: "Rachel Wolff"
       person_id: "90886"
@@ -375,6 +405,12 @@ people:
     - role: "Rehearsal Stage Manager"
       name: "Shelley Miles"
       person_id: "pbp-shelleymiles"
+    - role: "Company Manager"
+      name: "Ashley Berman"
+      person_id: "7467"
+    - role: "Assistant Company Manager"
+      name: "Mike McLinden"
+      person_id: "pbp-mikemclinden"
   orchestra:
     - instrument: "bass"
       performer: "Matt Duncan"
@@ -1232,29 +1268,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Mike McLinden |
 | Associate Producer | Mark Berger |
-| Casting | James Calleri |
-| Company Manager | Ashley Berman, Barbara Crompton |
 | Executive Producer | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass |
 | Producer | Barbara Whitman, Colin Callender, David Binder, Eric Schnall, Jayne Baron Sherman, Latitude Link, Martian Entertainment, Patrick Catullo, Paula Marie Black, Raise the Roof, Ruth Hendel, Sharon Karmazin, Stacey Mindich, The Shubert Organization |
 | associate producer | Mark Berger |
-| casting | James Calleri |
 | executive producer | Ltd. 101 Productions |
-| press representative | Boneau  Bryan Brown |
 | producer | Barbara Whitman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Mike McLinden |
+| Casting | James Calleri |
+| Company Manager | Ashley Berman, Barbara Crompton |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass |
 | Production Stage Manager | Lisa Iacucci, Rachel Wolff |
 | Rehearsal Stage Manager | Jeff Siebert, Megan Schneid, Shelley Miles |
 | Stage Manager | Megan Schneid, Rachel Wolff |
+| casting | James Calleri |
+| press representative | Boneau  Bryan Brown |
 
 ## Orchestra
 

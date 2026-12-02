@@ -682,15 +682,33 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "mtc general manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "associate company manager"
+      name: "Daniel Hoyos"
+      person_id: "20949"
     - role: "stage manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
     - role: "production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "associate general manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "company manager"
+      name: "Jessica Perlmeter Cochrane"
+      person_id: "55195"
     - role: "assistant stage manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
+    - role: "general press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -700,6 +718,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "Company Manager"
+      name: "Jessica Perlmeter Cochrane"
+      person_id: "55195"
+    - role: "Associate Company Manager"
+      name: "Daniel Hoyos"
+      person_id: "20949"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "LCT Press Associate"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "LCT Press Associate"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1007,30 +1046,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Daniel Hoyos |
-| Company Manager | Jessica Perlmeter Cochrane |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi |
-| LCT Press Associate | Amanda Kaus, Barbara Carroll |
 | Producer | Lincoln Center Theater |
 | The Public Theater Producer | George C Wolfe |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Daniel Hoyos |
-| associate general manager | Jessica Niebanck |
-| company manager | Jessica Perlmeter Cochrane |
-| general press representative | Philip+Rinaldi+Publicity |
-| mtc general manager | Adam Siegel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Kevin Bertolacci |
+| Associate Company Manager | Daniel Hoyos |
+| Company Manager | Jessica Perlmeter Cochrane |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Press Associate | Amanda Kaus, Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Gwendolyn M Gilliam |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Kevin Bertolacci |
+| associate company manager | Daniel Hoyos |
+| associate general manager | Jessica Niebanck |
+| company manager | Jessica Perlmeter Cochrane |
+| general press representative | Philip+Rinaldi+Publicity |
+| mtc general manager | Adam Siegel |
 | production manager | Jeff Hamlin |
 | stage manager | Gwendolyn M Gilliam |
 

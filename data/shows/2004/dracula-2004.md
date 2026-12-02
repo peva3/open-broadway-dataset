@@ -302,12 +302,30 @@ people:
     - role: "assistant stage manager"
       name: "Alex Lyu Volckhausen"
       person_id: "2514"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "Dave Clemmons"
+      person_id: "21395"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
     - role: "stage manager"
       name: "Kelly Martindale"
       person_id: "63094"
+    - role: "assistant company manager"
+      name: "Kelly Rach"
+      person_id: "63104"
+    - role: "company manager"
+      name: "Sandra Carlson"
+      person_id: "98469"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "press associate"
+      name: "Susanne Tighe"
+      person_id: "102256"
   orchestra:
     - instrument: "percussion"
       performer: "Barbara Merjan"
@@ -484,13 +502,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Kelly Rach |
-| casting | Dave Clemmons |
-| company manager | Sandra Carlson |
 | executive producer | Dodger Management Group |
-| press associate | Susanne Tighe |
-| press representative | Boneau  Bryan Brown |
 | producer (in association with) | Clear Channel Entertainment |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -498,7 +510,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Kelly Rach |
 | assistant stage manager | Alex Lyu Volckhausen |
+| casting | Dave Clemmons |
+| company manager | Sandra Carlson |
+| press associate | Susanne Tighe |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Frank Hartenstein |
 | stage manager | Kelly Martindale |
 

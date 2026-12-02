@@ -79,12 +79,36 @@ people:
       name: "Sanford Leigh"
       person_id: "98574"
   crew:
+    - role: "company manager"
+      name: "Clifford Hayman"
+      person_id: "19081"
     - role: "stage manager"
       name: "David Haber"
       person_id: "21813"
+    - role: "general manager"
+      name: "Elias Goldin"
+      person_id: "29311"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "Stage Manager"
       name: "David Haber"
       person_id: "21813"
+    - role: "General Manager"
+      name: "Elias Goldin"
+      person_id: "29311"
+    - role: "Company Manager"
+      name: "Clifford Hayman"
+      person_id: "19081"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -206,15 +230,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bret Adams, Sanford Leigh |
-| Company Manager | Clifford Hayman |
-| General Manager | Elias Goldin |
-| Press Representative | David Powers, Harvey B Sabinson, Ted Goldsmith |
 | Producer | Jerry Leider |
 | assistant to the producer | Robert Schear |
 | associate producer | Sanford Leigh |
-| company manager | Clifford Hayman |
-| general manager | Elias Goldin |
-| press representative | Harvey B Sabinson |
 | producer | Jerry Leider |
 | producer (in association with) | Tennent Productions Ltd |
 
@@ -222,7 +240,13 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Clifford Hayman |
+| General Manager | Elias Goldin |
+| Press Representative | David Powers, Harvey B Sabinson, Ted Goldsmith |
 | Stage Manager | David Haber |
+| company manager | Clifford Hayman |
+| general manager | Elias Goldin |
+| press representative | Harvey B Sabinson |
 | stage manager | David Haber |
 
 ## Orchestra

@@ -366,6 +366,12 @@ people:
     - role: "stage manager"
       name: "Albert Schoemann"
       person_id: "2235"
+    - role: "press representative"
+      name: "Anne Woll"
+      person_id: "5946"
+    - role: "company manager"
+      name: "Mitchell Brower"
+      person_id: "81187"
     - role: "Production Stage Manager"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -375,6 +381,15 @@ people:
     - role: "Stage Manager"
       name: "Albert Schoemann"
       person_id: "2235"
+    - role: "Company Manager"
+      name: "Mitchell Brower"
+      person_id: "81187"
+    - role: "Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Press Representative"
+      name: "Anne Woll"
+      person_id: "5946"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -559,19 +574,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Mitchell Brower |
-| Press Representative | Anne Woll, Howard Atlee |
 | Producer | Hartney Arthur, Nat Stevens |
-| company manager | Mitchell Brower |
-| press representative | Anne Woll |
 | producer | Nat Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Mitchell Brower |
+| Press Representative | Anne Woll, Howard Atlee |
 | Production Stage Manager | Bernard Gersten |
 | Stage Manager | Albert Schoemann, Leon Gersten |
+| company manager | Mitchell Brower |
+| press representative | Anne Woll |
 | stage manager | Albert Schoemann |
 
 ## Orchestra

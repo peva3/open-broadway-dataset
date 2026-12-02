@@ -565,9 +565,24 @@ people:
       name: "Frank Tarsia"
       person_id: "36008"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "David R Richards"
+      person_id: "22170"
+    - role: "marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
     - role: "assistant stage manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "stage manager"
       name: "Àra Marx"
       person_id: "112673"
@@ -577,6 +592,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "David R Richards"
+      person_id: "22170"
+    - role: "Company Manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "General Press Representative"
+      name: "The Jacksina Company, Inc."
+      person_id: "pbp-thejacksinacompanyinc"
+    - role: "Press Representative"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "Press Representative"
+      name: "Elsa Wolthausen"
+      person_id: "pbp-elsawolthausen"
+    - role: "Press Representative"
+      name: "Laura Williams"
+      person_id: "pbp-laurawilliams"
+    - role: "Press Representative"
+      name: "Darrell Shipley"
+      person_id: "pbp-darrellshipley"
+    - role: "Press Representative"
+      name: "Kevin Blanchette"
+      person_id: "pbp-kevinblanchette"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "percussion"
       performer: "Dave Yee"
@@ -1726,30 +1783,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Frank Tarsia |
-| Casting | Barry Moss, Julie Hughes |
-| Company Manager | Barbara Crompton, David R Richards |
-| General Manager | Marvin A Krauss, Marvin A. Krauss Associates |
-| General Press Representative | The Jacksina Company, Inc. |
-| Marketing | Leanne Schanzer Promotions |
-| Press Representative | Darrell Shipley, Elsa Wolthausen, Judy Jacksina, Kevin Blanchette, Laura Williams |
 | Producer | Cy Coleman, Martin Richards, Roger Berlind, Sam Crothers |
-| advertising | Inc. Serino Coyne |
 | associate producer | Frank Tarsia |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | David R Richards |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Leanne Schanzer Promotions |
 | producer | Martin Richards |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Rolt Smith |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Barbara Crompton, David R Richards |
+| General Manager | Marvin A Krauss, Marvin A. Krauss Associates |
+| General Press Representative | The Jacksina Company, Inc. |
+| Marketing | Leanne Schanzer Promotions |
+| Press Representative | Darrell Shipley, Elsa Wolthausen, Judy Jacksina, Kevin Blanchette, Laura Williams |
 | Stage Manager | Àra Marx |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Rolt Smith |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | David R Richards |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Leanne Schanzer Promotions |
 | stage manager | Àra Marx |
 
 ## Orchestra

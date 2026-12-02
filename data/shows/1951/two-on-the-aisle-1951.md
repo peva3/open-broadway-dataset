@@ -827,9 +827,24 @@ people:
       name: "Arthur Lesser"
       person_id: "7143"
   crew:
+    - role: "general manager"
+      name: "BH Segal"
+      person_id: "7996"
+    - role: "associate press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
     - role: "general stage manager"
       name: "John Sola"
       person_id: "58574"
+    - role: "company manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "stage manager"
       name: "Perry Bruskin"
       person_id: "88929"
@@ -845,6 +860,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Gray"
       person_id: "92774"
+    - role: "General Manager"
+      name: "BH Segal"
+      person_id: "7996"
+    - role: "Company Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Associate Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1315,27 +1345,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Associate Press Representative | Irvin Dorfman |
-| Company Manager | Joseph Harris |
-| General Manager | BH Segal |
-| Press Representative | Nat N Dorfman |
 | Producer | Arthur Lesser |
-| advertising | Lawrence Weiner |
-| associate press representative | Irvin Dorfman |
-| company manager | Joseph Harris |
-| general manager | BH Segal |
-| press representative | Nat Dorfman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Richard Gray |
+| Associate Press Representative | Irvin Dorfman |
+| Company Manager | Joseph Harris |
+| General Manager | BH Segal |
 | General Stage Manager | John E Sola |
+| Press Representative | Nat N Dorfman |
 | Stage Manager | Perry Bruskin |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Richard Gray |
+| associate press representative | Irvin Dorfman |
+| company manager | Joseph Harris |
+| general manager | BH Segal |
 | general stage manager | John Sola |
+| press representative | Nat Dorfman |
 | stage manager | Perry Bruskin |
 
 ## Orchestra

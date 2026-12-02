@@ -154,18 +154,45 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "general press representative"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
+    - role: "press representative"
+      name: "Anne Woll"
+      person_id: "5946"
     - role: "assistant stage manager"
       name: "Frances Harison"
       person_id: "34654"
     - role: "general stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "company manager"
+      name: "Peter Davis"
+      person_id: "89097"
     - role: "General Stage Manager"
       name: "Karl Nielsen"
       person_id: "61921"
     - role: "Assistant Stage Manager"
       name: "Frances Harison"
       person_id: "34654"
+    - role: "Casting Assistant"
+      name: "Bettina Cerf"
+      person_id: "10439"
+    - role: "Assistant Business Manager"
+      name: "Sara Greenspan"
+      person_id: "pbp-saragreenspan"
+    - role: "Company Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "General Press Representative"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Anne Woll"
+      person_id: "5946"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -303,25 +330,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Business Manager | Sara Greenspan |
-| Casting Assistant | Bettina Cerf |
-| Company Manager | Peter Davis |
-| General Press Representative | Alfred H Tamarin |
-| Press Representative | Anne Woll, Richard Maney |
 | Producer | The Theatre Guild |
-| company manager | Peter Davis |
-| general press representative | Alfred H Tamarin |
-| press representative | Anne Woll |
 | producer | Guild |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Business Manager | Sara Greenspan |
 | Assistant Stage Manager | Frances Harison |
+| Casting Assistant | Bettina Cerf |
+| Company Manager | Peter Davis |
+| General Press Representative | Alfred H Tamarin |
 | General Stage Manager | Karl Nielsen |
+| Press Representative | Anne Woll, Richard Maney |
 | assistant stage manager | Frances Harison |
+| company manager | Peter Davis |
+| general press representative | Alfred H Tamarin |
 | general stage manager | Karl Nielsen |
+| press representative | Anne Woll |
 
 ## Orchestra
 

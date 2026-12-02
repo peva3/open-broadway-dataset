@@ -343,15 +343,33 @@ people:
       name: "Michael Ellis"
       person_id: "78632"
   crew:
+    - role: "press representative"
+      name: "Anne Woll"
+      person_id: "5946"
     - role: "stage manager"
       name: "Bruce Laffey"
       person_id: "13201"
+    - role: "general manager"
+      name: "Elias Goldin"
+      person_id: "29311"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "casting"
+      name: "Jerri Kenneally"
+      person_id: "54868"
+    - role: "company manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
     - role: "assistant stage manager"
       name: "Maurice Brenner"
       person_id: "77106"
     - role: "production stage manager"
       name: "Perry Bruskin"
       person_id: "88929"
+    - role: "general press representative"
+      name: "Robert Ullman"
+      person_id: "94916"
     - role: "Production Stage Manager"
       name: "Perry Bruskin"
       person_id: "88929"
@@ -361,6 +379,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Maurice Brenner"
       person_id: "77106"
+    - role: "Casting"
+      name: "Jerri Kenneally"
+      person_id: "54868"
+    - role: "General Manager"
+      name: "Elias Goldin"
+      person_id: "29311"
+    - role: "Company Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "General Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Press Representative"
+      name: "Anne Woll"
+      person_id: "5946"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -569,19 +605,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| Casting | Jerri Kenneally |
-| Company Manager | Leonard A Mulhern |
-| General Manager | Elias Goldin |
-| General Press Representative | Bob Ullman |
-| Press Representative | Anne Woll |
 | Producer | Michael Ellis |
-| advertising | Fred Golden |
-| casting | Jerri Kenneally |
-| company manager | Leonard A Mulhern |
-| general manager | Elias Goldin |
-| general press representative | Robert Ullman |
-| press representative | Anne Woll |
 | producer | Michael Ellis |
 | producer (in association with) | Edmund Anderson |
 
@@ -589,10 +613,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Maurice Brenner |
+| Casting | Jerri Kenneally |
+| Company Manager | Leonard A Mulhern |
+| General Manager | Elias Goldin |
+| General Press Representative | Bob Ullman |
+| Press Representative | Anne Woll |
 | Production Stage Manager | Perry Bruskin |
 | Stage Manager | Bruce Laffey |
+| advertising | Fred Golden |
 | assistant stage manager | Maurice Brenner |
+| casting | Jerri Kenneally |
+| company manager | Leonard A Mulhern |
+| general manager | Elias Goldin |
+| general press representative | Robert Ullman |
+| press representative | Anne Woll |
 | production stage manager | Perry Bruskin |
 | stage manager | Bruce Laffey |
 

@@ -280,15 +280,39 @@ people:
     - role: "stage manager"
       name: "Charles Briggs"
       person_id: "16006"
+    - role: "company manager"
+      name: "Edward A Blatt"
+      person_id: "27635"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "general manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
     - role: "Stage Manager"
       name: "Charles Briggs"
       person_id: "16006"
+    - role: "General Manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "Company Manager"
+      name: "Edward A Blatt"
+      person_id: "27635"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Warren Pincus"
+      person_id: "109544"
+    - role: "Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -523,21 +547,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward A Blatt |
-| General Manager | Paul B Berkowsky |
-| Press Representative | Max Eisen, Milly Schoenbaum, Warren Pincus |
 | Producer | Konrad Matthaei |
-| company manager | Edward A Blatt |
-| general manager | Paul B Berkowsky |
-| press representative | Milly Schoenbaum |
 | producer | Konrad Matthaei |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward A Blatt |
+| General Manager | Paul B Berkowsky |
+| Press Representative | Max Eisen, Milly Schoenbaum, Warren Pincus |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Charles Briggs |
+| company manager | Edward A Blatt |
+| general manager | Paul B Berkowsky |
+| press representative | Milly Schoenbaum |
 | production stage manager | Martin Gold |
 | stage manager | Charles Briggs |
 

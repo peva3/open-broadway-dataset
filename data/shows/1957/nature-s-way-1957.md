@@ -175,12 +175,21 @@ people:
     - role: "stage manager"
       name: "Arthur Marlowe"
       person_id: "7171"
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "Stage Manager"
       name: "William Chambers"
       person_id: "110378"
     - role: "Stage Manager"
       name: "Arthur Marlowe"
       person_id: "7171"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -320,16 +329,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | C Edwin Knill |
-| Press Representative | Ben Washer |
 | Producer | Alfred De Liagre, Jr. |
-| press representative | Ben Washer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | C Edwin Knill |
+| Press Representative | Ben Washer |
 | Stage Manager | Arthur Marlowe, William Chambers |
+| press representative | Ben Washer |
 | stage manager | Arthur Marlowe |
 
 ## Orchestra

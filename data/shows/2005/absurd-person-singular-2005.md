@@ -280,15 +280,36 @@ people:
       name: "Barry Grove"
       person_id: "8536"
   crew:
+    - role: "press associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denise Cooper"
+      person_id: "22954"
     - role: "production stage manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "general manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
     - role: "stage manager"
       name: "Neil Krasnow"
       person_id: "84137"
     - role: "mtc production manager"
       name: "Ryan McMahon"
       person_id: "97548"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "mtc associate general manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
     - role: "MTC Production Manager"
       name: "Ryan McMahon"
       person_id: "97548"
@@ -298,6 +319,30 @@ people:
     - role: "Stage Manager"
       name: "Neil Krasnow"
       person_id: "84137"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Company Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Marketing Consultant"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -527,30 +572,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Denise Cooper |
-| General Press Representative | Aperture Public Relations |
 | MTC Executive Producer | Barry Grove |
-| MTC General Manager | Florie Seery |
-| Marketing Consultant | TMG - The Marketing Group |
-| Press Representative | Aaron Meier, Chris Boneau, Jim Byk |
 | Producer | Manhattan+Theatre+Club |
-| advertising | Inc. Spotco |
-| casting | Nancy Piccione |
-| company manager | Denise Cooper |
-| general manager | Florie Seery |
-| mtc associate general manager | Seth Shepsle |
-| press associate | Aaron Meier |
-| press representative | Boneau  Bryan Brown |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Denise Cooper |
+| General Press Representative | Aperture Public Relations |
+| MTC General Manager | Florie Seery |
 | MTC Production Manager | Ryan McMahon |
+| Marketing Consultant | TMG - The Marketing Group |
+| Press Representative | Aaron Meier, Chris Boneau, Jim Byk |
 | Production Stage Manager | Diane DiVita |
 | Stage Manager | Neil Krasnow |
+| advertising | Inc. Spotco |
+| casting | Nancy Piccione |
+| company manager | Denise Cooper |
+| general manager | Florie Seery |
+| mtc associate general manager | Seth Shepsle |
 | mtc production manager | Ryan McMahon |
+| press associate | Aaron Meier |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Diane DiVita |
 | stage manager | Neil Krasnow |
 

@@ -474,6 +474,12 @@ people:
       name: "Huey Lewis"
       person_id: "pbp-hueylewis"
   crew:
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Peter Van Dam"
+      person_id: "pbp-petervandam"
     - role: "Production Stage Manager"
       name: "Justin Scribner"
       person_id: "61599"
@@ -489,6 +495,30 @@ people:
     - role: "Production Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Associate General Manager"
+      name: "Kyle Christopher"
+      person_id: "pbp-kylechristopher"
+    - role: "Associate General Manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
+    - role: "Company Manager"
+      name: "Claire Trempe"
+      person_id: "18418"
+    - role: "Assistant Company Manager"
+      name: "Luca Fontes"
+      person_id: "pbp-lucafontes"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Gerilyn Shur"
+      person_id: "pbp-gerilynshur"
+    - role: "Advertising, Marketing & Website"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Will Van+Dyke"
@@ -838,21 +868,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising, Marketing & Website | AKA |
-| Assistant Company Manager | Luca Fontes |
-| Associate General Manager | Cathy Kwon, Kyle Christopher |
-| Casting | Peter Van Dam, The TRC Company |
 | Co-Producer | Badlamp Productions, Brad Freeman, Chuck Schwab, Curt Cronin, Dagley Pottruck Productions, Episode Four, Flim Flam Productions, Gary &amp; Marcia Nelson, HLX Invest Co, Huey Lewis, Invisible Wall Productions, John Joseph, John Paterakis, Ken Siebel, Meg Herman, Michael Wilsey Family, Mickey Gooch, Jr, Nederlander Presentations Inc, Primary Wave Music, Regina K. Scully, Stephens Brothers Productions, Susan Major, Whitney Kiely Moehle, Will Meldman |
-| Company Manager | Claire Trempe |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Gerilyn Shur, Rick Miramontez |
 | Producer | Hunter Arnold, Kayla Greenspan, Tyler Mitchell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising, Marketing & Website | AKA |
+| Assistant Company Manager | Luca Fontes |
 | Assistant Stage Manager | Plato Seto |
+| Associate General Manager | Cathy Kwon, Kyle Christopher |
+| Casting | Peter Van Dam, The TRC Company |
+| Company Manager | Claire Trempe |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Gerilyn Shur, Rick Miramontez |
 | Production Props Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Justin Scribner |
 | Rehearsal Stage Manager | Clarissa Marie Ligon |

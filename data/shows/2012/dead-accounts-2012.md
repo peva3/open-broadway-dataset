@@ -220,6 +220,9 @@ people:
       name: "Charlie Stone"
       person_id: "pbp-charliestone"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -232,6 +235,27 @@ people:
     - role: "Stage Manager"
       name: "Julia P Jones"
       person_id: "61008"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Company Manager"
+      name: "Jeff Klein"
+      person_id: "54190"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -433,24 +457,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
 | Associate Producer | Charlie Stone, Jamie Kaye-Phillips |
-| Casting | Caparelliotis Casting |
-| Company Manager | Jeff Klein |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Aaron Meier, Chris Boneau, Kelly Guiod |
 | Producer | 3toGo Entertainment, Amy Nauiokas, David Mirvish, Double Gemini Productions, Ergo Entertainment, Harriet Newman Leve, Jeffrey Finn, John N. Hart Jr., The Shubert Organization |
 | associate producer | Charles Stone |
-| general manager | Ltd. 101 Productions |
 | producer | Double Gemini Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Casting | Caparelliotis Casting |
+| Company Manager | Jeff Klein |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Aaron Meier, Chris Boneau, Kelly Guiod |
 | Production Manager | Peter Fulbright, Tech Production Services, Inc. |
 | Production Stage Manager | Rolt Smith |
 | Stage Manager | Julia P Jones |
+| general manager | Ltd. 101 Productions |
 
 ## Orchestra
 

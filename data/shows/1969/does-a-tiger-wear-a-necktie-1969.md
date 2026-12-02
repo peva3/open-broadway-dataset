@@ -281,12 +281,24 @@ people:
     - role: "stage manager"
       name: "Nate Barnett"
       person_id: "83883"
+    - role: "press representative"
+      name: "Violet Welles"
+      person_id: "107733"
     - role: "Production Stage Manager"
       name: "Leonard Auerbach"
       person_id: "66337"
     - role: "Stage Manager"
       name: "Nate Barnett"
       person_id: "83883"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -557,9 +569,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
 | Producer | Huntington Hartford, Philip Rose |
-| press representative | Violet Welles |
 | producer | Philip Rose |
 | producer (in association with) | Jay Weston |
 
@@ -567,8 +577,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
 | Production Stage Manager | Leonard Auerbach |
 | Stage Manager | Nate Barnett |
+| press representative | Violet Welles |
 | production stage manager | Leonard Auerbach |
 | stage manager | Nate Barnett |
 

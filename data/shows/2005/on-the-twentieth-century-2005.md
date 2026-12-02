@@ -617,6 +617,9 @@ people:
       name: "Andrew Kato"
       person_id: "4730"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Alissa Zulvergold"
       person_id: "3618"
@@ -626,6 +629,12 @@ people:
     - role: "assistant stage manager"
       name: "Jason Truitt"
       person_id: "53205"
+    - role: "press representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "casting consultant"
+      name: "Mark Simon"
+      person_id: "74804"
     - role: "Props Design"
       name: "David Masenheimer"
       person_id: "22043"
@@ -674,6 +683,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Truitt"
       person_id: "53205"
+    - role: "Casting Consultant"
+      name: "Mark Simon"
+      person_id: "74804"
+    - role: "Press Representative"
+      name: "Shaffer Coyle Public Relations"
+      person_id: "99455"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Event Marketing"
+      name: "Adam Jay"
+      person_id: "792"
+    - role: "Event Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
+    - role: "Advertising"
+      name: "Jeff Matisoff"
+      person_id: "pbp-jeffmatisoff"
+    - role: "Advertising"
+      name: "Frank Verlizzo"
+      person_id: "36044"
   orchestra:
     - instrument: "cello"
       performer: "Anik Oulianine"
@@ -1015,30 +1048,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group, Frank Verlizzo, Jeff Matisoff |
 | Artistic Producer | Seth Rudetsky |
-| Casting Consultant | Mark Simon |
 | Consulting Producer | Catherine Cooke |
-| Event Marketing | Adam Jay, HHC Marketing |
 | Executive Producer | Andrew Kato |
-| Press Representative | Jeremy Shaffer, Shaffer Coyle Public Relations |
 | Producer | The Entertainment Community Fund |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | artistic producer | Seth Rudetsky |
-| casting consultant | Mark Simon |
 | consulting producer | Catherine Cooke |
 | executive producer | Andrew Kato |
-| press representative | Jeremy Shaffer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group, Frank Verlizzo, Jeff Matisoff |
 | Assistant Stage Manager | Jason Truitt, Karen Monkel, Mary Kathryn Flynt, Susan Davison |
+| Casting Consultant | Mark Simon |
+| Event Marketing | Adam Jay, HHC Marketing |
+| Press Representative | Jeremy Shaffer, Shaffer Coyle Public Relations |
 | Production Stage Manager | Bernita Robinson |
 | Props Design | David Masenheimer, Jerry Marshall |
 | Stage Manager | Alex Lyu Volckhausen, Bradley Crews, Janet Friedman, Marci Glotzer, Michael Wilhoite, Rachel Wolff, Samuel-Moses Jones, Sarah Tschirpke, Sherry Cohen |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jason Truitt |
+| casting consultant | Mark Simon |
+| press representative | Jeremy Shaffer |
 | production stage manager | Bernita Robinson |
 | stage manager | Alissa Zulvergold |
 

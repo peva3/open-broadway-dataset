@@ -139,18 +139,48 @@ people:
       name: "Amos Abrams"
       person_id: "4319"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "associate general manager"
+      name: "Eric Angelson"
+      person_id: "31101"
+    - role: "company manager"
+      name: "Gary Gunas"
+      person_id: "37708"
     - role: "production stage manager"
       name: "James Pentecost"
       person_id: "52023"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
     - role: "stage manager"
       name: "Rick Ralston"
       person_id: "93351"
+    - role: "general press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "Production Stage Manager"
       name: "James Pentecost"
       person_id: "52023"
     - role: "Stage Manager"
       name: "Rick Ralston"
       person_id: "93351"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Associate General Manager"
+      name: "Eric M. Angelson"
+      person_id: "pbp-ericmangelson"
+    - role: "Company Manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -298,26 +328,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Associate General Manager | Eric M. Angelson |
-| Company Manager | Gary Gunas |
-| General Manager | Marvin A Krauss |
-| General Press Representative | Shirley Herz |
 | Producer | Barry M Brown, Fritz Holt, Gladys Nederlander |
 | Producers' Associate | Amos Abrams |
-| advertising | Ash  LeDonne |
-| associate general manager | Eric Angelson |
-| company manager | Gary Gunas |
-| general manager | Marvin A Krauss |
-| general press representative | Shirley Herz |
 | producer | Gladys Rackmil |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate General Manager | Eric M. Angelson |
+| Company Manager | Gary Gunas |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Shirley Herz |
 | Production Stage Manager | James Pentecost |
 | Stage Manager | Rick Ralston |
+| advertising | Ash  LeDonne |
+| associate general manager | Eric Angelson |
+| company manager | Gary Gunas |
+| general manager | Marvin A Krauss |
+| general press representative | Shirley Herz |
 | production stage manager | James Pentecost |
 | stage manager | Rick Ralston |
 

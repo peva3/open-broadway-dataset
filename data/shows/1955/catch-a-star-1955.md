@@ -398,6 +398,9 @@ people:
     - role: "production stage manager"
       name: "Gene Perlowin"
       person_id: "38015"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "Production Stage Manager"
       name: "Gene Perlowin"
       person_id: "38015"
@@ -407,6 +410,15 @@ people:
     - role: "Stage Manager"
       name: "Bill Smillie"
       person_id: "11279"
+    - role: "General Manager"
+      name: "Arthur Klein"
+      person_id: "7114"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -598,18 +610,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Arthur Klein |
-| Press Representative | Harvey B Sabinson, Karl N Bernstein |
 | Producer | Sy Kleinman |
-| press representative | Harvey B Sabinson |
 | producer | Sy Kleinman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Arthur Klein |
+| Press Representative | Harvey B Sabinson, Karl N Bernstein |
 | Production Stage Manager | Gene Perlowin |
 | Stage Manager | Bill Smillie, John Foster |
+| press representative | Harvey B Sabinson |
 | production stage manager | Gene Perlowin |
 | stage manager | Bill Smillie |
 

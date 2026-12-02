@@ -190,12 +190,39 @@ people:
       name: "Barbara Burns"
       person_id: "8161"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alisa Adler"
       person_id: "3572"
+    - role: "advertising"
+      name: "Concerts on the Green Advertising"
+      person_id: "19419"
+    - role: "associate general manager"
+      name: "Gary Gunas"
+      person_id: "37708"
     - role: "Production Stage Manager"
       name: "Alisa Adler"
       person_id: "3572"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Associate General Manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "General Press Representative"
+      name: "Solters &amp; Roskin, Inc."
+      person_id: "pbp-soltersamproskininc"
+    - role: "General Press Representative"
+      name: "Elizabeth Rodman"
+      person_id: "29734"
+    - role: "Advertising"
+      name: "Concerts on the Green Advertising"
+      person_id: "19419"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -355,23 +382,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Concerts on the Green Advertising |
-| Associate General Manager | Gary Gunas |
 | Associate Producer | Barbara Burns |
-| General Manager | Marvin A. Krauss Associates |
-| General Press Representative | Elizabeth Rodman, Solters &amp; Roskin, Inc. |
 | Producer | Lorne Michaels, Ron Delsener |
-| advertising | Concerts on the Green Advertising |
-| associate general manager | Gary Gunas |
 | associate producer | Barbara Burns |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Concerts on the Green Advertising |
+| Associate General Manager | Gary Gunas |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Elizabeth Rodman, Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Alisa Adler |
+| advertising | Concerts on the Green Advertising |
+| associate general manager | Gary Gunas |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Alisa Adler |
 
 ## Orchestra

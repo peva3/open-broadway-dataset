@@ -412,18 +412,63 @@ people:
       name: "Fred Menowitz"
       person_id: "36556"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Bruce Blaine"
       person_id: "13128"
     - role: "production stage manager"
       name: "Elissa Lane"
       person_id: "29457"
+    - role: "general press representative"
+      name: "Louise Weiner"
+      person_id: "69655"
+    - role: "general manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "company manager"
+      name: "Oliver W Nicoll"
+      person_id: "86000"
     - role: "Production Stage Manager"
       name: "Elissa Lane"
       person_id: "29457"
     - role: "Assistant Stage Manager"
       name: "Bruce Blaine"
       person_id: "13128"
+    - role: "General Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "General Manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "Company Manager"
+      name: "Oliver W Nicoll"
+      person_id: "86000"
+    - role: "General Press Representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "General Press Representative"
+      name: "Louise Weiner"
+      person_id: "69655"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "General Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "General Manager"
+      name: "George Thorn"
+      person_id: "39476"
+    - role: "General Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Press Representative"
+      name: "Stanley F Kamkinsky"
+      person_id: "100866"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -641,26 +686,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
 | Associate Producer | Bruce Diamond, Fred Menowitz |
-| Company Manager | Oliver W Nicoll |
-| General Manager | George Thorn, Leonard A Mulhern, Michael Goldreyer, Michael Kasdan |
-| General Press Representative | Howard Atlee, John Springer Associates, Louise Weiner |
-| Press Representative | David Roggensack, Stanley F Kamkinsky |
 | Producer | Albert Zuckerman, Jay H Fuchs, Jerry Schlossberg, Theater 1969 |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Oliver W Nicoll |
-| general manager | Michael Kasdan |
-| general press representative | Louise Weiner |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Bruce Blaine |
+| Company Manager | Oliver W Nicoll |
+| General Manager | George Thorn, Leonard A Mulhern, Michael Goldreyer, Michael Kasdan |
+| General Press Representative | Howard Atlee, John Springer Associates, Louise Weiner |
+| Press Representative | David Roggensack, Stanley F Kamkinsky |
 | Production Stage Manager | Elissa Lane |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Bruce Blaine |
+| company manager | Oliver W Nicoll |
+| general manager | Michael Kasdan |
+| general press representative | Louise Weiner |
 | production stage manager | Elissa Lane |
 
 ## Orchestra

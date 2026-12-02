@@ -142,9 +142,24 @@ people:
     - role: "production stage manager"
       name: "BD Kranz"
       person_id: "7987"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "general manager"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
     - role: "Production Stage Manager"
       name: "Ben Kranz"
       person_id: "9237"
+    - role: "General Manager"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -291,18 +306,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Kermit Bloomgarden |
-| Press Representative | John L Toohey, Richard Maney |
 | Producer | Herman Shumlin |
-| general manager | Kermit Bloomgarden |
-| press representative | John L Toohey |
 | producer | Herman Shumlin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Kermit Bloomgarden |
+| Press Representative | John L Toohey, Richard Maney |
 | Production Stage Manager | Ben Kranz |
+| general manager | Kermit Bloomgarden |
+| press representative | John L Toohey |
 | production stage manager | BD Kranz |
 
 ## Orchestra

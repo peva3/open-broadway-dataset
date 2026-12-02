@@ -233,12 +233,24 @@ people:
       name: "Robert G Bartner"
       person_id: "94129"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "production stage manager"
       name: "Cheryl Mintz"
       person_id: "17509"
+    - role: "company manager"
+      name: "Elie Landau"
+      person_id: "29318"
     - role: "stage manager"
       name: "Joshua Halperin"
       person_id: "60355"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Manager"
       name: "Tech Production Services, Inc."
       person_id: "pbp-techproductionservicesinc"
@@ -248,6 +260,33 @@ people:
     - role: "Stage Manager"
       name: "Joshua Halperin"
       person_id: "60355"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Elie Landau"
+      person_id: "29318"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Stage Manager"
       name: "Richard Costabile"
       person_id: "92620"
@@ -568,20 +607,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Robert G Bartner |
-| Casting | Bernard Telsey |
 | Co-Producer | Ray Larsen |
-| Company Manager | Elie Landau |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Barlow Hartman |
-| Marketing | HHC Marketing |
-| Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
 | Producer | Daryl Roth, Roger Berlind |
-| advertising | Inc. Spotco |
-| company manager | Elie Landau |
-| general manager | Ltd. 101 Productions |
-| press representative | Barlow Hartman Public Relations |
 | producer | Daryl Roth |
 | producer (in association with) | Robert G Bartner |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -590,9 +618,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Bernard Telsey |
+| Company Manager | Elie Landau |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Barlow Hartman |
+| Marketing | HHC Marketing |
+| Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Manager | Tech Production Services, Inc. |
 | Production Stage Manager | Cheryl Mintz |
 | Stage Manager | Joshua Halperin, Richard Costabile |
+| advertising | Inc. Spotco |
+| company manager | Elie Landau |
+| general manager | Ltd. 101 Productions |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Cheryl Mintz |
 | stage manager | Joshua Halperin |
 

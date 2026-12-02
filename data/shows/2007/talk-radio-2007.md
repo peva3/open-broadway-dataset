@@ -373,12 +373,30 @@ people:
       name: "Portland Center for Visual Arts"
       person_id: "pbp-portlandcenterforvisualarts"
   crew:
+    - role: "general manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "company manager"
+      name: "Daniel Kuney"
+      person_id: "20974"
+    - role: "press representative"
+      name: "Irene Gandy"
+      person_id: "48451"
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
     - role: "stage manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "web design/web marketing"
+      name: "Steve Tate"
+      person_id: "101602"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -388,6 +406,39 @@ people:
     - role: "Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Company Manager"
+      name: "Daniel Kuney"
+      person_id: "20974"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "General Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "General Press Representative"
+      name: "Mark Barber"
+      person_id: "pbp-markbarber"
+    - role: "General Press Representative"
+      name: "Matt Greenstein"
+      person_id: "pbp-mattgreenstein"
+    - role: "General Press Representative"
+      name: "Nicole Lee"
+      person_id: "pbp-nicolelee"
+    - role: "General Press Representative"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "Web Design/Web Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -780,32 +831,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | Portland Center for Visual Arts |
+| Producer | Francis Finlay, Herb Blodgett, Irving Welzer, JAM Theatricals, James Fuld Jr., James Riley, Jeffrey Richards, Jerry Frankel, Judith Hansen, Mary Lu Roffe, Morton Swinsky, Patty Ann Lacerte, Ronald Frankel, Sheldon Stein, Steve Green, StylesFour Productions, Terri B. Childs, Timothy Childs |
+| producer | Irving Welzer |
+| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
 | Casting | Telsey + Company |
 | Company Manager | Daniel Kuney |
 | General Manager | Albert Poland |
 | General Press Representative | Elon Rutberg, Irene Gandy, Jeffrey Richards Associates, Mark Barber, Matt Greenstein, Nicole Lee |
-| Original Producer | Portland Center for Visual Arts |
-| Producer | Francis Finlay, Herb Blodgett, Irving Welzer, JAM Theatricals, James Fuld Jr., James Riley, Jeffrey Richards, Jerry Frankel, Judith Hansen, Mary Lu Roffe, Morton Swinsky, Patty Ann Lacerte, Ronald Frankel, Sheldon Stein, Steve Green, StylesFour Productions, Terri B. Childs, Timothy Childs |
+| Production Stage Manager | Jane Grey-Jones |
+| Properties Coordinator | Kathy FabianPropstar |
+| Stage Manager | Matthew Farrell |
 | Web Design/Web Marketing | Situation Interactive |
 | advertising | Inc. Serino Coyne |
 | casting | Bernard Telsey |
 | company manager | Daniel Kuney |
 | general manager | Albert Poland |
 | press representative | Irene Gandy |
-| producer | Irving Welzer |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| web design/web marketing | Steve Tate |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Jane Grey-Jones |
-| Properties Coordinator | Kathy FabianPropstar |
-| Stage Manager | Matthew Farrell |
 | production stage manager | Jane Grey |
 | stage manager | Matthew Farrell |
+| web design/web marketing | Steve Tate |
 
 ## Orchestra
 

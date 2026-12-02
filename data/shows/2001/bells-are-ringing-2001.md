@@ -627,15 +627,30 @@ people:
       name: "Richard Berger"
       person_id: "pbp-richardberger"
   crew:
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "company manager"
+      name: "Bruce Kagel"
+      person_id: "13194"
     - role: "production stage manager"
       name: "Erica Schwartz"
       person_id: "31308"
     - role: "stage manager"
       name: "James Latus"
       person_id: "51788"
+    - role: "assistant company manager"
+      name: "James Matthew Thompson"
+      person_id: "51877"
     - role: "assistant stage manager"
       name: "Richard Rauscher"
       person_id: "93074"
+    - role: "general manager"
+      name: "Robert V Straus"
+      person_id: "94920"
+    - role: "casting"
+      name: "Stephanie Klapper"
+      person_id: "101145"
     - role: "Production Stage Manager"
       name: "Erica Schwartz"
       person_id: "31308"
@@ -645,6 +660,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Rauscher"
       person_id: "93074"
+    - role: "Casting"
+      name: "Stephanie Klapper"
+      person_id: "101145"
+    - role: "General Manager"
+      name: "Robert V. Straus Productions, Inc."
+      person_id: "pbp-robertvstrausproductionsinc"
+    - role: "General Manager"
+      name: "Robert V Straus"
+      person_id: "94920"
+    - role: "General Manager"
+      name: "Ellen Rusconi"
+      person_id: "29999"
+    - role: "Company Manager"
+      name: "Bruce Kagel"
+      person_id: "13194"
+    - role: "Associate Company Manager"
+      name: "Joseph Matthew Thompson"
+      person_id: "pbp-josephmatthewthompson"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Ash Curtis"
+      person_id: "pbp-ashcurtis"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra:
     - instrument: "trumpet"
       performer: "Bruce Staelens"
@@ -1110,22 +1164,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Associate Company Manager | Joseph Matthew Thompson |
 | Associate Producer | Alan S Kopit, Richard Berger |
-| Casting | Stephanie Klapper |
-| Company Manager | Bruce Kagel |
-| General Manager | Ellen Rusconi, Robert V Straus, Robert V. Straus Productions, Inc. |
-| General Press Representative | Barlow Hartman |
-| Marketing | Leanne Schanzer Promotions |
-| Press Representative | Ash Curtis, Jeremy Shaffer, John Barlow, Michael Hartman |
 | Producer | Anthony R. Russo, James L Simon, Mark Balsam, Mark Goldberg, Mitchell Maxwell, Robert Barandes, Victoria Maxwell |
-| assistant company manager | James Matthew Thompson |
 | associate producer | Alan S Kopit |
-| casting | Stephanie Klapper |
-| company manager | Bruce Kagel |
-| general manager | Robert V Straus |
-| press representative | Barlow Hartman Public Relations |
 | producer | James L Simon |
 | producer (in association with) | Allen M Shore |
 
@@ -1133,10 +1174,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
 | Assistant Stage Manager | Richard Rauscher |
+| Associate Company Manager | Joseph Matthew Thompson |
+| Casting | Stephanie Klapper |
+| Company Manager | Bruce Kagel |
+| General Manager | Ellen Rusconi, Robert V Straus, Robert V. Straus Productions, Inc. |
+| General Press Representative | Barlow Hartman |
+| Marketing | Leanne Schanzer Promotions |
+| Press Representative | Ash Curtis, Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Stage Manager | Erica Schwartz |
 | Stage Manager | James Latus |
+| assistant company manager | James Matthew Thompson |
 | assistant stage manager | Richard Rauscher |
+| casting | Stephanie Klapper |
+| company manager | Bruce Kagel |
+| general manager | Robert V Straus |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Erica Schwartz |
 | stage manager | James Latus |
 

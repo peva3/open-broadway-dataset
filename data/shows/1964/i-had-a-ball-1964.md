@@ -525,12 +525,27 @@ people:
     - role: "assistant stage manager"
       name: "Bob Bernard"
       person_id: "11934"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
     - role: "stage manager"
       name: "Nathan Caldwell Jr."
       person_id: "83911"
+    - role: "assistant press representative"
+      name: "Paul Solomon"
+      person_id: "88003"
+    - role: "general manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "company manager"
+      name: "SM Handelsman"
+      person_id: "97709"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -540,12 +555,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bob D Bernard"
       person_id: "11969"
+    - role: "General Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Company Manager"
+      name: "Sam Handelsman"
+      person_id: "98100"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Assistant Press Representative"
+      name: "Paul Solomon"
+      person_id: "88003"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "Production Stage Manager"
       name: "Jerry Adler"
       person_id: "54877"
     - role: "Assistant Stage Manager"
       name: "Marty Allen"
       person_id: "75407"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -815,27 +851,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Assistant Press Representative | Paul Solomon |
-| Company Manager | Sam Handelsman |
-| General Manager | Philip Adler |
-| Press Representative | Frank Goodman, Martin Shwartz, Robert Ganshaw |
 | Producer | Joseph Kipness |
-| advertising | Lawrence Weiner And Associates |
-| assistant press representative | Paul Solomon |
-| company manager | SM Handelsman |
-| general manager | Philip Adler |
-| press representative | Martin Shwartz |
 | producer | Joseph Kipness |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Assistant Press Representative | Paul Solomon |
 | Assistant Stage Manager | Bob D Bernard, Marty Allen |
+| Company Manager | Sam Handelsman |
+| General Manager | Philip Adler |
+| Press Representative | Frank Goodman, Martin Shwartz, Robert Ganshaw |
 | Production Stage Manager | Jerry Adler, Mortimer V Halpern |
 | Stage Manager | Nathan Caldwell Jr. |
+| advertising | Lawrence Weiner And Associates |
+| assistant press representative | Paul Solomon |
 | assistant stage manager | Bob Bernard |
+| company manager | SM Handelsman |
+| general manager | Philip Adler |
+| press representative | Martin Shwartz |
 | production stage manager | Mortimer Halpern |
 | stage manager | Nathan Caldwell Jr. |
 

@@ -463,6 +463,18 @@ people:
       name: "Sydney Beers"
       person_id: "102516"
   crew:
+    - role: "company manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -475,6 +487,27 @@ people:
     - role: "Production Props"
       name: "Julie Sandy"
       person_id: "pbp-juliesandy"
+    - role: "Company Manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Alexandra Cutler"
+      person_id: "pbp-alexandracutler"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "General Manager, Roundabout Theatre Company"
+      name: "Sydney Beers"
+      person_id: "102516"
   orchestra:
     - instrument: "Keyboards"
       performer: "Justin Hornback"
@@ -1028,14 +1061,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Carrie Gardner, Jim Carnahan, Stephen Kopel |
-| Company Manager | Cathy Kwon |
 | Executive Producer | Sydney Beers |
-| General Manager, Roundabout Theatre Company | Sydney Beers |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| company manager | Cathy Kwon |
 | producer | Universal Stage Productions |
 | producer (chief administrative officer, roundabout theatre company) | Steve Dow |
 | producer (executive producer, goodspeed musicals) | Michael P Price |
@@ -1046,9 +1073,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Kate Dial |
+| Casting | Carrie Gardner, Jim Carnahan, Stephen Kopel |
+| Company Manager | Cathy Kwon |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Production Props | Julie Sandy |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
+| company manager | Cathy Kwon |
 
 ## Orchestra
 

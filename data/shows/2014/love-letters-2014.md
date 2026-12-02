@@ -205,15 +205,57 @@ people:
       name: "Jonathan Demar"
       person_id: "59118"
   crew:
+    - role: "company manager"
+      name: "Elizabeth M Talmadge"
+      person_id: "29663"
     - role: "production stage manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "general manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
     - role: "Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "Casting"
+      name: "Andrew Femenella"
+      person_id: "pbp-andrewfemenella"
+    - role: "General Manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "Company Manager"
+      name: "Elizabeth M Talmadge"
+      person_id: "29663"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Advertising/Marketing/Digital"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing/Promotions"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -434,20 +476,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing/Digital | AKA |
 | Associate Producer | Jeffrey Solis, Jonathan Demar |
-| Casting | Andrew Femenella, Telsey + Company, William Cantler |
 | Co-Producer | Dan Frishwasser, Elliott Masie, Joe Sirola, Jon Bierman, Mai Nguyen, Paige Patel, Scott Lane, Tim Degraye |
-| Company Manager | Elizabeth M Talmadge |
-| General Manager | Peter Bogyo |
-| General Press Representative | Polk &amp; Co. |
-| Marketing/Promotions | Leanne Schanzer Promotions |
-| Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
 | Producer | Barbara Broccoli, Colleen Camp, Frederick Zollo, Judith Ann Abrams, Kenneth Teaton, Louis G. Spisto, Michael G. Wilson, Nelle Nugent, Olympus Theatricals, Patricia Flicker Addiss, Postmark Entertainment |
 | associate producer | Jeffrey Solis |
-| casting | Telsey + Company |
-| company manager | Elizabeth M Talmadge |
-| general manager | Peter Bogyo |
 | producer | Fredrick Zollo |
 | producer (in association with) | Joseph Sirola |
 
@@ -455,8 +487,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing/Digital | AKA |
+| Casting | Andrew Femenella, Telsey + Company, William Cantler |
+| Company Manager | Elizabeth M Talmadge |
+| General Manager | Peter Bogyo |
+| General Press Representative | Polk &amp; Co. |
+| Marketing/Promotions | Leanne Schanzer Promotions |
+| Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
 | Production Stage Manager | Matthew Farrell |
 | Stage Manager | Karen Armstrong |
+| casting | Telsey + Company |
+| company manager | Elizabeth M Talmadge |
+| general manager | Peter Bogyo |
 | production stage manager | Matthew Farrell |
 
 ## Orchestra

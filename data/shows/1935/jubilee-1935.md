@@ -1064,12 +1064,21 @@ people:
       name: "Sam H Harris"
       person_id: "98098"
   crew:
+    - role: "assistant press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "stage manager"
       name: "E John Kennedy"
       person_id: "26140"
     - role: "assistant stage manager"
       name: "Jerome Whyte"
       person_id: "54862"
+    - role: "press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "company manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
     - role: "Stage Manager"
       name: "E John Kennedy"
       person_id: "26140"
@@ -1082,6 +1091,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jack Voeth"
       person_id: "50721"
+    - role: "Company Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "Assistant Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1360,21 +1378,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Ben Kornzweig |
-| Company Manager | Morris Jacobs |
-| Press Representative | John Peter Toohey |
 | Producer | Max Gordon, Sam H Harris |
-| assistant press representative | Ben Kornzweig |
-| company manager | Morris Jacobs |
-| press representative | John Peter Toohey |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Ben Kornzweig |
 | Assistant Stage Manager | Bernard Hart, Jack Voeth, Jerome Whyte |
+| Company Manager | Morris Jacobs |
+| Press Representative | John Peter Toohey |
 | Stage Manager | E John Kennedy |
+| assistant press representative | Ben Kornzweig |
 | assistant stage manager | Jerome Whyte |
+| company manager | Morris Jacobs |
+| press representative | John Peter Toohey |
 | stage manager | E John Kennedy |
 
 ## Orchestra

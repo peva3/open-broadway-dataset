@@ -457,12 +457,18 @@ people:
     - role: "stage manager"
       name: "Anthony Pelly"
       person_id: "6238"
+    - role: "company manager"
+      name: "Ben Boyar"
+      person_id: "9147"
     - role: "production manager"
       name: "David Kentish"
       person_id: "21911"
     - role: "assistant stage manager"
       name: "Jessie Barclay"
       person_id: "55224"
+    - role: "general manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
     - role: "Production Manager"
       name: "David Kentish"
       person_id: "21911"
@@ -472,6 +478,12 @@ people:
     - role: "Stage Manager"
       name: "Terence Owen"
       person_id: "103425"
+    - role: "General Manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Company Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -663,11 +675,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Ben A Boyar |
-| General Manager | Morton Gottlieb |
 | Producer | Gilbert Miller |
-| company manager | Ben Boyar |
-| general manager | Morton Gottlieb |
 | producer | Gilbert Miller |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -675,9 +683,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ben A Boyar |
+| General Manager | Morton Gottlieb |
 | Production Manager | David Kentish |
 | Stage Manager | Anthony Pelly, Terence Owen |
 | assistant stage manager | Jessie Barclay |
+| company manager | Ben Boyar |
+| general manager | Morton Gottlieb |
 | production manager | David Kentish |
 | stage manager | Anthony Pelly |
 

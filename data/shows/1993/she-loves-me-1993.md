@@ -498,15 +498,36 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "roundabout general manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "company manager"
+      name: "Erich Hamner"
+      person_id: "31318"
     - role: "production manager"
       name: "Jeremiah J Harris"
       person_id: "54704"
     - role: "production stage manager"
       name: "Kathy J Faul"
       person_id: "62721"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
     - role: "stage manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
+    - role: "casting"
+      name: "McCorkleCole Casting"
+      person_id: "77910"
     - role: "assistant stage manager"
       name: "Michael A Clarke"
       person_id: "78401"
@@ -516,9 +537,33 @@ people:
     - role: "Stage Manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
+    - role: "Casting"
+      name: "McCorkleCole Casting"
+      person_id: "77910"
+    - role: "Roundabout General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "Nappi / Eliran Advertising, Ltd."
+      person_id: "pbp-nappieliranadvertisingltd"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
     - role: "Production Manager"
       name: "Jeremiah J Harris"
       person_id: "54704"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "Erich Hamner"
+      person_id: "31318"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
   orchestra:
     - instrument: "violin"
       performer: "Alexander Vselensky"
@@ -1346,38 +1391,38 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., Nappi / Eliran Advertising, Ltd. |
 | Associate Producer | Nick Scandalios |
-| Casting | McCorkleCole Casting |
-| Company Manager | Erich Hamner |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Aperture Public Relations |
-| Marketing Consultant | Margery Singer |
 | Original Producer | Roundabout Theatre Company |
 | Producer | Elliot Martin, James M Nederlander, Roundabout Theatre Company |
-| Roundabout General Manager | Ellen Richard |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Nick Scandalios |
-| casting | McCorkleCole Casting |
-| company manager | Erich Hamner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Boneau  Bryan Brown |
-| marketing consultant | Margery Singer |
 | producer | James M Nederlander |
 | producer (in association with) | Herbert Wasserman |
 | producer (original production) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| roundabout general manager | Ellen Richard |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., Nappi / Eliran Advertising, Ltd. |
+| Casting | McCorkleCole Casting |
+| Company Manager | Erich Hamner |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing Consultant | Margery Singer |
 | Production Manager | Jeremiah J Harris |
 | Production Stage Manager | Kathy J Faul |
+| Roundabout General Manager | Ellen Richard |
 | Stage Manager | Matthew T Mundinger |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Michael A Clarke |
+| casting | McCorkleCole Casting |
+| company manager | Erich Hamner |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Boneau  Bryan Brown |
+| marketing consultant | Margery Singer |
 | production manager | Jeremiah J Harris |
 | production stage manager | Kathy J Faul |
+| roundabout general manager | Ellen Richard |
 | stage manager | Matthew T Mundinger |
 
 ## Orchestra

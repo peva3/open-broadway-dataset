@@ -202,18 +202,63 @@ people:
       name: "Adela Holzer"
       person_id: "875"
   crew:
+    - role: "press associate"
+      name: "Carl Samrock"
+      person_id: "14373"
+    - role: "company manager"
+      name: "James Mennen"
+      person_id: "51914"
     - role: "assistant stage manager"
       name: "Ken Sherber"
       person_id: "63231"
+    - role: "general manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "casting"
+      name: "Leonard Finger"
+      person_id: "66370"
+    - role: "general press representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
     - role: "production stage manager"
       name: "Martha Knight"
       person_id: "75109"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "Press Associate"
+      name: "Carl Samrock"
+      person_id: "14373"
+    - role: "Press Associate"
+      name: "Warren Knowlton"
+      person_id: "109521"
     - role: "Production Stage Manager"
       name: "Martha Knight"
       person_id: "75109"
     - role: "Assistant Stage Manager"
       name: "Ken Sherber"
       person_id: "63231"
+    - role: "Casting"
+      name: "Leonard Finger"
+      person_id: "66370"
+    - role: "General Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "Company Manager"
+      name: "James Mennen"
+      person_id: "51914"
+    - role: "General Press Representative"
+      name: "Michael Alpert Public Relations"
+      person_id: "pbp-michaelalpertpublicrelations"
+    - role: "General Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -356,28 +401,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
-| Casting | Leonard Finger |
-| Company Manager | James Mennen |
-| General Manager | Leonard A Mulhern |
-| General Press Representative | Marilynn LeVine, Michael Alpert Public Relations |
-| Press Associate | Carl Samrock, Warren Knowlton |
 | Producer | Adela Holzer |
-| advertising | Mike Mones |
-| casting | Leonard Finger |
-| company manager | James Mennen |
-| general manager | Leonard A Mulhern |
-| general press representative | Marilynn LeVine |
-| press associate | Carl Samrock |
 | producer | Adela Holzer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
 | Assistant Stage Manager | Ken Sherber |
+| Casting | Leonard Finger |
+| Company Manager | James Mennen |
+| General Manager | Leonard A Mulhern |
+| General Press Representative | Marilynn LeVine, Michael Alpert Public Relations |
+| Press Associate | Carl Samrock, Warren Knowlton |
 | Production Stage Manager | Martha Knight |
+| advertising | Mike Mones |
 | assistant stage manager | Ken Sherber |
+| casting | Leonard Finger |
+| company manager | James Mennen |
+| general manager | Leonard A Mulhern |
+| general press representative | Marilynn LeVine |
+| press associate | Carl Samrock |
 | production stage manager | Martha Knight |
 
 ## Orchestra

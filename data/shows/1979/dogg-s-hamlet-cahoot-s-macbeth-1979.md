@@ -229,9 +229,21 @@ people:
     - role: "production stage manager"
       name: "George Allison Elmer"
       person_id: "38288"
+    - role: "advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
     - role: "stage manager"
       name: "\"ii\" Jennifer Smith"
       person_id: "54607"
+    - role: "company manager"
+      name: "Johanna Pool"
+      person_id: "56697"
+    - role: "press representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
     - role: "Production Stage Manager"
       name: "George Allison Elmer"
       person_id: "38288"
@@ -244,6 +256,24 @@ people:
     - role: "Stage Manager"
       name: "Richard Delahanty"
       person_id: "pbp-richarddelahanty"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Johanna Pool"
+      person_id: "56697"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -397,25 +427,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
 | Associate Producer | James Ware |
-| Company Manager | Johanna Pool |
-| General Manager | Ralph Roseman, Theatre Now, Inc. |
-| Press Representative | Patricia Krawitz |
 | Producer | Inter-Action's British American Repertory Company |
-| advertising | Hy Jacobs |
 | associate producer | James Ware |
-| company manager | Johanna Pool |
-| general manager | Ralph Roseman |
-| press representative | Patricia McLean Krawitz |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
+| Company Manager | Johanna Pool |
+| General Manager | Ralph Roseman, Theatre Now, Inc. |
+| Press Representative | Patricia Krawitz |
 | Production Stage Manager | George Allison Elmer |
 | Stage Manager | David Millard, Jennifer Smith, Richard Delahanty |
+| advertising | Hy Jacobs |
+| company manager | Johanna Pool |
+| general manager | Ralph Roseman |
+| press representative | Patricia McLean Krawitz |
 | production stage manager | George Allison Elmer |
 | stage manager | "ii" Jennifer Smith |
 

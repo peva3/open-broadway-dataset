@@ -372,15 +372,33 @@ people:
       name: "Neal Street Productions"
       person_id: "84020"
   crew:
+    - role: "press associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "Charles Means"
       person_id: "16737"
+    - role: "casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
     - role: "stage manager"
       name: "Elizabeth Moloney"
       person_id: "29683"
+    - role: "mtc general manager"
+      name: "Florie Seery"
+      person_id: "34349"
     - role: "production manager"
       name: "Kurt Gardner"
       person_id: "64216"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
     - role: "Production Manager"
       name: "Kurt Gardner"
       person_id: "64216"
@@ -396,6 +414,33 @@ people:
     - role: "Stage Manager"
       name: "Elizabeth Moloney"
       person_id: "29683"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Company Manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -625,19 +670,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | David Caparelliotis |
-| Company Manager | Seth Shepsle |
 | Executive Producer | Barry Grove |
-| MTC General Manager | Florie Seery |
-| Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver, Matt Ross |
 | Producer | Bob Boyett, Manhattan+Theatre+Club, Neal Street Productions, Roger Berlind |
-| advertising | Inc. Spotco |
-| casting | David Caparelliotis |
-| company manager | Seth Shepsle |
-| mtc general manager | Florie Seery |
-| press associate | Aaron Meier |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement) | Neal Street Productions |
 
@@ -645,11 +679,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Production Manager | Kelsey Martinez |
 | Associate Production Manager | Philip Naudé |
+| Casting | David Caparelliotis |
+| Company Manager | Seth Shepsle |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver, Matt Ross |
 | Production Manager | Kurt Gardner |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Elizabeth Moloney |
+| advertising | Inc. Spotco |
+| casting | David Caparelliotis |
+| company manager | Seth Shepsle |
+| mtc general manager | Florie Seery |
+| press associate | Aaron Meier |
+| press representative | Boneau  Bryan Brown |
 | production manager | Kurt Gardner |
 | production stage manager | Charles Means |
 | stage manager | Elizabeth Moloney |

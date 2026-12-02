@@ -197,12 +197,27 @@ people:
       name: "Michael Kumor"
       person_id: "78868"
   crew:
+    - role: "casting"
+      name: "Alan Filderman"
+      person_id: "1812"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "assistant stage manager"
       name: "Bryan Landrine"
       person_id: "13303"
     - role: "production stage manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "company manager"
+      name: "Scott T Stevens"
+      person_id: "99070"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "marketing"
+      name: "The Walton Group"
+      person_id: "103955"
     - role: "Production Stage Manager"
       name: "Kimberly Russell"
       person_id: "63860"
@@ -212,6 +227,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bryan Landrine"
       person_id: "13303"
+    - role: "Casting"
+      name: "Alan Filderman"
+      person_id: "1812"
+    - role: "Company Manager"
+      name: "Scott T Stevens"
+      person_id: "99070"
+    - role: "Marketing"
+      name: "The Walton Group"
+      person_id: "103955"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -366,16 +390,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Michael Kumor |
-| Casting | Alan Filderman |
-| Company Manager | Scott T Stevens |
-| Marketing | The Walton Group |
 | Producer | Andrew Kato, Broadway Cares / Equity Fights AIDS |
-| advertising | Inc. Serino Coyne |
 | associate producer | Michael Kumor |
-| casting | Alan Filderman |
-| company manager | Scott T Stevens |
-| marketing | The Walton Group |
-| press representative | Boneau  Bryan Brown |
 | producer | Andrew Kato |
 
 ## Stage Crew
@@ -383,8 +399,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bryan Landrine, Samuel-Moses Jones |
+| Casting | Alan Filderman |
+| Company Manager | Scott T Stevens |
+| Marketing | The Walton Group |
 | Production Stage Manager | Kimberly Russell |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Bryan Landrine |
+| casting | Alan Filderman |
+| company manager | Scott T Stevens |
+| marketing | The Walton Group |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Kimberly Russell |
 
 ## Orchestra

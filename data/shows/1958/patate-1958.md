@@ -118,15 +118,36 @@ people:
     - role: "stage manager"
       name: "Eugene Stuckmann"
       person_id: "32454"
+    - role: "general manager"
+      name: "George Banyai"
+      person_id: "38339"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "production stage manager"
       name: "Richard Bender"
       person_id: "92513"
+    - role: "company manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "Production Stage Manager"
       name: "Richard Bender"
       person_id: "92513"
     - role: "Stage Manager"
       name: "Eugene Stuckmann"
       person_id: "32454"
+    - role: "General Manager"
+      name: "George Banyai"
+      person_id: "38339"
+    - role: "Company Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -274,21 +295,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Roy A Somlyo |
-| General Manager | George Banyai |
-| Press Representative | Martin Shwartz, Richard Maney |
 | Producer | Gilbert Miller |
-| company manager | Roy A Somlyo |
-| general manager | George Banyai |
-| press representative | Martin Shwartz |
 | producer | Gilbert Miller |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Roy A Somlyo |
+| General Manager | George Banyai |
+| Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Richard Bender |
 | Stage Manager | Eugene Stuckmann |
+| company manager | Roy A Somlyo |
+| general manager | George Banyai |
+| press representative | Martin Shwartz |
 | production stage manager | Richard Bender |
 | stage manager | Eugene Stuckmann |
 

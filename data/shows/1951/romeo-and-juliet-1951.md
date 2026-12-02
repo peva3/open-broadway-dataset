@@ -399,6 +399,9 @@ people:
     - role: "stage manager"
       name: "Arthur Marlowe"
       person_id: "7171"
+    - role: "press representative"
+      name: "David Tebet"
+      person_id: "22337"
     - role: "production stage manager"
       name: "John E Sola"
       person_id: "57357"
@@ -411,6 +414,12 @@ people:
     - role: "Stage Manager"
       name: "Edmund Bayliss"
       person_id: "pbp-edmundbayliss"
+    - role: "Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - role: "Press Representative"
+      name: "David Tebet"
+      person_id: "22337"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -637,17 +646,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Tebet, Willard Keefe |
 | Producer | Dwight Deere Wiman |
-| press representative | David Tebet |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Tebet, Willard Keefe |
 | Production Stage Manager | John E Sola |
 | Stage Manager | Arthur Marlowe, Edmund Bayliss |
+| press representative | David Tebet |
 | production stage manager | John E Sola |
 | stage manager | Arthur Marlowe |
 

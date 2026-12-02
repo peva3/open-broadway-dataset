@@ -309,12 +309,24 @@ people:
     - role: "stage manager"
       name: "Arthur Marlowe"
       person_id: "7171"
+    - role: "press representative"
+      name: "Bob Ullman"
+      person_id: "12171"
     - role: "assistant stage manager"
       name: "Jim Oyster"
       person_id: "55533"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "general manager"
+      name: "Norman Maibaum"
+      person_id: "85446"
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "company manager"
+      name: "Paul Groll"
+      person_id: "87651"
     - role: "Production Stage Manager"
       name: "Paul Foley"
       person_id: "87606"
@@ -324,6 +336,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Oyster"
       person_id: "55533"
+    - role: "General Manager"
+      name: "Norman Maibaum"
+      person_id: "85446"
+    - role: "Company Manager"
+      name: "Paul Groll"
+      person_id: "87651"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -487,16 +517,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Anthony Parella |
-| Company Manager | Paul Groll |
-| General Manager | Norman Maibaum |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Bob Ullman, Leo Stern |
 | Producer | André Gouldston, Jay Julien |
 | associate producer | Anthony Parella |
-| company manager | Paul Groll |
-| general manager | Norman Maibaum |
-| general press representative | Lee Solters |
-| press representative | Bob Ullman |
 | producer | Jay Julien |
 | producer (by arrangement with) | Peter Saunders |
 
@@ -505,9 +527,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jim Oyster |
+| Company Manager | Paul Groll |
+| General Manager | Norman Maibaum |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Bob Ullman, Leo Stern |
 | Production Stage Manager | Paul Foley |
 | Stage Manager | Arthur Marlowe |
 | assistant stage manager | Jim Oyster |
+| company manager | Paul Groll |
+| general manager | Norman Maibaum |
+| general press representative | Lee Solters |
+| press representative | Bob Ullman |
 | production stage manager | Paul A Foley |
 | stage manager | Arthur Marlowe |
 

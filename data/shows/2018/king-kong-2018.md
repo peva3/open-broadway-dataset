@@ -841,6 +841,9 @@ people:
       name: "Barbara Darwall"
       person_id: "8195"
   crew:
+    - role: "general manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -862,6 +865,36 @@ people:
     - role: "Production Props"
       name: "Eric Reynolds"
       person_id: "pbp-ericreynolds"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Manager"
+      name: "Mark Shacket"
+      person_id: "pbp-markshacket"
+    - role: "Company Manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
+    - role: "Assistant Company Manager"
+      name: "Carrie Jablansky"
+      person_id: "pbp-carriejablansky"
+    - role: "Assistant Company Manager"
+      name: "Allison Dufford"
+      person_id: "pbp-allisondufford"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Melissa Cohen"
+      person_id: "pbp-melissacohen"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
@@ -1719,16 +1752,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Allison Dufford, Carrie Jablansky |
-| Company Manager | Cathy Kwon |
 | Executive Producer | Barbara Darwall |
-| General Manager | Foresight Theatrical, Mark Shacket |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Melissa Cohen, Susanne Tighe |
 | Producer | 42nd.Club, Aleri Entertainment, Audrey Wilf, Benjamin Lowy, Bob Boyett, Bruce Robert Harris and Jack W. Batman, Carmen Pavlovic, Darren P. Deverna, Edward Walson, Fantaci/Carusi/Lachowicz, Gerry Ryan, Global Creatures, Harmonia Holdings, Hello Entertainment, Independent Presenters Network, Iris Smith, Jennifer Fischer, Jeremiah J Harris, John Gore Organization, Jujamcyn Theaters, Len Blavatnik, Liebowitz/Grossman/Shields Productions, Lynne &amp; Marvin Garelick, Peter Ivany, Peter May, Robert Appel, Roy Furman, Sanford Robertson, The Nederlander Organization, The Shubert Organization, Triptyk Studios |
 | executive producer | Barbara Darwall |
-| general manager | Foresight Theatrical |
 | music producer | Marius de Vries |
 | producer | Audrey Wilf |
 | producer (executive vice president emeritus, jujamcyn theaters) | Paul Libin |
@@ -1741,11 +1767,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | 2nd Assistant Stage Manager | Alice M. Pollitt, Jason DePinto |
+| Advertising | SpotCo |
+| Assistant Company Manager | Allison Dufford, Carrie Jablansky |
 | Assistant Stage Manager | Alice M. Pollitt, Matthew Leiner |
+| Company Manager | Cathy Kwon |
+| General Manager | Foresight Theatrical, Mark Shacket |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Melissa Cohen, Susanne Tighe |
 | Production Manager | Juniper Street Productions |
 | Production Props | Eric Reynolds, Mike Pilipski |
 | Production Stage Manager | Bonnie L Becker, Kathleen E Purvis |
 | Stage Manager | Andrew Neal, Matthew Leiner |
+| general manager | Foresight Theatrical |
 
 ## Orchestra
 

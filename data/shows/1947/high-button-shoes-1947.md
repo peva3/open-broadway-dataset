@@ -710,9 +710,21 @@ people:
     - role: "stage manager"
       name: "George Hunter"
       person_id: "38918"
+    - role: "casting"
+      name: "Howard Hoyt"
+      person_id: "47435"
     - role: "assistant stage manager"
       name: "Howard Lenters"
       person_id: "47467"
+    - role: "general manager"
+      name: "Jack Small"
+      person_id: "50659"
+    - role: "company manager"
+      name: "Jesse Long"
+      person_id: "55119"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - role: "Production Manager"
       name: "Archie Thomson"
       person_id: "6488"
@@ -722,6 +734,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Howard Lenters"
       person_id: "47467"
+    - role: "Casting"
+      name: "Howard Hoyt"
+      person_id: "47435"
+    - role: "General Manager"
+      name: "Jack Small"
+      person_id: "50659"
+    - role: "Company Manager"
+      name: "Jesse Long"
+      person_id: "55119"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1041,14 +1062,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Howard Hoyt |
-| Company Manager | Jesse Long |
-| General Manager | Jack Small |
 | Producer | Joseph Kipness, Monte Proser |
-| casting | Howard Hoyt |
-| company manager | Jesse Long |
-| general manager | Jack Small |
-| general press representative | Karl Bernstein |
 | producer | Monte Proser |
 
 ## Stage Crew
@@ -1056,9 +1070,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Howard Lenters |
+| Casting | Howard Hoyt |
+| Company Manager | Jesse Long |
+| General Manager | Jack Small |
 | Production Manager | Archie Thomson |
 | Stage Manager | George Hunter |
 | assistant stage manager | Howard Lenters |
+| casting | Howard Hoyt |
+| company manager | Jesse Long |
+| general manager | Jack Small |
+| general press representative | Karl Bernstein |
 | production manager | Archie Thomson |
 | stage manager | George Hunter |
 

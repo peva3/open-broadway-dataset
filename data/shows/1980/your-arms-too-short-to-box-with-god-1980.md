@@ -332,6 +332,15 @@ people:
       name: "Urban Arts Theatre"
       person_id: "106450"
   crew:
+    - role: "press representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "general manager"
+      name: "James Janek"
+      person_id: "51712"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "assistant stage manager"
       name: "Ralph Farrington"
       person_id: "91057"
@@ -341,6 +350,9 @@ people:
     - role: "stage manager"
       name: "Robert Charles"
       person_id: "93870"
+    - role: "company manager"
+      name: "Sheila R Phillips"
+      person_id: "99651"
     - role: "Assistant Stage Manager"
       name: "Ralph Farrington"
       person_id: "91057"
@@ -350,6 +362,18 @@ people:
     - role: "Stage Manager"
       name: "Robert Charles"
       person_id: "93870"
+    - role: "General Manager"
+      name: "James Janek"
+      person_id: "51712"
+    - role: "Company Manager"
+      name: "Sheila R Phillips"
+      person_id: "99651"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
   orchestra:
     - instrument: "trumpet and flugelhorn"
       performer: "David Schneck"
@@ -601,16 +625,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Sheila R Phillips |
-| General Manager | James Janek |
-| General Press Representative | Max Eisen |
 | Original Producer | Urban Arts Theatre |
-| Press Representative | Barbara Glenn |
 | Producer | Tom Mallow |
-| company manager | Sheila R Phillips |
-| general manager | James Janek |
-| general press representative | Max Eisen |
-| press representative | Barbara Glenn |
 | producer | Tom Mallow |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -619,9 +635,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ralph Farrington |
+| Company Manager | Sheila R Phillips |
+| General Manager | James Janek |
+| General Press Representative | Max Eisen |
+| Press Representative | Barbara Glenn |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Robert Charles |
 | assistant stage manager | Ralph Farrington |
+| company manager | Sheila R Phillips |
+| general manager | James Janek |
+| general press representative | Max Eisen |
+| press representative | Barbara Glenn |
 | production stage manager | Robert Borod |
 | stage manager | Robert Charles |
 

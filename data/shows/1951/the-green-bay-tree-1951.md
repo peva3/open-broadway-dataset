@@ -100,12 +100,30 @@ people:
     - role: "assistant stage manager"
       name: "Bob Myerson"
       person_id: "12103"
+    - role: "press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "general manager"
+      name: "Leonard Field"
+      person_id: "66369"
+    - role: "press associate"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
     - role: "Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
     - role: "Assistant Stage Manager"
       name: "Bob Myerson"
       person_id: "12103"
+    - role: "General Manager"
+      name: "Leonard Field"
+      person_id: "66369"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -259,20 +277,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Leonard Field |
-| Press Representative | Dorothy Ross, George Ross |
 | Producer | Shepard Traube |
-| general manager | Leonard Field |
-| press associate | Madelin Blitzstein |
-| press representative | Dorothy Ross |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bob Myerson |
+| General Manager | Leonard Field |
+| Press Representative | Dorothy Ross, George Ross |
 | Stage Manager | Bill Ross |
 | assistant stage manager | Bob Myerson |
+| general manager | Leonard Field |
+| press associate | Madelin Blitzstein |
+| press representative | Dorothy Ross |
 | stage manager | Bill Ross |
 
 ## Orchestra

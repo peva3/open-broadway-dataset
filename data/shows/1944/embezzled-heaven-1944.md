@@ -250,12 +250,30 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "general press representative"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
     - role: "stage manager"
       name: "Edward McHugh"
       person_id: "28128"
+    - role: "company manager"
+      name: "Tom Powers"
+      person_id: "105570"
     - role: "Stage Manager"
       name: "Edward McHugh"
       person_id: "28128"
+    - role: "Casting Assistant"
+      name: "Bettina Cerf"
+      person_id: "10439"
+    - role: "Assistant Business Manager"
+      name: "Sara Greenspan"
+      person_id: "pbp-saragreenspan"
+    - role: "Company Manager"
+      name: "Tom Powers"
+      person_id: "105570"
+    - role: "General Press Representative"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
   orchestra:
     - instrument: "Costume Design for Miss Barrymore, Mr. Basserman, Miss Cerf and Papal Retinue"
       performer: "Robert Davison"
@@ -407,20 +425,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Business Manager | Sara Greenspan |
-| Casting Assistant | Bettina Cerf |
-| Company Manager | Tom Powers |
-| General Press Representative | Alfred H Tamarin |
 | Producer | The Theatre Guild |
-| company manager | Tom Powers |
-| general press representative | Alfred H Tamarin |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Business Manager | Sara Greenspan |
+| Casting Assistant | Bettina Cerf |
+| Company Manager | Tom Powers |
+| General Press Representative | Alfred H Tamarin |
 | Stage Manager | Edward McHugh |
+| company manager | Tom Powers |
+| general press representative | Alfred H Tamarin |
 | stage manager | Edward McHugh |
 
 ## Orchestra

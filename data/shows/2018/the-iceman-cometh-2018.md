@@ -438,6 +438,15 @@ people:
       name: "Tom Ishizuka"
       person_id: "pbp-tomishizuka"
   crew:
+    - role: "general manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -450,6 +459,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew Matulewicz"
       person_id: "pbp-matthewmatulewicz"
+    - role: "Company Manager"
+      name: "Daniel Hoyos"
+      person_id: "20949"
+    - role: "Associate Company Manager"
+      name: "Jessica Fried"
+      person_id: "55162"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Matthew Troillett"
+      person_id: "pbp-matthewtroillett"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
   orchestra:
     - instrument: "Piano Thumping"
       performer: "Lawrence Yurman"
@@ -783,28 +819,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
-| Associate Company Manager | Jessica Fried |
 | Associate Producer | Jillian Robbins, Tom Ishizuka |
-| Casting | Heidi Griffiths, Jordan Thaler |
-| Company Manager | Daniel Hoyos |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Bill Coyle, Marie Bshara, Matthew Troillett, Rick Miramontez |
 | Producer | Barry Diller, Benjamin Lowy &amp; Adrian Salpeter, Caiola Productions, Candy Spelling, Dan Frishwasser, David Mirvish, Diana DiMenna, Eli Bush, Eric Falkenstein, Gavin Kalin Productions, James L Nederlander, Jason Blum, John Gore Organization, Patty Baker, Peter May, Scott Rudin, Stephanie P McClelland, Stephen C. Byrd &amp; Alia Jones-Harvey, Universal Theatrical Group, Wendy Federman &amp; Heni Koenigsberg |
 | associate producer | Jillian Robbins |
 | executive producer | Sue Wagner |
-| general manager | Joey+Parnes+Productions |
 | producer | Candy Spelling |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
 | Assistant Stage Manager | Matthew Matulewicz |
+| Associate Company Manager | Jessica Fried |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Daniel Hoyos |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Bill Coyle, Marie Bshara, Matthew Troillett, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Narda Alcorn |
 | Stage Manager | Anne McPherson |
+| general manager | Joey+Parnes+Productions |
 
 ## Orchestra
 

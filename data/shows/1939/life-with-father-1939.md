@@ -423,9 +423,18 @@ people:
     - role: "stage manager"
       name: "Cecil Clovelly"
       person_id: "15575"
+    - role: "general manager"
+      name: "Harry D Kline"
+      person_id: "43883"
+    - role: "general press representative"
+      name: "Harry Forwood"
+      person_id: "43970"
     - role: "assistant stage manager"
       name: "Raymond Moorhead"
       person_id: "91768"
+    - role: "business manager"
+      name: "Walter Fried"
+      person_id: "109066"
     - role: "Executive Stage Manager"
       name: "AH Van Buren"
       person_id: "407"
@@ -438,6 +447,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Raymond Moorhead"
       person_id: "91768"
+    - role: "General Manager"
+      name: "Harry D Kline"
+      person_id: "43883"
+    - role: "Business Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "General Press Representative"
+      name: "Harry Forwood"
+      person_id: "43970"
     - role: "Stage Manager"
       name: "Charles Collier"
       person_id: "pbp-charlescollier"
@@ -623,13 +641,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Walter Fried |
-| General Manager | Harry D Kline |
-| General Press Representative | Harry Forwood |
 | Producer | Oscar Serlin |
-| business manager | Walter Fried |
-| general manager | Harry D Kline |
-| general press representative | Harry Forwood |
 | producer | Oscar Serlin |
 
 ## Stage Crew
@@ -637,9 +649,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Donald Frank, Raymond Moorhead |
+| Business Manager | Walter Fried |
 | Executive Stage Manager | AH Van Buren |
+| General Manager | Harry D Kline |
+| General Press Representative | Harry Forwood |
 | Stage Manager | Cecil Clovelly, Charles Collier |
 | assistant stage manager | Raymond Moorhead |
+| business manager | Walter Fried |
+| general manager | Harry D Kline |
+| general press representative | Harry Forwood |
 | stage manager | Cecil Clovelly |
 
 ## Orchestra

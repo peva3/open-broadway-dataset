@@ -713,9 +713,15 @@ people:
     - role: "stage manager"
       name: "Joseph Dooley"
       person_id: "59549"
+    - role: "press representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
     - role: "Stage Manager"
       name: "Joseph Dooley"
       person_id: "59549"
+    - role: "Press Representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -976,16 +982,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Phillip Bloom |
 | Producer | Jack H Silverman |
-| press representative | Phillip Bloom |
 | producer | Jack H Silverman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Phillip Bloom |
 | Stage Manager | Joseph Dooley |
+| press representative | Phillip Bloom |
 | stage manager | Joseph Dooley |
 
 ## Orchestra

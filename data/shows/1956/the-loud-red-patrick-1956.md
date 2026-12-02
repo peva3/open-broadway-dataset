@@ -142,12 +142,21 @@ people:
       name: "David Wayne"
       person_id: "22407"
   crew:
+    - role: "company manager"
+      name: "Emmett Callahan"
+      person_id: "30956"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "assistant stage manager"
       name: "James Karr"
       person_id: "51734"
     - role: "production stage manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - role: "stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
@@ -160,6 +169,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Karr"
       person_id: "51734"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Emmett R Callahan"
+      person_id: "30966"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Glendon Allvine"
+      person_id: "40945"
+    - role: "Press Representative"
+      name: "Robert Feinberg"
+      person_id: "pbp-robertfeinberg"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -293,13 +317,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Emmett R Callahan |
-| General Manager | Herman Bernstein |
-| Press Representative | Glendon Allvine, Karl N Bernstein, Robert Feinberg |
 | Producer | David Wayne, Richard W Krakauer, Robert Douglas |
-| company manager | Emmett Callahan |
-| general manager | Herman Bernstein |
-| press representative | Karl Bernstein |
 | producer | David Wayne |
 
 ## Stage Crew
@@ -307,9 +325,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | James Karr |
+| Company Manager | Emmett R Callahan |
+| General Manager | Herman Bernstein |
+| Press Representative | Glendon Allvine, Karl N Bernstein, Robert Feinberg |
 | Production Stage Manager | Jean Barrere |
 | Stage Manager | Kermit Kegley |
 | assistant stage manager | James Karr |
+| company manager | Emmett Callahan |
+| general manager | Herman Bernstein |
+| press representative | Karl Bernstein |
 | production stage manager | Jean Barrere |
 | stage manager | Kermit Kegley |
 

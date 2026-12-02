@@ -269,6 +269,18 @@ people:
     - role: "Stage Manager"
       name: "Mort Marshall"
       person_id: "81903"
+    - role: "General Manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
+    - role: "Company Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Press Representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -491,9 +503,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Philip Adler |
-| General Manager | Samuel H Schwartz |
-| Press Representative | David Lipsky, Phillip Bloom |
 | Producer | George Nichols III |
 | producer | George Nichols III |
 
@@ -501,6 +510,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Philip Adler |
+| General Manager | Samuel H Schwartz |
+| Press Representative | David Lipsky, Phillip Bloom |
 | Stage Manager | John E Sola, Mort Marshall, Tony Albert |
 
 ## Orchestra

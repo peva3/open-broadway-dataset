@@ -277,6 +277,12 @@ people:
       name: "Douglas &amp; Steven Maine/Chris &amp; Dawn Ellis"
       person_id: "pbp-douglasampstevenmainechrisampdawnellis"
   crew:
+    - role: "general manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Assistant Stage Manager"
       name: "Kevin Worley"
       person_id: "63730"
@@ -289,6 +295,36 @@ people:
     - role: "Stage Manager"
       name: "Jennifer N Rogers"
       person_id: "54574"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Jason Styres"
+      person_id: "53197"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Holli Campbell"
+      person_id: "pbp-hollicampbell"
+    - role: "Assistant Company Manager"
+      name: "Laurel Hill"
+      person_id: "pbp-laurelhill"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Keyboard"
       performer: "David Gursky"
@@ -790,26 +826,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Laurel Hill |
-| Casting | Jason Styres, Jay Binder |
-| Company Manager | Holli Campbell |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Kelly Stotmeister, Matt Polk, Wayne Wolfe |
 | Producer | Carl Berg, Douglas &amp; Steven Maine/Chris &amp; Dawn Ellis, Infinity Theatre Company, Julie Boardman/Sarabeth Grossman/Minerva Productions LLC, Louise H. Beard, Martin Platt &amp; David Elliott, Patricia M. Roberts &amp; Bert C. Roberts |
-| general manager | RichardsCliman Inc |
-| general manager richards / climan, inc. | Tamar Climan |
 | producer | Bert Roberts |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Laurel Hill |
 | Assistant Stage Manager | Kevin Worley |
+| Casting | Jason Styres, Jay Binder |
+| Company Manager | Holli Campbell |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Kelly Stotmeister, Matt Polk, Wayne Wolfe |
 | Production Manager | Jeff Wild |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Jennifer N Rogers |
+| general manager | RichardsCliman Inc |
+| general manager richards / climan, inc. | Tamar Climan |
 
 ## Orchestra
 

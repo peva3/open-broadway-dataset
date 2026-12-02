@@ -183,9 +183,18 @@ people:
       name: "George M Cohan"
       person_id: "39064"
   crew:
+    - role: "press representative"
+      name: "Charles Washburn"
+      person_id: "17126"
+    - role: "general manager"
+      name: "Edwin W Dunn"
+      person_id: "28602"
     - role: "assistant stage manager"
       name: "Jack Williams"
       person_id: "50756"
+    - role: "company manager"
+      name: "James Troup"
+      person_id: "52232"
     - role: "stage manager"
       name: "Theodore Newton"
       person_id: "104174"
@@ -195,6 +204,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jack Williams"
       person_id: "90513"
+    - role: "General Manager"
+      name: "Edwin W Dunn"
+      person_id: "28602"
+    - role: "Company Manager"
+      name: "James Troup"
+      person_id: "52232"
+    - role: "Press Representative"
+      name: "Charles Washburn"
+      person_id: "17126"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -345,13 +363,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | James Troup |
-| General Manager | Edwin W Dunn |
-| Press Representative | Charles Washburn |
 | Producer | George M Cohan |
-| company manager | James Troup |
-| general manager | Edwin W Dunn |
-| press representative | Charles Washburn |
 | producer | George M Cohan |
 
 ## Stage Crew
@@ -359,8 +371,14 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jack Williams |
+| Company Manager | James Troup |
+| General Manager | Edwin W Dunn |
+| Press Representative | Charles Washburn |
 | Stage Manager | Ted Newton |
 | assistant stage manager | Jack Williams |
+| company manager | James Troup |
+| general manager | Edwin W Dunn |
+| press representative | Charles Washburn |
 | stage manager | Theodore Newton |
 
 ## Orchestra

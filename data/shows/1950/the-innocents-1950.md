@@ -106,9 +106,15 @@ people:
       name: "Peter Cookson"
       person_id: "89077"
   crew:
+    - role: "press representative"
+      name: "Harry Forwood"
+      person_id: "43970"
     - role: "assistant stage manager"
       name: "Jeffrey Potter"
       person_id: "54335"
+    - role: "general manager"
+      name: "Robert Rapport"
+      person_id: "94706"
     - role: "stage manager"
       name: "Stanley Gould"
       person_id: "100878"
@@ -118,6 +124,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jeffrey Potter"
       person_id: "54335"
+    - role: "General Manager"
+      name: "Robert Rapport"
+      person_id: "94706"
+    - role: "Press Representative"
+      name: "Harry Forwood"
+      person_id: "43970"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -317,11 +329,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Robert Rapport |
-| Press Representative | Harry Forwood |
 | Producer | Peter Cookson |
-| general manager | Robert Rapport |
-| press representative | Harry Forwood |
 | producer | Peter Cookson |
 
 ## Stage Crew
@@ -329,8 +337,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jeffrey Potter |
+| General Manager | Robert Rapport |
+| Press Representative | Harry Forwood |
 | Stage Manager | Stanley Gould |
 | assistant stage manager | Jeffrey Potter |
+| general manager | Robert Rapport |
+| press representative | Harry Forwood |
 | stage manager | Stanley Gould |
 
 ## Orchestra

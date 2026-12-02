@@ -265,18 +265,42 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Charles Roden"
       person_id: "16908"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Production Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
     - role: "Stage Manager"
       name: "Charles Roden"
       person_id: "16908"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -440,23 +464,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Company Manager | William Conn |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Leo Stern |
 | Producer | Circle in the Square |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | William Conn |
-| general press representative | Merle Debuskey |
-| press representative | Leo Stern |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | William Conn |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | Charles Roden |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | William Conn |
+| general press representative | Merle Debuskey |
+| press representative | Leo Stern |
 | production stage manager | Randall Brooks |
 | stage manager | Charles Roden |
 

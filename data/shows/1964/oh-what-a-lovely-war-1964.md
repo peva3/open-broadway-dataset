@@ -294,9 +294,21 @@ people:
     - role: "stage manager"
       name: "Jerry Adler"
       person_id: "54877"
+    - role: "press representative"
+      name: "Maurice Turet"
+      person_id: "77242"
     - role: "Stage Manager"
       name: "Jerry Adler"
       person_id: "54877"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Vince McKnight"
+      person_id: "107382"
+    - role: "Press Representative"
+      name: "Maurice Turet"
+      person_id: "77242"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -557,19 +569,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Vince McKnight |
-| General Manager | Jack Schlissel |
 | Original Producer | Theatre Workshop, Inc. |
-| Press Representative | Maurice Turet |
 | Producer | David Merrick, Gerry Raffles, Theatre Workshop, Inc. |
-| press representative | Maurice Turet |
 | producer | Gerry Raffles |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| Press Representative | Maurice Turet |
 | Stage Manager | Jerry Adler |
+| press representative | Maurice Turet |
 | stage manager | Jerry Adler |
 
 ## Orchestra

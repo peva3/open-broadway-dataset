@@ -840,12 +840,45 @@ people:
     - role: "stage manager"
       name: "Adam John Hunter"
       person_id: "794"
+    - role: "associate general manager"
+      name: "Aliza Wassner"
+      person_id: "3635"
+    - role: "internet marketing/web design"
+      name: "Art Meets Commerce"
+      person_id: "6792"
+    - role: "general press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "production stage manager"
       name: "Claudia Lynch"
       person_id: "18849"
+    - role: "general manager"
+      name: "Frankel Green Theatrical Management"
+      person_id: "36121"
+    - role: "marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
     - role: "assistant stage manager"
       name: "Marisha Ploski"
       person_id: "74269"
+    - role: "associate press representative"
+      name: "Matt Shea"
+      person_id: "76628"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "assistant company manager"
+      name: "Susan Keappock"
+      person_id: "102116"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "marketing & promotions"
+      name: "The Pekoe Group"
+      person_id: "103860"
+    - role: "company manager"
+      name: "Tracy Geltman"
+      person_id: "106071"
     - role: "Stage Manager"
       name: "Adam John Hunter"
       person_id: "794"
@@ -861,6 +894,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matt DiCarlo"
       person_id: "pbp-mattdicarlo"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Associate General Manager"
+      name: "Aliza Wassner"
+      person_id: "3635"
+    - role: "Company Manager"
+      name: "Tracy Geltman"
+      person_id: "106071"
+    - role: "Assistant Company Manager"
+      name: "Susan Keappock"
+      person_id: "102116"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Matt Shea"
+      person_id: "76628"
+    - role: "Marketing & Promotions"
+      name: "The Pekoe Group"
+      person_id: "103860"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Internet Marketing/Web Design"
+      name: "Art Meets Commerce"
+      person_id: "6792"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Matt DiCarlo"
       person_id: "pbp-mattdicarlo"
@@ -900,12 +972,36 @@ people:
     - role: "Substitute Stage Manager"
       name: "Bryan Bradford"
       person_id: "pbp-bryanbradford"
+    - role: "Casting"
+      name: "Tiffany Little Canfield"
+      person_id: "pbp-tiffanylittlecanfield"
     - role: "Substitute Stage Manager"
       name: "Andrew Morton"
       person_id: "pbp-andrewmorton"
     - role: "Substitute Stage Manager"
       name: "Leanne Long"
       person_id: "pbp-leannelong"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Alyssa Hart"
+      person_id: "pbp-alyssahart"
+    - role: "Press Representative"
+      name: "Emily McGill"
+      person_id: "pbp-emilymcgill"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "guitar 1"
       performer: "Joel Hoekstra"
@@ -2994,30 +3090,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA, Serino Coyne |
-| Assistant Company Manager | Susan Keappock |
-| Associate General Manager | Aliza Wassner |
 | Associate Producer | David Gibbs |
-| Casting | Telsey + Company, Tiffany Little Canfield |
-| Company Manager | Tracy Geltman |
-| General Press Representative | Barlow Hartman, The Hartman Group, Vivacity Media Group |
-| Internet Marketing/Web Design | Art Meets Commerce |
-| Marketing | AKA, Leanne Schanzer Promotions |
-| Marketing & Promotions | The Pekoe Group |
-| Press Representative | Alyssa Hart, Emily McGill, John Barlow, Leslie Papa, Matt Shea, Michael Hartman, Whitney Holden Gore |
 | Producer | Barry Habib, Carl Levin, Jeff Davis, Jonathan Linden, Matthew Weaver, Michael Cohl, Reagan Silber, Relativity Media, LLC, S2BN Entertainment Corporation, Scott Prisand |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Susan Keappock |
-| associate general manager | Aliza Wassner |
-| associate press representative | Matt Shea |
 | associate producer | David Gibbs |
-| casting | Telsey + Company |
-| company manager | Tracy Geltman |
-| general manager | Frankel Green Theatrical Management |
-| general press representative | Barlow Hartman Public Relations |
-| internet marketing/web design | Art Meets Commerce |
-| marketing | Leanne Schanzer Promotions |
-| marketing & promotions | The Pekoe Group |
 | producer | Matthew Weaver |
 | producer (in association with) | Israel Wolfson, Laura Smith |
 
@@ -3025,12 +3100,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA, Serino Coyne |
+| Assistant Company Manager | Susan Keappock |
 | Assistant Stage Manager | Bryan Bradford, Francesca Russell, Heather Weiss, Joanne E. McInerney, Justin Scribner, Marisha Ploski, Matt DiCarlo |
+| Associate General Manager | Aliza Wassner |
+| Casting | Telsey + Company, Tiffany Little Canfield |
+| Company Manager | Tracy Geltman |
+| General Press Representative | Barlow Hartman, The Hartman Group, Vivacity Media Group |
+| Internet Marketing/Web Design | Art Meets Commerce |
+| Marketing | AKA, Leanne Schanzer Promotions |
+| Marketing & Promotions | The Pekoe Group |
+| Press Representative | Alyssa Hart, Emily McGill, John Barlow, Leslie Papa, Matt Shea, Michael Hartman, Whitney Holden Gore |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Claudia Lynch, Justin Scribner, Matt DiCarlo |
 | Stage Manager | Adam John Hunter, Andrea Saraffian, Joanne E. McInerney, Justin Scribner |
 | Substitute Stage Manager | Andrew Morton, Bryan Bradford, Heather Weiss, Joanne E. McInerney, Leanne Long |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Susan Keappock |
 | assistant stage manager | Marisha Ploski |
+| associate general manager | Aliza Wassner |
+| associate press representative | Matt Shea |
+| casting | Telsey + Company |
+| company manager | Tracy Geltman |
+| general manager | Frankel Green Theatrical Management |
+| general press representative | Barlow Hartman Public Relations |
+| internet marketing/web design | Art Meets Commerce |
+| marketing | Leanne Schanzer Promotions |
+| marketing & promotions | The Pekoe Group |
 | production stage manager | Claudia Lynch |
 | stage manager | Adam John Hunter |
 

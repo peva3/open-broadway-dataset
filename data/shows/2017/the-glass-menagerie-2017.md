@@ -267,6 +267,15 @@ people:
       name: "John Johnson"
       person_id: "57844"
   crew:
+    - role: "company manager"
+      name: "Christopher Taggart"
+      person_id: "18160"
+    - role: "general manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -276,6 +285,30 @@ people:
     - role: "Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Company Manager"
+      name: "Christopher Taggart"
+      person_id: "18160"
+    - role: "Assistant Company Manager"
+      name: "Tyler Siems"
+      person_id: "pbp-tylersiems"
+    - role: "General Press Representive"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representive"
+      name: "Brendan Charles"
+      person_id: "pbp-brendancharles"
+    - role: "Press Representive"
+      name: "Scott Braun"
+      person_id: "pbp-scottbraun"
+    - role: "Press Representive"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Press Representive"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -555,26 +588,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Tyler Siems |
-| Casting | Caparelliotis Casting |
-| Company Manager | Christopher Taggart |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Press Representive | DKC/O&amp;M |
-| Press Representive | Andy Snyder, Brendan Charles, Rick Miramontez, Scott Braun |
 | Producer | Al Nocciolino, Anita Waxman, Barbara Whitman, Benjamin Lowy &amp; Adrian Salpeter, Eli Bush, Eric Falkenstein, Jay Alix &amp; Una Jackman, John Gore Organization, John Mara, Jr. &amp; Benjamin Simpson, Just+For+Laughs+Theatricals, Len Blavatnik, Lincoln Center Theater, Meredith Lynsey Schade, Peter May, Ruth Hendel, Scott Rudin, Seth A. Goldstein, True Love Productions, Universal Theatrical Group, Wendy Federman |
-| company manager | Christopher Taggart |
 | executive producer | Sue Wagner |
-| general manager | Joey+Parnes+Productions |
 | producer | Barbara Whitman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Tyler Siems |
+| Casting | Caparelliotis Casting |
+| Company Manager | Christopher Taggart |
+| General Press Representive | DKC/O&amp;M |
+| Press Representive | Andy Snyder, Brendan Charles, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Martha Donaldson |
 | Stage Manager | Lisa Buxbaum |
+| company manager | Christopher Taggart |
+| general manager | Joey+Parnes+Productions |
 
 ## Orchestra
 

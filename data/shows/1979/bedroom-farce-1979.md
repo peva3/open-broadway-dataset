@@ -251,6 +251,21 @@ people:
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "company manager"
+      name: "Marshall Young"
+      person_id: "75011"
+    - role: "general manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -260,6 +275,24 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "Marshall Young"
+      person_id: "75011"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -573,19 +606,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Casting | Terry Fay |
-| Company Manager | Marshall Young |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Jeffrey Richards Associates |
 | Original Producer | National Theatre |
-| Press Representative | Warren Knowlton |
 | Producer | Frank Milton, George W George, Whitehead-Stevens |
-| advertising | Lawrence Weiner And Associates |
-| casting | Terry Fay |
-| company manager | Marshall Young |
-| general manager | Oscar E Olesen |
-| general press representative | Jeffrey Richards Associates |
 | producer | Frank Milton |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -593,8 +615,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Casting | Terry Fay |
+| Company Manager | Marshall Young |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Warren Knowlton |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Wayne Carson |
+| advertising | Lawrence Weiner And Associates |
+| casting | Terry Fay |
+| company manager | Marshall Young |
+| general manager | Oscar E Olesen |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Frederic de Wilde |
 | stage manager | Wayne Carson |
 

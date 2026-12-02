@@ -141,12 +141,21 @@ people:
       name: "Paul Alter"
       person_id: "87420"
   crew:
+    - role: "press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
     - role: "production stage manager"
       name: "Robert Vandergriff"
       person_id: "94924"
     - role: "Stage Manager"
       name: "Robert Vandergriff"
       person_id: "94924"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -304,16 +313,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Max Eisen, Milly Schoenbaum |
 | Producer | Paul Alter |
-| press representative | Milly Schoenbaum |
 | producer | Paul Alter |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Max Eisen, Milly Schoenbaum |
 | Stage Manager | Robert Vandergriff |
+| press representative | Milly Schoenbaum |
 | production stage manager | Robert Vandergriff |
 
 ## Orchestra

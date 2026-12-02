@@ -251,12 +251,21 @@ people:
       name: "Rutgers Theatre Company"
       person_id: "97026"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Don Peterson"
       person_id: "24068"
     - role: "Stage Manager"
       name: "Don Peterson"
       person_id: "24068"
+    - role: "General Press Representative"
+      name: "Hunt / Pucci Associates"
+      person_id: "pbp-huntpucciassociates"
+    - role: "Press Representative"
+      name: "Fred Hoot"
+      person_id: "36455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -405,11 +414,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Hunt / Pucci Associates |
 | Original Producer | Rutgers Theatre Company |
-| Press Representative | Fred Hoot |
 | Producer | Budd Block, Frank Gero |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Frank Gero |
 | producer (original producer) | Rutgers Theatre Company |
 
@@ -417,7 +423,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Hunt / Pucci Associates |
+| Press Representative | Fred Hoot |
 | Stage Manager | Don Peterson |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Don Peterson |
 
 ## Orchestra

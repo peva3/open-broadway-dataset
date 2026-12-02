@@ -630,15 +630,39 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "company manager"
+      name: "Edward Nelson"
+      person_id: "28171"
+    - role: "marketing"
+      name: "Eric Schnall"
+      person_id: "31247"
+    - role: "general manager"
+      name: "James Triner"
+      person_id: "52228"
     - role: "assistant stage manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
+    - role: "assistant company manager"
+      name: "Laura Penney"
+      person_id: "64990"
     - role: "production stage manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "website design/online marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -651,6 +675,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Marketing"
+      name: "Eric Schnall"
+      person_id: "31247"
+    - role: "Website Design/Online Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -942,38 +990,38 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Daniel Swee |
-| Company Manager | Edward J Nelson |
 | Executive Producer | Greg Holland, Pilar De Mann |
-| General Manager | James Triner, Stuart Thompson Productions |
-| Marketing | Eric Schnall |
-| Press Representative | Aperture Public Relations |
 | Producer | Carole Shorenstein Hays, Freddy De Mann |
-| Website Design/Online Marketing | Situation Interactive |
-| advertising | Inc. Spotco |
-| assistant company manager | Laura Penney |
-| casting | Daniel Swee |
-| company manager | Edward Nelson |
 | executive producer | Pilar De Mann |
-| general manager | James Triner |
-| marketing | Eric Schnall |
-| press representative | Boneau  Bryan Brown |
 | producer | Freddy De Mann |
-| website design/online marketing | Situation Marketing |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Kevin Bertolacci |
+| Casting | Daniel Swee |
+| Company Manager | Edward J Nelson |
+| General Manager | James Triner, Stuart Thompson Productions |
+| Marketing | Eric Schnall |
+| Press Representative | Aperture Public Relations |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Lisa Dawn Cave |
 | Stage Manager | Brian Meister |
+| Website Design/Online Marketing | Situation Interactive |
+| advertising | Inc. Spotco |
+| assistant company manager | Laura Penney |
 | assistant stage manager | Kevin Bertolacci |
+| casting | Daniel Swee |
+| company manager | Edward Nelson |
+| general manager | James Triner |
+| marketing | Eric Schnall |
+| press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Lisa Dawn Cave |
 | stage manager | Brian Meister |
+| website design/online marketing | Situation Marketing |
 
 ## Orchestra
 

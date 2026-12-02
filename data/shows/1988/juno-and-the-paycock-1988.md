@@ -218,15 +218,51 @@ people:
     - role: "production stage manager"
       name: "Bill McComb"
       person_id: "11202"
+    - role: "general manager"
+      name: "George Elmer"
+      person_id: "38675"
+    - role: "circle in the square press representative"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "stage manager"
       name: "Lita O'Connell"
       person_id: "68094"
+    - role: "circle in the square senior press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "associate general manager"
+      name: "Patricia Berry"
+      person_id: "86925"
+    - role: "company manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "Production Stage Manager"
       name: "Bill McComb"
       person_id: "11202"
     - role: "Stage Manager"
       name: "Lita O'Connell"
       person_id: "68094"
+    - role: "General Manager"
+      name: "George Elmer"
+      person_id: "38675"
+    - role: "Associate General Manager"
+      name: "Patricia Berry"
+      person_id: "86925"
+    - role: "Company Manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "Senior Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -429,20 +465,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Golden Group |
-| Associate General Manager | Patricia Berry |
-| Company Manager | Susan Elrod |
-| General Manager | George Elmer |
 | Original Producer | The Dublin Gate Theatre |
-| Press Representative | Leo Stern |
 | Producer | Circle in the Square |
-| Senior Press Agent | Merle Debuskey |
-| advertising | The Golden Group |
-| associate general manager | Patricia Berry |
-| circle in the square press representative | Leo Stern |
-| circle in the square senior press agent | Merle Debuskey |
-| company manager | Susan Elrod |
-| general manager | George Elmer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -450,8 +474,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Associate General Manager | Patricia Berry |
+| Company Manager | Susan Elrod |
+| General Manager | George Elmer |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Bill McComb |
+| Senior Press Agent | Merle Debuskey |
 | Stage Manager | Lita O'Connell |
+| advertising | The Golden Group |
+| associate general manager | Patricia Berry |
+| circle in the square press representative | Leo Stern |
+| circle in the square senior press agent | Merle Debuskey |
+| company manager | Susan Elrod |
+| general manager | George Elmer |
 | production stage manager | Bill McComb |
 | stage manager | Lita O'Connell |
 

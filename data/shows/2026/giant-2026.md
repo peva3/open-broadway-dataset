@@ -238,6 +238,12 @@ people:
       name: "John Gore Organization"
       person_id: "pbp-johngoreorganization"
   crew:
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "Original RCT Casting"
+      name: "Arthur Carrington"
+      person_id: "pbp-arthurcarrington"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -247,6 +253,39 @@ people:
     - role: "Production Props"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "General Manager"
+      name: "Mattea Cogliano-Benedict"
+      person_id: "pbp-matteacoglianobenedict"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Assistant General Manager"
+      name: "Caroline Knapp"
+      person_id: "pbp-carolineknapp"
+    - role: "Company Manager"
+      name: "Michelle Tamagawa"
+      person_id: "pbp-michelletamagawa"
+    - role: "Assistant Company Manager"
+      name: "Kalen Sakima"
+      person_id: "pbp-kalensakima"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Alex Seeley"
+      person_id: "pbp-alexseeley"
+    - role: "Press Representative"
+      name: "Lilly Claar"
+      person_id: "pbp-lillyclaar"
+    - role: "Press Representative"
+      name: "Molly Higgins"
+      person_id: "pbp-mollyhiggins"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
     - role: "Assistant Stage Manager"
       name: "Danielle Ranno"
       person_id: "pbp-danielleranno"
@@ -609,23 +648,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Kalen Sakima |
-| Assistant General Manager | Caroline Knapp |
-| Casting | Daniel Swee |
 | Co-Producer | A Golden Ticket Production, Alex Levy &amp; Shari Redstone, Daryl Roth, Federman Koenigsberg TS Perakos, Four Front Productions, James L Nederlander, Jenen/Rubin, John Gore Organization, Kuhnsabi Furman Furie, Mark Rubinstein LTD., Oddly Specific Productions, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Rialto Productions, Ruth Hendel, Scott M Delman &amp; Timothy C. Headington, Smedes Stern Productions, Stephanie P McClelland, The Shubert Organization, Tilted, Tom Tuft, Willette Klausner &amp; Tom D'Angora, Winkler &amp; Smalberg |
-| Company Manager | Michelle Tamagawa |
-| General Manager | Bespoke Theatricals, Mattea Cogliano-Benedict |
-| General Press Representative | Polk &amp; Co. |
-| Original RCT Casting | Arthur Carrington |
-| Press Representative | Alex Seeley, Lilly Claar, Matt Polk, Molly Higgins |
 | Producer | Brian &amp; Dayna Lee, Josh Fiedler &amp; Robyn Goodman, Stephanie Kramer &amp; Nicole Kramer, The Royal Court Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Kalen Sakima |
+| Assistant General Manager | Caroline Knapp |
 | Assistant Stage Manager | Danielle Ranno |
+| Casting | Daniel Swee |
+| Company Manager | Michelle Tamagawa |
+| General Manager | Bespoke Theatricals, Mattea Cogliano-Benedict |
+| General Press Representative | Polk &amp; Co. |
+| Original RCT Casting | Arthur Carrington |
+| Press Representative | Alex Seeley, Lilly Claar, Matt Polk, Molly Higgins |
 | Production Props | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Michael J Passaro |
 

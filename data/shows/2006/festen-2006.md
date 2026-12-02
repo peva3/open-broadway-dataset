@@ -302,18 +302,60 @@ people:
       name: "Marla Rubin"
       person_id: "74868"
   crew:
+    - role: "company manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "marketing"
+      name: "Hugh Hysell Communications"
+      person_id: "47681"
+    - role: "general manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
     - role: "production stage manager"
       name: "Michael McGoff"
       person_id: "78968"
     - role: "stage manager"
       name: "Richard Rauscher"
       person_id: "93074"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Stage Manager"
       name: "Michael McGoff"
       person_id: "78968"
     - role: "Stage Manager"
       name: "Richard Rauscher"
       person_id: "93074"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -545,18 +587,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Casting | Jim Carnahan |
-| Company Manager | Brig Berney |
-| General Press Representative | The Publicity Office |
-| Marketing | HHC Marketing |
-| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Producer | Bill Kenwright, Marla Rubin |
-| advertising | Jon Bierman |
-| company manager | Brig Berney |
-| general manager | Jim Brandeberry |
-| marketing | Hugh Hysell Communications |
-| press representative | The Publicity Office |
 | producer | Marla Rubin |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -564,8 +595,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Jim Carnahan |
+| Company Manager | Brig Berney |
+| General Press Representative | The Publicity Office |
+| Marketing | HHC Marketing |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Production Stage Manager | Michael McGoff |
 | Stage Manager | Richard Rauscher |
+| advertising | Jon Bierman |
+| company manager | Brig Berney |
+| general manager | Jim Brandeberry |
+| marketing | Hugh Hysell Communications |
+| press representative | The Publicity Office |
 | production stage manager | Michael McGoff |
 | stage manager | Richard Rauscher |
 

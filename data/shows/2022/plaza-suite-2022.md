@@ -245,6 +245,12 @@ people:
       name: "Kevin Connor"
       person_id: "pbp-kevinconnor"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Alexandre Bleau"
+      person_id: "pbp-alexandrebleau"
     - role: "Production Stage Manager"
       name: "Jason Hindelang"
       person_id: "53129"
@@ -254,6 +260,39 @@ people:
     - role: "Properties Supervisor"
       name: "Christopher Kavanah"
       person_id: "pbp-christopherkavanah"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "General Manager"
+      name: "Jeff Klein"
+      person_id: "54190"
+    - role: "Company Manager"
+      name: "Jenny Peek"
+      person_id: "pbp-jennypeek"
+    - role: "Assistant Company Manager"
+      name: "Frank Wright II"
+      person_id: "36108"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing/ATG"
+      name: "Robert Jones"
+      person_id: "94315"
+    - role: "Press Representative"
+      name: "Timmy Boyko"
+      person_id: "pbp-timmyboyko"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -542,15 +581,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Frank Wright II |
 | Associate Producer for Hal Luftig Company | Kevin Connor |
-| Casting | Alexandre Bleau, Jim Carnahan |
-| Company Manager | Jenny Peek |
-| General Manager | 101 Productions, Ltd., Jeff Klein |
-| General Press Representative | DKC/O&amp;M |
-| Marketing/ATG | Robert Jones |
-| Press Representative | Aaron Meier, Briana Sanchez, Rick Miramontez, Timmy Boyko |
 | Producer | ATG Entertainment, Caitlin Clements, Douglas L. Meyer, Eilene Davidson Productions, Elizabeth Armstrong, Gavin Kalin Productions, Hal Luftig, Hunter Arnold, James L Nederlander, Jeffrey Finn, Mike Isaacson, Sherry and Kirk Wright, Smith &amp; Brant Theatricals, Terry Schnuck |
 | Producer for ATG Productions | Bee Carrozzini |
 
@@ -558,6 +589,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Frank Wright II |
+| Casting | Alexandre Bleau, Jim Carnahan |
+| Company Manager | Jenny Peek |
+| General Manager | 101 Productions, Ltd., Jeff Klein |
+| General Press Representative | DKC/O&amp;M |
+| Marketing/ATG | Robert Jones |
+| Press Representative | Aaron Meier, Briana Sanchez, Rick Miramontez, Timmy Boyko |
 | Production Stage Manager | Jason Hindelang |
 | Properties Supervisor | Christopher Kavanah |
 | Stage Manager | Diane DiVita |

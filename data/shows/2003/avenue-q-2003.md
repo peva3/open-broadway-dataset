@@ -558,15 +558,36 @@ people:
       name: "Walter Grossman"
       person_id: "pbp-waltergrossman"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Aymee Garcia"
       person_id: "7876"
     - role: "stage manager"
       name: "Christine M Daly"
       person_id: "17942"
+    - role: "casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "general manager"
+      name: "John S Corker"
+      person_id: "58481"
+    - role: "company manager"
+      name: "Mary K Witte"
+      person_id: "75940"
+    - role: "assistant company manager"
+      name: "Nick Lugo"
+      person_id: "84688"
     - role: "production stage manager"
       name: "Robert Witherow"
       person_id: "95008"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "press representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
     - role: "Production Stage Manager"
       name: "Evan Ensign"
       person_id: "32703"
@@ -576,6 +597,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Aymee Garcia"
       person_id: "7876"
+    - role: "Casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "General Manager"
+      name: "John S Corker"
+      person_id: "58481"
+    - role: "Company Manager"
+      name: "Mary K Witte"
+      person_id: "75940"
+    - role: "Assistant Company Manager"
+      name: "Nick Lugo"
+      person_id: "84688"
+    - role: "General Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Press Representative"
+      name: "Robert Lasko"
+      person_id: "pbp-robertlasko"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Robert Witherow"
       person_id: "95008"
@@ -591,6 +639,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matt Schreiber"
       person_id: "76626"
+    - role: "Company Manager"
+      name: "Nick Lugo"
+      person_id: "84688"
+    - role: "Assistant Company Manager"
+      name: "Andy Jones"
+      person_id: "pbp-andyjones"
   orchestra:
     - instrument: "guitars"
       performer: "Brian Koonin"
@@ -2848,34 +2902,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Andy Jones, Nick Lugo |
 | Associate Producer | Sonny Everett, Walter Grossman |
-| Casting | Cindy Tolan |
-| Company Manager | Mary K Witte, Nick Lugo |
-| General Manager | John S Corker |
-| General Press Representative | Sam+Rudy+Media+Relations |
-| Marketing | TMG - The Marketing Group |
-| Press Representative | Robert Lasko, Sam Rudy |
 | Producer | Jeffrey Seller, Kevin McCollum, Robyn Goodman, The New Group, Vineyard Theatre |
-| advertising | Inc. Spotco |
-| assistant company manager | Nick Lugo |
 | associate producer | Morton Swinsky |
-| casting | Cindy Tolan |
-| company manager | Mary K Witte |
-| general manager | John S Corker |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Sam+Rudy+Media+Relations |
 | producer | Vineyard Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Andy Jones, Nick Lugo |
 | Assistant Stage Manager | Amber White, Aymee Garcia, Matt Schreiber, Sharon Wheatley |
+| Casting | Cindy Tolan |
+| Company Manager | Mary K Witte, Nick Lugo |
+| General Manager | John S Corker |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Robert Lasko, Sam Rudy |
 | Production Stage Manager | Beverly Jenkins, Evan Ensign, Robert Witherow |
 | Stage Manager | Christine M Daly |
+| advertising | Inc. Spotco |
+| assistant company manager | Nick Lugo |
 | assistant stage manager | Aymee Garcia |
+| casting | Cindy Tolan |
+| company manager | Mary K Witte |
+| general manager | John S Corker |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Sam+Rudy+Media+Relations |
 | production stage manager | Robert Witherow |
 | stage manager | Christine M Daly |
 

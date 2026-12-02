@@ -161,12 +161,24 @@ people:
     - role: "stage manager"
       name: "Shelly Hull"
       person_id: "99735"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "company manager"
+      name: "William Tisdale"
+      person_id: "111605"
     - role: "Stage Manager"
       name: "Shelly Hull"
       person_id: "99735"
     - role: "Assistant Stage Manager"
       name: "David Weaver"
       person_id: "22409"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -301,10 +313,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Gertrude Macy |
-| company manager | William Tisdale |
-| press representative | Sol Jacobson |
 | producer | Gertrude Macy |
 
 ## Stage Crew
@@ -312,8 +321,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Weaver |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Stage Manager | Shelly Hull |
 | assistant stage manager | David Weaver |
+| company manager | William Tisdale |
+| press representative | Sol Jacobson |
 | stage manager | Shelly Hull |
 
 ## Orchestra

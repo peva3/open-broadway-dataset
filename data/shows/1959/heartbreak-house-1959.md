@@ -172,18 +172,51 @@ people:
       name: "Robert L Joseph"
       person_id: "94368"
   crew:
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "production stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "general press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "assistant stage manager"
       name: "Joanne Taylor"
       person_id: "56142"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "company manager"
+      name: "Lee Martinec"
+      person_id: "65665"
     - role: "Production Stage Manager"
       name: "Harry Young"
       person_id: "44530"
     - role: "Assistant Stage Manager"
       name: "Joanne Taylor"
       person_id: "56142"
+    - role: "General Manager for Maurice Evans and Robert L. Joseph"
+      name: "Richard Grayson"
+      person_id: "92775"
+    - role: "Company Manager"
+      name: "Lee Martinec"
+      person_id: "65665"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Assistant Company Manager"
+      name: "Richard Grayson"
+      person_id: "92775"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -331,26 +364,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Assistant Company Manager | Richard Grayson |
-| Company Manager | Lee Martinec |
-| General Manager for Maurice Evans and Robert L. Joseph | Richard Grayson |
-| General Press Representative | Harvey B Sabinson |
-| Press Representative | David Powers, Ted Goldsmith |
 | Producer | Maurice Evans, Robert L Joseph |
-| advertising | Lawrence Weiner And Associates |
-| company manager | Lee Martinec |
-| general press representative | Harvey B Sabinson |
-| press representative | David Powers |
 | producer | Robert L Joseph |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Assistant Company Manager | Richard Grayson |
 | Assistant Stage Manager | Joanne Taylor |
+| Company Manager | Lee Martinec |
+| General Manager for Maurice Evans and Robert L. Joseph | Richard Grayson |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | David Powers, Ted Goldsmith |
 | Production Stage Manager | Harry Young |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Joanne Taylor |
+| company manager | Lee Martinec |
+| general press representative | Harvey B Sabinson |
+| press representative | David Powers |
 | production stage manager | Harry Young |
 
 ## Orchestra

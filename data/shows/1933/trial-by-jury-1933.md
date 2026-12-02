@@ -331,7 +331,13 @@ people:
     - role: "Producer"
       name: "Milton Aborn"
       person_id: "80047"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "William G Tisdale"
+      person_id: "110655"
+    - role: "Press Representative"
+      name: "Charles Baker"
+      person_id: "15939"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -375,7 +381,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -494,14 +499,15 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | William G Tisdale |
-| Press Representative | Charles Baker |
 | Producer | Milton Aborn |
 | producer | Milton Aborn |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | William G Tisdale |
+| Press Representative | Charles Baker |
 
 ## Orchestra
 
@@ -537,7 +543,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

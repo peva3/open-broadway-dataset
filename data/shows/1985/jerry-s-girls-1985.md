@@ -251,12 +251,30 @@ people:
       name: "Kenneth John Productions"
       person_id: "63486"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Barbara Schneider"
       person_id: "8380"
+    - role: "casting"
+      name: "Mark Reiner"
+      person_id: "74772"
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "press associate"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "company manager"
+      name: "Sally Campbell"
+      person_id: "97899"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
@@ -269,6 +287,21 @@ people:
     - role: "Stage Manager"
       name: "Barbara Schneider"
       person_id: "8380"
+    - role: "Casting"
+      name: "Mark Reiner"
+      person_id: "74772"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Sally Campbell Morse"
+      person_id: "97900"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Advertising"
+      name: "Fisher / Feld, Inc."
+      person_id: "pbp-fisherfeldinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -450,26 +483,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher / Feld, Inc. |
-| Casting | Mark Reiner |
-| Company Manager | Sally Campbell Morse |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Shirley Herz |
 | Producer | Kenneth John Productions, Zev Buffman |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Mark Reiner |
-| company manager | Sally Campbell |
-| general manager | Inc. Theatre Now |
-| general press representative | Shirley+Herz+Associates |
-| press associate | Pete Sanders |
 | producer | Kenneth John Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / Feld, Inc. |
+| Casting | Mark Reiner |
+| Company Manager | Sally Campbell Morse |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Shirley Herz |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Barbara Schneider, Brenna Krupa, Larry Bussard |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Mark Reiner |
+| company manager | Sally Campbell |
+| general manager | Inc. Theatre Now |
+| general press representative | Shirley+Herz+Associates |
+| press associate | Pete Sanders |
 | production stage manager | Patrick Horrigan |
 | stage manager | Barbara Schneider |
 

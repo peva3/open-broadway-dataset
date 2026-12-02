@@ -118,12 +118,24 @@ people:
       name: "Guthrie McClintic"
       person_id: "42299"
   crew:
+    - role: "general manager"
+      name: "Alan Attwater"
+      person_id: "1752"
     - role: "stage manager"
       name: "Edwin Morse"
       person_id: "28552"
+    - role: "press representative"
+      name: "Ruth Benedict"
+      person_id: "97057"
     - role: "Stage Manager"
       name: "Edwin Morse"
       person_id: "28552"
+    - role: "General Manager"
+      name: "Alan Attwater"
+      person_id: "1752"
+    - role: "Press Representative"
+      name: "Ruth Benedict"
+      person_id: "97057"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -261,17 +273,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Alan Attwater |
-| Press Representative | Ruth Benedict |
 | Producer | Guthrie McClintic |
-| general manager | Alan Attwater |
-| press representative | Ruth Benedict |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Alan Attwater |
+| Press Representative | Ruth Benedict |
 | Stage Manager | Edwin Morse |
+| general manager | Alan Attwater |
+| press representative | Ruth Benedict |
 | stage manager | Edwin Morse |
 
 ## Orchestra

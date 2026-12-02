@@ -543,9 +543,24 @@ people:
       name: "Adam Epstein"
       person_id: "pbp-adamepstein"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "casting"
+      name: "Julie Tucker"
+      person_id: "61248"
     - role: "production stage manager"
       name: "Nancy Harrington"
       person_id: "83494"
+    - role: "general manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "stage manager"
       name: "Shawn Senavinin"
       person_id: "99595"
@@ -558,9 +573,39 @@ people:
     - role: "Stage Manager"
       name: "Shawn Senavinin"
       person_id: "99595"
+    - role: "Casting"
+      name: "Julie Tucker"
+      person_id: "61248"
+    - role: "Assistant General Manager"
+      name: "Jason P McLaughlin"
+      person_id: "53170"
+    - role: "Company Manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Erin Dunn"
+      person_id: "pbp-erindunn"
+    - role: "Advertising"
+      name: "Nappi / Eliran / Murphy, Ltd."
+      person_id: "pbp-nappieliranmurphyltd"
+    - role: "Roundabout General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1218,30 +1263,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran / Murphy, Ltd., Serino Coyne |
-| Assistant General Manager | Jason P McLaughlin |
 | Associate Producer | Adam Epstein |
-| Casting | Julie Tucker |
-| Company Manager | Denys Baker |
-| General Manager | Roy Gabay |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Erin Dunn |
 | Producer | Elizabeth I McCann, James M Nederlander, Nathaniel Kramer, Roger Berlind, Roundabout Theatre Company, Roy Gabay |
-| Roundabout General Manager | Ellen Richard |
-| advertising | Inc. Serino Coyne |
-| casting | Julie Tucker |
-| company manager | Denys Baker |
-| general manager | Roy Gabay |
-| press representative | Boneau  Bryan Brown |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd., Serino Coyne |
+| Assistant General Manager | Jason P McLaughlin |
+| Casting | Julie Tucker |
+| Company Manager | Denys Baker |
+| General Manager | Roy Gabay |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Erin Dunn |
 | Production Manager | Glenn Merwede |
 | Production Stage Manager | James Harker, Nancy Harrington |
+| Roundabout General Manager | Ellen Richard |
 | Stage Manager | Shawn Senavinin |
+| advertising | Inc. Serino Coyne |
+| casting | Julie Tucker |
+| company manager | Denys Baker |
+| general manager | Roy Gabay |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Nancy Harrington |
 | stage manager | Shawn Senavinin |
 

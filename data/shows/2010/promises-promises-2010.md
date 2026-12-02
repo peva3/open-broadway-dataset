@@ -628,15 +628,39 @@ people:
     - role: "assistant stage manager"
       name: "Alex Lyu Volckhausen"
       person_id: "2514"
+    - role: "general manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "marketing"
+      name: "Allied Live"
+      person_id: "3854"
+    - role: "internet marketing"
+      name: "Art Meets Commerce"
+      person_id: "6792"
+    - role: "assistant company manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "company manager"
+      name: "Laura Kirspel"
+      person_id: "64947"
     - role: "production stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
     - role: "stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "general press representative"
+      name: "The Hartman Group"
+      person_id: "103794"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -649,6 +673,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alex Lyu Volckhausen"
       person_id: "2514"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Company Manager"
+      name: "Laura Kirspel"
+      person_id: "64947"
+    - role: "Assistant Company Manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Marketing"
+      name: "Anne Rippey"
+      person_id: "5904"
+    - role: "Website Design & Internet Marketing"
+      name: "Art Meets Commerce"
+      person_id: "6792"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
   orchestra:
     - instrument: "percussion"
       performer: "Bill Hayes"
@@ -1448,27 +1508,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Cathy Kwon |
 | Associate Producer | Michael McCabeJoseph Smith, Stage Ventures |
-| Casting | The TRC Company |
-| Company Manager | Laura Kirspel, Penelope Daulton |
 | Executive Producer | Beth Williams |
-| General Press Representative | The Hartman Group |
-| Marketing | Anne Rippey, Type A Marketing |
-| Press Representative | Matt Ross, Michael Hartman, Wayne Wolfe |
 | Producer | Barry &amp; Fran Weissler, Bernard Abrams, Broadway+Across+America, Candy Spelling, Craig Zadan, Laurel Oztemel, Michael Speyer, Neil Meron, Norton Herrick, Patricia Flicker Addiss, TBS Services, Inc., Takonkiet Viravan, Terry Allen Kramer, Weinstein Live Entertainment |
-| Website Design & Internet Marketing | Art Meets Commerce |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Cathy Kwon |
 | associate producer | Michael McCabeJoseph Smith |
-| casting | Tara Rubin Casting |
-| company manager | Laura Kirspel |
 | executive producer | Beth Williams |
-| general manager | Allan Williams |
-| general press representative | The Hartman Group |
-| internet marketing | Art Meets Commerce |
-| marketing | Allied Live |
 | producer | Craig Zadan |
 | producer (by arrangement with) | MGM On Stage |
 
@@ -1476,11 +1520,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Cathy Kwon |
 | Assistant Stage Manager | Alex Lyu Volckhausen |
+| Casting | The TRC Company |
+| Company Manager | Laura Kirspel, Penelope Daulton |
+| General Press Representative | The Hartman Group |
+| Marketing | Anne Rippey, Type A Marketing |
+| Press Representative | Matt Ross, Michael Hartman, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
+| Website Design & Internet Marketing | Art Meets Commerce |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Cathy Kwon |
 | assistant stage manager | Alex Lyu Volckhausen |
+| casting | Tara Rubin Casting |
+| company manager | Laura Kirspel |
+| general manager | Allan Williams |
+| general press representative | The Hartman Group |
+| internet marketing | Art Meets Commerce |
+| marketing | Allied Live |
 | production manager | Juniper Street Productions |
 | production stage manager | Michael J Passaro |
 | stage manager | Pat Sosnow |

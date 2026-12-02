@@ -162,6 +162,9 @@ people:
     - role: "stage manager"
       name: "Alan Bandler"
       person_id: "1755"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "production stage manager"
       name: "William Weaver"
       person_id: "111687"
@@ -171,6 +174,21 @@ people:
     - role: "Stage Manager"
       name: "Alan Bandler"
       person_id: "1755"
+    - role: "Company Manager"
+      name: "Richard E French"
+      person_id: "92682"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -308,18 +326,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Richard E French |
-| Press Representative | David Powers, Harvey B Sabinson, Lila Glaser King, Ted Goldsmith |
 | Producer | Diana Greene, Edward Joy |
-| press representative | Harvey B Sabinson |
 | producer | Edward Joy |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard E French |
+| Press Representative | David Powers, Harvey B Sabinson, Lila Glaser King, Ted Goldsmith |
 | Production Stage Manager | William Weaver |
 | Stage Manager | Alan Bandler |
+| press representative | Harvey B Sabinson |
 | production stage manager | William Weaver |
 | stage manager | Alan Bandler |
 

@@ -200,15 +200,51 @@ people:
       name: "Sandi Johnson"
       person_id: "98451"
   crew:
+    - role: "company manager"
+      name: "Alan R Markinson"
+      person_id: "1911"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Jill Cordle"
       person_id: "55376"
+    - role: "casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "general manager"
+      name: "Roy Gabay"
+      person_id: "96533"
     - role: "Production Stage Manager"
       name: "William Joseph Barnes"
       person_id: "110967"
     - role: "Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Company Manager"
+      name: "Alan R Markinson"
+      person_id: "1911"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Brian Rubin"
+      person_id: "12940"
+    - role: "Press Representative"
+      name: "Johnny Woodnal"
+      person_id: "pbp-johnnywoodnal"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -658,28 +694,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Sandi Johnson |
-| Casting | Jim Carnahan |
-| Company Manager | Alan R Markinson |
 | Executive Producer | Roy Gabay |
-| General Manager | Roy Gabay |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Brian Rubin, Johnny Woodnal |
 | Producer | Ron Kastner |
 | associate producer | Sandi Johnson |
-| casting | Jim Carnahan |
-| company manager | Alan R Markinson |
-| general manager | Roy Gabay |
-| press representative | Boneau  Bryan Brown |
 | producer | Ron Kastner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jim Carnahan |
+| Company Manager | Alan R Markinson |
+| General Manager | Roy Gabay |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Brian Rubin, Johnny Woodnal |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Jill Cordle |
+| casting | Jim Carnahan |
+| company manager | Alan R Markinson |
+| general manager | Roy Gabay |
+| press representative | Boneau  Bryan Brown |
 | stage manager | Jill Cordle |
 
 ## Orchestra

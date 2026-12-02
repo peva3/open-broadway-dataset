@@ -403,12 +403,24 @@ people:
       name: "Larry Kalish"
       person_id: "pbp-larrykalish"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Carolyn Greer"
       person_id: "15014"
+    - role: "advertising"
+      name: "J Walter Thompson"
+      person_id: "49828"
     - role: "production stage manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "company manager"
+      name: "John Larson"
+      person_id: "57950"
+    - role: "casting"
+      name: "June Archibald"
+      person_id: "61377"
     - role: "assistant stage manager"
       name: "Paul Harman"
       person_id: "87672"
@@ -421,6 +433,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Paul Harman"
       person_id: "87672"
+    - role: "Casting"
+      name: "June Archibald"
+      person_id: "61377"
+    - role: "Company Manager"
+      name: "John Larson"
+      person_id: "57950"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Advertising"
+      name: "The Entertainment Group"
+      person_id: "103752"
+    - role: "Advertising"
+      name: "The Entertainment Group of J. W. Thompson"
+      person_id: "pbp-theentertainmentgroupofjwthompson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -598,26 +625,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group, The Entertainment Group of J. W. Thompson |
 | Associate Producer | Danny Holgate |
-| Casting | June Archibald |
-| Company Manager | John Larson |
-| General Press Representative | The Merlin Group, Ltd. |
 | Producer | Arnon Milchan, Jay Julien, Larry Kalish |
-| advertising | J Walter Thompson |
-| casting | June Archibald |
-| company manager | John Larson |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Arnon Milchan |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group, The Entertainment Group of J. W. Thompson |
 | Assistant Stage Manager | Paul Harman |
+| Casting | June Archibald |
+| Company Manager | John Larson |
+| General Press Representative | The Merlin Group, Ltd. |
 | Production Stage Manager | Jack Gianino |
 | Stage Manager | Carolyn Greer |
+| advertising | J Walter Thompson |
 | assistant stage manager | Paul Harman |
+| casting | June Archibald |
+| company manager | John Larson |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Jack Gianino |
 | stage manager | Carolyn Greer |
 

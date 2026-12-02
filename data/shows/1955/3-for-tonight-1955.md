@@ -248,9 +248,18 @@ people:
       name: "Charles Laughton"
       person_id: "16624"
   crew:
+    - role: "company manager"
+      name: "Emmett Callahan"
+      person_id: "30956"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "stage manager"
       name: "Irving Sudrow"
       person_id: "48811"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - role: "assistant stage manager"
       name: "Thomas Wright"
       person_id: "104827"
@@ -260,6 +269,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tom Wright"
       person_id: "105683"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra:
     - instrument: "percussion"
       performer: "Bob Morrison"
@@ -464,12 +482,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Harvey B Sabinson, Robert Ganshaw |
 | Producer | Charles Laughton, Paul Gregory |
-| company manager | Emmett Callahan |
-| general press representative | Karl Bernstein |
-| press representative | Harvey B Sabinson |
 | producer | Charles Laughton |
 
 ## Stage Crew
@@ -477,8 +490,13 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Tom Wright |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson, Robert Ganshaw |
 | Stage Manager | Irving Sudrow |
 | assistant stage manager | Thomas Wright |
+| company manager | Emmett Callahan |
+| general press representative | Karl Bernstein |
+| press representative | Harvey B Sabinson |
 | stage manager | Irving Sudrow |
 
 ## Orchestra

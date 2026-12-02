@@ -217,18 +217,60 @@ people:
       name: "Roger Peters"
       person_id: "95443"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "stage manager"
       name: "John Vivian"
       person_id: "58740"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "assistant company manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "press representative"
+      name: "Sandra Manley"
+      person_id: "98497"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
     - role: "Stage Manager"
       name: "John Vivian"
       person_id: "58740"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "General Manager"
+      name: "Richard Berg"
+      person_id: "92520"
+    - role: "Company Manager"
+      name: "Richard Berg"
+      person_id: "92520"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "Press Representative"
+      name: "Jim Baldassare"
+      person_id: "55435"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -504,20 +546,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Richard Berg, Robert Kamlot |
-| Casting | Fran Kumin, Meg Simon |
-| Company Manager | Richard Berg |
-| General Manager | Richard Berg, Robert Kamlot |
-| General Press Representative | Bill Evans &amp; Associates |
-| Press Representative | Jim Baldassare, Sandra Manley |
 | Producer | Roger Peters |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | Sammy Ledbetter |
 | associate producer | Robert Kamlot |
-| casting | Meg Simon |
-| general press representative | Bill Evans +Associates |
-| press representative | Sandra Manley |
 | producer | Roger Peters |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -525,8 +556,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Richard Berg |
+| General Manager | Richard Berg, Robert Kamlot |
+| General Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Jim Baldassare, Sandra Manley |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | John Vivian |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | Sammy Ledbetter |
+| casting | Meg Simon |
+| general press representative | Bill Evans +Associates |
+| press representative | Sandra Manley |
 | production stage manager | Martin Gold |
 | stage manager | John Vivian |
 

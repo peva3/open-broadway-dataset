@@ -183,12 +183,36 @@ people:
       name: "Duane Wilder"
       person_id: "25872"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "press representative"
+      name: "David Rothenberg"
+      person_id: "22220"
     - role: "production stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Production Stage Manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -367,24 +391,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
 | Associate Producer | Duane Wilder |
-| Company Manager | Ben Rosenberg |
-| General Manager | Victor Samrock |
-| Press Representative | David P Rothenberg |
 | Producer | Haila Stoddard, Leonard S Field, Mark Wright |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Duane Wilder |
-| company manager | Ben Rosenberg |
-| general manager | Victor Samrock |
-| press representative | David Rothenberg |
 | producer | Mark Wright |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Ben Rosenberg |
+| General Manager | Victor Samrock |
+| Press Representative | David P Rothenberg |
 | Production Stage Manager | John Drew Devereaux |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Ben Rosenberg |
+| general manager | Victor Samrock |
+| press representative | David Rothenberg |
 | production stage manager | John Drew Devereaux |
 
 ## Orchestra

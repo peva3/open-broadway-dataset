@@ -224,18 +224,39 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
     - role: "stage manager"
       name: "Michael Gleason"
       person_id: "78701"
+    - role: "company manager"
+      name: "Milton Baron"
+      person_id: "80052"
+    - role: "press representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
     - role: "Stage Manager"
       name: "Michael Gleason"
       person_id: "78701"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Milton Baron"
+      person_id: "80052"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -419,21 +440,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Milton Baron |
-| General Manager | Herman Bernstein |
-| Press Representative | Reginald Denenholz, Walter Alford |
 | Producer | The Theatre Guild |
-| company manager | Milton Baron |
-| general manager | Herman Bernstein |
-| press representative | Reginald Denenholz |
 | producer | Guild |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Milton Baron |
+| General Manager | Herman Bernstein |
+| Press Representative | Reginald Denenholz, Walter Alford |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Michael Gleason |
+| company manager | Milton Baron |
+| general manager | Herman Bernstein |
+| press representative | Reginald Denenholz |
 | production stage manager | James Gelb |
 | stage manager | Michael Gleason |
 

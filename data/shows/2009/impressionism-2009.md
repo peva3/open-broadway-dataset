@@ -382,15 +382,30 @@ people:
       name: "Richard Jordan"
       person_id: "92859"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Diane DiVita"
       person_id: "23367"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
     - role: "production stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "company manager"
+      name: "Steven Lukens"
+      person_id: "101676"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -400,6 +415,33 @@ people:
     - role: "Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "Casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Steven Lukens"
+      person_id: "101676"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -628,27 +670,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Laura Stanczyk |
-| Company Manager | Steven Lukens |
-| General Manager | 101 Productions, Ltd. |
-| Marketing | HHC Marketing |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jackie Green, Kelly Guiod |
 | Producer | Barbara Freitag, Broadway+Across+America, Chase Mishkin, Donald Keough, Elsa Daspin Suisman, Ergo Entertainment, Eric Falkenstein, Hugh Hysell, Jamie deRoy, Jennifer Manocherian, Martha R. Gasparian, Matt Murphy, Max OnStage, Michael Filerman, Morris Berchard, Ostar Productions, Philip Geier, Randall L Wreghitt, Richard Jordan, Roy Furman, Stephanie P McClelland, Thomas S. Murphy, Wendy Federman |
-| advertising | Inc. Serino Coyne |
-| casting | Laura Stanczyk |
-| company manager | Steven Lukens |
-| general manager | Ltd. 101 Productions |
-| general press representative | Boneau  Bryan Brown |
 | producer | Ostar Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Laura Stanczyk |
+| Company Manager | Steven Lukens |
+| General Manager | 101 Productions, Ltd. |
+| Marketing | HHC Marketing |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jackie Green, Kelly Guiod |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Diane DiVita |
+| advertising | Inc. Serino Coyne |
+| casting | Laura Stanczyk |
+| company manager | Steven Lukens |
+| general manager | Ltd. 101 Productions |
+| general press representative | Boneau  Bryan Brown |
 | production manager | Juniper Street Productions |
 | production stage manager | Michael J Passaro |
 | stage manager | Diane DiVita |

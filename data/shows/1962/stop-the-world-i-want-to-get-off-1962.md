@@ -304,12 +304,45 @@ people:
     - role: "general stage manager"
       name: "Ben Strobach"
       person_id: "9311"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "stage manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "company manager"
+      name: "Vince McKnight"
+      person_id: "107382"
     - role: "Stage Manager"
       name: "Ben Strobach"
       person_id: "9311"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Vince McKnight"
+      person_id: "107382"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -570,15 +603,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Company Manager | Vince McKnight |
-| General Manager | Jack Schlissel |
-| Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
 | Producer | David Merrick |
-| advertising | Fred Golden |
-| company manager | Vince McKnight |
-| general manager | Jack Schlissel |
-| press representative | Lee Solters |
 | producer | David Merrick |
 | producer (in association with) | Bernard Delfont |
 
@@ -586,8 +611,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
 | Stage Manager | Ben Strobach |
+| advertising | Fred Golden |
+| company manager | Vince McKnight |
+| general manager | Jack Schlissel |
 | general stage manager | Ben Strobach |
+| press representative | Lee Solters |
 | stage manager | May Muth |
 
 ## Orchestra

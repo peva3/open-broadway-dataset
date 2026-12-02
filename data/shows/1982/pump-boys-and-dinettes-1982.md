@@ -211,6 +211,15 @@ people:
       name: "Max Weitzenhoffer"
       person_id: "77435"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Lucia Schliessmann"
       person_id: "69769"
@@ -223,6 +232,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lucia Schliessmann"
       person_id: "69769"
+    - role: "General Manager"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "General Press Representative"
+      name: "Hunt / Pucci Associates"
+      person_id: "pbp-huntpucciassociates"
+    - role: "Advertising"
+      name: "Interart"
+      person_id: "pbp-interart"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -452,22 +470,22 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Interart |
-| General Manager | David, Strong, Warner, Inc. |
-| General Press Representative | Hunt / Pucci Associates |
 | Producer | Kate Studley, Louis Busch Hager, Marilyn Strauss, Max Weitzenhoffer, The+Dodgers, Warner Theatre Productions, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Max Weitzenhoffer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart |
 | Assistant Stage Manager | Lucia Schliessmann |
+| General Manager | David, Strong, Warner, Inc. |
+| General Press Representative | Hunt / Pucci Associates |
 | Stage Manager | Mo Donley |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Lucia Schliessmann |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Mo Donley |
 
 ## Orchestra

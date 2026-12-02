@@ -212,6 +212,9 @@ people:
     - role: "stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "Production Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
@@ -221,6 +224,15 @@ people:
     - role: "Stage Manager"
       name: "Martin Fried"
       person_id: "75252"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -364,18 +376,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Al Goldin |
-| Press Representative | Martin Shwartz, Richard Maney |
 | Producer | S. L. Adler, The Saba Company, Yvette Schumer |
-| press representative | Martin Shwartz |
 | producer | Yvette Schumer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Al Goldin |
+| Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Leonard Patrick, Martin Fried |
+| press representative | Martin Shwartz |
 | production stage manager | Bill Ross |
 | stage manager | Leonard Patrick |
 

@@ -265,9 +265,15 @@ people:
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
   crew:
+    - role: "press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -286,6 +292,12 @@ people:
     - role: "Production Stage Manager"
       name: "Don McGovern"
       person_id: "pbp-donmcgovern"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -529,18 +541,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Press Representative | Barry Hyams |
 | Producer | Lincoln Center Theater |
-| advertising | Lawrence Weiner And Associates |
-| press representative | Barry Hyams |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Press Representative | Barry Hyams |
 | Production Stage Manager | Don McGovern, Frederic de Wilde, Howard Fischer, Jake Hamilton, Jay Harnick, Robert Downing |
+| advertising | Lawrence Weiner And Associates |
+| press representative | Barry Hyams |
 | production stage manager | Frederic de Wilde |
 
 ## Orchestra

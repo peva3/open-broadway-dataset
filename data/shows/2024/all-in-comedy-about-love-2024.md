@@ -345,6 +345,45 @@ people:
     - role: "Production Props Supervisor"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "General Manager"
+      name: "Wagner Johnson Productions"
+      person_id: "pbp-wagnerjohnsonproductions"
+    - role: "General Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Associate General Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "Company Manager"
+      name: "Nicole Parlamas"
+      person_id: "pbp-nicoleparlamas"
+    - role: "Associate Company Manager"
+      name: "Ashley Brown"
+      person_id: "7471"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Kendall Edwards"
+      person_id: "pbp-kendalledwards"
+    - role: "Press Representative"
+      name: "Bailey Everett"
+      person_id: "pbp-baileyeverett"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
   orchestra:
     - instrument: "Keyboard"
       performer: "Kris Kukul"
@@ -573,23 +612,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Ashley Brown |
-| Associate General Manager | Celina Lam |
 | Co-Producer | 5000 Productions, Alexander Donnelly, Bad Robot Live, Broadway Video, Creative Partners Productions, FJK Productions, Harbor Entertainment, Jenny Steingart, John Gore Organization, Mandy Hackett, Multiple Camera Productions, Nelson &amp; Tao, No Guarantees Productions, Palomares &amp; Sunset Cruz, Patrick Catullo, Patrick Strus, Roth-Manella Productions, Sonia Friedman Productions, Timothy Bloom |
-| Company Manager | Nicole Parlamas |
-| Digital Marketing | SINE Digital |
 | Executive Producer | Jillian Robbins, John Johnson, Sue Wagner, Zachary Baer |
-| General Manager | Megan Curren, Wagner Johnson Productions |
-| General Press Representative | DKC/O&amp;M |
-| Marketing | SpotCo |
-| Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Producer | Caroline Maroney, Lorne Michaels, Micah Frank, Seaview, The New Yorker |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Ashley Brown |
+| Associate General Manager | Celina Lam |
+| Company Manager | Nicole Parlamas |
+| Digital Marketing | SINE Digital |
+| General Manager | Megan Curren, Wagner Johnson Productions |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | SpotCo |
+| Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Production Manager | Juniper Street Productions |
 | Production Props Supervisor | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Scott Rowen |

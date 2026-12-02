@@ -726,6 +726,9 @@ people:
       name: "Stella La Rue/Lawrence S. Toppall"
       person_id: "pbp-stellalaruelawrencestoppall"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "props supervisor"
       name: "Kathy Fabian"
       person_id: "62715"
@@ -735,6 +738,9 @@ people:
     - role: "assistant stage manager"
       name: "Shannon Hammons"
       person_id: "99492"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "production stage manager"
       name: "Thomas Recktenwald"
       person_id: "104724"
@@ -747,6 +753,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Shannon Hammons"
       person_id: "99492"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Justin Huff"
+      person_id: "61572"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
+    - role: "Associate Company Manager"
+      name: "Mandy Tate"
+      person_id: "pbp-mandytate"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Brittnee Walker"
+      person_id: "pbp-brittneewalker"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Assistant Stage Manager"
       name: "Anthony CeFala"
       person_id: "pbp-anthonycefala"
@@ -2140,7 +2179,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bernie Yuman, Broadway+Across+America, Caiola Productions, Catherine Adler, Estefan Enterprises, Inc., Eva Price, Grove • Reg, Independent Presenters Network/Albert Nocciolino, Iris Smith, James L Nederlander, Larry Hirschhorn/Double Gemini Productions, Marc David Levine/Burnt Umber Productions, Pittsburgh CLO, Roy Furman, Stella La Rue/Lawrence S. Toppall, Stewart F. Lane/Bonnie Comley, Terry Allen Kramer |
+| producer | Bernie Yuman |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
+| Assistant Stage Manager | Anthony CeFala, Shannon Hammons |
 | Associate Company Manager | Mandy Tate |
 | Casting | Justin Huff, Telsey + Company |
 | Company Manager | Bobby Driggers |
@@ -2148,19 +2195,11 @@ No guest appearances recorded.
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Vivacity Media Group |
 | Press Representative | Brittnee Walker, Leslie Papa, Whitney Holden Gore |
-| Producer | Bernie Yuman, Broadway+Across+America, Caiola Productions, Catherine Adler, Estefan Enterprises, Inc., Eva Price, Grove • Reg, Independent Presenters Network/Albert Nocciolino, Iris Smith, James L Nederlander, Larry Hirschhorn/Double Gemini Productions, Marc David Levine/Burnt Umber Productions, Pittsburgh CLO, Roy Furman, Stella La Rue/Lawrence S. Toppall, Stewart F. Lane/Bonnie Comley, Terry Allen Kramer |
-| casting | Telsey + Company |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer | Bernie Yuman |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Anthony CeFala, Shannon Hammons |
 | Production Stage Manager | Thomas Recktenwald |
 | Stage Manager | Mary Macleod |
 | assistant stage manager | Shannon Hammons |
+| casting | Telsey + Company |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Thomas Recktenwald |
 | props supervisor | Kathy Fabian |
 | stage manager | Mary Macleod |

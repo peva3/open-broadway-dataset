@@ -363,9 +363,36 @@ people:
       name: "Christine L Barkley"
       person_id: "17935"
   crew:
+    - role: "press agent"
+      name: "O+M Co"
+      person_id: "85596"
     - role: "Production Manager"
       name: "Carlos Diaz"
       person_id: "14503"
+    - role: "Company Manager"
+      name: "Oscar Leguizamón"
+      person_id: "86239"
+    - role: "New York Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Hispanic Marketing & Press Consultant"
+      name: "Publi-City"
+      person_id: "pbp-publicity"
   orchestra:
     - instrument: "Bass"
       performer: "Hector Pineda"
@@ -601,17 +628,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
 | Associate Producer | Christine L Barkley |
-| Company Manager | Oscar Leguizamón |
 | Executive Producer | Red Awning |
-| General Press Representative | DKC/O&amp;M |
-| Hispanic Marketing & Press Consultant | Publi-City |
-| New York Company Manager | Sammy Ledbetter |
-| Press Representative | Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
 | Producer | Jujamcyn Theaters, Luis Bravo |
 | associate producer | Christine L Barkley |
-| press agent | O+M Co |
 | producer | Luis Bravo Productions |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
 | producer (president emeritus, jujamcyn theaters) | Rocco Landesman |
@@ -622,7 +642,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Company Manager | Oscar Leguizamón |
+| General Press Representative | DKC/O&amp;M |
+| Hispanic Marketing & Press Consultant | Publi-City |
+| New York Company Manager | Sammy Ledbetter |
+| Press Representative | Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
 | Production Manager | Carlos Diaz |
+| press agent | O+M Co |
 
 ## Orchestra
 

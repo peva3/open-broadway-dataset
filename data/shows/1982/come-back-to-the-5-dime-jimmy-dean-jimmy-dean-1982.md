@@ -224,12 +224,60 @@ people:
       name: "Jack Lawrence"
       person_id: "50406"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "production stage manager"
       name: "John Brigleb"
       person_id: "56967"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "company manager"
+      name: "Mitzi Harder"
+      person_id: "81233"
+    - role: "associate general manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "casting"
+      name: "Scott Bushnell"
+      person_id: "98944"
+    - role: "Casting"
+      name: "Scott Bushnell"
+      person_id: "98944"
     - role: "Production Stage Manager"
       name: "John Brigleb"
       person_id: "56967"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Associate General Manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "Associate General Manager"
+      name: "Steven E Goldstein"
+      person_id: "101640"
+    - role: "Company Manager"
+      name: "Mitzi C Harder"
+      person_id: "81224"
+    - role: "Associate Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -376,6 +424,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dan Fisher, Jack Lawrence, Joel Brykman, Joseph Clapsaddle |
+| producer | Jack Lawrence |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino, Coyne &amp; Nappi |
 | Associate Company Manager | Bruce Klinger |
 | Associate General Manager | Peter T Kulok, Steven E Goldstein |
@@ -383,7 +438,7 @@ No music credits recorded.
 | Company Manager | Mitzi C Harder |
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | Jeffrey Richards Associates |
-| Producer | Dan Fisher, Jack Lawrence, Joel Brykman, Joseph Clapsaddle |
+| Production Stage Manager | John Brigleb |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate company manager | Bruce Klinger |
 | associate general manager | Peter T Kulok |
@@ -391,13 +446,6 @@ No music credits recorded.
 | company manager | Mitzi Harder |
 | general manager | Joseph Harris |
 | general press representative | Jeffrey Richards Associates |
-| producer | Jack Lawrence |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | John Brigleb |
 | production stage manager | John Brigleb |
 
 ## Orchestra

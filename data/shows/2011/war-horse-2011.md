@@ -1001,6 +1001,18 @@ people:
       name: "Tim Levy"
       person_id: "104963"
   crew:
+    - role: "general manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "general press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -1016,6 +1028,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Amy Marsico"
       person_id: "4401"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "LCT Associate General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Associate Company Manager"
+      name: "Jessica Perlmeter Cochrane"
+      person_id: "55195"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "LCT Press Associate"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "LCT Press Associate"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "NT Marketing"
+      name: "Alex Bayley"
+      person_id: "pbp-alexbayley"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Rick Steiger"
       person_id: "93363"
@@ -1025,6 +1064,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "Christopher Munnell"
       person_id: "pbp-christophermunnell"
+    - role: "LCT General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "LCT Associate General Manager"
+      name: "Meghan Lantzy"
+      person_id: "77983"
+    - role: "Company Manager"
+      name: "Jessica Perlmeter Cochrane"
+      person_id: "55195"
+    - role: "Company Manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "Associate Company Manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "Assistant Company Manager"
+      name: "Rachel Scheer"
+      person_id: "90874"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Press Representative"
+      name: "Nicole Capatasto"
+      person_id: "pbp-nicolecapatasto"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Online Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -2299,31 +2380,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne, SpotCo |
-| Assistant Company Manager | Rachel Scheer |
-| Associate Company Manager | Jessica Perlmeter Cochrane, Josh Lowenthal |
 | Boyett Theatricals Producer | Tim Levy |
 | Co-Producer | National Angels Limited |
-| Company Manager | Jessica Perlmeter Cochrane, Josh Lowenthal, Lizbeth Cone, Matthew Markoff |
-| General Press Representative | The Hartman Group |
-| LCT Associate General Manager | Jessica Niebanck, Meghan Lantzy |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel, Jessica Niebanck |
-| LCT General Press Agent | Philip Rinaldi |
-| LCT Press Associate | Amanda Kaus, Barbara Carroll |
-| Marketing | SpotCo |
 | NT Associate Producer | Robin Hawkes |
-| NT Marketing | Alex Bayley |
 | NT Producer | Chris Harper |
 | NT Technical Producer | Katrina Gilroy |
-| Online Marketing | SpotCo |
 | Original Producer | National Theatre |
-| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto |
 | Producer | Lincoln Center Theater, National Theatre |
-| advertising | Inc. Serino Coyne |
-| casting | Daniel Swee |
-| general manager | Adam Siegel |
-| general press representative | Philip+Rinaldi+Publicity |
 | producer (executive producer, lincoln center theater) | Bernard Gersten |
 | producer (in association with) | Bob Boyett, Debbie Bisno |
 | producer (the national theatre of great britain) | Nick Starr |
@@ -2332,11 +2396,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne, SpotCo |
+| Assistant Company Manager | Rachel Scheer |
 | Assistant Stage Manager | Amy Marsico, Brian Bogin, Christopher Munnell, Lisa Iacucci |
+| Associate Company Manager | Jessica Perlmeter Cochrane, Josh Lowenthal |
+| Company Manager | Jessica Perlmeter Cochrane, Josh Lowenthal, Lizbeth Cone, Matthew Markoff |
+| General Press Representative | The Hartman Group |
+| LCT Associate General Manager | Jessica Niebanck, Meghan Lantzy |
 | LCT Associate Production Manager | Paul Smithyman |
+| LCT General Manager | Adam Siegel, Jessica Niebanck |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Press Associate | Amanda Kaus, Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
+| Marketing | SpotCo |
+| NT Marketing | Alex Bayley |
+| Online Marketing | SpotCo |
+| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Rick Steiger |
+| advertising | Inc. Serino Coyne |
+| casting | Daniel Swee |
+| general manager | Adam Siegel |
+| general press representative | Philip+Rinaldi+Publicity |
 
 ## Orchestra
 

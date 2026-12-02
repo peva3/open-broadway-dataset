@@ -329,12 +329,27 @@ people:
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
+    - role: "general press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
     - role: "assistant stage manager"
       name: "Frank Hamilton"
       person_id: "35530"
+    - role: "company manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "associate press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "general manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
     - role: "stage manager"
       name: "Philip Mathias"
       person_id: "89789"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Stage Manager"
       name: "Philip Mathias"
       person_id: "89789"
@@ -344,6 +359,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frank Hamilton"
       person_id: "35530"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "General Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Associate Press Representative"
+      name: "Martin Schwartz"
+      person_id: "75354"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -519,17 +549,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Martin Schwartz |
-| Casting | Terry Fay |
-| Company Manager | Harold Kusell |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Barry Hyams |
 | Producer | Robert Whitehead, The American National Theatre and Academy |
-| associate press representative | Martin Shwartz |
-| casting | Terry Fay |
-| company manager | Harold Kusell |
-| general manager | Oscar Olesen |
-| general press representative | Barry Hyams |
 | producer | Robert Whitehead |
 
 ## Stage Crew
@@ -537,8 +557,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Frank Hamilton, Howard Fischer |
+| Associate Press Representative | Martin Schwartz |
+| Casting | Terry Fay |
+| Company Manager | Harold Kusell |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Barry Hyams |
 | Stage Manager | Philip Mathias |
 | assistant stage manager | Frank Hamilton |
+| associate press representative | Martin Shwartz |
+| casting | Terry Fay |
+| company manager | Harold Kusell |
+| general manager | Oscar Olesen |
+| general press representative | Barry Hyams |
 | stage manager | Philip Mathias |
 
 ## Orchestra

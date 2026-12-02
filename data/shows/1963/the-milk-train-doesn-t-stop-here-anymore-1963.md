@@ -155,12 +155,21 @@ people:
     - role: "production stage manager"
       name: "Fred Hebert"
       person_id: "36442"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "Production Stage Manager"
       name: "Fred Hebert"
       person_id: "36442"
     - role: "Stage Manager"
       name: "Daniel Broun"
       person_id: "20871"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -320,9 +329,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Harvey B Sabinson, Lee Solters |
 | Producer | Roger L Stevens |
-| press representative | Lee Solters |
 | producer | Roger L Stevens |
 | producer (in association with) | Victor Samrock |
 
@@ -330,8 +337,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Fred Hebert |
 | Stage Manager | Daniel Broun |
+| press representative | Lee Solters |
 | production stage manager | Fred Hebert |
 | stage manager | Daniel S Broun |
 

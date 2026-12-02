@@ -315,9 +315,18 @@ people:
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -498,17 +507,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Fred J. Antkies, Leonid Kipnis |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | Alan King, Elliot Martin, Lester Osterman Jr., Walter A. Hyman, Ltd. |
 | associate producer | Leonid Kipnis |
-| press representative | Nat Dorfman |
 | producer | Elliot Martin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Production Stage Manager | Frederic de Wilde |
+| press representative | Nat Dorfman |
 | production stage manager | Frederic de Wilde |
 
 ## Orchestra

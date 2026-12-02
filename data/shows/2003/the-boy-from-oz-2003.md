@@ -659,12 +659,30 @@ people:
       name: "Ben Gannon"
       person_id: "9185"
   crew:
+    - role: "general manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "associate company manager"
+      name: "Connie Yung"
+      person_id: "19481"
     - role: "production stage manager"
       name: "Eileen F Haggerty"
       person_id: "28749"
+    - role: "casting"
+      name: "Joseph McConnell"
+      person_id: "59833"
+    - role: "company manager"
+      name: "Lane Marsh"
+      person_id: "64572"
     - role: "stage manager"
       name: "Richard Rauscher"
       person_id: "93074"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "assistant stage manager"
       name: "Tina M Newhauser"
       person_id: "105135"
@@ -677,6 +695,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tina M Newhauser"
       person_id: "105135"
+    - role: "Casting"
+      name: "Dave Clemmons"
+      person_id: "21395"
+    - role: "Casting"
+      name: "Joseph McConnell"
+      person_id: "59833"
+    - role: "General Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Company Manager"
+      name: "Lane Marsh"
+      person_id: "64572"
+    - role: "Associate Company Manager"
+      name: "Connie Yung"
+      person_id: "19481"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Mark Shacket"
+      person_id: "pbp-markshacket"
   orchestra:
     - instrument: "drums"
       performer: "Brian Brake"
@@ -1616,7 +1670,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ben Gannon, Robert Fox |
+| producer | Ben Gannon |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
+| Assistant Stage Manager | Tina M Newhauser |
 | Associate Company Manager | Connie Yung |
 | Casting | Dave Clemmons, Joseph McConnell |
 | Company Manager | Lane Marsh, Mark Shacket |
@@ -1624,23 +1686,15 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
 | Press Representative | Adrian Bryan Brown, Jackie Green, Joe Perrotta |
-| Producer | Ben Gannon, Robert Fox |
+| Production Stage Manager | Eileen F Haggerty |
+| Stage Manager | Richard Rauscher |
 | advertising | Inc. Serino Coyne |
+| assistant stage manager | Tina M Newhauser |
 | associate company manager | Connie Yung |
 | casting | Joseph McConnell |
 | company manager | Lane Marsh |
 | general manager | Albert Poland |
 | press representative | Boneau  Bryan Brown |
-| producer | Ben Gannon |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Tina M Newhauser |
-| Production Stage Manager | Eileen F Haggerty |
-| Stage Manager | Richard Rauscher |
-| assistant stage manager | Tina M Newhauser |
 | production stage manager | Eileen F Haggerty |
 | stage manager | Richard Rauscher |
 

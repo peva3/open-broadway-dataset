@@ -234,9 +234,15 @@ people:
       name: "The Circle Repertory Company"
       person_id: "pbp-thecirclerepertorycompany"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Fred Reinglas"
       person_id: "36607"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "Leslie Loeb"
       person_id: "66721"
@@ -246,6 +252,12 @@ people:
     - role: "Stage Manager"
       name: "Leslie Loeb"
       person_id: "66721"
+    - role: "General Manager"
+      name: "George Elmer"
+      person_id: "38675"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -493,12 +505,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | George Elmer |
-| General Press Representative | Jeffrey Richards Associates |
 | Original Producer | The Circle Repertory Company |
 | Producer | Bill Wildin |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Jeffrey Richards Associates |
 | producer | Bill Wildin |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -506,8 +514,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | George Elmer |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Fred Reinglas |
 | Stage Manager | Leslie Loeb |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Fred Reinglas |
 | stage manager | Leslie Loeb |
 

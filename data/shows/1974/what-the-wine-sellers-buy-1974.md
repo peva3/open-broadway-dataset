@@ -406,9 +406,27 @@ people:
     - role: "production stage manager"
       name: "D W Koehler"
       person_id: "20376"
+    - role: "nysf general manager"
+      name: "David Black"
+      person_id: "21550"
+    - role: "advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "press representative"
+      name: "Faith Geer"
+      person_id: "33381"
     - role: "stage manager"
       name: "Fred Seagraves"
       person_id: "36631"
+    - role: "nysf general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "company manager"
+      name: "Patricia Carney"
+      person_id: "86942"
+    - role: "nysf at lincoln center general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
     - role: "nysf at lincoln center production manager"
       name: "Ron Abbott"
       person_id: "95595"
@@ -424,6 +442,27 @@ people:
     - role: "Stage Manager"
       name: "Fred Seagraves"
       person_id: "36631"
+    - role: "NYSF at Lincoln Center General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "NYSF General Manager"
+      name: "David Black"
+      person_id: "21551"
+    - role: "Company Manager"
+      name: "Patricia Carney"
+      person_id: "86942"
+    - role: "NYSF General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -645,23 +684,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
 | Associate Producer | Bernard Gersten |
-| Company Manager | Patricia Carney |
 | Consultant to the Producer | Novella Nelson |
-| NYSF General Manager | David Black |
-| NYSF General Press Representative | Merle Debuskey |
-| NYSF at Lincoln Center General Manager | Robert Kamlot |
-| Press Representative | Faith Geer |
 | Producer | New York Shakespeare Festival |
-| advertising | Don Josephson |
 | assistant to the producer | Gail Merrifield |
 | associate producer | Bernard Gersten |
-| company manager | Patricia Carney |
-| nysf at lincoln center general manager | Robert Kamlot |
-| nysf general manager | David Black |
-| nysf general press representative | Merle Debuskey |
-| press representative | Faith Geer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Woodie King Jr. |
 
@@ -669,12 +696,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Company Manager | Patricia Carney |
+| NYSF General Manager | David Black |
+| NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| NYSF at Lincoln Center General Manager | Robert Kamlot |
 | NYSF at Lincoln Center Production Manager | Ron Abbott |
+| Press Representative | Faith Geer |
 | Production Stage Manager | D W Koehler |
 | Stage Manager | Fred Seagraves |
+| advertising | Don Josephson |
+| company manager | Patricia Carney |
+| nysf at lincoln center general manager | Robert Kamlot |
 | nysf at lincoln center production manager | Ron Abbott |
+| nysf general manager | David Black |
+| nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
+| press representative | Faith Geer |
 | production stage manager | D W Koehler |
 | stage manager | Fred Seagraves |
 

@@ -191,6 +191,39 @@ people:
     - role: "Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
+    - role: "General Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Company Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "Assistant Company Manager"
+      name: "Uriel Trepman Attie"
+      person_id: "pbp-urieltrepmanattie"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Macy Sullivan"
+      person_id: "pbp-macysullivan"
+    - role: "Press Representative"
+      name: "Maura Consedine"
+      person_id: "pbp-mauraconsedine"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Social Media Marketing for Secret Public Productions"
+      name: "Nick Demetroulakos"
+      person_id: "pbp-nickdemetroulakos"
+    - role: "Social Media Marketing for Secret Public Productions"
+      name: "Gary Simons"
+      person_id: "pbp-garysimons"
     - role: "Production Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
@@ -404,24 +437,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Assistant Company Manager | Uriel Trepman Attie |
 | Co-Producer | Alexander "Sandy" Marshall, Andrew Diamond, Candy Kosow Gold, Cathy Dantchik, Creative Partners Productions, Diana DiMenna, Gary &amp; Marlene Cohen, James L Nederlander, Jamie deRoy, Jason Beck, Jeremiah J Harris, Jillian Robbins, Jon B Platt, Kaymat Productions, Lawryn Lacroix, Madison Wells Live, Miranda Bailey, No Guarantees Productions, Runyonland Productions, Sony Music Masterworks, The Shubert Organization, TodayTix Group, Triptyk Studios |
 | Co-Producers | Plate Spinner Productions |
-| Company Manager | Celina Lam |
-| General Manager | Megan Curren |
-| General Press Representative | Vivacity Media Group |
 | Original Producer | Center Theatre Group |
-| Press Representative | Leslie Papa, Macy Sullivan, Maura Consedine, Whitney Holden Gore |
 | Producer | John Johnson, Patrick Catullo, Seaview, Sue Wagner |
 | Producer, Secret Public Productions | Joseph Birbiglia |
-| Social Media Marketing for Secret Public Productions | Gary Simons, Nick Demetroulakos |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | Uriel Trepman Attie |
+| Company Manager | Celina Lam |
+| General Manager | Megan Curren |
+| General Press Representative | Vivacity Media Group |
+| Press Representative | Leslie Papa, Macy Sullivan, Maura Consedine, Whitney Holden Gore |
 | Production Stage Manager | Brian Bogin, Laurie Goldfeder |
+| Social Media Marketing for Secret Public Productions | Gary Simons, Nick Demetroulakos |
 | Stage Manager | Brian Bogin, Kaelyn Kreicbergs |
 
 ## Orchestra

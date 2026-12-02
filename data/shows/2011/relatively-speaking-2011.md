@@ -217,12 +217,33 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
     - role: "production stage manager"
       name: "Ira Mont"
       person_id: "48368"
     - role: "stage manager"
       name: "Matthew Lacey"
       person_id: "76722"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "digital advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -471,13 +492,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | associate producer | The Weinstein Company |
-| casting | Cindy Tolan |
-| company manager | Bruce Klinger |
-| digital advertising | Inc. Serino Coyne |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| marketing | Type A Marketing |
-| press representative | Boneau  Bryan Brown |
 | producer | Julian Schlossberg |
 | producer (co-producer) | Edward Walson |
 
@@ -485,6 +499,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| casting | Cindy Tolan |
+| company manager | Bruce Klinger |
+| digital advertising | Inc. Serino Coyne |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| marketing | Type A Marketing |
+| press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Ira Mont |
 | stage manager | Matthew Lacey |

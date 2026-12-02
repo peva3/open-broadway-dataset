@@ -278,15 +278,30 @@ people:
       name: "The Producers Theatre"
       person_id: "103880"
   crew:
+    - role: "general press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "associate press representative"
+      name: "Bob Ullman"
+      person_id: "12171"
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
     - role: "stage manager"
       name: "John Maxtone Graham"
       person_id: "58082"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "assistant stage manager"
       name: "Lesley Hunt"
       person_id: "66623"
+    - role: "general manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -308,6 +323,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Chase"
       person_id: "78534"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "General Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "Company Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -588,27 +621,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Casting | Terry Fay |
-| Company Manager | Harold Kusell, Oscar E Olesen |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Barry Hyams |
 | Producer | The Producers Theatre |
-| advertising | Lawrence Weiner And Associates |
-| associate press representative | Bob Ullman |
-| casting | Terry Fay |
-| general manager | Oscar Olesen |
-| general press representative | Barry Hyams |
 | producer | The Producers Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Frank Hamilton, Howard Fischer, Jonathan Anderson, Lesley Hunt, Michael Chase |
+| Casting | Terry Fay |
+| Company Manager | Harold Kusell, Oscar E Olesen |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Barry Hyams |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | John Maxtone Graham |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Lesley Hunt |
+| associate press representative | Bob Ullman |
+| casting | Terry Fay |
+| general manager | Oscar Olesen |
+| general press representative | Barry Hyams |
 | production stage manager | Frederic de Wilde |
 | stage manager | John Maxtone Graham |
 

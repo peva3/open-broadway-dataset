@@ -146,12 +146,30 @@ people:
       name: "Guthrie McClintic"
       person_id: "42299"
   crew:
+    - role: "company manager"
+      name: "Gilman Haskell"
+      person_id: "40570"
     - role: "stage manager"
       name: "John Gordon Gage"
       person_id: "57575"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "general manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
     - role: "Stage Manager"
       name: "John Gordon Gage"
       person_id: "57575"
+    - role: "General Manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
+    - role: "Company Manager"
+      name: "Gilman Haskell"
+      person_id: "40570"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -286,19 +304,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Gilman Haskell |
-| General Manager | Stanley Gilkey |
-| Press Representative | Richard Maney |
 | Producer | Guthrie McClintic |
-| company manager | Gilman Haskell |
-| general manager | Stanley Gilkey |
-| press representative | Richard Maney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Gilman Haskell |
+| General Manager | Stanley Gilkey |
+| Press Representative | Richard Maney |
 | Stage Manager | John Gordon Gage |
+| company manager | Gilman Haskell |
+| general manager | Stanley Gilkey |
+| press representative | Richard Maney |
 | stage manager | John Gordon Gage |
 
 ## Orchestra

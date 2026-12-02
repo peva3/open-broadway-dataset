@@ -1032,6 +1032,9 @@ people:
       name: "Michael Fuchs"
       person_id: "78679"
   crew:
+    - role: "Additional Casting"
+      name: "David Crooks"
+      person_id: "pbp-davidcrooks"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -1041,6 +1044,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Maximo Torres"
       person_id: "77462"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "Additional Casting"
+      name: "Helga Schmidt"
+      person_id: "pbp-helgaschmidt"
+    - role: "General Manager"
+      name: "John S Corker"
+      person_id: "58481"
+    - role: "Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "Assistant Company Manager"
+      name: "A Scott Falk"
+      person_id: "335"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Associate"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "keyboard 2"
       performer: "Karl Mansfield"
@@ -1913,17 +1946,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | David Crooks, Helga Schmidt |
-| Advertising | SpotCo |
-| Assistant Company Manager | A Scott Falk |
 | Associate Producer | Coats Guiles, Daniel Karslake, Michael Fuchs, Morton Swinsky |
-| Casting | Bernard Telsey |
-| Company Manager | Brig Berney |
 | Executive Producer | Adam Silberman, Noel Staunton |
-| General Manager | John S Corker |
-| Marketing | TMG - The Marketing Group |
-| Press Associate | Amy Jacobs, Juliana Hannett |
-| Press Representative | Aperture Public Relations |
 | Producer | Bazmark Live, Bob Weinstein, Doyun Seol, Emanuel Azenberg, Fox Searchlight Pictures, Harvey Weinstein, Ira Pittelman, Jeffrey A. Sine, Jeffrey Seller, Kevin McCollum, Korea Pictures, Scott Nederlander |
 | executive producer | Adam Silberman |
 | producer | Bob Weinstein |
@@ -1932,7 +1956,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | David Crooks, Helga Schmidt |
+| Advertising | SpotCo |
+| Assistant Company Manager | A Scott Falk |
 | Assistant Stage Manager | Maximo Torres |
+| Casting | Bernard Telsey |
+| Company Manager | Brig Berney |
+| General Manager | John S Corker |
+| Marketing | TMG - The Marketing Group |
+| Press Associate | Amy Jacobs, Juliana Hannett |
+| Press Representative | Aperture Public Relations |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Kelly A Martindale |
 

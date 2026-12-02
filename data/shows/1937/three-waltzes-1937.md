@@ -590,15 +590,27 @@ people:
     - role: "assistant stage manager"
       name: "Fred Small"
       person_id: "36638"
+    - role: "general manager"
+      name: "John Shubert"
+      person_id: "58555"
     - role: "stage manager"
       name: "Robert Calley"
       person_id: "93844"
+    - role: "company manager"
+      name: "Sam Lamberg"
+      person_id: "98129"
     - role: "Stage Manager"
       name: "Robert Calley"
       person_id: "93844"
     - role: "Assistant Stage Manager"
       name: "Fred Small"
       person_id: "36638"
+    - role: "General Manager"
+      name: "John Shubert"
+      person_id: "58555"
+    - role: "Company Manager"
+      name: "Sam Lamberg"
+      person_id: "98129"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -804,11 +816,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Sam Lamberg |
-| General Manager | John Shubert |
 | Producer | Messrs Shubert |
-| company manager | Sam Lamberg |
-| general manager | John Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -816,8 +824,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Fred Small |
+| Company Manager | Sam Lamberg |
+| General Manager | John Shubert |
 | Stage Manager | Robert Calley |
 | assistant stage manager | Fred Small |
+| company manager | Sam Lamberg |
+| general manager | John Shubert |
 | stage manager | Robert Calley |
 
 ## Orchestra

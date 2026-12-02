@@ -97,6 +97,15 @@ people:
     - role: "Production Stage Manager"
       name: "Clint Jakeman"
       person_id: "19144"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "General Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "General Press Representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -233,13 +242,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman |
 | producer | Ltd. Sweet Alice |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman |
 | Production Stage Manager | Clint Jakeman |
 
 ## Orchestra

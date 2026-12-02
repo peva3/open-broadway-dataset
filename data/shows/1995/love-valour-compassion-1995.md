@@ -233,12 +233,30 @@ people:
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
   crew:
+    - role: "marketing consultant"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
+    - role: "company manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "press representative"
+      name: "Helene Davis"
+      person_id: "45776"
     - role: "stage manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "general press representative"
+      name: "Kevin P McAnarney"
+      person_id: "63696"
     - role: "production manager"
       name: "Michael R Moody"
       person_id: "79086"
+    - role: "casting"
+      name: "Randy Carrig"
+      person_id: "91353"
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
@@ -251,6 +269,30 @@ people:
     - role: "Stage Manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "Casting"
+      name: "Randy Carrig"
+      person_id: "91353"
+    - role: "General Manager"
+      name: "Victoria Bailey"
+      person_id: "107273"
+    - role: "Company Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Press Representative"
+      name: "Helene Davis"
+      person_id: "45776"
+    - role: "General Press Representative"
+      name: "Kevin P McAnarney"
+      person_id: "63696"
+    - role: "Marketing"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -810,20 +852,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc., Jon Bierman |
-| Casting | Randy Carrig |
-| Company Manager | Denise Cooper |
-| General Manager | Victoria Bailey |
-| General Press Representative | Kevin P McAnarney |
-| Marketing | Benjamin Mordecai |
-| Press Representative | Helene Davis |
 | Producer | Manhattan+Theatre+Club |
-| advertising | Grey Entertainment & Media |
-| casting | Randy Carrig |
-| company manager | Denise Cooper |
-| general press representative | Kevin P McAnarney |
-| marketing consultant | Benjamin Mordecai |
-| press representative | Helene Davis |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -831,9 +860,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
+| Casting | Randy Carrig |
+| Company Manager | Denise Cooper |
+| General Manager | Victoria Bailey |
+| General Press Representative | Kevin P McAnarney |
+| Marketing | Benjamin Mordecai |
+| Press Representative | Helene Davis |
 | Production Manager | Michael R Moody |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Ira Mont |
+| advertising | Grey Entertainment & Media |
+| casting | Randy Carrig |
+| company manager | Denise Cooper |
+| general press representative | Kevin P McAnarney |
+| marketing consultant | Benjamin Mordecai |
+| press representative | Helene Davis |
 | production manager | Michael R Moody |
 | production stage manager | William Joseph Barnes |
 | stage manager | Ira Mont |

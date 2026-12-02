@@ -291,12 +291,24 @@ people:
       name: "Nancy Rosenthal"
       person_id: "83584"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Ben Strobach"
       person_id: "9311"
     - role: "assistant stage manager"
       name: "Doug Bergman"
       person_id: "25573"
+    - role: "general press representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "company manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
     - role: "stage manager"
       name: "Valentine Mayer"
       person_id: "106562"
@@ -309,6 +321,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Doug Bergman"
       person_id: "25573"
+    - role: "General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "General Press Representative"
+      name: "Solters &amp; Roskin, Inc."
+      person_id: "pbp-soltersamproskininc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "Press Representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
+    - role: "Press Associate"
+      name: "David LeShay"
+      person_id: "21971"
+    - role: "Press Assistant"
+      name: "Cindy Valk"
+      person_id: "18271"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -464,18 +497,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Courtney Burr, Nancy Rosenthal |
-| General Manager | Richard Horner |
-| General Press Representative | Joshua Ellis, Solters &amp; Roskin, Inc. |
-| Press Assistant | Cindy Valk |
-| Press Associate | David LeShay |
-| Press Representative | Tom Trenkle |
 | Producer | Frank Milton, Max Weitzenhoffer |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Malcolm Allen |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Joshua Ellis |
 | producer | Max Weitzenhoffer |
 | producer (in association with) | Nancy Rosenthal |
 
@@ -483,10 +506,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Doug Bergman |
+| General Manager | Richard Horner |
+| General Press Representative | Joshua Ellis, Solters &amp; Roskin, Inc. |
+| Press Assistant | Cindy Valk |
+| Press Associate | David LeShay |
+| Press Representative | Tom Trenkle |
 | Production Stage Manager | Ben Strobach |
 | Stage Manager | Val Mayer |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Doug Bergman |
+| company manager | Malcolm Allen |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Joshua Ellis |
 | production stage manager | Ben Strobach |
 | stage manager | Valentine Mayer |
 

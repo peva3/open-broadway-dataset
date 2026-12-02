@@ -611,7 +611,19 @@ people:
     - role: "Producer"
       name: "Frank L Teller"
       person_id: "35653"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "D Frank Marcus"
+      person_id: "20324"
+    - role: "business manager"
+      name: "Warren F Lemon"
+      person_id: "109500"
+    - role: "Business Manager"
+      name: "Warren F Lemon"
+      person_id: "109500"
+    - role: "Press Representative"
+      name: "D Frank Marcus"
+      person_id: "20324"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -655,7 +667,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -819,16 +830,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Warren F Lemon |
-| Press Representative | D Frank Marcus |
 | Producer | Frank L Teller |
-| business manager | Warren F Lemon |
-| press representative | D Frank Marcus |
 | producer | Frank L Teller |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Business Manager | Warren F Lemon |
+| Press Representative | D Frank Marcus |
+| business manager | Warren F Lemon |
+| press representative | D Frank Marcus |
 
 ## Orchestra
 
@@ -865,7 +877,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

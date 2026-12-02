@@ -598,12 +598,30 @@ people:
       name: "Eugene V Wolsk"
       person_id: "32461"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Amy Pell"
       person_id: "4416"
     - role: "stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
+    - role: "assistant company manager"
+      name: "Jill Hurwitz"
+      person_id: "55386"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "press associate"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "company manager"
+      name: "Steven Suskin"
+      person_id: "101717"
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -616,6 +634,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Amy Pell"
       person_id: "4416"
+    - role: "Casting"
+      name: "Slater/MCL"
+      person_id: "pbp-slatermcl"
+    - role: "Company Manager"
+      name: "Steven Suskin"
+      person_id: "101717"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Advertising"
+      name: "Ash / LeDonne / Fisher"
+      person_id: "pbp-ashledonnefisher"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra:
     - instrument: "assistant to miss tharp"
       performer: "John Carrafa"
@@ -1250,29 +1283,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash / LeDonne / Fisher, Jon Wilner |
 | Associate Producer | Eugene V Wolsk |
-| Casting | Slater/MCL |
-| Company Manager | Steven Suskin |
-| General Press Representative | Shirley+Herz+Associates |
 | Producer | Cindy Pritzker, Inc., Lois F Rosenfield, Maurice Rosenfield |
-| advertising | Jon Wilner |
-| assistant company manager | Jill Hurwitz |
 | associate producer | Eugene V Wolsk |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Steven Suskin |
-| general press representative | Shirley+Herz+Associates |
-| press associate | Peter Cromarty |
 | producer | Lois F Rosenfield |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash / LeDonne / Fisher, Jon Wilner |
 | Assistant Stage Manager | Amy Pell |
+| Casting | Slater/MCL |
+| Company Manager | Steven Suskin |
+| General Press Representative | Shirley+Herz+Associates |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
+| advertising | Jon Wilner |
+| assistant company manager | Jill Hurwitz |
 | assistant stage manager | Amy Pell |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Steven Suskin |
+| general press representative | Shirley+Herz+Associates |
+| press associate | Peter Cromarty |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Arturo E Porazzi |
 

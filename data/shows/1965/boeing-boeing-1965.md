@@ -153,9 +153,21 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "press representative"
+      name: "Midori Tsuji"
+      person_id: "79523"
     - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Midori Tsuji"
+      person_id: "79523"
+    - role: "Press Representative"
+      name: "Richard Spittel"
+      person_id: "pbp-richardspittel"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -296,9 +308,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bill Doll, Midori Tsuji, Richard Spittel |
 | Producer | Martin Lee |
-| press representative | Midori Tsuji |
 | producer | Martin Lee |
 | producer (by arrangement with) | Hal Wallis |
 
@@ -306,7 +316,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll, Midori Tsuji, Richard Spittel |
 | Production Stage Manager | Ben Janney |
+| press representative | Midori Tsuji |
 | production stage manager | Ben Janney |
 
 ## Orchestra

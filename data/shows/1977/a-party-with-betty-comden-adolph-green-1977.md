@@ -87,12 +87,42 @@ people:
       name: "Leonard Friedman"
       person_id: "66375"
   crew:
+    - role: "press representative"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
     - role: "production stage manager"
       name: "Larry Bussard"
       person_id: "64660"
+    - role: "company manager"
+      name: "Mark Bramble"
+      person_id: "74590"
     - role: "Stage Manager"
       name: "Larry Bussard"
       person_id: "64660"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "General Manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
+    - role: "Company Manager"
+      name: "Mark Bramble"
+      person_id: "74590"
+    - role: "Press Representative"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -218,22 +248,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Jon Wilner, The Blaine Thompson Agency |
-| Company Manager | Mark Bramble |
-| General Manager | Jack Schlissel, Jay Kingwill |
-| Press Representative | C George Willard |
 | Producer | Arthur Cantor, Leonard Friedman |
-| advertising | Jon Wilner |
-| company manager | Mark Bramble |
-| general manager | Jack Schlissel |
-| press representative | C George Willard |
 | producer | Leonard Friedman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jon Wilner, The Blaine Thompson Agency |
+| Company Manager | Mark Bramble |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| Press Representative | C George Willard |
 | Stage Manager | Larry Bussard |
+| advertising | Jon Wilner |
+| company manager | Mark Bramble |
+| general manager | Jack Schlissel |
+| press representative | C George Willard |
 | production stage manager | Larry Bussard |
 
 ## Orchestra

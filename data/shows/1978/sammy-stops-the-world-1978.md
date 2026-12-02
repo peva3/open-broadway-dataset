@@ -154,6 +154,9 @@ people:
       name: "Joseph Nederlander"
       person_id: "59880"
   crew:
+    - role: "press representative"
+      name: "Fred Nathan"
+      person_id: "36567"
     - role: "production stage manager"
       name: "Robert D Currie"
       person_id: "93951"
@@ -293,7 +296,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| press representative | Fred Nathan |
 | producer | Joseph Nederlander |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -301,6 +303,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| press representative | Fred Nathan |
 | production stage manager | Robert D Currie |
 
 ## Orchestra

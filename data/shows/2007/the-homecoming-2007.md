@@ -259,12 +259,30 @@ people:
       name: "Mark Barber"
       person_id: "pbp-markbarber"
   crew:
+    - role: "general manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "general manager assistant"
+      name: "Cesar Hawas"
+      person_id: "15749"
+    - role: "company manager"
+      name: "Daniel Kuney"
+      person_id: "20974"
     - role: "stage manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "press associate"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "press representative"
+      name: "Irene Gandy"
+      person_id: "48451"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -274,6 +292,39 @@ people:
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Company Manager"
+      name: "Daniel Kuney"
+      person_id: "20974"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Judith Hansen"
+      person_id: "pbp-judithhansen"
+    - role: "Press Representative"
+      name: "Noah Himmelstein"
+      person_id: "85057"
+    - role: "Press Representative"
+      name: "Rachel Murch"
+      person_id: "pbp-rachelmurch"
+    - role: "Press Representative"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -712,21 +763,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Assistant Producer | Mark Barber |
-| Casting | Telsey + Company |
-| Company Manager | Daniel Kuney |
-| General Manager | Albert Poland |
-| Marketing | HHC Marketing |
-| Press Representative | Elon Rutberg, Irene Gandy, Jeffrey Richards Associates, Judith Hansen, Noah Himmelstein, Rachel Murch |
 | Producer | Barbara Freitag, Buddy Freitag, David Jaroslawicz, Ergo Entertainment, Harold Thau, Herbert Goldsmith, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Lynne Peyser, Michael Filerman, Michael Gardner, Ronald Frankel, Terry Schnuck |
-| advertising | Inc. Serino Coyne |
 | assistant producer | Ben West |
-| company manager | Daniel Kuney |
-| general manager | Albert Poland |
-| general manager assistant | Cesar Hawas |
-| press associate | Elon Rutberg |
-| press representative | Irene Gandy |
 | producer | JAM Theatricals |
 | producer (in association with) | Joseph Piacentile |
 
@@ -734,9 +773,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Telsey + Company |
+| Company Manager | Daniel Kuney |
+| General Manager | Albert Poland |
+| Marketing | HHC Marketing |
+| Press Representative | Elon Rutberg, Irene Gandy, Jeffrey Richards Associates, Judith Hansen, Noah Himmelstein, Rachel Murch |
 | Production Stage Manager | Roy Harris |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Denise Yaney |
+| advertising | Inc. Serino Coyne |
+| company manager | Daniel Kuney |
+| general manager | Albert Poland |
+| general manager assistant | Cesar Hawas |
+| press associate | Elon Rutberg |
+| press representative | Irene Gandy |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 

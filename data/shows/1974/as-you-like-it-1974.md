@@ -286,12 +286,18 @@ people:
       name: "S Hurok"
       person_id: "97617"
   crew:
+    - role: "press representative"
+      name: "Inc. Gifford / Wallace"
+      person_id: "40427"
     - role: "production stage manager"
       name: "Robert Findlay"
       person_id: "94097"
     - role: "Stage Manager"
       name: "Robert Findlay"
       person_id: "94097"
+    - role: "Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -445,9 +451,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Gifford / Wallace, Inc. |
 | Producer | S Hurok |
-| press representative | Inc. Gifford / Wallace |
 | producer | S Hurok |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Diana Shumlin |
@@ -456,7 +460,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Gifford / Wallace, Inc. |
 | Stage Manager | Robert Findlay |
+| press representative | Inc. Gifford / Wallace |
 | production stage manager | Robert Findlay |
 
 ## Orchestra

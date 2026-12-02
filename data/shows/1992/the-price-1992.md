@@ -173,18 +173,36 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "roundabout general manager"
+      name: "Ellen Richard"
+      person_id: "29995"
     - role: "assistant stage manager"
       name: "Kathy J Faul"
       person_id: "62721"
     - role: "production stage manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
+    - role: "casting"
+      name: "McCorkleCole Casting"
+      person_id: "77910"
+    - role: "advertising"
+      name: "Renée Mandis"
+      person_id: "92271"
     - role: "Production Stage Manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
     - role: "Assistant Stage Manager"
       name: "Kathy J Faul"
       person_id: "62721"
+    - role: "Casting"
+      name: "McCorkleCole Casting"
+      person_id: "77910"
+    - role: "Roundabout General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "Advertising"
+      name: "Renée Mandis"
+      person_id: "92271"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -430,23 +448,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Renée Mandis |
-| Casting | McCorkleCole Casting |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Ellen Richard |
-| advertising | Renée Mandis |
-| casting | McCorkleCole Casting |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| roundabout general manager | Ellen Richard |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Renée Mandis |
 | Assistant Stage Manager | Kathy J Faul |
+| Casting | McCorkleCole Casting |
 | Production Stage Manager | Matthew T Mundinger |
+| Roundabout General Manager | Ellen Richard |
+| advertising | Renée Mandis |
 | assistant stage manager | Kathy J Faul |
+| casting | McCorkleCole Casting |
 | production stage manager | Matthew T Mundinger |
+| roundabout general manager | Ellen Richard |
 
 ## Orchestra
 

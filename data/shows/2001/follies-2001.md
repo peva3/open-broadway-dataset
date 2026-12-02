@@ -766,6 +766,15 @@ people:
       name: "Frank Scardino"
       person_id: "35938"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant company manager"
+      name: "Andrea Saraffian"
+      person_id: "4600"
+    - role: "company manager"
+      name: "Denys Baker"
+      person_id: "23102"
     - role: "assistant stage manager"
       name: "James Marr"
       person_id: "51867"
@@ -775,6 +784,12 @@ people:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "roundabout general manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
@@ -784,6 +799,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Marr"
       person_id: "51867"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "Assistant Company Manager"
+      name: "Andrea Saraffian"
+      person_id: "4600"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra:
     - instrument: "harp"
       performer: "Beth Robinson"
@@ -1429,31 +1471,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Assistant Company Manager | Andrea Saraffian |
-| Company Manager | Denys Baker |
 | Executive Producer | Frank Scardino |
-| General Press Representative | The Publicity Office |
-| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | Andrea Saraffian |
-| company manager | Denys Baker |
 | executive producer | Frank P Scardino |
-| press representative | The Publicity Office |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| roundabout general manager | Sydney Davolos |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Assistant Company Manager | Andrea Saraffian |
 | Assistant Stage Manager | James Marr |
+| Company Manager | Denys Baker |
+| General Press Representative | The Publicity Office |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Production Stage Manager | Peter Hanson |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Karen Moore |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | Andrea Saraffian |
 | assistant stage manager | James Marr |
+| company manager | Denys Baker |
+| press representative | The Publicity Office |
 | production stage manager | Peter Hanson |
+| roundabout general manager | Sydney Davolos |
 | stage manager | Karen Moore |
 
 ## Orchestra

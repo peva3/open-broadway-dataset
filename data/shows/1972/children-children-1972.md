@@ -205,6 +205,21 @@ people:
       name: "Seth Harrison"
       person_id: "99337"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "business manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
     - role: "stage manager"
       name: "Philip Cusack"
       person_id: "89695"
@@ -217,6 +232,21 @@ people:
     - role: "Stage Manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Business Manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -367,17 +397,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Business Manager | Michael Kasdan |
-| General Manager | Marvin A Krauss |
-| General Press Representative | Max Eisen |
-| Press Representative | Milly Schoenbaum |
 | Producer | Arthur Whitelaw, Seth Harrison |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| business manager | Michael Kasdan |
-| general manager | Marvin A Krauss |
-| general press representative | Max Eisen |
-| press representative | Milly Schoenbaum |
 | producer | Arthur Whitelaw |
 | producer (in association with) | Ben Gerard |
 
@@ -385,8 +405,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Business Manager | Michael Kasdan |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Max Eisen |
+| Press Representative | Milly Schoenbaum |
 | Production Stage Manager | Victor Straus |
 | Stage Manager | Philip Cusack |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| business manager | Michael Kasdan |
+| general manager | Marvin A Krauss |
+| general press representative | Max Eisen |
+| press representative | Milly Schoenbaum |
 | production stage manager | Victor Straus |
 | stage manager | Philip Cusack |
 

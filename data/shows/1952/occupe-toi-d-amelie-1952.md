@@ -215,12 +215,24 @@ people:
     - role: "production stage manager"
       name: "Carmen Capalbo"
       person_id: "14604"
+    - role: "company manager"
+      name: "Edward Haas"
+      person_id: "27946"
+    - role: "general press representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
     - role: "Production Stage Manager"
       name: "Carmen Capalbo"
       person_id: "14604"
     - role: "Stage Manager for Compagnie Madeleine Renaud / Jean-Louis Barrault"
       name: "Roger Guttin"
       person_id: "95390"
+    - role: "Company Manager"
+      name: "Edward A Haas"
+      person_id: "27641"
+    - role: "General Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -371,11 +383,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward A Haas |
-| General Press Representative | Martin Feinstein |
 | Producer | Ministry of Foreign Affairs of the French Government, S Hurok |
-| company manager | Edward Haas |
-| general press representative | Martin Feinstein |
 | producer | S Hurok |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -383,8 +391,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward A Haas |
+| General Press Representative | Martin Feinstein |
 | Production Stage Manager | Carmen Capalbo |
 | Stage Manager for Compagnie Madeleine Renaud / Jean-Louis Barrault | Roger Guttin |
+| company manager | Edward Haas |
+| general press representative | Martin Feinstein |
 | production stage manager | Carmen Capalbo |
 
 ## Orchestra

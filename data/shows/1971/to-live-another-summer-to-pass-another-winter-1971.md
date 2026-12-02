@@ -329,12 +329,27 @@ people:
       name: "Leonard Soloway"
       person_id: "66452"
   crew:
+    - role: "press representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
     - role: "production stage manager"
       name: "Moshe Raz"
       person_id: "81981"
     - role: "Production Stage Manager"
       name: "Moshe Raz"
       person_id: "81981"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "Press Representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -499,16 +514,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
 | Producer | Leonard Soloway |
-| press representative | Harriett Trachtenberg |
 | producer | Leonard Soloway |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
 | Production Stage Manager | Moshe Raz |
+| press representative | Harriett Trachtenberg |
 | production stage manager | Moshe Raz |
 
 ## Orchestra

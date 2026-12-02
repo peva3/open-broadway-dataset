@@ -124,6 +124,15 @@ people:
     - role: "Production Stage Manager"
       name: "Bernard Pollack"
       person_id: "9666"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Jay Russell"
+      person_id: "53347"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -264,7 +273,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Harvey B Sabinson, Jay Russell, Lee Solters |
 | Producer | Harold D Cohen |
 | producer | Harold D Cohen |
 
@@ -272,6 +280,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Harvey B Sabinson, Jay Russell, Lee Solters |
 | Production Stage Manager | Bernard Pollack |
 
 ## Orchestra

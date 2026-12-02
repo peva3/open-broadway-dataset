@@ -259,12 +259,21 @@ people:
       name: "The Playwrights' Company"
       person_id: "103876"
   crew:
+    - role: "company manager"
+      name: "Edgar Runkle"
+      person_id: "26947"
     - role: "stage manager"
       name: "Elmer Brown"
       person_id: "30147"
     - role: "assistant stage manager"
       name: "Jack Woods"
       person_id: "50765"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Stage Manager"
       name: "Elmer Brown"
       person_id: "30147"
@@ -280,6 +289,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Pressman"
       person_id: "22155"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Edgar Runkle"
+      person_id: "26947"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -439,13 +460,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Company Manager | Edgar Runkle |
-| Press Representative | Reginald Denenholz, William Fields |
 | Producer | The Playwrights' Company |
-| business manager | Victor Samrock |
-| company manager | Edgar Runkle |
-| press representative | William Fields |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -453,8 +468,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Pressman, Jack Woods, Jean Dale, Scott Jackson |
+| Business Manager | Victor Samrock |
+| Company Manager | Edgar Runkle |
+| Press Representative | Reginald Denenholz, William Fields |
 | Stage Manager | Elmer Brown |
 | assistant stage manager | Jack Woods |
+| business manager | Victor Samrock |
+| company manager | Edgar Runkle |
+| press representative | William Fields |
 | stage manager | Elmer Brown |
 
 ## Orchestra

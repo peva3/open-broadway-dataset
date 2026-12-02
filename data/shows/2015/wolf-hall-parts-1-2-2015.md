@@ -575,6 +575,9 @@ people:
       name: "Steven Strauss"
       person_id: "101716"
   crew:
+    - role: "general manager"
+      name: "James Triner Theatricals"
+      person_id: "52229"
     - role: "Production Props"
       name: "Eric Stewart"
       person_id: "pbp-ericstewart"
@@ -593,6 +596,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Julie Baldauff"
       person_id: "61136"
+    - role: "Casting"
+      name: "Helena Palmer"
+      person_id: "pbp-helenapalmer"
+    - role: "General Manager"
+      name: "James Triner Theatricals"
+      person_id: "52229"
+    - role: "General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "Company Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
+    - role: "Press Representative"
+      name: "Christopher Pineda"
+      person_id: "pbp-christopherpineda"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Social Media/Interactive Marketing"
+      name: "Broadway's+Best+Shows"
+      person_id: "13043"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -1115,29 +1151,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
 | Associate Producer | Steven Strauss |
-| Casting | Helena Palmer |
-| Company Manager | Megan Curren |
-| General Manager | James Triner, James Triner Theatricals |
-| General Press Representative | Jeffrey Richards Associates |
-| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Producer | Carole Shorenstein Hays, Gabrielle Palitz, Georgia Gatti, JAM Theatricals, Jane Bergère, Jeffrey Richards, Jerry Frankel, Jessica Genick, Just+For+Laughs+Theatricals, Kit Seidel, Kyodo Tokyo, Inc, MSG WLE, LLC, Playful Productions, Rebecca Gold, Ron Kastner, Scott M. Delman, The Royal Shakespeare Company, The Shubert Organization, Triple Play Broadway, TulchinBartner Productions, Will Trice |
-| Social Media/Interactive Marketing | Broadway's+Best+Shows |
 | associate producer | Steven Strauss |
-| general manager | James Triner Theatricals |
 | producer | Harvey Weinstein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Assistant Props | Diana Rebholz |
 | Assistant Stage Manager | Julie Baldauff |
+| Casting | Helena Palmer |
+| Company Manager | Megan Curren |
+| General Manager | James Triner, James Triner Theatricals |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Production Props | Eric Stewart |
 | Production Stage Manager | Michael J Passaro |
+| Social Media/Interactive Marketing | Broadway's+Best+Shows |
 | Stage Manager | Pat Sosnow |
 | UK Production Manager | Patrick Molony |
+| general manager | James Triner Theatricals |
 
 ## Orchestra
 

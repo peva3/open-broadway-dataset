@@ -313,12 +313,24 @@ people:
       name: "Timothy Gray"
       person_id: "105059"
   crew:
+    - role: "press representative"
+      name: "David Roggensack"
+      person_id: "22206"
     - role: "production stage manager"
       name: "Jamie Howard"
       person_id: "52347"
     - role: "Production Stage Manager"
       name: "Jamie Howard"
       person_id: "52347"
+    - role: "Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -489,9 +501,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Roggensack, Howard Atlee, Irene Gandy |
 | Producer | Robert Fletcher, Timothy Gray |
-| press representative | David Roggensack |
 | producer | Timothy Gray |
 | producer (in association with) | Midge La Guardia, Midge LaGuardia |
 
@@ -499,7 +509,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Roggensack, Howard Atlee, Irene Gandy |
 | Production Stage Manager | Jamie Howard |
+| press representative | David Roggensack |
 | production stage manager | Jamie Howard |
 
 ## Orchestra

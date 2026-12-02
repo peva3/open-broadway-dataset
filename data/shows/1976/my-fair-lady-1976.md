@@ -696,15 +696,30 @@ people:
       name: "Herman Levin"
       person_id: "46811"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Alisa Jill Adler"
       person_id: "3575"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "company manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
     - role: "production stage manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
+    - role: "general manager"
+      name: "Philip Adler"
+      person_id: "89649"
     - role: "assistant stage manager"
       name: "Robert O'Rourke"
       person_id: "94616"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
@@ -714,6 +729,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert O'Rourke"
       person_id: "94616"
+    - role: "Casting"
+      name: "Geri Windsor and Associates"
+      person_id: "pbp-geriwindsorandassociates"
+    - role: "General Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Company Manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1107,27 +1137,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Casting | Geri Windsor and Associates |
-| Company Manager | Malcolm Allen |
-| General Manager | Philip Adler |
-| General Press Representative | Seymour Krawitz |
 | Producer | Herman Levin |
-| advertising | Lawrence Weiner And Associates |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Malcolm Allen |
-| general manager | Philip Adler |
-| general press representative | Seymour Krawitz |
 | producer | Herman Levin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Robert O'Rourke |
+| Casting | Geri Windsor and Associates |
+| Company Manager | Malcolm Allen |
+| General Manager | Philip Adler |
+| General Press Representative | Seymour Krawitz |
 | Production Stage Manager | Nicholas Russiyan |
 | Stage Manager | Alisa Adler |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Robert O'Rourke |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Malcolm Allen |
+| general manager | Philip Adler |
+| general press representative | Seymour Krawitz |
 | production stage manager | Nicholas Russiyan |
 | stage manager | Alisa Jill Adler |
 

@@ -661,6 +661,12 @@ people:
       name: "Buddy DeSylva"
       person_id: "13416"
   crew:
+    - role: "company manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "general press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "assistant stage manager"
       name: "Ned Coupland"
       person_id: "84036"
@@ -673,6 +679,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ned Coupland"
       person_id: "84036"
+    - role: "Company Manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -900,11 +912,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Charles Harris |
-| General Press Representative | Nat N Dorfman |
 | Producer | Buddy DeSylva |
-| company manager | Charles Harris |
-| general press representative | Nat Dorfman |
 | producer | B G DeSylva |
 
 ## Stage Crew
@@ -912,8 +920,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ned Coupland |
+| Company Manager | Charles Harris |
+| General Press Representative | Nat N Dorfman |
 | Stage Manager | Paul Porter |
 | assistant stage manager | Ned Coupland |
+| company manager | Charles Harris |
+| general press representative | Nat Dorfman |
 | stage manager | Paul Porter |
 
 ## Orchestra

@@ -132,15 +132,30 @@ people:
       name: "Gant Gaither"
       person_id: "37574"
   crew:
+    - role: "press representative"
+      name: "David Lipsky"
+      person_id: "21997"
     - role: "production stage manager"
       name: "Hugh Rennie"
       person_id: "47727"
+    - role: "general manager"
+      name: "Paul Vroom"
+      person_id: "88067"
     - role: "Production Stage Manager"
       name: "Hugh Rennie"
       person_id: "47727"
     - role: "Assistant Stage Manager"
       name: "Charles Snyder"
       person_id: "16990"
+    - role: "General Manager"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -281,12 +296,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Paul Vroom |
-| Press Representative | David Lipsky, Phillip Bloom |
 | Producer | Gant Gaither |
 | assistant to the producer | Margaret Perry |
-| general manager | Paul Vroom |
-| press representative | David Lipsky |
 | producer | Gant Gaither |
 
 ## Stage Crew
@@ -294,7 +305,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Charles Snyder |
+| General Manager | Paul Vroom |
+| Press Representative | David Lipsky, Phillip Bloom |
 | Production Stage Manager | Hugh Rennie |
+| general manager | Paul Vroom |
+| press representative | David Lipsky |
 | production stage manager | Hugh Rennie |
 
 ## Orchestra

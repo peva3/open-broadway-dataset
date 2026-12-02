@@ -557,12 +557,24 @@ people:
       name: "Ira Bernstein"
       person_id: "48351"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Barry Kobrin"
+      person_id: "8554"
     - role: "stage manager"
       name: "George Thorn"
       person_id: "39476"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
     - role: "assistant stage manager"
       name: "Peter Stern"
       person_id: "89438"
+    - role: "business manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
@@ -575,6 +587,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Peter Stern"
       person_id: "89438"
+    - role: "Business Manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
+    - role: "General Press Representative"
+      name: "The Mike Merrick Company"
+      person_id: "pbp-themikemerrickcompany"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Barry Kobrin"
+      person_id: "8554"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -847,26 +877,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, Matthew Serino |
-| Business Manager | Sam Pagliaro |
-| General Press Representative | The Mike Merrick Company |
-| Press Representative | Barry Kobrin, Karl N Bernstein |
 | Producer | Ira Bernstein, Joseph Harris |
-| advertising | Matthew Serino |
 | assistant to the producers | Nancy Simmons |
-| business manager | Sam Pagliaro |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Barry Kobrin |
 | producer | Joseph P Harris |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, Matthew Serino |
 | Assistant Stage Manager | Peter Stern |
+| Business Manager | Sam Pagliaro |
+| General Press Representative | The Mike Merrick Company |
+| Press Representative | Barry Kobrin, Karl N Bernstein |
 | Production Stage Manager | Terence J. Little |
 | Stage Manager | George Thorn |
+| advertising | Matthew Serino |
 | assistant stage manager | Peter Stern |
+| business manager | Sam Pagliaro |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Barry Kobrin |
 | production stage manager | Terence Little |
 | stage manager | George Thorn |
 

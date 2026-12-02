@@ -861,6 +861,12 @@ people:
     - role: "stage manager"
       name: "Dan Brennan"
       person_id: "20602"
+    - role: "company manager"
+      name: "John Leffler"
+      person_id: "57966"
+    - role: "general press representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
     - role: "general stage manager"
       name: "Sam Ledner"
       person_id: "98134"
@@ -876,6 +882,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Torpey"
       person_id: "111612"
+    - role: "Company Manager"
+      name: "John Leffler"
+      person_id: "57966"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1150,11 +1162,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | John Leffler |
-| General Press Representative | Nat N Dorfman |
 | Producer | Buddy DeSylva |
-| company manager | John Leffler |
-| general press representative | Nat N Dorfman |
 | producer | BG DeSylva |
 
 ## Stage Crew
@@ -1162,9 +1170,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Torpey |
+| Company Manager | John Leffler |
+| General Press Representative | Nat N Dorfman |
 | General Stage Manager | Sam Ledner |
 | Stage Manager | Dan Brennan |
 | assistant stage manager | William Torpey |
+| company manager | John Leffler |
+| general press representative | Nat N Dorfman |
 | general stage manager | Sam Ledner |
 | stage manager | Dan Brennan |
 

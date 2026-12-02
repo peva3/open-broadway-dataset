@@ -634,12 +634,30 @@ people:
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
+    - role: "lct general manager"
+      name: "Adam Siegel"
+      person_id: "824"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "assistant company manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "lct company manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "general press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
     - role: "assistant stage manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
     - role: "stage manager"
       name: "Thom Widmann"
       person_id: "104316"
@@ -655,6 +673,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sarah Marie Elliott"
       person_id: "pbp-sarahmarieelliott"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "LCT Assistant General Manager"
+      name: "Melanie Weinraub"
+      person_id: "78052"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Assistant Company Manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "bass trombone"
       performer: "Dean Plank"
@@ -1097,22 +1136,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Josh Lowenthal |
-| Casting | The TRC Company |
-| Company Manager | Matthew Markoff |
-| LCT Assistant General Manager | Melanie Weinraub |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi |
 | LCT Musical Theater Associate Producer | Ira Weitzman |
 | Producer | Lincoln Center Theater |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Josh Lowenthal |
-| casting | Tara Rubin Casting |
-| general press representative | Philip Rinaldi |
-| lct company manager | Matthew Markoff |
-| lct general manager | Adam Siegel |
 | lct musical theatre associate producer | Ira Weitzman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Bob Boyett |
@@ -1121,10 +1147,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Josh Lowenthal |
 | Assistant Stage Manager | Sarah Marie Elliott, Scott Taylor Rollison |
+| Casting | The TRC Company |
+| Company Manager | Matthew Markoff |
+| LCT Assistant General Manager | Melanie Weinraub |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Thom Widmann |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Josh Lowenthal |
 | assistant stage manager | Scott Taylor Rollison |
+| casting | Tara Rubin Casting |
+| general press representative | Philip Rinaldi |
+| lct company manager | Matthew Markoff |
+| lct general manager | Adam Siegel |
 | lct production manager | Jeff Hamlin |
 | stage manager | Thom Widmann |
 

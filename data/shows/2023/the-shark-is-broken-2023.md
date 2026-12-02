@@ -216,6 +216,12 @@ people:
       name: "Charlie Bath"
       person_id: "pbp-charliebath"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Alexandre Bleau"
+      person_id: "pbp-alexandrebleau"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -228,9 +234,51 @@ people:
     - role: "Production Properties"
       name: "Emily Scanlan"
       person_id: "pbp-emilyscanlan"
+    - role: "General Manager"
+      name: "Rebecca Habel"
+      person_id: "91870"
+    - role: "Associate General Manager"
+      name: "Jessie Douglas"
+      person_id: "pbp-jessiedouglas"
+    - role: "Assistant General Manager"
+      name: "Carrli C. Cooper"
+      person_id: "pbp-carrliccooper"
+    - role: "Company Manager"
+      name: "Justin Gleiberman"
+      person_id: "pbp-justingleiberman"
+    - role: "Assistant Company Manager"
+      name: "Marcus Alan Wynn"
+      person_id: "pbp-marcusalanwynn"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Lilly Claar"
+      person_id: "pbp-lillyclaar"
+    - role: "Press Representative"
+      name: "Nina Chae-Gordon"
+      person_id: "pbp-ninachaegordon"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
     - role: "Assistant Stage Manager"
       name: "Norman Anthony Small"
       person_id: "pbp-normananthonysmall"
+    - role: "Company Manager"
+      name: "Rebecca F. Sherman"
+      person_id: "pbp-rebeccafsherman"
+    - role: "Digital Advertising"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -487,19 +535,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Marcus Alan Wynn |
-| Assistant General Manager | Carrli C. Cooper |
-| Associate General Manager | Jessie Douglas |
 | Associate Producer for Sonia Friedman Productions | Charlie Bath |
-| Casting | Alexandre Bleau, Jim Carnahan |
 | Co-Producer | Cue to Cue Productions / Jamie deRoy, Eilene Davidson Productions, Hornos • Moellenberg, Jane Bergère, Jesse Singer / Matthew Levy, LD Entertainment, Larry Magid, Marc Goldman / Richard &amp; Claudia Beeny, No Guarantees Productions, Pinnacle Productions / Bill Hanney, Richard D. Batchelder, Jr., Theatre Tours International LTD / Shooting The Breeze, TulchinBartner Productions, Yara Shoemaker Couture / Jill Lenhart |
-| Company Manager | Justin Gleiberman, Rebecca F. Sherman |
-| Digital Advertising | Situation Interactive |
-| General Manager | Rebecca Habel |
-| General Press Representative | Polk &amp; Co. |
-| Marketing | AKA |
-| Press Representative | Lilly Claar, Matt Polk, Nina Chae-Gordon, Wayne Wolfe |
 | Producer | GFOUR Productions, Scott Landis, Sonia Friedman Productions |
 | Senior Associate Producer for Sonia Friedman Productions | Thomas Swayne |
 
@@ -507,7 +544,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Marcus Alan Wynn |
+| Assistant General Manager | Carrli C. Cooper |
 | Assistant Stage Manager | Norman Anthony Small |
+| Associate General Manager | Jessie Douglas |
+| Casting | Alexandre Bleau, Jim Carnahan |
+| Company Manager | Justin Gleiberman, Rebecca F. Sherman |
+| Digital Advertising | Situation Interactive |
+| General Manager | Rebecca Habel |
+| General Press Representative | Polk &amp; Co. |
+| Marketing | AKA |
+| Press Representative | Lilly Claar, Matt Polk, Nina Chae-Gordon, Wayne Wolfe |
 | Production Manager | Aurora Productions |
 | Production Properties | Emily Scanlan |
 | Production Stage Manager | Timothy R Semon |

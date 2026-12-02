@@ -180,7 +180,13 @@ people:
     - role: "Producer"
       name: "Lew Cantor"
       person_id: "66924"
-  crew: []
+  crew:
+    - role: "business manager"
+      name: "Murray Ross"
+      person_id: "83059"
+    - role: "Business Manager"
+      name: "Murray Ross"
+      person_id: "83059"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -224,7 +230,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -320,14 +325,15 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Murray Ross |
 | Producer | Lew Cantor |
-| business manager | Murray Ross |
 | producer | Lew Cantor |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Business Manager | Murray Ross |
+| business manager | Murray Ross |
 
 ## Orchestra
 
@@ -362,7 +368,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

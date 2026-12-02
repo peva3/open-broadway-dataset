@@ -257,12 +257,39 @@ people:
       name: "Jane Cohen"
       person_id: "pbp-janecohen"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Charlie Gray"
       person_id: "17214"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "company manager"
+      name: "Peter Neufeld"
+      person_id: "89354"
     - role: "Stage Manager"
       name: "Charles Gray"
       person_id: "16370"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Company Manager"
+      name: "Peter Neufeld"
+      person_id: "89354"
+    - role: "General Press Representative"
+      name: "The Mike Merrick Company"
+      person_id: "pbp-themikemerrickcompany"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -420,24 +447,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Associate Producer | Doris Kuller, Jack Edreich, Jane Cohen |
-| Company Manager | Peter Neufeld |
-| General Manager | Max Allentuck |
-| General Press Representative | The Mike Merrick Company |
 | Producer | Quartet Productions |
-| advertising | Fred Golden |
 | associate producer | Doris Kuller |
-| company manager | Peter Neufeld |
-| general manager | Max Allentuck |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Quartet Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Company Manager | Peter Neufeld |
+| General Manager | Max Allentuck |
+| General Press Representative | The Mike Merrick Company |
 | Stage Manager | Charles Gray |
+| advertising | Fred Golden |
+| company manager | Peter Neufeld |
+| general manager | Max Allentuck |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Charlie Gray |
 
 ## Orchestra

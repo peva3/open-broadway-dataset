@@ -306,6 +306,30 @@ people:
     - role: "Stage Manager"
       name: "Matt Schreiber"
       person_id: "76626"
+    - role: "Company Manager"
+      name: "Elizabeth M Talmadge"
+      person_id: "29663"
+    - role: "General Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Online Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Marketing"
+      name: "DTE Agency"
+      person_id: "pbp-dteagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -490,13 +514,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Josh Fiedler |
-| Company Manager | Elizabeth M Talmadge |
-| General Press Representative | Sam+Rudy+Media+Relations |
-| Marketing | DTE Agency |
-| Online Marketing | Situation Interactive |
-| Press Representative | Bill Coyle, Sam Rudy, Shane Marshall Brown |
 | Producer | Amanda Lipitz, Bruce Bendell, Burnt Umber Productions, Cynthia Stroum, Debra Buslik, Jamie Bendell, Karen Segal, Kevin Kinsella, Kevin McCollum, Morris Berchard, Playing Pretend Productions, Rebecca Gold, Richard Vague, Robyn Goodman, Russell J. Notides, Scott M. Delman, Scott Prisand |
 | associate producer | Josh Fielder |
 | producer | Richard Vague |
@@ -505,6 +523,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Elizabeth M Talmadge |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Marketing | DTE Agency |
+| Online Marketing | Situation Interactive |
+| Press Representative | Bill Coyle, Sam Rudy, Shane Marshall Brown |
 | Production Stage Manager | Charles M. Turner III |
 | Stage Manager | Matt Schreiber |
 

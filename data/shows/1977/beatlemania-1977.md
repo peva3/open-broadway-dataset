@@ -201,15 +201,30 @@ people:
       name: "David Krebs"
       person_id: "pbp-davidkrebs"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "David Wyler"
+      person_id: "22438"
+    - role: "press representative"
+      name: "Elizabeth Rodman"
+      person_id: "29734"
     - role: "assistant stage manager"
       name: "Gary Schnell"
       person_id: "37761"
     - role: "stage manager"
       name: "John Actman"
       person_id: "56735"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
     - role: "production stage manager"
       name: "Robert V Straus"
       person_id: "94920"
+    - role: "advertising"
+      name: "Inc. William Hofstetter"
+      person_id: "110861"
     - role: "Production Stage Manager"
       name: "Robert V Straus"
       person_id: "94920"
@@ -219,6 +234,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gary Schnell"
       person_id: "37761"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "David Wyler"
+      person_id: "22438"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Press Representative"
+      name: "Elizabeth Rodman"
+      person_id: "29734"
+    - role: "Advertising"
+      name: "Bill Hofstetter"
+      person_id: "11158"
   orchestra:
     - instrument: "guitars by"
       performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -429,27 +459,27 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Bill Hofstetter |
-| Company Manager | David Wyler |
-| General Manager | Marvin A Krauss |
-| General Press Representative | The Merlin Group, Ltd. |
-| Press Representative | Elizabeth Rodman |
 | Producer | David Krebs, Steven E Leber |
-| advertising | Inc. William Hofstetter |
-| company manager | David Wyler |
-| general manager | Marvin A Krauss |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Elizabeth Rodman |
 | producer | Steven Leber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Bill Hofstetter |
 | Assistant Stage Manager | Gary Schnell |
+| Company Manager | David Wyler |
+| General Manager | Marvin A Krauss |
+| General Press Representative | The Merlin Group, Ltd. |
+| Press Representative | Elizabeth Rodman |
 | Production Stage Manager | Robert V Straus |
 | Stage Manager | John Actman |
+| advertising | Inc. William Hofstetter |
 | assistant stage manager | Gary Schnell |
+| company manager | David Wyler |
+| general manager | Marvin A Krauss |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Elizabeth Rodman |
 | production stage manager | Robert V Straus |
 | stage manager | John Actman |
 

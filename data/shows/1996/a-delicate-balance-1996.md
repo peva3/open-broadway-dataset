@@ -297,15 +297,33 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "press assistant"
+      name: "Brian Rubin"
+      person_id: "12940"
+    - role: "lct casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "company manager"
+      name: "Florie Seery"
+      person_id: "34349"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "assistant company manager"
+      name: "Mala Yee"
+      person_id: "71738"
     - role: "stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
     - role: "assistant stage manager"
       name: "Richard Hester"
       person_id: "92816"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -315,6 +333,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Hester"
       person_id: "92816"
+    - role: "LCT Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Associate General Manager"
+      name: "Patrick Herold"
+      person_id: "pbp-patrickherold"
+    - role: "Company Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Assistant Company Manager"
+      name: "Mala Yee Mosher"
+      person_id: "pbp-malayeemosher"
+    - role: "LCT General Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -829,33 +874,33 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Assistant Company Manager | Mala Yee Mosher |
-| Associate General Manager | Patrick Herold |
-| Company Manager | Edward J Nelson, Florie Seery |
-| LCT Casting | Daniel Swee |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Merle Debuskey |
-| Press | Philip Rinaldi |
 | Producer | Lincoln Center Theater |
-| assistant company manager | Mala Yee |
-| company manager | Florie Seery |
-| lct casting | Daniel Swee |
-| lct general manager | Steven C Callahan |
-| press assistant | Brian Rubin |
-| press representative | Philip Rinaldi |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant Company Manager | Mala Yee Mosher |
 | Assistant Stage Manager | Richard Hester |
+| Associate General Manager | Patrick Herold |
+| Company Manager | Edward J Nelson, Florie Seery |
+| LCT Casting | Daniel Swee |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
+| Press | Philip Rinaldi |
 | Stage Manager | Michael Brunner |
+| assistant company manager | Mala Yee |
 | assistant stage manager | Richard Hester |
+| company manager | Florie Seery |
+| lct casting | Daniel Swee |
+| lct general manager | Steven C Callahan |
 | lct production manager | Jeff Hamlin |
+| press assistant | Brian Rubin |
+| press representative | Philip Rinaldi |
 | stage manager | Michael Brunner |
 
 ## Orchestra

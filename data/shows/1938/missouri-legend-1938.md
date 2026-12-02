@@ -197,15 +197,39 @@ people:
     - role: "stage manager"
       name: "John Cornell"
       person_id: "57168"
+    - role: "associate press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "general manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
     - role: "assistant stage manager"
       name: "Vincent Copeland"
       person_id: "107404"
+    - role: "company manager"
+      name: "William G Tisdale"
+      person_id: "110655"
     - role: "Stage Manager"
       name: "John Cornell"
       person_id: "57168"
     - role: "Assistant Stage Manager"
       name: "Vincent Copeland"
       person_id: "107404"
+    - role: "General Manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
+    - role: "Company Manager"
+      name: "William G Tisdale"
+      person_id: "110655"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Associate Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -353,15 +377,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | John Peter Toohey |
-| Company Manager | William G Tisdale |
-| General Manager | Stanley Gilkey |
-| Press Representative | Richard Maney |
 | Producer | Guthrie McClintic |
-| associate press representative | John Peter Toohey |
-| company manager | William G Tisdale |
-| general manager | Stanley Gilkey |
-| press representative | Richard Maney |
 | producer | Guthrie McClintic |
 | producer (in association with) | Max Gordon |
 
@@ -370,8 +386,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Vincent Copeland |
+| Associate Press Representative | John Peter Toohey |
+| Company Manager | William G Tisdale |
+| General Manager | Stanley Gilkey |
+| Press Representative | Richard Maney |
 | Stage Manager | John Cornell |
 | assistant stage manager | Vincent Copeland |
+| associate press representative | John Peter Toohey |
+| company manager | William G Tisdale |
+| general manager | Stanley Gilkey |
+| press representative | Richard Maney |
 | stage manager | John Cornell |
 
 ## Orchestra

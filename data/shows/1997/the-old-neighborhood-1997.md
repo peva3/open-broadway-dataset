@@ -184,15 +184,57 @@ people:
       name: "American Repertory Theater"
       person_id: "pbp-americanrepertorytheater"
   crew:
+    - role: "company manager"
+      name: "Alan R Markinson"
+      person_id: "1911"
+    - role: "marketing"
+      name: "Inc. Fourfront"
+      person_id: "34472"
+    - role: "casting"
+      name: "Laura Richin"
+      person_id: "64998"
+    - role: "press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
     - role: "production stage manager"
       name: "Richard Hester"
       person_id: "92816"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
     - role: "Production Stage Manager"
       name: "Richard Hester"
       person_id: "92816"
     - role: "Assistant Stage Manager"
       name: "Tara M. Galvin"
       person_id: "pbp-taramgalvin"
+    - role: "Casting"
+      name: "Laura Richin"
+      person_id: "64998"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Company Manager"
+      name: "Alan R Markinson"
+      person_id: "1911"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "Marketing"
+      name: "FourFront, Inc."
+      person_id: "pbp-fourfrontinc"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -494,21 +536,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Laura Richin |
-| Company Manager | Alan R Markinson |
-| General Manager | Stuart Thompson Productions |
-| General Press Representative | Philip+Rinaldi+Publicity |
-| Marketing | FourFront, Inc. |
 | Original Producer | American Repertory Theater |
-| Press Representative | Barbara Carroll, Philip Rinaldi |
 | Producer | Carole Shorenstein Hays, Stuart Thompson |
-| advertising | Inc. Spotco |
-| casting | Laura Richin |
-| company manager | Alan R Markinson |
-| general manager | Stuart Thompson Productions |
-| marketing | Inc. Fourfront |
-| press representative | Philip+Rinaldi+Publicity |
 | producer | Stuart Thompson |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -516,8 +545,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Tara M. Galvin |
+| Casting | Laura Richin |
+| Company Manager | Alan R Markinson |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Marketing | FourFront, Inc. |
+| Press Representative | Barbara Carroll, Philip Rinaldi |
 | Production Stage Manager | Richard Hester |
+| advertising | Inc. Spotco |
+| casting | Laura Richin |
+| company manager | Alan R Markinson |
+| general manager | Stuart Thompson Productions |
+| marketing | Inc. Fourfront |
+| press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Richard Hester |
 
 ## Orchestra

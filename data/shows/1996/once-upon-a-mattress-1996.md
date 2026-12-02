@@ -542,15 +542,42 @@ people:
       name: "Dodger Management Group"
       person_id: "23691"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "assistant company manager"
+      name: "Brian Sumby"
+      person_id: "12960"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "company manager"
+      name: "Marcia Goldberg"
+      person_id: "72150"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "production stage manager"
       name: "Steve Beckler"
       person_id: "101480"
+    - role: "associate general manager"
+      name: "Steven H David"
+      person_id: "101655"
+    - role: "press associate"
+      name: "Susanne Tighe"
+      person_id: "102256"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -563,6 +590,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tracy Burns"
       person_id: "106064"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Associate General Manager"
+      name: "Steven H David"
+      person_id: "101655"
+    - role: "Company Manager"
+      name: "Marcia Goldberg"
+      person_id: "72150"
+    - role: "Assistant Company Manager"
+      name: "Brian Sumby"
+      person_id: "12960"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "cello"
       performer: "David Miller"
@@ -1092,35 +1152,35 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Brian Sumby |
-| Associate General Manager | Steven H David |
-| Casting | Jay Binder |
-| Company Manager | Marcia Goldberg |
 | Executive Producer | David, Strong, Warner, Inc., Dodger Management Group |
-| General Manager | David, Strong, Warner, Inc. |
-| Marketing Consultant | Margery Singer |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Aperture Public Relations, Susanne Tighe |
 | Producer | Joop Van+Den+Ende, The+Dodgers |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Brian Sumby |
-| associate general manager | Steven H David |
-| casting | Jay Binder |
-| company manager | Marcia Goldberg |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing consultant | Margery Singer |
-| press associate | Susanne Tighe |
-| press representative | Boneau  Bryan Brown |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Brian Sumby |
 | Assistant Stage Manager | Tracy Burns |
+| Associate General Manager | Steven H David |
+| Casting | Jay Binder |
+| Company Manager | Marcia Goldberg |
+| General Manager | David, Strong, Warner, Inc. |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Aperture Public Relations, Susanne Tighe |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Brian Meister |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Brian Sumby |
+| associate general manager | Steven H David |
+| casting | Jay Binder |
+| company manager | Marcia Goldberg |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing consultant | Margery Singer |
+| press associate | Susanne Tighe |
+| press representative | Boneau  Bryan Brown |
 | production manager | Peter Fulbright |
 | production stage manager | Steve Beckler |
 | stage manager | Brian Meister |

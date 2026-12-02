@@ -366,15 +366,33 @@ people:
       name: "Robin Ullman"
       person_id: "95185"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Craig Jacobs"
       person_id: "19971"
     - role: "production stage manager"
       name: "Ed Aldridge"
       person_id: "26521"
+    - role: "general manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "company manager"
+      name: "Sue Frost"
+      person_id: "101922"
     - role: "assistant stage manager"
       name: "Tom Capps"
       person_id: "105321"
+    - role: "press representative"
+      name: "William Schelble"
+      person_id: "111459"
     - role: "Production Stage Manager"
       name: "Edwin Aldridge"
       person_id: "28422"
@@ -384,6 +402,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tom Capps"
       person_id: "105321"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "Casting Associate"
+      name: "Andrew M. Zerman"
+      person_id: "pbp-andrewmzerman"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "General Manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "General Manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Company Manager"
+      name: "Sue Frost"
+      person_id: "101922"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -761,24 +809,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Tina Chen |
-| Casting | Johnson Liff Associates |
-| Casting Associate | Andrew M. Zerman |
-| Company Manager | Sue Frost |
 | Executive Producer | Robin Ullman |
-| General Manager | Gary Gunas, Joey Parnes, Marvin A. Krauss Associates, Steven C Callahan |
-| General Press Representative | Merle Debuskey |
-| Press Representative | William Schelble |
 | Producer | Joan Cullman, Jules Fisher, Kenneth John Productions, Milbro Productions, Roger Berlind |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Tina Chen |
-| casting | Johnson Liff Associates |
-| company manager | Sue Frost |
 | executive producer | Robin Ullman |
-| general manager | Joey Parnes |
-| general press representative | Merle Debuskey |
-| press representative | William Schelble |
 | producer | Milbro Productions |
 | producer (in association with) | Jonathan Farkas |
 
@@ -786,10 +821,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Tom Capps |
+| Casting | Johnson Liff Associates |
+| Casting Associate | Andrew M. Zerman |
+| Company Manager | Sue Frost |
+| General Manager | Gary Gunas, Joey Parnes, Marvin A. Krauss Associates, Steven C Callahan |
+| General Press Representative | Merle Debuskey |
+| Press Representative | William Schelble |
 | Production Stage Manager | Edwin Aldridge |
 | Stage Manager | Craig Jacobs |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Tom Capps |
+| casting | Johnson Liff Associates |
+| company manager | Sue Frost |
+| general manager | Joey Parnes |
+| general press representative | Merle Debuskey |
+| press representative | William Schelble |
 | production stage manager | Ed Aldridge |
 | stage manager | Craig Jacobs |
 

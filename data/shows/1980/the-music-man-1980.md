@@ -517,9 +517,18 @@ people:
       name: "Fred Walker"
       person_id: "36696"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Conwell S. Worthington II"
       person_id: "19659"
+    - role: "company manager"
+      name: "David Hedges"
+      person_id: "21831"
+    - role: "general manager"
+      name: "James Walsh"
+      person_id: "52272"
     - role: "stage manager"
       name: "John M Galo"
       person_id: "58017"
@@ -529,6 +538,18 @@ people:
     - role: "Stage Manager"
       name: "John M Galo"
       person_id: "58017"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Company Manager"
+      name: "David Hedges"
+      person_id: "21831"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
   orchestra:
     - instrument: "Drums"
       performer: "Ted Sommer"
@@ -753,21 +774,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | David Hedges |
-| General Manager | Jack Schlissel, James Walsh |
-| General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Producer | Fred Walker, James M Nederlander, Raymond Lussa |
-| company manager | David Hedges |
-| general manager | James Walsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Fred Walker |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | David Hedges |
+| General Manager | Jack Schlissel, James Walsh |
+| General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Conwell S. Worthington II |
 | Stage Manager | John M Galo |
+| company manager | David Hedges |
+| general manager | James Walsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Conwell S. Worthington II |
 | stage manager | John M Galo |
 

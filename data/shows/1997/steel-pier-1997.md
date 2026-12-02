@@ -750,15 +750,33 @@ people:
       name: "PACE Theatrical Group, Inc."
       person_id: "pbp-pacetheatricalgroupinc"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Beverley Randolph"
       person_id: "10917"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Carl Pasbjerg"
+      person_id: "14356"
+    - role: "assistant company manager"
+      name: "Craig Clare"
+      person_id: "19961"
     - role: "stage manager"
       name: "Frank Lombardi"
       person_id: "35687"
     - role: "assistant stage manager"
       name: "James Marr"
       person_id: "51867"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Beverley Randolph"
       person_id: "10917"
@@ -768,6 +786,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Marr"
       person_id: "51867"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Company Manager"
+      name: "Carl Pasbjerg"
+      person_id: "14356"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "drums"
       performer: "Bruce Doctor"
@@ -1742,30 +1775,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | PACE Theatrical Group, Inc. |
-| Casting | Johnson Liff Associates |
-| Company Manager | Carl Pasbjerg |
-| General Manager | Marvin A. Krauss Associates |
-| General Press Representative | Aperture Public Relations |
 | Producer | Roger Berlind |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Craig Clare |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Johnson Liff Associates |
-| company manager | Carl Pasbjerg |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Boneau  Bryan Brown |
 | producer | Roger Berlind |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | James Marr |
+| Casting | Johnson Liff Associates |
+| Company Manager | Carl Pasbjerg |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Aperture Public Relations |
 | Production Stage Manager | Beverley Randolph |
 | Stage Manager | Frank Lombardi |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Craig Clare |
 | assistant stage manager | James Marr |
+| casting | Johnson Liff Associates |
+| company manager | Carl Pasbjerg |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Beverley Randolph |
 | stage manager | Frank Lombardi |
 

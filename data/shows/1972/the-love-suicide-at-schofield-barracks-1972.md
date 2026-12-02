@@ -284,9 +284,18 @@ people:
     - role: "production stage manager"
       name: "Larry Whiteley"
       person_id: "64825"
+    - role: "press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
     - role: "Production Stage Manager"
       name: "Larry Whiteley"
       person_id: "64825"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -455,9 +464,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Max Eisen, Milly Schoenbaum |
 | Producer | Cheryl Crawford, Hale Matthews, Konrad Matthaei, Robert Weinstein |
-| press representative | Milly Schoenbaum |
 | producer | Robert Weinstein |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -465,7 +472,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Max Eisen, Milly Schoenbaum |
 | Production Stage Manager | Larry Whiteley |
+| press representative | Milly Schoenbaum |
 | production stage manager | Larry Whiteley |
 
 ## Orchestra

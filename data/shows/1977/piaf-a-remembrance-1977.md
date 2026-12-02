@@ -185,6 +185,12 @@ people:
     - role: "Production Stage Manager"
       name: "Robert Bruyr"
       person_id: "93813"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "General Press Representative"
+      name: "Owen Levy"
+      person_id: "86420"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -324,7 +330,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | David Powers, Owen Levy |
 | Producer | Eddie Vallone, Michael Ross |
 | producer | Eddie Vallone |
 
@@ -332,6 +337,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | David Powers, Owen Levy |
 | Production Stage Manager | Robert Bruyr |
 | production stage manager | Robert Bruyr |
 

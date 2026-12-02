@@ -392,12 +392,24 @@ people:
       name: "Harris Masterson"
       person_id: "43654"
   crew:
+    - role: "press"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "assistant press representative"
+      name: "Diane Judge"
+      person_id: "23385"
     - role: "production manager"
       name: "Jacqueline Adams"
       person_id: "50921"
+    - role: "company manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
     - role: "stage manager"
       name: "Lo Hardin"
       person_id: "68270"
+    - role: "general manager"
+      name: "Richard Horner"
+      person_id: "92828"
     - role: "Production Manager"
       name: "Jacqueline Adams"
       person_id: "50921"
@@ -410,6 +422,18 @@ people:
     - role: "Stage Manager"
       name: "Michael Foley"
       person_id: "78667"
+    - role: "General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Company Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Assistant Press Representative"
+      name: "Diane Judge"
+      person_id: "23385"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -582,24 +606,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Diane Judge |
-| Company Manager | Leonard Soloway |
-| General Manager | Richard Horner |
-| General Press Representative | Betty Lee Hunt |
 | Producer | Carroll Masterson, Harris Masterson |
-| assistant press representative | Diane Judge |
-| company manager | Leonard Soloway |
-| general manager | Richard Horner |
-| press | Betty Lee Hunt |
 | producer | Harris Masterson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Diane Judge |
+| Company Manager | Leonard Soloway |
+| General Manager | Richard Horner |
+| General Press Representative | Betty Lee Hunt |
 | Production Manager | Jacqueline Adams |
 | Production Stage Manager | Lo Hardin |
 | Stage Manager | Michael Foley, Robert Calhoun |
+| assistant press representative | Diane Judge |
+| company manager | Leonard Soloway |
+| general manager | Richard Horner |
+| press | Betty Lee Hunt |
 | production manager | Jacqueline Adams |
 | stage manager | Lo Hardin |
 

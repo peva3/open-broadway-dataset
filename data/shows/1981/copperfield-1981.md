@@ -601,15 +601,30 @@ people:
       name: "Dome Productions"
       person_id: "pbp-domeproductions"
   crew:
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "company manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "advertising"
+      name: "Norman Weiner"
+      person_id: "85517"
+    - role: "press representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
     - role: "assistant stage manager"
       name: "Sarah Whitham"
       person_id: "98824"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -622,6 +637,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sarah Whitman"
       person_id: "98825"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "Company Manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Press Representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
+    - role: "Advertising"
+      name: "Norman Weiner"
+      person_id: "85517"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -857,27 +896,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates, Norman Weiner |
-| Casting | Barry Moss, Julie Hughes |
-| Company Manager | Martin Cohen |
-| General Press Representative | Seymour Krawitz |
-| Press Representative | Patricia Krawitz, Warren Knowlton |
 | Producer | Dome Productions, Don Gregory, Mike Merrick |
-| advertising | Norman Weiner |
-| casting | Barry Moss |
-| company manager | Martin Cohen |
-| general press representative | Seymour Krawitz |
-| press representative | Patricia Krawitz |
 | producer | Mike Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates, Norman Weiner |
 | Assistant Stage Manager | Edward Isser, Sarah Whitman |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Martin Cohen |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Patricia Krawitz, Warren Knowlton |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |
+| advertising | Norman Weiner |
 | assistant stage manager | Sarah Whitham |
+| casting | Barry Moss |
+| company manager | Martin Cohen |
+| general press representative | Seymour Krawitz |
+| press representative | Patricia Krawitz |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
 

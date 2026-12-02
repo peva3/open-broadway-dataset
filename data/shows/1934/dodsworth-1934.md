@@ -348,9 +348,18 @@ people:
     - role: "assistant stage manager"
       name: "Albert Wyart"
       person_id: "2294"
+    - role: "general manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "press representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
     - role: "stage manager"
       name: "Paul Porter"
       person_id: "87919"
+    - role: "company manager"
+      name: "Robert Milford"
+      person_id: "94544"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -521,9 +530,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Max Gordon |
-| company manager | Robert Milford |
-| general manager | Ben A Boyar |
-| press representative | Howard S Benedict |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -531,6 +537,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | assistant stage manager | Albert Wyart |
+| company manager | Robert Milford |
+| general manager | Ben A Boyar |
+| press representative | Howard S Benedict |
 | stage manager | Paul Porter |
 
 ## Orchestra

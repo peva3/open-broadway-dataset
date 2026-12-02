@@ -58,7 +58,34 @@ people:
     - role: "Producer"
       name: "Home Box Office, Inc."
       person_id: "pbp-homeboxofficeinc"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Bob Reilly"
+      person_id: "12125"
+    - role: "general press representative"
+      name: "Merle Frimark Associates"
+      person_id: "78264"
+    - role: "General Manager"
+      name: "Paul Morer Productions, Ltd."
+      person_id: "pbp-paulmorerproductionsltd"
+    - role: "Company Manager"
+      name: "Bob Reilly"
+      person_id: "12125"
+    - role: "General Press Representative"
+      name: "Merle Frimark Associates"
+      person_id: "78264"
+    - role: "Press Representative"
+      name: "Merle Frimark"
+      person_id: "pbp-merlefrimark"
+    - role: "Press Representative"
+      name: "Twilla C. Duncan"
+      person_id: "pbp-twillacduncan"
+    - role: "Advertising"
+      name: "Kelrom Agency Inc."
+      person_id: "pbp-kelromagencyinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -106,7 +133,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -182,20 +208,21 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Contemporary Productions, Inc., an SFX Entertainment company, Home Box Office, Inc. |
+| producer | Inc. Contemporary Productions |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Kelrom Agency Inc. |
 | Company Manager | Bob Reilly |
 | General Manager | Paul Morer Productions, Ltd. |
 | General Press Representative | Merle Frimark Associates |
 | Press Representative | Merle Frimark, Twilla C. Duncan |
-| Producer | Contemporary Productions, Inc., an SFX Entertainment company, Home Box Office, Inc. |
 | company manager | Bob Reilly |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Merle Frimark Associates |
-| producer | Inc. Contemporary Productions |
-
-## Stage Crew
-
-No stage crew credits recorded.
 
 ## Orchestra
 
@@ -247,7 +274,6 @@ Jerry Seinfeld offers comic observations on contemporary life, from sex to New Y
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.

@@ -297,12 +297,48 @@ people:
       name: "Barry Grove"
       person_id: "8536"
   crew:
+    - role: "general manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Casting"
+      name: "Kelly Gillespie"
+      person_id: "pbp-kellygillespie"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
     - role: "Production Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
     - role: "Stage Manager"
       name: "Janet Takami"
       person_id: "52955"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Company Manager"
+      name: "Robert Carroll"
+      person_id: "93858"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Melissa Cohen"
+      person_id: "pbp-melissacohen"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -514,17 +550,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Artistic Producer, Manhattan Theatre Club | Stephen M Kaus |
-| Casting | Caparelliotis Casting, Kelly Gillespie, Nancy Piccione |
-| Company Manager | Robert Carroll |
 | Executive Producer, Manhattan Theatre Club | Barry Grove |
-| General Manager | Florie Seery |
-| General Press Representative | Aperture Public Relations |
 | Line Producer, Manhattan Theatre Club | Nicki Hunter |
-| Press Representative | Amy Kass, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Producer | Manhattan+Theatre+Club |
-| general manager | Florie Seery |
 | producer | Manhattan+Theatre+Club |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
 
@@ -532,8 +561,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Caparelliotis Casting, Kelly Gillespie, Nancy Piccione |
+| Company Manager | Robert Carroll |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Amy Kass, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Stage Manager | Kevin Bertolacci |
 | Stage Manager | Janet Takami |
+| general manager | Florie Seery |
 
 ## Orchestra
 

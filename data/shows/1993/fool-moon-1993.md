@@ -111,12 +111,36 @@ people:
       name: "Dori Berinstein"
       person_id: "pbp-doriberinstein"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Daniel Kearns"
+      person_id: "20964"
+    - role: "general manager"
+      name: "Inc. Fremont Associates"
+      person_id: "37144"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "General Manager"
+      name: "Fremont Associates"
+      person_id: "pbp-fremontassociates"
+    - role: "Company Manager"
+      name: "Daniel F Kearns"
+      person_id: "20913"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -327,22 +351,22 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Company Manager | Daniel F Kearns |
-| General Manager | Fremont Associates |
-| General Press Representative | Aperture Public Relations |
 | Producer | Dori Berinstein, James B Freydberg, Jeffrey Ash, Kenneth Feld |
-| advertising | Grey Entertainment & Media |
-| company manager | Daniel Kearns |
-| general manager | Inc. Fremont Associates |
-| general press representative | Boneau  Bryan Brown |
 | producer | James B Freydberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Company Manager | Daniel F Kearns |
+| General Manager | Fremont Associates |
+| General Press Representative | Aperture Public Relations |
 | Production Stage Manager | James Harker |
+| advertising | Grey Entertainment & Media |
+| company manager | Daniel Kearns |
+| general manager | Inc. Fremont Associates |
+| general press representative | Boneau  Bryan Brown |
 | production stage manager | James Harker |
 
 ## Orchestra

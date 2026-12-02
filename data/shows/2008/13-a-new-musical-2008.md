@@ -259,12 +259,24 @@ people:
     - role: "assistant stage manager"
       name: "Alex Libby"
       person_id: "2510"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "assistant company manager"
+      name: "Christopher D'Angelo"
+      person_id: "18053"
     - role: "stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "company manager"
+      name: "Sean Free"
+      person_id: "99131"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
   orchestra:
     - instrument: "keyboard ii"
       performer: "Adam Michael Kaufman"
@@ -434,19 +446,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Christopher D'Angelo |
 | associate producer | Shorenstein Hays Nederlander |
-| company manager | Sean Free |
 | executive producer | Ltd. 101 Productions |
-| press representative | Barlow Hartman Public Relations |
 | producer | Olympus Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Christopher D'Angelo |
 | assistant stage manager | Alex Libby |
+| company manager | Sean Free |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Rick Steiger |
 | stage manager | Karen Armstrong |
 

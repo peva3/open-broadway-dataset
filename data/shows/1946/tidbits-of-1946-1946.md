@@ -176,6 +176,12 @@ people:
     - role: "Stage Manager"
       name: "Robert Sharron"
       person_id: "94801"
+    - role: "Company Manager"
+      name: "Sam Handelsman"
+      person_id: "98100"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -313,8 +319,6 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Sam Handelsman |
-| Press Representative | Karl N Bernstein |
 | Producer | Arthur Klein |
 | producer | Arthur Klein |
 | producer (in association with) | The Youth Theatre |
@@ -323,6 +327,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Sam Handelsman |
+| Press Representative | Karl N Bernstein |
 | Stage Manager | Robert Sharron |
 
 ## Orchestra

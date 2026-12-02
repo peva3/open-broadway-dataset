@@ -195,6 +195,9 @@ people:
     - role: "production stage manager"
       name: "Ben Kranz"
       person_id: "9237"
+    - role: "press representative"
+      name: "Carl Samrock"
+      person_id: "14373"
     - role: "stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -204,6 +207,12 @@ people:
     - role: "Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Carl Samrock"
+      person_id: "14373"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -384,18 +393,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Samuel Liff |
-| Press Representative | Carl Samrock, Max Eisen |
 | Producer | David Merrick Arts Foundation |
 | associate producer | Samuel Liff |
-| press representative | Carl Samrock |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Carl Samrock, Max Eisen |
 | Production Stage Manager | Ben Kranz |
 | Stage Manager | Mitchell Erickson |
+| press representative | Carl Samrock |
 | production stage manager | Ben Kranz |
 | stage manager | Mitchell Erickson |
 

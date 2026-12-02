@@ -608,12 +608,27 @@ people:
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
+    - role: "casting"
+      name: "Alan Filderman"
+      person_id: "1812"
     - role: "stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "assistant company manager"
+      name: "Manjit Kapany"
+      person_id: "71867"
+    - role: "lct general press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "company manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -626,6 +641,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Casey Aileen Rafter"
       person_id: "pbp-caseyaileenrafter"
+    - role: "Casting"
+      name: "Alan Filderman"
+      person_id: "1812"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Assistant General Manager"
+      name: "Mala Yee Mosher"
+      person_id: "pbp-malayeemosher"
+    - role: "Company Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Assistant Company Manager"
+      name: "Manjit Kapany"
+      person_id: "71867"
+    - role: "LCT General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Marketing Consultant"
+      name: "Monique Martin"
+      person_id: "81677"
+    - role: "Advertising"
+      name: "Berenter Greenhouse &amp; Webster"
+      person_id: "pbp-berentergreenhouseampwebster"
   orchestra:
     - instrument: "trumpet"
       performer: "Brian O'Flaherty"
@@ -1096,32 +1135,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Berenter Greenhouse &amp; Webster |
-| Assistant Company Manager | Manjit Kapany |
-| Assistant General Manager | Mala Yee Mosher |
-| Casting | Alan Filderman |
-| Company Manager | Susan Sampliner |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Representative | Philip Rinaldi |
 | LCT Musical Theater Associate Producer | Ira Weitzman |
-| Marketing Consultant | Monique Martin |
 | Producer | Lincoln Center Theater |
 | Workshop Producer of "Marie Christine" | Graciela Daniele, Jules Fisher |
-| assistant company manager | Manjit Kapany |
-| casting | Alan Filderman |
-| company manager | Susan Sampliner |
-| lct general manager | Steven C Callahan |
-| lct general press representative | Philip Rinaldi |
 | lct musical theatre associate producer | Ira Weitzman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Berenter Greenhouse &amp; Webster |
+| Assistant Company Manager | Manjit Kapany |
+| Assistant General Manager | Mala Yee Mosher |
 | Assistant Stage Manager | Alexis Shorter, Casey Aileen Rafter |
+| Casting | Alan Filderman |
+| Company Manager | Susan Sampliner |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
+| Marketing Consultant | Monique Martin |
 | Stage Manager | Arturo E Porazzi |
+| assistant company manager | Manjit Kapany |
+| casting | Alan Filderman |
+| company manager | Susan Sampliner |
+| lct general manager | Steven C Callahan |
+| lct general press representative | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
 | stage manager | Arturo E Porazzi |
 

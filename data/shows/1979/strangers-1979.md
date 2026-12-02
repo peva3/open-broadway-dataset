@@ -193,15 +193,57 @@ people:
     - role: "stage manager"
       name: "Dan Hild"
       person_id: "20662"
+    - role: "casting"
+      name: "Deborah Brown"
+      person_id: "22665"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "press representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "business manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "Stage Manager"
       name: "Dan Hild"
       person_id: "20662"
+    - role: "Casting"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Business Manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Press"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -343,20 +385,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Business Manager | Peter T Kulok |
-| Casting | Deborah Brown |
-| General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | Seymour Krawitz |
-| Press | Louise Weiner Ment |
-| Press Representative | Patricia Krawitz |
 | Producer | Bill Wilson, Mike Merrick |
-| advertising | Lawrence Weiner And Associates |
-| business manager | Peter T Kulok |
-| casting | Deborah Brown |
-| general manager | Joseph Harris |
-| general press representative | Seymour Krawitz |
-| press representative | Louise Weiner Ment |
 | producer | Bill Wilson |
 | producer (in association with) | Peter Owens |
 
@@ -364,8 +393,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Business Manager | Peter T Kulok |
+| Casting | Deborah Brown |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Seymour Krawitz |
+| Press | Louise Weiner Ment |
+| Press Representative | Patricia Krawitz |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Dan Hild |
+| advertising | Lawrence Weiner And Associates |
+| business manager | Peter T Kulok |
+| casting | Deborah Brown |
+| general manager | Joseph Harris |
+| general press representative | Seymour Krawitz |
+| press representative | Louise Weiner Ment |
 | production stage manager | Franklin Keysar |
 | stage manager | Dan Hild |
 

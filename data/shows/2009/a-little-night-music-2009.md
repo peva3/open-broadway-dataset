@@ -485,12 +485,33 @@ people:
       name: "Richard Winkler"
       person_id: "93268"
   crew:
+    - role: "online advertising, marketing & design"
+      name: "Art Meets Commerce"
+      person_id: "6792"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Frankel Green Theatrical Management"
+      person_id: "36121"
+    - role: "associate company manager"
+      name: "Grant A Rice"
+      person_id: "41802"
     - role: "production stage manager"
       name: "Ira Mont"
       person_id: "48368"
     - role: "stage manager"
       name: "Julia P Jones"
       person_id: "61008"
+    - role: "company manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
     - role: "Production Stage Manager"
       name: "Ira Mont"
       person_id: "48368"
@@ -500,12 +521,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mary Macleod"
       person_id: "76042"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "Associate Company Manager"
+      name: "Grant A Rice"
+      person_id: "41802"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Michael Strassheim"
+      person_id: "pbp-michaelstrassheim"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Campaign Management - Marketing & Promotions"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Online Advertising, Marketing & Design"
+      name: "Art Meets Commerce"
+      person_id: "6792"
     - role: "Production Stage Manager"
       name: "Julia P Jones"
       person_id: "61008"
     - role: "Stage Manager"
       name: "Joseph Sheridan"
       person_id: "pbp-josephsheridan"
+    - role: "Associate Company Manager"
+      name: "Kathy Lowe"
+      person_id: "62725"
+    - role: "Associate Company Manager"
+      name: "Joshua A. Saletnik"
+      person_id: "pbp-joshuaasaletnik"
   orchestra:
     - instrument: "viola"
       performer: "David Blinn"
@@ -1282,33 +1339,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Grant A Rice, Joshua A. Saletnik, Kathy Lowe |
 | Associate Producer | Broadway+Across+America, Dan Frishwasser, JAM Theatricals, Richard Winkler |
-| Campaign Management - Marketing & Promotions | AKA |
-| Casting | The TRC Company |
-| Company Manager | Sammy Ledbetter |
-| General Press Representative | Aperture Public Relations |
-| Online Advertising, Marketing & Design | Art Meets Commerce |
-| Press Representative | Chris Boneau, Heath Schwartz, Michael Strassheim |
 | Producer | Andrew Fell, Anna Czekaj, Dancap Productions, Inc., Daryl Roth, David Babani, Douglas L. Meyer, Eric Falkenstein, Harvey Weinstein, James D Stern, Jane Bergère, Jerry Frankel, M. Beverly Bartner, Marc Routh, Max Weitzenhoffer, Nica Burns, Raise the Roof 3, Richard Frankel, Roger Berlind, Ronald Frankel, Sonia Friedman Productions, Steven Baruch, The Menier Chocolate Factory, Tom Viertel, Weinstein Live Entertainment |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Grant A Rice |
 | associate producer | Richard Winkler |
-| casting | Tara Rubin Casting |
-| company manager | Sammy Ledbetter |
-| general manager | Frankel Green Theatrical Management |
-| online advertising, marketing & design | Art Meets Commerce |
-| press representative | Boneau  Bryan Brown |
 | producer | Nica BurnsMax Weitzenhoffer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Mary Macleod |
+| Associate Company Manager | Grant A Rice, Joshua A. Saletnik, Kathy Lowe |
+| Campaign Management - Marketing & Promotions | AKA |
+| Casting | The TRC Company |
+| Company Manager | Sammy Ledbetter |
+| General Press Representative | Aperture Public Relations |
+| Online Advertising, Marketing & Design | Art Meets Commerce |
+| Press Representative | Chris Boneau, Heath Schwartz, Michael Strassheim |
 | Production Stage Manager | Ira Mont, Julia P Jones |
 | Stage Manager | Joseph Sheridan, Julia P Jones |
+| advertising | Inc. Serino Coyne |
+| associate company manager | Grant A Rice |
+| casting | Tara Rubin Casting |
+| company manager | Sammy Ledbetter |
+| general manager | Frankel Green Theatrical Management |
+| online advertising, marketing & design | Art Meets Commerce |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Ira Mont |
 | stage manager | Julia P Jones |
 

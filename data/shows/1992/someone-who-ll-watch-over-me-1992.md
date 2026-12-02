@@ -168,18 +168,45 @@ people:
       name: "The Hampstead Theatre"
       person_id: "pbp-thehampsteadtheatre"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting consultant"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Dan Hild"
       person_id: "20662"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
     - role: "production stage manager"
       name: "Sally Jacobs"
       person_id: "97939"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "company manager"
+      name: "Thomas P Santopietro"
+      person_id: "104692"
     - role: "Production Stage Manager"
       name: "Sally Jacobs"
       person_id: "97939"
     - role: "Stage Manager"
       name: "Dan Hild"
       person_id: "20662"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Tom Santopietro"
+      person_id: "105598"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -570,17 +597,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Company Manager | Tom Santopietro |
-| General Manager | Joseph Harris |
-| General Press Representative | Shirley Herz |
 | Original Producer | The Hampstead Theatre |
 | Producer | Noel Pearson, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Thomas P Santopietro |
-| general manager | Joseph Harris |
-| general press representative | Shirley+Herz+Associates |
 | producer | Noel Pearson |
 | producer (original producer) | Hampstead Theatre |
 
@@ -588,8 +606,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Tom Santopietro |
+| General Manager | Joseph Harris |
+| General Press Representative | Shirley Herz |
 | Production Stage Manager | Sally Jacobs |
 | Stage Manager | Dan Hild |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Thomas P Santopietro |
+| general manager | Joseph Harris |
+| general press representative | Shirley+Herz+Associates |
 | production stage manager | Sally Jacobs |
 | stage manager | Dan Hild |
 

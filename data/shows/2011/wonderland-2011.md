@@ -550,6 +550,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Colleen Danaher"
       person_id: "19350"
+    - role: "Casting"
+      name: "Dave Clemmons"
+      person_id: "21395"
+    - role: "Casting"
+      name: "Joy Dewing"
+      person_id: "pbp-joydewing"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "Alexandra Agosta"
+      person_id: "pbp-alexandraagosta"
+    - role: "Assistant Company Manager"
+      name: "Sherra Johnston"
+      person_id: "99804"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Marketing & Sales Direction"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Website/Interactive Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Keyboards"
       performer: "Jeff Lams"
@@ -882,18 +918,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Sherra Johnston |
 | Associate Producer | Judy Joseph, Stage Ventures |
-| Casting | Dave Clemmons, Joy Dewing |
-| Company Manager | Alexandra Agosta |
 | Executive Producer | William Franzblau |
-| General Manager | The Charlotte Wilcox Company |
-| General Press Representative | Aperture Public Relations |
-| Marketing & Sales Direction | AKA |
-| Press Representative | Adrian Bryan Brown, Kelly Guiod, Susanne Tighe |
 | Producer | Bernard Abrams, Broadway Genesis Project, David A. Straz Center for the Performing Arts, Franzblau Media Inc., Independent Presenters Network, Jay H. Harris, June &amp; Tom Simpson, Larry &amp; Kay Payton, Michael Speyer, Nederlander Presentations Inc, Sonny Everett Productions LLC, The Knights of Tampa Bay |
-| Website/Interactive Marketing | SpotCo |
 | associate producer | Stageventures 2010 Limited Partnership |
 | executive producer | William Franzblau |
 | producer | Michael Speyer |
@@ -903,9 +930,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Sherra Johnston |
 | Assistant Stage Manager | Colleen Danaher |
+| Casting | Dave Clemmons, Joy Dewing |
+| Company Manager | Alexandra Agosta |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Aperture Public Relations |
+| Marketing & Sales Direction | AKA |
+| Press Representative | Adrian Bryan Brown, Kelly Guiod, Susanne Tighe |
 | Production Stage Manager | David O'Brien |
 | Stage Manager | Stephen R Gruse |
+| Website/Interactive Marketing | SpotCo |
 
 ## Orchestra
 

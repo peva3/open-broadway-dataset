@@ -184,18 +184,54 @@ people:
       name: "Ted Snowdon"
       person_id: "103282"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "stage manager"
       name: "Daniel Munson"
       person_id: "21015"
+    - role: "casting (additional casting)"
+      name: "Deborah Brown Casting"
+      person_id: "22666"
+    - role: "company manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Tracy Lilienfield"
+      person_id: "106078"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "Stage Manager"
       name: "Daniel Munson"
       person_id: "21015"
+    - role: "Casting"
+      name: "Tracy Lilienfield"
+      person_id: "106078"
+    - role: "Additional Casting"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Company Manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -373,27 +409,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | Deborah Brown |
-| Advertising | Serino Coyne |
-| Casting | Tracy Lilienfield |
-| Company Manager | Nina Skriloff |
-| General Manager | Marvin A. Krauss Associates |
-| Press Representative | The Pete Sanders Group |
 | Producer | Charles H Duggan, Drew Dennett, Fox Theatricals, Libby Adler Mages, Michael Leavitt, Ted Snowdon |
-| advertising | Inc. Serino Coyne |
-| casting | Tracy Lilienfield |
-| casting (additional casting) | Deborah Brown Casting |
-| company manager | Nina Skriloff |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Fox Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Deborah Brown |
+| Advertising | Serino Coyne |
+| Casting | Tracy Lilienfield |
+| Company Manager | Nina Skriloff |
+| General Manager | Marvin A. Krauss Associates |
+| Press Representative | The Pete Sanders Group |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Daniel Munson |
+| advertising | Inc. Serino Coyne |
+| casting | Tracy Lilienfield |
+| casting (additional casting) | Deborah Brown Casting |
+| company manager | Nina Skriloff |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Arthur Gaffin |
 | stage manager | Daniel Munson |
 

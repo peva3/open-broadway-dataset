@@ -536,15 +536,27 @@ people:
       name: "Frank Montalvo"
       person_id: "35785"
   crew:
+    - role: "company manager"
+      name: "Alan Wasser"
+      person_id: "1953"
     - role: "stage manager"
       name: "Bob Burland"
       person_id: "11950"
+    - role: "casting"
+      name: "Elizabeth R Woodman"
+      person_id: "29720"
+    - role: "general press representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
     - role: "assistant stage manager"
       name: "Jay B Jacobson"
       person_id: "53237"
     - role: "production stage manager"
       name: "Kay Vance"
       person_id: "62898"
+    - role: "assistant to the general managers"
+      name: "Susan Sampliner"
+      person_id: "102179"
     - role: "Production Stage Manager"
       name: "Thomas A Kelly"
       person_id: "104325"
@@ -557,9 +569,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Campbell"
       person_id: "21597"
+    - role: "Casting"
+      name: "Elizabeth R Woodman"
+      person_id: "29720"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "General Manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
+    - role: "General Manager"
+      name: "The Kingwill Office"
+      person_id: "103814"
+    - role: "Company Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Press Representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
+    - role: "General Press Representative"
+      name: "Kevin P McAnarney"
+      person_id: "63696"
     - role: "Production Stage Manager"
       name: "Kay Vance"
       person_id: "62898"
+    - role: "General Manager:"
+      name: "Larry Goossen"
+      person_id: "64707"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -990,17 +1026,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Frank Montalvo, Jack Schlissel, Thomas Walton Associates |
-| Casting | Elizabeth R Woodman |
-| Company Manager | Alan Wasser |
-| General Manager | Jack Schlissel, Jay Kingwill, The Kingwill Office |
-| General Manager: | Larry Goossen |
-| General Press Representative | Henry Luhrman Associates, Kevin P McAnarney |
 | Producer | Harry Rigby, Terry Allen Kramer |
-| assistant to the general managers | Susan Sampliner |
 | associate producer | Jack Schlissel |
-| casting | Elizabeth R Woodman |
-| company manager | Alan Wasser |
-| general press representative | Henry Luhrman Associates |
 | producer (in association with) | Columbia Pictures |
 
 ## Stage Crew
@@ -1008,9 +1035,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Campbell, Jay B Jacobson |
+| Casting | Elizabeth R Woodman |
+| Company Manager | Alan Wasser |
+| General Manager | Jack Schlissel, Jay Kingwill, The Kingwill Office |
+| General Manager: | Larry Goossen |
+| General Press Representative | Henry Luhrman Associates, Kevin P McAnarney |
 | Production Stage Manager | Kay Vance, Thomas A Kelly |
 | Stage Manager | Bob Burland |
 | assistant stage manager | Jay B Jacobson |
+| assistant to the general managers | Susan Sampliner |
+| casting | Elizabeth R Woodman |
+| company manager | Alan Wasser |
+| general press representative | Henry Luhrman Associates |
 | production stage manager | Kay Vance |
 | stage manager | Bob Burland |
 

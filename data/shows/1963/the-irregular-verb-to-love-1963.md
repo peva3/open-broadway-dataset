@@ -132,9 +132,18 @@ people:
     - role: "stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Press Representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -271,9 +280,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ben Washer, Phillip Bloom |
 | Producer | Alfred De Liagre, Jr. |
-| press representative | Ben Washer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Orrin Christy Jr. |
 
@@ -281,7 +288,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Washer, Phillip Bloom |
 | Stage Manager | Ben Janney |
+| press representative | Ben Washer |
 | stage manager | Ben Janney |
 
 ## Orchestra

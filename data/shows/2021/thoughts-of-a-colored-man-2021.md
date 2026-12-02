@@ -250,6 +250,9 @@ people:
       name: "Denise Spillane"
       person_id: "pbp-denisespillane"
   crew:
+    - role: "Casting"
+      name: "Calleri Jensen Davis"
+      person_id: "pbp-callerijensendavis"
     - role: "Production Stage Manager"
       name: "B.J. Forman"
       person_id: "pbp-bjforman"
@@ -259,6 +262,45 @@ people:
     - role: "Production Properties"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "General Manager"
+      name: "Lane Marsh"
+      person_id: "64572"
+    - role: "Associate General Manager"
+      name: "Andrew Joy"
+      person_id: "pbp-andrewjoy"
+    - role: "Assistant General Manager"
+      name: "Nzinga Williams"
+      person_id: "pbp-nzingawilliams"
+    - role: "Company Manager"
+      name: "Alexandra Wolfe"
+      person_id: "pbp-alexandrawolfe"
+    - role: "Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Amanda Meyer"
+      person_id: "pbp-amandameyer"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Cultural Marketing"
+      name: "Walk Tall Girl Productions"
+      person_id: "108793"
+    - role: "Company Manager"
+      name: "Steven Lukens"
+      person_id: "101676"
+    - role: "Press Representative"
+      name: "Morgan Zysman"
+      person_id: "pbp-morganzysman"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -524,23 +566,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant General Manager | Nzinga Williams |
-| Associate General Manager | Andrew Joy |
 | Associate Producer | Denise Spillane, Gayle Jennings-O’Byrne, Thomas Green |
-| Casting | Calleri Jensen Davis |
-| Company Manager | Alexandra Wolfe, Steven Lukens |
-| Cultural Marketing | Walk Tall Girl Productions |
 | Executive Producer | Lane Marsh |
-| General Manager | Lane Marsh |
 | Original Producer | Baltimore Center Stage, Syracuse Stage |
-| Press Representative | Amanda Meyer, Briana Sanchez, DKC/O&amp;M, Morgan Zysman, Pete Sanders, Rick Miramontez |
 | Producer | Arlan Hamilton, Be Forward Productions, Brian Anthony Moreland, Buzzy Geduld, Dale A. Mott, David J. and Linda A. Cornfield, Diana DiMenna, Erik A. King, Four Thoughts Productions, Gabrielle Palitz, Hunter Arnold, James L Nederlander, Jana Shea, Kandi Burruss, Laura Z. Barket, PlankFedermanWolofsky Productions, Rick Miramontez, Ron Simons, Samira Wiley, Sheryl Lee Ralph, The Shubert Organization, Valencia Yearwood, Winkler/Cohen/Fineman, deRoy/Robertson/Adler |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant General Manager | Nzinga Williams |
+| Associate General Manager | Andrew Joy |
+| Casting | Calleri Jensen Davis |
+| Company Manager | Alexandra Wolfe, Steven Lukens |
+| Cultural Marketing | Walk Tall Girl Productions |
+| General Manager | Lane Marsh |
+| Press Representative | Amanda Meyer, Briana Sanchez, DKC/O&amp;M, Morgan Zysman, Pete Sanders, Rick Miramontez |
 | Production Properties | Ray Wetmore |
 | Production Stage Manager | B.J. Forman |
 | Stage Manager | Cathy Hwang |

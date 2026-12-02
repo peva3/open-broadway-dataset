@@ -450,15 +450,27 @@ people:
       name: "Manny Kladitis"
       person_id: "71881"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Donna Cooper Hilton"
       person_id: "24434"
+    - role: "company manager"
+      name: "Erich Hamner"
+      person_id: "31318"
     - role: "stage manager"
       name: "Kathy J Faul"
       person_id: "62721"
     - role: "production manager"
       name: "Rhys Williams"
       person_id: "92400"
+    - role: "national press representative"
+      name: "Inc. Springer Associates"
+      person_id: "100713"
+    - role: "casting"
+      name: "Warren Pincus"
+      person_id: "109544"
     - role: "Production Manager"
       name: "John H. Paull, III"
       person_id: "pbp-johnhpaulliii"
@@ -471,6 +483,18 @@ people:
     - role: "Stage Manager"
       name: "Kathy J Faul"
       person_id: "62721"
+    - role: "Casting"
+      name: "Warren Pincus"
+      person_id: "109544"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "Erich Hamner"
+      person_id: "31318"
+    - role: "Press Representative"
+      name: "Springer Associates PR"
+      person_id: "pbp-springerassociatespr"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -681,17 +705,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Sue Frost |
-| Casting | Warren Pincus |
-| Company Manager | Erich Hamner |
 | Executive Producer | Manny Kladitis, Michael P Price |
-| General Manager | Niko Companies, Ltd. |
-| Press Representative | Springer Associates PR |
 | Producer | National Actors Theatre |
-| casting | Warren Pincus |
-| company manager | Erich Hamner |
 | executive producer | Manny Kladitis |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| national press representative | Inc. Springer Associates |
 | producer | Actors Theatre |
 | producer (in association with) | Goodspeed Opera House, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -699,9 +715,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Warren Pincus |
+| Company Manager | Erich Hamner |
+| General Manager | Niko Companies, Ltd. |
+| Press Representative | Springer Associates PR |
 | Production Manager | John H. Paull, III, Rhys Williams |
 | Production Stage Manager | Donna Cooper Hilton |
 | Stage Manager | Kathy J Faul |
+| casting | Warren Pincus |
+| company manager | Erich Hamner |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| national press representative | Inc. Springer Associates |
 | production manager | Rhys Williams |
 | production stage manager | Donna Cooper Hilton |
 | stage manager | Kathy J Faul |

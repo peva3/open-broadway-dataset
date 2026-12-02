@@ -86,12 +86,36 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "assistant company manager"
+      name: "Manjit Kapany"
+      person_id: "71867"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "Assistant Production Manager"
       name: "Paul Smithyman"
       person_id: "87999"
+    - role: "General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Assistant General Manager"
+      name: "Mala Yee Mosher"
+      person_id: "pbp-malayeemosher"
+    - role: "Company Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Assistant Company Manager"
+      name: "Manjit Kapany"
+      person_id: "71867"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "James Russek"
+      person_id: "52107"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -302,24 +326,24 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | James Russek |
-| Assistant Company Manager | Manjit Kapany |
-| Assistant General Manager | Mala Yee Mosher |
-| Company Manager | Susan Sampliner |
-| General Manager | Steven C Callahan |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Press Agent | Philip Rinaldi |
 | Producer | Lincoln Center Theater |
-| assistant company manager | Manjit Kapany |
-| lct general manager | Steven C Callahan |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | James Russek |
+| Assistant Company Manager | Manjit Kapany |
+| Assistant General Manager | Mala Yee Mosher |
 | Assistant Production Manager | Paul Smithyman |
+| Company Manager | Susan Sampliner |
+| General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
 | Production Manager | Jeff Hamlin |
+| assistant company manager | Manjit Kapany |
+| lct general manager | Steven C Callahan |
 | lct production manager | Jeff Hamlin |
 
 ## Orchestra

@@ -232,12 +232,54 @@ people:
     - role: "stage manager"
       name: "Brenda Gardner"
       person_id: "12715"
+    - role: "general press representative"
+      name: "\"i\" Bruce Cohen"
+      person_id: "13144"
+    - role: "general manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "company manager"
+      name: "Jean Rocco"
+      person_id: "53727"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "casting"
+      name: "Lynda Watson"
+      person_id: "70383"
+    - role: "press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "Production Stage Manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
     - role: "Stage Manager"
       name: "Brenda Gardner"
       person_id: "12715"
+    - role: "Casting"
+      name: "Lynda Watson"
+      person_id: "70383"
+    - role: "General Manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "Company Manager"
+      name: "Jean Rocco"
+      person_id: "53727"
+    - role: "General Press Representative"
+      name: "Bruce Cohen"
+      person_id: "pbp-brucecohen"
+    - role: "Press Representative"
+      name: "Jan Greenberg"
+      person_id: "pbp-jangreenberg"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra:
     - instrument: "bass"
       performer: "Thom Janusz"
@@ -444,19 +486,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner |
-| Casting | Lynda Watson |
-| Company Manager | Jean Rocco |
-| General Manager | Helen Richards |
-| General Press Representative | Bruce Cohen |
-| Press Representative | Jan Greenberg, Shirley Herz |
 | Producer | Larry Abrams |
-| advertising | Jon Wilner |
-| casting | Lynda Watson |
-| company manager | Jean Rocco |
-| general manager | Helen Richards |
-| general press representative | "i" Bruce Cohen |
-| press representative | Shirley Herz |
 | producer | Larry Abrams |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -464,8 +494,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Casting | Lynda Watson |
+| Company Manager | Jean Rocco |
+| General Manager | Helen Richards |
+| General Press Representative | Bruce Cohen |
+| Press Representative | Jan Greenberg, Shirley Herz |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Brenda Gardner |
+| advertising | Jon Wilner |
+| casting | Lynda Watson |
+| company manager | Jean Rocco |
+| general manager | Helen Richards |
+| general press representative | "i" Bruce Cohen |
+| press representative | Shirley Herz |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Brenda Gardner |
 

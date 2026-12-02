@@ -497,9 +497,24 @@ people:
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
+    - role: "casting"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "general manager"
+      name: "Devin M Keudell"
+      person_id: "23203"
     - role: "production stage manager"
       name: "Kristen Harris"
       person_id: "64135"
+    - role: "associate company manager"
+      name: "Maggie Edelman"
+      person_id: "71623"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "marketing"
+      name: "The Walton Group"
+      person_id: "103955"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -512,6 +527,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jennifer Marik"
       person_id: "54568"
+    - role: "Casting"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "General Manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "Associate Company Manager"
+      name: "Maggie Edelman"
+      person_id: "71623"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Press Representative"
+      name: "Brett Oberman"
+      person_id: "pbp-brettoberman"
+    - role: "Marketing"
+      name: "The Walton Group"
+      person_id: "103955"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "violin"
       performer: "Antoine Silverman"
@@ -869,29 +917,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Maggie Edelman |
-| Casting | Deborah Brown |
-| General Manager | Devin Keudell, Nina Lannan Associates |
-| General Press Representative | The Publicity Office |
-| Marketing | The Walton Group |
-| Press Representative | Bob Fennell, Brett Oberman, Marc Thibodeau, Michael S Borowski |
 | Producer | Nina Lannan, Ostar Productions, Theatre for a New Audience |
-| associate company manager | Maggie Edelman |
-| casting | Deborah Brown |
-| general manager | Devin M Keudell |
-| marketing | The Walton Group |
-| press representative | The Publicity Office |
 | producer | Nina Lannan |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Jennifer Marik |
+| Associate Company Manager | Maggie Edelman |
+| Casting | Deborah Brown |
+| General Manager | Devin Keudell, Nina Lannan Associates |
+| General Press Representative | The Publicity Office |
+| Marketing | The Walton Group |
+| Press Representative | Bob Fennell, Brett Oberman, Marc Thibodeau, Michael S Borowski |
 | Production Manager | Arthur P Siccardi |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Amanda Sloan |
+| associate company manager | Maggie Edelman |
+| casting | Deborah Brown |
+| general manager | Devin M Keudell |
+| marketing | The Walton Group |
+| press representative | The Publicity Office |
 | production manager | Arthur Siccardi |
 | production stage manager | Kristen Harris |
 | stage manager | Amanda Sloan |

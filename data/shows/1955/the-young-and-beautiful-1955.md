@@ -163,12 +163,24 @@ people:
     - role: "stage manager"
       name: "Ed Moroney"
       person_id: "26603"
+    - role: "company manager"
+      name: "Joseph M Grossman"
+      person_id: "59792"
     - role: "Production Stage Manager"
       name: "Buford Armitage"
       person_id: "13456"
     - role: "Stage Manager"
       name: "Ed Moroney"
       person_id: "26603"
+    - role: "Company Manager"
+      name: "Joseph M Grossman"
+      person_id: "59792"
+    - role: "General Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "General Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -305,10 +317,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Joseph M Grossman |
-| General Press Representative | Peggy Phillips, Richard Maney |
 | Producer | Robert B Radnitz |
-| company manager | Joseph M Grossman |
 | producer | Robert B Radnitz |
 | producer (in association with) | Lawrence Baker Jr. |
 
@@ -316,8 +325,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph M Grossman |
+| General Press Representative | Peggy Phillips, Richard Maney |
 | Production Stage Manager | Buford Armitage |
 | Stage Manager | Ed Moroney |
+| company manager | Joseph M Grossman |
 | production stage manager | Buford Armitage |
 | stage manager | Ed Moroney |
 

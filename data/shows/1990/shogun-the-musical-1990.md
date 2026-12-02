@@ -562,12 +562,27 @@ people:
       name: "Lloyd Phillips"
       person_id: "pbp-lloydphillips"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant general manager"
+      name: "Kathleen Griffin"
+      person_id: "62487"
+    - role: "advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
     - role: "stage manager"
       name: "Michael Pule"
       person_id: "79082"
+    - role: "company manager"
+      name: "Robb Lady"
+      person_id: "93637"
     - role: "production stage manager"
       name: "S Randolph Post"
       person_id: "97668"
+    - role: "press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Production Stage Manager"
       name: "S Randolph Post"
       person_id: "97668"
@@ -580,6 +595,21 @@ people:
     - role: "Stage Manager"
       name: "Donna A Drake"
       person_id: "24428"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Advertising"
+      name: "LeDonne &amp; Wilner"
+      person_id: "pbp-ledonneampwilner"
   orchestra:
     - instrument: "John Blackthorne"
       performer: "Philip Casnoff"
@@ -947,18 +977,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
-| Casting | Hughes / Moss Casting |
 | Co - Producer | Hiroshi Sugawara, Lloyd Phillips |
-| Company Manager | Robb Lady |
-| General Manager | Joseph Harris |
-| Press Representative | Shirley+Herz+Associates |
 | Producer | Haruki Kadokawa, James Clavell, Joseph Harris |
-| advertising | LeDonne  Wilner |
-| assistant general manager | Kathleen Griffin |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Robb Lady |
-| press representative | Shirley+Herz+Associates |
 | producer | Haruki Kadokawa |
 | producer (co-producer) | Hiroshi Sugawara |
 
@@ -966,8 +986,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Robb Lady |
+| General Manager | Joseph Harris |
+| Press Representative | Shirley+Herz+Associates |
 | Production Stage Manager | S Randolph Post |
 | Stage Manager | Deborah Clelland, Donna A Drake, Michael Pule |
+| advertising | LeDonne  Wilner |
+| assistant general manager | Kathleen Griffin |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Robb Lady |
+| press representative | Shirley+Herz+Associates |
 | production stage manager | S Randolph Post |
 | stage manager | Michael Pule |
 

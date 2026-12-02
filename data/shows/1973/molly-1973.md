@@ -441,6 +441,15 @@ people:
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "general manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "general press representative"
+      name: "Saul Richman"
+      person_id: "98874"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -450,6 +459,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gerald Teijelo"
       person_id: "39949"
+    - role: "General Manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "General Press Representative"
+      name: "Saul Richman"
+      person_id: "98874"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -644,16 +665,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Associate Producer | Larry Fallon, Richard Vonella |
 | Co - Producer | Larry Spellman |
-| General Manager | Paul B Berkowsky |
-| General Press Representative | Saul Richman |
 | Producer | Don Kaufman, Don Saxon, George Daley |
-| advertising | Matthew Serino |
 | associate producer | Richard Vonella |
-| general manager | Paul B Berkowsky |
-| general press representative | Saul Richman |
 | producer | Don Saxon |
 | producer (co-producer) | Larry Spellman |
 | producer (in association with) | Complex IV |
@@ -662,10 +677,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Gerald Teijelo |
+| General Manager | Paul B Berkowsky |
+| General Press Representative | Saul Richman |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Jean Weigel |
+| advertising | Matthew Serino |
 | assistant stage manager | Gerald Teijelo |
+| general manager | Paul B Berkowsky |
+| general press representative | Saul Richman |
 | production stage manager | Martin Gold |
 | stage manager | Jean Weigel |
 

@@ -164,18 +164,54 @@ people:
       name: "Adela Holzer"
       person_id: "875"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate general manager"
+      name: "David Relyea"
+      person_id: "22195"
+    - role: "general manager"
+      name: "George Thorn"
+      person_id: "39476"
+    - role: "general press representative"
+      name: "Inc. Gifford / Wallace"
+      person_id: "40427"
+    - role: "casting"
+      name: "Howard Feuer"
+      person_id: "47405"
     - role: "stage manager"
       name: "Jean Weigel"
       person_id: "53804"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "press representative"
+      name: "Michael Gifford"
+      person_id: "78696"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
     - role: "Stage Manager"
       name: "Jean Weigel"
       person_id: "53804"
+    - role: "Casting"
+      name: "Howard Feuer"
+      person_id: "47405"
+    - role: "General Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "General Manager"
+      name: "George Thorn"
+      person_id: "39476"
+    - role: "General Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
+    - role: "Press Representative"
+      name: "Michael Gifford"
+      person_id: "78696"
+    - role: "Advertising"
+      name: "Willson / Frissora, Inc."
+      person_id: "pbp-willsonfrissorainc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -313,26 +349,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Willson / Frissora, Inc. |
-| Casting | Howard Feuer |
-| General Manager | George Thorn, Leonard A Mulhern |
-| General Press Representative | Gifford / Wallace, Inc. |
-| Press Representative | Michael Gifford |
 | Producer | Adela Holzer, Jerry Hammer, Jerry Schlossberg |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| associate general manager | David Relyea |
-| casting | Howard Feuer |
-| general manager | George Thorn |
-| general press representative | Inc. Gifford / Wallace |
-| press representative | Michael Gifford |
 | producer | Jerry Schlossberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Willson / Frissora, Inc. |
+| Casting | Howard Feuer |
+| General Manager | George Thorn, Leonard A Mulhern |
+| General Press Representative | Gifford / Wallace, Inc. |
+| Press Representative | Michael Gifford |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Jean Weigel |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| associate general manager | David Relyea |
+| casting | Howard Feuer |
+| general manager | George Thorn |
+| general press representative | Inc. Gifford / Wallace |
+| press representative | Michael Gifford |
 | production stage manager | Martin Gold |
 | stage manager | Jean Weigel |
 

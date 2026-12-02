@@ -216,18 +216,30 @@ people:
       name: "Clifford Hayman"
       person_id: "19081"
   crew:
+    - role: "company manager"
+      name: "Charles Mulligan"
+      person_id: "16769"
     - role: "assistant stage manager"
       name: "Cherry Byrd"
       person_id: "17480"
     - role: "stage manager"
       name: "Leslie MacLeod"
       person_id: "66726"
+    - role: "general press representative"
+      name: "Michael Goldreyer"
+      person_id: "78708"
     - role: "Stage Manager"
       name: "Leslie MacLeod"
       person_id: "66726"
     - role: "Assistant Stage Manager"
       name: "Cherry Byrd"
       person_id: "17480"
+    - role: "Company Manager"
+      name: "Charles Mulligan"
+      person_id: "16769"
+    - role: "General Press Representative"
+      name: "Michael Goldreyer"
+      person_id: "78708"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -372,11 +384,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Charles Mulligan |
-| General Press Representative | Michael Goldreyer |
 | Producer | Clifford Hayman, Milton Berle |
-| company manager | Charles Mulligan |
-| general press representative | Michael Goldreyer |
 | producer | Clifford Hayman |
 
 ## Stage Crew
@@ -384,8 +392,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Cherry Byrd |
+| Company Manager | Charles Mulligan |
+| General Press Representative | Michael Goldreyer |
 | Stage Manager | Leslie MacLeod |
 | assistant stage manager | Cherry Byrd |
+| company manager | Charles Mulligan |
+| general press representative | Michael Goldreyer |
 | stage manager | Leslie MacLeod |
 
 ## Orchestra

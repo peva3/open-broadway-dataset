@@ -357,12 +357,24 @@ people:
       name: "Paper Mill Playhouse"
       person_id: "86719"
   crew:
+    - role: "advertising"
+      name: "Inc. Attisano Levine"
+      person_id: "7556"
+    - role: "press representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "assistant to the general manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "general manager"
+      name: "The Kingwill Office"
+      person_id: "103814"
     - role: "assistant stage manager"
       name: "William Castleman"
       person_id: "110373"
@@ -375,6 +387,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Castleman"
       person_id: "110373"
+    - role: "General Manager"
+      name: "The Kingwill Office"
+      person_id: "103814"
+    - role: "Press Representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
+    - role: "Advertising"
+      name: "Attisano Levine, Inc."
+      person_id: "pbp-attisanolevineinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -586,15 +607,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Attisano Levine, Inc. |
-| General Manager | The Kingwill Office |
 | Original Producer | Paper Mill Playhouse |
-| Press Representative | Henry Luhrman Associates |
 | Producer | Bryan Bantry, Karl Allison, Ken Marsolais |
-| advertising | Inc. Attisano Levine |
-| assistant to the general manager | Susan Sampliner |
-| general manager | The Kingwill Office |
-| press representative | Henry Luhrman Associates |
 | producer | Ken Marsolais |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -602,10 +616,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
 | Assistant Stage Manager | William Castleman |
+| General Manager | The Kingwill Office |
+| Press Representative | Henry Luhrman Associates |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
+| advertising | Inc. Attisano Levine |
 | assistant stage manager | William Castleman |
+| assistant to the general manager | Susan Sampliner |
+| general manager | The Kingwill Office |
+| press representative | Henry Luhrman Associates |
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
 

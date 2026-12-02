@@ -218,9 +218,15 @@ people:
     - role: "assistant stage manager"
       name: "Charles Nahabedian"
       person_id: "16776"
+    - role: "business manager"
+      name: "Irving Cooper"
+      person_id: "48733"
     - role: "stage manager"
       name: "Joseph Leon"
       person_id: "59762"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -364,8 +370,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| business manager | Irving Cooper |
-| press representative | Richard Maney |
 | producer | Herman Levin |
 
 ## Stage Crew
@@ -373,6 +377,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | assistant stage manager | Charles Nahabedian |
+| business manager | Irving Cooper |
+| press representative | Richard Maney |
 | stage manager | Joseph Leon |
 
 ## Orchestra

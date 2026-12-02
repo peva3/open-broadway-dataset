@@ -96,18 +96,42 @@ people:
       name: "H.M. Tennent, Ltd."
       person_id: "pbp-hmtennentltd"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "press representative"
+      name: "David Tebet"
+      person_id: "22337"
     - role: "assistant stage manager"
       name: "Erik Kristen"
       person_id: "31344"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "general press representative"
+      name: "Willard Keefe"
+      person_id: "110103"
     - role: "Stage Manager"
       name: "Samuel Liff"
       person_id: "98381"
     - role: "Assistant Stage Manager"
       name: "Eric Kristen"
       person_id: "31184"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "General Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - role: "Press Representative"
+      name: "David Tebet"
+      person_id: "22337"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -241,24 +265,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| General Manager | C Edwin Knill |
-| General Press Representative | Willard Keefe |
-| Press Representative | David Tebet |
 | Producer | H.M. Tennent, Ltd., John C Wilson |
-| advertising | Ingram Ash |
-| general manager | C Edwin Knill |
-| general press representative | Willard Keefe |
-| press representative | David Tebet |
 | producer | John C Wilson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Eric Kristen |
+| General Manager | C Edwin Knill |
+| General Press Representative | Willard Keefe |
+| Press Representative | David Tebet |
 | Stage Manager | Samuel Liff |
+| advertising | Ingram Ash |
 | assistant stage manager | Erik Kristen |
+| general manager | C Edwin Knill |
+| general press representative | Willard Keefe |
+| press representative | David Tebet |
 | stage manager | Samuel Liff |
 
 ## Orchestra

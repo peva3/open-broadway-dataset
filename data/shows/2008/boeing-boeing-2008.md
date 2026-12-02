@@ -295,12 +295,33 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "stage manager"
       name: "Carolyn Kelson"
       person_id: "15026"
+    - role: "company manager"
+      name: "Cassidy J Briggs"
+      person_id: "15268"
+    - role: "casting (us)"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "uk general manager (for sonia friedman productions)"
+      name: "Matthew Gordon"
+      person_id: "76697"
+    - role: "sales and marketing"
+      name: "On the Rialto"
+      person_id: "86069"
     - role: "production stage manager"
       name: "Robert Witherow"
       person_id: "95008"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -310,6 +331,36 @@ people:
     - role: "Stage Manager"
       name: "Robert Witherow"
       person_id: "95008"
+    - role: "U.S. Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Company Manager"
+      name: "Cassidy J Briggs"
+      person_id: "15268"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Press Representative"
+      name: "Michelle Bergmann"
+      person_id: "pbp-michellebergmann"
+    - role: "Sales and Marketing"
+      name: "On the Rialto"
+      person_id: "86069"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Robert Witherow"
       person_id: "95008"
@@ -846,37 +897,37 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Douglas Smith, Jill Lenhart |
 | Associate Producer for Robert Boyett Theatricals | Tim Levy |
-| Company Manager | Cassidy J Briggs |
-| General Manager | Stuart Thompson Productions |
-| General Press Representative | Barlow Hartman |
-| Press Representative | Dennis Crowley, John Barlow, Michael Hartman, Michelle Bergmann |
 | Producer | ACT Productions, Bob Boyett, Broadway+Across+America, Mary Lu Roffe, Matthew Byam Shaw, Robert G Bartner, Sonia Friedman Productions, Susan Quint Gallin, The Araca Group, Tulchin/Jenkins/DSM, Weinstein Live Entertainment |
-| Sales and Marketing | On the Rialto |
-| U.S. Casting | Jim Carnahan |
-| advertising | Inc. Spotco |
 | associate producer | Douglas G Smith |
 | associate producer (for rbt) | Tim Levy |
-| casting (us) | Jim Carnahan |
-| company manager | Cassidy J Briggs |
-| general manager | Stuart Thompson Productions |
-| press representative | Barlow Hartman Public Relations |
 | producer | Matthew Byam Shaw |
-| sales and marketing | On the Rialto |
-| uk general manager (for sonia friedman productions) | Matthew Gordon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Cassidy J Briggs |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Barlow Hartman |
+| Press Representative | Dennis Crowley, John Barlow, Michael Hartman, Michelle Bergmann |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Robert Witherow, William Joseph Barnes |
+| Sales and Marketing | On the Rialto |
 | Stage Manager | Carolyn Kelson, Robert Witherow |
+| U.S. Casting | Jim Carnahan |
+| advertising | Inc. Spotco |
+| casting (us) | Jim Carnahan |
+| company manager | Cassidy J Briggs |
+| general manager | Stuart Thompson Productions |
+| press representative | Barlow Hartman Public Relations |
 | production manager | Aurora Productions |
 | production stage manager | Robert Witherow |
+| sales and marketing | On the Rialto |
 | stage manager | Carolyn Kelson |
+| uk general manager (for sonia friedman productions) | Matthew Gordon |
 
 ## Orchestra
 

@@ -103,15 +103,48 @@ people:
     - role: "production stage manager"
       name: "Doug Laidlaw"
       person_id: "25591"
+    - role: "company manager"
+      name: "Jerry Livengood"
+      person_id: "54967"
+    - role: "casting"
+      name: "Joe D'Agosta"
+      person_id: "56283"
     - role: "stage manager"
       name: "John O'Neill"
       person_id: "58262"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "general manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "advertising"
+      name: "Scott Mauro"
+      person_id: "99021"
     - role: "Production Stage Manager"
       name: "Doug Laidlaw"
       person_id: "25591"
     - role: "Stage Manager"
       name: "John O'Neill"
       person_id: "58262"
+    - role: "Casting"
+      name: "Joe D'Agosta"
+      person_id: "56283"
+    - role: "General Manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "Company Manager"
+      name: "Jerry Livengood"
+      person_id: "54967"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Scott H. Mauro"
+      person_id: "pbp-scotthmauro"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -248,25 +281,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Scott H. Mauro |
-| Casting | Joe D'Agosta |
-| Company Manager | Jerry Livengood |
-| General Manager | Paul B Berkowsky |
-| General Press Representative | Max Eisen |
 | Producer | Corniche Productions, Ltd., Peter F. Buffa |
-| advertising | Scott Mauro |
-| casting | Joe D'Agosta |
-| company manager | Jerry Livengood |
-| general manager | Paul B Berkowsky |
-| general press representative | Max Eisen |
 | producer | Ltd. Corniche Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Scott H. Mauro |
+| Casting | Joe D'Agosta |
+| Company Manager | Jerry Livengood |
+| General Manager | Paul B Berkowsky |
+| General Press Representative | Max Eisen |
 | Production Stage Manager | Doug Laidlaw |
 | Stage Manager | John O'Neill |
+| advertising | Scott Mauro |
+| casting | Joe D'Agosta |
+| company manager | Jerry Livengood |
+| general manager | Paul B Berkowsky |
+| general press representative | Max Eisen |
 | production stage manager | Doug Laidlaw |
 | stage manager | John O'Neill |
 

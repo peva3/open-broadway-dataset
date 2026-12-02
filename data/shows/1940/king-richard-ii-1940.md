@@ -352,6 +352,9 @@ people:
       name: "Maurice Evans"
       person_id: "77141"
   crew:
+    - role: "general manager"
+      name: "Edgar Runkle"
+      person_id: "26947"
     - role: "general stage manager"
       name: "Edward P Dimond"
       person_id: "28188"
@@ -364,6 +367,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Walter Williams"
       person_id: "109368"
+    - role: "General Manager"
+      name: "Edgar Runkle"
+      person_id: "26947"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -537,9 +543,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Edgar Runkle |
 | Producer | Maurice Evans |
-| general manager | Edgar Runkle |
 | producer | Maurice Evans |
 
 ## Stage Crew
@@ -547,8 +551,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Walter Williams |
+| General Manager | Edgar Runkle |
 | Stage Manager | Edward P Dimond |
 | assistant stage manager | Walter Williams |
+| general manager | Edgar Runkle |
 | general stage manager | Edward P Dimond |
 
 ## Orchestra

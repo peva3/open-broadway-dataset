@@ -331,6 +331,39 @@ people:
     - role: "Shanghai Production Manager"
       name: "Fang Yongnian"
       person_id: "pbp-fangyongnian"
+    - role: "Shanghai General Manager"
+      name: "Li Zhixiang"
+      person_id: "pbp-lizhixiang"
+    - role: "General Manager"
+      name: "Town Square Productions"
+      person_id: "pbp-townsquareproductions"
+    - role: "General Manager"
+      name: "Donald B. Frantz"
+      person_id: "pbp-donaldbfrantz"
+    - role: "General Manager"
+      name: "Laurie Brown"
+      person_id: "pbp-lauriebrown"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Marketing Agency"
+      name: "Margery Singer Company"
+      person_id: "72796"
+    - role: "Chinese Marketing Consultant"
+      name: "Wei Zhou"
+      person_id: "pbp-weizhou"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -530,20 +563,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Chinese Marketing Consultant | Wei Zhou |
 | Executive Producer | Fang Jun, Robert Nederlander, Jr. |
-| General Manager | Donald B. Frantz, Laurie Brown, Town Square Productions |
-| Marketing Agency | Margery Singer Company |
-| Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver |
 | Producer | Eastern Shanghai International Culture Film &amp; Television Group, Nederlander Worldwide Productions |
-| Shanghai General Manager | Li Zhixiang |
 | Shanghai Producer | Wang Jingbo |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Chinese Marketing Consultant | Wei Zhou |
+| General Manager | Donald B. Frantz, Laurie Brown, Town Square Productions |
+| Marketing Agency | Margery Singer Company |
+| Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver |
+| Shanghai General Manager | Li Zhixiang |
 | Shanghai Production Manager | Fang Yongnian |
 
 ## Orchestra

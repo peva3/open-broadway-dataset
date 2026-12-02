@@ -70,12 +70,30 @@ people:
       name: "Contemporary Productions, Inc., an SFX Entertainment company"
       person_id: "pbp-contemporaryproductionsincansfxentertainmentcompany"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Jason Lindhorst"
       person_id: "53151"
+    - role: "company manager"
+      name: "Todd Grove"
+      person_id: "105228"
     - role: "Production Stage Manager"
       name: "Jason Lindhorst"
       person_id: "53151"
+    - role: "Company Manager"
+      name: "Todd Grove"
+      person_id: "105228"
+    - role: "General Press Representative"
+      name: "Merle Frimark"
+      person_id: "pbp-merlefrimark"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -770,20 +788,20 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Company Manager | Todd Grove |
-| General Press Representative | Merle Frimark |
 | Producer | Contemporary Productions, Inc., an SFX Entertainment company |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Todd Grove |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Inc. Contemporary Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Todd Grove |
+| General Press Representative | Merle Frimark |
 | Production Stage Manager | Jason Lindhorst |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Todd Grove |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Jason Lindhorst |
 
 ## Orchestra

@@ -238,15 +238,30 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "press representative"
+      name: "David Roggensack"
+      person_id: "22206"
     - role: "production stage manager"
       name: "Francis X Kuhn"
       person_id: "35105"
     - role: "assistant stage manager"
       name: "Glen Gardali"
       person_id: "40919"
+    - role: "general manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
     - role: "stage manager"
       name: "Marc Schlackman"
       person_id: "72054"
+    - role: "assistant general manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
     - role: "Production Stage Manager"
       name: "Francis X Kuhn"
       person_id: "35105"
@@ -256,6 +271,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Glen Gardali"
       person_id: "40919"
+    - role: "Casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "General Manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "Assistant General Manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -454,18 +484,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Assistant General Manager | Nina Skriloff |
-| Casting | Joanna Merlin |
 | Co-Producer | Bernard Gersten |
-| General Manager | Howard Haines |
-| Press Representative | David Roggensack |
 | Producer | Alexander H Cohen, Hildy Parks |
-| advertising | Ash  LeDonne |
-| assistant general manager | Nina Skriloff |
-| casting | Joanna Merlin |
-| general manager | Howard Haines |
-| press representative | David Roggensack |
 | producer | Hildy Parks |
 | producer (co-producer) | Bernard Gersten |
 | producer (in association with) | Samuel Klutznick |
@@ -475,10 +495,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant General Manager | Nina Skriloff |
 | Assistant Stage Manager | Glen Gardali |
+| Casting | Joanna Merlin |
+| General Manager | Howard Haines |
+| Press Representative | David Roggensack |
 | Production Stage Manager | Francis X Kuhn |
 | Stage Manager | Marc Schlackman |
+| advertising | Ash  LeDonne |
+| assistant general manager | Nina Skriloff |
 | assistant stage manager | Glen Gardali |
+| casting | Joanna Merlin |
+| general manager | Howard Haines |
+| press representative | David Roggensack |
 | production stage manager | Francis X Kuhn |
 | stage manager | Marc Schlackman |
 

@@ -718,12 +718,27 @@ people:
       name: "Alecia Parker"
       person_id: "2406"
   crew:
+    - role: "general manager"
+      name: "BJ Holt"
+      person_id: "8000"
+    - role: "casting"
+      name: "Benton Whitley"
+      person_id: "9517"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Jeff Klein"
+      person_id: "54190"
     - role: "stage manager"
       name: "Julie Baldauff"
       person_id: "61136"
     - role: "production stage manager"
       name: "Nancy Harrington"
       person_id: "83494"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "assistant stage manager"
       name: "Stephen R Gruse"
       person_id: "101378"
@@ -736,6 +751,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stephen R Gruse"
       person_id: "101378"
+    - role: "Casting"
+      name: "Duncan Stewart"
+      person_id: "25939"
+    - role: "Casting"
+      name: "Benton Whitley"
+      person_id: "9517"
+    - role: "General Manager"
+      name: "BJ Holt"
+      person_id: "8000"
+    - role: "Company Manager"
+      name: "Jeff Klein"
+      person_id: "54190"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Marketing Strategy"
+      name: "Clint Bond Jr."
+      person_id: "19141"
+    - role: "Marketing Strategy"
+      name: "Ken Sperr"
+      person_id: "63234"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -754,6 +802,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marian DeWitt"
       person_id: "pbp-mariandewitt"
+    - role: "Company Manager"
+      name: "Daniel Hoyos"
+      person_id: "20949"
+    - role: "Marketing Strategy"
+      name: "Jared Fine"
+      person_id: "pbp-jaredfine"
   orchestra:
     - instrument: "trumpet"
       performer: "Dave Trigg"
@@ -2227,23 +2281,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | James L Simon |
-| Casting | Benton Whitley, Duncan Stewart |
-| Company Manager | Daniel Hoyos, Jeff Klein |
 | Executive Producer | Alecia Parker |
-| General Manager | BJ Holt |
-| General Press Representative | Aperture Public Relations |
-| Marketing Strategy | Clint Bond Jr., Jared Fine, Ken Sperr |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Heath Schwartz |
 | Producer | Adam S. Gordon, Allan S. Gordon, Allen Spivak, Barry &amp; Fran Weissler, Ben Feldman, Brisa Trinchero, Broadway+Across+America, Bruce Robert Harris, Carl Moellenberg, Carlos Arana, Corey Brunish, Dale Badway, David &amp; Jill Robbins, Howard &amp; Janet Kagan, Hugh Hayes, Independent Presenters Network, Infinity Theatre Company, Jack W. Batman, Jamie Cesa, Jim Kierstead, Jonathan Reinis, Joshua Goodman, Ken Mahoney, Kyodo Tokyo, Inc, Lisa Matlin, Margie and Bryan Weingarten, Michael A. Alden, Michael Rubenstein, Murray Rosenthal, Myla Lerner, Norton Herrick, Patricia R. Klausner, Peter Stern, Philip Hagemann, Rebecca Gold, Sharon A. Carr, Stephen E. McManus, Tanninger Entertainment, Tom Smedes, Wendy Federman |
-| advertising | Inc. Spotco |
 | associate producer | James L Simon |
-| casting | Benton Whitley |
-| company manager | Jeff Klein |
 | executive producer | Alecia Parker |
-| general manager | BJ Holt |
-| press representative | Boneau  Bryan Brown |
 | producer | Barry Weissler |
 | producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -2251,10 +2293,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Marian DeWitt, Michael Ulreich, Stephen R Gruse |
+| Casting | Benton Whitley, Duncan Stewart |
+| Company Manager | Daniel Hoyos, Jeff Klein |
+| General Manager | BJ Holt |
+| General Press Representative | Aperture Public Relations |
+| Marketing Strategy | Clint Bond Jr., Jared Fine, Ken Sperr |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Heath Schwartz |
 | Production Stage Manager | Michael J Passaro, Nancy Harrington, Pat Sosnow, Thomas J Gates |
 | Stage Manager | Julie Baldauff, Michael Danek |
+| advertising | Inc. Spotco |
 | assistant stage manager | Stephen R Gruse |
+| casting | Benton Whitley |
+| company manager | Jeff Klein |
+| general manager | BJ Holt |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Nancy Harrington |
 | stage manager | Julie Baldauff |
 

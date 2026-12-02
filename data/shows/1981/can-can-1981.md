@@ -578,12 +578,27 @@ people:
       name: "Charles Kelman"
       person_id: "pbp-charleskelman"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Kant"
+      person_id: "25904"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
     - role: "stage manager"
       name: "Nate Barnett"
       person_id: "83883"
+    - role: "casting"
+      name: "Richard Vos"
+      person_id: "93228"
     - role: "assistant stage manager"
       name: "Sherry Lambert"
       person_id: "99822"
@@ -596,6 +611,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sherry Lambert"
       person_id: "99822"
+    - role: "Casting"
+      name: "The Nederlander Organization"
+      person_id: "103852"
+    - role: "Casting"
+      name: "Richard Vos"
+      person_id: "93228"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Company Manager"
+      name: "Duke Kant"
+      person_id: "pbp-dukekant"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -852,27 +888,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Casting | Richard Vos, The Nederlander Organization |
-| Company Manager | Duke Kant |
-| General Manager | Marvin A Krauss, Marvin A. Krauss Associates |
-| General Press Representative | The Merlin Group, Ltd. |
 | Producer | Arthur Rubin, Carole Shorenstein Hays, Charles Kelman, James M Nederlander, Jerome Minskoff, Stewart F Lane |
-| advertising | Lawrence Weiner And Associates |
-| casting | Richard Vos |
-| company manager | Kant |
-| general manager | Marvin A Krauss |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Carole J Shorenstein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Sherry Lambert |
+| Casting | Richard Vos, The Nederlander Organization |
+| Company Manager | Duke Kant |
+| General Manager | Marvin A Krauss, Marvin A. Krauss Associates |
+| General Press Representative | The Merlin Group, Ltd. |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Nate Barnett |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Sherry Lambert |
+| casting | Richard Vos |
+| company manager | Kant |
+| general manager | Marvin A Krauss |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mortimer Halpern |
 | stage manager | Nate Barnett |
 

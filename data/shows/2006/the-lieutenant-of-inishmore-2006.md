@@ -275,15 +275,60 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Freda Farrell"
       person_id: "36726"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "company manager"
+      name: "Thom Clay"
+      person_id: "104303"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
     - role: "Assistant Stage Manager"
       name: "Freda Farrell"
       person_id: "36726"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Thom Clay"
+      person_id: "104303"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -681,30 +726,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Braun McFarlane Productions |
-| Casting | Pat McCorkle |
-| Company Manager | Thom Clay |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | Aperture Public Relations |
-| Marketing | HHC Marketing |
-| Press Representative | Chris Boneau, Heath Schwartz, Susanne Tighe |
 | Producer | Atlantic Theater Company, David Lehrer, Dede Harris, Harriet Newman Leve, Morton Swinsky, Randall L Wreghitt, Redfern Goldman Productions, Ron Nicynski, Ruth Hendel, Zavelson Meyrelles Greiner Group |
-| advertising | Inc. Spotco |
 | associate producer | Braun McFarlane Productions |
-| casting | Pat McCorkle |
-| company manager | Thom Clay |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| press representative | Boneau  Bryan Brown |
 | producer | Randall L Wreghitt |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Freda Farrell |
+| Casting | Pat McCorkle |
+| Company Manager | Thom Clay |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Aperture Public Relations |
+| Marketing | HHC Marketing |
+| Press Representative | Chris Boneau, Heath Schwartz, Susanne Tighe |
 | Production Stage Manager | James Harker |
+| advertising | Inc. Spotco |
+| casting | Pat McCorkle |
+| company manager | Thom Clay |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | stage manager | Freda Farrell |
 

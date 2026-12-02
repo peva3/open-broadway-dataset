@@ -600,15 +600,33 @@ people:
       name: "Terry Allen Kramer"
       person_id: "103515"
   crew:
+    - role: "general press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "stage manager"
       name: "Beverly Jenkins"
       person_id: "10941"
     - role: "production stage manager"
       name: "David John O'Brien"
       person_id: "21889"
+    - role: "company manager"
+      name: "James Lawson"
+      person_id: "51792"
+    - role: "casting"
+      name: "Megan Larche"
+      person_id: "77962"
+    - role: "assistant company manager"
+      name: "Megan Trice"
+      person_id: "77975"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "assistant stage manager"
       name: "Suzanne Viverito"
       person_id: "102396"
+    - role: "general manager"
+      name: "The Charlotte Wilcox"
+      person_id: "103713"
     - role: "Production Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
@@ -618,6 +636,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stephen R Gruse"
       person_id: "101378"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "Casting"
+      name: "Megan Larche Dominick"
+      person_id: "pbp-meganlarchedominick"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "James Lawson"
+      person_id: "51792"
+    - role: "Assistant Company Manager"
+      name: "Megan Trice"
+      person_id: "77975"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "John J Bonanni"
       person_id: "57788"
@@ -627,6 +678,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Colleen Danaher"
       person_id: "19350"
+    - role: "Company Manager"
+      name: "Alexandra Agosta"
+      person_id: "pbp-alexandraagosta"
+    - role: "Assistant Company Manager"
+      name: "Michael Bolgar"
+      person_id: "78479"
   orchestra:
     - instrument: "woodwinds"
       performer: "Jack Bashkow"
@@ -1422,22 +1479,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Megan Trice, Michael Bolgar |
-| Casting | Jack Bowdan, Jay Binder, Megan Larche Dominick |
-| Company Manager | Alexandra Agosta, James Lawson |
 | Executive Producer | Max Finbow |
-| General Manager | The Charlotte Wilcox Company |
-| General Press Representative | Barlow Hartman |
-| Press Representative | John Barlow, Michael Hartman, Ryan Ratelle |
 | Producer | David Ian, Nederlander Presentations Inc, Paul Nicholas, Terry Allen Kramer |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Megan Trice |
-| casting | Megan Larche |
-| company manager | James Lawson |
 | executive producer | Max Finbow |
-| general manager | The Charlotte Wilcox |
-| general press representative | Barlow Hartman Public Relations |
 | producer | Phoenix Productions |
 | producer (in arrangement with) | Robert Stigwood |
 
@@ -1445,10 +1489,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Megan Trice, Michael Bolgar |
 | Assistant Stage Manager | Colleen Danaher, Stephen R Gruse |
+| Casting | Jack Bowdan, Jay Binder, Megan Larche Dominick |
+| Company Manager | Alexandra Agosta, James Lawson |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Barlow Hartman |
+| Press Representative | John Barlow, Michael Hartman, Ryan Ratelle |
 | Production Stage Manager | David O'Brien, John J Bonanni |
 | Stage Manager | Beverly Jenkins, Stephen R Gruse |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Megan Trice |
 | assistant stage manager | Suzanne Viverito |
+| casting | Megan Larche |
+| company manager | James Lawson |
+| general manager | The Charlotte Wilcox |
+| general press representative | Barlow Hartman Public Relations |
 | production stage manager | David John O'Brien |
 | stage manager | Beverly Jenkins |
 

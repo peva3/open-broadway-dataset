@@ -154,6 +154,21 @@ people:
     - role: "Stage Manager for John Gielgud Productions"
       name: "Donald Bain"
       person_id: "24170"
+    - role: "General Manager for John C. Wilson"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "General Manager for John Gielgud Productions"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Company Manager for John Gielgud Productions"
+      name: "Chandos Sweet"
+      person_id: "15803"
+    - role: "General Press Representative for John C. Wilson and John Gielgud Productions"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - role: "Press Representative for John Gielgud Productions"
+      name: "David Tebet"
+      person_id: "22337"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -297,12 +312,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager for John Gielgud Productions | Chandos Sweet |
-| General Manager for John C. Wilson | C Edwin Knill |
-| General Manager for John Gielgud Productions | Peter Davis |
-| General Press Representative for John C. Wilson and John Gielgud Productions | Willard Keefe |
 | Original Producer | John Gielgud |
-| Press Representative for John Gielgud Productions | David Tebet |
 | Producer | John C Wilson, The Theatre Guild |
 | producer | John C Wilson |
 | producer (in association with) | Ltd. H.m. Tennent |
@@ -311,7 +321,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager for John Gielgud Productions | Chandos Sweet |
+| General Manager for John C. Wilson | C Edwin Knill |
+| General Manager for John Gielgud Productions | Peter Davis |
+| General Press Representative for John C. Wilson and John Gielgud Productions | Willard Keefe |
 | General Stage Manager for John C. Wilson | Ward Bishop |
+| Press Representative for John Gielgud Productions | David Tebet |
 | Stage Manager for John Gielgud Productions | Donald Bain |
 
 ## Orchestra

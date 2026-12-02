@@ -633,6 +633,9 @@ people:
     - role: "stage manager"
       name: "Basil Smith"
       person_id: "8680"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "assistant stage manager"
       name: "Sam Weiser"
       person_id: "98230"
@@ -642,6 +645,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sam Weiser"
       person_id: "98230"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -854,9 +860,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Crescendo Theatreverlag |
-| Press Representative | Richard Maney |
 | Producer | Morris Green, Tillie Leblang |
-| press representative | Richard Maney |
 | producer | Tillie Leblang |
 | producer (by arrangement with) | Crescendo Theatreverlag |
 
@@ -865,8 +869,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Sam Weiser |
+| Press Representative | Richard Maney |
 | Stage Manager | Basil Smith |
 | assistant stage manager | Sam Weiser |
+| press representative | Richard Maney |
 | stage manager | Basil Smith |
 
 ## Orchestra

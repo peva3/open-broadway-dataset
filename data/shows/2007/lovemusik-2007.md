@@ -443,15 +443,33 @@ people:
       name: "Ted Snowdon"
       person_id: "103282"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "mtc general manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "press associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
     - role: "stage manager"
       name: "Jason Brouillard"
       person_id: "53109"
     - role: "production stage manager"
       name: "Joshua Halperin"
       person_id: "60355"
+    - role: "casting"
+      name: "Mark Simon"
+      person_id: "74804"
     - role: "production manager"
       name: "Ryan McMahon"
       person_id: "97548"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
     - role: "Production Manager"
       name: "Ryan McMahon"
       person_id: "97548"
@@ -464,6 +482,39 @@ people:
     - role: "Stage Manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "Casting"
+      name: "Mark Simon"
+      person_id: "74804"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Company Manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "General Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "General Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "General Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "General Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "drums/percussion"
       performer: "Billy Miller"
@@ -1105,20 +1156,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | Lindsey Sag |
-| Casting | Mark Simon |
-| Company Manager | Seth Shepsle |
 | Executive Producer | Barry Grove |
-| General Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver, Heath Schwartz, Jim Byk |
-| MTC General Manager | Florie Seery |
 | Producer | Aldo Scrofani, Bob Boyett, Chase Mishkin, Debra Black, Manhattan+Theatre+Club, Marty Bell, Ostar Productions, Roger Berlind, Ted Snowdon, Tracy Aron |
-| advertising | Inc. Spotco |
-| casting | Mark Simon |
-| company manager | Seth Shepsle |
-| mtc general manager | Florie Seery |
-| press associate | Heath Schwartz |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Ted Snowdon |
 
@@ -1126,9 +1165,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Lindsey Sag |
+| Casting | Mark Simon |
+| Company Manager | Seth Shepsle |
+| General Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver, Heath Schwartz, Jim Byk |
+| MTC General Manager | Florie Seery |
 | Production Manager | Bridget Markov, Ryan McMahon |
 | Production Stage Manager | Joshua Halperin |
 | Stage Manager | Jason Brouillard |
+| advertising | Inc. Spotco |
+| casting | Mark Simon |
+| company manager | Seth Shepsle |
+| mtc general manager | Florie Seery |
+| press associate | Heath Schwartz |
+| press representative | Boneau  Bryan Brown |
 | production manager | Ryan McMahon |
 | production stage manager | Joshua Halperin |
 | stage manager | Jason Brouillard |

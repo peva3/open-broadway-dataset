@@ -142,15 +142,42 @@ people:
     - role: "stage manager"
       name: "David Clive"
       person_id: "21622"
+    - role: "company manager"
+      name: "George Oshrin"
+      person_id: "39211"
+    - role: "associate press representative"
+      name: "John L Toohey"
+      person_id: "57932"
     - role: "assistant stage manager"
       name: "Phillip Pruneau"
       person_id: "89930"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Stage Manager"
       name: "David Clive"
       person_id: "21622"
     - role: "Assistant Stage Manager"
       name: "Phillip Pruneau"
       person_id: "89930"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "George Oshrin"
+      person_id: "39211"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Associate Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "Associate Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -284,14 +311,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | John L Toohey, Walter Alford |
-| Company Manager | George Oshrin |
-| General Manager | Victor Samrock |
-| Press Representative | William Fields |
-| associate press representative | John L Toohey |
-| company manager | George Oshrin |
-| general manager | Victor Samrock |
-| press representative | William Fields |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -299,8 +318,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Phillip Pruneau |
+| Associate Press Representative | John L Toohey, Walter Alford |
+| Company Manager | George Oshrin |
+| General Manager | Victor Samrock |
+| Press Representative | William Fields |
 | Stage Manager | David Clive |
 | assistant stage manager | Phillip Pruneau |
+| associate press representative | John L Toohey |
+| company manager | George Oshrin |
+| general manager | Victor Samrock |
+| press representative | William Fields |
 | stage manager | David Clive |
 
 ## Orchestra

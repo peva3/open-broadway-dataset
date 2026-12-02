@@ -382,6 +382,15 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "company manager"
+      name: "Lynn Landis"
+      person_id: "70447"
+    - role: "lct general press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -391,6 +400,15 @@ people:
     - role: "Stage Manager"
       name: "Chet Leaming"
       person_id: "17573"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Company Manager"
+      name: "Lynn Landis"
+      person_id: "70447"
+    - role: "LCT General Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -583,24 +601,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Lynn Landis |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Merle Debuskey |
 | Original Producer | The Goodman Theatre |
 | Producer | Lincoln Center Theater |
-| company manager | Lynn Landis |
-| lct general manager | Steven C Callahan |
-| lct general press agent | Merle Debuskey |
 | producer (original producer) | Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lynn Landis |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | George Darveris |
 | Stage Manager | Chet Leaming |
+| company manager | Lynn Landis |
+| lct general manager | Steven C Callahan |
+| lct general press agent | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | George Darveris |
 | stage manager | Chet Leaming |

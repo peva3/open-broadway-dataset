@@ -228,12 +228,27 @@ people:
       name: "Norman Maibaum"
       person_id: "85446"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "press representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "assistant stage manager"
       name: "Shyler Nepveux"
       person_id: "100005"
+    - role: "general manager"
+      name: "Soloway  Francis"
+      person_id: "100504"
+    - role: "company manager"
+      name: "Steven Suskin"
+      person_id: "101717"
     - role: "Production Stage Manager"
       name: "Jack Gianino"
       person_id: "50267"
@@ -243,6 +258,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Shyler Nepveux"
       person_id: "100005"
+    - role: "General Manager"
+      name: "Soloway  Francis"
+      person_id: "100504"
+    - role: "Company Manager"
+      name: "Steven Suskin"
+      person_id: "101717"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "General Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Advertising"
+      name: "Diener / Hauser / Bates &amp; Co., Inc."
+      person_id: "pbp-dienerhauserbatesampcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -406,28 +439,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Diener / Hauser / Bates &amp; Co., Inc. |
-| Company Manager | Steven Suskin |
 | Executive Producer | Norman Maibaum |
-| General Manager | Soloway  Francis |
-| General Press Representative | Patricia Krawitz, Seymour Krawitz |
-| Press | Louise Weiner Ment |
 | Producer | Bill Sargent |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Steven Suskin |
 | executive producer | Norman Maibaum |
-| general manager | Soloway  Francis |
-| general press representative | Seymour Krawitz |
-| press representative | Louise Weiner Ment |
 | producer | Bill Sargent |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Diener / Hauser / Bates &amp; Co., Inc. |
 | Assistant Stage Manager | Brad Gordon, Shyler Nepveux |
+| Company Manager | Steven Suskin |
+| General Manager | Soloway  Francis |
+| General Press Representative | Patricia Krawitz, Seymour Krawitz |
+| Press | Louise Weiner Ment |
 | Production Stage Manager | Jack Gianino |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Shyler Nepveux |
+| company manager | Steven Suskin |
+| general manager | Soloway  Francis |
+| general press representative | Seymour Krawitz |
+| press representative | Louise Weiner Ment |
 | production stage manager | Jack Gianino |
 
 ## Orchestra

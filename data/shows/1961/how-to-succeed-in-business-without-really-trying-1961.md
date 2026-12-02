@@ -575,6 +575,18 @@ people:
     - role: "house manager"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "general manager"
+      name: "Marshall Young"
+      person_id: "75011"
+    - role: "46th street theatre general manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Based on the book <i>How To Succeed in Business Without Really Trying</i>"
+      name: "Shepherd Mead"
+      person_id: "99751"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -590,6 +602,15 @@ people:
     - role: "Second Assistant Stage Manager"
       name: "Jack Leigh"
       person_id: "50413"
+    - role: "General Manager"
+      name: "Marshall Young"
+      person_id: "75011"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Production Stage Manager"
       name: "Herman Madigson"
       person_id: "46817"
@@ -1195,13 +1216,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| 46th street theatre general manager | Richard Horner |
-| Based on the book <i>How To Succeed in Business Without Really Trying</i> | Shepherd Mead |
-| General Manager | Marshall Young |
-| General Press Representative | Merle Debuskey, Seymour Krawitz |
 | Producer | Feuer &amp; Martin |
-| general manager | Marshall Young |
-| general press representative | Seymour Krawitz |
 | producer | Ernest Martin |
 | producer (in association with) | Inc. Frank Productions |
 
@@ -1209,11 +1224,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| 46th street theatre general manager | Richard Horner |
 | Assistant Stage Manager | Darrell Notara, Lanier Davis, Stuart Fleming |
+| Based on the book <i>How To Succeed in Business Without Really Trying</i> | Shepherd Mead |
+| General Manager | Marshall Young |
+| General Press Representative | Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Herman Madigson, Phil Friedman |
 | Second Assistant Stage Manager | Jack Leigh |
 | Stage Manager | Jeffrey Longe, Lawrence Kasha |
 | assistant stage manager | Darrell Notara |
+| general manager | Marshall Young |
+| general press representative | Seymour Krawitz |
 | house manager | Leonard Soloway |
 | production stage manager | Herman Madigson |
 | second assistant stage manager | Jack Leigh |

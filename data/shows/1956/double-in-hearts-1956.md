@@ -100,6 +100,9 @@ people:
       name: "Barnard S Straus"
       person_id: "8452"
   crew:
+    - role: "press representative"
+      name: "David Lipsky"
+      person_id: "21997"
     - role: "assistant stage manager"
       name: "William Windom"
       person_id: "111717"
@@ -109,6 +112,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Windom"
       person_id: "111717"
+    - role: "General Manager"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "Company Manager"
+      name: "Lee Martinec"
+      person_id: "65665"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -236,11 +248,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Lee Martinec |
-| General Manager | Paul Vroom |
-| Press Representative | David Lipsky |
 | Producer | Adna Karns, Barnard S Straus, Paul Vroom |
-| press representative | David Lipsky |
 | producer | Paul Vroom |
 
 ## Stage Crew
@@ -248,8 +256,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Windom |
+| Company Manager | Lee Martinec |
+| General Manager | Paul Vroom |
+| Press Representative | David Lipsky |
 | Production Stage Manager | Adna Karns |
 | assistant stage manager | William Windom |
+| press representative | David Lipsky |
 
 ## Orchestra
 

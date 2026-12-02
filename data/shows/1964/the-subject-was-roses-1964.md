@@ -158,18 +158,42 @@ people:
       name: "Edgar Lansbury"
       person_id: "26920"
   crew:
+    - role: "press assistant"
+      name: "Carl Samrock"
+      person_id: "14373"
     - role: "stage manager"
       name: "Dustin Hoffman"
       person_id: "25953"
+    - role: "press representative"
+      name: "Jeanne Gibson Merrick"
+      person_id: "53975"
+    - role: "general manager"
+      name: "Joseph Beruh"
+      person_id: "59423"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "Production Stage Manager"
       name: "Paul Leaf"
       person_id: "87777"
     - role: "Assistant Stage Manager"
       name: "Matt Clark"
       person_id: "76561"
+    - role: "General Manager"
+      name: "Joseph Beruh"
+      person_id: "59423"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Jeanne Gibson Merrick"
+      person_id: "53975"
     - role: "Stage Manager"
       name: "Dustin Hoffman"
       person_id: "25953"
+    - role: "Press Assistant"
+      name: "Carl Samrock"
+      person_id: "14373"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -449,15 +473,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Joseph Beruh |
-| General Press Representative | Max Eisen |
-| Press Assistant | Carl Samrock |
-| Press Representative | Jeanne Gibson Merrick |
 | Producer | Edgar Lansbury |
-| general manager | Joseph Beruh |
-| general press representative | Max Eisen |
-| press assistant | Carl Samrock |
-| press representative | Jeanne Gibson Merrick |
 | producer | Edgar Lansbury |
 
 ## Stage Crew
@@ -465,8 +481,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Matt Clark |
+| General Manager | Joseph Beruh |
+| General Press Representative | Max Eisen |
+| Press Assistant | Carl Samrock |
+| Press Representative | Jeanne Gibson Merrick |
 | Production Stage Manager | Paul Leaf |
 | Stage Manager | Dustin Hoffman |
+| general manager | Joseph Beruh |
+| general press representative | Max Eisen |
+| press assistant | Carl Samrock |
+| press representative | Jeanne Gibson Merrick |
 | stage manager | Dustin Hoffman |
 
 ## Orchestra

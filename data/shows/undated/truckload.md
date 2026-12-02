@@ -168,9 +168,18 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
     - role: "stage manager"
       name: "Lani Sundsten"
       person_id: "64597"
+    - role: "general press representative"
+      name: "Maurice Turet"
+      person_id: "77242"
     - role: "production stage manager"
       name: "T Schuyler Smith"
       person_id: "102839"
@@ -335,15 +344,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Emanuel Azenberg |
-| general press representative | Maurice Turet |
 | producer | The Shubert Organization |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Emanuel Azenberg |
+| general press representative | Maurice Turet |
 | production stage manager | T Schuyler Smith |
 | stage manager | Lani Sundsten |
 

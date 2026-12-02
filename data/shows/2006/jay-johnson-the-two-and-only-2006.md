@@ -134,12 +134,24 @@ people:
       name: "Jamie deRoy"
       person_id: "52368"
   crew:
+    - role: "company manager"
+      name: "A Scott Falk"
+      person_id: "335"
+    - role: "general manager"
+      name: "Gindi Theatrical Management"
+      person_id: "40609"
     - role: "production manager"
       name: "Jeff Wild"
       person_id: "54243"
     - role: "production stage manager"
       name: "Lori Ann Zepp"
       person_id: "68636"
+    - role: "press representative"
+      name: "OriglioMiramontez Co"
+      person_id: "86131"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Robert G. Mahon III"
       person_id: "pbp-robertgmahoniii"
@@ -149,6 +161,27 @@ people:
     - role: "Production Stage Manager"
       name: "Lori Ann Zepp"
       person_id: "68636"
+    - role: "General Manager"
+      name: "Gindi Theatrical Management"
+      person_id: "40609"
+    - role: "Company Manager"
+      name: "A Scott Falk"
+      person_id: "335"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "General Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "General Press Representative"
+      name: "Richard Hillman"
+      person_id: "pbp-richardhillman"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -345,26 +378,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Jamie deRoy |
-| Company Manager | A Scott Falk |
-| General Manager | Gindi Theatrical Management |
-| General Press Representative | DKC/O&amp;M, Richard Hillman, Rick Miramontez |
-| Marketing | HHC Marketing |
 | Producer | Bob Silver, Dallas Summer Musicals, Dan Whitten, Herbert Goldsmith, Ken Grossman, Michael Jenkins, Rhonda Silver, Roger Alan Gindi, Stewart F. Lane/Bonnie Comley, WetRock Entertainment |
-| advertising | Inc. Serino Coyne |
 | associate producer | Jamie deRoy |
-| company manager | A Scott Falk |
-| general manager | Gindi Theatrical Management |
-| press representative | OriglioMiramontez Co |
 | producer | Dan Whitten |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | A Scott Falk |
+| General Manager | Gindi Theatrical Management |
+| General Press Representative | DKC/O&amp;M, Richard Hillman, Rick Miramontez |
+| Marketing | HHC Marketing |
 | Production Manager | Jeff Wild, Robert G. Mahon III |
 | Production Stage Manager | Lori Ann Zepp |
+| advertising | Inc. Serino Coyne |
+| company manager | A Scott Falk |
+| general manager | Gindi Theatrical Management |
+| press representative | OriglioMiramontez Co |
 | production manager | Jeff Wild |
 | production stage manager | Lori Ann Zepp |
 

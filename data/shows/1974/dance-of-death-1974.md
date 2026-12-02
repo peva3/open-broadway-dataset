@@ -148,18 +148,42 @@ people:
       name: "New York Shakespeare Festival"
       person_id: "pbp-newyorkshakespearefestival"
   crew:
+    - role: "press representative"
+      name: "Faith Geer"
+      person_id: "33381"
     - role: "production stage manager"
       name: "Frank Bayer"
       person_id: "35210"
     - role: "stage manager"
       name: "John Beven"
       person_id: "56904"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "company manager"
+      name: "Patricia Carney"
+      person_id: "86942"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
     - role: "Production Stage Manager"
       name: "Frank Bayer"
       person_id: "35210"
     - role: "Stage Manager"
       name: "John Beven"
       person_id: "56904"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Patricia Carney"
+      person_id: "86942"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -294,24 +318,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Patricia Carney |
-| General Manager | Robert Kamlot |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Faith Geer |
 | Producer | New York Shakespeare Festival |
 | associate producer | Bernard Gersten |
-| company manager | Patricia Carney |
-| general manager | Robert Kamlot |
-| general press representative | Merle Debuskey |
-| press representative | Faith Geer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Patricia Carney |
+| General Manager | Robert Kamlot |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Faith Geer |
 | Production Stage Manager | Frank Bayer |
 | Stage Manager | John Beven |
+| company manager | Patricia Carney |
+| general manager | Robert Kamlot |
+| general press representative | Merle Debuskey |
+| press representative | Faith Geer |
 | production stage manager | Frank Bayer |
 | stage manager | John Beven |
 

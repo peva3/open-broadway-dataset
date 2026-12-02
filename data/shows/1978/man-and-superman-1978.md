@@ -246,9 +246,21 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "press representative"
+      name: "David Roggensack"
+      person_id: "22206"
     - role: "production stage manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "company manager"
+      name: "Janet Spencer"
+      person_id: "52949"
+    - role: "casting consultant"
+      name: "Lynn Kressel"
+      person_id: "70446"
     - role: "stage manager"
       name: "Rick Ralston"
       person_id: "93351"
@@ -258,6 +270,18 @@ people:
     - role: "Stage Manager"
       name: "Rick Ralston"
       person_id: "93351"
+    - role: "Casting Consultant"
+      name: "Lynn Kressel"
+      person_id: "70446"
+    - role: "Company Manager"
+      name: "Janet Spencer"
+      person_id: "52949"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -498,23 +522,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting Consultant | Lynn Kressel |
-| Company Manager | Janet Spencer |
-| Press Representative | David Roggensack |
 | Producer | Circle in the Square |
-| advertising | Ash  LeDonne |
-| casting consultant | Lynn Kressel |
-| company manager | Janet Spencer |
-| press representative | David Roggensack |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting Consultant | Lynn Kressel |
+| Company Manager | Janet Spencer |
+| Press Representative | David Roggensack |
 | Production Stage Manager | James Bernardi |
 | Stage Manager | Rick Ralston |
+| advertising | Ash  LeDonne |
+| casting consultant | Lynn Kressel |
+| company manager | Janet Spencer |
+| press representative | David Roggensack |
 | production stage manager | James Bernardi |
 | stage manager | Rick Ralston |
 

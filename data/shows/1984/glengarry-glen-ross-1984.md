@@ -187,18 +187,72 @@ people:
       name: "The Goodman Theatre"
       person_id: "pbp-thegoodmantheatre"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "stage manager"
       name: "Daniel Miller Morris"
       person_id: "21010"
+    - role: "press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "production stage manager"
       name: "Joseph Drummond"
       person_id: "59553"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "casting consultant"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "company manager"
+      name: "Mitzi C Harder"
+      person_id: "81224"
     - role: "Production Stage Manager"
       name: "Joseph Drummond"
       person_id: "59553"
     - role: "Stage Manager"
       name: "Daniel Miller Morris"
       person_id: "21010"
+    - role: "Casting Consultant"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "General Manager"
+      name: "Joseph P. Harris Associates"
+      person_id: "pbp-josephpharrisassociates"
+    - role: "General Manager"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "General Manager"
+      name: "Steven E Goldstein"
+      person_id: "101640"
+    - role: "Company Manager"
+      name: "Mitzi C Harder"
+      person_id: "81224"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Press Representative"
+      name: "Eileen McMahon"
+      person_id: "28776"
+    - role: "Press Representative"
+      name: "Ben Morse"
+      person_id: "9261"
+    - role: "Press Representative"
+      name: "Richard Dahl"
+      person_id: "pbp-richarddahl"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -487,25 +541,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, The Golden Group |
-| Casting Consultant | Marjorie Martin |
-| Company Manager | Mitzi C Harder |
-| General Manager | Joseph P. Harris Associates, Peter T Kulok, Steven E Goldstein |
-| Press Representative | Ben Morse, C George Willard, Eileen McMahon, Jeffrey Richards Associates, Richard Dahl, Robert Ganshaw |
 | Producer | Arnold Bernhard, Elliot Martin, The Goodman Theatre, The Shubert Organization |
-| advertising | Ash  LeDonne |
-| casting consultant | Marjorie Martin |
-| company manager | Mitzi C Harder |
-| general manager | Joseph Harris |
-| press representative | Jeffrey Richards Associates |
 | producer | Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, The Golden Group |
+| Casting Consultant | Marjorie Martin |
+| Company Manager | Mitzi C Harder |
+| General Manager | Joseph P. Harris Associates, Peter T Kulok, Steven E Goldstein |
+| Press Representative | Ben Morse, C George Willard, Eileen McMahon, Jeffrey Richards Associates, Richard Dahl, Robert Ganshaw |
 | Production Stage Manager | Joseph Drummond |
 | Stage Manager | Daniel Miller Morris |
+| advertising | Ash  LeDonne |
+| casting consultant | Marjorie Martin |
+| company manager | Mitzi C Harder |
+| general manager | Joseph Harris |
+| press representative | Jeffrey Richards Associates |
 | production stage manager | Joseph Drummond |
 | stage manager | Daniel Miller Morris |
 

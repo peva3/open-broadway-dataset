@@ -633,12 +633,27 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "J P Elins"
       person_id: "49666"
     - role: "production stage manager"
       name: "Jeff Lee"
       person_id: "54195"
+    - role: "assistant company manager"
+      name: "Jeff Wild"
+      person_id: "54243"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "company manager"
+      name: "Mark Johnson"
+      person_id: "74677"
+    - role: "general manager"
+      name: "Nina Lannan"
+      person_id: "84947"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -663,6 +678,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Patricia F. Feldstein"
       person_id: "pbp-patriciaffeldstein"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Nina Lannan"
+      person_id: "84947"
+    - role: "General Manager"
+      name: "The Really Useful Management Company, Inc."
+      person_id: "pbp-thereallyusefulmanagementcompanyinc"
+    - role: "Company Manager"
+      name: "Mark Johnson"
+      person_id: "74677"
+    - role: "Assistant Company Manager"
+      name: "Jeff Wild"
+      person_id: "54243"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
     - role: "2nd Assistant Stage Manager"
       name: "Theresa Bailey"
       person_id: "104230"
@@ -1108,18 +1141,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Company Manager | Jeff Wild |
-| Casting | Johnson Liff Associates |
 | Co-Producer | Rodger Hess, The Shubert Organization |
-| Company Manager | Mark Johnson |
-| General Manager | Nina Lannan, The Really Useful Management Company, Inc. |
-| General Press Representative | Aperture Public Relations |
 | Producer | Andrew Lloyd+Webber, LW Entertainment |
-| assistant company manager | Jeff Wild |
-| casting | Johnson Liff Associates |
-| company manager | Mark Johnson |
-| general manager | Nina Lannan |
-| general press representative | Boneau  Bryan Brown |
 | producer | The Shubert Organization |
 | producer (co-producer) | Rodger Hess |
 
@@ -1128,11 +1151,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | 2nd Assistant Stage Manager | Theresa Bailey |
+| Assistant Company Manager | Jeff Wild |
 | Assistant Stage Manager | Louise Currie, Patricia F. Feldstein, Steve "Doc" Zorthian |
+| Casting | Johnson Liff Associates |
+| Company Manager | Mark Johnson |
+| General Manager | Nina Lannan, The Really Useful Management Company, Inc. |
+| General Press Representative | Aperture Public Relations |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Jeff Lee |
 | Stage Manager | J P Elins |
+| assistant company manager | Jeff Wild |
 | assistant stage manager | "Doc" Steve Zorthian |
+| casting | Johnson Liff Associates |
+| company manager | Mark Johnson |
+| general manager | Nina Lannan |
+| general press representative | Boneau  Bryan Brown |
 | production manager | Peter Fulbright |
 | production stage manager | Jeff Lee |
 | stage manager | J P Elins |

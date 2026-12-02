@@ -299,18 +299,63 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "Juliet Taylor"
+      person_id: "61290"
+    - role: "company manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
     - role: "production stage manager"
       name: "Nancy Harrington"
       person_id: "83494"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "stage manager"
       name: "Stephen Gruse"
       person_id: "101282"
+    - role: "general manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
     - role: "Production Stage Manager"
       name: "Nancy Harrington"
       person_id: "83494"
     - role: "Stage Manager"
       name: "Julie Baldauff"
       person_id: "61136"
+    - role: "Casting"
+      name: "Juliet Taylor"
+      person_id: "61290"
+    - role: "Casting"
+      name: "Ellen Lewis"
+      person_id: "29960"
+    - role: "Casting"
+      name: "Patricia Kerrigan"
+      person_id: "pbp-patriciakerrigan"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Company Manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Adriana Douzos"
+      person_id: "pbp-adrianadouzos"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Stephen R Gruse"
       person_id: "101378"
@@ -586,20 +631,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Ellen Lewis, Juliet Taylor, Patricia Kerrigan |
-| Company Manager | Kimberly Kelley |
 | Executive Producer | Dafydd Rogers |
-| General Manager | Stuart Thompson Productions |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Adriana Douzos, Jackie Green |
 | Producer | Charles Whitehead, David Pugh, Hamilton South, Joan Cullman, Mike Nichols, Stuart Thompson |
-| advertising | Inc. Serino Coyne |
-| casting | Juliet Taylor |
-| company manager | Kimberly Kelley |
 | executive producer | Dafydd Rogers |
-| general manager | Stuart Thompson Productions |
-| general press representative | Boneau  Bryan Brown |
 | producer | Charles Whitehead |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -607,8 +641,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Ellen Lewis, Juliet Taylor, Patricia Kerrigan |
+| Company Manager | Kimberly Kelley |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Adriana Douzos, Jackie Green |
 | Production Stage Manager | Nancy Harrington |
 | Stage Manager | Julie Baldauff, Stephen R Gruse |
+| advertising | Inc. Serino Coyne |
+| casting | Juliet Taylor |
+| company manager | Kimberly Kelley |
+| general manager | Stuart Thompson Productions |
+| general press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | Nancy Harrington |
 | stage manager | Stephen Gruse |

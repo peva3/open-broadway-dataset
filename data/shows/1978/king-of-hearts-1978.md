@@ -478,9 +478,30 @@ people:
       name: "Charlotte Dicker"
       person_id: "17296"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Bob Skerry"
+      person_id: "12152"
+    - role: "associate general manager"
+      name: "Gary Gunas"
+      person_id: "37708"
     - role: "production stage manager"
       name: "Janet Beroza"
       person_id: "52833"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "press representative"
+      name: "Patt Dale"
+      person_id: "87326"
+    - role: "casting"
+      name: "Peter Cereghetti"
+      person_id: "89063"
     - role: "stage manager"
       name: "Robert Schear"
       person_id: "94783"
@@ -493,6 +514,33 @@ people:
     - role: "Stage Manager"
       name: "Robert Schear"
       person_id: "94783"
+    - role: "Casting"
+      name: "Peter Cereghetti"
+      person_id: "89063"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Associate General Manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "Company Manager"
+      name: "Bob Skerry"
+      person_id: "12152"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Press Representative"
+      name: "Patt Dale"
+      person_id: "87326"
+    - role: "Press Representative"
+      name: "Beatrice Da Silva"
+      person_id: "pbp-beatricedasilva"
+    - role: "Press Representative"
+      name: "Glen Gary"
+      person_id: "pbp-glengary"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -753,23 +801,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Associate General Manager | Gary Gunas |
 | Associate Producer | Charlotte Dicker, Lee Minskoff |
-| Casting | Peter Cereghetti |
-| Company Manager | Bob Skerry |
-| General Manager | Marvin A Krauss |
-| General Press Representative | The Merlin Group, Ltd. |
-| Press Representative | Beatrice Da Silva, Glen Gary, Patt Dale |
 | Producer | Joseph Kipness, Patty Grubman |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| associate general manager | Gary Gunas |
 | associate producer | Lee Minskoff |
-| casting | Peter Cereghetti |
-| company manager | Bob Skerry |
-| general manager | Marvin A Krauss |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Patt Dale |
 | producer | Joseph Kipness |
 | producer (in association with) | Jerome Minskoff |
 
@@ -777,8 +811,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate General Manager | Gary Gunas |
+| Casting | Peter Cereghetti |
+| Company Manager | Bob Skerry |
+| General Manager | Marvin A Krauss |
+| General Press Representative | The Merlin Group, Ltd. |
+| Press Representative | Beatrice Da Silva, Glen Gary, Patt Dale |
 | Production Stage Manager | Janet Beroza |
 | Stage Manager | Clint Jakeman, Robert Schear |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| associate general manager | Gary Gunas |
+| casting | Peter Cereghetti |
+| company manager | Bob Skerry |
+| general manager | Marvin A Krauss |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Patt Dale |
 | production stage manager | Janet Beroza |
 | stage manager | Robert Schear |
 

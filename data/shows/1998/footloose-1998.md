@@ -774,12 +774,33 @@ people:
       name: "Radio City Music Hall Productions"
       person_id: "pbp-radiocitymusichallproductions"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Dale Kaufman"
       person_id: "20525"
     - role: "assistant stage manager"
       name: "J Philip Bassett"
       person_id: "49691"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "assistant company manager"
+      name: "Marney Andersen"
+      person_id: "74912"
+    - role: "company manager"
+      name: "Sandra Carlson"
+      person_id: "98469"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "press associate"
+      name: "Susanne Tighe"
+      person_id: "102256"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -789,6 +810,54 @@ people:
     - role: "Assistant Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "Company Manager"
+      name: "Sandra Carlson"
+      person_id: "98469"
+    - role: "Assistant Company Manager"
+      name: "Marney Andersen"
+      person_id: "74912"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Associate"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Associate"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Assistant Stage Manager"
       name: "Gregory Victor"
       person_id: "42015"
@@ -1801,27 +1870,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Marney Andersen |
 | Associate Producer | Radio City Music Hall Productions, The John F. Kennedy Center for the Performing Arts |
-| Casting | Barry Moss, Julie Hughes |
-| Company Manager | Sandra Carlson |
 | Dodger Endemol Theatricals Lead Producer | Matt Olin |
 | Executive Producer | Amy Blumberg, Diana A. Brown, Dodger Management Group, Robert C Strickstein, Sally Campbell Morse, Staci Levine, Tim Hawkins |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Dodger Marketing |
-| Marketing Consultant | Margery Singer |
-| Press Associate | Amy Jacobs, Jackie Green, Susanne Tighe |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Jackie Green, Michael Hartman, Susanne Tighe |
 | Producer | Endemol Theatre Productions |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Marney Andersen |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Sandra Carlson |
-| marketing consultant | Margery Singer |
-| press associate | Susanne Tighe |
-| press representative | Boneau  Bryan Brown |
 | producer | Dodger Endemol Theatricals |
 | producer (in association with) | City Entertainment |
 
@@ -1829,10 +1882,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Marney Andersen |
 | Assistant Stage Manager | Gregory Victor, J Philip Bassett |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Sandra Carlson |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Marketing Consultant | Margery Singer |
+| Press Associate | Amy Jacobs, Jackie Green, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Jackie Green, Michael Hartman, Susanne Tighe |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Dale Kaufman |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Marney Andersen |
 | assistant stage manager | J Philip Bassett |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Sandra Carlson |
+| marketing consultant | Margery Singer |
+| press associate | Susanne Tighe |
+| press representative | Boneau  Bryan Brown |
 | stage manager | Dale Kaufman |
 
 ## Orchestra

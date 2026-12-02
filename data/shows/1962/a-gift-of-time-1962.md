@@ -373,6 +373,24 @@ people:
       name: "William Hammerstein"
       person_id: "110796"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "casting"
+      name: "Helen Clayton"
+      person_id: "45083"
+    - role: "general press representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "associate press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "press assistant"
+      name: "Louise Weiner"
+      person_id: "69655"
     - role: "stage manager"
       name: "Paul Leaf"
       person_id: "87777"
@@ -385,6 +403,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Peter Levin"
       person_id: "89296"
+    - role: "Casting"
+      name: "Helen Clayton"
+      person_id: "45083"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "General Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Associate Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Press Assistant"
+      name: "Louise Weiner"
+      person_id: "69655"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -580,19 +616,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Associate Press Representative | Leo Stern |
-| Casting | Helen Clayton |
-| General Manager | Al Goldin |
-| General Press Representative | James D Proctor |
-| Press Assistant | Louise Weiner |
 | Producer | William Hammerstein |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| associate press representative | Leo Stern |
-| casting | Helen Clayton |
-| general manager | Al Goldin |
-| general press representative | James D Proctor |
-| press assistant | Louise Weiner |
 | producer | William Hammerstein |
 | producer (in association with) | David Shaber |
 
@@ -600,9 +624,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Peter Levin |
+| Associate Press Representative | Leo Stern |
+| Casting | Helen Clayton |
+| General Manager | Al Goldin |
+| General Press Representative | James D Proctor |
+| Press Assistant | Louise Weiner |
 | Stage Manager | Paul Leaf |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Peter Levin |
+| associate press representative | Leo Stern |
+| casting | Helen Clayton |
+| general manager | Al Goldin |
+| general press representative | James D Proctor |
+| press assistant | Louise Weiner |
 | stage manager | Paul Leaf |
 
 ## Orchestra

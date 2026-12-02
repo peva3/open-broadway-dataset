@@ -283,9 +283,24 @@ people:
       name: "Frederick C Venturelli"
       person_id: "36888"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "assistant to the company manager"
+      name: "George Elmer"
+      person_id: "38675"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
     - role: "assistant stage manager"
       name: "Mary E Baird"
       person_id: "75718"
@@ -295,6 +310,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mary E Baird"
       person_id: "75718"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Dorothy Olim"
+      person_id: "25311"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -450,27 +477,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | David Jiranek, Frederick C Venturelli |
-| Casting | Johnson Liff Associates |
-| General Manager | Dorothy Olim |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | David Weil, Everett King, John Houseman, Margot Harley, Sidney Shlenker |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant to the company manager | George Elmer |
 | associate producer | Frederick C Venturelli |
-| casting | Johnson Liff Associates |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | David Weil |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Mary E Baird |
+| Casting | Johnson Liff Associates |
+| General Manager | Dorothy Olim |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Franklin Keysar |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Mary E Baird |
+| assistant to the company manager | George Elmer |
+| casting | Johnson Liff Associates |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Franklin Keysar |
 
 ## Orchestra

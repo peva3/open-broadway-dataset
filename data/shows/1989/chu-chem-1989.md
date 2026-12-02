@@ -364,15 +364,30 @@ people:
       name: "William D Rollnick"
       person_id: "110462"
   crew:
+    - role: "general manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
     - role: "assistant stage manager"
       name: "David Stoll"
       person_id: "22319"
+    - role: "assistant company manager"
+      name: "Erich Hamner"
+      person_id: "31318"
     - role: "production stage manager"
       name: "Geraldine Teagarden"
       person_id: "40015"
     - role: "stage manager"
       name: "Larry Smith"
       person_id: "64800"
+    - role: "advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
+    - role: "assistant to the general manager"
+      name: "Richard Shulman"
+      person_id: "93146"
+    - role: "general press representative"
+      name: "Sam Rudy"
+      person_id: "98184"
     - role: "Production Stage Manager"
       name: "Geraldine Teagarden"
       person_id: "40015"
@@ -382,6 +397,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Stoll"
       person_id: "22319"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "General Manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "Assistant Company Manager"
+      name: "Erich Hamner"
+      person_id: "31318"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "General Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "General Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Advertising"
+      name: "LeDonne &amp; Wilner"
+      person_id: "pbp-ledonneampwilner"
   orchestra:
     - instrument: "keyboard 2"
       performer: "Brett Alan Sommer"
@@ -651,28 +690,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
-| Assistant Company Manager | Erich Hamner |
-| General Manager | Abbie M Strassler, Niko Companies, Ltd. |
-| General Press Representative | Glenna Freedman, Sam Rudy, Shirley+Herz+Associates |
-| Press Representative | Pete Sanders |
 | Producer | The Mitch Leigh Company, William D Rollnick |
-| advertising | LeDonne  Wilner |
-| assistant company manager | Erich Hamner |
-| assistant to the general manager | Richard Shulman |
 | assistant to the producer | Shelley Nadell |
-| general manager | Abbie M Strassler |
-| general press representative | Sam Rudy |
 | producer | William D Rollnick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| Assistant Company Manager | Erich Hamner |
 | Assistant Stage Manager | David Stoll |
+| General Manager | Abbie M Strassler, Niko Companies, Ltd. |
+| General Press Representative | Glenna Freedman, Sam Rudy, Shirley+Herz+Associates |
+| Press Representative | Pete Sanders |
 | Production Stage Manager | Geraldine Teagarden |
 | Stage Manager | Larry Smith |
+| advertising | LeDonne  Wilner |
+| assistant company manager | Erich Hamner |
 | assistant stage manager | David Stoll |
+| assistant to the general manager | Richard Shulman |
+| general manager | Abbie M Strassler |
+| general press representative | Sam Rudy |
 | production stage manager | Geraldine Teagarden |
 | stage manager | Larry Smith |
 

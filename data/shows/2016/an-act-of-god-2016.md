@@ -211,6 +211,30 @@ people:
     - role: "Stage Manager"
       name: "Kelly Levy"
       person_id: "pbp-kellylevy"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Associate General Manager"
+      name: "Ron Gubin"
+      person_id: "95629"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -439,14 +463,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Assistant Producer | Valerie Novakoff |
-| Associate General Manager | Ron Gubin |
-| Casting | Caparelliotis Casting |
-| Company Manager | Lizbeth Cone |
 | Executive Producer | 101 Productions, Ltd. |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Jessica Johnson, Matt Polk |
 | Producer | Adam Zotovich, Bob Boyett, Caiola Productions, Douglas L. Meyer, Grove Entertainment, James D Stern, Jamie Kaye-Phillips, Jamie deRoy/Adam Roebuck, Jay and Cindy Gutterman, Jeffrey Finn, John Frost/Suzanne Jones, Larry Magid, Marc David Levine/Lauren Stein, Marco Gomez, Richard Winkler, Roy Putrino, The Denver Center for the Performing Arts, The Shubert Organization |
 | executive producer | Ltd. 101 Productions |
 | producer | Adam Zotovich |
@@ -455,6 +473,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Ron Gubin |
+| Casting | Caparelliotis Casting |
+| Company Manager | Lizbeth Cone |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Kelly Levy |
 

@@ -268,9 +268,18 @@ people:
     - role: "production stage manager"
       name: "Gail Galvani Bell"
       person_id: "37517"
+    - role: "press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
     - role: "Production Stage Manager"
       name: "Gail Bell"
       person_id: "pbp-gailbell"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -440,17 +449,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Edwin Gifford, Michael Gifford |
-| Press Representative | Max Eisen, Milly Schoenbaum |
 | Producer | Edgar Lansbury, Joseph Beruh, Stuart Duncan |
 | associate producer | Edwin Gifford |
-| press representative | Milly Schoenbaum |
 | producer | Edgar Lansbury |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Max Eisen, Milly Schoenbaum |
 | Production Stage Manager | Gail Bell |
+| press representative | Milly Schoenbaum |
 | production stage manager | Gail Galvani Bell |
 
 ## Orchestra

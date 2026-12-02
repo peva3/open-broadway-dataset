@@ -338,9 +338,24 @@ people:
       name: "Frank Montalvo"
       person_id: "35785"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "production stage manager"
       name: "Bob Vandergriff"
       person_id: "12172"
+    - role: "casting"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
+    - role: "general press representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "assistant general manager"
+      name: "Mark Bramble"
+      person_id: "74590"
     - role: "stage manager"
       name: "Tony Manzi"
       person_id: "105924"
@@ -350,6 +365,33 @@ people:
     - role: "Stage Manager"
       name: "Tony Manzi"
       person_id: "105924"
+    - role: "Casting"
+      name: "Feuer &amp; Ritzer"
+      person_id: "pbp-feuerampritzer"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "General Manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
+    - role: "Assistant General Manager"
+      name: "Mark Bramble"
+      person_id: "74590"
+    - role: "Press"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Richard Kagey"
+      person_id: "pbp-richardkagey"
+    - role: "Press"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
+    - role: "Advertising"
+      name: "Regis Albrecht"
+      person_id: "pbp-regisalbrecht"
   orchestra:
     - instrument: "bass player"
       performer: "John Miller"
@@ -822,27 +864,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Regis Albrecht, Richard Kagey |
-| Assistant General Manager | Mark Bramble |
 | Associate Producer | Frank Montalvo |
-| Casting | Feuer &amp; Ritzer |
-| General Manager | Jack Schlissel, Jay Kingwill |
-| Press | Anne Obert Weinberg, Henry Luhrman Associates |
 | Producer | Harry Rigby, Terry Allen Kramer |
-| advertising | Ash  LeDonne |
-| assistant general manager | Mark Bramble |
 | associate producer | Frank Montalvo |
-| casting | Feuer  Ritzer |
-| general manager | Jack Schlissel |
-| general press representative | Henry Luhrman Associates |
 | producer (by arrangement with) | Joseph Kipness |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Regis Albrecht, Richard Kagey |
+| Assistant General Manager | Mark Bramble |
+| Casting | Feuer &amp; Ritzer |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| Press | Anne Obert Weinberg, Henry Luhrman Associates |
 | Production Stage Manager | Robert Vandergriff |
 | Stage Manager | Tony Manzi |
+| advertising | Ash  LeDonne |
+| assistant general manager | Mark Bramble |
+| casting | Feuer  Ritzer |
+| general manager | Jack Schlissel |
+| general press representative | Henry Luhrman Associates |
 | production stage manager | Bob Vandergriff |
 | stage manager | Tony Manzi |
 

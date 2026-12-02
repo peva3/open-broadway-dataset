@@ -323,6 +323,9 @@ people:
     - role: "stage manager"
       name: "Frank Marino"
       person_id: "35723"
+    - role: "general press representative"
+      name: "Inc. Gifford / Wallace"
+      person_id: "40427"
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -335,6 +338,9 @@ people:
     - role: "Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
+    - role: "General Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -519,17 +525,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Gifford / Wallace, Inc. |
 | Producer | Circle in the Square, Frederick Brisson, Roger L Stevens, The Billy Rose Foundation, The John F. Kennedy Center for the Performing Arts |
-| general press representative | Inc. Gifford / Wallace |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Gifford / Wallace, Inc. |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | Frank Marino, John Hardy |
+| general press representative | Inc. Gifford / Wallace |
 | production stage manager | Mitchell Erickson |
 | stage manager | Frank Marino |
 

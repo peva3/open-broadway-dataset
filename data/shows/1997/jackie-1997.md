@@ -349,6 +349,18 @@ people:
       name: "The Cambridge Theatre Company, Ltd."
       person_id: "pbp-thecambridgetheatrecompanyltd"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "company manager"
+      name: "Bob Reilly"
+      person_id: "12125"
+    - role: "general manager"
+      name: "Brent Peek"
+      person_id: "12761"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
@@ -358,6 +370,12 @@ people:
     - role: "stage manager"
       name: "Lindsey Ferguson"
       person_id: "67869"
+    - role: "marketing"
+      name: "Nancy Richards"
+      person_id: "83579"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
@@ -367,6 +385,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kent Adams"
       person_id: "63518"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Brent Peek"
+      person_id: "12761"
+    - role: "Company Manager"
+      name: "Bob Reilly"
+      person_id: "12125"
+    - role: "General Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Clint Bond Jr."
+      person_id: "19141"
+    - role: "Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -677,33 +719,33 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
 | Associate Producer | Moin Kirmani |
-| Casting | Bernard Telsey |
-| Company Manager | Bob Reilly |
-| General Manager | Brent Peek |
-| General Press Representative | The Pete Sanders Group |
-| Marketing | The Nancy Richards Group |
 | Original Producer | The Cambridge Theatre Company, Ltd. |
-| Press Representative | Clint Bond Jr., Pete Sanders |
 | Producer | Bob Cuillo, Jackie International, Inc, Mark Schwartz, Roger Dean |
-| advertising | Russek Advertising |
 | associate producer | Moin Kirmani |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Bob Reilly |
-| general manager | Brent Peek |
-| marketing | Nancy Richards |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Mark Schwartz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
 | Assistant Stage Manager | Kent Adams |
+| Casting | Bernard Telsey |
+| Company Manager | Bob Reilly |
+| General Manager | Brent Peek |
+| General Press Representative | The Pete Sanders Group |
+| Marketing | The Nancy Richards Group |
+| Press Representative | Clint Bond Jr., Pete Sanders |
 | Production Stage Manager | James Harker |
 | Stage Manager | Lindsey Ferguson |
+| advertising | Russek Advertising |
 | assistant stage manager | Kent Adams |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Bob Reilly |
+| general manager | Brent Peek |
+| marketing | Nancy Richards |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | James Harker |
 | stage manager | Lindsey Ferguson |
 

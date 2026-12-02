@@ -561,15 +561,30 @@ people:
       name: "Judith Resnick"
       person_id: "60725"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
     - role: "production manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Gregg Arst"
+      person_id: "41927"
+    - role: "casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Tech Production Services, Inc."
       person_id: "pbp-techproductionservicesinc"
@@ -579,6 +594,36 @@ people:
     - role: "Stage Manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Gregg Arst"
+      person_id: "41927"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Danielle Crinnion"
+      person_id: "21113"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1018,30 +1063,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Judith Resnick |
-| Casting | Jack Bowdan, Jay Binder |
-| Company Manager | Gregg Arst |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
-| Marketing | HHC Marketing |
-| Press Representative | Adrian Bryan Brown, Danielle Crinnion, Jackie Green |
 | Producer | Bill Rollnick, Bob Boyett, Daryl Roth, Debra Black, Jon Avnet, Lawrence Horowitz, Nancy Ellison Rollnick, Ostar Productions, Ralph Guild, Roy Furman, Stephanie P McClelland, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
 | associate producer | Judith Resnick |
-| casting | Jack Bowdan |
-| company manager | Gregg Arst |
-| general manager | Ltd. 101 Productions |
-| general press representative | Boneau  Bryan Brown |
 | producer | Daryl Roth |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Gregg Arst |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing | HHC Marketing |
+| Press Representative | Adrian Bryan Brown, Danielle Crinnion, Jackie Green |
 | Production Manager | Tech Production Services, Inc. |
 | Production Stage Manager | Michael Brunner |
 | Stage Manager | Barclay Stiff |
+| advertising | Inc. Serino Coyne |
+| casting | Jack Bowdan |
+| company manager | Gregg Arst |
+| general manager | Ltd. 101 Productions |
+| general press representative | Boneau  Bryan Brown |
 | production manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Michael Brunner |
 | stage manager | Barclay Stiff |

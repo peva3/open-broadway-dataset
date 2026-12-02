@@ -242,15 +242,48 @@ people:
     - role: "assistant stage manager"
       name: "Donegan Smith"
       person_id: "24418"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "general press representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
     - role: "stage manager"
       name: "Milt Commons"
       person_id: "80041"
+    - role: "associate to the general managers"
+      name: "Nancy Simmons"
+      person_id: "83590"
     - role: "Stage Manager"
       name: "Milt Commons"
       person_id: "80041"
     - role: "Assistant Stage Manager"
       name: "Donegan Smith"
       person_id: "24418"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Associate to the General Managers"
+      name: "Nancy Simmons"
+      person_id: "83590"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "General Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -398,15 +431,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
-| Associate to the General Managers | Nancy Simmons |
-| General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Producer | James Cresson, Michael Codron, Robert Fryer |
-| advertising | Matthew Serino |
-| associate to the general managers | Nancy Simmons |
-| general manager | Joseph Harris |
-| general press representative | Maria Cristina Pucci |
 | producer | Robert Fryer |
 | producer (in association with) | Martin Richards |
 
@@ -414,9 +439,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Donegan Smith |
+| Associate to the General Managers | Nancy Simmons |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Stage Manager | Milt Commons |
+| advertising | Matthew Serino |
 | assistant stage manager | Donegan Smith |
+| associate to the general managers | Nancy Simmons |
+| general manager | Joseph Harris |
+| general press representative | Maria Cristina Pucci |
 | stage manager | Milt Commons |
 
 ## Orchestra

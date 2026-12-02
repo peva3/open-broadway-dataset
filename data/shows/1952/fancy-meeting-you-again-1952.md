@@ -139,15 +139,33 @@ people:
     - role: "assistant stage manager"
       name: "Donald Keyes"
       person_id: "24292"
+    - role: "associate press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
     - role: "stage manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "general manager"
+      name: "Paul Groll"
+      person_id: "87651"
     - role: "Stage Manager"
       name: "Joseph Olney"
       person_id: "59894"
     - role: "Assistant Stage Manager"
       name: "Donald Keyes"
       person_id: "24292"
+    - role: "General Manager"
+      name: "Paul Groll"
+      person_id: "87651"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Associate Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -281,13 +299,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Irvin Dorfman |
-| General Manager | Paul Groll |
-| Press Representative | Nat N Dorfman |
 | Producer | Ben Segal, Chandler Cowles |
-| associate press representative | Irvin Dorfman |
-| general manager | Paul Groll |
-| press representative | Nat Dorfman |
 | producer | Ben Segal |
 
 ## Stage Crew
@@ -295,8 +307,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Donald Keyes |
+| Associate Press Representative | Irvin Dorfman |
+| General Manager | Paul Groll |
+| Press Representative | Nat N Dorfman |
 | Stage Manager | Joseph Olney |
 | assistant stage manager | Donald Keyes |
+| associate press representative | Irvin Dorfman |
+| general manager | Paul Groll |
+| press representative | Nat Dorfman |
 | stage manager | Joseph Olney |
 
 ## Orchestra

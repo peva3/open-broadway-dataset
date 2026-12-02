@@ -196,18 +196,42 @@ people:
       name: "Lyn Austin"
       person_id: "70353"
   crew:
+    - role: "company manager"
+      name: "Charles Strakosch"
+      person_id: "17013"
     - role: "stage manager"
       name: "Elliot Martin"
       person_id: "30057"
     - role: "assistant stage manager"
       name: "Paul Bertelsen"
       person_id: "87459"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Stage Manager"
       name: "Elliot Martin"
       person_id: "30057"
     - role: "Assistant Stage Manager"
       name: "Paul Bertelsen"
       person_id: "87459"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Charles Strakosch"
+      person_id: "17013"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Company Manager"
+      name: "George Oshrin"
+      person_id: "39211"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -351,14 +375,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lyn Austin |
-| Business Manager | Victor Samrock |
-| Company Manager | Charles Strakosch, George Oshrin |
-| Press Representative | Frank Goodman, Richard Maney |
 | Producer | Oliver Smith, The Playwrights' Company |
 | associate producer | Lyn Austin |
-| business manager | Victor Samrock |
-| company manager | Charles Strakosch |
-| press representative | Richard Maney |
 | producer | Oliver Smith |
 
 ## Stage Crew
@@ -366,8 +384,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Paul Bertelsen |
+| Business Manager | Victor Samrock |
+| Company Manager | Charles Strakosch, George Oshrin |
+| Press Representative | Frank Goodman, Richard Maney |
 | Stage Manager | Elliot Martin |
 | assistant stage manager | Paul Bertelsen |
+| business manager | Victor Samrock |
+| company manager | Charles Strakosch |
+| press representative | Richard Maney |
 | stage manager | Elliot Martin |
 
 ## Orchestra

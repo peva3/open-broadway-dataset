@@ -154,12 +154,36 @@ people:
       name: "Eli Bush"
       person_id: "pbp-elibush"
   crew:
+    - role: "general manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
     - role: "Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "Company Manager"
+      name: "Michael Bolgar"
+      person_id: "78479"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "Ryan Hallett"
+      person_id: "pbp-ryanhallett"
+    - role: "Press Representative"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Press Representative"
+      name: "Zoe Tarmy"
+      person_id: "pbp-zoetarmy"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -441,20 +465,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Michael Bolgar |
-| Marketing | Serino Coyne |
-| Press Representative | Amanda Kaus, Philip Rinaldi, Ryan Hallett, Zoe Tarmy |
 | Producer | Broadway+Across+America, Daryl Roth, Eli Bush, Heni Koenigsberg, Jean Doumanian, Jon B Platt, Roger Berlind, Roy Furman, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, Stuart Thompson, The Araca Group, TulchinBartner Productions |
-| general manager | Marshall B Purdy |
 | producer | Stuart Thompson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Michael Bolgar |
+| Marketing | Serino Coyne |
+| Press Representative | Amanda Kaus, Philip Rinaldi, Ryan Hallett, Zoe Tarmy |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
+| general manager | Marshall B Purdy |
 
 ## Orchestra
 

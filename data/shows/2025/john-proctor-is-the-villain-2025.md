@@ -342,6 +342,9 @@ people:
       name: "Zachary Baer"
       person_id: "pbp-zacharybaer"
   crew:
+    - role: "Casting"
+      name: "Taylor Williams"
+      person_id: "103146"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -354,6 +357,42 @@ people:
     - role: "Production Props Supervisor"
       name: "Denise J. Grillo"
       person_id: "pbp-denisejgrillo"
+    - role: "General Manager"
+      name: "Wagner Johnson Productions"
+      person_id: "pbp-wagnerjohnsonproductions"
+    - role: "General Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Associate General Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "Company Manager"
+      name: "Chandler Jez"
+      person_id: "pbp-chandlerjez"
+    - role: "Assistant Company Manager"
+      name: "Beatriz Izidoro"
+      person_id: "pbp-beatrizizidoro"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Ellie Detweiler"
+      person_id: "pbp-elliedetweiler"
+    - role: "Press Representative"
+      name: "Shea McGovern"
+      person_id: "pbp-sheamcgovern"
+    - role: "Advertising/Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Evie Freeman"
+      person_id: "pbp-eviefreeman"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -856,22 +895,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | SpotCo |
-| Assistant Company Manager | Beatriz Izidoro |
-| Associate General Manager | Celina Lam |
-| Casting | Taylor Williams |
 | Co-Producer | 7th Inning Stretch &amp; Stella La Rue, Alan &amp; Peggy Mendelson, Amy Wen &amp; Meister Leonard, Annaleise Loxton, Astro Lab Productions, Corets Gough Kench Cohen, Corey Steinfast, Creative Partners Productions, Cue to Cue Productions, Echo Lake Productions, Frimmer &amp; Benmosche, Harris Rubin Productions, Indie Slingshot, James L Nederlander, Jamie Gleicher, Jamie deRoy, Jane Bergère &amp; Douglas Denoff, Jen Hoguet, Jennifer Kroman, Joan Rechnitz, John Gore Organization, Klausner &amp; Zell, Los Angeles Media Fund, Mahnster Productions, McCaffrey &amp; Demar, Meena Harris &amp; Jessica Foung, Melissa Chamberlain &amp; Michael McCartney, Mickey Liddell &amp; Pete Shilaimon, Nathan Winoto, Newport &amp; Smerigan, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Patty Baker, Rialto Productions, Sarah Daniels &amp; Christopher Barrett, SunnySpot &amp; Valentine, The Cohn Sisters &amp; Stifelman-Burkhardt, The Shubert Organization, Turchin Clements, Wes Grantom |
-| Company Manager | Chandler Jez |
 | Executive Producer | Zachary Baer |
-| General Manager | Megan Curren, Wagner Johnson Productions |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Ellie Detweiler, Evie Freeman, Marie Bshara, Rick Miramontez, Shea McGovern |
 | Producer | Eric Falkenstein, Jillian Robbins, John Johnson, John Mara, Jr., Runyonland Productions, Sue Wagner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | SpotCo |
+| Assistant Company Manager | Beatriz Izidoro |
+| Associate General Manager | Celina Lam |
+| Casting | Taylor Williams |
+| Company Manager | Chandler Jez |
+| General Manager | Megan Curren, Wagner Johnson Productions |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Ellie Detweiler, Evie Freeman, Marie Bshara, Rick Miramontez, Shea McGovern |
 | Production Manager | Juniper Street Productions |
 | Production Props Supervisor | Denise J. Grillo |
 | Production Stage Manager | Kamra A. Jacobs |

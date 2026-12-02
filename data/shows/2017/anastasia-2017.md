@@ -741,12 +741,33 @@ people:
     - role: "production stage manager"
       name: "Bonnie Panson"
       person_id: "12441"
+    - role: "company manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
     - role: "assistant stage manager"
       name: "Lee Micklin"
       person_id: "65673"
+    - role: "press"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "interactive marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "stage manager"
       name: "Trey Johnson"
       person_id: "106156"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
     - role: "Production Stage Manager"
       name: "Bonnie Panson"
       person_id: "12441"
@@ -756,9 +777,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lee Micklin"
       person_id: "65673"
+    - role: "Company Manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "Assistant Company Manager"
+      name: "Joel Glassman"
+      person_id: "pbp-joelglassman"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "General Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "General Press Representative"
+      name: "Lauren Murphy"
+      person_id: "pbp-laurenmurphy"
+    - role: "General Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "General Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Assistant Stage Manager"
       name: "Sarah Helgesen"
       person_id: "pbp-sarahhelgesen"
+    - role: "Company Manager"
+      name: "Joel Glassman"
+      person_id: "pbp-joelglassman"
+    - role: "Associate Company Manager"
+      name: "Joel Glassman"
+      person_id: "pbp-joelglassman"
+    - role: "Assistant Company Manager"
+      name: "Kimberly Jack"
+      person_id: "pbp-kimberlyjack"
+    - role: "General Press Representative"
+      name: "Maral Chouljian"
+      person_id: "pbp-maralchouljian"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Steven Malone"
@@ -2165,32 +2225,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Joel Glassman, Kimberly Jack |
-| Associate Company Manager | Joel Glassman |
-| Casting | Craig Burns, Telsey + Company |
-| Company Manager | Joel Glassman, Kimberly Kelley |
 | Executive Producer | Eric Cornell |
-| General Press Representative | Jessica Johnson, Juliana Hannett, Lauren Murphy, Maral Chouljian, Matt Polk, Polk &amp; Co. |
-| Interactive Marketing | Situation Interactive |
 | Producer | 42nd.Club/Phil Kenny, Bill Taylor, Broadway Asia/Umeda Arts Theater, Carl Daikeler, Carolyn and Marc Seriff/Bruno Wang, David Mirvish, Elizabeth Dewberry &amp; Ali Ahmet Kocabiyik, Fifty Church Street Productions, Harriet Newman Leve, Hunter Arnold, Jay Alix &amp; Una Jackman/BlumeGreenspan, Judith Ann Abrams Productions, LD Entertainment/Sally Cade Holmes, Mark Lee &amp; Ed Filipowski, Michael Stotts, Peter May, Sandi Moran, Sara Beth Zivitz, Seoul Broadcasting System, Silva Theatrical Group/Adam Zell, Stage Entertainment, The Shubert Organization, Tom Kirdahy, Van Dean/Stephanie Rosenberg, Warner / Chappell Music, Inc. |
-| casting | Telsey + Company |
 | co-producer | Bruno Wang |
-| company manager | Kimberly Kelley |
 | executive producer | Eric Cornell |
-| general manager richards / climan, inc. | Tamar Climan |
-| interactive marketing | Situation Marketing |
-| press | Polk  Co |
 | producer | Bill Taylor |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Joel Glassman, Kimberly Jack |
 | Assistant Stage Manager | Lee Micklin, Sarah Helgesen |
+| Associate Company Manager | Joel Glassman |
+| Casting | Craig Burns, Telsey + Company |
+| Company Manager | Joel Glassman, Kimberly Kelley |
+| General Press Representative | Jessica Johnson, Juliana Hannett, Lauren Murphy, Maral Chouljian, Matt Polk, Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
 | Production Stage Manager | Bonnie Panson |
 | Stage Manager | Trey Johnson |
 | assistant stage manager | Lee Micklin |
+| casting | Telsey + Company |
+| company manager | Kimberly Kelley |
+| general manager richards / climan, inc. | Tamar Climan |
+| interactive marketing | Situation Marketing |
+| press | Polk  Co |
 | production manager | Aurora Productions |
 | production stage manager | Bonnie Panson |
 | stage manager | Trey Johnson |

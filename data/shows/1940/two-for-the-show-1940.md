@@ -349,6 +349,9 @@ people:
     - role: "assistant stage manager"
       name: "Frank Spencer"
       person_id: "35974"
+    - role: "press representative"
+      name: "Fred Spooner"
+      person_id: "36645"
     - role: "stage manager"
       name: "Kurt Steinbart"
       person_id: "64237"
@@ -358,6 +361,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frank Spencer"
       person_id: "35974"
+    - role: "Press Representative"
+      name: "Fred Spooner"
+      person_id: "36645"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -532,17 +538,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Fred Spooner |
 | Producer | Gertrude Macy, Stanley Gilkey |
-| press representative | Fred Spooner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Frank Spencer |
+| Press Representative | Fred Spooner |
 | Stage Manager | Kurt Steinbart |
 | assistant stage manager | Frank Spencer |
+| press representative | Fred Spooner |
 | stage manager | Kurt Steinbart |
 
 ## Orchestra

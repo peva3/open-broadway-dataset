@@ -532,9 +532,21 @@ people:
       name: "Mark Lawrence"
       person_id: "74701"
   crew:
+    - role: "press assistant"
+      name: "Angela Nardelli"
+      person_id: "4977"
+    - role: "press representative"
+      name: "Arthur Solomon"
+      person_id: "7311"
+    - role: "advertising"
+      name: "Brownstone Associates"
+      person_id: "13110"
     - role: "assistant stage manager"
       name: "Don Wesley"
       person_id: "24139"
+    - role: "company manager"
+      name: "Harold Kussell"
+      person_id: "43340"
     - role: "production stage manager"
       name: "John Allen"
       person_id: "56762"
@@ -550,6 +562,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Donald Wesley"
       person_id: "24403"
+    - role: "Company Manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "Press Representative"
+      name: "Tony Geiss"
+      person_id: "105893"
+    - role: "Press Representative"
+      name: "Arthur Solomon"
+      person_id: "7311"
+    - role: "Press Assistant"
+      name: "Angela Nardelli"
+      person_id: "4977"
+    - role: "Advertising"
+      name: "Brownstone Associates"
+      person_id: "13110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -749,15 +776,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Brownstone Associates |
-| Company Manager | Harold Kusell |
-| Press Assistant | Angela Nardelli |
-| Press Representative | Arthur Solomon, Tony Geiss |
 | Producer | Arthur Cantor, E E Fogelson, Mark Lawrence |
-| advertising | Brownstone Associates |
-| company manager | Harold Kussell |
-| press assistant | Angela Nardelli |
-| press representative | Arthur Solomon |
 | producer | Mark Lawrence |
 | producer (in association with) | Mark L Productions |
 
@@ -765,10 +784,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Brownstone Associates |
 | Assistant Stage Manager | Donald Wesley |
+| Company Manager | Harold Kusell |
+| Press Assistant | Angela Nardelli |
+| Press Representative | Arthur Solomon, Tony Geiss |
 | Production Stage Manager | John Allen |
 | Stage Manager | William Krot |
+| advertising | Brownstone Associates |
 | assistant stage manager | Don Wesley |
+| company manager | Harold Kussell |
+| press assistant | Angela Nardelli |
+| press representative | Arthur Solomon |
 | production stage manager | John Allen |
 | stage manager | William Krot |
 

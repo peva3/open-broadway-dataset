@@ -276,9 +276,15 @@ people:
       name: "Goval Corp"
       person_id: "41383"
   crew:
+    - role: "press representative"
+      name: "Joe Phillips"
+      person_id: "56467"
     - role: "stage manager"
       name: "John Lynds"
       person_id: "58012"
+    - role: "general manager"
+      name: "Norman Stein"
+      person_id: "85497"
     - role: "assistant stage manager"
       name: "Otto Simetti"
       person_id: "86379"
@@ -288,6 +294,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Otto Simetti"
       person_id: "86379"
+    - role: "General Manager"
+      name: "Norman Stein"
+      person_id: "85497"
+    - role: "Press Representative"
+      name: "Harry Davies"
+      person_id: "43892"
+    - role: "Press Representative"
+      name: "Joe Phillips"
+      person_id: "56467"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -441,11 +456,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Norman Stein |
-| Press Representative | Harry Davies, Joe Phillips |
 | Producer | Goval Corp |
-| general manager | Norman Stein |
-| press representative | Joe Phillips |
 | producer | Goval Corp |
 
 ## Stage Crew
@@ -453,8 +464,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Otto Simetti |
+| General Manager | Norman Stein |
+| Press Representative | Harry Davies, Joe Phillips |
 | Stage Manager | John Lynds |
 | assistant stage manager | Otto Simetti |
+| general manager | Norman Stein |
+| press representative | Joe Phillips |
 | stage manager | John Lynds |
 
 ## Orchestra

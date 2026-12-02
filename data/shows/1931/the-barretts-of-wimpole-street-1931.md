@@ -216,18 +216,33 @@ people:
       name: "Katharine Cornell"
       person_id: "62156"
   crew:
+    - role: "business manager"
+      name: "Alan Attwater"
+      person_id: "1752"
     - role: "assistant stage manager"
       name: "Frederick Voight"
       person_id: "37080"
     - role: "stage manager"
       name: "Gertrude Macy"
       person_id: "40294"
+    - role: "press representative"
+      name: "Ruth Benedict"
+      person_id: "97057"
     - role: "Stage Manager"
       name: "Gertrude Macy"
       person_id: "40294"
     - role: "Assistant Stage Manager"
       name: "Frederick Voight"
       person_id: "37080"
+    - role: "Business Manager"
+      name: "Alan Attwater"
+      person_id: "1752"
+    - role: "Company Manager"
+      name: "Alan Attwater"
+      person_id: "1752"
+    - role: "Press Representative"
+      name: "Ruth Benedict"
+      person_id: "97057"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -380,12 +395,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Alan Attwater |
-| Company Manager | Alan Attwater |
-| Press Representative | Ruth Benedict |
 | Producer | Katharine Cornell |
-| business manager | Alan Attwater |
-| press representative | Ruth Benedict |
 | producer | Katharine Cornell |
 
 ## Stage Crew
@@ -393,8 +403,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Frederick Voight |
+| Business Manager | Alan Attwater |
+| Company Manager | Alan Attwater |
+| Press Representative | Ruth Benedict |
 | Stage Manager | Gertrude Macy |
 | assistant stage manager | Frederick Voight |
+| business manager | Alan Attwater |
+| press representative | Ruth Benedict |
 | stage manager | Gertrude Macy |
 
 ## Orchestra

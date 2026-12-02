@@ -280,9 +280,24 @@ people:
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
     - role: "stage manager"
       name: "Marilyn Wilt"
       person_id: "73885"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
+    - role: "company manager"
+      name: "Robert Frissell"
+      person_id: "94125"
     - role: "production stage manager"
       name: "Robert V Straus"
       person_id: "94920"
@@ -292,6 +307,27 @@ people:
     - role: "Stage Manager"
       name: "Marilyn Wilt"
       person_id: "73885"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "Robert Frissell"
+      person_id: "94125"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Press Representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "Press Representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "Advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra:
     - instrument: "Drums"
       performer: "Ted Sommer"
@@ -458,18 +494,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Michael DeLuise, The Blaine Thompson Agency |
-| Company Manager | Robert Frissell |
-| General Manager | Marvin A Krauss |
-| General Press Representative | The Merlin Group, Ltd. |
 | Original Producer | The Goodspeed Opera House |
-| Press Representative | Cheryl Sue Dolby, Harriett Trachtenberg |
 | Producer | Dasha Epstein, Emanuel Azenberg, John Mason Kirby |
-| advertising | Michael DeLuise |
-| company manager | Robert Frissell |
-| general manager | Marvin A Krauss |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Harriett Trachtenberg |
 | producer | John Mason Kirby |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -477,8 +503,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Michael DeLuise, The Blaine Thompson Agency |
+| Company Manager | Robert Frissell |
+| General Manager | Marvin A Krauss |
+| General Press Representative | The Merlin Group, Ltd. |
+| Press Representative | Cheryl Sue Dolby, Harriett Trachtenberg |
 | Production Stage Manager | Robert V Straus |
 | Stage Manager | Marilyn Wilt |
+| advertising | Michael DeLuise |
+| company manager | Robert Frissell |
+| general manager | Marvin A Krauss |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Harriett Trachtenberg |
 | production stage manager | Robert V Straus |
 | stage manager | Marilyn Wilt |
 

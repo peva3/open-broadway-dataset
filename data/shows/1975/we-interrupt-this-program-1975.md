@@ -374,6 +374,12 @@ people:
       name: "Roy A Somlyo"
       person_id: "96474"
   crew:
+    - role: "advertising"
+      name: "Jeff Ash"
+      person_id: "54137"
+    - role: "company manager"
+      name: "Joel Wyman"
+      person_id: "56634"
     - role: "production stage manager"
       name: "Murray Gitlin"
       person_id: "83035"
@@ -386,6 +392,15 @@ people:
     - role: "Stage Manager"
       name: "Robert O'Rourke"
       person_id: "94616"
+    - role: "Company Manager"
+      name: "Joel Wyman"
+      person_id: "56634"
+    - role: "Press Consultant"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Jeffrey Ash"
+      person_id: "pbp-jeffreyash"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -561,14 +576,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Jeffrey Ash |
 | Associate Producer | Roy A Somlyo |
-| Company Manager | Joel Wyman |
-| Press Consultant | David Powers |
 | Producer | Alexander H Cohen |
-| advertising | Jeff Ash |
 | associate producer | Roy A Somlyo |
-| company manager | Joel Wyman |
 | producer | Alexander H Cohen |
 | producer (in association with) | ABC Entertainment |
 
@@ -576,8 +586,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jeffrey Ash |
+| Company Manager | Joel Wyman |
+| Press Consultant | David Powers |
 | Production Stage Manager | Murray Gitlin |
 | Stage Manager | Robert O'Rourke |
+| advertising | Jeff Ash |
+| company manager | Joel Wyman |
 | production stage manager | Murray Gitlin |
 | stage manager | Robert O'Rourke |
 

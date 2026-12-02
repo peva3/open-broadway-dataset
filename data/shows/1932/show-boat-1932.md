@@ -898,18 +898,30 @@ people:
       name: "Florenz Ziegfeld Jr."
       person_id: "82703"
   crew:
+    - role: "general press representative"
+      name: "Arthur J Levy"
+      person_id: "7089"
     - role: "stage manager"
       name: "Herbert Burns"
       person_id: "46544"
     - role: "assistant stage manager"
       name: "Murry Cohn"
       person_id: "83077"
+    - role: "general manager"
+      name: "Nick Holde"
+      person_id: "84668"
     - role: "Stage Manager"
       name: "Herbert Burns"
       person_id: "46544"
     - role: "Assistant Stage Manager"
       name: "Murry Cohn"
       person_id: "83077"
+    - role: "General Manager"
+      name: "Nick Holde"
+      person_id: "84668"
+    - role: "Press Representative"
+      name: "Arthur J Levy"
+      person_id: "7089"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1171,11 +1183,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Nick Holde |
-| Press Representative | Arthur J Levy |
 | Producer | Florenz Ziegfeld Jr. |
-| general manager | Nick Holde |
-| general press representative | Arthur J Levy |
 | producer | Florenz Ziegfeld Jr. |
 
 ## Stage Crew
@@ -1183,8 +1191,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Murry Cohn |
+| General Manager | Nick Holde |
+| Press Representative | Arthur J Levy |
 | Stage Manager | Herbert Burns |
 | assistant stage manager | Murry Cohn |
+| general manager | Nick Holde |
+| general press representative | Arthur J Levy |
 | stage manager | Herbert Burns |
 
 ## Orchestra

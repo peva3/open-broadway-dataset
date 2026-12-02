@@ -284,6 +284,21 @@ people:
       name: "Nancy Enterprises, Inc."
       person_id: "pbp-nancyenterprisesinc"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "press representative"
+      name: "Harry Nigro"
+      person_id: "44273"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "company manager"
+      name: "James Turner"
+      person_id: "52235"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "production stage manager"
       name: "Wisner Washam"
       person_id: "112058"
@@ -293,6 +308,24 @@ people:
     - role: "Stage Manager"
       name: "Wisner Washam"
       person_id: "112058"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "James Turner"
+      person_id: "52235"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Harry Nigro"
+      person_id: "44273"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "Production Stage Manager"
       name: "Wisner Washam"
       person_id: "112058"
@@ -302,6 +335,12 @@ people:
     - role: "Stage Manager"
       name: "Ronn Cummins"
       person_id: "95840"
+    - role: "Company Manager"
+      name: "William Craver"
+      person_id: "110440"
+    - role: "Press Representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -532,18 +571,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | James Turner, William Craver |
-| General Manager | C Edwin Knill |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
 | Original Producer | Nancy Enterprises, Inc. |
-| Press Representative | Cheryl Sue Dolby, Harry Nigro |
 | Producer | Arnold Saint Subber |
-| advertising | Ingram Ash |
-| company manager | James Turner |
-| general manager | C Edwin Knill |
-| general press representative | Lee Solters |
-| press representative | Harry Nigro |
 | producer | Subber |
 | producer (original producer) | Inc. Nancy Enterprises |
 
@@ -551,8 +580,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | James Turner, William Craver |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Cheryl Sue Dolby, Harry Nigro |
 | Production Stage Manager | Harvey Medlinsky, Wisner Washam |
 | Stage Manager | Gary Barton, Ronn Cummins, Wisner Washam |
+| advertising | Ingram Ash |
+| company manager | James Turner |
+| general manager | C Edwin Knill |
+| general press representative | Lee Solters |
+| press representative | Harry Nigro |
 | production stage manager | Wisner Washam |
 
 ## Orchestra

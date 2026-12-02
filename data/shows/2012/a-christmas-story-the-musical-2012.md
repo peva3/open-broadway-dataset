@@ -386,6 +386,9 @@ people:
       name: "Ric Zivic"
       person_id: "92408"
   crew:
+    - role: "casting"
+      name: "Stephanie Klapper Casting"
+      person_id: "101146"
     - role: "Production Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
@@ -395,6 +398,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jenn McNeil"
       person_id: "54413"
+    - role: "Casting"
+      name: "Stephanie Klapper"
+      person_id: "101145"
+    - role: "Company Manager"
+      name: "Barbara Crompton"
+      person_id: "8189"
+    - role: "Assistant Company Manager"
+      name: "Jim Brady"
+      person_id: "pbp-jimbrady"
+    - role: "General Press Representative"
+      name: "Keith Sherman &amp; Associates"
+      person_id: "pbp-keithshermanampassociates"
+    - role: "Press Representative"
+      name: "Brett Oberman"
+      person_id: "pbp-brettoberman"
+    - role: "Press Representative"
+      name: "Scott Klein"
+      person_id: "pbp-scottklein"
+    - role: "Press Representative"
+      name: "Logan Metzler"
+      person_id: "pbp-loganmetzler"
+    - role: "Press Representative"
+      name: "Chuck Mirarchi"
+      person_id: "18223"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Keyboard II"
       performer: "Cynthia Kortman Westphal"
@@ -880,25 +910,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Jim Brady |
 | Associate Producer | Dancap Productions, Inc., Doug Wert, Jeffrey Jackson, Kate Shindle, Ric Zivic, Vincent G Palumbo |
-| Casting | Stephanie Klapper |
-| Company Manager | Barbara Crompton |
-| General Press Representative | Keith Sherman &amp; Associates |
-| Press Representative | Brett Oberman, Chuck Mirarchi, Logan Metzler, Scott Klein |
 | Producer | Alison Eckert, Angela Milonas, Bradford W. Smith, Gerald Goehring, Louise H. Beard, Mariano Tolentino Jr., Michael F. Mitri, Michael Filerman, Michael Jenkins, Patricia Flicker Addiss, Peter Billingsley, Robert G Bartner, Roy Miller, Scott Hart, Timothy Laczynski |
 | associate producer | Ric Zivic |
-| casting | Stephanie Klapper Casting |
 | producer | Mariano Tolentino Jr. |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Jim Brady |
 | Assistant Stage Manager | Jenn McNeil |
+| Casting | Stephanie Klapper |
+| Company Manager | Barbara Crompton |
+| General Press Representative | Keith Sherman &amp; Associates |
+| Press Representative | Brett Oberman, Chuck Mirarchi, Logan Metzler, Scott Klein |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Amy Gornet |
+| casting | Stephanie Klapper Casting |
 
 ## Orchestra
 

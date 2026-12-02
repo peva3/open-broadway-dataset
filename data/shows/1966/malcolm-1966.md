@@ -289,6 +289,9 @@ people:
     - role: "stage manager"
       name: "Arthur Pepine"
       person_id: "7235"
+    - role: "press representative"
+      name: "David Roggensack"
+      person_id: "22206"
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
@@ -298,6 +301,12 @@ people:
     - role: "Stage Manager"
       name: "Arthur Pepine"
       person_id: "7235"
+    - role: "Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -454,17 +463,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Roggensack, Howard Atlee |
 | Producer | Theater 1968 |
-| press representative | David Roggensack |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Roggensack, Howard Atlee |
 | Production Stage Manager | Mark Wright |
 | Stage Manager | Arthur Pepine |
+| press representative | David Roggensack |
 | production stage manager | Mark Wright |
 | stage manager | Arthur Pepine |
 

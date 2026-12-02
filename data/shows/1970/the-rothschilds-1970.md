@@ -614,9 +614,27 @@ people:
     - role: "production stage manager"
       name: "Charlie Gray"
       person_id: "17214"
+    - role: "company manager"
+      name: "Edmonstone Thompson Jr."
+      person_id: "27270"
+    - role: "general manager"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "casting consultant"
+      name: "Linda Otto"
+      person_id: "67805"
+    - role: "press representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
     - role: "stage manager"
       name: "Mitch Dana"
       person_id: "81163"
+    - role: "press assistant"
+      name: "Rod Jacobsen"
+      person_id: "95257"
     - role: "Production Stage Manager"
       name: "Charles Gray"
       person_id: "16370"
@@ -626,12 +644,39 @@ people:
     - role: "Stage Manager"
       name: "Mitch Dana"
       person_id: "81163"
+    - role: "Casting Consultant"
+      name: "Linda Otto"
+      person_id: "67805"
+    - role: "General Manager"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Company Manager"
+      name: "Edmonstone F. Thompson, Jr."
+      person_id: "pbp-edmonstonefthompsonjr"
+    - role: "Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Press Assistant"
+      name: "Rod Jacobsen"
+      person_id: "95257"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Production Stage Manager"
       name: "John Actman"
       person_id: "56735"
     - role: "Stage Manager"
       name: "Larry Forde"
       person_id: "64695"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1148,19 +1193,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, Matthew Serino, The Blaine Thompson Agency |
-| Casting Consultant | Linda Otto |
-| Company Manager | Edmonstone F. Thompson, Jr. |
-| General Manager | Emanuel Azenberg |
-| Press Assistant | Rod Jacobsen |
-| Press Representative | Louise Weiner Ment, Shirley Herz |
 | Producer | Lester Osterman Jr., Robert Malina |
-| advertising | Matthew Serino |
-| casting consultant | Linda Otto |
-| company manager | Edmonstone Thompson Jr. |
-| general manager | Emanuel Azenberg |
-| press assistant | Rod Jacobsen |
-| press representative | Louise Weiner Ment |
 | producer | Lester Osterman |
 | producer (original producer) | Hillard Elkins |
 
@@ -1168,8 +1201,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, Matthew Serino, The Blaine Thompson Agency |
+| Casting Consultant | Linda Otto |
+| Company Manager | Edmonstone F. Thompson, Jr. |
+| General Manager | Emanuel Azenberg |
+| Press Assistant | Rod Jacobsen |
+| Press Representative | Louise Weiner Ment, Shirley Herz |
 | Production Stage Manager | Charles Gray, John Actman |
 | Stage Manager | John Actman, Larry Forde, Mitch Dana |
+| advertising | Matthew Serino |
+| casting consultant | Linda Otto |
+| company manager | Edmonstone Thompson Jr. |
+| general manager | Emanuel Azenberg |
+| press assistant | Rod Jacobsen |
+| press representative | Louise Weiner Ment |
 | production stage manager | Charlie Gray |
 | stage manager | Mitch Dana |
 

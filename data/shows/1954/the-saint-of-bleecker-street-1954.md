@@ -547,15 +547,42 @@ people:
       name: "Chandler Cowles"
       person_id: "15796"
   crew:
+    - role: "national press representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "company manager"
+      name: "HH Light"
+      person_id: "42798"
     - role: "production stage manager"
       name: "James Russo"
       person_id: "52109"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "associate press representative"
+      name: "Robert Ullman"
+      person_id: "94916"
     - role: "Production Stage Manager"
       name: "James Russo"
       person_id: "52109"
     - role: "Stage Manager"
       name: "Richard Evans"
       person_id: "92697"
+    - role: "Company Manager"
+      name: "HH Light"
+      person_id: "42798"
+    - role: "National Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Associate Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Associate Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -796,23 +823,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Associate Press Representative | Bob Ullman, Merle Debuskey |
-| Company Manager | HH Light |
-| National Press Representative | Bill Doll |
 | Producer | Chandler Cowles |
-| advertising | Lawrence Weiner |
-| associate press representative | Robert Ullman |
-| company manager | HH Light |
-| national press representative | Bill Doll |
 | producer | Chandler Cowles |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Associate Press Representative | Bob Ullman, Merle Debuskey |
+| Company Manager | HH Light |
+| National Press Representative | Bill Doll |
 | Production Stage Manager | James Russo |
 | Stage Manager | Richard Evans |
+| advertising | Lawrence Weiner |
+| associate press representative | Robert Ullman |
+| company manager | HH Light |
+| national press representative | Bill Doll |
 | production stage manager | James Russo |
 
 ## Orchestra

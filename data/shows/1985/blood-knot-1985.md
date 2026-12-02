@@ -149,9 +149,21 @@ people:
       name: "Christopher Hart"
       person_id: "18088"
   crew:
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "stage manager"
       name: "Chan Chandler"
       person_id: "15792"
+    - role: "general manager"
+      name: "Dana Sherman"
+      person_id: "20810"
+    - role: "assistant company manager"
+      name: "Debbie Levy"
+      person_id: "22634"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
     - role: "production stage manager"
       name: "Neal Ann Stephens"
       person_id: "84000"
@@ -161,6 +173,30 @@ people:
     - role: "Stage Manager"
       name: "Chan Chandler"
       person_id: "15792"
+    - role: "General Manager"
+      name: "Fremont Associates"
+      person_id: "pbp-fremontassociates"
+    - role: "General Manager"
+      name: "James B Freydberg"
+      person_id: "51173"
+    - role: "General Manager"
+      name: "Dana Sherman"
+      person_id: "20810"
+    - role: "General Manager"
+      name: "Maria Productions, Inc."
+      person_id: "pbp-mariaproductionsinc"
+    - role: "General Manager"
+      name: "Maria Di Dia"
+      person_id: "73078"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "Advertising"
+      name: "Fisher &amp; Co."
+      person_id: "pbp-fisherampco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -385,18 +421,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher &amp; Co., Jon Wilner |
 | Associate Producer | Christopher Hart |
 | Executive Producer | Fremont Associates |
-| General Manager | Dana Sherman, Fremont Associates, James B Freydberg, Maria Di Dia, Maria Productions, Inc. |
-| General Press Representative | Bill Evans &amp; Associates |
 | Original Producer | Yale Repertory Theatre |
 | Producer | Estrin Rose Berman Productions, James B Freydberg, Lucille Lortel, Max Weitzenhoffer |
-| advertising | Jon Wilner |
-| assistant company manager | Debbie Levy |
 | associate producer | Christopher Hart |
-| general manager | Dana Sherman |
-| general press representative | Bill Evans +Associates |
 | producer | Max Weitzenhoffer |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Yale Repertory Theatre |
@@ -405,8 +434,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher &amp; Co., Jon Wilner |
+| General Manager | Dana Sherman, Fremont Associates, James B Freydberg, Maria Di Dia, Maria Productions, Inc. |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Neal Ann Stephens |
 | Stage Manager | Chan Chandler |
+| advertising | Jon Wilner |
+| assistant company manager | Debbie Levy |
+| general manager | Dana Sherman |
+| general press representative | Bill Evans +Associates |
 | production stage manager | Neal Ann Stephens |
 | stage manager | Chan Chandler |
 

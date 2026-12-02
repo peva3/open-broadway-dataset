@@ -199,9 +199,15 @@ people:
     - role: "production stage manager"
       name: "BD Kranz"
       person_id: "7987"
+    - role: "general manager"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
     - role: "assistant stage manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "Production Stage Manager"
       name: "Ben Kranz"
       person_id: "9237"
@@ -211,6 +217,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marshall Reid"
       person_id: "74996"
+    - role: "General Manager"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -360,19 +375,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Kermit Bloomgarden |
-| Press Representative | Richard Maney, Samuel J Friedman |
 | Producer | Herman Shumlin |
-| general manager | Kermit Bloomgarden |
-| press representative | Richard Maney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Lucia Victor, Marshall Reid |
+| General Manager | Kermit Bloomgarden |
+| Press Representative | Richard Maney, Samuel J Friedman |
 | Production Stage Manager | Ben Kranz |
 | assistant stage manager | Lucia Victor |
+| general manager | Kermit Bloomgarden |
+| press representative | Richard Maney |
 | production stage manager | BD Kranz |
 
 ## Orchestra

@@ -143,9 +143,24 @@ people:
       name: "The Stratford Festival of Canada"
       person_id: "pbp-thestratfordfestivalofcanada"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Beth Russell"
+      person_id: "10340"
+    - role: "company manager"
+      name: "\"ii\" David Turner"
+      person_id: "22367"
+    - role: "general manager"
+      name: "Frank P Scardino"
+      person_id: "35829"
     - role: "stage manager"
       name: "Jim Semmelman"
       person_id: "55554"
+    - role: "general press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
     - role: "production stage manager"
       name: "Susan Konynenburg"
       person_id: "102124"
@@ -155,6 +170,33 @@ people:
     - role: "Stage Manager"
       name: "Jim Semmelman"
       person_id: "55554"
+    - role: "Casting"
+      name: "Beth Russell"
+      person_id: "10340"
+    - role: "Casting"
+      name: "Arnold J. Mungioli"
+      person_id: "pbp-arnoldjmungioli"
+    - role: "Casting"
+      name: "Mark Simon"
+      person_id: "74804"
+    - role: "General Manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "Company Manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "General Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Livent Tour Press Representative"
+      name: "Eleanor Goldhar"
+      person_id: "pbp-eleanorgoldhar"
+    - role: "Associate Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -512,20 +554,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Associate Press Representative | Wayne Wolfe |
-| Casting | Arnold J. Mungioli, Beth Russell, Mark Simon |
-| Company Manager | Devin Keudell |
-| General Manager | Frank Scardino |
-| General Press Representative | Mary Bryant |
-| Livent Tour Press Representative | Eleanor Goldhar |
 | Original Producer | The Stratford Festival of Canada |
 | Producer | Livent, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Beth Russell |
-| company manager | "ii" David Turner |
-| general manager | Frank P Scardino |
-| general press representative | Mary Bryant |
 | producer | Inc. Livent |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -533,8 +563,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Associate Press Representative | Wayne Wolfe |
+| Casting | Arnold J. Mungioli, Beth Russell, Mark Simon |
+| Company Manager | Devin Keudell |
+| General Manager | Frank Scardino |
+| General Press Representative | Mary Bryant |
+| Livent Tour Press Representative | Eleanor Goldhar |
 | Production Stage Manager | Susan Konynenburg |
 | Stage Manager | Jim Semmelman |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Beth Russell |
+| company manager | "ii" David Turner |
+| general manager | Frank P Scardino |
+| general press representative | Mary Bryant |
 | production stage manager | Susan Konynenburg |
 | stage manager | Jim Semmelman |
 

@@ -173,15 +173,60 @@ people:
       name: "PJ Miller"
       person_id: "86525"
   crew:
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "William Joseph Barnes"
       person_id: "110967"
     - role: "Stage Manager"
       name: "Chris Zaccardi"
       person_id: "17787"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "Casting"
+      name: "Sharon Bialy"
+      person_id: "pbp-sharonbialy"
+    - role: "Casting"
+      name: "Sherry Thomas"
+      person_id: "99837"
     - role: "Props Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Jennifer Hindman Kemp"
+      person_id: "54541"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
+    - role: "Press Representative"
+      name: "Christopher Pineda"
+      person_id: "pbp-christopherpineda"
+    - role: "Press Representative"
+      name: "Laura Kaplow-Goldman"
+      person_id: "pbp-laurakaplowgoldman"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Interactive Marketing Service"
+      name: "Broadway's+Best+Shows"
+      person_id: "13043"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -347,25 +392,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
 | Assistant Producer | Michael Crea, PJ Miller |
-| Casting | Sharon Bialy, Sherry Thomas, Telsey + Company, William Cantler |
-| Company Manager | Jennifer Hindman Kemp |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | Jeffrey Richards Associates |
-| Interactive Marketing Service | Broadway's+Best+Shows |
-| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Laura Kaplow-Goldman, Thomas Raynor |
 | Producer | Amy &amp; Phil Mickelson, Bard Theatricals, Broadway+Across+America, Caiola Productions, Carlos Arana, Catherine Schreiber, Cathy Chernoff, Howard &amp; Janet Kagan, JAM Theatricals, James Fuld Jr., Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Kit Seidel, Max's Kansas City Co., Will Trice |
-| general manager richards / climan, inc. | Tamar Climan |
 | producer | Will Trice |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Casting | Sharon Bialy, Sherry Thomas, Telsey + Company, William Cantler |
+| Company Manager | Jennifer Hindman Kemp |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing Service | Broadway's+Best+Shows |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Laura Kaplow-Goldman, Thomas Raynor |
 | Production Stage Manager | William Joseph Barnes |
 | Props Coordinator | Kathy FabianPropstar |
 | Stage Manager | Chris Zaccardi |
+| general manager richards / climan, inc. | Tamar Climan |
 
 ## Orchestra
 

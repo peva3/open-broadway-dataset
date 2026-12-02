@@ -167,12 +167,36 @@ people:
     - role: "production stage manager"
       name: "Henry Weinstein"
       person_id: "46446"
+    - role: "press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "general press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "general manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "company manager"
+      name: "Richard Skinner"
+      person_id: "93155"
     - role: "Production Stage Manager"
       name: "Henry Weinstein"
       person_id: "46446"
     - role: "Stage Manager"
       name: "David Clive"
       person_id: "21622"
+    - role: "General Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Company Manager"
+      name: "Richard Skinner"
+      person_id: "93155"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -354,23 +378,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Richard Skinner |
-| General Manager | Peter Davis |
-| General Press Representative | Nat N Dorfman |
-| Press Representative | Irvin Dorfman |
 | Producer | Fred Coe, The Theatre Guild |
-| company manager | Richard Skinner |
-| general manager | Peter Davis |
-| general press representative | Nat Dorfman |
-| press representative | Irvin Dorfman |
 | producer | Fred Coe |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Skinner |
+| General Manager | Peter Davis |
+| General Press Representative | Nat N Dorfman |
+| Press Representative | Irvin Dorfman |
 | Production Stage Manager | Henry Weinstein |
 | Stage Manager | David Clive |
+| company manager | Richard Skinner |
+| general manager | Peter Davis |
+| general press representative | Nat Dorfman |
+| press representative | Irvin Dorfman |
 | production stage manager | Henry Weinstein |
 | stage manager | David Clive |
 

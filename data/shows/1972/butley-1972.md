@@ -206,15 +206,45 @@ people:
       name: "Lester Osterman Productions"
       person_id: "66857"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Andrea Stonorov"
       person_id: "4602"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "assistant general manager"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "company manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "assistant company manager"
+      name: "Kit Ingui"
+      person_id: "63958"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "press representative"
+      name: "Tobi Louis"
+      person_id: "105180"
     - role: "Production Stage Manager"
       name: "Harry Young"
       person_id: "44530"
     - role: "Stage Manager"
       name: "Andrea Stonorov"
       person_id: "4602"
+    - role: "Press Representative"
+      name: "Abby Quinn Hirsch"
+      person_id: "542"
+    - role: "Press Representative"
+      name: "Tobi Louis"
+      person_id: "105180"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -431,19 +461,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Abby Quinn Hirsch, Tobi Louis |
 | Producer | Lester Osterman Productions |
-| advertising | Inc. Spotco |
-| assistant company manager | Kit Ingui |
-| assistant general manager | John Johnson |
 | assistant producer | SD Wagner |
 | associate producer | Tommy DeMaio |
-| casting | Jack Bowdan |
-| company manager | Kim Sellon |
 | exexutive producer | Joey Parnes |
-| general press representative | Boneau  Bryan Brown |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Tobi Louis |
 | producer | Frederick Zollo |
 | producer (in association with) | Michael Codron |
 
@@ -451,8 +472,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Abby Quinn Hirsch, Tobi Louis |
 | Production Stage Manager | Harry Young |
 | Stage Manager | Andrea Stonorov |
+| advertising | Inc. Spotco |
+| assistant company manager | Kit Ingui |
+| assistant general manager | John Johnson |
+| casting | Jack Bowdan |
+| company manager | Kim Sellon |
+| general press representative | Boneau  Bryan Brown |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Tobi Louis |
 | stage manager | Andrea Stonorov |
 
 ## Orchestra

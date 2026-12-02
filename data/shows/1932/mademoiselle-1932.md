@@ -145,7 +145,13 @@ people:
     - role: "Producer"
       name: "William A Brady"
       person_id: "110147"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Thomas Barrows"
+      person_id: "104351"
+    - role: "Press Representative"
+      name: "Thomas Barrows"
+      person_id: "104351"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -190,7 +196,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -281,14 +286,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Thomas Barrows |
 | Producer | William A Brady |
-| press representative | Thomas Barrows |
 | producer | William A Brady |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Thomas Barrows |
+| press representative | Thomas Barrows |
 
 ## Orchestra
 
@@ -325,7 +331,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

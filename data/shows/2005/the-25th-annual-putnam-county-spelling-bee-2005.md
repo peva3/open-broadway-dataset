@@ -436,9 +436,24 @@ people:
     - role: "production manager"
       name: "Kai Brothers"
       person_id: "61690"
+    - role: "company manager"
+      name: "Lisa Koch Rao"
+      person_id: "68008"
     - role: "assistant stage manager"
       name: "Lisa Yuen"
       person_id: "68066"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "marketing"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Manager"
       name: "Kai Brothers"
       person_id: "61690"
@@ -451,6 +466,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Yuen"
       person_id: "68066"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "Company Manager"
+      name: "Seth Marquette"
+      person_id: "99343"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Marketing"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Dan Shaheen"
       person_id: "20746"
@@ -463,6 +505,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cathryn Basile"
       person_id: "15504"
+    - role: "Company Manager"
+      name: "Lisa Koch Rao"
+      person_id: "68008"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
   orchestra:
     - instrument: "cello"
       performer: "Amy Ralske"
@@ -1847,30 +1895,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | The TRC Company |
-| Company Manager | Lisa Koch Rao, Seth Marquette |
-| General Manager | 321 Theatrical Management |
-| General Press Representative | The Publicity Office |
-| Marketing | The Araca Group |
-| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski, Ryan Ratelle |
 | Producer | Barbara Whitman, Barrington Stage Company, David Stone, James L Nederlander, Patrick Catullo, Second Stage Theater |
-| advertising | Inc. Serino Coyne |
-| casting | Tara Rubin Casting |
-| company manager | Lisa Koch Rao |
-| marketing | The Araca Group |
-| press representative | The Publicity Office |
 | producer | Barbara Whitman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Alex Lyu Volckhausen, Cathryn Basile, Charlene Speyerer, Lisa Yuen |
+| Casting | The TRC Company |
+| Company Manager | Lisa Koch Rao, Seth Marquette |
+| General Manager | 321 Theatrical Management |
+| General Press Representative | The Publicity Office |
+| Marketing | The Araca Group |
+| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski, Ryan Ratelle |
 | Production Manager | Kai Brothers |
 | Production Stage Manager | Andrea J Testani |
 | Stage Manager | Dan Shaheen, Kelly Hance |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Lisa Yuen |
+| casting | Tara Rubin Casting |
+| company manager | Lisa Koch Rao |
+| marketing | The Araca Group |
+| press representative | The Publicity Office |
 | production manager | Kai Brothers |
 | production stage manager | "Spook" Andrea Testani |
 | stage manager | Dan Shaheen |

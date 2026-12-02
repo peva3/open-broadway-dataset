@@ -375,18 +375,66 @@ people:
       name: "The Goodman Theatre"
       person_id: "pbp-thegoodmantheatre"
   crew:
+    - role: "press associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Cynthia Kocher"
       person_id: "20211"
+    - role: "company manager"
+      name: "Denise Cooper"
+      person_id: "22954"
     - role: "production stage manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "mtc general manager"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - role: "casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
     - role: "Stage Manager"
       name: "Cynthia Kocher"
       person_id: "20211"
+    - role: "MTC General Manager"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - role: "Associate General Manager"
+      name: "Gilbert Medina"
+      person_id: "pbp-gilbertmedina"
+    - role: "MTC Business Manager"
+      name: "Jeffrey Bledsoe"
+      person_id: "pbp-jeffreybledsoe"
+    - role: "Company Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Press Associate"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Associate"
+      name: "Karalee Dawn"
+      person_id: "pbp-karaleedawn"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -618,30 +666,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | Gilbert Medina |
-| Company Manager | Denise Cooper |
-| MTC Business Manager | Jeffrey Bledsoe |
 | MTC Executive Producer | Barry Grove |
-| MTC General Manager | Harold Wolpert |
 | Original Producer | The Goodman Theatre |
-| Press Associate | Aaron Meier, Chris Boneau, Jim Byk, Karalee Dawn |
-| Press Representative | Aperture Public Relations |
 | Producer | Manhattan+Theatre+Club |
-| advertising | Inc. Spotco |
-| casting | Nancy Piccione |
-| company manager | Denise Cooper |
-| mtc general manager | Harold Wolpert |
-| press associate | Aaron Meier |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Gilbert Medina |
+| Company Manager | Denise Cooper |
+| MTC Business Manager | Jeffrey Bledsoe |
+| MTC General Manager | Harold Wolpert |
+| Press Associate | Aaron Meier, Chris Boneau, Jim Byk, Karalee Dawn |
+| Press Representative | Aperture Public Relations |
 | Production Stage Manager | Diane DiVita |
 | Stage Manager | Cynthia Kocher |
+| advertising | Inc. Spotco |
+| casting | Nancy Piccione |
+| company manager | Denise Cooper |
+| mtc general manager | Harold Wolpert |
+| press associate | Aaron Meier |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Diane DiVita |
 | stage manager | Cynthia Kocher |
 

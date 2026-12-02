@@ -78,6 +78,12 @@ people:
     - role: "Stage Manager"
       name: "Bernie Baker"
       person_id: "pbp-berniebaker"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -218,7 +224,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Patricia Krawitz, Seymour Krawitz |
 | Producer | Don Gregory, Mike Merrick |
 | producer | Mike Merrick |
 
@@ -226,6 +231,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Patricia Krawitz, Seymour Krawitz |
 | Stage Manager | Bernie Baker |
 | stage manager | Benny Baker |
 

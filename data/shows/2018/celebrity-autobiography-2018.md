@@ -158,9 +158,39 @@ people:
       name: "Rick Newman"
       person_id: "pbp-ricknewman"
   crew:
+    - role: "general manager"
+      name: "Alchemy Production Group"
+      person_id: "2346"
+    - role: "Casting"
+      name: "Kerry Barden"
+      person_id: "pbp-kerrybarden"
+    - role: "Casting"
+      name: "Barden/Schnee Casting"
+      person_id: "pbp-bardenschneecasting"
     - role: "Production Stage Manager"
       name: "Angelo Fraboni"
       person_id: "5022"
+    - role: "General Manager"
+      name: "Alchemy Production Group LLC"
+      person_id: "pbp-alchemyproductiongroupllc"
+    - role: "Company Manager"
+      name: "Lauren Tucker"
+      person_id: "pbp-laurentucker"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Lana Picciano"
+      person_id: "pbp-lanapicciano"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing Direction"
+      name: "Kristy Maple"
+      person_id: "pbp-kristymaple"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -316,23 +346,23 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
 | Associate Producer | Peter Martin, Rick Newman |
-| Casting | Barden/Schnee Casting, Kerry Barden |
-| Company Manager | Lauren Tucker |
-| General Manager | Alchemy Production Group LLC |
-| General Press Representative | Aperture Public Relations |
-| Marketing Direction | Kristy Maple |
-| Press Representative | Adrian Bryan Brown, Lana Picciano |
 | Producer | Angelo Fraboni, Carl Pasbjerg, Dayle Reyfel, EP Productions, MagicSpace Entertainment |
-| general manager | Alchemy Production Group |
 | producer | Dayle Reyfel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Casting | Barden/Schnee Casting, Kerry Barden |
+| Company Manager | Lauren Tucker |
+| General Manager | Alchemy Production Group LLC |
+| General Press Representative | Aperture Public Relations |
+| Marketing Direction | Kristy Maple |
+| Press Representative | Adrian Bryan Brown, Lana Picciano |
 | Production Stage Manager | Angelo Fraboni |
+| general manager | Alchemy Production Group |
 
 ## Orchestra
 

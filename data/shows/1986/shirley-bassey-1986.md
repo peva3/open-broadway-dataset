@@ -75,6 +75,9 @@ people:
       name: "Arthur Rubin"
       person_id: "7274"
   crew:
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "Mark Jordan"
       person_id: "74680"
@@ -84,6 +87,9 @@ people:
     - role: "Stage Manager"
       name: "Mark Jordan"
       person_id: "74680"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards"
+      person_id: "54338"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -207,16 +213,16 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Jeffrey Richards |
 | Producer | Arthur Rubin, James M Nederlander |
-| general press representative | Jeffrey Richards Associates |
 | producer | Arthur Rubin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Jeffrey Richards |
 | Stage Manager | Mark Jordan, Paul Adams |
+| general press representative | Jeffrey Richards Associates |
 | stage manager | Mark Jordan |
 
 ## Orchestra

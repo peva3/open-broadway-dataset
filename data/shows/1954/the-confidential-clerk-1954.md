@@ -125,18 +125,48 @@ people:
       name: "Henry Sherek"
       person_id: "46376"
   crew:
+    - role: "general press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "general manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
     - role: "assistant stage manager"
       name: "Stuart Vaughan"
       person_id: "101876"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "company manager"
+      name: "Thomas Bodkin"
+      person_id: "104362"
     - role: "Production Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
     - role: "Assistant Stage Manager"
       name: "Stuart Vaughan"
       person_id: "101876"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "Thomas V Bodkin"
+      person_id: "104784"
+    - role: "General Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press"
+      name: "Martin Shwartz"
+      person_id: "75364"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -275,17 +305,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Terry Fay |
-| Company Manager | Thomas V Bodkin |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Barry Hyams |
-| Press | Martin Shwartz |
 | Producer | Henry Sherek, The Producers Theatre |
-| casting | Terry Fay |
-| company manager | Thomas Bodkin |
-| general manager | Oscar E Olesen |
-| general press representative | Barry Hyams |
-| press representative | Martin Shwartz |
 | producer | The Producers Theatre |
 
 ## Stage Crew
@@ -293,8 +313,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Stuart Vaughan |
+| Casting | Terry Fay |
+| Company Manager | Thomas V Bodkin |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Barry Hyams |
+| Press | Martin Shwartz |
 | Production Stage Manager | Del Hughes |
 | assistant stage manager | Stuart Vaughan |
+| casting | Terry Fay |
+| company manager | Thomas Bodkin |
+| general manager | Oscar E Olesen |
+| general press representative | Barry Hyams |
+| press representative | Martin Shwartz |
 | production stage manager | Del Hughes |
 
 ## Orchestra

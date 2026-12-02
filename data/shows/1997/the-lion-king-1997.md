@@ -2414,12 +2414,33 @@ people:
       name: "Pam Young"
       person_id: "86605"
   crew:
+    - role: "press associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "general manager"
+      name: "Alan Levey"
+      person_id: "1865"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "assistant company manager"
+      name: "Michael Height"
+      person_id: "78759"
     - role: "production stage manager"
       name: "Ron Vodicka"
       person_id: "95704"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "stage manager"
       name: "\"Doc\" Steve Zorthian"
       person_id: "101463"
+    - role: "company manager"
+      name: "Thomas Schlenk"
+      person_id: "104743"
     - role: "assistant stage manager"
       name: "Tom Reynolds"
       person_id: "105576"
@@ -2435,6 +2456,33 @@ people:
     - role: "Stage Manager"
       name: "Steve \"Doc\" Zorthian"
       person_id: "pbp-stevedoczorthian"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Mark Brandon"
+      person_id: "74591"
+    - role: "Company Manager"
+      name: "Steven Chaikelson"
+      person_id: "101637"
+    - role: "Assistant Company Manager"
+      name: "Johanna Pfaelzer"
+      person_id: "pbp-johannapfaelzer"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Patty Onagan"
+      person_id: "pbp-pattyonagan"
+    - role: "Press Representative"
+      name: "Colleen Hughes"
+      person_id: "pbp-colleenhughes"
     - role: "Production Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
@@ -2516,12 +2564,129 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gail Luna"
       person_id: "pbp-gailluna"
+    - role: "Casting"
+      name: "ARC"
+      person_id: "pbp-arc"
     - role: "Production Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
     - role: "Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
+    - role: "General Manager"
+      name: "Alan Levey"
+      person_id: "1865"
+    - role: "General Manager"
+      name: "Anne Quart"
+      person_id: "5897"
+    - role: "General Manager"
+      name: "Thomas Schlenk"
+      person_id: "104743"
+    - role: "Company Manager"
+      name: "Thomas Schlenk"
+      person_id: "104743"
+    - role: "General Manager"
+      name: "Michael Bolgar"
+      person_id: "78479"
+    - role: "Associate General Manager"
+      name: "Michael Height"
+      person_id: "78759"
+    - role: "Assistant Company Manager"
+      name: "Michael Height"
+      person_id: "78759"
+    - role: "Associate General Manager"
+      name: "Caitlyn Thomson"
+      person_id: "pbp-caitlynthomson"
+    - role: "Associate General Manager"
+      name: "Alex Reyes"
+      person_id: "pbp-alexreyes"
+    - role: "Associate General Manager"
+      name: "Margie McGlone"
+      person_id: "pbp-margiemcglone"
+    - role: "Associate General Manager"
+      name: "Kerry McGrath"
+      person_id: "pbp-kerrymcgrath"
+    - role: "Associate General Manager"
+      name: "Carly DiFulvio Allen"
+      person_id: "pbp-carlydifulvioallen"
+    - role: "Company Manager"
+      name: "Kendra Moore"
+      person_id: "pbp-kendramoore"
+    - role: "Assistant Company Manager"
+      name: "Kendra Moore"
+      person_id: "pbp-kendramoore"
+    - role: "Company Manager"
+      name: "Christopher A. Recker"
+      person_id: "pbp-christopherarecker"
+    - role: "Associate Company Manager"
+      name: "Christopher A. Recker"
+      person_id: "pbp-christopherarecker"
+    - role: "Assistant Company Manager"
+      name: "Christopher A. Recker"
+      person_id: "pbp-christopherarecker"
+    - role: "Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "Company Manager"
+      name: "Marshall Jones"
+      person_id: "pbp-marshalljones"
+    - role: "Company Manager"
+      name: "Kathryn Frawley"
+      person_id: "62618"
+    - role: "Company Manager"
+      name: "Dave Ehle"
+      person_id: "21401"
+    - role: "Associate Company Manager"
+      name: "Andrew Hollenbeck"
+      person_id: "pbp-andrewhollenbeck"
+    - role: "Assistant Company Manager"
+      name: "Andrew Hollenbeck"
+      person_id: "pbp-andrewhollenbeck"
+    - role: "Associate Company Manager"
+      name: "Fred Hemminger"
+      person_id: "pbp-fredhemminger"
+    - role: "Assistant Company Manager"
+      name: "Fred Hemminger"
+      person_id: "pbp-fredhemminger"
+    - role: "Associate Company Manager"
+      name: "Annie Schroeder"
+      person_id: "pbp-annieschroeder"
+    - role: "Associate Company Manager"
+      name: "Heather Losey"
+      person_id: "pbp-heatherlosey"
+    - role: "Assistant Company Manager"
+      name: "Heather Losey"
+      person_id: "pbp-heatherlosey"
+    - role: "Associate Company Manager"
+      name: "Grace Murray"
+      person_id: "pbp-gracemurray"
+    - role: "Assistant Company Manager"
+      name: "Jon Farber"
+      person_id: "pbp-jonfarber"
+    - role: "Assistant Company Manager"
+      name: "Laura Eichholz"
+      person_id: "64897"
+    - role: "Assistant Company Manager"
+      name: "Vincent Pendarvis II"
+      person_id: "pbp-vincentpendarvisii"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Press Representative"
+      name: "Adriana Douzos"
+      person_id: "pbp-adrianadouzos"
+    - role: "Interactive Marketing"
+      name: "87AM"
+      person_id: "pbp-87am"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "flute/clarinet/bass clarinet"
       performer: "Bob Keller"
@@ -12295,43 +12460,43 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne, Situation Interactive |
-| Assistant Company Manager | Andrew Hollenbeck, Christopher A. Recker, Fred Hemminger, Heather Losey, Johanna Pfaelzer, Jon Farber, Kendra Moore, Laura Eichholz, Michael Height, Vincent Pendarvis II |
-| Associate Company Manager | Andrew Hollenbeck, Annie Schroeder, Christopher A. Recker, Fred Hemminger, Grace Murray, Heather Losey |
-| Associate General Manager | Alex Reyes, Caitlyn Thomson, Carly DiFulvio Allen, Kerry McGrath, Margie McGlone, Michael Height |
 | Associate Music Producer | Robert Elhai |
 | Associate Producer | Anne Quart, Aubrey Lynch II, Donald B. Frantz, Ken Denison, Michele Steckler, Pam Young, Todd Lacy |
-| Casting | ARC, Jay Binder, Mark Brandon |
 | Co-Producer | Anne Quart |
-| Company Manager | Christopher A. Recker, Dave Ehle, Kathryn Frawley, Kendra Moore, Marshall Jones, Sammy Ledbetter, Steven Chaikelson, Thomas Schlenk |
 | Executive Music Producer | Chris Montan |
-| General Manager | Alan Levey, Anne Quart, Michael Bolgar, Thomas Schlenk |
-| General Press Representative | Aperture Public Relations |
-| Interactive Marketing | 87AM, Situation Interactive |
-| Press Associate | Christine Olver |
-| Press Representative | Adriana Douzos, Chris Boneau, Colleen Hughes, Jackie Green, Patty Onagan |
 | Producer | Disney Theatrical Productions |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Michael Height |
 | associate music producer | Robert Elhai |
 | associate producer | Pam Young |
-| casting | Jay Binder |
-| company manager | Thomas Schlenk |
 | executive music producer | Chris Montan |
-| general manager | Alan Levey |
 | music producer | Mark Mancina |
-| press associate | Aaron Meier |
-| press representative | Boneau  Bryan Brown |
 | producer | Disney Theatrical Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne, Situation Interactive |
+| Assistant Company Manager | Andrew Hollenbeck, Christopher A. Recker, Fred Hemminger, Heather Losey, Johanna Pfaelzer, Jon Farber, Kendra Moore, Laura Eichholz, Michael Height, Vincent Pendarvis II |
 | Assistant Stage Manager | Amy McCraney, Arabella Powell, Ellen M. Lavaia, Ellen Mezzera, Gail Luna, Kenneth J McGee, Kristin Newhouse, Lucy Kennedy, Theron Alexander, Tom Reynolds, Victoria Epstein |
+| Associate Company Manager | Andrew Hollenbeck, Annie Schroeder, Christopher A. Recker, Fred Hemminger, Grace Murray, Heather Losey |
+| Associate General Manager | Alex Reyes, Caitlyn Thomson, Carly DiFulvio Allen, Kerry McGrath, Margie McGlone, Michael Height |
+| Casting | ARC, Jay Binder, Mark Brandon |
+| Company Manager | Christopher A. Recker, Dave Ehle, Kathryn Frawley, Kendra Moore, Marshall Jones, Sammy Ledbetter, Steven Chaikelson, Thomas Schlenk |
+| General Manager | Alan Levey, Anne Quart, Michael Bolgar, Thomas Schlenk |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | 87AM, Situation Interactive |
+| Press Associate | Christine Olver |
+| Press Representative | Adriana Douzos, Chris Boneau, Colleen Hughes, Jackie Green, Patty Onagan |
 | Production Stage Manager | Antonia Gianino, Elizabeth Burgess, Jeff Lee, Jimmie Lee Smith, Kathleen E Purvis, Lisa Dawn Cave, Ron Vodicka, Sherry Cohen, Theresa Bailey |
 | Stage Manager | Antonia Gianino, Arabella Powell, Beverly Jenkins, Carmen Abrazado, Elizabeth Burgess, Jimmie Lee Smith, Mahlon Kruse, Narda Alcorn, Ron Vodicka, Sherry Cohen, Steve "Doc" Zorthian, Tom Reynolds, Victoria Epstein |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Michael Height |
 | assistant stage manager | Tom Reynolds |
+| casting | Jay Binder |
+| company manager | Thomas Schlenk |
+| general manager | Alan Levey |
+| press associate | Aaron Meier |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Ron Vodicka |
 | stage manager | "Doc" Steve Zorthian |
 

@@ -686,6 +686,15 @@ people:
     - role: "stage manager"
       name: "Dennis Murray"
       person_id: "23058"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "company manager"
+      name: "Manning Gurian"
+      person_id: "71876"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "assistant stage manager"
       name: "Wayne Brown"
       person_id: "109589"
@@ -698,9 +707,21 @@ people:
     - role: "Stage Manager"
       name: "Dennis Murray"
       person_id: "23058"
+    - role: "Company Manager"
+      name: "Manning Gurian"
+      person_id: "71876"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
     - role: "Assistant Stage Manager"
       name: "Wayne Brown"
       person_id: "109589"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1084,22 +1105,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| Company Manager | Manning Gurian |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Harry Rigby, Michael Grace, Stanley Gilkey |
-| advertising | Fred Golden |
-| company manager | Manning Gurian |
-| press representative | Sol Jacobson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Wayne Brown |
+| Company Manager | Manning Gurian |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Arthur Barkow |
 | Stage Manager | Dennis Murray, Perry Bruskin |
+| advertising | Fred Golden |
 | assistant stage manager | Wayne Brown |
+| company manager | Manning Gurian |
+| press representative | Sol Jacobson |
 | production stage manager | Arthur Barkow |
 | stage manager | Dennis Murray |
 

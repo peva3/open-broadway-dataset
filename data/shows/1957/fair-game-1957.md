@@ -171,6 +171,9 @@ people:
       name: "Joseph M Hyman"
       person_id: "59794"
   crew:
+    - role: "press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
     - role: "production stage manager"
       name: "Sterling Mace"
       person_id: "101455"
@@ -183,6 +186,15 @@ people:
     - role: "Stage Manager"
       name: "Paul Marin"
       person_id: "87811"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -321,18 +333,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Al Goldin |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | Joseph M Hyman |
-| press representative | Irvin Dorfman |
 | producer | Joseph M Hyman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Al Goldin |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Production Stage Manager | Sterling Mace |
 | Stage Manager | Martha Handley, Paul Marin |
+| press representative | Irvin Dorfman |
 | production stage manager | Sterling Mace |
 
 ## Orchestra

@@ -195,18 +195,30 @@ people:
       name: "Sam H Harris"
       person_id: "98098"
   crew:
+    - role: "general press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
     - role: "stage manager"
       name: "Joseph Holicky"
       person_id: "59674"
     - role: "assistant stage manager"
       name: "Matthew Crowley"
       person_id: "76676"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
     - role: "Stage Manager"
       name: "Joseph M Holicky"
       person_id: "59793"
     - role: "Assistant Stage Manager"
       name: "Matthew Crowley"
       person_id: "76676"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "General Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -347,11 +359,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Morris Jacobs |
-| General Press Representative | John Peter Toohey |
 | Producer | Sam H Harris |
-| general manager | Morris Jacobs |
-| general press representative | John Peter Toohey |
 | producer | Sam H Harris |
 
 ## Stage Crew
@@ -359,8 +367,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Matthew Crowley |
+| General Manager | Morris Jacobs |
+| General Press Representative | John Peter Toohey |
 | Stage Manager | Joseph M Holicky |
 | assistant stage manager | Matthew Crowley |
+| general manager | Morris Jacobs |
+| general press representative | John Peter Toohey |
 | stage manager | Joseph Holicky |
 
 ## Orchestra

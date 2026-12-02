@@ -181,9 +181,21 @@ people:
       name: "Oscar Serlin"
       person_id: "86268"
   crew:
+    - role: "advertising"
+      name: "Clifford Strohl Assoc"
+      person_id: "19120"
+    - role: "press representative"
+      name: "Harry Forwood"
+      person_id: "43970"
     - role: "assistant stage manager"
       name: "John Armstrong"
       person_id: "56787"
+    - role: "general manager"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "press assistant"
+      name: "Raymond Ericson"
+      person_id: "91701"
     - role: "stage manager"
       name: "Windsor Lewis"
       person_id: "111919"
@@ -193,6 +205,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Armstrong"
       person_id: "56787"
+    - role: "General Manager"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "Press Representative"
+      name: "Harry Forwood"
+      person_id: "43970"
+    - role: "Press Assistant"
+      name: "Raymond Ericson"
+      person_id: "91701"
+    - role: "Advertising"
+      name: "Clifford Strohl Associates"
+      person_id: "pbp-cliffordstrohlassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -414,24 +438,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Clifford Strohl Associates |
-| General Manager | John Tuerk |
-| Press Assistant | Raymond Ericson |
-| Press Representative | Harry Forwood |
 | Producer | Oscar Serlin |
-| advertising | Clifford Strohl Assoc |
-| general manager | John Tuerk |
-| press assistant | Raymond Ericson |
-| press representative | Harry Forwood |
 | producer | Oscar Serlin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Clifford Strohl Associates |
 | Assistant Stage Manager | John Armstrong |
+| General Manager | John Tuerk |
+| Press Assistant | Raymond Ericson |
+| Press Representative | Harry Forwood |
 | Stage Manager | Windsor Lewis |
+| advertising | Clifford Strohl Assoc |
 | assistant stage manager | John Armstrong |
+| general manager | John Tuerk |
+| press assistant | Raymond Ericson |
+| press representative | Harry Forwood |
 | stage manager | Windsor Lewis |
 
 ## Orchestra

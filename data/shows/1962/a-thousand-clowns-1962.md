@@ -151,12 +151,18 @@ people:
       name: "Arthur Cantor"
       person_id: "6901"
   crew:
+    - role: "company manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
     - role: "production stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
     - role: "stage manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "press representative"
+      name: "Violet Welles"
+      person_id: "107733"
     - role: "Production Stage Manager"
       name: "Porter Van Zandt"
       person_id: "90351"
@@ -166,6 +172,21 @@ people:
     - role: "Stage Manager"
       name: "Richard Mulligan"
       person_id: "92997"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Press Representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
+    - role: "Press Representative"
+      name: "Tony Geiss"
+      person_id: "105893"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -369,20 +390,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Ira Bernstein |
-| General Manager | Joseph Harris |
-| Press Representative | Gertrude Kirschner, Tony Geiss, Violet Welles |
 | Producer | Arthur Cantor, Fred Coe |
-| company manager | Ira Bernstein |
-| press representative | Violet Welles |
 | producer | Fred Coe |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ira Bernstein |
+| General Manager | Joseph Harris |
+| Press Representative | Gertrude Kirschner, Tony Geiss, Violet Welles |
 | Production Stage Manager | Porter Van Zandt |
 | Stage Manager | Richard Mulligan, Tom Porter |
+| company manager | Ira Bernstein |
+| press representative | Violet Welles |
 | production stage manager | Porter Van Zandt |
 | stage manager | Tom Porter |
 

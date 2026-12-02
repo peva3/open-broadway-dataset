@@ -200,9 +200,27 @@ people:
     - role: "stage manager"
       name: "Henri Caubisens"
       person_id: "45897"
+    - role: "general manager"
+      name: "Manning Gurian"
+      person_id: "71876"
+    - role: "company manager"
+      name: "Morry Efron"
+      person_id: "81900"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Stage Manager"
       name: "Henri Caubisens"
       person_id: "45897"
+    - role: "General Manager"
+      name: "Manning Gurian"
+      person_id: "71876"
+    - role: "Company Manager"
+      name: "Morry Efron"
+      person_id: "81900"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -418,20 +436,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Morry Efron |
-| General Manager | Manning Gurian |
-| Press Representative | Sol Jacobson |
 | Producer | Margo Jones |
-| company manager | Morry Efron |
-| general manager | Manning Gurian |
-| press representative | Sol Jacobson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Morry Efron |
+| General Manager | Manning Gurian |
+| Press Representative | Sol Jacobson |
 | Stage Manager | Henri Caubisens |
 | assistant stage manager | Dan Levin |
+| company manager | Morry Efron |
+| general manager | Manning Gurian |
+| press representative | Sol Jacobson |
 | stage manager | Henri Caubisens |
 
 ## Orchestra

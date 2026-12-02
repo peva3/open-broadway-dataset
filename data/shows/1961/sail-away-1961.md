@@ -466,12 +466,27 @@ people:
       name: "Bonard Productions"
       person_id: "12371"
   crew:
+    - role: "press"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "stage manager"
       name: "Joe Dooley"
       person_id: "56300"
     - role: "Stage Manager"
       name: "Joseph Dooley"
       person_id: "59549"
+    - role: "General Manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Company Manager"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -696,11 +711,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Richard Seader |
-| General Manager | Morton Gottlieb |
-| Press Representative | Ben Washer, Frank Goodman |
 | Producer | Bonard Productions |
-| press | Ben Washer |
 | producer | Bonard Productions |
 | producer (in association with) | Charles Russell |
 
@@ -708,7 +719,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Seader |
+| General Manager | Morton Gottlieb |
+| Press Representative | Ben Washer, Frank Goodman |
 | Stage Manager | Joseph Dooley |
+| press | Ben Washer |
 | stage manager | Joe Dooley |
 
 ## Orchestra

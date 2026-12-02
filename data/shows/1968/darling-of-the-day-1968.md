@@ -526,12 +526,24 @@ people:
       name: "Joel Schenker"
       person_id: "56611"
   crew:
+    - role: "press representative"
+      name: "Arthur Solomon"
+      person_id: "7311"
     - role: "stage manager"
       name: "Michael Sinclair"
       person_id: "79182"
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "company manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "casting consultant"
+      name: "Ruth Kramer"
+      person_id: "97259"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -541,6 +553,18 @@ people:
     - role: "Stage Manager"
       name: "Phil King"
       person_id: "89588"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Arthur Solomon"
+      person_id: "7311"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -777,22 +801,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Ralph Roseman |
-| General Manager | Victor Samrock |
-| Press Representative | Arthur Cantor, Arthur Solomon |
 | Producer | Joel Schenker, The Theatre Guild |
-| casting consultant | Ruth Kramer |
-| company manager | Ralph Roseman |
-| general manager | Victor Samrock |
-| press representative | Arthur Solomon |
 | producer | Joel Schenker |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ralph Roseman |
+| General Manager | Victor Samrock |
+| Press Representative | Arthur Cantor, Arthur Solomon |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Michael Sinclair, Phil King |
+| casting consultant | Ruth Kramer |
+| company manager | Ralph Roseman |
+| general manager | Victor Samrock |
+| press representative | Arthur Solomon |
 | production stage manager | Phil Friedman |
 | stage manager | Michael Sinclair |
 

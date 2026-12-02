@@ -234,12 +234,30 @@ people:
     - role: "production stage manager"
       name: "Charles M. Turner III"
       person_id: "16671"
+    - role: "company manager"
+      name: "Cheryl Dennis"
+      person_id: "17497"
+    - role: "press representative"
+      name: "Don Summa"
+      person_id: "24116"
     - role: "production manager"
       name: "Gene O'Donovan"
       person_id: "38003"
     - role: "properties artisan"
       name: "Kathy Fabian"
       person_id: "62715"
+    - role: "manhattan ensemble theater general manager"
+      name: "Laura K von"
+      person_id: "64943"
+    - role: "advertising & marketing"
+      name: "Manhattan Ensemble Theatre"
+      person_id: "71862"
+    - role: "manhattan ensemble theater marketing associate"
+      name: "Perrie Samotin"
+      person_id: "88920"
+    - role: "manhattan ensemble theater business manager"
+      name: "Sara S Sahin"
+      person_id: "98659"
     - role: "wardrobe supervisor"
       name: "Trevor McGinness"
       person_id: "106144"
@@ -252,6 +270,39 @@ people:
     - role: "Production Stage Manager"
       name: "Charles M. Turner III"
       person_id: "16671"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "MET General Manager"
+      name: "Laura K. von Holt"
+      person_id: "pbp-laurakvonholt"
+    - role: "MET Business Manager"
+      name: "Sara S Sahin"
+      person_id: "98659"
+    - role: "Company Manager"
+      name: "Cheryl Dennis"
+      person_id: "17497"
+    - role: "Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Carrie Friedman"
+      person_id: "pbp-carriefriedman"
+    - role: "Advertising & Marketing"
+      name: "Manhattan Ensemble Theater"
+      person_id: "pbp-manhattanensembletheater"
+    - role: "MET Marketing Associate"
+      name: "Perrie Samotin"
+      person_id: "88920"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -811,24 +862,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Manhattan Ensemble Theater |
 | Associate Producer | Dede Harris, James E. Sparnon, Lynne Peyser, Morton Swinsky, Ruth Hendel, Sandra Garner, Sharon Karmazin, Stephen Herman, Zev Guber |
-| Company Manager | Cheryl Dennis |
-| General Manager | Roy Gabay |
-| MET Business Manager | Sara S Sahin |
-| MET General Manager | Laura K. von Holt |
-| MET Marketing Associate | Perrie Samotin |
 | MET Producer | David Fishelson |
 | Original Producer | Shakespeare &amp; Company |
-| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg &amp; Associates, Rick Miramontez, Tom D'Ambrosio |
 | Producer | Cheryl Milstein, Cindy Benjamin, David Steiner, Jerome L. Stern, Jerry Benjamin, Manhattan Ensemble Theater, Philip Milstein, Randall L Wreghitt, Roy Gabay, Sylvia Steiner |
-| advertising & marketing | Manhattan Ensemble Theatre |
 | associate producer | Morton Swinsky |
-| company manager | Cheryl Dennis |
-| manhattan ensemble theater business manager | Sara S Sahin |
-| manhattan ensemble theater general manager | Laura K von |
-| manhattan ensemble theater marketing associate | Perrie Samotin |
-| press representative | Don Summa |
 | producer | Randall L Wreghitt |
 | producer (original producer) | Shakespeare  Company |
 
@@ -836,9 +874,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Manhattan Ensemble Theater |
+| Company Manager | Cheryl Dennis |
+| General Manager | Roy Gabay |
+| MET Business Manager | Sara S Sahin |
+| MET General Manager | Laura K. von Holt |
+| MET Marketing Associate | Perrie Samotin |
+| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg &amp; Associates, Rick Miramontez, Tom D'Ambrosio |
 | Production Stage Manager | Charles M. Turner III |
 | Properties Artisan | Kathy FabianPropstar |
 | Wardrobe Supervisor | Trevor McGinness |
+| advertising & marketing | Manhattan Ensemble Theatre |
+| company manager | Cheryl Dennis |
+| manhattan ensemble theater business manager | Sara S Sahin |
+| manhattan ensemble theater general manager | Laura K von |
+| manhattan ensemble theater marketing associate | Perrie Samotin |
+| press representative | Don Summa |
 | production manager | Gene O'Donovan |
 | production stage manager | Charles M. Turner III |
 | properties artisan | Kathy Fabian |

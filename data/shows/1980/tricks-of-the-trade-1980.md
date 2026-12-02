@@ -145,15 +145,54 @@ people:
     - role: "stage manager"
       name: "Carlos Gorbea"
       person_id: "14511"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "casting consultant"
+      name: "Lynn Kressel"
+      person_id: "70446"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "general manager"
+      name: "Paul Libin"
+      person_id: "87782"
+    - role: "company manager"
+      name: "Sally Campbell"
+      person_id: "97899"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
     - role: "Stage Manager"
       name: "Carlos Gorbea"
       person_id: "14511"
+    - role: "Casting Consultant"
+      name: "Lynn Kressel"
+      person_id: "70446"
+    - role: "General Manager"
+      name: "Paul Libin"
+      person_id: "87782"
+    - role: "Company Manager"
+      name: "Sally Campbell Morse"
+      person_id: "97900"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -288,20 +327,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner |
-| Casting Consultant | Lynn Kressel |
-| Company Manager | Sally Campbell Morse |
-| General Manager | Paul Libin |
-| General Press Representative | Merle Debuskey |
 | Original Producer | C. B. |
-| Press Representative | Leo Stern |
 | Producer | Gilbert Cates |
-| advertising | Jon Wilner |
-| casting consultant | Lynn Kressel |
-| company manager | Sally Campbell |
-| general manager | Paul Libin |
-| general press representative | Merle Debuskey |
-| press representative | Leo Stern |
 | producer | Gilbert Cates |
 | producer (in association with) | Matthew Alexander |
 
@@ -309,8 +336,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Casting Consultant | Lynn Kressel |
+| Company Manager | Sally Campbell Morse |
+| General Manager | Paul Libin |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Carlos Gorbea |
+| advertising | Jon Wilner |
+| casting consultant | Lynn Kressel |
+| company manager | Sally Campbell |
+| general manager | Paul Libin |
+| general press representative | Merle Debuskey |
+| press representative | Leo Stern |
 | production stage manager | Martin Gold |
 | stage manager | Carlos Gorbea |
 

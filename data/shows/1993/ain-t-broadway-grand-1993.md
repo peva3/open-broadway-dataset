@@ -650,15 +650,36 @@ people:
       name: "Arthur Rubin"
       person_id: "7274"
   crew:
+    - role: "press"
+      name: "Fred Nathan"
+      person_id: "36567"
+    - role: "casting"
+      name: "Gayle Kenerson"
+      person_id: "37845"
     - role: "stage manager"
       name: "John Actman"
       person_id: "56735"
+    - role: "general manager"
+      name: "Peter H Russell"
+      person_id: "89199"
     - role: "Production Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
     - role: "Stage Manager"
       name: "John Actman"
       person_id: "56735"
+    - role: "Casting"
+      name: "Gayle Kenerson"
+      person_id: "37845"
+    - role: "General Manager"
+      name: "Peter H Russell"
+      person_id: "89199"
+    - role: "Press Representative"
+      name: "Fred Nathan"
+      person_id: "36567"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra:
     - instrument: "Bass"
       performer: "Raymond Kilday"
@@ -969,22 +990,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Casting | Gayle Kenerson |
-| General Manager | Peter H Russell |
-| Press Representative | Fred Nathan |
 | Producer | Arthur Rubin |
-| casting | Gayle Kenerson |
-| general manager | Peter H Russell |
-| press | Fred Nathan |
 | producer | Arthur Rubin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Gayle Kenerson |
+| General Manager | Peter H Russell |
+| Press Representative | Fred Nathan |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | John Actman |
+| casting | Gayle Kenerson |
+| general manager | Peter H Russell |
+| press | Fred Nathan |
 | stage manager | John Actman |
 
 ## Orchestra

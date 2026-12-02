@@ -175,12 +175,36 @@ people:
     - role: "production stage manager"
       name: "Howard Whitfield"
       person_id: "47567"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "general manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Production Stage Manager"
       name: "Howard Whitfield"
       person_id: "47567"
     - role: "Assistant Stage Manager"
       name: "Edward Royce"
       person_id: "28261"
+    - role: "General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "Helen Hoerle"
+      person_id: "45288"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -368,22 +392,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| General Manager | Richard Horner |
-| Press Representative | Helen Hoerle, Lewis Harmon, Sol Jacobson |
 | Producer | Barbara Wolferman, James Hammerstein |
-| advertising | Lawrence Weiner And Associates |
-| general manager | Richard Horner |
-| press representative | Sol Jacobson |
 | producer | Barbara Wolferman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Edward Royce |
+| General Manager | Richard Horner |
+| Press Representative | Helen Hoerle, Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Howard Whitfield |
+| advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Edward Royce |
+| general manager | Richard Horner |
+| press representative | Sol Jacobson |
 | production stage manager | Howard Whitfield |
 
 ## Orchestra

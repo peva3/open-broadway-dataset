@@ -430,6 +430,15 @@ people:
       name: "Zachary Baer"
       person_id: "pbp-zacharybaer"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "Casting"
+      name: "Karyn Casl"
+      person_id: "pbp-karyncasl"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -442,6 +451,45 @@ people:
     - role: "Production Props Supervisor"
       name: "Denise J. Grillo"
       person_id: "pbp-denisejgrillo"
+    - role: "General Manager"
+      name: "Wagner Johnson Productions"
+      person_id: "pbp-wagnerjohnsonproductions"
+    - role: "General Manager"
+      name: "Dylan Glen"
+      person_id: "pbp-dylanglen"
+    - role: "Associate General Manager"
+      name: "Allison Kupfer"
+      person_id: "pbp-allisonkupfer"
+    - role: "Company Manager"
+      name: "Chandler Jez"
+      person_id: "pbp-chandlerjez"
+    - role: "Assistant Company Manager"
+      name: "Dillon Burke"
+      person_id: "pbp-dillonburke"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Nina Chae-Gordon"
+      person_id: "pbp-ninachaegordon"
+    - role: "Press Representative"
+      name: "Alex Hudome"
+      person_id: "pbp-alexhudome"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -799,25 +847,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Dillon Burke |
-| Associate General Manager | Allison Kupfer |
-| Casting | Bernard Telsey, Karyn Casl, The Telsey Office |
 | Co-Producer | Al Nocciolino, Art Koski, Bellanca Smigel Rutter, Bruce Robert Harris, Cohen-Gutterman Productions, Craig Balsam, Gulfstream Pictures, Hot Asphalt Productions, Imaginespace, James L Nederlander, Jane Bergère/Scott Mauro, Jim Kierstead, Joan Rechnitz, John Gore Organization, John Voege, Jon B Platt, Jonathan Demar, Ken Levitan, Kyle Valentine, Linda Bernstein Rubin, Lloyd Tichio Productions, Matthew &amp; Joseph Deitch, Melissa Chamberlain &amp; Michael McCartney, Mickey Liddell &amp; Pete Shilaimon, No Guarantees Productions, Palitz Wiesenfeld Productions, Scott &amp; Grace Shickler, Stella La Rue, Stephanie P McClelland, Steven Toll &amp; Randy Jones Toll, Susan R. Rose, The Araca Group, The Cohn Sisters, The Shubert Organization, Willette Murphy Klausner, Winkler &amp; Smalberg, ZL Productions, deRoy &amp; Trezza |
-| Company Manager | Chandler Jez |
-| Digital Marketing | SINE Digital |
 | Executive Producer | Zachary Baer |
-| General Manager | Dylan Glen, Wagner Johnson Productions |
-| General Press Representative | Polk &amp; Co. |
-| Marketing | AKA |
-| Press Representative | Alex Hudome, Colgan McNeil, Matt Polk, Nina Chae-Gordon |
 | Producer | Jillian Robbins, John Johnson, Patrick Catullo, Sue Wagner, Warner Brothers Theatre Ventures |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Dillon Burke |
 | Assistant Stage Manager | Amy Ramsdell |
+| Associate General Manager | Allison Kupfer |
+| Casting | Bernard Telsey, Karyn Casl, The Telsey Office |
+| Company Manager | Chandler Jez |
+| Digital Marketing | SINE Digital |
+| General Manager | Dylan Glen, Wagner Johnson Productions |
+| General Press Representative | Polk &amp; Co. |
+| Marketing | AKA |
+| Press Representative | Alex Hudome, Colgan McNeil, Matt Polk, Nina Chae-Gordon |
 | Production Manager | Juniper Street Productions |
 | Production Props Supervisor | Denise J. Grillo |
 | Production Stage Manager | Barclay Stiff |

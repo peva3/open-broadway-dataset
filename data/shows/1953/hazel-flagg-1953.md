@@ -668,15 +668,48 @@ people:
     - role: "stage manager"
       name: "Freddie Nay"
       person_id: "36758"
+    - role: "press assistant"
+      name: "Harriette Gelb"
+      person_id: "43628"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "company manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "general manager"
+      name: "Rose Goldstein"
+      person_id: "96117"
     - role: "Production Stage Manager"
       name: "Neil C Hartley"
       person_id: "84107"
     - role: "Stage Manager"
       name: "Fred Nay"
       person_id: "36568"
+    - role: "General Manager"
+      name: "Rose Goldstein"
+      person_id: "96117"
+    - role: "Company Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Assistant"
+      name: "Harriette Gelb"
+      person_id: "43628"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -964,17 +997,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Company Manager | Michael Goldreyer |
-| General Manager | Rose Goldstein |
-| Press Assistant | Harriette Gelb |
-| Press Representative | Arthur Cantor, John L Toohey |
 | Producer | Jule Styne |
-| advertising | Lawrence Weiner |
-| company manager | Michael Goldreyer |
-| general manager | Rose Goldstein |
-| press assistant | Harriette Gelb |
-| press representative | John L Toohey |
 | producer | Jule Styne |
 | producer (in association with) | Anthony B Farrell |
 
@@ -982,8 +1005,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Manager | Michael Goldreyer |
+| General Manager | Rose Goldstein |
+| Press Assistant | Harriette Gelb |
+| Press Representative | Arthur Cantor, John L Toohey |
 | Production Stage Manager | Neil C Hartley |
 | Stage Manager | Fred Nay |
+| advertising | Lawrence Weiner |
+| company manager | Michael Goldreyer |
+| general manager | Rose Goldstein |
+| press assistant | Harriette Gelb |
+| press representative | John L Toohey |
 | production stage manager | Neil Hartley |
 | stage manager | Freddie Nay |
 

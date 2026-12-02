@@ -110,9 +110,18 @@ people:
       name: "Peter Kapp"
       person_id: "pbp-peterkapp"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Barbara McGurn"
+      person_id: "8317"
     - role: "production manager"
       name: "Chip Quigley"
       person_id: "17639"
+    - role: "advertising"
+      name: "Lintas Worldwide"
+      person_id: "67888"
     - role: "production stage manager"
       name: "Sam Ellis"
       person_id: "98076"
@@ -122,6 +131,18 @@ people:
     - role: "Production Stage Manager"
       name: "Sam Ellis"
       person_id: "98076"
+    - role: "General Manager"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Press Representative"
+      name: "Barbara McGurn"
+      person_id: "8317"
+    - role: "Press Representative"
+      name: "Donald Smith Promotions, Inc."
+      person_id: "pbp-donaldsmithpromotionsinc"
+    - role: "Advertising"
+      name: "Lintas Worldwide"
+      person_id: "67888"
   orchestra:
     - instrument: "bass"
       performer: "David Finck"
@@ -342,23 +363,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lintas Worldwide |
 | Associate Producer | Jonathan Scharer, Peter Kapp |
-| General Manager | David, Strong, Warner, Inc. |
-| Press Representative | Barbara McGurn, Donald Smith Promotions, Inc. |
 | Producer | Ron Delsener |
-| advertising | Lintas Worldwide |
 | associate producer | Jonathan Scharer |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Barbara McGurn |
 | producer | Ron Delsener |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lintas Worldwide |
+| General Manager | David, Strong, Warner, Inc. |
+| Press Representative | Barbara McGurn, Donald Smith Promotions, Inc. |
 | Production Manager | Chip Quigley |
 | Production Stage Manager | Sam Ellis |
+| advertising | Lintas Worldwide |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Barbara McGurn |
 | production manager | Chip Quigley |
 | production stage manager | Sam Ellis |
 

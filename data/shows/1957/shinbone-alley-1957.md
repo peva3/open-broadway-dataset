@@ -548,9 +548,21 @@ people:
       name: "Peter Lawrence"
       person_id: "89290"
   crew:
+    - role: "general manager"
+      name: "Elias Goldin"
+      person_id: "29311"
+    - role: "press representative"
+      name: "George Ross"
+      person_id: "39330"
     - role: "stage manager"
       name: "Gilbert Cates"
       person_id: "40460"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "press associate"
+      name: "Madi Blitzstein"
+      person_id: "71472"
     - role: "production stage manager"
       name: "Morty Halpern"
       person_id: "81961"
@@ -563,6 +575,18 @@ people:
     - role: "Stage Manager"
       name: "Gilbert Cates"
       person_id: "40460"
+    - role: "General Manager"
+      name: "Elias Goldin"
+      person_id: "29311"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Press Associate"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -791,23 +815,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| General Manager | Elias Goldin |
-| Press Associate | Madelin Blitzstein |
-| Press Representative | George Ross |
 | Producer | Peter Lawrence |
-| advertising | Ingram Ash |
-| general manager | Elias Goldin |
-| press associate | Madi Blitzstein |
-| press representative | George Ross |
 | producer | "i" Peter Lawrence |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| General Manager | Elias Goldin |
+| Press Associate | Madelin Blitzstein |
+| Press Representative | George Ross |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Gilbert Cates, Julian Barry |
+| advertising | Ingram Ash |
+| general manager | Elias Goldin |
+| press associate | Madi Blitzstein |
+| press representative | George Ross |
 | production stage manager | Morty Halpern |
 | stage manager | Gilbert Cates |
 

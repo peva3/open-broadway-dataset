@@ -263,9 +263,24 @@ people:
       name: "Center Theatre Group"
       person_id: "pbp-centertheatregroup"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "press representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "press associate"
+      name: "\"i\" Bruce Cohen"
+      person_id: "13144"
     - role: "stage manager"
       name: "Jonathan Barlow Lee"
       person_id: "59095"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "company manager"
+      name: "Lilli Afan"
+      person_id: "67259"
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
@@ -281,12 +296,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Kendall"
       person_id: "92873"
+    - role: "Special Casting"
+      name: "TNI Casting"
+      person_id: "102898"
+    - role: "Special Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Special Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Company Manager"
+      name: "Lilli Afan"
+      person_id: "67259"
+    - role: "Press Associate"
+      name: "Jim Baldassare"
+      person_id: "55435"
+    - role: "Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Press Associate"
+      name: "Bruce Cohen"
+      person_id: "pbp-brucecohen"
+    - role: "Press Associate"
+      name: "Leslie Anderson"
+      person_id: "66641"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "Production Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
     - role: "Stage Manager"
       name: "Judith Binus"
       person_id: "60673"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -617,22 +668,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Fred Golden |
 | Associate Producer | Kenneth S Brecher, William P Wingate |
-| Company Manager | Lilli Afan |
-| General Manager | Jose Véga |
 | Original Producer | Center Theatre Group |
-| Press Associate | Bruce Cohen, Jim Baldassare, Leslie Anderson |
-| Press Representative | Bill Evans, Howard Atlee |
 | Producer | Dasha Epstein, Emanuel Azenberg, Ron Dante, The Shubert Organization |
-| Special Casting | Barry Moss, Julie Hughes, TNI Casting |
-| advertising | Ash  LeDonne |
 | assistant to the producer | Leslie Butler |
 | associate producer | William P Wingate |
-| company manager | Lilli Afan |
-| general manager | Jose Véga |
-| press associate | "i" Bruce Cohen |
-| press representative | Bill Evans |
 | producer | Dasha Epstein |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -640,10 +680,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Fred Golden |
 | Assistant Stage Manager | Richard Kendall |
+| Company Manager | Lilli Afan |
+| General Manager | Jose Véga |
+| Press Associate | Bruce Cohen, Jim Baldassare, Leslie Anderson |
+| Press Representative | Bill Evans, Howard Atlee |
 | Production Stage Manager | Frank Marino, Mark Wright |
+| Special Casting | Barry Moss, Julie Hughes, TNI Casting |
 | Stage Manager | Jonathan Barlow Lee, Judith Binus |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Richard Kendall |
+| company manager | Lilli Afan |
+| general manager | Jose Véga |
+| press associate | "i" Bruce Cohen |
+| press representative | Bill Evans |
 | production stage manager | Mark Wright |
 | stage manager | Jonathan Barlow Lee |
 

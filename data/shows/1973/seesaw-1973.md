@@ -567,12 +567,24 @@ people:
       name: "Lorin E Price"
       person_id: "68667"
   crew:
+    - role: "press representative"
+      name: "Dick Williams"
+      person_id: "23544"
     - role: "assistant stage manager"
       name: "Gerry O'Hara"
       person_id: "40121"
     - role: "stage manager"
       name: "Marc B Weiss"
       person_id: "71979"
+    - role: "company manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "general manager"
+      name: "Phil Adler"
+      person_id: "89545"
     - role: "production stage manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -588,6 +600,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gerry O'Hara"
       person_id: "40121"
+    - role: "General Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Company Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Press Representative"
+      name: "Bill Doll &amp; Company, Inc."
+      person_id: "pbp-billdollampcompanyinc"
+    - role: "Press Representative"
+      name: "Dick Williams"
+      person_id: "23544"
+    - role: "Press Representative"
+      name: "Virginia Holden"
+      person_id: "107902"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
     - role: "Stage Manager"
       name: "Marc B Weiss"
       person_id: "71979"
@@ -1096,25 +1129,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
-| Company Manager | Max Allentuck |
-| General Manager | Philip Adler |
-| Press Representative | Bill Doll &amp; Company, Inc., Dick Williams, Virginia Holden |
 | Producer | George M. Steinbrenner III, James M Nederlander, Joseph Kipness, Lawrence Kasha, Lorin E Price |
-| advertising | Mike Mones |
-| company manager | Max Allentuck |
-| general manager | Phil Adler |
-| press representative | Dick Williams |
 | producer | Lorin E Price |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
 | Assistant Stage Manager | Gerry O'Hara |
+| Company Manager | Max Allentuck |
+| General Manager | Philip Adler |
+| Press Representative | Bill Doll &amp; Company, Inc., Dick Williams, Virginia Holden |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Marc B Weiss, Nicholas Russiyan, Tony Manzi |
+| advertising | Mike Mones |
 | assistant stage manager | Gerry O'Hara |
+| company manager | Max Allentuck |
+| general manager | Phil Adler |
+| press representative | Dick Williams |
 | production stage manager | Robert L Borod |
 | stage manager | Marc B Weiss |
 

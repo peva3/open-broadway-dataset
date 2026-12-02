@@ -867,12 +867,24 @@ people:
       name: "Moss Hart"
       person_id: "81986"
   crew:
+    - role: "press assistant"
+      name: "Arthur Cantor"
+      person_id: "6901"
     - role: "production stage manager"
       name: "Don Hershey"
       person_id: "23990"
     - role: "stage manager"
       name: "Francis Spencer"
       person_id: "35084"
+    - role: "company manager"
+      name: "Milton Baron"
+      person_id: "80052"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Don Hershey"
       person_id: "23990"
@@ -882,6 +894,21 @@ people:
     - role: "Stage Manager"
       name: "Francis Spencer"
       person_id: "35084"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Milton Baron"
+      person_id: "80052"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Assistant"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Assistant"
+      name: "Arthur Cantor"
+      person_id: "6901"
   orchestra:
     - instrument: "music arrangements (piano)"
       performer: "Helmy Kresa"
@@ -1320,22 +1347,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Milton Baron |
-| General Manager | Victor Samrock |
-| Press Assistant | Arthur Cantor, Walter Alford |
-| Press Representative | William Fields |
 | Producer | Irving Berlin, Moss Hart, Robert E Sherwood |
-| company manager | Milton Baron |
-| general manager | Victor Samrock |
-| press assistant | Arthur Cantor |
-| press representative | William Fields |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Milton Baron |
+| General Manager | Victor Samrock |
+| Press Assistant | Arthur Cantor, Walter Alford |
+| Press Representative | William Fields |
 | Production Stage Manager | Don Hershey |
 | Stage Manager | Francis Spencer, Terence J. Little |
+| company manager | Milton Baron |
+| general manager | Victor Samrock |
+| press assistant | Arthur Cantor |
+| press representative | William Fields |
 | production stage manager | Don Hershey |
 | stage manager | Francis Spencer |
 

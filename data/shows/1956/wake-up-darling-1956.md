@@ -188,6 +188,21 @@ people:
     - role: "Stage Manager"
       name: "Lew Shoskes"
       person_id: "pbp-lewshoskes"
+    - role: "Company Manager"
+      name: "Clifford Hayman"
+      person_id: "19081"
+    - role: "General Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "General Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -328,8 +343,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Clifford Hayman |
-| General Press Representative | Betty Lee Hunt, Bill Doll, Bob Ullman, Seymour Krawitz |
 | Producer | Gordon W Pollock |
 | producer | Gordon W Pollock |
 | producer (in association with) | Lee Segall |
@@ -338,6 +351,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Clifford Hayman |
+| General Press Representative | Betty Lee Hunt, Bill Doll, Bob Ullman, Seymour Krawitz |
 | Stage Manager | Arthur Barkow, Lew Shoskes |
 | general stage manager | Arthur Barkow |
 

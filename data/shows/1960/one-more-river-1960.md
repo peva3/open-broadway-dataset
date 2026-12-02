@@ -161,6 +161,9 @@ people:
       name: "Mary K Frank"
       person_id: "75937"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "production stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
@@ -173,6 +176,15 @@ people:
     - role: "Stage Manager"
       name: "Paul Leaf"
       person_id: "87777"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -327,17 +339,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ben Washer, Bernard Simon, Frank Goodman |
 | Producer | Mary K Frank |
-| press representative | Ben Washer |
 | producer | Mary K Frank |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Washer, Bernard Simon, Frank Goodman |
 | Production Stage Manager | Karl Nielsen |
 | Stage Manager | Paul Leaf |
+| press representative | Ben Washer |
 | production stage manager | Karl Nielsen |
 | stage manager | Paul Leaf |
 

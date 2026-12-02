@@ -147,12 +147,30 @@ people:
     - role: "stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "press representative"
+      name: "Mary March"
+      person_id: "76056"
+    - role: "company manager"
+      name: "Sam Spachner"
+      person_id: "98205"
     - role: "Stage Manager"
       name: "Edgar Henning"
       person_id: "26911"
+    - role: "Company Manager"
+      name: "Sam Spachner"
+      person_id: "98205"
+    - role: "Press Representative"
+      name: "Mary March"
+      person_id: "76056"
     - role: "Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "Company Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Press Representative"
+      name: "Michael Goldreyer"
+      person_id: "78708"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -333,18 +351,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Philip Adler, Sam Spachner |
-| Press Representative | Mary March, Michael Goldreyer |
 | Producer | Anthony Brown, Jack Kirkland, Sam H Grisman |
-| company manager | Sam Spachner |
-| press representative | Mary March |
 | producer | Jack Kirkland |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Philip Adler, Sam Spachner |
+| Press Representative | Mary March, Michael Goldreyer |
 | Stage Manager | Del Hughes, Edgar Henning |
+| company manager | Sam Spachner |
+| press representative | Mary March |
 | stage manager | Del Hughes |
 
 ## Orchestra

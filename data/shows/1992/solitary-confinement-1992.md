@@ -192,12 +192,24 @@ people:
       name: "Steve Harris"
       person_id: "101525"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Artie Gaffin"
       person_id: "7419"
+    - role: "company manager"
+      name: "Brig Berney"
+      person_id: "12997"
     - role: "assistant stage manager"
       name: "Bruce Gooch"
       person_id: "13172"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "production stage manager"
       name: "Joe Cappelli"
       person_id: "56265"
@@ -222,6 +234,18 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Michael J Thompson"
       person_id: "78802"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -389,18 +413,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Associate Producer | Steve Harris |
-| Company Manager | Brig Berney |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Jeffrey Richards |
 | Original Producer | Pasadena Playhouse |
 | Producer | Charlene Nederlander, Gladys Nederlander, James M Nederlander, Roger L Stevens |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Steve Harris |
-| company manager | Brig Berney |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Jeffrey Richards Associates |
 | producer | Roger L Stevens |
 | producer (in association with) | Normand Kurtz |
 
@@ -410,11 +426,19 @@ No guest appearances recorded.
 | --- | --- |
 | 2nd Assistant Stage Manager | Michael J Thompson |
 | 2nd assistant stage manager | Michael J Thompson |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant Stage Manager | Bruce Gooch |
+| Company Manager | Brig Berney |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Jeffrey Richards |
 | Production Manager | Roy Sears |
 | Production Stage Manager | Joseph Cappelli |
 | Stage Manager | Arthur Gaffin |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Bruce Gooch |
+| company manager | Brig Berney |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Jeffrey Richards Associates |
 | production manager | Roy Sears Jr. |
 | production stage manager | Joe Cappelli |
 | stage manager | Artie Gaffin |

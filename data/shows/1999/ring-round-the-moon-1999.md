@@ -367,6 +367,15 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "lct general press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "company manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
     - role: "assistant stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -382,6 +391,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Assistant General Manager"
+      name: "Mala Yee Mosher"
+      person_id: "pbp-malayeemosher"
+    - role: "Company Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Assistant Company Manager"
+      name: "M. Asher Richelli"
+      person_id: "pbp-masherrichelli"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "James Russek"
+      person_id: "52107"
   orchestra:
     - instrument: "Clarinet"
       performer: "John J Moses"
@@ -740,17 +767,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | James Russek |
-| Assistant Company Manager | M. Asher Richelli |
-| Assistant General Manager | Mala Yee Mosher |
-| Company Manager | Susan Sampliner |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Philip Rinaldi |
 | Producer | Lincoln Center Theater |
-| company manager | Susan Sampliner |
-| lct general manager | Steven C Callahan |
-| lct general press representative | Philip Rinaldi |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -758,11 +776,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | James Russek |
+| Assistant Company Manager | M. Asher Richelli |
+| Assistant General Manager | Mala Yee Mosher |
 | Assistant Stage Manager | Tripp Phillips |
+| Company Manager | Susan Sampliner |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Production Supervisor, Props | George G. Green, III |
 | Stage Manager | Frank Hartenstein |
 | assistant stage manager | Tripp Phillips |
+| company manager | Susan Sampliner |
+| lct general manager | Steven C Callahan |
+| lct general press representative | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
 | stage manager | Frank Hartenstein |
 

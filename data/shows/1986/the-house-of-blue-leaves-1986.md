@@ -291,15 +291,33 @@ people:
       name: "Betty Ann Besch"
       person_id: "pbp-bettyannbesch"
   crew:
+    - role: "casting"
+      name: "Billy Hopkins"
+      person_id: "11537"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "production stage manager"
       name: "Kate Stewart"
       person_id: "62131"
+    - role: "company manager"
+      name: "Lynn Landis"
+      person_id: "70447"
+    - role: "lct general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "assistant stage manager"
       name: "Peter J Downing"
       person_id: "89240"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "marketing"
+      name: "Ziff Marketing"
+      person_id: "112590"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -309,6 +327,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Peter J Downing"
       person_id: "89240"
+    - role: "Casting"
+      name: "Billy Hopkins"
+      person_id: "11537"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Company Manager"
+      name: "Lynn Landis"
+      person_id: "70447"
+    - role: "LCT General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Marketing"
+      name: "Ziff Marketing"
+      person_id: "112590"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -846,32 +882,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Casting | Billy Hopkins |
-| Company Manager | Lynn Landis |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Representative | Merle Debuskey |
-| Marketing | Ziff Marketing |
 | Original Producer in NYC | Betty Ann Besch, Warren Lyons |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| casting | Billy Hopkins |
-| company manager | Lynn Landis |
-| lct general manager | Steven C Callahan |
-| lct general press representative | Merle Debuskey |
-| marketing | Ziff Marketing |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
 | Assistant Stage Manager | Peter J Downing |
+| Casting | Billy Hopkins |
+| Company Manager | Lynn Landis |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
+| Marketing | Ziff Marketing |
 | Production Stage Manager | Kate Stewart, Steven Beckler |
+| advertising | Russek Advertising |
 | assistant stage manager | Peter J Downing |
+| casting | Billy Hopkins |
+| company manager | Lynn Landis |
+| lct general manager | Steven C Callahan |
+| lct general press representative | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
+| marketing | Ziff Marketing |
 | production stage manager | Kate Stewart |
 
 ## Orchestra

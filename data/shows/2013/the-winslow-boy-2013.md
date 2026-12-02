@@ -280,6 +280,42 @@ people:
     - role: "Stage Manager"
       name: "Janet Takami"
       person_id: "52955"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "<i>The Winslow Boy</i> General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Associate General Manager"
+      name: "Maggie Cantrick"
+      person_id: "pbp-maggiecantrick"
+    - role: "Company Manager"
+      name: "Carly DiFulvio Allen"
+      person_id: "pbp-carlydifulvioallen"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Layne McNish"
+      person_id: "pbp-laynemcnish"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -551,6 +587,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roundabout Theatre Company |
+| producer | Roundabout Theatre Company |
+| producer (general manager, roundabout theatre company) | Sydney Beers |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | <i>The Winslow Boy</i> General Manager | Denise Cooper |
 | Advertising | SpotCo |
 | Associate General Manager | Maggie Cantrick |
@@ -559,16 +603,8 @@ No music credits recorded.
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Jessica Johnson, Layne McNish, Matt Polk |
-| Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| producer | Roundabout Theatre Company |
-| producer (general manager, roundabout theatre company) | Sydney Beers |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
 | Production Stage Manager | Nevin Hedley |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Janet Takami |
 
 ## Orchestra

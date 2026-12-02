@@ -197,12 +197,21 @@ people:
     - role: "stage manager"
       name: "Howard Ostroff"
       person_id: "47499"
+    - role: "press representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
     - role: "Stage Manager"
       name: "Howard Ostroff"
       person_id: "47499"
     - role: "Stage Manager"
       name: "John Holden"
       person_id: "57738"
+    - role: "Company Manager"
+      name: "Benjamin Rothman"
+      person_id: "pbp-benjaminrothman"
+    - role: "Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -347,10 +356,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Benjamin Rothman |
-| Press Representative | Samuel J Friedman |
 | Producer | George Eckstein |
-| press representative | Samuel J Friedman |
 | producer | George Eckstein |
 | producer (in association with) | Bob Reese |
 
@@ -358,7 +364,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Benjamin Rothman |
+| Press Representative | Samuel J Friedman |
 | Stage Manager | Howard Ostroff, John Holden |
+| press representative | Samuel J Friedman |
 | stage manager | Howard Ostroff |
 
 ## Orchestra

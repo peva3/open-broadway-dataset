@@ -659,9 +659,24 @@ people:
     - role: "production stage manager"
       name: "Don Doherty"
       person_id: "23946"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "assistant stage manager"
       name: "Jon De Hart"
       person_id: "59023"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "associate press representative"
+      name: "Max Gendel"
+      person_id: "77334"
+    - role: "company manager"
+      name: "Peter Neufeld"
+      person_id: "89354"
     - role: "Production Stage Manager"
       name: "Don Doherty"
       person_id: "23946"
@@ -674,6 +689,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joseph Alfasa"
       person_id: "59383"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Company Manager"
+      name: "Peter Neufeld"
+      person_id: "89354"
+    - role: "General Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Associate Press Representative"
+      name: "Max Gendel"
+      person_id: "77334"
+    - role: "Associate Press Representative"
+      name: "Lawrence Belling"
+      person_id: "pbp-lawrencebelling"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1022,17 +1055,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Associate Press Representative | Lawrence Belling, Max Gendel |
-| Company Manager | Peter Neufeld |
-| General Manager | Max Allentuck |
-| General Press Representative | James D Proctor |
 | Producer | Kermit Bloomgarden |
-| advertising | Ingram Ash |
-| associate press representative | Max Gendel |
-| company manager | Peter Neufeld |
-| general manager | Max Allentuck |
-| general press representative | James D Proctor |
 | producer | Kermit Bloomgarden |
 | producer (in association with) | Artists |
 
@@ -1040,10 +1063,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Jon De Hart, Joseph Alfasa |
+| Associate Press Representative | Lawrence Belling, Max Gendel |
+| Company Manager | Peter Neufeld |
+| General Manager | Max Allentuck |
+| General Press Representative | James D Proctor |
 | Production Stage Manager | Don Doherty |
 | Stage Manager | Bert Wood |
+| advertising | Ingram Ash |
 | assistant stage manager | Jon De Hart |
+| associate press representative | Max Gendel |
+| company manager | Peter Neufeld |
+| general manager | Max Allentuck |
+| general press representative | James D Proctor |
 | production stage manager | Don Doherty |
 | stage manager | Bert Wood |
 

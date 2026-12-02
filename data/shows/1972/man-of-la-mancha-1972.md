@@ -411,12 +411,21 @@ people:
     - role: "stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "press representative"
+      name: "Violet Welles"
+      person_id: "107733"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
     - role: "Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
   orchestra:
     - instrument: "guitarist"
       performer: "Stephen Sahlein"
@@ -606,9 +615,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Gifford / Wallace, Inc., Violet Welles |
 | Producer | Albert Selden, Hal James |
-| press representative | Violet Welles |
 | producer | Albert W Selden |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -616,8 +623,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Gifford / Wallace, Inc., Violet Welles |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Patrick Horrigan |
+| press representative | Violet Welles |
 | production stage manager | James Gelb |
 | stage manager | Patrick Horrigan |
 

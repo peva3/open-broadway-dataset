@@ -187,6 +187,15 @@ people:
     - role: "Stage Manager"
       name: "Eugene Stuckmann"
       person_id: "32454"
+    - role: "General Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "General Press Representative"
+      name: "Mort Nathanson"
+      person_id: "81904"
+    - role: "General Press Representative"
+      name: "Michael Gershman"
+      person_id: "pbp-michaelgershman"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -324,7 +333,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Dorothy Ross, Michael Gershman, Mort Nathanson |
 | Producer | Helen Bonfils, Morton Gottlieb |
 | producer | Morton Gottlieb |
 
@@ -332,6 +340,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Dorothy Ross, Michael Gershman, Mort Nathanson |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Eugene Stuckmann |
 | production stage manager | Warren Crane |

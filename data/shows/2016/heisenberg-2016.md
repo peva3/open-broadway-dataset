@@ -200,12 +200,42 @@ people:
     - role: "stage manager"
       name: "Jeff Brancato"
       person_id: "54145"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
     - role: "Production Stage Manager"
       name: "James FitzSimmons"
       person_id: "51515"
     - role: "Stage Manager"
       name: "Jeff Brancato"
       person_id: "54145"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Company Manager"
+      name: "Robert Carroll"
+      person_id: "93858"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Melissa Cohen"
+      person_id: "pbp-melissacohen"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -439,16 +469,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | Lindsey Sag |
-| Casting | Nancy Piccione |
-| Company Manager | Robert Carroll |
-| General Manager | Florie Seery |
-| General Press Representative | Aperture Public Relations |
 | MTC Associate Artistic Producer | Stephen M Kaus |
 | MTC Executive Producer | Barry Grove |
 | MTC Line Producer | Nicki Hunter |
-| Press Representative | Aaron Meier, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Producer | Manhattan+Theatre+Club |
 | producer | Manhattan+Theatre+Club |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
@@ -457,6 +480,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Lindsey Sag |
+| Casting | Nancy Piccione |
+| Company Manager | Robert Carroll |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Aaron Meier, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Jeff Brancato |
 | production stage manager | James FitzSimmons |

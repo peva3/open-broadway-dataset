@@ -256,6 +256,12 @@ people:
       name: "Konrad Matthaei"
       person_id: "64098"
   crew:
+    - role: "company manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "press representative"
+      name: "Maurice Turet"
+      person_id: "77242"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -265,6 +271,18 @@ people:
     - role: "Stage Manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "Company Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Press Representative"
+      name: "Barbara Eisen"
+      person_id: "pbp-barbaraeisen"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Maurice Turet"
+      person_id: "77242"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -422,19 +440,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | James Walsh |
-| Press Representative | Barbara Eisen, Maurice Turet, Max Eisen |
 | Producer | Konrad Matthaei |
-| company manager | James Walsh |
-| press representative | Maurice Turet |
 | producer | Konrad Matthaei |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | James Walsh |
+| Press Representative | Barbara Eisen, Maurice Turet, Max Eisen |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Harry Young |
+| company manager | James Walsh |
+| press representative | Maurice Turet |
 | production stage manager | Warren Crane |
 
 ## Orchestra

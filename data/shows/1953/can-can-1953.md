@@ -645,12 +645,24 @@ people:
     - role: "assistant stage manager"
       name: "David Collyer"
       person_id: "21630"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "production stage manager"
       name: "Henri Caubisens"
       person_id: "45897"
     - role: "stage manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "casting"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "company manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - role: "Production Stage Manager"
       name: "Henri Caubisens"
       person_id: "45897"
@@ -660,6 +672,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Collyer"
       person_id: "21630"
+    - role: "Casting"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Company Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1031,15 +1055,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Ira Bernstein |
-| Company Manager | Joseph Harris |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Harvey B Sabinson |
 | Producer | Feuer &amp; Martin |
-| casting | Ira Bernstein |
-| company manager | Joseph Harris |
-| general press representative | Karl Bernstein |
-| press representative | Harvey B Sabinson |
 | producer | Feuer  Martin |
 
 ## Stage Crew
@@ -1047,9 +1063,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Collyer |
+| Casting | Ira Bernstein |
+| Company Manager | Joseph Harris |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson |
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | Herman Magidson |
 | assistant stage manager | David Collyer |
+| casting | Ira Bernstein |
+| company manager | Joseph Harris |
+| general press representative | Karl Bernstein |
+| press representative | Harvey B Sabinson |
 | production stage manager | Henri Caubisens |
 | stage manager | Herman Magidson |
 

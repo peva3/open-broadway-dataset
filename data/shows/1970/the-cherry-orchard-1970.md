@@ -222,6 +222,12 @@ people:
     - role: "Stage Manager"
       name: "John Page Blakemore"
       person_id: "pbp-johnpageblakemore"
+    - role: "General Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "General Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -375,7 +381,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | ANTA Executive Producer | Alfred De Liagre, Jr. |
-| General Press Representative | David Roggensack, Howard Atlee |
 | Original Producer | Meadow Brook Theater |
 | Producer | The American National Theatre and Academy |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -385,6 +390,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | David Roggensack, Howard Atlee |
 | Stage Manager | Bruce L. Blakemore, John Page Blakemore, Leon Leake |
 
 ## Orchestra

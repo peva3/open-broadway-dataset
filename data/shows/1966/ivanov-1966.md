@@ -295,9 +295,24 @@ people:
     - role: "production stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "production manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "press representative"
+      name: "Robert W Larkin"
+      person_id: "94944"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "company manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
     - role: "Production Manager"
       name: "Jean Barrere"
       person_id: "53430"
@@ -307,6 +322,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Anna Minot Warren"
       person_id: "5649"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Company Manager"
+      name: "Seymour Herscher"
+      person_id: "99375"
+    - role: "General Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Robert Larkin"
+      person_id: "94390"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -478,27 +508,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | Seymour Herscher |
-| General Manager | Roy A Somlyo |
-| General Press Representative | James D Proctor |
-| Press Representative | Robert Larkin |
 | Producer | Alexander H Cohen |
-| advertising | Ingram Ash |
-| company manager | Seymour Herscher |
-| general manager | Roy A Somlyo |
-| general press representative | James D Proctor |
-| press representative | Robert W Larkin |
 | producer | Alexander H Cohen |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Anna Minot Warren |
+| Company Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| General Press Representative | James D Proctor |
+| Press Representative | Robert Larkin |
 | Production Manager | Jean Barrere |
 | Production Stage Manager | Harry Young |
+| advertising | Ingram Ash |
 | assistant stage manager | Anna Minot Warren |
+| company manager | Seymour Herscher |
+| general manager | Roy A Somlyo |
+| general press representative | James D Proctor |
+| press representative | Robert W Larkin |
 | production manager | Jean Barrere |
 | production stage manager | Harry Young |
 

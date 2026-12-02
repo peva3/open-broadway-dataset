@@ -505,9 +505,24 @@ people:
       name: "Joyce Sloane"
       person_id: "60559"
   crew:
+    - role: "company manager"
+      name: "Al Jones"
+      person_id: "1610"
     - role: "stage manager"
       name: "Bernard Pollock"
       person_id: "9667"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "general manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "press representative"
+      name: "Stanley F Kamkinsky"
+      person_id: "100866"
     - role: "production stage manager"
       name: "William Ross"
       person_id: "111418"
@@ -520,6 +535,30 @@ people:
     - role: "Stage Manager"
       name: "William G Johnson"
       person_id: "110650"
+    - role: "General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Company Manager"
+      name: "Al Jones"
+      person_id: "1610"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Stanley F Kamkinsky"
+      person_id: "100866"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Press Representative"
+      name: "Jay Russell"
+      person_id: "53347"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -893,20 +932,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, The Blaine Thompson Agency |
 | Associate Producer | Joyce Sloane |
-| Company Manager | Al Jones |
-| General Manager | Richard Horner |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Jay Russell, Stanley F Kamkinsky |
 | Producer | Burton C. Kaiser, Michael McAloney |
-| advertising | Ingram Ash |
 | assistant to the producer | Margery Tseng |
 | associate producer | Joyce Sloane |
-| company manager | Al Jones |
-| general manager | Richard Horner |
-| general press representative | Lee Solters |
-| press representative | Stanley F Kamkinsky |
 | producer | Michael McAloney |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -914,8 +943,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, The Blaine Thompson Agency |
+| Company Manager | Al Jones |
+| General Manager | Richard Horner |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Jay Russell, Stanley F Kamkinsky |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Bernard Pollock, William G Johnson |
+| advertising | Ingram Ash |
+| company manager | Al Jones |
+| general manager | Richard Horner |
+| general press representative | Lee Solters |
+| press representative | Stanley F Kamkinsky |
 | production stage manager | William Ross |
 | stage manager | Bernard Pollock |
 

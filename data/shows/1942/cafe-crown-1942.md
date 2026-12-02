@@ -247,6 +247,12 @@ people:
     - role: "assistant stage manager"
       name: "Brand Harvey"
       person_id: "12638"
+    - role: "press representative"
+      name: "J D Proctor"
+      person_id: "49351"
+    - role: "general manager"
+      name: "Milton Baron"
+      person_id: "80052"
     - role: "stage manager"
       name: "Wil Washcoe"
       person_id: "109821"
@@ -256,6 +262,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Brand Harvey"
       person_id: "12638"
+    - role: "General Manager"
+      name: "Milton Baron"
+      person_id: "80052"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -422,11 +437,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Milton Baron |
-| Press Representative | James D Proctor, Peggy Phillips |
 | Producer | Carly Wharton, Martin Gabel |
-| general manager | Milton Baron |
-| press representative | J D Proctor |
 | producer | Carly Wharton |
 
 ## Stage Crew
@@ -434,8 +445,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Brand Harvey |
+| General Manager | Milton Baron |
+| Press Representative | James D Proctor, Peggy Phillips |
 | Stage Manager | Wil Washcoe |
 | assistant stage manager | Brand Harvey |
+| general manager | Milton Baron |
+| press representative | J D Proctor |
 | stage manager | Wil Washcoe |
 
 ## Orchestra

@@ -132,6 +132,18 @@ people:
     - role: "production stage manager"
       name: "Cath Binks"
       person_id: "15298"
+    - role: "company manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "general press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "general manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
     - role: "Production Manager, Royal Court Theatre"
       name: "Ed Wilson"
       person_id: "26646"
@@ -144,6 +156,18 @@ people:
     - role: "Production Stage Manager"
       name: "Patrick Ballard"
       person_id: "pbp-patrickballard"
+    - role: "General Manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -540,17 +564,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
 | Co-Producer | Bill Kenwright, Carole Shorenstein Hays, Scott Rudin, Stuart Thompson |
-| Company Manager | Edward J Nelson |
-| General Manager | Stuart Thompson |
-| General Press Representative | Philip Rinaldi |
 | Original Producer | Complicite, The Royal Court Theatre |
 | Producer for Theatre de Complicite | Judith Dimant |
-| advertising | Grey Entertainment & Media |
-| company manager | Edward J Nelson |
-| general manager | Stuart Thompson Productions |
-| general press representative | Philip+Rinaldi+Publicity |
 | producer | Stuart Thompson |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -558,8 +574,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Company Manager | Edward J Nelson |
+| General Manager | Stuart Thompson |
+| General Press Representative | Philip Rinaldi |
 | Production Manager, Royal Court Theatre | Ed Wilson, Front Row Productions |
 | Production Stage Manager | Cath Binks, Patrick Ballard |
+| advertising | Grey Entertainment & Media |
+| company manager | Edward J Nelson |
+| general manager | Stuart Thompson Productions |
+| general press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Cath Binks |
 
 ## Orchestra

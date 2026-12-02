@@ -599,15 +599,30 @@ people:
       name: "Jerome Minskoff"
       person_id: "54828"
   crew:
+    - role: "company manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "press representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
     - role: "assistant stage manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "general press representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
     - role: "stage manager"
       name: "Robert Schear"
       person_id: "94783"
+    - role: "general manager"
+      name: "Walter Fried"
+      person_id: "109066"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
@@ -620,6 +635,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "Minskoff Theatre General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Company Manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "General Press Representative"
+      name: "John Springer"
+      person_id: "58588"
+    - role: "Press Representative"
+      name: "Ruth Cage"
+      person_id: "97082"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Press"
+      name: "Henry Luhrman"
+      person_id: "46248"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1065,31 +1104,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
 | Assistant to the Producer | Frank Montalvo |
 | Associate Producer | Steven Beckler |
-| Company Manager | G Warren McClane |
-| General Press Representative | John Springer, The Merlin Group, Ltd. |
-| Minskoff Theatre General Manager | Walter Fried |
-| Press | Henry Luhrman |
-| Press Representative | Ruth Cage |
 | Producer | Albert Selden, Harry Rigby, Jerome Minskoff |
-| advertising | Mike Mones |
 | assistant to the producer | Frank Montalvo |
-| company manager | G Warren McClane |
-| general manager | Walter Fried |
-| general press representative | John Springer Associates |
-| press representative | Henry Luhrman |
 | producer | Albert W Selden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
 | Assistant Stage Manager | Joe Lorden, Steven Beckler |
+| Company Manager | G Warren McClane |
+| General Press Representative | John Springer, The Merlin Group, Ltd. |
+| Minskoff Theatre General Manager | Walter Fried |
+| Press | Henry Luhrman |
+| Press Representative | Ruth Cage |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Robert Schear |
+| advertising | Mike Mones |
 | assistant stage manager | Joe Lorden |
+| company manager | G Warren McClane |
+| general manager | Walter Fried |
+| general press representative | John Springer Associates |
+| press representative | Henry Luhrman |
 | production stage manager | James Gelb |
 | stage manager | Robert Schear |
 

@@ -603,6 +603,18 @@ people:
       name: "Alecia Parker"
       person_id: "2406"
   crew:
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "company manager"
+      name: "Frank Lott"
+      person_id: "35692"
+    - role: "associate company manager"
+      name: "Hilary Kieserman"
+      person_id: "46957"
     - role: "assistant stage manager"
       name: "James Bernardi"
       person_id: "51218"
@@ -612,6 +624,12 @@ people:
     - role: "stage manager"
       name: "Peter Wolf"
       person_id: "89484"
+    - role: "press representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Maureen F Gibson"
       person_id: "77067"
@@ -621,6 +639,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "Company Manager"
+      name: "Frank Lott"
+      person_id: "35692"
+    - role: "Associate Company Manager"
+      name: "Hilary Kieserman"
+      person_id: "46957"
+    - role: "Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
@@ -1011,21 +1050,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Hilary Kieserman |
 | Associate Producer | Alecia Parker |
-| Casting | Amy Schecter, Stuart Howard |
-| Company Manager | Frank Lott |
-| General Manager | Charlotte W Wilcox |
-| Press Representative | Richard Kornberg &amp; Associates |
 | Producer | Barry &amp; Fran Weissler, Jujamcyn Theaters |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Hilary Kieserman |
 | associate producer | Alecia Parker |
-| casting | Amy Schecter |
-| company manager | Frank Lott |
-| general manager | Charlotte W Wilcox |
-| press representative | Richard Kornberg +Associates |
 | producer | Fran Weissler |
 | producer (in association with) | Martin Rabbett |
 
@@ -1033,10 +1060,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | James Bernardi |
+| Associate Company Manager | Hilary Kieserman |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Frank Lott |
+| General Manager | Charlotte W Wilcox |
+| Press Representative | Richard Kornberg &amp; Associates |
 | Production Stage Manager | Maureen F Gibson |
 | Stage Manager | David Hyslop, Peter Wolf |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | James Bernardi |
+| associate company manager | Hilary Kieserman |
+| casting | Amy Schecter |
+| company manager | Frank Lott |
+| general manager | Charlotte W Wilcox |
+| press representative | Richard Kornberg +Associates |
 | production stage manager | Maureen F Gibson |
 | stage manager | Peter Wolf |
 

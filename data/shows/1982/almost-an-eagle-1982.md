@@ -198,18 +198,48 @@ people:
       name: "Barbara Livitz"
       person_id: "8294"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "stage manager"
       name: "Deborah Clelland"
       person_id: "22671"
+    - role: "general press representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
+    - role: "casting"
+      name: "Jane Iredale Associates"
+      person_id: "52628"
+    - role: "company manager"
+      name: "Robb Lady"
+      person_id: "93637"
     - role: "production stage manager"
       name: "Steve Beckler"
       person_id: "101480"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
     - role: "Stage Manager"
       name: "Deborah Clelland"
       person_id: "22671"
+    - role: "Casting"
+      name: "Jane Iredale"
+      person_id: "52627"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "General Press Representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -347,27 +377,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Barbara Livitz, Paul D'Addario |
-| Casting | Jane Iredale |
-| Company Manager | Robb Lady |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Jacksina and Freedman |
 | Producer | Frederick Zollo, Gail Berman, Melvyn J. Estrin, Nicholas Paleologos, Sidney Shlenker, Susan R. Rose, William P Suter |
-| advertising | Ash  LeDonne |
 | associate producer | Barbara Livitz |
-| casting | Jane Iredale Associates |
-| company manager | Robb Lady |
-| general manager | Inc. Theatre Now |
-| general press representative | Jacksina and Freedman |
 | producer | Frederick M Zollo |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Jane Iredale |
+| Company Manager | Robb Lady |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Jacksina and Freedman |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Deborah Clelland |
+| advertising | Ash  LeDonne |
+| casting | Jane Iredale Associates |
+| company manager | Robb Lady |
+| general manager | Inc. Theatre Now |
+| general press representative | Jacksina and Freedman |
 | production stage manager | Steve Beckler |
 | stage manager | Deborah Clelland |
 

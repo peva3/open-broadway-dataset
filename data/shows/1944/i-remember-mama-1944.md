@@ -253,12 +253,42 @@ people:
     - role: "assistant stage manager"
       name: "Herbert Kenwith"
       person_id: "46645"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "associate press representative"
+      name: "Mary Ward"
+      person_id: "76325"
+    - role: "company manager"
+      name: "Maurice Winters"
+      person_id: "77252"
+    - role: "press representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
     - role: "Stage Manager"
       name: "Edward Mendelsohn"
       person_id: "28137"
     - role: "Assistant Stage Manager"
       name: "Herbert Kenwith"
       person_id: "46645"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Company Manager"
+      name: "Maurice Winters"
+      person_id: "77252"
+    - role: "Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Associate Press Representative"
+      name: "Mary Ward"
+      person_id: "76325"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -413,26 +443,26 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Associate Press Representative | Mary Ward |
-| Company Manager | Maurice Winters |
-| General Manager | Morris Jacobs |
-| Press Representative | Michel Mok |
 | Producer | Oscar Hammerstein II, Richard Rodgers |
-| advertising | Lawrence Weiner |
-| associate press representative | Mary Ward |
-| company manager | Maurice Winters |
-| general manager | Morris Jacobs |
-| press representative | Michel Mok |
 | producer | Richard Rodgers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Herbert Kenwith |
+| Associate Press Representative | Mary Ward |
+| Company Manager | Maurice Winters |
+| General Manager | Morris Jacobs |
+| Press Representative | Michel Mok |
 | Stage Manager | Edward Mendelsohn |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Herbert Kenwith |
+| associate press representative | Mary Ward |
+| company manager | Maurice Winters |
+| general manager | Morris Jacobs |
+| press representative | Michel Mok |
 | stage manager | Edward Mendelsohn |
 
 ## Orchestra

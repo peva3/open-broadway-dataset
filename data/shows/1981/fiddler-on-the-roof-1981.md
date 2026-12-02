@@ -682,9 +682,24 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Charles A Eisler"
+      person_id: "15857"
+    - role: "casting (additional casting)"
+      name: "Cheryl Raab"
+      person_id: "17511"
     - role: "production stage manager"
       name: "Ed Preston"
       person_id: "26617"
+    - role: "press associate"
+      name: "Mark Goldstaub"
+      person_id: "74639"
+    - role: "casting"
+      name: "Mary Jo Slater"
+      person_id: "75926"
     - role: "stage manager"
       name: "Sally Hassenfelt"
       person_id: "97930"
@@ -700,6 +715,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Vito Durante"
       person_id: "108100"
+    - role: "Casting"
+      name: "Mary Jo Slater"
+      person_id: "75926"
+    - role: "Additional Casting"
+      name: "Cheryl Raab"
+      person_id: "17511"
+    - role: "General Manager"
+      name: "Charles Eisler"
+      person_id: "pbp-charleseisler"
+    - role: "Press Associate"
+      name: "Mark Goldstaub"
+      person_id: "74639"
+    - role: "Advertising"
+      name: "SHOBIZADS"
+      person_id: "pbp-shobizads"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -956,20 +986,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | Cheryl Raab |
-| Advertising | SHOBIZADS |
 | Associate Producer | Cheryl Raab, Stella Saltonstall |
-| Casting | Mary Jo Slater |
-| General Manager | Charles Eisler |
 | Original Producer | Harold Prince |
-| Press Associate | Mark Goldstaub |
 | Producer | Eugene V Wolsk, James M Nederlander |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Stella Saltonstall |
-| casting | Mary Jo Slater |
-| casting (additional casting) | Cheryl Raab |
-| general manager | Charles A Eisler |
-| press associate | Mark Goldstaub |
 | producer | Eugene V Wolsk |
 | producer (original producer) | Harold S Prince |
 
@@ -977,10 +997,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Cheryl Raab |
+| Advertising | SHOBIZADS |
 | Assistant Stage Manager | Vito Durante |
+| Casting | Mary Jo Slater |
+| General Manager | Charles Eisler |
+| Press Associate | Mark Goldstaub |
 | Production Stage Manager | Edward Preston |
 | Stage Manager | Sally Hassenfelt |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Vito Durante |
+| casting | Mary Jo Slater |
+| casting (additional casting) | Cheryl Raab |
+| general manager | Charles A Eisler |
+| press associate | Mark Goldstaub |
 | production stage manager | Ed Preston |
 | stage manager | Sally Hassenfelt |
 

@@ -251,15 +251,30 @@ people:
       name: "Ray Cooney"
       person_id: "91493"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "press representative"
+      name: "Bill Evans"
+      person_id: "11120"
     - role: "stage manager"
       name: "Cathy B Blaser"
       person_id: "15512"
     - role: "assistant stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
     - role: "production stage manager"
       name: "Martin Herzer"
       person_id: "75273"
+    - role: "company manager"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "Production Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
@@ -269,6 +284,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Company Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Press Representative"
+      name: "Leslie Anderson"
+      person_id: "66641"
+    - role: "Press Representative"
+      name: "Jim Baldassare"
+      person_id: "55435"
+    - role: "Advertising"
+      name: "The Entertainment Group of J. W. Thompson"
+      person_id: "pbp-theentertainmentgroupofjwthompson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -447,17 +489,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
-| Casting | Barry Moss, Julie Hughes |
-| Company Manager | Max Allentuck |
-| General Manager | Jose Véga |
-| Press Representative | Bill Evans, Howard Atlee, Jim Baldassare, Leslie Anderson |
 | Producer | Emanuel Azenberg, James M Nederlander, Ray Cooney |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Barry Moss |
-| company manager | Max Allentuck |
-| general manager | Jose Véga |
-| press representative | Bill Evans |
 | producer | James M Nederlander |
 | producer (by arrangement with) | Mermaid Theatre Trust |
 
@@ -465,10 +497,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
 | Assistant Stage Manager | Dianne Trulock |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Max Allentuck |
+| General Manager | Jose Véga |
+| Press Representative | Bill Evans, Howard Atlee, Jim Baldassare, Leslie Anderson |
 | Production Stage Manager | Martin Herzer |
 | Stage Manager | Cathy B Blaser |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Dianne Trulock |
+| casting | Barry Moss |
+| company manager | Max Allentuck |
+| general manager | Jose Véga |
+| press representative | Bill Evans |
 | production stage manager | Martin Herzer |
 | stage manager | Cathy B Blaser |
 

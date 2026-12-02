@@ -305,12 +305,27 @@ people:
     - role: "stage manager"
       name: "Christopher Wigle"
       person_id: "18176"
+    - role: "lct casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "company manager"
+      name: "Florie Seery"
+      person_id: "34349"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "lct general press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -323,6 +338,30 @@ people:
     - role: "Stage Manager"
       name: "Christopher C Wigle"
       person_id: "18032"
+    - role: "LCT Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "LCT Associate General Manager"
+      name: "Patrick Herold"
+      person_id: "pbp-patrickherold"
+    - role: "LCT Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "LCT Assistant Company Manager"
+      name: "Mala Yee Mosher"
+      person_id: "pbp-malayeemosher"
+    - role: "Company Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "LCT General Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -810,31 +849,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Company Manager | Florie Seery |
-| LCT Assistant Company Manager | Mala Yee Mosher |
-| LCT Associate General Manager | Patrick Herold |
-| LCT Casting | Daniel Swee |
-| LCT Company Manager | Edward J Nelson |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Merle Debuskey |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| company manager | Florie Seery |
-| lct casting | Daniel Swee |
-| lct general manager | Steven C Callahan |
-| lct general press agent | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
 | Assistant to the Production Manager | Paul Smithyman |
+| Company Manager | Florie Seery |
+| LCT Assistant Company Manager | Mala Yee Mosher |
+| LCT Associate General Manager | Patrick Herold |
+| LCT Casting | Daniel Swee |
+| LCT Company Manager | Edward J Nelson |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Michael Brunner |
 | Stage Manager | Christopher C Wigle |
+| advertising | Russek Advertising |
+| company manager | Florie Seery |
+| lct casting | Daniel Swee |
+| lct general manager | Steven C Callahan |
+| lct general press agent | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Michael Brunner |
 | stage manager | Christopher Wigle |

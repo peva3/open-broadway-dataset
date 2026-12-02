@@ -632,9 +632,21 @@ people:
     - role: "stage manager"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "press representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "press assistant"
+      name: "Fred Weterick"
+      person_id: "36711"
     - role: "master electrician"
       name: "James Orr"
       person_id: "51999"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "general press representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
     - role: "assistant stage manager"
       name: "Ralph Linn"
       person_id: "91110"
@@ -644,6 +656,18 @@ people:
     - role: "Stage Manager"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Press Representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Assistant"
+      name: "Fred Weterick"
+      person_id: "36711"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -972,15 +996,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Joseph Harris |
-| General Press Representative | Phillip Bloom |
-| Press Assistant | Fred Weterick |
-| Press Representative | David Lipsky |
 | Producer | Robert A Willey |
-| general manager | Joseph Harris |
-| general press representative | Phillip Bloom |
-| press assistant | Fred Weterick |
-| press representative | David Lipsky |
 | producer | Robert A Willey |
 | producer (in association with) | Inc. Frank Productions |
 
@@ -988,9 +1004,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Joseph Harris |
+| General Press Representative | Phillip Bloom |
+| Press Assistant | Fred Weterick |
+| Press Representative | David Lipsky |
 | Stage Manager | Arthur Rubin |
 | assistant stage manager | Ralph Linn |
+| general manager | Joseph Harris |
+| general press representative | Phillip Bloom |
 | master electrician | James Orr |
+| press assistant | Fred Weterick |
+| press representative | David Lipsky |
 | production stage manager | Terence Little |
 | stage manager | Arthur Rubin |
 

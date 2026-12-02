@@ -197,18 +197,57 @@ people:
       name: "The+Glasgow+Citizens'+Theatre"
       person_id: "103776"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "general press representative"
+      name: "Carl Samrock"
+      person_id: "14373"
+    - role: "press representative"
+      name: "Jeanne Gibson Merrick"
+      person_id: "53975"
+    - role: "company manager"
+      name: "Leonard Mulhern"
+      person_id: "66424"
     - role: "stage manager"
       name: "Nelle Nugent"
       person_id: "84247"
+    - role: "general manager"
+      name: "Robert Weiner"
+      person_id: "94979"
     - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
     - role: "Stage Manager"
       name: "Nelle Nugent"
       person_id: "84247"
+    - role: "General Manager"
+      name: "Bill Levine"
+      person_id: "11188"
+    - role: "Company Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "General Press Representative"
+      name: "Carl Samrock"
+      person_id: "14373"
+    - role: "Press Representative"
+      name: "Jeanne Gibson Merrick"
+      person_id: "53975"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "General Manager"
+      name: "Robert Weiner"
+      person_id: "94979"
+    - role: "General Manager"
+      name: "George Thorn"
+      person_id: "39476"
   orchestra:
     - instrument: "Piano"
       performer: "Billy Dennison"
@@ -371,18 +410,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Company Manager | Leonard A Mulhern |
-| General Manager | Bill Levine, George Thorn, Robert Weiner |
-| General Press Representative | Carl Samrock, Max Eisen |
 | Original Producer | The+Glasgow+Citizens'+Theatre |
-| Press Representative | Jeanne Gibson Merrick |
 | Producer | Henry Fownes, Joseph Cates, Memorial Ltd |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Leonard Mulhern |
-| general manager | Robert Weiner |
-| general press representative | Carl Samrock |
-| press representative | Jeanne Gibson Merrick |
 | producer | Memorial Ltd |
 | producer (original producer) | The+Glasgow+Citizens'+Theatre |
 
@@ -390,8 +419,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Leonard A Mulhern |
+| General Manager | Bill Levine, George Thorn, Robert Weiner |
+| General Press Representative | Carl Samrock, Max Eisen |
+| Press Representative | Jeanne Gibson Merrick |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Nelle Nugent |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Leonard Mulhern |
+| general manager | Robert Weiner |
+| general press representative | Carl Samrock |
+| press representative | Jeanne Gibson Merrick |
 | production stage manager | Ben Janney |
 | stage manager | Nelle Nugent |
 

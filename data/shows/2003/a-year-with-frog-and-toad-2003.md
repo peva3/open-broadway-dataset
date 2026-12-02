@@ -271,12 +271,30 @@ people:
       name: "Scott Nederlander"
       person_id: "99031"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "company manager"
+      name: "Heidi Neven"
+      person_id: "44931"
+    - role: "marketing"
+      name: "Hugh Hysell Communications"
+      person_id: "47681"
     - role: "assistant stage manager"
       name: "Jason Brouillard"
       person_id: "53109"
     - role: "production stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "stage manager"
       name: "Stacy McIntosh"
       person_id: "100768"
@@ -289,6 +307,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "Casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "Company Manager"
+      name: "Heidi Neven"
+      person_id: "44931"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Rob Finn"
+      person_id: "pbp-robfinn"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Piano"
       performer: "Linda Twine"
@@ -609,30 +660,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Cindy Tolan |
-| Company Manager | David Auster, Heidi Neven |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Barlow Hartman |
-| Marketing | HHC Marketing |
-| Press Representative | John Barlow, Michael Hartman, Rob Finn, Wayne Wolfe |
 | Producer | Adrianne Lobel, Bob Boyett, Lawrence Horowitz, Michael Gardner, Roy Furman, Scott Nederlander |
-| advertising | Inc. Serino Coyne |
-| casting | Cindy Tolan |
-| company manager | Heidi Neven |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Hugh Hysell Communications |
-| press representative | Barlow Hartman Public Relations |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Jason Brouillard |
+| Casting | Cindy Tolan |
+| Company Manager | David Auster, Heidi Neven |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Barlow Hartman |
+| Marketing | HHC Marketing |
+| Press Representative | John Barlow, Michael Hartman, Rob Finn, Wayne Wolfe |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Michelle Bosch |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Jason Brouillard |
+| casting | Cindy Tolan |
+| company manager | Heidi Neven |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Hugh Hysell Communications |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Michael J Passaro |
 | stage manager | Stacy McIntosh |
 

@@ -195,9 +195,27 @@ people:
       name: "Duncan C Weldon"
       person_id: "25925"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "company manager"
+      name: "Bob Reilly"
+      person_id: "12125"
     - role: "stage manager"
       name: "Emily N Wells"
       person_id: "30755"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
     - role: "production stage manager"
       name: "Robert I Cohen"
       person_id: "94278"
@@ -207,6 +225,42 @@ people:
     - role: "Stage Manager"
       name: "Emily N Wells"
       person_id: "30755"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Eric Krebs"
+      person_id: "31183"
+    - role: "General Manager"
+      name: "Jonathan Shulman"
+      person_id: "59199"
+    - role: "Company Manager"
+      name: "Bob Reilly"
+      person_id: "12125"
+    - role: "General Press Representative"
+      name: "James LL Morrison"
+      person_id: "51774"
+    - role: "Press Representative"
+      name: "James Morrison"
+      person_id: "51943"
+    - role: "Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Faith Wilson"
+      person_id: "pbp-faithwilson"
+    - role: "Press Representative"
+      name: "Judith Schell"
+      person_id: "pbp-judithschell"
+    - role: "Marketing"
+      name: "Pro-Marketing"
+      person_id: "pbp-promarketing"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -589,23 +643,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
 | Associate Producer | June Curtis, Lauren Doll, Lynne Peyser, Marcia Roberts |
-| Casting | Bernard Telsey |
-| Company Manager | Bob Reilly |
-| General Manager | Eric Krebs, Jonathan Shulman |
-| General Press Representative | James LL Morrison |
-| Marketing | Pro-Marketing |
 | Original Producer | Duncan C Weldon, McCarter Theatre, The Donmar Warehouse |
-| Press Representative | Candi Adams, Faith Wilson, James Morrison, Judith Schell, Tom D'Ambrosio |
 | Producer | Anita Waxman, Elizabeth Williams, Eric Krebs, Lawrence Horowitz, Randall L Wreghitt |
-| advertising | Grey Entertainment & Media |
 | associate producer | Marcia Roberts |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Bob Reilly |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Randall L Wreghitt |
 | producer (original producer) | Duncan C Weldon |
 
@@ -613,8 +654,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Casting | Bernard Telsey |
+| Company Manager | Bob Reilly |
+| General Manager | Eric Krebs, Jonathan Shulman |
+| General Press Representative | James LL Morrison |
+| Marketing | Pro-Marketing |
+| Press Representative | Candi Adams, Faith Wilson, James Morrison, Judith Schell, Tom D'Ambrosio |
 | Production Stage Manager | Robert I Cohen |
 | Stage Manager | Emily N Wells |
+| advertising | Grey Entertainment & Media |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Bob Reilly |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Robert I Cohen |
 | stage manager | Emily N Wells |
 

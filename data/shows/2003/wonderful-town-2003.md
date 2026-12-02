@@ -701,12 +701,27 @@ people:
       name: "Daniel M Posener"
       person_id: "20989"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "BJ Holt"
+      person_id: "8000"
+    - role: "company manager"
+      name: "Hilary Hamilton"
+      person_id: "46955"
+    - role: "casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
     - role: "stage manager"
       name: "Maximo Torres"
       person_id: "77462"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
@@ -716,9 +731,45 @@ people:
     - role: "Stage Manager"
       name: "Maximo Torres"
       person_id: "77462"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
+    - role: "General Manager"
+      name: "BJ Holt"
+      person_id: "8000"
+    - role: "Company Manager"
+      name: "Hilary Hamilton"
+      person_id: "46955"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Press Associate"
+      name: "Jim Mannino"
+      person_id: "55511"
+    - role: "V.P. Worldwide Marketing"
+      name: "Scott A Moore"
+      person_id: "98924"
+    - role: "Website/Internet Marketing"
+      name: "Late August Design"
+      person_id: "pbp-lateaugustdesign"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Stage Manager"
       name: "Valerie Lau Kee"
       person_id: "106605"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "Company Manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
   orchestra:
     - instrument: "Piano"
       performer: "Leslie Stifelman"
@@ -1722,24 +1773,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Daniel M Posener |
-| Casting | Jay Binder, Laura Stanczyk |
-| Company Manager | Bobby Driggers, Hilary Hamilton, Penelope Daulton |
 | Executive Producer | Alecia Parker |
-| General Manager | BJ Holt |
-| Press Associate | Glenna Freedman, Jim Mannino |
-| Press Representative | The Pete Sanders Group |
 | Producer | Barry &amp; Fran Weissler, Roger Berlind |
-| V.P. Worldwide Marketing | Scott A Moore |
-| Website/Internet Marketing | Late August Design |
-| advertising | Inc. Spotco |
 | associate producer | Daniel M Posener |
-| casting | Laura Stanczyk |
-| company manager | Hilary Hamilton |
 | executive producer | Alecia Parker |
-| general manager | BJ Holt |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Roger Berlind |
 | producer (in association with) | Harvey Weinstein |
 
@@ -1747,8 +1785,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jay Binder, Laura Stanczyk |
+| Company Manager | Bobby Driggers, Hilary Hamilton, Penelope Daulton |
+| General Manager | BJ Holt |
+| Press Associate | Glenna Freedman, Jim Mannino |
+| Press Representative | The Pete Sanders Group |
 | Production Stage Manager | Peter Hanson |
 | Stage Manager | Kimberly Russell, Maximo Torres, Valerie Lau Kee |
+| V.P. Worldwide Marketing | Scott A Moore |
+| Website/Internet Marketing | Late August Design |
+| advertising | Inc. Spotco |
+| casting | Laura Stanczyk |
+| company manager | Hilary Hamilton |
+| general manager | BJ Holt |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Peter Hanson |
 | stage manager | Maximo Torres |
 

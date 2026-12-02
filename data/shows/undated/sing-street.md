@@ -158,7 +158,10 @@ people:
       name: "J Jared Janas"
       person_id: "49556"
   producers: []
-  crew: []
+  crew:
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -205,7 +208,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -309,13 +311,13 @@ No guest appearances recorded.
 
 ## Producing and Management
 
-| Role | Person |
-| --- | --- |
-| casting | Tara Rubin Casting |
+No producing and management credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| casting | Tara Rubin Casting |
 
 ## Orchestra
 
@@ -351,7 +353,6 @@ No plot summary recorded.
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

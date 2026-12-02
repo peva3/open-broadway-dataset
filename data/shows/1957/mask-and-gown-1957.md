@@ -120,9 +120,21 @@ people:
       name: "Bryant Haliday"
       person_id: "13325"
   crew:
+    - role: "press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "production stage manager"
       name: "Peter Pell"
       person_id: "89377"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Samuel Friedman"
+      person_id: "98338"
+    - role: "Press Representative"
+      name: "Lorella Val Mery"
+      person_id: "68534"
     - role: "Production Stage Manager"
       name: "Peter Pell"
       person_id: "89377"
@@ -266,15 +278,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bill Doll, Lorella Val Mery, Samuel Friedman |
 | Producer | Bryant Haliday, Leonard Sillman |
-| press representative | Bill Doll |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll, Lorella Val Mery, Samuel Friedman |
 | Production Stage Manager | Peter Pell |
+| press representative | Bill Doll |
 | production stage manager | Peter Pell |
 
 ## Orchestra

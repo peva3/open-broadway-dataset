@@ -209,18 +209,72 @@ people:
       name: "Ricka Kanter Fisher"
       person_id: "93369"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Clifford Schwartz"
       person_id: "19112"
     - role: "production stage manager"
       name: "Jerry Bihm"
       person_id: "54888"
+    - role: "casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Jerry Bihm"
       person_id: "54888"
     - role: "Stage Manager"
       name: "Clifford Schwartz"
       person_id: "19112"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Pulvino &amp; Howard, Ltd."
+      person_id: "pbp-pulvinoamphowardltd"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "General Manager"
+      name: "William C. Cohen"
+      person_id: "pbp-williamccohen"
+    - role: "General Manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "General Manager"
+      name: "Norman E Rothstein"
+      person_id: "85396"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Assistant to the General Manager"
+      name: "Dorothy Finn"
+      person_id: "25072"
+    - role: "General Press Representative"
+      name: "Hunt / Pucci Associates"
+      person_id: "pbp-huntpucciassociates"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "General Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "General Press Representative"
+      name: "James Sapp"
+      person_id: "pbp-jamessapp"
+    - role: "General Press Representative"
+      name: "Maurice Turet"
+      person_id: "77242"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -373,26 +427,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Assistant to the General Manager | Dorothy Finn |
 | Associate Producer | Ricka Kanter Fisher |
-| Casting | Pulvino &amp; Howard, Ltd., Stuart Howard |
-| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
-| General Press Representative | Betty Lee Hunt, Hunt / Pucci Associates, James Sapp, Maria Cristina Pucci, Maurice Turet |
 | Producer | Force Ten Productions, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Ricka Kanter Fisher |
-| casting | Stuart Howard |
-| general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant to the General Manager | Dorothy Finn |
+| Casting | Pulvino &amp; Howard, Ltd., Stuart Howard |
+| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
+| General Press Representative | Betty Lee Hunt, Hunt / Pucci Associates, James Sapp, Maria Cristina Pucci, Maurice Turet |
 | Production Stage Manager | Jerry Bihm |
 | Stage Manager | Clifford Schwartz |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Stuart Howard |
+| general manager | Inc. Theatre Now |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Jerry Bihm |
 | stage manager | Clifford Schwartz |
 

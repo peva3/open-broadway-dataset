@@ -258,12 +258,42 @@ people:
       name: "Actor's Outlet Theater"
       person_id: "643"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
     - role: "stage manager"
       name: "Joseph Onorato"
       person_id: "59895"
+    - role: "casting"
+      name: "Leonard Finger Associates"
+      person_id: "66371"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "company manager"
+      name: "Steven Suskin"
+      person_id: "101717"
     - role: "Stage Manager"
       name: "Joseph A. Onorato"
       person_id: "pbp-josephaonorato"
+    - role: "Casting"
+      name: "Leonard Finger"
+      person_id: "66370"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Company Manager"
+      name: "Steven Suskin"
+      person_id: "101717"
+    - role: "General Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "trumpet, piccolo trumpet"
       performer: "Hollis Burridge"
@@ -749,18 +779,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Leonard Finger |
-| Company Manager | Steven Suskin |
-| General Manager | Marvin A. Krauss Associates |
-| General Press Representative | Henry Luhrman |
 | Original Producer | Actor's Outlet Theater |
 | Producer | Dasha Epstein, Harve Brosten, Jay S. Bulmash |
-| advertising | Inc. Serino Coyne |
-| casting | Leonard Finger Associates |
-| company manager | Steven Suskin |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Henry Luhrman Associates |
 | producer | Dasha Epstein |
 | producer (in association with) | Marvin A Krauss |
 | producer (original producer) | Actor's Outlet Theater |
@@ -769,7 +789,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Leonard Finger |
+| Company Manager | Steven Suskin |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Henry Luhrman |
 | Stage Manager | Joseph A. Onorato |
+| advertising | Inc. Serino Coyne |
+| casting | Leonard Finger Associates |
+| company manager | Steven Suskin |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Henry Luhrman Associates |
 | stage manager | Joseph Onorato |
 
 ## Orchestra

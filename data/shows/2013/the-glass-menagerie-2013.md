@@ -305,12 +305,30 @@ people:
       name: "PJ Miller"
       person_id: "86525"
   crew:
+    - role: "general press representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "company manager"
+      name: "Alexandra Gushin Agosta"
+      person_id: "2749"
+    - role: "interactive marketing service"
+      name: "Broadway's+Best+Shows"
+      person_id: "13043"
     - role: "stage manager"
       name: "Chris De+Camillis"
       person_id: "17695"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "casting"
+      name: "Stephen Kopel C.S.A."
+      person_id: "101316"
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -320,12 +338,45 @@ people:
     - role: "Substitute Stage Manager"
       name: "Marisha Ploski"
       person_id: "74269"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - role: "Company Manager"
+      name: "Alexandra Agosta"
+      person_id: "pbp-alexandraagosta"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Christopher Pineda"
+      person_id: "pbp-christopherpineda"
+    - role: "Press Representative"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Interactive Marketing Service"
+      name: "Broadway's+Best+Shows"
+      person_id: "13043"
     - role: "Production Stage Manager"
       name: "Chris De+Camillis"
       person_id: "17695"
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Company Manager"
+      name: "Daniel Hoyos"
+      person_id: "20949"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -843,21 +894,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
 | Associate Producer | Candy Kosow Gold, Charles Reetz, Greenleaf Productions, Maximilian Traber, Michael Crea, PJ Miller, Peg McFeeley Golden, Yohei Darius Suyama |
-| Casting | Jim Carnahan, Stephen Kopel |
-| Company Manager | Alexandra Agosta, Daniel Hoyos |
-| General Press Representative | Jeffrey Richards Associates |
-| Interactive Marketing Service | Broadway's+Best+Shows |
-| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Producer | Charlie Stone, Deborah Barrera, GFOUR Productions, INFINITY Stages, JAM Theatricals, Jeffrey Richards, Jerry Frankel, John N. Hart Jr., Louis G. Spisto, Lucky VIII, MaryBeth O'Connor, Michael Palitz, Rebecca Gold, Scott H. Mauro, Scott M. Delman, Will Trice |
 | associate producer | Maximilian Traber |
-| casting | Stephen Kopel C.S.A. |
-| company manager | Alexandra Gushin Agosta |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| general press representative | Alana Karpoff |
-| interactive marketing service | Broadway's+Best+Shows |
 | producer | Lucky VIII |
 | producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -865,9 +904,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | Alexandra Agosta, Daniel Hoyos |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing Service | Broadway's+Best+Shows |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Production Stage Manager | Chris De+Camillis, Steven Zweigbaum |
 | Stage Manager | Chris De+Camillis, Denise Yaney |
 | Substitute Stage Manager | Marisha Ploski |
+| casting | Stephen Kopel C.S.A. |
+| company manager | Alexandra Gushin Agosta |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| general press representative | Alana Karpoff |
+| interactive marketing service | Broadway's+Best+Shows |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Chris De+Camillis |
 

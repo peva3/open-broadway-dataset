@@ -532,6 +532,9 @@ people:
     - role: "production stage manager"
       name: "Fred Hebert"
       person_id: "36442"
+    - role: "press representative"
+      name: "Helen Richards"
+      person_id: "45551"
     - role: "assistant stage manager"
       name: "John Ford"
       person_id: "57468"
@@ -544,6 +547,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Ford"
       person_id: "90518"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Press Representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
+    - role: "Press Representative"
+      name: "Helen Richards"
+      person_id: "45551"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -844,19 +856,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Carl Fisher |
-| Press Representative | Helen Richards, Reuben Rabinovitch |
 | Producer | Frederick Brisson, Robert E Griffith |
-| press representative | Helen Richards |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Ford |
+| General Manager | Carl Fisher |
+| Press Representative | Helen Richards, Reuben Rabinovitch |
 | Production Stage Manager | Fred Hebert |
 | Stage Manager | Dennis Murray |
 | assistant stage manager | John Ford |
+| press representative | Helen Richards |
 | production stage manager | Fred Hebert |
 | stage manager | Dennis Murray |
 

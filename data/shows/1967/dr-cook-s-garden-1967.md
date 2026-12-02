@@ -157,6 +157,21 @@ people:
       name: "Manuel Seff"
       person_id: "71931"
   crew:
+    - role: "press representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "company manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
@@ -169,6 +184,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tom Leith"
       person_id: "105484"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -309,28 +342,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
 | Associate Producer | Frank Prince, Manuel Seff |
-| Company Manager | Helen Richards |
-| General Manager | C Edwin Knill |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Bob Ullman |
 | Producer | Arnold Saint Subber |
-| advertising | Ingram Ash |
 | associate producer | Manuel Seff |
-| company manager | Helen Richards |
-| general manager | C Edwin Knill |
-| general press representative | Lee Solters |
-| press representative | Bob Ullman |
 | producer | Subber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Tom Leith |
+| Company Manager | Helen Richards |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Bob Ullman |
 | Production Stage Manager | Mortimer V Halpern |
+| advertising | Ingram Ash |
 | assistant stage manager | Tom Leith |
+| company manager | Helen Richards |
+| general manager | C Edwin Knill |
+| general press representative | Lee Solters |
+| press representative | Bob Ullman |
 | production stage manager | Mortimer Halpern |
 
 ## Orchestra

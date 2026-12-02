@@ -342,7 +342,37 @@ people:
     - role: "Original Producer"
       name: "D'Oyly Carte Opera Company"
       person_id: "pbp-doylycarteoperacompany"
-  crew: []
+  crew:
+    - role: "advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
+    - role: "general press representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "general manager"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "company manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "General Manager"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Company Manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "General Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "General Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -385,7 +415,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -515,22 +544,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
-| Company Manager | Susan Gustafson |
-| General Manager | Nelle Nugent |
-| General Press Representative | Marilynn LeVine, Michael Alpert |
 | Original Producer | D'Oyly Carte Opera Company |
 | Producer | James M Nederlander |
-| advertising | Blaine Thompson |
-| company manager | Susan Gustafson |
-| general manager | Nelle Nugent |
-| general press representative | Marilynn LeVine |
 | producer | James M Nederlander |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Company Manager | Susan Gustafson |
+| General Manager | Nelle Nugent |
+| General Press Representative | Marilynn LeVine, Michael Alpert |
+| advertising | Blaine Thompson |
+| company manager | Susan Gustafson |
+| general manager | Nelle Nugent |
+| general press representative | Marilynn LeVine |
 
 ## Orchestra
 
@@ -583,7 +613,6 @@ Yum-Yum's friends are preparing her for her wedding ("Braid the raven hair"). Sh
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

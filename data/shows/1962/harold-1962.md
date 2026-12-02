@@ -212,15 +212,45 @@ people:
     - role: "production stage manager"
       name: "Burry Fredrik"
       person_id: "13535"
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "general press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "stage manager"
       name: "Joe Calvan"
       person_id: "56263"
+    - role: "press representative"
+      name: "Lila Glaser"
+      person_id: "67196"
+    - role: "company manager"
+      name: "William Craver"
+      person_id: "110440"
     - role: "Production Stage Manager"
       name: "Burry Fredrik"
       person_id: "13535"
     - role: "Stage Manager"
       name: "Joe Calvan"
       person_id: "56263"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "William Craver"
+      person_id: "110440"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -364,17 +394,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | William Craver |
-| General Manager | C Edwin Knill |
-| General Press Representative | Harvey B Sabinson |
-| Press Representative | Lila Glaser King |
 | Producer | Arnold Saint Subber |
-| advertising | Ingram Ash |
-| company manager | William Craver |
-| general manager | C Edwin Knill |
-| general press representative | Harvey B Sabinson |
-| press representative | Lila Glaser |
 | producer | Subber |
 | producer (in association with) | Inc. Wigwam Productions |
 
@@ -382,8 +402,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | William Craver |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Lila Glaser King |
 | Production Stage Manager | Burry Fredrik |
 | Stage Manager | Joe Calvan |
+| advertising | Ingram Ash |
+| company manager | William Craver |
+| general manager | C Edwin Knill |
+| general press representative | Harvey B Sabinson |
+| press representative | Lila Glaser |
 | production stage manager | Burry Fredrik |
 | stage manager | Joe Calvan |
 

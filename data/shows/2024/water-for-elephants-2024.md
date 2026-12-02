@@ -599,6 +599,12 @@ people:
     - role: "Production Props"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Claire Burke"
+      person_id: "18327"
     - role: "Production Stage Manager"
       name: "Timothy R Semon"
       person_id: "105093"
@@ -611,6 +617,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jonathan Castanien"
       person_id: "pbp-jonathancastanien"
+    - role: "Assistant Company Manager"
+      name: "Marcus Alan Wynn"
+      person_id: "pbp-marcusalanwynn"
+    - role: "Company Manager"
+      name: "Justin Gleiberman"
+      person_id: "pbp-justingleiberman"
+    - role: "Assistant Company Manager"
+      name: "Jayla Pollock"
+      person_id: "pbp-jaylapollock"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Lilly Claar"
+      person_id: "pbp-lillyclaar"
+    - role: "Press Representative"
+      name: "Nina Chae-Gordon"
+      person_id: "pbp-ninachaegordon"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing Direction"
+      name: "Bond Theatrical Group"
+      person_id: "pbp-bondtheatricalgroup"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
     - role: "Production Stage Manager"
       name: "Arabella Powell"
       person_id: "6431"
@@ -1551,23 +1590,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Jayla Pollock, Marcus Alan Wynn |
-| Casting | Claire Burke, The TRC Company |
 | Co-Producer | Amy &amp; PJ Lampi, Bonnie Feld, Carl &amp; Jennifer Pasbjerg, Crescent Road, Cynthia Stroum, Elizabeth Armstrong, Erica Rotstein &amp; Crista Marie Jackson, Gabrielle Palitz &amp; Fahs Productions, Gwen Arment &amp; Vasi Laurence, Hope Tschopik Schneider, Jack Lane, Jana Bezdek &amp; Jen Hoguet, Jane Bergère, Jason M. Brady, Jeff &amp; Shannon Fallick, Jeremiah J Harris, John Gore Organization, John H. Tyson, John Paterakis, Kate Capshaw &amp; Steven Spielberg, Larry J. Kroll, Larry Lelli, MEHR-BB Entertainment, Madison Wells Live &amp; Takonkiet Viravan, Maik Klokow, Margot Astrachan, Mark Parkman Fairview Productions, Nancy Nagel Gibbs, Nederlander Presentations Inc, Nothing Ventured Productions, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Pamela Moschetti, Patti &amp; Mike Sullivan, Patty Baker, Rachel Weinstein, Rich Entertainment Group, Rodney Rigby, Sally Jacobs &amp; Warren Baker, Shapiro Jensen Schroeder, Tawnia Knox &amp; Stuart Snyder, Terry H. Morgenthaler, The Burcaws &amp; Q’d Up Productions, The Glasshouse USA, The Roehl Family &amp; Chema Verduzco, The Shubert Organization, Tre Amici Productions, We Eat Dreams Productions, Willette &amp; Manny Klausner, Yonge Street Theatricals |
-| Company Manager | Justin Gleiberman |
-| Digital Marketing | SINE Digital |
-| General Press Representative | Polk &amp; Co. |
-| Marketing Direction | Bond Theatrical Group |
 | Original Producer | Alliance Theatre |
-| Press Representative | Lilly Claar, Matt Polk, Nina Chae-Gordon, Wayne Wolfe |
 | Producer | Frank Marshall, Grove Entertainment, Isaac Hurwitz, Jennifer Costello, Peter Schneider, Seth A. Goldstein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Jayla Pollock, Marcus Alan Wynn |
 | Assistant Stage Manager | Adriana Guerrero, Jonathan Castanien, Katherine Wallace |
+| Casting | Claire Burke, The TRC Company |
+| Company Manager | Justin Gleiberman |
+| Digital Marketing | SINE Digital |
+| General Press Representative | Polk &amp; Co. |
+| Marketing Direction | Bond Theatrical Group |
+| Press Representative | Lilly Claar, Matt Polk, Nina Chae-Gordon, Wayne Wolfe |
 | Production Props | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Arabella Powell, Timothy R Semon |
 | Stage Manager | Joanne Pan, Katherine Wallace |

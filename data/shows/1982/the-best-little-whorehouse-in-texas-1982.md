@@ -553,9 +553,24 @@ people:
       name: "Danny Kreitzberg"
       person_id: "21184"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "stage manager"
       name: "Gerry Burkhardt"
       person_id: "40102"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "assistant to the general manager"
+      name: "John Traub"
+      person_id: "58690"
+    - role: "company manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
     - role: "assistant stage manager"
       name: "Louise Quick"
       person_id: "69585"
@@ -571,6 +586,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Louise Quick"
       person_id: "69585"
+    - role: "General Manager"
+      name: "Schlissel &amp; Kingwill, Inc."
+      person_id: "pbp-schlisselampkingwillinc"
+    - role: "Company Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra:
     - instrument: "Rio Grande Band - Piano"
       performer: "Pete Blue"
@@ -792,18 +819,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Bonnie Champion, Danny Kreitzberg |
-| Company Manager | Leonard A Mulhern |
-| General Manager | Schlissel &amp; Kingwill, Inc. |
-| General Press Representative | Jeffrey Richards Associates |
 | Producer | Stevie Phillips |
-| advertising | Ash  LeDonne |
-| assistant to the general manager | John Traub |
 | associate producer | Danny Kreitzberg |
-| company manager | Leonard A Mulhern |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Jeffrey Richards Associates |
 | producer | Stevie Phillips |
 | producer (in association with) | Universal Pictures |
 
@@ -811,10 +829,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Louise Quick |
+| Company Manager | Leonard A Mulhern |
+| General Manager | Schlissel &amp; Kingwill, Inc. |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Paul Phillips |
 | Stage Manager | Gerry Burkhardt |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Louise Quick |
+| assistant to the general manager | John Traub |
+| company manager | Leonard A Mulhern |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Paul Phillips |
 | stage manager | Gerry Burkhardt |
 

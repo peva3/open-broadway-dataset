@@ -548,6 +548,9 @@ people:
       name: "Richard Halliday"
       person_id: "92791"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
@@ -566,6 +569,9 @@ people:
     - role: "Stage Manager"
       name: "Paul Bertelsen"
       person_id: "87459"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -769,9 +775,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ben Washer |
 | Producer | Cheryl Crawford, Richard Halliday |
-| press representative | Ben Washer |
 | producer | Richard Halliday |
 | producer (by arrangement with) | Alan J Pakula |
 
@@ -779,8 +783,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Washer |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | Paul Bertelsen, Richard Via, Steven Meyer |
+| press representative | Ben Washer |
 | production stage manager | Randall Brooks |
 | stage manager | Richard Via |
 

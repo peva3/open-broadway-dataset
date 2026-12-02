@@ -174,6 +174,9 @@ people:
       name: "Atlantic Theater Company"
       person_id: "pbp-atlantictheatercompany"
   crew:
+    - role: "Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
     - role: "Production Stage Manager"
       name: "Alex H. Hajjar"
       person_id: "pbp-alexhhajjar"
@@ -183,6 +186,33 @@ people:
     - role: "Production Properties Supervisor"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Associate General Manager"
+      name: "Christina Pezzello"
+      person_id: "pbp-christinapezzello"
+    - role: "Company Manager"
+      name: "Michael Sheehan"
+      person_id: "79169"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Chaliece Dillon"
+      person_id: "pbp-chaliecedillon"
+    - role: "Press Representative"
+      name: "Ashlyn Fitch"
+      person_id: "pbp-ashlynfitch"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -524,21 +554,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | Christina Pezzello |
-| Casting | Stephen Kopel |
-| Company Manager | Michael Sheehan |
 | Executive Producer, Roundabout Theatre Company | Sydney Beers |
-| General Manager | Denise Cooper |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alana Karpoff, Ashlyn Fitch, Chaliece Dillon, Matt Polk |
 | Producer | Atlantic Theater Company, Roundabout Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Sara Sahin |
+| Associate General Manager | Christina Pezzello |
+| Casting | Stephen Kopel |
+| Company Manager | Michael Sheehan |
+| General Manager | Denise Cooper |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alana Karpoff, Ashlyn Fitch, Chaliece Dillon, Matt Polk |
 | Production Properties Supervisor | Andrew Diaz |
 | Production Stage Manager | Alex H. Hajjar |
 

@@ -200,6 +200,21 @@ people:
     - role: "production stage manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "press representative"
+      name: "Helene Davis"
+      person_id: "45776"
+    - role: "company manager"
+      name: "Marc Borsak"
+      person_id: "71983"
+    - role: "general manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "marketing"
+      name: "Scott Walton Communications"
+      person_id: "99079"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "UK Production Manager"
       name: "Front Row Productions"
       person_id: "pbp-frontrowproductions"
@@ -212,6 +227,42 @@ people:
     - role: "Stage Manager"
       name: "Pamela Edington"
       person_id: "86630"
+    - role: "UK Casting"
+      name: "Lisa Makin"
+      person_id: "68023"
+    - role: "U.S. Casting"
+      name: "Ciaran O'Reilly"
+      person_id: "18247"
+    - role: "U.S. Casting"
+      name: "Charlotte Moore"
+      person_id: "pbp-charlottemoore"
+    - role: "General Manager"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "General Manager"
+      name: "Laura Green"
+      person_id: "64914"
+    - role: "Company Manager"
+      name: "Marc Borsak"
+      person_id: "71983"
+    - role: "General Press Representative"
+      name: "Helene Davis Publicity"
+      person_id: "45777"
+    - role: "Press Representative"
+      name: "Helene Davis"
+      person_id: "45776"
+    - role: "Press Representative"
+      name: "Beth Stevens"
+      person_id: "10345"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Marketing"
+      name: "Scott Walton Communications"
+      person_id: "99079"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -569,24 +620,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | James D Stern, Judith Marinoff, Nancy Myers |
-| Company Manager | Marc Borsak |
-| General Manager | Laura Green, Richard Frankel |
-| General Press Representative | Helene Davis Publicity |
 | Manhattan Theatre Club Executive Producer | Barry Grove |
-| Marketing | Scott Walton Communications, TMG - The Marketing Group |
 | Original Producer | The Royal Court Theatre |
-| Press Representative | Beth Stevens, Helene Davis |
 | Producer | ATG Entertainment, Jujamcyn Theaters, Manhattan+Theatre+Club, Marc Routh, Richard Frankel, Steven Baruch, The Turnstyle Group, Tom Viertel |
-| U.S. Casting | Charlotte Moore, Ciaran O'Reilly |
-| UK Casting | Lisa Makin |
-| advertising | Inc. Serino Coyne |
 | associate producer | James D Stern |
-| company manager | Marc Borsak |
-| general manager | Richard Frankel Productions |
-| marketing | Scott Walton Communications |
-| press representative | Helene Davis |
 | producer | Thomas Viertel |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -594,9 +632,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Marc Borsak |
+| General Manager | Laura Green, Richard Frankel |
+| General Press Representative | Helene Davis Publicity |
+| Marketing | Scott Walton Communications, TMG - The Marketing Group |
+| Press Representative | Beth Stevens, Helene Davis |
 | Production Stage Manager | Brian Meister |
 | Stage Manager | Pamela Edington |
+| U.S. Casting | Charlotte Moore, Ciaran O'Reilly |
+| UK Casting | Lisa Makin |
 | UK Production Manager | Ed Wilson, Front Row Productions |
+| advertising | Inc. Serino Coyne |
+| company manager | Marc Borsak |
+| general manager | Richard Frankel Productions |
+| marketing | Scott Walton Communications |
+| press representative | Helene Davis |
 | production stage manager | Brian Meister |
 
 ## Orchestra

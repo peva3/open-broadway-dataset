@@ -304,6 +304,15 @@ people:
     - role: "assistant stage manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
     - role: "production stage manager"
       name: "Peter Glazer"
       person_id: "89171"
@@ -319,6 +328,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Dwight R. B. Cook"
       person_id: "pbp-dwightrbcook"
+    - role: "Company Manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
+    - role: "General Press Representative"
+      name: "The Joshua Ellis Office"
+      person_id: "pbp-thejoshuaellisoffice"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -507,18 +525,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | The Boys' and Girls' Club of Newark, Inc. |
-| Company Manager | Douglas C Baker |
 | Executive Producer | David, Strong, Warner, Inc. |
-| General Press Representative | The Joshua Ellis Office |
 | Original Producer | Brooklyn Academy of Music |
 | Producer | Fifth Avenue Productions, Liza Lorwin, Louis Busch Hager, Playhouse Square Center, The+Dodgers |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Douglas C Baker |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Fifth Avenue Productions |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -526,10 +538,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Dwight R. B. Cook |
+| Company Manager | Douglas C Baker |
+| General Press Representative | The Joshua Ellis Office |
 | Production Stage Manager | Peter Glazer |
 | Stage Manager | Susan Green |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Douglas C Baker |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Peter Glazer |
 | stage manager | Susan Green |
 

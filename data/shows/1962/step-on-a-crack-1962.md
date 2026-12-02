@@ -188,6 +188,9 @@ people:
     - role: "Stage Manager"
       name: "Frank Gero"
       person_id: "35480"
+    - role: "General Press Representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -328,7 +331,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Phillip Bloom |
 | Producer | Herbert Swope Jr., Roger L Stevens |
 | producer | Roger L Stevens |
 
@@ -336,6 +338,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Phillip Bloom |
 | Production Stage Manager | Frank Hamilton |
 | Stage Manager | Frank Gero |
 | stage manager | Frank Gero |

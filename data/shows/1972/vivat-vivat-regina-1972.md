@@ -403,6 +403,9 @@ people:
       name: "Samuel Liff"
       person_id: "98381"
   crew:
+    - role: "press representative"
+      name: "Ellen Levene"
+      person_id: "29959"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
@@ -415,6 +418,12 @@ people:
     - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -685,10 +694,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Samuel Liff |
-| Press Representative | Arthur Cantor, Ellen Levene |
 | Producer | Arthur Cantor, David Merrick |
 | associate producer | Samuel Liff |
-| press representative | Ellen Levene |
 | producer | David Merrick |
 | producer (by arrangement with) | Ltd. H.m. Tennent |
 
@@ -696,8 +703,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Arthur Cantor, Ellen Levene |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
+| press representative | Ellen Levene |
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
 

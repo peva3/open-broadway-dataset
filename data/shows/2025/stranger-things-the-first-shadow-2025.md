@@ -775,6 +775,45 @@ people:
     - role: "U.K. Props Supervisor"
       name: "Mary Halliday"
       person_id: "75829"
+    - role: "Associate General Manager"
+      name: "Mattea Cogliano-Benedict"
+      person_id: "pbp-matteacoglianobenedict"
+    - role: "Company Manager"
+      name: "Deirdre Murphy"
+      person_id: "pbp-deirdremurphy"
+    - role: "Associate Company Manager"
+      name: "Anna Cortabitarte"
+      person_id: "pbp-annacortabitarte"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Lilly Claar"
+      person_id: "pbp-lillyclaar"
+    - role: "Press Representative"
+      name: "Alex Seeley"
+      person_id: "pbp-alexseeley"
+    - role: "Press Representative for Netflix"
+      name: "Rae Murillo"
+      person_id: "pbp-raemurillo"
+    - role: "Press Representative"
+      name: "Meredith Foster"
+      person_id: "pbp-meredithfoster"
+    - role: "Press Representative for Netflix"
+      name: "Shannen Heath"
+      person_id: "pbp-shannenheath"
+    - role: "Press Representative for Netflix"
+      name: "Halle Herman"
+      person_id: "pbp-halleherman"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
     - role: "Production Stage Manager"
       name: "Michelle Bosch"
       person_id: "79412"
@@ -802,6 +841,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sydney Scheer"
       person_id: "pbp-sydneyscheer"
+    - role: "General Manager"
+      name: "Mattea Cogliano-Benedict"
+      person_id: "pbp-matteacoglianobenedict"
+    - role: "Associate Company Manager"
+      name: "Mikayla Bump"
+      person_id: "pbp-mikaylabump"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1904,25 +1949,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Associate Company Manager | Anna Cortabitarte, Mikayla Bump |
-| Associate General Manager | Mattea Cogliano-Benedict |
 | Associate Producer | 21 Laps Entertainment, Dan Cohen, Shawn Levy |
 | Associate Producer for SFP | Azera Jones, Max Bittleston |
-| Company Manager | Deirdre Murphy |
 | Creative Producers | The Duffer Brothers |
 | Executive Producer for SFP | Pam Skinner, Thomas Swayne |
-| General Manager | Mattea Cogliano-Benedict |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alex Seeley, Colgan McNeil, Lilly Claar, Matt Polk, Meredith Foster |
-| Press Representative for Netflix | Halle Herman, Rae Murillo, Shannen Heath |
 | Producer | Netflix, Sonia Friedman Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
 | Assistant Stage Manager | Ana M Garcia, Angela M. Griggs, Anita Shastri, Imani Champion, Kaitlin Leigh Marsh, Rachael Wilkin, Sydney Scheer |
+| Associate Company Manager | Anna Cortabitarte, Mikayla Bump |
+| Associate General Manager | Mattea Cogliano-Benedict |
+| Company Manager | Deirdre Murphy |
+| General Manager | Mattea Cogliano-Benedict |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alex Seeley, Colgan McNeil, Lilly Claar, Matt Polk, Meredith Foster |
+| Press Representative for Netflix | Halle Herman, Rae Murillo, Shannen Heath |
 | Production Stage Manager | Michelle Bosch, Rolt Smith |
 | Props Supervisor | JR Goodman, Ray Wetmore |
 | Stage Manager | Anita Shastri, Kaitlin Leigh Marsh, Matthew Kurtis Lutz, Michelle Bosch |

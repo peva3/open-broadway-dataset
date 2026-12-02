@@ -201,24 +201,63 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "press representative"
+      name: "Bill Evans"
+      person_id: "11120"
     - role: "production stage manager"
       name: "David Taylor"
       person_id: "22335"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
     - role: "stage manager"
       name: "Lani Sundsten"
       person_id: "64597"
+    - role: "company manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
     - role: "Production Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
     - role: "Stage Manager"
       name: "Lani Sundsten"
       person_id: "64597"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Advertising"
+      name: "The Entertainment Group of J. W. Thompson"
+      person_id: "pbp-theentertainmentgroupofjwthompson"
     - role: "Production Stage Manager"
       name: "David Taylor"
       person_id: "22335"
     - role: "Stage Manager"
       name: "Beverley Randolph"
       person_id: "10917"
+    - role: "Company Manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -469,26 +508,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
-| Casting | Barry Moss, Julie Hughes |
-| Company Manager | Leo K Cohen, Susan Bell |
-| General Manager | Jose Véga |
-| Press Representative | Bill Evans, Howard Atlee |
 | Producer | Emanuel Azenberg |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Leslie Butler |
-| casting | Barry Moss |
-| company manager | Leo K Cohen |
-| general manager | Jose Véga |
-| press representative | Bill Evans |
 | producer | Emanuel Azenberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Leo K Cohen, Susan Bell |
+| General Manager | Jose Véga |
+| Press Representative | Bill Evans, Howard Atlee |
 | Production Stage Manager | Charles Blackwell, David Taylor |
 | Stage Manager | Beverley Randolph, Lani Sundsten |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Barry Moss |
+| company manager | Leo K Cohen |
+| general manager | Jose Véga |
+| press representative | Bill Evans |
 | production stage manager | David Taylor |
 | stage manager | Lani Sundsten |
 

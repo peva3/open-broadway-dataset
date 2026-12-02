@@ -587,9 +587,27 @@ people:
       name: "Kaede Seville"
       person_id: "61685"
   crew:
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "company manager"
+      name: "Dana Sherman"
+      person_id: "20810"
     - role: "assistant stage manager"
       name: "Greta Minsky"
       person_id: "42049"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "associate company manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "stage manager"
       name: "Thomas A Bartlett"
       person_id: "104319"
@@ -599,6 +617,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Greta Minsky"
       person_id: "42049"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Company Manager"
+      name: "Dana Sherman"
+      person_id: "20810"
+    - role: "Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "bass"
       performer: "Bill Sloat"
@@ -1266,29 +1299,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Kaede Seville |
-| Casting | Jay Binder |
-| Company Manager | Dana Sherman |
-| General Manager | Leonard Soloway |
-| Press Representative | Bill Evans |
 | Producer | Emanuel Azenberg, Gladys Nederlander, James M Nederlander, Office Two-One, Inc, Richard M Kagan, Stewart F Lane |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Sammy Ledbetter |
 | associate producer | Kaede Seville |
-| casting | Jay Binder |
-| company manager | Dana Sherman |
-| general manager | Leonard Soloway |
-| press representative | Bill Evans +Associates |
 | producer | Gladys Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Greta Minsky |
+| Casting | Jay Binder |
+| Company Manager | Dana Sherman |
+| General Manager | Leonard Soloway |
+| Press Representative | Bill Evans |
 | Stage Manager | Thomas A Bartlett |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Greta Minsky |
+| associate company manager | Sammy Ledbetter |
+| casting | Jay Binder |
+| company manager | Dana Sherman |
+| general manager | Leonard Soloway |
+| press representative | Bill Evans +Associates |
 | stage manager | Thomas A Bartlett |
 
 ## Orchestra

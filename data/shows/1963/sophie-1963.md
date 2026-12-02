@@ -521,6 +521,12 @@ people:
       name: "Hal Grossman"
       person_id: "42893"
   crew:
+    - role: "company manager"
+      name: "Boris Bernardi"
+      person_id: "12479"
+    - role: "general press representative"
+      name: "Marvin Kohn"
+      person_id: "75471"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
@@ -530,6 +536,12 @@ people:
     - role: "Stage Manager"
       name: "Julian Barry"
       person_id: "61052"
+    - role: "Company Manager"
+      name: "Boris Bernardi"
+      person_id: "12479"
+    - role: "General Press Representative"
+      name: "Marvin Kohn"
+      person_id: "75471"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -722,12 +734,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Boris Bernardi |
-| General Press Representative | Marvin Kohn |
 | Producer | Hal Grossman, Len Bedsow |
 | assistant to the producer | James Nygren |
-| company manager | Boris Bernardi |
-| general press representative | Marvin Kohn |
 | producer | Hal Grossman |
 | producer (in association with) | Michael Pollack |
 
@@ -735,8 +743,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Boris Bernardi |
+| General Press Representative | Marvin Kohn |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Julian Barry |
+| company manager | Boris Bernardi |
+| general press representative | Marvin Kohn |
 | production stage manager | Mortimer Halpern |
 
 ## Orchestra

@@ -192,9 +192,18 @@ people:
     - role: "stage manager"
       name: "Bernard Pollock"
       person_id: "9667"
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
     - role: "production stage manager"
       name: "Burry Fredrik"
       person_id: "13535"
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "production manager"
       name: "Selma Tamber"
       person_id: "99254"
@@ -210,6 +219,24 @@ people:
     - role: "Production Manager"
       name: "Selma Tamber"
       person_id: "99254"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "Press Representative"
+      name: "Jay Russell"
+      person_id: "53347"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -458,24 +485,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| General Manager | C Edwin Knill |
-| Press Representative | Bernard Simon, David Powers, Harvey B Sabinson, Jay Russell |
 | Producer | Arnold Saint Subber, Elia Kazan |
-| advertising | Ingram Ash |
-| general manager | C Edwin Knill |
-| press representative | Bernard Simon |
 | producer | Arnold Saint Subber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Anthony Ray |
+| General Manager | C Edwin Knill |
+| Press Representative | Bernard Simon, David Powers, Harvey B Sabinson, Jay Russell |
 | Production Manager | Selma Tamber |
 | Production Stage Manager | Burry Fredrik |
 | Stage Manager | Bernard Pollock |
+| advertising | Ingram Ash |
 | assistant stage manager | Anthony Ray |
+| general manager | C Edwin Knill |
+| press representative | Bernard Simon |
 | production manager | Selma Tamber |
 | production stage manager | Burry Fredrik |
 | stage manager | Bernard Pollock |

@@ -328,12 +328,33 @@ people:
       name: "Philip M Getter"
       person_id: "89781"
   crew:
+    - role: "press representative"
+      name: "Alpert  LeVine"
+      person_id: "4025"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "stage manager"
       name: "Christopher A Cohen"
       person_id: "17997"
     - role: "assistant stage manager"
       name: "Jack Magradey"
       person_id: "50451"
+    - role: "assistant company manager"
+      name: "Jodi Moss"
+      person_id: "56193"
+    - role: "company manager"
+      name: "Joel Wyman"
+      person_id: "56634"
+    - role: "press associate"
+      name: "Mark Goldstaub"
+      person_id: "74639"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "production stage manager"
       name: "Thomas Kelly"
       person_id: "104583"
@@ -346,6 +367,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jack Magradey"
       person_id: "50451"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Company Manager"
+      name: "Charles Willard"
+      person_id: "82672"
+    - role: "Assistant Company Manager"
+      name: "Jodi Moss"
+      person_id: "56193"
+    - role: "Company Manager"
+      name: "Joel Wyman"
+      person_id: "56634"
+    - role: "Press Representative"
+      name: "Alpert  LeVine"
+      person_id: "4025"
+    - role: "Press Associate"
+      name: "Mark Goldstaub"
+      person_id: "74639"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -732,34 +780,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Assistant Company Manager | Jodi Moss |
 | Associate Producer | Philip M Getter |
-| Casting | Fran Kumin, Meg Simon |
 | Co-Producer | Roy A Somlyo |
-| Company Manager | Charles Willard, Joel Wyman |
-| General Manager | Roy A Somlyo |
-| Press Associate | Mark Goldstaub |
-| Press Representative | Alpert  LeVine |
 | Producer | Alexander H Cohen, Hildy Parks |
-| advertising | Ash  LeDonne |
-| assistant company manager | Jodi Moss |
 | associate producer | Philip M Getter |
-| casting | Meg Simon |
-| company manager | Joel Wyman |
-| general manager | Roy A Somlyo |
-| press associate | Mark Goldstaub |
-| press representative | Alpert  LeVine |
 | producer | Hildy Parks |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant Company Manager | Jodi Moss |
 | Assistant Stage Manager | Jack Magradey |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Charles Willard, Joel Wyman |
+| General Manager | Roy A Somlyo |
+| Press Associate | Mark Goldstaub |
+| Press Representative | Alpert  LeVine |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Christopher Cohen |
+| advertising | Ash  LeDonne |
+| assistant company manager | Jodi Moss |
 | assistant stage manager | Jack Magradey |
+| casting | Meg Simon |
+| company manager | Joel Wyman |
+| general manager | Roy A Somlyo |
+| press associate | Mark Goldstaub |
+| press representative | Alpert  LeVine |
 | production stage manager | Thomas Kelly |
 | stage manager | Christopher A Cohen |
 

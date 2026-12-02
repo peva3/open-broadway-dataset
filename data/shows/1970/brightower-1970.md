@@ -172,18 +172,42 @@ people:
       name: "Michael Byron"
       person_id: "pbp-michaelbyron"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Andy M Rasbury"
       person_id: "4885"
     - role: "production stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "press representative"
+      name: "Midori Lederer"
+      person_id: "79521"
+    - role: "general manager"
+      name: "Richard Seader"
+      person_id: "93132"
     - role: "Production Stage Manager"
       name: "Harry Young"
       person_id: "44530"
     - role: "Stage Manager"
       name: "Andy M Rasbury"
       person_id: "4885"
+    - role: "General Manager"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "General Press Representative"
+      name: "Bill Doll &amp; Company, Inc."
+      person_id: "pbp-billdollampcompanyinc"
+    - role: "Press Representative"
+      name: "Midori Lederer"
+      person_id: "79521"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -339,23 +363,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| General Manager | Richard Seader |
-| General Press Representative | Bill Doll &amp; Company, Inc. |
-| Press Representative | Midori Lederer |
 | Producer | Mel Weiser, Michael Byron |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Richard Seader |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Midori Lederer |
 | producer | Mel Weiser |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | Richard Seader |
+| General Press Representative | Bill Doll &amp; Company, Inc. |
+| Press Representative | Midori Lederer |
 | Production Stage Manager | Harry Young |
 | Stage Manager | Andy M Rasbury |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Richard Seader |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Midori Lederer |
 | production stage manager | Harry Young |
 | stage manager | Andy M Rasbury |
 

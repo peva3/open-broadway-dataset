@@ -190,12 +190,21 @@ people:
   creative: []
   producers: []
   crew:
+    - role: "press representative"
+      name: "Sheila Porter"
+      person_id: "99650"
     - role: "stage manager"
       name: "William Hammond"
       person_id: "110797"
     - role: "Stage Manager"
       name: "William Hammond"
       person_id: "110797"
+    - role: "Press Representative"
+      name: "Sheila Porter"
+      person_id: "99650"
+    - role: "Press Representative"
+      name: "Lillian Libman"
+      person_id: "67448"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -339,16 +348,15 @@ No design credits recorded.
 
 ## Producing and Management
 
-| Role | Person |
-| --- | --- |
-| Press Representative | Lillian Libman, Sheila Porter |
-| press representative | Sheila Porter |
+No producing and management credits recorded.
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lillian Libman, Sheila Porter |
 | Stage Manager | William Hammond |
+| press representative | Sheila Porter |
 | stage manager | William Hammond |
 
 ## Orchestra

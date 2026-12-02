@@ -265,15 +265,42 @@ people:
       name: "Frederick R Selch"
       person_id: "37019"
   crew:
+    - role: "general press representative"
+      name: "Alpert  LeVine"
+      person_id: "4025"
+    - role: "casting"
+      name: "Cheryl Raab"
+      person_id: "17511"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
     - role: "production stage manager"
       name: "Jonathan Weiss"
       person_id: "59220"
+    - role: "general manager"
+      name: "Robert S Fishko"
+      person_id: "94768"
     - role: "Production Stage Manager"
       name: "Alisa Adler"
       person_id: "3572"
     - role: "Production Stage Manager"
       name: "Jonathan Weiss"
       person_id: "59220"
+    - role: "Casting"
+      name: "Cheryl Raab"
+      person_id: "17511"
+    - role: "General Manager"
+      name: "Robert S Fishko"
+      person_id: "94768"
+    - role: "General Press Representative"
+      name: "Alpert  LeVine"
+      person_id: "4025"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -431,23 +458,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner |
 | Associate Producer | Cheryl Raab |
-| Casting | Cheryl Raab |
-| General Manager | Robert S Fishko |
-| General Press Representative | Alpert  LeVine |
 | Producer | Frederick R Selch |
-| advertising | Jon Wilner |
-| casting | Cheryl Raab |
-| general manager | Robert S Fishko |
-| general press representative | Alpert  LeVine |
 | producer | Frederick R Selch |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Casting | Cheryl Raab |
+| General Manager | Robert S Fishko |
+| General Press Representative | Alpert  LeVine |
 | Production Stage Manager | Alisa Adler, Jonathan Weiss |
+| advertising | Jon Wilner |
+| casting | Cheryl Raab |
+| general manager | Robert S Fishko |
+| general press representative | Alpert  LeVine |
 | production stage manager | Jonathan Weiss |
 
 ## Orchestra

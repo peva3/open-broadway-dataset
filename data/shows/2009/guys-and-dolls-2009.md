@@ -750,12 +750,36 @@ people:
     - role: "assistant stage manager"
       name: "Alex Lyu Volckhausen"
       person_id: "2514"
+    - role: "marketing"
+      name: "Anne Rippey"
+      person_id: "5904"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "associate general manager"
+      name: "Chris Morey"
+      person_id: "17745"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "general manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "company manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
     - role: "stage manager"
       name: "Kelly Martindale"
       person_id: "63094"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "assistant company manager"
+      name: "Sherra Johnston"
+      person_id: "99804"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -765,6 +789,51 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alex Lyu Volckhausen"
       person_id: "2514"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "Carl Pasbjerg"
+      person_id: "14356"
+    - role: "Associate General Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "General Manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "Assistant to the General Managers"
+      name: "Tegan Meyer"
+      person_id: "103374"
+    - role: "Company Manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "Assistant Company Manager"
+      name: "Sherra Johnston"
+      person_id: "99804"
+    - role: "Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Michelle Bergmann"
+      person_id: "pbp-michellebergmann"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Marketing"
+      name: "Anne Rippey"
+      person_id: "5904"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Assistant Stage Manager"
       name: "Jennifer Slattery"
       person_id: "pbp-jenniferslattery"
@@ -1279,39 +1348,39 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Sherra Johnston |
-| Assistant to the General Managers | Tegan Meyer |
-| Associate General Manager | Chris Morey |
 | Associate Producer | Jill Lenhart, Peter Godfrey |
-| Casting | The TRC Company |
-| Company Manager | Jim Brandeberry |
 | Executive Producer | David Lazar |
-| General Manager | Carl Pasbjerg, Frank Scardino |
-| Marketing | Anne Rippey, Type A Marketing |
-| Press Representative | Barlow Hartman, John Barlow, Juliana Hannett, Michael Hartman, Michelle Bergmann |
 | Producer | ATG Entertainment, Bill Kenwright, Dallas Summer Musicals, Darren Bagert, David Mirvish, Howard Panter, Independent Presenters Network, Michael Jenkins, Nederlander Presentations Inc, Norman Tulchin, Northwater Entertainment, Olympus Theatricals, Robert G Bartner, Sonia Friedman Productions, Steven Tulchin, Tom Gregory |
-| advertising | Inc. Spotco |
-| assistant company manager | Sherra Johnston |
-| associate general manager | Chris Morey |
 | associate producer | Jill Lenhart |
 | associate producer (infinity stages) | Adam Sansiveri |
-| casting | Tara Rubin Casting |
-| company manager | Jim Brandeberry |
 | executive producer | David Lazar |
-| general manager | Frank Scardino |
-| marketing | Anne Rippey |
-| press representative | Barlow Hartman Public Relations |
 | producer | Olympus Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Sherra Johnston |
 | Assistant Stage Manager | Alex Lyu Volckhausen, Andrew C. Gottlieb, Jennifer Slattery |
+| Assistant to the General Managers | Tegan Meyer |
+| Associate General Manager | Chris Morey |
+| Casting | The TRC Company |
+| Company Manager | Jim Brandeberry |
+| General Manager | Carl Pasbjerg, Frank Scardino |
+| Marketing | Anne Rippey, Type A Marketing |
+| Press Representative | Barlow Hartman, John Barlow, Juliana Hannett, Michael Hartman, Michelle Bergmann |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Kelly A Martindale |
+| advertising | Inc. Spotco |
+| assistant company manager | Sherra Johnston |
 | assistant stage manager | Alex Lyu Volckhausen |
+| associate general manager | Chris Morey |
+| casting | Tara Rubin Casting |
+| company manager | Jim Brandeberry |
+| general manager | Frank Scardino |
+| marketing | Anne Rippey |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Frank Hartenstein |
 | stage manager | Kelly Martindale |
 

@@ -208,6 +208,9 @@ people:
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
   crew:
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - role: "Production Manager"
       name: "Paul Smithyman"
       person_id: "87999"
@@ -223,6 +226,27 @@ people:
     - role: "Props Supervisor"
       name: "Rachel M. F. Kenner"
       person_id: "pbp-rachelmfkenner"
+    - role: "General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Associate General Manager"
+      name: "Laura Stuart"
+      person_id: "65023"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Associate Company Manager"
+      name: "Mia Rosenfeld"
+      person_id: "pbp-miarosenfeld"
+    - role: "General Press Agent"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Associate"
+      name: "Nicholas Buchholz"
+      person_id: "pbp-nicholasbuchholz"
+    - role: "Advertising/Marketing/Social"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -461,14 +485,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing/Social | SpotCo |
-| Associate Company Manager | Mia Rosenfeld |
-| Associate General Manager | Laura Stuart |
-| Casting | Daniel Swee |
-| Company Manager | Matthew Markoff |
-| General Manager | Jessica Niebanck |
-| General Press Agent | Juliana Hannett |
-| Press Associate | Nicholas Buchholz |
 | Producer | Lincoln Center Theater |
 
 ## Stage Crew
@@ -477,6 +493,14 @@ No music credits recorded.
 | --- | --- |
 | 1st Assistant Stage Manager | Kaitlin Leigh Marsh |
 | 2nd Assistant Stage Manager | Roxana Khan |
+| Advertising/Marketing/Social | SpotCo |
+| Associate Company Manager | Mia Rosenfeld |
+| Associate General Manager | Laura Stuart |
+| Casting | Daniel Swee |
+| Company Manager | Matthew Markoff |
+| General Manager | Jessica Niebanck |
+| General Press Agent | Juliana Hannett |
+| Press Associate | Nicholas Buchholz |
 | Production Manager | Paul Smithyman |
 | Props Supervisor | Rachel M. F. Kenner |
 | Stage Manager | Jennifer Rae Moore |

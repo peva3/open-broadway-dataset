@@ -296,6 +296,18 @@ people:
     - role: "assistant stage manager"
       name: "Jenn McNeil"
       person_id: "54413"
+    - role: "lct general manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "company manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "general press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -308,6 +320,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jenn McNeil"
       person_id: "54413"
+    - role: "LCT General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "LCT Associate General Manager"
+      name: "Meghan Lantzy"
+      person_id: "77983"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "LCT Press Associate"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "LCT Press Associate"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -806,18 +839,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Matthew Markoff |
-| LCT Associate General Manager | Meghan Lantzy |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Jessica Niebanck |
-| LCT General Press Agent | Philip Rinaldi |
-| LCT Press Associate | Amanda Kaus, Barbara Carroll |
 | Producer | Lincoln Center Theater |
-| advertising | Inc. Serino Coyne |
-| company manager | Matthew Markoff |
-| general press representative | Philip Rinaldi |
-| lct general manager | Jessica Niebanck |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Bob Boyett |
 
@@ -825,11 +848,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Jenn McNeil |
+| Company Manager | Matthew Markoff |
+| LCT Associate General Manager | Meghan Lantzy |
 | LCT Associate Production Manager | Paul Smithyman |
+| LCT General Manager | Jessica Niebanck |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Press Associate | Amanda Kaus, Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | James FitzSimmons |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Jenn McNeil |
+| company manager | Matthew Markoff |
+| general press representative | Philip Rinaldi |
+| lct general manager | Jessica Niebanck |
 | production manager | Jeff Hamlin |
 | production stage manager | James FitzSimmons |
 

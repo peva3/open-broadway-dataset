@@ -176,9 +176,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jessica R. Aguilar"
       person_id: "pbp-jessicaraguilar"
+    - role: "Company Manager"
+      name: "Dylan Glen"
+      person_id: "pbp-dylanglen"
+    - role: "Assistant Company Manager"
+      name: "Uriel Trepman Attie"
+      person_id: "pbp-urieltrepmanattie"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Kendall Edwards"
+      person_id: "pbp-kendalledwards"
+    - role: "Press Representative"
+      name: "Bailey Everett"
+      person_id: "pbp-baileyeverett"
+    - role: "Advertising/Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Stage Manager"
       name: "María De Barros"
       person_id: "pbp-mariadebarros"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Christopher Reyes"
+      person_id: "pbp-christopherreyes"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -335,15 +365,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | SpotCo |
-| Assistant Company Manager | Uriel Trepman Attie |
 | Assistant Producer | Jack Farrell |
 | Co-Producer | Audible, Concord Theatricals, Craig Balsam, Declan and Julia Kelly, Eilene Davidson, Eoghan Quigley, Gerard McNaughton, Irish Arts Center, Jamie deRoy, John and Bebe Finn, Loretta Brennan Glucksman, Lovano, Michael Gleeson, Stephanie P McClelland, Thomas M. Neff, Willette Murphy Klausner |
-| Company Manager | Dylan Glen |
 | Executive Producer | Jillian Robbins, John Johnson, Sue Wagner |
-| General Press Representative | DKC/O&amp;M |
 | Originating Producer | Landmark Productions |
-| Press Representative | Bailey Everett, Christopher Reyes, Kendall Edwards, Marie Bshara, Pete Sanders, Rick Miramontez |
 | Producer | Anne Clarke, Mara Isaacs, Neal Street Productions |
 | Producer for Neal Street Productions | Caro Newling |
 
@@ -351,7 +376,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | SpotCo |
+| Assistant Company Manager | Uriel Trepman Attie |
 | Assistant Stage Manager | Jessica R. Aguilar |
+| Company Manager | Dylan Glen |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Bailey Everett, Christopher Reyes, Kendall Edwards, Marie Bshara, Pete Sanders, Rick Miramontez |
 | Production Stage Manager | Gwendolyn M Gilliam |
 | Stage Manager | María De Barros |
 

@@ -265,6 +265,21 @@ people:
     - role: "assistant stage manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "general press representative"
+      name: "Larry Weinberg"
+      person_id: "64822"
+    - role: "casting"
+      name: "Norman Meranus"
+      person_id: "85453"
+    - role: "company manager"
+      name: "Randy Meyer"
+      person_id: "91383"
+    - role: "assistant to the general manager"
+      name: "Tegan Meyer"
+      person_id: "103374"
+    - role: "general manager"
+      name: "Production Group"
+      person_id: "103990"
     - role: "Production Stage Manager"
       name: "C Randall White"
       person_id: "13826"
@@ -274,6 +289,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sandra M. Franck"
       person_id: "pbp-sandramfranck"
+    - role: "Casting"
+      name: "Norman Meranus"
+      person_id: "85453"
+    - role: "General Manager"
+      name: "Theatre Production Group"
+      person_id: "pbp-theatreproductiongroup"
+    - role: "Company Manager"
+      name: "Randy Meyer"
+      person_id: "91383"
+    - role: "General Press Representative"
+      name: "Larry Weinberg"
+      person_id: "64822"
+    - role: "Advertising/Marketing"
+      name: "Echo Advertising"
+      person_id: "26516"
   orchestra:
     - instrument: "Keyboards I"
       performer: "Joseph Baker"
@@ -489,17 +519,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | Echo Advertising |
-| Casting | Norman Meranus |
-| Company Manager | Randy Meyer |
-| General Manager | Theatre Production Group |
-| General Press Representative | Larry Weinberg |
 | Producer | James Scibelli, Jon Stoll, Jyll Rosenfeld |
-| assistant to the general manager | Tegan Meyer |
-| casting | Norman Meranus |
-| company manager | Randy Meyer |
-| general manager | Production Group |
-| general press representative | Larry Weinberg |
 | producer | Jon Stoll |
 | producer (in association with) | John Morgan |
 
@@ -507,9 +527,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | Echo Advertising |
 | Assistant Stage Manager | Don Myers, Sandra M. Franck |
+| Casting | Norman Meranus |
+| Company Manager | Randy Meyer |
+| General Manager | Theatre Production Group |
+| General Press Representative | Larry Weinberg |
 | Production Stage Manager | C Randall White |
 | assistant stage manager | Don Myers |
+| assistant to the general manager | Tegan Meyer |
+| casting | Norman Meranus |
+| company manager | Randy Meyer |
+| general manager | Production Group |
+| general press representative | Larry Weinberg |
 | production stage manager | C Randall White |
 
 ## Orchestra

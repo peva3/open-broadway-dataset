@@ -383,9 +383,24 @@ people:
       name: "Thomas Schumacher"
       person_id: "104746"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Becky Fleming"
       person_id: "8976"
+    - role: "press representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "company manager"
+      name: "Eduardo Castro"
+      person_id: "27618"
+    - role: "assistant company manager"
+      name: "Emily Powell"
+      person_id: "30765"
+    - role: "casting"
+      name: "Justin Huff"
+      person_id: "61572"
     - role: "production stage manager"
       name: "Thomas J Gates"
       person_id: "104552"
@@ -726,12 +741,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | Emily Powell |
 | associate producer | Anne Quart |
-| casting | Justin Huff |
-| company manager | Eduardo Castro |
-| press representative | Dennis Crowley |
 | producer | Disney Theatrical Productions |
 | producer (disney theatrical productions) | Thomas Schumacher |
 | producer (world premiere) | Producing Artistic Director; Todd Sch Paper Mill Playhouse (mark S. Hoebee |
@@ -740,7 +750,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | Emily Powell |
 | assistant stage manager | Becky Fleming |
+| casting | Justin Huff |
+| company manager | Eduardo Castro |
+| press representative | Dennis Crowley |
 | production stage manager | Thomas J Gates |
 | stage manager | Timothy Eaker |
 

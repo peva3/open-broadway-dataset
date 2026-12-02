@@ -209,9 +209,24 @@ people:
       name: "George Abbott"
       person_id: "38274"
   crew:
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "company manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "press representative"
+      name: "Charles Washburn"
+      person_id: "17126"
+    - role: "casting"
+      name: "Garson Kanin"
+      person_id: "37660"
     - role: "assistant stage manager"
       name: "James Monks"
       person_id: "51927"
+    - role: "assistant press representative"
+      name: "Robert Foulk"
+      person_id: "94117"
     - role: "stage manager"
       name: "Robert Griffith"
       person_id: "94178"
@@ -224,6 +239,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Monks"
       person_id: "51927"
+    - role: "Casting"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - role: "Casting"
+      name: "Edith Van Cleve"
+      person_id: "27222"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Company Manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "Press Representative"
+      name: "Charles Washburn"
+      person_id: "17126"
+    - role: "Assistant Press Representative"
+      name: "Robert Foulk"
+      person_id: "94117"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -376,25 +409,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Robert Foulk |
-| Casting | Edith Van Cleve, Garson Kanin |
-| Company Manager | Charles Harris |
-| General Manager | Carl Fisher |
-| Press Representative | Charles Washburn |
 | Producer | George Abbott |
-| assistant press representative | Robert Foulk |
-| casting | Garson Kanin |
-| company manager | Charles Harris |
-| general manager | Carl Fisher |
-| press representative | Charles Washburn |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Robert Foulk |
 | Assistant Stage Manager | James Monks, Lamar King |
+| Casting | Edith Van Cleve, Garson Kanin |
+| Company Manager | Charles Harris |
+| General Manager | Carl Fisher |
+| Press Representative | Charles Washburn |
 | Stage Manager | Robert E Griffith |
+| assistant press representative | Robert Foulk |
 | assistant stage manager | James Monks |
+| casting | Garson Kanin |
+| company manager | Charles Harris |
+| general manager | Carl Fisher |
+| press representative | Charles Washburn |
 | stage manager | Robert Griffith |
 
 ## Orchestra

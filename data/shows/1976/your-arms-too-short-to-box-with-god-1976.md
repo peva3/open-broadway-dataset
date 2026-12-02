@@ -289,6 +289,9 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "press representative"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
     - role: "production stage manager"
       name: "Haig Shepherd"
       person_id: "42848"
@@ -301,6 +304,15 @@ people:
     - role: "Stage Manager"
       name: "Robert Charles"
       person_id: "93870"
+    - role: "Press Representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
+    - role: "Press Representative"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
+    - role: "Press Representative"
+      name: "Terry M. Lilly"
+      person_id: "pbp-terrymlilly"
   orchestra:
     - instrument: "keyboards"
       performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -583,17 +595,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Anne Obert Weinberg, Henry Luhrman Associates, Terry M. Lilly |
 | Producer | Frankie Hewitt, The Shubert Organization |
-| press representative | Anne Obert Weinberg |
 | producer | Frankie Hewitt |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Anne Obert Weinberg, Henry Luhrman Associates, Terry M. Lilly |
 | Production Stage Manager | Haig Shepherd |
 | Stage Manager | Robert Charles |
+| press representative | Anne Obert Weinberg |
 | production stage manager | Haig Shepherd |
 | stage manager | Robert Charles |
 

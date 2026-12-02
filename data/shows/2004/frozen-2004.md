@@ -295,15 +295,33 @@ people:
       name: "Mary Fusco"
       person_id: "75791"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production manager"
       name: "BD White"
       person_id: "7989"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "assistant stage manager"
       name: "Elizabeth Moloney"
       person_id: "29683"
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
+    - role: "company manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "general manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Manager"
       name: "BD White"
       person_id: "7989"
@@ -316,6 +334,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Elizabeth Moloney"
       person_id: "29683"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Company Manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Adriana Douzos"
+      person_id: "pbp-adrianadouzos"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -675,23 +717,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Edmund Fusco, Mary Fusco |
-| Casting | Bernard Telsey |
-| Company Manager | Kim Sellon |
-| General Manager | Roy Gabay |
-| General Press Representative | Aperture Public Relations |
-| Marketing | TMG - The Marketing Group |
 | Original Producer | MCC Theater |
-| Press Representative | Adriana Douzos, Chris Boneau |
 | Producer | Beth Smith, Darren Bagert, Frederick Zollo, Hal Newman, Jeffrey A. Sine, Jim Baldassare, Lorie Cowen Levy, MCC Theater, Marianne Mills, Michael Filerman, Morton Swinsky, Nicholas Paleologos, Peggy Hill, Roy Gabay, Ruth Hendel, Spring Sirkin, Thompson H. Rogers |
-| advertising | Inc. Spotco |
 | associate producer | Mary Fusco |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Kim Sellon |
-| general manager | Roy Gabay |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Boneau  Bryan Brown |
 | producer | Frederick Zollo |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -699,10 +728,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Elizabeth Moloney, Neil Krasnow |
+| Casting | Bernard Telsey |
+| Company Manager | Kim Sellon |
+| General Manager | Roy Gabay |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Adriana Douzos, Chris Boneau |
 | Production Manager | BD White |
 | Production Stage Manager | James FitzSimmons |
+| advertising | Inc. Spotco |
 | assistant stage manager | Elizabeth Moloney |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Kim Sellon |
+| general manager | Roy Gabay |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Boneau  Bryan Brown |
 | production manager | BD White |
 | production stage manager | James FitzSimmons |
 

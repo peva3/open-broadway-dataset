@@ -247,18 +247,42 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
+    - role: "press representative"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
     - role: "production stage manager"
       name: "John Wallbank"
       person_id: "58775"
     - role: "stage manager"
       name: "Michael Cass Jones"
       person_id: "78526"
+    - role: "general manager"
+      name: "Nelle Nugent"
+      person_id: "84247"
     - role: "Production Stage Manager"
       name: "John Wallbank"
       person_id: "58775"
     - role: "Stage Manager"
       name: "Michael Cass Jones"
       person_id: "78526"
+    - role: "General Manager"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Press Representative"
+      name: "Michael Alpert Public Relations"
+      person_id: "pbp-michaelalpertpublicrelations"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Press"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
+    - role: "Press Representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -523,12 +547,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Nelle Nugent |
-| Press | Anne Obert Weinberg |
-| Press Representative | Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations, Warren Knowlton |
 | Producer | Eddie Kulukundis, James M Nederlander, Roger L Stevens |
-| general manager | Nelle Nugent |
-| press representative | Anne Obert Weinberg |
 | producer | Roger L Stevens |
 | producer (by arrangement with) | Eddie Kulukundis |
 
@@ -536,8 +555,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Nelle Nugent |
+| Press | Anne Obert Weinberg |
+| Press Representative | Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations, Warren Knowlton |
 | Production Stage Manager | John Wallbank |
 | Stage Manager | Michael Cass Jones |
+| general manager | Nelle Nugent |
+| press representative | Anne Obert Weinberg |
 | production stage manager | John Wallbank |
 | stage manager | Michael Cass Jones |
 

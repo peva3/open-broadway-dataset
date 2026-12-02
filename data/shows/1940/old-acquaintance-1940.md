@@ -110,15 +110,39 @@ people:
     - role: "assistant stage manager"
       name: "Andy Anderson"
       person_id: "4854"
+    - role: "general manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "assistant press representative"
+      name: "Howard Newman"
+      person_id: "47494"
+    - role: "business manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
     - role: "stage manager"
       name: "John E Sola"
       person_id: "57357"
+    - role: "press representative"
+      name: "Tom Weatherly"
+      person_id: "105669"
     - role: "Stage Manager"
       name: "John E Sola"
       person_id: "57357"
     - role: "Assistant Stage Manager"
       name: "Andy Anderson"
       person_id: "4854"
+    - role: "General Manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "Business Manager"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
+    - role: "Press Representative"
+      name: "Tom Weatherly"
+      person_id: "105669"
+    - role: "Assistant Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -255,24 +279,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Howard Newman |
-| Business Manager | John H. Del Bondio |
-| General Manager | Forrest C Haring |
-| Press Representative | Tom Weatherly |
 | Producer | Dwight Deere Wiman |
-| assistant press representative | Howard Newman |
-| business manager | JH Del Bondio |
-| general manager | Forrest C Haring |
-| press representative | Tom Weatherly |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Howard Newman |
 | Assistant Stage Manager | Andy Anderson |
+| Business Manager | John H. Del Bondio |
+| General Manager | Forrest C Haring |
+| Press Representative | Tom Weatherly |
 | Stage Manager | John E Sola |
+| assistant press representative | Howard Newman |
 | assistant stage manager | Andy Anderson |
+| business manager | JH Del Bondio |
+| general manager | Forrest C Haring |
+| press representative | Tom Weatherly |
 | stage manager | John E Sola |
 
 ## Orchestra

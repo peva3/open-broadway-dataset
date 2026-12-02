@@ -372,6 +372,15 @@ people:
       name: "Julien Matthews"
       person_id: "pbp-julienmatthews"
   crew:
+    - role: "Casting"
+      name: "C12 Casting"
+      person_id: "pbp-c12casting"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "U.K. Casting"
+      name: "Pearson Casting"
+      person_id: "pbp-pearsoncasting"
     - role: "Production Stage Manager"
       name: "Karen Moore"
       person_id: "61815"
@@ -384,9 +393,57 @@ people:
     - role: "U.K. Props Supervisor"
       name: "Marcus Hall Props"
       person_id: "pbp-marcushallprops"
+    - role: "Associate General Manager"
+      name: "Jessie Douglas"
+      person_id: "pbp-jessiedouglas"
+    - role: "Assistant General Manager"
+      name: "Carrli C. Cooper"
+      person_id: "pbp-carrliccooper"
+    - role: "Company Manager"
+      name: "Brittany Weber"
+      person_id: "pbp-brittanyweber"
+    - role: "Associate Company Manager"
+      name: "Tameka Sadler"
+      person_id: "pbp-tamekasadler"
+    - role: "Assistant Company Manager"
+      name: "Gabriel Terry"
+      person_id: "pbp-gabrielterry"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Evie Freeman"
+      person_id: "pbp-eviefreeman"
+    - role: "Press Representative"
+      name: "Morgan Zysman"
+      person_id: "pbp-morganzysman"
+    - role: "Advertising/Marketing/Social Media"
+      name: "The Pekoe Group"
+      person_id: "103860"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
     - role: "Assistant Stage Manager"
       name: "Jason DePinto"
       person_id: "53115"
+    - role: "Company Manager"
+      name: "Tameka Sadler"
+      person_id: "pbp-tamekasadler"
+    - role: "Associate Company Manager"
+      name: "Uriel Trepman Attie"
+      person_id: "pbp-urieltrepmanattie"
+    - role: "Associate Company Manager"
+      name: "Anna Elisabeth Wheeler"
+      person_id: "pbp-annaelisabethwheeler"
+    - role: "Press Representative"
+      name: "Shea McGovern"
+      person_id: "pbp-sheamcgovern"
   orchestra:
     - instrument: "Drums"
       performer: "Daniel Berkery"
@@ -1531,29 +1588,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing/Social Media | The Pekoe Group |
-| Assistant Company Manager | Gabriel Terry |
-| Assistant General Manager | Carrli C. Cooper |
-| Associate Company Manager | Anna Elisabeth Wheeler, Tameka Sadler, Uriel Trepman Attie |
-| Associate General Manager | Jessie Douglas |
 | Associate Producer | Julien Matthews |
-| Casting | C12 Casting, Carrie Gardner |
 | Co-Producer | 42nd.Club, Adam Cohen/Nick Padgett, Alli Folk/Evelyn Hoffman-Harland &amp; Gregory Stern, Barbara Chiodo, Blume Johnson Rubin &amp; Silver, Bryan McCaffrey, Byron Grote &amp; Susan Miller, Concord Theatricals, Dodge Hall Productions, Feuille Dooley North Productions, IJB Productions, Independent Presenters Network/Lloyd Tichio Productions, James L Simon, Jamie deRoy &amp; Brian Rooney/Corey Brunish &amp; Matthew P. Hui, John Gore Organization, Judith Ann Abrams Productions/The Broadway Investor’s Club, Ken Davenport, Kendall Kellaway III/Megan Minutillo, Lang Entertainment Group, Larry Hirschhorn &amp; Ricardo Hornos/Carl &amp; Jennifer Pasbjerg, Left No Ring Productions, M. Kilburg Reedy, Margot Astrachan/TT Partners, Mark Weinstein, Michael Page/Burnt Umber Productions, Mickey Liddell &amp; Pete Shilaimon, Nick Flatto/Evan &amp; Claudia Caplan Reynolds, Russell Citron, Smedes Stern Productions, Sony Music Entertainment, Stephanie P McClelland, Steve &amp; Paula Reynolds, The Council, The Shubert Organization, Vibecke Dahle Dellapolla/Lynnette Barkley, Wallace-Phoebe/Laurie Oki &amp; Alexander Oki, Walport Productions, Willette &amp; Manny Klausner/Elizabeth Faulkner Salem, You Should Smile More Productions |
-| Company Manager | Brittany Weber, Tameka Sadler |
-| Digital Marketing | SINE Digital |
 | Executive Producer | Andrew Fell |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Evie Freeman, Marie Bshara, Morgan Zysman, Rick Miramontez, Shea McGovern |
 | Producer | Avalon, Jon Thoday, Richard Allen-Turner |
-| U.K. Casting | Pearson Casting |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing/Social Media | The Pekoe Group |
+| Assistant Company Manager | Gabriel Terry |
+| Assistant General Manager | Carrli C. Cooper |
 | Assistant Stage Manager | Beau Lettieri, Jason DePinto |
+| Associate Company Manager | Anna Elisabeth Wheeler, Tameka Sadler, Uriel Trepman Attie |
+| Associate General Manager | Jessie Douglas |
+| Casting | C12 Casting, Carrie Gardner |
+| Company Manager | Brittany Weber, Tameka Sadler |
+| Digital Marketing | SINE Digital |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Evie Freeman, Marie Bshara, Morgan Zysman, Rick Miramontez, Shea McGovern |
 | Production Stage Manager | Karen Moore |
 | Stage Manager | Jeffrey Rodriguez |
+| U.K. Casting | Pearson Casting |
 | U.K. Props Supervisor | Marcus Hall Props |
 
 ## Orchestra

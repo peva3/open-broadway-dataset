@@ -167,15 +167,30 @@ people:
       name: "Theater 1965"
       person_id: "pbp-theater1965"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Arthur Pepine"
       person_id: "7235"
+    - role: "general press representative"
+      name: "Howard Atlee"
+      person_id: "47351"
     - role: "assistant stage manager"
       name: "Joseph Cali"
       person_id: "59462"
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "general manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "company manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "press representative"
+      name: "Warren Pincus"
+      person_id: "109544"
     - role: "Production Stage Manager"
       name: "Mark Wright"
       person_id: "74847"
@@ -185,6 +200,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joseph Cali"
       person_id: "59462"
+    - role: "General Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "Company Manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "General Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "General Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "Press Representative"
+      name: "Warren Pincus"
+      person_id: "109544"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -420,27 +453,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Company Manager | Michael Kasdan |
-| General Manager | Michael Goldreyer |
-| General Press Representative | Howard Atlee, Michael Alpert |
-| Press Representative | Warren Pincus |
 | Producer | Theater 1965 |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Michael Kasdan |
-| general manager | Michael Goldreyer |
-| general press representative | Howard Atlee |
-| press representative | Warren Pincus |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Joseph Cali |
+| Company Manager | Michael Kasdan |
+| General Manager | Michael Goldreyer |
+| General Press Representative | Howard Atlee, Michael Alpert |
+| Press Representative | Warren Pincus |
 | Production Stage Manager | Mark Wright |
 | Stage Manager | Arthur Pepine |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Joseph Cali |
+| company manager | Michael Kasdan |
+| general manager | Michael Goldreyer |
+| general press representative | Howard Atlee |
+| press representative | Warren Pincus |
 | production stage manager | Mark Wright |
 | stage manager | Arthur Pepine |
 

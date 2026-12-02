@@ -301,15 +301,57 @@ people:
     - role: "stage manager"
       name: "Dean Vallas"
       person_id: "22600"
+    - role: "general manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "casting"
+      name: "Lynda Watson"
+      person_id: "70383"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "company manager"
+      name: "Steven Suskin"
+      person_id: "101717"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
     - role: "Stage Manager"
       name: "Dean Vallas"
       person_id: "22600"
+    - role: "Casting"
+      name: "Lynda Watson"
+      person_id: "70383"
+    - role: "General Manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "Company Manager"
+      name: "Steven Suskin"
+      person_id: "101717"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Regis Albrecht"
+      person_id: "pbp-regisalbrecht"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -483,27 +525,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, Regis Albrecht, The Blaine Thompson Agency |
-| Casting | Lynda Watson |
-| Company Manager | Steven Suskin |
-| General Manager | Helen Richards |
-| General Press Representative | Merle Debuskey |
-| Press | Leo Stern |
 | Producer | Gloria Hope Sher, Louis K Sher, Philip Rose |
-| advertising | Matthew Serino |
-| casting | Lynda Watson |
-| company manager | Steven Suskin |
-| general manager | Helen Richards |
-| general press representative | Merle Debuskey |
-| press representative | Leo Stern |
 | producer | Louis K Sher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, Regis Albrecht, The Blaine Thompson Agency |
+| Casting | Lynda Watson |
+| Company Manager | Steven Suskin |
+| General Manager | Helen Richards |
+| General Press Representative | Merle Debuskey |
+| Press | Leo Stern |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Dean Vallas |
+| advertising | Matthew Serino |
+| casting | Lynda Watson |
+| company manager | Steven Suskin |
+| general manager | Helen Richards |
+| general press representative | Merle Debuskey |
+| press representative | Leo Stern |
 | production stage manager | Mortimer Halpern |
 | stage manager | Dean Vallas |
 

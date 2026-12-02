@@ -316,9 +316,27 @@ people:
     - role: "production stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
+    - role: "company manager"
+      name: "James Walsh"
+      person_id: "52272"
     - role: "second assistant stage manager"
       name: "Jim Oyster"
       person_id: "55533"
+    - role: "general manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "associate press representative"
+      name: "Ruth Cage"
+      person_id: "97082"
+    - role: "press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "assistant stage manager"
       name: "William Webster"
       person_id: "111692"
@@ -331,6 +349,24 @@ people:
     - role: "Second Assistant Stage Manager"
       name: "Jim Oyster"
       person_id: "55533"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Associate Press Representative"
+      name: "Ruth Cage"
+      person_id: "97082"
+    - role: "Advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
     - role: "Stage Manager"
       name: "Phil King"
       person_id: "89588"
@@ -554,20 +590,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs |
-| Associate Press Representative | Ruth Cage |
-| Casting | Terry Fay |
-| Company Manager | James Walsh |
-| General Manager | Oscar E Olesen |
-| Press Representative | Seymour Krawitz |
 | Producer | Robert Whitehead |
-| advertising | Hy Jacobs |
 | assistant to the producer | Malcolm Wells |
-| associate press representative | Ruth Cage |
-| casting | Terry Fay |
-| company manager | James Walsh |
-| general manager | Oscar E Olesen |
-| press representative | Seymour Krawitz |
 | producer | Robert Whitehead |
 | producer (in association with) | Robert W Dowling |
 
@@ -575,11 +599,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs |
 | Assistant Stage Manager | William Webster |
+| Associate Press Representative | Ruth Cage |
+| Casting | Terry Fay |
+| Company Manager | James Walsh |
+| General Manager | Oscar E Olesen |
+| Press Representative | Seymour Krawitz |
 | Production Stage Manager | Harry Young |
 | Second Assistant Stage Manager | Jim Oyster |
 | Stage Manager | Phil King |
+| advertising | Hy Jacobs |
 | assistant stage manager | William Webster |
+| associate press representative | Ruth Cage |
+| casting | Terry Fay |
+| company manager | James Walsh |
+| general manager | Oscar E Olesen |
+| press representative | Seymour Krawitz |
 | production stage manager | Harry Young |
 | second assistant stage manager | Jim Oyster |
 

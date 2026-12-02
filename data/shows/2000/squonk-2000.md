@@ -228,15 +228,51 @@ people:
     - role: "production stage manager"
       name: "Casi Pacilio"
       person_id: "15251"
+    - role: "company manager"
+      name: "Ellen Rusconi"
+      person_id: "29999"
     - role: "stage manager"
       name: "Hugh Hitchens"
       person_id: "47677"
+    - role: "press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "casting (additional casting)"
+      name: "Stephanie Klapper"
+      person_id: "101145"
     - role: "Production Stage Manager"
       name: "Casi Pacilio"
       person_id: "15251"
     - role: "Stage Manager"
       name: "Hugh Hitchens"
       person_id: "47677"
+    - role: "Additional Casting"
+      name: "Stephanie Klapper"
+      person_id: "101145"
+    - role: "General Manager"
+      name: "William Repicci"
+      person_id: "111382"
+    - role: "Company Manager"
+      name: "Ellen Rusconi"
+      person_id: "29999"
+    - role: "Assistant Company Manager"
+      name: "Stephen R Gruse"
+      person_id: "101378"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Caral Craig"
+      person_id: "pbp-caralcraig"
+    - role: "Press Representative"
+      name: "Brett Kristofferson"
+      person_id: "pbp-brettkristofferson"
+    - role: "Marketing Consultant"
+      name: "FourFront, Inc."
+      person_id: "pbp-fourfrontinc"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -420,20 +456,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | Stephanie Klapper |
-| Advertising | Eliran Murphy Group |
-| Assistant Company Manager | Stephen R Gruse |
 | Associate Producer | Eric Falkenstein, Mastantuono/ Palumbo |
-| Company Manager | Ellen Rusconi |
-| General Manager | William Repicci |
-| General Press Representative | Jeffrey Richards Associates |
-| Marketing Consultant | FourFront, Inc. |
-| Press Representative | Brett Kristofferson, Caral Craig |
 | Producer | Chris Groenewold, Cookie Centracco, Lauren Doll, Michael Minichiello, William Repicci |
 | associate producer | Vincent G Palumbo |
-| casting (additional casting) | Stephanie Klapper |
-| company manager | Ellen Rusconi |
-| press representative | Jeffrey Richards Associates |
 | producer | William Repicci |
 | producer (in association with) | Michael Stoller |
 
@@ -441,8 +466,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Stephanie Klapper |
+| Advertising | Eliran Murphy Group |
+| Assistant Company Manager | Stephen R Gruse |
+| Company Manager | Ellen Rusconi |
+| General Manager | William Repicci |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing Consultant | FourFront, Inc. |
+| Press Representative | Brett Kristofferson, Caral Craig |
 | Production Stage Manager | Casi Pacilio |
 | Stage Manager | Hugh Hitchens |
+| casting (additional casting) | Stephanie Klapper |
+| company manager | Ellen Rusconi |
+| press representative | Jeffrey Richards Associates |
 | production stage manager | Casi Pacilio |
 | stage manager | Hugh Hitchens |
 

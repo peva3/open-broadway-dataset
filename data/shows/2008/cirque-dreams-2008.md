@@ -455,18 +455,63 @@ people:
       name: "Theatre League"
       person_id: "pbp-theatreleague"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "company manager"
+      name: "Lane Marsh"
+      person_id: "64572"
+    - role: "general press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "stage manager"
       name: "Tricia Toliver"
       person_id: "106167"
+    - role: "marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "Stage Manager"
       name: "Tricia Toliver"
       person_id: "106167"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Company Manager"
+      name: "Lane Marsh"
+      person_id: "64572"
+    - role: "Assistant Company Manager"
+      name: "Jake Hirzel"
+      person_id: "51094"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -695,28 +740,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Assistant Company Manager | Jake Hirzel |
-| Company Manager | Lane Marsh |
 | Executive Producer | Alan Wasser, Allan Williams, James Geisler |
-| General Manager | Alan Wasser, Allan Williams |
-| Marketing | Type A Marketing |
-| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Producer | A+ Theatricals, Adam Troy Epstein, Al Nocciolino, Broadway+Across+America, Cirque Productions, Fox Associates, NewSpace Entertainment, Providence Performing Arts Center, Theatre League |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Lane Marsh |
 | executive producer | Allan Williams |
-| general manager | Alan Wasser Associates |
-| general press representative | The Publicity Office |
-| marketing | Type A Marketing |
 | producer | A+ Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Assistant Company Manager | Jake Hirzel |
+| Company Manager | Lane Marsh |
+| General Manager | Alan Wasser, Allan Williams |
+| Marketing | Type A Marketing |
+| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Manager | Juniper Street Productions |
 | Stage Manager | Tricia Toliver |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Lane Marsh |
+| general manager | Alan Wasser Associates |
+| general press representative | The Publicity Office |
+| marketing | Type A Marketing |
 | production manager | Juniper Street Productions |
 | stage manager | Tricia Toliver |
 

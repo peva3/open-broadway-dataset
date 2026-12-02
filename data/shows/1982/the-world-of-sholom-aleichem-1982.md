@@ -289,18 +289,60 @@ people:
       name: "Lee Guber"
       person_id: "65622"
   crew:
+    - role: "general manager"
+      name: "Ben Sprecher"
+      person_id: "9303"
+    - role: "press representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "casting"
+      name: "Joseph E Gilford"
+      person_id: "59558"
+    - role: "general press representative"
+      name: "Merle Debuskey Associates"
+      person_id: "78262"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
     - role: "stage manager"
       name: "Sherry Lambert"
       person_id: "99822"
+    - role: "company manager"
+      name: "Stephen Arnold"
+      person_id: "101192"
+    - role: "advertising"
+      name: "Wyse Advertising"
+      person_id: "112179"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
     - role: "Stage Manager"
       name: "Sherry Lambert"
       person_id: "99822"
+    - role: "Casting"
+      name: "Madeline Gilford"
+      person_id: "pbp-madelinegilford"
+    - role: "Casting"
+      name: "Joseph E Gilford"
+      person_id: "59558"
+    - role: "General Manager"
+      name: "Ben Sprecher"
+      person_id: "9303"
+    - role: "Company Manager"
+      name: "Stephen H Arnold"
+      person_id: "101284"
+    - role: "General Press Representative"
+      name: "Merle Debuskey Associates"
+      person_id: "78262"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Press Representative"
+      name: "Bruce Cohen"
+      person_id: "pbp-brucecohen"
+    - role: "Advertising"
+      name: "Wyse Advertising"
+      person_id: "112179"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -456,29 +498,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Wyse Advertising |
 | Associate Producer | Joseph E Gilford |
-| Casting | Joseph E Gilford, Madeline Gilford |
-| Company Manager | Stephen H Arnold |
-| General Manager | Ben Sprecher |
-| General Press Representative | Merle Debuskey Associates |
-| Press Representative | Bruce Cohen, David Roggensack |
 | Producer | Lee Guber, Madeline Gilford |
-| advertising | Wyse Advertising |
 | associate producer | Joseph E Gilford |
-| casting | Joseph E Gilford |
-| company manager | Stephen Arnold |
-| general manager | Ben Sprecher |
-| general press representative | Merle Debuskey Associates |
-| press representative | David Roggensack |
 | producer | Lee Guber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Wyse Advertising |
+| Casting | Joseph E Gilford, Madeline Gilford |
+| Company Manager | Stephen H Arnold |
+| General Manager | Ben Sprecher |
+| General Press Representative | Merle Debuskey Associates |
+| Press Representative | Bruce Cohen, David Roggensack |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Sherry Lambert |
+| advertising | Wyse Advertising |
+| casting | Joseph E Gilford |
+| company manager | Stephen Arnold |
+| general manager | Ben Sprecher |
+| general press representative | Merle Debuskey Associates |
+| press representative | David Roggensack |
 | production stage manager | Mortimer Halpern |
 | stage manager | Sherry Lambert |
 

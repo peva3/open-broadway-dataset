@@ -114,6 +114,12 @@ people:
       name: "The Group Theatre Company"
       person_id: "pbp-thegrouptheatrecompany"
   crew:
+    - role: "press representative"
+      name: "Emmanuel Eisenberg"
+      person_id: "30933"
+    - role: "general manager"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
     - role: "production manager"
       name: "Michael Gordon"
       person_id: "78712"
@@ -126,6 +132,12 @@ people:
     - role: "Stage Manager"
       name: "William Watts"
       person_id: "111685"
+    - role: "General Manager"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Press Representative"
+      name: "Emmanuel Eisenberg"
+      person_id: "30933"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -262,19 +274,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Kermit Bloomgarden |
-| Press Representative | Emmanuel Eisenberg |
 | Producer | The Group Theatre Company |
-| general manager | Kermit Bloomgarden |
-| press representative | Emmanuel Eisenberg |
 | producer | Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Kermit Bloomgarden |
+| Press Representative | Emmanuel Eisenberg |
 | Production Manager | Michael Gordon |
 | Stage Manager | William Watts |
+| general manager | Kermit Bloomgarden |
+| press representative | Emmanuel Eisenberg |
 | production manager | Michael Gordon |
 | stage manager | William Watts |
 

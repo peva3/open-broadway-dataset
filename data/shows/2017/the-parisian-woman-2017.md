@@ -248,6 +248,12 @@ people:
       name: "South Coast Repertory"
       person_id: "100649"
   crew:
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
     - role: "Production Stage Manager"
       name: "Charles M. Turner III"
       person_id: "16671"
@@ -260,6 +266,27 @@ people:
     - role: "Associate Props Supervisor"
       name: "John Estep"
       person_id: "pbp-johnestep"
+    - role: "Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "Assistant Company Manager"
+      name: "Alexandra Wolfe"
+      person_id: "pbp-alexandrawolfe"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "General Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "General Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -508,12 +535,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Alexandra Wolfe |
 | Associate Producer | Jennifer Ashley Tepper |
-| Casting | Telsey + Company, William Cantler |
-| Company Manager | Sammy Ledbetter |
-| General Press Representative | Aperture Public Relations, Chris Boneau, Jackie Green, Michelle Farabaugh |
 | Originating Producer | South Coast Repertory, The Flea Theater |
 | Producer | Gabrielle Palitz, Grad/Ragy, JAM Theatricals, Marc Routh, Richard Frankel, Steve Traxler, Steven Baruch, Tom Viertel |
 | associate producer | Jennifer Ashley Tepper |
@@ -524,7 +546,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Alexandra Wolfe |
 | Associate Props Supervisor | John Estep |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Sammy Ledbetter |
+| General Press Representative | Aperture Public Relations, Chris Boneau, Jackie Green, Michelle Farabaugh |
 | Production Stage Manager | Charles M. Turner III |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | William H Lang |

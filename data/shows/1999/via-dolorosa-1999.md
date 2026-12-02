@@ -126,12 +126,21 @@ people:
       name: "The Royal Court Theatre"
       person_id: "pbp-theroyalcourttheatre"
   crew:
+    - role: "company manager"
+      name: "Adam Siegel"
+      person_id: "824"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "lct general press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -141,6 +150,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Donna A Drake"
       person_id: "24428"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Company Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Berenter Greenhouse &amp; Webster"
+      person_id: "pbp-berentergreenhouseampwebster"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -396,16 +420,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Berenter Greenhouse &amp; Webster |
-| Casting | Daniel Swee |
-| Company Manager | Adam Siegel |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Philip Rinaldi |
 | Producer | Lincoln Center Theater, The Royal Court Theatre |
-| company manager | Adam Siegel |
-| lct general manager | Steven C Callahan |
-| lct general press representative | Philip Rinaldi |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -413,9 +429,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Berenter Greenhouse &amp; Webster |
 | Assistant Stage Manager | Donna A Drake |
+| Casting | Daniel Swee |
+| Company Manager | Adam Siegel |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Karen Armstrong |
+| company manager | Adam Siegel |
+| lct general manager | Steven C Callahan |
+| lct general press representative | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Karen Armstrong |
 

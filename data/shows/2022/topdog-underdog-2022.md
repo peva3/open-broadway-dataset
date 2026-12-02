@@ -145,6 +145,36 @@ people:
     - role: "Stage Manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
+    - role: "Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Associate General Manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Associate"
+      name: "Jim Mannino"
+      person_id: "55511"
+    - role: "Press Associate"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -541,21 +571,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | David Auster |
-| Casting | Heidi Griffiths, Jordan Thaler |
-| Company Manager | Bruce Klinger |
 | Executive Producer | Alexander Fraser, Greg Holland |
-| General Manager | 101 Productions, Ltd. |
 | NYSF Producer | George C Wolfe |
-| Press Associate | Amy Jacobs, Jim Mannino, Juliana Hannett |
-| Press Representative | Aperture Public Relations |
 | Producer | Bob Boyett, Carole Shorenstein Hays, Freddy De Mann, Ina Lea Meibach, Ira Pittelman, Scott Nederlander, Susan Dietz, Waxman Williams Entertainment |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | David Auster |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Bruce Klinger |
+| General Manager | 101 Productions, Ltd. |
+| Press Associate | Amy Jacobs, Jim Mannino, Juliana Hannett |
+| Press Representative | Aperture Public Relations |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Gwendolyn M Gilliam |
 

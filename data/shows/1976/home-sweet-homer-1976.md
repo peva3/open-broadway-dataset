@@ -340,15 +340,45 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Dwight Frye"
+      person_id: "25977"
     - role: "stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "press representative"
+      name: "Ruth Cage"
+      person_id: "97082"
+    - role: "general manager"
+      name: "Wolsk  Azenberg"
+      person_id: "112089"
     - role: "Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
     - role: "Stage Manager"
       name: "Gregory Allen Hirsch"
       person_id: "41946"
+    - role: "Casting"
+      name: "Dwight Frye"
+      person_id: "25977"
+    - role: "General Manager"
+      name: "Wolsk &amp; Azenberg"
+      person_id: "pbp-wolskampazenberg"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Press Representative"
+      name: "Ruth Cage"
+      person_id: "97082"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -526,24 +556,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Casting | Dwight Frye |
-| General Manager | Wolsk &amp; Azenberg |
-| General Press Representative | Betty Lee Hunt |
-| Press Representative | Ruth Cage |
 | Producer | The John F. Kennedy Center for the Performing Arts |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Dwight Frye |
-| general manager | Wolsk  Azenberg |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Ruth Cage |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Casting | Dwight Frye |
+| General Manager | Wolsk &amp; Azenberg |
+| General Press Representative | Betty Lee Hunt |
+| Press Representative | Ruth Cage |
 | Stage Manager | Gregory Allen Hirsch, Patrick Horrigan |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Dwight Frye |
+| general manager | Wolsk  Azenberg |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Ruth Cage |
 | stage manager | Patrick Horrigan |
 
 ## Orchestra

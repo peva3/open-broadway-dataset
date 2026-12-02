@@ -305,6 +305,9 @@ people:
     - role: "Stage Manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "Press Representative"
+      name: "Ned Armstrong"
+      person_id: "84029"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -464,7 +467,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ned Armstrong |
 | Producer | The Phoenix Theatre |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement with ) | Rachel Productions |
@@ -473,6 +475,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ned Armstrong |
 | Production Manager | Robert Woods |
 | Production Stage Manager | Bernard Gersten |
 | Stage Manager | Richard Blofson |

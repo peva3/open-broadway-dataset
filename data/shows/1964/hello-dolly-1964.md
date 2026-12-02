@@ -832,12 +832,30 @@ people:
     - role: "general stage manager"
       name: "Frank Dudley"
       person_id: "35402"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "production stage manager"
       name: "Jack Timmers"
       person_id: "50707"
+    - role: "casting"
+      name: "Joel Thurm"
+      person_id: "56624"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "stage manager"
       name: "Pat Tolson"
       person_id: "86875"
+    - role: "company manager"
+      name: "Richard Highley"
+      person_id: "92819"
     - role: "General Stage Manager"
       name: "Frank Dudley"
       person_id: "35402"
@@ -847,6 +865,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Hartman"
       person_id: "21823"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Richard Highley"
+      person_id: "92819"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
+    - role: "Advertising Representative"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Production Stage Manager"
       name: "Jack Timmers"
       person_id: "50707"
@@ -862,6 +898,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Walter P Brown"
       person_id: "109239"
+    - role: "Casting"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Casting"
+      name: "Joel Thurm"
+      person_id: "56624"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -2098,31 +2146,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising Representative | Fred Golden |
-| Casting | Joel Thurm, Mitchell Erickson |
-| Company Manager | Richard Highley |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | David Powers, Leo Stern, Lila Glaser King |
 | Producer | Champion Five Inc, David Merrick |
-| advertising | Fred Golden |
-| casting | Joel Thurm |
-| company manager | Richard Highley |
-| general manager | Jack Schlissel |
-| general press representative | Lee Solters |
-| press representative | Leo Stern |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Fred Golden |
 | Assistant Stage Manager | David Hartman, E B Smith, Walter P Brown |
+| Casting | Joel Thurm, Mitchell Erickson |
+| Company Manager | Richard Highley |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
 | General Stage Manager | Frank Dudley |
+| Press Representative | David Powers, Leo Stern, Lila Glaser King |
 | Production Stage Manager | Jack Timmers |
 | Stage Manager | Bob D Bernard, Pat Tolson, Tony Manzi |
+| advertising | Fred Golden |
 | assistant stage manager | E B Smith |
+| casting | Joel Thurm |
+| company manager | Richard Highley |
+| general manager | Jack Schlissel |
+| general press representative | Lee Solters |
 | general stage manager | Frank Dudley |
+| press representative | Leo Stern |
 | production stage manager | Jack Timmers |
 | stage manager | Pat Tolson |
 

@@ -430,12 +430,24 @@ people:
       name: "Mansfield Prods."
       person_id: "pbp-mansfieldprods"
   crew:
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "press assistant"
+      name: "Ruth Cage"
+      person_id: "97082"
+    - role: "company manager"
+      name: "Vince McKnight"
+      person_id: "107382"
     - role: "assistant stage manager"
       name: "\"ii\" William Garrett"
       person_id: "110664"
@@ -445,6 +457,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Garrett"
       person_id: "pbp-williamgarrett"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Vince McKnight"
+      person_id: "107382"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -713,15 +743,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Vince McKnight |
-| General Manager | Jack Schlissel |
-| Press Representative | Frank Goodman, James D Proctor, Merle Debuskey, Seymour Krawitz |
 | Producer | David Merrick, Mansfield Prods., Seven Arts Productions |
 | assistant to the producer | Edward Fuller |
-| company manager | Vince McKnight |
-| general manager | Jack Schlissel |
-| press assistant | Ruth Cage |
-| press representative | James D Proctor |
 | producer | Seven Arts Productions |
 
 ## Stage Crew
@@ -729,8 +752,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Garrett |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| Press Representative | Frank Goodman, James D Proctor, Merle Debuskey, Seymour Krawitz |
 | Stage Manager | John Drew Devereaux |
 | assistant stage manager | "ii" William Garrett |
+| company manager | Vince McKnight |
+| general manager | Jack Schlissel |
+| press assistant | Ruth Cage |
+| press representative | James D Proctor |
 | production stage manager | Neil Hartley |
 | stage manager | John Drew Devereaux |
 

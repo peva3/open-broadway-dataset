@@ -522,6 +522,12 @@ people:
       name: "James Forbes Sheehan"
       person_id: "51522"
   crew:
+    - role: "general manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -531,6 +537,45 @@ people:
     - role: "Stage Manager"
       name: "Jeff Siebert"
       person_id: "54224"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
+    - role: "Company Manager"
+      name: "Daniel Hoyos"
+      person_id: "20949"
+    - role: "Assistant Company Manager"
+      name: "Amy Gahm"
+      person_id: "pbp-amygahm"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Hayley Hall"
+      person_id: "pbp-hayleyhall"
+    - role: "Press Representative"
+      name: "Rachael Singer"
+      person_id: "pbp-rachaelsinger"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -1112,21 +1157,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Amy Gahm |
 | Associate Producer | CTM Productions, Carlos Arana, James Forbes Sheehan, Jimmy &amp; Sara Hendricks Batcheller, Nate Bolotin, Stella La Rue |
-| Casting | Craig Burns, Telsey + Company |
-| Company Manager | Daniel Hoyos |
-| Digital Marketing | Situation Interactive |
 | Executive Producer | Allan Williams, Foresight Theatrical |
-| General Press Representative | Jeffrey Richards Associates |
-| Marketing | Type A Marketing |
-| Press Representative | Alana Karpoff, Bill Coyle, Hayley Hall, Irene Gandy, Rachael Singer |
 | Producer | Act 4 Entertainment, Center Theatre Group, Clip Service/A.C. Orange International, Gordon Meli Partners, Greenleaf Productions, J. Todd Harris, JAM Theatricals, Jeffrey Richards, Joanna Carson, John Frost, Nora Ariffin, Rebecca Gold, Steve &amp; Paula Reynolds, The Almeida Theatre, The Shubert Organization, Trevor Fetter, Will Trice |
 | associate producer | James Forbes Sheehan |
-| casting | Telsey + Company |
 | executive producer | Allan Williams |
-| general manager | Foresight Theatrical |
 | producer | Will Trice |
 | producer (produced in cooperation with) | Edward R Pressman |
 
@@ -1134,8 +1169,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Amy Gahm |
+| Casting | Craig Burns, Telsey + Company |
+| Company Manager | Daniel Hoyos |
+| Digital Marketing | Situation Interactive |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing | Type A Marketing |
+| Press Representative | Alana Karpoff, Bill Coyle, Hayley Hall, Irene Gandy, Rachael Singer |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Jeff Siebert, Lee Micklin |
+| casting | Telsey + Company |
+| general manager | Foresight Theatrical |
 
 ## Orchestra
 

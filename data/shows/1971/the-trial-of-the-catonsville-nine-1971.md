@@ -244,9 +244,18 @@ people:
     - role: "production stage manager"
       name: "Daniel Freudenberger"
       person_id: "20925"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Production Stage Manager"
       name: "Daniel Freudenberger"
       person_id: "20925"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -445,16 +454,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Leland Hayward, The Phoenix Theatre |
-| press representative | Sol Jacobson |
 | producer | Leland Hayward |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Daniel Freudenberger |
+| press representative | Sol Jacobson |
 | production stage manager | Daniel Freudenberger |
 
 ## Orchestra

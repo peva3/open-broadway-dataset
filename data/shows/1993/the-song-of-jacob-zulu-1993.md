@@ -484,9 +484,21 @@ people:
     - role: "stage manager"
       name: "Alden Vasquez"
       person_id: "2363"
+    - role: "general press representative"
+      name: "David Rothenberg Associates"
+      person_id: "22221"
     - role: "production stage manager"
       name: "Malcolm Ewen"
       person_id: "71758"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "company manager"
+      name: "Mitchell Weiss"
+      person_id: "81215"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Malcolm Ewen"
       person_id: "71758"
@@ -496,6 +508,18 @@ people:
     - role: "Stage Manager"
       name: "Femi Sarah Heggie"
       person_id: "pbp-femisarahheggie"
+    - role: "General Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Company Manager"
+      name: "Mitchell Weiss"
+      person_id: "81215"
+    - role: "General Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -868,15 +892,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Mitchell Weiss |
-| General Manager | Albert Poland |
-| General Press Representative | David P Rothenberg |
 | Producer | Albert Poland, Bette Cerf Hill, Randall Arney, Stephen Eich, Steppenwolf Theatre Company, Susan Liederman |
-| advertising | Inc. Serino Coyne |
-| company manager | Mitchell Weiss |
-| general press representative | David Rothenberg Associates |
-| marketing consultant | Margery Singer |
 | producer | Steppenwolf Theatre |
 | producer (in association with) | Maurice Rosenfield, Maurice Rosenheld |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -885,8 +901,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Mitchell Weiss |
+| General Manager | Albert Poland |
+| General Press Representative | David P Rothenberg |
 | Production Stage Manager | Malcolm Ewen |
 | Stage Manager | Alden Vasquez, Femi Sarah Heggie |
+| advertising | Inc. Serino Coyne |
+| company manager | Mitchell Weiss |
+| general press representative | David Rothenberg Associates |
+| marketing consultant | Margery Singer |
 | production stage manager | Malcolm Ewen |
 | stage manager | Alden Vasquez |
 

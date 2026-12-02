@@ -135,6 +135,9 @@ people:
     - role: "Associate Stage Manager"
       name: "Richard Saunders"
       person_id: "93121"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -422,7 +425,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bill Doll |
 | Producer | Fred F Finklehoffe |
 | producer | Fred F Finklehoffe |
 
@@ -431,6 +433,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Stage Manager | Richard Saunders |
+| Press Representative | Bill Doll |
 | Stage Manager | Herman Shapiro |
 
 ## Orchestra

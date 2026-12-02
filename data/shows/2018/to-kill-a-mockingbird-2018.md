@@ -708,6 +708,15 @@ people:
       name: "Hannah Rosenthal"
       person_id: "pbp-hannahrosenthal"
   crew:
+    - role: "casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "general manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -723,6 +732,33 @@ people:
     - role: "Production Props Supervisor"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Company Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Associate Company Manager"
+      name: "Kendall Booher"
+      person_id: "63254"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Advertising"
+      name: "BLT Communications"
+      person_id: "pbp-bltcommunications"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "Charles Means"
       person_id: "16737"
@@ -732,6 +768,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Danny Maly"
       person_id: "21190"
+    - role: "General Manager"
+      name: "Wagner Johnson Productions"
+      person_id: "pbp-wagnerjohnsonproductions"
+    - role: "General Manager"
+      name: "Alchemy Production Group LLC"
+      person_id: "pbp-alchemyproductiongroupllc"
+    - role: "Company Manager"
+      name: "Elizabeth M Talmadge"
+      person_id: "29663"
+    - role: "Associate Company Manager"
+      name: "Susan Keappock"
+      person_id: "102116"
+    - role: "Associate Company Manager"
+      name: "Shira Wolf"
+      person_id: "pbp-shirawolf"
+    - role: "Press Representative"
+      name: "Caroline Weber"
+      person_id: "pbp-carolineweber"
+    - role: "Press Representative"
+      name: "Gerilyn Shur"
+      person_id: "pbp-gerilynshur"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
   orchestra:
     - instrument: "Pump Organ"
       performer: "Kimberly Grigsby"
@@ -1722,29 +1782,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, RPM, SpotCo |
-| Associate Company Manager | Kendall Booher, Shira Wolf, Susan Keappock |
 | Associate Producer | Adam Rodner, Hannah Rosenthal, Jillian Robbins |
-| Casting | Daniel Swee, Telsey + Company |
-| Company Manager | Elizabeth M Talmadge, Megan Curren |
 | Executive Producer | Joey Parnes, John Johnson, Orin Wolf, Sue Wagner |
-| General Manager | Alchemy Production Group LLC, Joey+Parnes+Productions, Wagner Johnson Productions |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Caroline Weber, Gerilyn Shur, Marie Bshara, Rick Miramontez |
 | Producer | Al Nocciolino, Barbara Freitag, Barry Diller, Benjamin Lowy, Bob Boyett, David Mirvish, Eli Bush, Eric Cornell &amp; Jack Sennott, Eric Falkenstein, Heni Koenigsberg, James L Nederlander, Jason Blum, John Gore Organization, Len Blavatnik, Lincoln Center Theater, Patty Baker, Peter May, Roxanne Seeman &amp; Jamie deRoy, Scott Rudin, Stephanie P McClelland, Suzanne Grant, The Shubert Organization, True Love Productions, TulchinBartner Productions, Universal Theatrical Group, Wendy Federman |
-| casting | Daniel Swee |
-| general manager | Joey+Parnes+Productions |
 | producer | Jack Sennott |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, RPM, SpotCo |
 | Assistant Stage Manager | Danny Maly, Matthew Matulewicz |
+| Associate Company Manager | Kendall Booher, Shira Wolf, Susan Keappock |
+| Casting | Daniel Swee, Telsey + Company |
+| Company Manager | Elizabeth M Talmadge, Megan Curren |
+| General Manager | Alchemy Production Group LLC, Joey+Parnes+Productions, Wagner Johnson Productions |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Caroline Weber, Gerilyn Shur, Marie Bshara, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | Charles Means, J. Jason Daunter |
 | Stage Manager | Lisa Buxbaum, Rachel Zack |
+| casting | Daniel Swee |
+| general manager | Joey+Parnes+Productions |
 
 ## Orchestra
 

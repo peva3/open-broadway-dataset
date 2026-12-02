@@ -356,6 +356,9 @@ people:
       name: "Maggie Minskoff"
       person_id: "71646"
   crew:
+    - role: "press"
+      name: "David Powers"
+      person_id: "22154"
     - role: "stage manager"
       name: "Michael Torque"
       person_id: "79238"
@@ -543,7 +546,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| press | David Powers |
 | producer | Alexander H Cohen |
 | producer (in association with) | Maggie Minskoff |
 
@@ -551,6 +553,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| press | David Powers |
 | stage manager | Michael Torque |
 
 ## Orchestra

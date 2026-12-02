@@ -153,12 +153,24 @@ people:
       name: "Erlanger Productions, Inc."
       person_id: "pbp-erlangerproductionsinc"
   crew:
+    - role: "general manager"
+      name: "Leonard L Gallagher"
+      person_id: "66405"
+    - role: "press representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
     - role: "stage manager"
       name: "Russell Morrison"
       person_id: "96982"
     - role: "Stage Manager"
       name: "Russell Morrison"
       person_id: "96982"
+    - role: "General Manager"
+      name: "Leonard L Gallagher"
+      person_id: "66405"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -296,11 +308,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Erlanger Productions, Inc. |
-| General Manager | Leonard L Gallagher |
-| Press Representative | Phyllis Perlman |
 | Producer | Lewis E Gensler, Morris Green |
-| general manager | Leonard L Gallagher |
-| press representative | Phyllis Perlman |
 | producer | Morris Green |
 | producer (in association with) | Inc. Erlanger Productions |
 
@@ -308,7 +316,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Leonard L Gallagher |
+| Press Representative | Phyllis Perlman |
 | Stage Manager | Russell Morrison |
+| general manager | Leonard L Gallagher |
+| press representative | Phyllis Perlman |
 | stage manager | Russell Morrison |
 
 ## Orchestra

@@ -244,15 +244,27 @@ people:
     - role: "stage manager"
       name: "Albert Cowles"
       person_id: "2054"
+    - role: "general manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
     - role: "assistant stage manager"
       name: "Don Wayne"
       person_id: "24136"
+    - role: "press representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
     - role: "Stage Manager"
       name: "Albert Cowles"
       person_id: "2054"
     - role: "Assistant Stage Manager"
       name: "Don Wayne"
       person_id: "24136"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Press Representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -409,11 +421,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Ben A Boyar |
-| Press Representative | Howard S Benedict |
 | Producer | Max Gordon |
-| general manager | Ben A Boyar |
-| press representative | Howard S Benedict |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -421,8 +429,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Don Wayne |
+| General Manager | Ben A Boyar |
+| Press Representative | Howard S Benedict |
 | Stage Manager | Albert Cowles |
 | assistant stage manager | Don Wayne |
+| general manager | Ben A Boyar |
+| press representative | Howard S Benedict |
 | stage manager | Albert Cowles |
 
 ## Orchestra

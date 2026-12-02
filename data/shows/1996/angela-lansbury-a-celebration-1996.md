@@ -534,12 +534,21 @@ people:
       name: "Barry M Brown"
       person_id: "8562"
   crew:
+    - role: "press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Stage Manager"
       name: "Bethe Ward"
       person_id: "10365"
     - role: "Stage Manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
+    - role: "Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Associate"
+      name: "Wayne Wolfe"
+      person_id: "109632"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -733,10 +742,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Associate | Wayne Wolfe |
-| Press Representative | Shirley+Herz+Associates |
 | Producer | Barry M Brown |
-| press representative | Shirley+Herz+Associates |
 | producer | Barry Brown |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -744,7 +750,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Associate | Wayne Wolfe |
+| Press Representative | Shirley+Herz+Associates |
 | Stage Manager | Barbara Mae Phillips, Bethe Ward |
+| press representative | Shirley+Herz+Associates |
 
 ## Orchestra
 

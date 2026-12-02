@@ -712,12 +712,33 @@ people:
       name: "Ambergris Corporation"
       person_id: "4230"
   crew:
+    - role: "casting"
+      name: "Doris Blum"
+      person_id: "24626"
+    - role: "company manager"
+      name: "James Walsh"
+      person_id: "52272"
     - role: "stage manager"
       name: "Michael Turque"
       person_id: "79245"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "general manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "Casting"
+      name: "Doris Blum"
+      person_id: "24626"
     - role: "Stage Manager"
       name: "William Dodds"
       person_id: "110504"
@@ -727,6 +748,21 @@ people:
     - role: "Stage Manager"
       name: "Michael Turque"
       person_id: "79245"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -969,19 +1005,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
 | Associate Producer | Alan Jay Lerner, Ambergris Corporation |
-| Casting | Doris Blum, Terry Fay |
-| Company Manager | James Walsh |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Seymour Krawitz |
 | Producer | Robert Whitehead, Roger L Stevens |
-| advertising | Mike Mones |
 | associate producer | Ambergris Corporation |
-| casting | Doris Blum |
-| company manager | James Walsh |
-| general manager | Oscar E Olesen |
-| general press representative | Seymour Krawitz |
 | producer | Robert Whitehead |
 | producer (by arrangement with) | Subber |
 
@@ -989,7 +1015,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Casting | Doris Blum, Terry Fay |
+| Company Manager | James Walsh |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
 | Stage Manager | Marnel Sumner, Michael Turque, William Dodds |
+| advertising | Mike Mones |
+| casting | Doris Blum |
+| company manager | James Walsh |
+| general manager | Oscar E Olesen |
+| general press representative | Seymour Krawitz |
 | production stage manager | William Dodds |
 | stage manager | Michael Turque |
 

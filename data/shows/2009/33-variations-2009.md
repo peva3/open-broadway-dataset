@@ -368,6 +368,18 @@ people:
       name: "Jeff LaHoste"
       person_id: "pbp-jefflahoste"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Heidi Neven"
+      person_id: "44931"
+    - role: "casting"
+      name: "James Calleri"
+      person_id: "51304"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -380,6 +392,9 @@ people:
     - role: "stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -392,6 +407,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Melissa M Spengler"
       person_id: "78105"
+    - role: "Casting"
+      name: "James Calleri"
+      person_id: "51304"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Heidi Neven"
+      person_id: "44931"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Tectonic Theater Project General Manager"
+      name: "Dominick Balletta"
+      person_id: "pbp-dominickballetta"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -877,22 +919,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Paula Herold |
-| Casting | James Calleri |
-| Company Manager | Heidi Neven |
-| General Manager | 101 Productions, Ltd. |
 | Original Producer | Tectonic Theater Project |
 | Premiere Producer | Arena Stage |
-| Press Representative | Amy Kass, Aperture Public Relations, Chris Boneau, Matt Polk |
 | Producer | Arielle Tepper, Barbara Whitman, Bill Resnick, David Binder, Eric Schnall, Hal Goldberg, Jayne Baron Sherman, Latitude Link, Marianne Mills, Richard Willis, Ruth Hendel, True Love Productions |
-| Tectonic Theater Project General Manager | Dominick Balletta |
 | Tectonic Theater Project Senior Producer | Jeff LaHoste |
-| advertising | Inc. Serino Coyne |
-| casting | James Calleri |
-| company manager | Heidi Neven |
-| general manager | Ltd. 101 Productions |
-| press representative | Boneau  Bryan Brown |
 | producer | Barbara Whitman |
 | producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (premiered at) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -902,11 +933,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Melissa M Spengler |
+| Casting | James Calleri |
+| Company Manager | Heidi Neven |
+| General Manager | 101 Productions, Ltd. |
+| Press Representative | Amy Kass, Aperture Public Relations, Chris Boneau, Matt Polk |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Linda Marvel |
 | Stage Manager | Pat Sosnow |
+| Tectonic Theater Project General Manager | Dominick Balletta |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Melissa M Spengler |
+| casting | James Calleri |
+| company manager | Heidi Neven |
+| general manager | Ltd. 101 Productions |
+| press representative | Boneau  Bryan Brown |
 | production manager | Juniper Street Productions |
 | production stage manager | Linda Marvel |
 | stage manager | Pat Sosnow |

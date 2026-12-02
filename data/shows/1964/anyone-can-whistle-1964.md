@@ -456,6 +456,9 @@ people:
     - role: "stage manager"
       name: "Don Doherty"
       person_id: "23946"
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "production stage manager"
       name: "James S Gelb"
       person_id: "52116"
@@ -465,6 +468,9 @@ people:
     - role: "Stage Manager"
       name: "Don Doherty"
       person_id: "23946"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -674,17 +680,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | James D Proctor |
 | Producer | Diana Krasny, Kermit Bloomgarden |
-| press representative | James D Proctor |
 | producer | Diana Krasny |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | James D Proctor |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Don Doherty |
+| press representative | James D Proctor |
 | production stage manager | James S Gelb |
 | stage manager | Don Doherty |
 

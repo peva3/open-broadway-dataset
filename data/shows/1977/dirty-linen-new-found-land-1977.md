@@ -199,18 +199,42 @@ people:
       name: "Inter-Action's British American Repertory Company"
       person_id: "pbp-interactionsbritishamericanrepertorycompany"
   crew:
+    - role: "associate general manager"
+      name: "David Relyea"
+      person_id: "22195"
+    - role: "general manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
     - role: "assistant stage manager"
       name: "Michael McCarty"
       person_id: "78956"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "production stage manager"
       name: "Wally Peterson"
       person_id: "108881"
+    - role: "Casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
     - role: "Production Stage Manager"
       name: "Wally Peterson"
       person_id: "108881"
     - role: "Assistant Stage Manager"
       name: "Michael McCarty"
       person_id: "78956"
+    - role: "General Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "Associate General Manager"
+      name: "David Relyea"
+      person_id: "22195"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -382,15 +406,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate General Manager | David Relyea |
-| Casting | Marjorie Martin |
-| General Manager | Leonard A Mulhern |
-| General Press Representative | Seymour Krawitz |
 | Producer | Elliot Martin, Inter-Action's British American Repertory Company |
-| associate general manager | David Relyea |
-| casting | Marjorie Martin |
-| general manager | Leonard A Mulhern |
-| general press representative | Seymour Krawitz |
 | producer | Elliot Martin |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -399,8 +415,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Michael McCarty |
+| Associate General Manager | David Relyea |
+| Casting | Marjorie Martin |
+| General Manager | Leonard A Mulhern |
+| General Press Representative | Seymour Krawitz |
 | Production Stage Manager | Wally Peterson |
 | assistant stage manager | Michael McCarty |
+| associate general manager | David Relyea |
+| casting | Marjorie Martin |
+| general manager | Leonard A Mulhern |
+| general press representative | Seymour Krawitz |
 | production stage manager | Wally Peterson |
 
 ## Orchestra

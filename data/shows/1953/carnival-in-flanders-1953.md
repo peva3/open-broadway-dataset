@@ -537,6 +537,12 @@ people:
     - role: "production stage manager"
       name: "Fred Hebert"
       person_id: "36442"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
     - role: "Production Stage Manager"
       name: "Fred Hebert"
       person_id: "36442"
@@ -546,6 +552,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Al Checco"
       person_id: "1550"
+    - role: "General Manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -766,11 +784,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Samuel H Schwartz |
-| Press Representative | Harvey B Sabinson, Karl N Bernstein, Robert Ganshaw |
 | Producer | James Van+Heusen, Johnny Burke, Michael Sloane, Paula Stone |
-| general manager | Samuel H Schwartz |
-| press representative | Harvey B Sabinson |
 | producer | Paula Stone |
 | producer (in association with) | Van Heusen |
 
@@ -779,9 +793,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Al Checco |
+| General Manager | Samuel H Schwartz |
+| Press Representative | Harvey B Sabinson, Karl N Bernstein, Robert Ganshaw |
 | Production Stage Manager | Fred Hebert |
 | Stage Manager | Dennis Murray |
 | assistant stage manager | Al Checco |
+| general manager | Samuel H Schwartz |
+| press representative | Harvey B Sabinson |
 | production stage manager | Fred Hebert |
 | stage manager | Dennis Murray |
 

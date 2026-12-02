@@ -657,6 +657,12 @@ people:
       name: "Albert Lewis"
       person_id: "2146"
   crew:
+    - role: "general manager"
+      name: "A L Berman"
+      person_id: "250"
+    - role: "associate press representative"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
     - role: "assistant stage manager"
       name: "Bob Sidney"
       person_id: "12150"
@@ -666,6 +672,12 @@ people:
     - role: "general stage manager"
       name: "Frank Hall"
       person_id: "35527"
+    - role: "press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "company manager"
+      name: "Leon Spachner"
+      person_id: "66276"
     - role: "General Stage Manager"
       name: "Frank Hall"
       person_id: "35527"
@@ -678,6 +690,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ray Clarke"
       person_id: "91483"
+    - role: "General Manager"
+      name: "A L Berman"
+      person_id: "250"
+    - role: "Company Manager"
+      name: "Leon Spachner"
+      person_id: "66276"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Associate Press Representative"
+      name: "Alfred H Tamarin"
+      person_id: "2953"
   orchestra:
     - instrument: "assistant to mr. horner"
       performer: "Arne Lundborg"
@@ -911,25 +935,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Alfred H Tamarin |
-| Company Manager | Leon Spachner |
-| General Manager | A L Berman |
-| Press Representative | Karl N Bernstein |
 | Producer | Albert Lewis |
-| associate press representative | Alfred H Tamarin |
-| company manager | Leon Spachner |
-| general manager | A L Berman |
-| press representative | Karl Bernstein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bob Sidney, Ray Clarke |
+| Associate Press Representative | Alfred H Tamarin |
+| Company Manager | Leon Spachner |
+| General Manager | A L Berman |
 | General Stage Manager | Frank Hall |
+| Press Representative | Karl N Bernstein |
 | Stage Manager | Frank Coletti |
 | assistant stage manager | Bob Sidney |
+| associate press representative | Alfred H Tamarin |
+| company manager | Leon Spachner |
+| general manager | A L Berman |
 | general stage manager | Frank Hall |
+| press representative | Karl Bernstein |
 | stage manager | Frank Coletti |
 
 ## Orchestra

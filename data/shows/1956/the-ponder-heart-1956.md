@@ -342,12 +342,24 @@ people:
     - role: "master carpenter"
       name: "Larry Bland"
       person_id: "64648"
+    - role: "company manager"
+      name: "Leonard Field"
+      person_id: "66369"
     - role: "production stage manager"
       name: "Philip Mathias"
       person_id: "89789"
+    - role: "associate press representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
     - role: "stage manager"
       name: "Tony Kraber"
       person_id: "105912"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Philip Mathias"
       person_id: "89789"
@@ -357,6 +369,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Karr"
       person_id: "51734"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Leonard Field"
+      person_id: "66369"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Associate Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Associate Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -614,15 +641,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Reginald Denenholz, Walter Alford |
-| Business Manager | Victor Samrock |
-| Company Manager | Leonard Field |
-| Press Representative | William Fields |
 | Producer | The Playwrights' Company |
-| associate press representative | Reginald Denenholz |
-| business manager | Victor Samrock |
-| company manager | Leonard Field |
-| press representative | William Fields |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -630,10 +649,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | James Karr |
+| Associate Press Representative | Reginald Denenholz, Walter Alford |
+| Business Manager | Victor Samrock |
+| Company Manager | Leonard Field |
+| Press Representative | William Fields |
 | Production Stage Manager | Philip Mathias |
 | Stage Manager | Tony Kraber |
 | assistant stage manager | James Karr |
+| associate press representative | Reginald Denenholz |
+| business manager | Victor Samrock |
+| company manager | Leonard Field |
 | master carpenter | Larry Bland |
+| press representative | William Fields |
 | production stage manager | Philip Mathias |
 | stage manager | Tony Kraber |
 

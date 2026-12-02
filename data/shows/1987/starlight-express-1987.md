@@ -821,15 +821,30 @@ people:
       name: "Lew Grade"
       person_id: "pbp-lewgrade"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
     - role: "stage manager"
       name: "Perry Cline"
       person_id: "88933"
     - role: "assistant stage manager"
       name: "Randall Whitescarver"
       person_id: "91308"
+    - role: "company manager"
+      name: "Roger Gindi"
+      person_id: "95384"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -845,6 +860,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "Roger Alan Gindi"
+      person_id: "95340"
+    - role: "General Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra:
     - instrument: "Woodwinds"
       performer: "Edward Salkin"
@@ -1830,19 +1860,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Johnson Liff Associates |
-| Company Manager | Roger Alan Gindi |
 | Executive Producer | Gatchell &amp; Neufeld, Ltd. |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Bill Evans |
 | Producer | Lew Grade, Martin Starger |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Johnson Liff Associates |
-| company manager | Roger Gindi |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Bill Evans +Associates |
 | producer | Martin Starger |
 | producer (in association with) | Inc. Mca, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1850,10 +1870,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Janet Friedman, Michael J Passaro, Randall Whitescarver |
+| Casting | Johnson Liff Associates |
+| Company Manager | Roger Alan Gindi |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Bill Evans |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Perry Cline |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Randall Whitescarver |
+| casting | Johnson Liff Associates |
+| company manager | Roger Gindi |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Bill Evans +Associates |
 | production stage manager | Frank Hartenstein |
 | stage manager | Perry Cline |
 

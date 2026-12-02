@@ -260,6 +260,15 @@ people:
       name: "William P. Goodman"
       person_id: "pbp-williampgoodman"
   crew:
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Cheryl Dennis"
+      person_id: "17497"
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
@@ -269,6 +278,12 @@ people:
     - role: "stage manager"
       name: "Neil Krasnow"
       person_id: "84137"
+    - role: "general manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "production manager"
       name: "Showman Fabricators"
       person_id: "100000"
@@ -281,6 +296,21 @@ people:
     - role: "Stage Manager"
       name: "Neil Krasnow"
       person_id: "84137"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Company Manager"
+      name: "Cheryl Dennis"
+      person_id: "17497"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -557,28 +587,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Stephen Kocis, William P. Goodman |
-| Casting | Bernard Telsey |
-| Company Manager | Cheryl Dennis |
-| General Manager | Roy Gabay |
-| General Press Representative | Aperture Public Relations |
 | Producer | Billy Huddleston, Danzansky Partners, Elsa Daspin Suisman, Ergo Entertainment, Ina Lea Meibach, Martha R. Gasparian, Michael Galvis, Robyn Goodman, Roy Gabay, Ruth Hendel, Sharon Karmazin, Susan Dietz |
-| advertising | Inc. Serino Coyne |
 | associate producer | Stephen Kocis |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Cheryl Dennis |
-| general manager | Roy Gabay |
-| press representative | Boneau  Bryan Brown |
 | producer | Elsa Daspin Suisman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Bernard Telsey |
+| Company Manager | Cheryl Dennis |
+| General Manager | Roy Gabay |
+| General Press Representative | Aperture Public Relations |
 | Production Stage Manager | James FitzSimmons |
 | Props Coordinator | Kathy FabianPropstar |
 | Stage Manager | Neil Krasnow |
+| advertising | Inc. Serino Coyne |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Cheryl Dennis |
+| general manager | Roy Gabay |
+| press representative | Boneau  Bryan Brown |
 | production manager | Showman Fabricators |
 | production stage manager | James FitzSimmons |
 | properties coordinator | Kathy Fabian |

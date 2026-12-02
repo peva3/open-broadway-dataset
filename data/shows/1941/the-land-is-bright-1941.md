@@ -297,6 +297,15 @@ people:
     - role: "assistant stage manager"
       name: "Barbara Adams"
       person_id: "8104"
+    - role: "press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "casting"
+      name: "Myra Hampton Streger"
+      person_id: "83130"
     - role: "stage manager"
       name: "William McFadden"
       person_id: "111148"
@@ -306,6 +315,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Barbara Adams"
       person_id: "8104"
+    - role: "Casting"
+      name: "Myra Hampton Streger"
+      person_id: "83130"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -471,13 +492,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Myra Hampton Streger |
-| General Manager | Morris Jacobs |
-| Press Representative | Ben Kornzweig, John Peter Toohey |
 | Producer | Max Gordon |
-| casting | Myra Hampton Streger |
-| general manager | Morris Jacobs |
-| press representative | John Peter Toohey |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -485,8 +500,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Barbara Adams |
+| Casting | Myra Hampton Streger |
+| General Manager | Morris Jacobs |
+| Press Representative | Ben Kornzweig, John Peter Toohey |
 | Stage Manager | William McFadden |
 | assistant stage manager | Barbara Adams |
+| casting | Myra Hampton Streger |
+| general manager | Morris Jacobs |
+| press representative | John Peter Toohey |
 | stage manager | William McFadden |
 
 ## Orchestra

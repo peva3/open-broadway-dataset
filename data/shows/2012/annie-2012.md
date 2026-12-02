@@ -811,21 +811,78 @@ people:
       name: "Christina Papagjika"
       person_id: "pbp-christinapapagjika"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "press associate"
+      name: "Christine Olver"
+      person_id: "17961"
     - role: "production manager"
       name: "David Benken"
       person_id: "21536"
     - role: "assistant stage manager"
       name: "Derric Nolte"
       person_id: "23152"
+    - role: "company manager"
+      name: "Heidi Neven"
+      person_id: "44931"
+    - role: "casting"
+      name: "Patrick Goodwin C.S.A."
+      person_id: "87185"
     - role: "stage manager"
       name: "Rachel Wolff"
       person_id: "90886"
+    - role: "associate company manager"
+      name: "Roseanna M Sharrow"
+      person_id: "96254"
+    - role: "marketing"
+      name: "bdb+marketing"
+      person_id: "112664"
     - role: "Stage Manager"
       name: "Rachel Wolff"
       person_id: "90886"
     - role: "Assistant Stage Manager"
       name: "Mary Kathryn Flynt"
       person_id: "75948"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Patrick Goodwin"
+      person_id: "87184"
+    - role: "Company Manager"
+      name: "Heidi Neven"
+      person_id: "44931"
+    - role: "Associate Company Manager"
+      name: "Roseanna Sharrow"
+      person_id: "pbp-roseannasharrow"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "bdb+marketing"
+      person_id: "112664"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Production Stage Manager"
       name: "Rachel Wolff"
       person_id: "90886"
@@ -844,6 +901,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Derric Nolte"
       person_id: "23152"
+    - role: "Assistant Company Manager"
+      name: "Mike McLinden"
+      person_id: "pbp-mikemclinden"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
   orchestra:
     - instrument: "bass"
       performer: "Dave Kuhn"
@@ -1686,8 +1749,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arielle Tepper, Christina Papagjika, Daryl Roth, Debbie Bisno, Eva Price, James M Nederlander, Jane Bergère, Roger Berlind, Roger Horchow, Roy Furman, Sally Horchow, Stacey Mindich |
+| executive producer | Ltd. 101 Productions |
+| producer | Daryl Roth |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Mike McLinden |
+| Assistant Stage Manager | Derric Nolte, Mary Kathryn Flynt, Scott Rowen |
 | Associate Company Manager | Roseanna Sharrow |
 | Casting | Patrick Goodwin, Telsey + Company |
 | Company Manager | Heidi Neven |
@@ -1695,25 +1767,16 @@ No guest appearances recorded.
 | Interactive Marketing | Situation Interactive |
 | Marketing | bdb+marketing |
 | Press Representative | Adrian Bryan Brown, Christine Olver, Emily Meagher, Jim Byk, Michelle Farabaugh |
-| Producer | Arielle Tepper, Christina Papagjika, Daryl Roth, Debbie Bisno, Eva Price, James M Nederlander, Jane Bergère, Roger Berlind, Roger Horchow, Roy Furman, Sally Horchow, Stacey Mindich |
+| Production Stage Manager | Rachel Wolff |
+| Stage Manager | Charles Underhill, Mary Kathryn Flynt, Rachel Wolff, Scott Rowen |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant stage manager | Derric Nolte |
 | associate company manager | Roseanna M Sharrow |
 | casting | Patrick Goodwin C.S.A. |
 | company manager | Heidi Neven |
-| executive producer | Ltd. 101 Productions |
 | marketing | bdb+marketing |
 | press associate | Christine Olver |
 | press representative | Boneau  Bryan Brown |
-| producer | Daryl Roth |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Derric Nolte, Mary Kathryn Flynt, Scott Rowen |
-| Production Stage Manager | Rachel Wolff |
-| Stage Manager | Charles Underhill, Mary Kathryn Flynt, Rachel Wolff, Scott Rowen |
-| assistant stage manager | Derric Nolte |
 | production manager | David Benken |
 | stage manager | Rachel Wolff |
 

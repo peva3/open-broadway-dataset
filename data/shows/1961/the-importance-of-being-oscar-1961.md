@@ -71,12 +71,18 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
+    - role: "press representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
     - role: "stage manager"
       name: "Maury Tuckerman"
       person_id: "77277"
     - role: "Stage Manager"
       name: "Maury Tuckerman"
       person_id: "77277"
+    - role: "Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -211,9 +217,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Martin Feinstein |
 | Producer | Roger L Stevens, S Hurok |
-| press representative | Martin Feinstein |
 | producer | Roger L Stevens |
 | producer (in association with) | Fred Sadoff |
 
@@ -221,7 +225,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Martin Feinstein |
 | Stage Manager | Maury Tuckerman |
+| press representative | Martin Feinstein |
 | stage manager | Maury Tuckerman |
 
 ## Orchestra

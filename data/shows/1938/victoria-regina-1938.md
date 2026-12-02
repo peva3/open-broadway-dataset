@@ -352,6 +352,15 @@ people:
     - role: "assistant stage manager"
       name: "David Gray Jr."
       person_id: "21791"
+    - role: "company manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "general manager"
+      name: "Harry Fleischman"
+      person_id: "43965"
+    - role: "press representative"
+      name: "Helen Deutsch"
+      person_id: "45129"
     - role: "stage manager"
       name: "Tom Woods"
       person_id: "105681"
@@ -361,6 +370,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Gray Jr."
       person_id: "21791"
+    - role: "General Manager"
+      name: "Harry Fleischman"
+      person_id: "43965"
+    - role: "Company Manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "Press Representative"
+      name: "Helen Deutsch"
+      person_id: "45129"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -532,13 +550,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harry Essex |
-| General Manager | Harry Fleischman |
-| Press Representative | Helen Deutsch |
 | Producer | Gilbert Miller |
-| company manager | Harry Essex |
-| general manager | Harry Fleischman |
-| press representative | Helen Deutsch |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -546,8 +558,14 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Gray Jr. |
+| Company Manager | Harry Essex |
+| General Manager | Harry Fleischman |
+| Press Representative | Helen Deutsch |
 | Stage Manager | Tom Woods |
 | assistant stage manager | David Gray Jr. |
+| company manager | Harry Essex |
+| general manager | Harry Fleischman |
+| press representative | Helen Deutsch |
 | stage manager | Tom Woods |
 
 ## Orchestra

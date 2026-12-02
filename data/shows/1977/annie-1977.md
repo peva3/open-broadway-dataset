@@ -878,6 +878,18 @@ people:
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "general press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "company manager"
+      name: "Drew Murphy"
+      person_id: "25829"
     - role: "stage manager"
       name: "Jack Timmers"
       person_id: "50707"
@@ -887,6 +899,12 @@ people:
     - role: "assistant stage manager"
       name: "Patrick O'Leary"
       person_id: "87239"
+    - role: "casting"
+      name: "Peter Cereghetti"
+      person_id: "89063"
+    - role: "assistant company manager"
+      name: "Steven H David"
+      person_id: "101655"
     - role: "Production Stage Manager"
       name: "Janet Beroza"
       person_id: "52833"
@@ -899,12 +917,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Roy Meachum"
       person_id: "pbp-roymeachum"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "Drew Murphy"
+      person_id: "25829"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "Stage Manager"
       name: "Patrick O'Leary"
       person_id: "87239"
     - role: "Assistant Stage Manager"
       name: "Sally Hassenfelt"
       person_id: "97930"
+    - role: "Casting"
+      name: "Peter Cereghetti"
+      person_id: "89063"
+    - role: "Company Manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
+    - role: "Assistant Company Manager"
+      name: "Steven H David"
+      person_id: "101655"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1700,20 +1739,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Assistant Company Manager | Steven H David |
-| Casting | Peter Cereghetti |
-| Company Manager | Douglas C Baker, Drew Murphy |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | David Powers |
 | Original Producer | The Goodspeed Opera House |
 | Producer | Alvin Nederlander Associates, Inc., Icarus Productions, Irwin Meyer, Lewis Allen, Mike Nichols, Stephen R. Friedman, The John F. Kennedy Center for the Performing Arts |
-| advertising | Ash  LeDonne |
-| assistant company manager | Steven H David |
-| casting | Peter Cereghetti |
-| company manager | Drew Murphy |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | David Powers |
 | producer | Icarus Productions |
 | producer (in association with) | Peter Crane |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1722,10 +1749,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant Company Manager | Steven H David |
 | Assistant Stage Manager | Patrick O'Leary, Roy Meachum, Sally Hassenfelt |
+| Casting | Peter Cereghetti |
+| Company Manager | Douglas C Baker, Drew Murphy |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | David Powers |
 | Production Stage Manager | Janet Beroza |
 | Stage Manager | Jack Timmers, Patrick O'Leary |
+| advertising | Ash  LeDonne |
+| assistant company manager | Steven H David |
 | assistant stage manager | Patrick O'Leary |
+| casting | Peter Cereghetti |
+| company manager | Drew Murphy |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | David Powers |
 | production stage manager | Janet Beroza |
 | stage manager | Jack Timmers |
 

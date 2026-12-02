@@ -747,6 +747,15 @@ people:
       name: "Beverley D. Mac Keen"
       person_id: "pbp-beverleydmackeen"
   crew:
+    - role: "general manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "company manager"
+      name: "Roeya Banuazizi"
+      person_id: "95333"
+    - role: "general press representative"
+      name: "The+Hartman+Group++ID"
+      person_id: "103795"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -756,6 +765,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mary Macleod"
       person_id: "76042"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "Company Manager"
+      name: "Roeya Banuazizi"
+      person_id: "95333"
+    - role: "Associate Company Manager"
+      name: "Eric Cornell"
+      person_id: "31134"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Michelle Bergmann"
+      person_id: "pbp-michellebergmann"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Jason Trubitt"
       person_id: "53204"
@@ -768,6 +807,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mark Gordon"
       person_id: "74640"
+    - role: "Company Manager"
+      name: "Eric Cornell"
+      person_id: "31134"
+    - role: "Associate Company Manager"
+      name: "Susan Keappock"
+      person_id: "102116"
+    - role: "Associate Company Manager"
+      name: "Susan Brumley"
+      person_id: "102046"
+    - role: "Press Representative"
+      name: "Frances White"
+      person_id: "34874"
+    - role: "Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Keyboards"
       performer: "Brent-Alan Huffman"
@@ -1909,30 +1963,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Eric Cornell, Susan Brumley, Susan Keappock |
 | Associate Producer | Tom Leonardis |
-| Casting | Telsey + Company |
-| Company Manager | Eric Cornell, Roeya Banuazizi |
 | Executive Producer | Beverley D. Mac Keen |
-| General Manager | 321 Theatrical Management |
-| General Press Representative | The Hartman Group |
-| Marketing | AKA, SpotCo |
-| Press Representative | Frances White, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Producer | Bill Taylor, Joop Van+Den+Ende, Rebecca Quigley, Stage Entertainment, Whoopi Goldberg |
 | associate producer | Tom Leonardis |
-| company manager | Roeya Banuazizi |
-| general manager | 321 Theatrical Management |
-| general press representative | The+Hartman+Group++ID |
 | producer | Joop Van+Den+Ende |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Mark Gordon, Mary Macleod |
+| Associate Company Manager | Eric Cornell, Susan Brumley, Susan Keappock |
+| Casting | Telsey + Company |
+| Company Manager | Eric Cornell, Roeya Banuazizi |
+| General Manager | 321 Theatrical Management |
+| General Press Representative | The Hartman Group |
+| Marketing | AKA, SpotCo |
+| Press Representative | Frances White, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Production Stage Manager | Jason Trubitt, Steven Beckler |
 | Stage Manager | J Philip Bassett, Jason Trubitt, Mary Macleod |
+| company manager | Roeya Banuazizi |
+| general manager | 321 Theatrical Management |
+| general press representative | The+Hartman+Group++ID |
 
 ## Orchestra
 

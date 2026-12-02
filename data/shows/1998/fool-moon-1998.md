@@ -125,9 +125,21 @@ people:
       name: "Sammi Cannold"
       person_id: "98266"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Inc. Fremont Associates"
+      person_id: "37144"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
     - role: "stage manager"
       name: "Julie Baldauff"
       person_id: "61136"
+    - role: "company manager"
+      name: "Nick Kaledin"
+      person_id: "84676"
     - role: "Production Stage Manager"
       name: "Nancy Harrington"
       person_id: "83494"
@@ -137,6 +149,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Elizabeth Valsing"
       person_id: "pbp-elizabethvalsing"
+    - role: "General Manager"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "General Manager"
+      name: "Steven Chaikelson"
+      person_id: "101637"
+    - role: "General Manager"
+      name: "Fremont Associates"
+      person_id: "pbp-fremontassociates"
+    - role: "Company Manager"
+      name: "Nick Kaledin"
+      person_id: "84676"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Colleen Hughes"
+      person_id: "pbp-colleenhughes"
+    - role: "Press Representative"
+      name: "Cindy Valk"
+      person_id: "18271"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra:
     - instrument: "Banjo, Flute, Oboe, Tin Whistle, Keyboard"
       performer: "Mark Roberts"
@@ -336,27 +381,27 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
 | Associate Producer | Sammi Cannold |
-| Company Manager | Nick Kaledin |
-| General Manager | Fremont Associates, Robert Cole, Steven Chaikelson |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Cindy Valk, Colleen Hughes, Jackie Green, Matt Polk |
 | Producer | CTM Productions, Dori Berinstein, James B Freydberg, Jeffrey Ash |
-| advertising | Grey Entertainment & Media |
 | associate producer | Sammi Rose Cannold |
-| company manager | Nick Kaledin |
-| general manager | Inc. Fremont Associates |
-| press representative | Boneau  Bryan Brown |
 | producer | James B Freydberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
 | Assistant Stage Manager | Elizabeth Valsing |
+| Company Manager | Nick Kaledin |
+| General Manager | Fremont Associates, Robert Cole, Steven Chaikelson |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Cindy Valk, Colleen Hughes, Jackie Green, Matt Polk |
 | Production Stage Manager | Nancy Harrington |
 | Stage Manager | Julie Baldauff |
+| advertising | Grey Entertainment & Media |
+| company manager | Nick Kaledin |
+| general manager | Inc. Fremont Associates |
+| press representative | Boneau  Bryan Brown |
 | stage manager | Julie Baldauff |
 
 ## Orchestra

@@ -321,6 +321,9 @@ people:
     - role: "production stage manager"
       name: "Seymour Milbert"
       person_id: "99384"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Stage Manager"
       name: "Seymour Milbert"
       person_id: "99384"
@@ -330,6 +333,18 @@ people:
     - role: "Stage Manager"
       name: "Paul Leaf"
       person_id: "87777"
+    - role: "Company Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Representative"
+      name: "Mae Lyons"
+      person_id: "71551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -526,17 +541,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Ben Rosenberg |
-| Press Representative | Mae Lyons, Reginald Denenholz, William Fields |
 | Producer | Mary K Frank |
-| press representative | William Fields |
 | producer | Mary K Frank |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ben Rosenberg |
+| Press Representative | Mae Lyons, Reginald Denenholz, William Fields |
 | Stage Manager | Kurt Cerf, Paul Leaf, Seymour Milbert |
+| press representative | William Fields |
 | production stage manager | Seymour Milbert |
 | stage manager | Paul Leaf |
 

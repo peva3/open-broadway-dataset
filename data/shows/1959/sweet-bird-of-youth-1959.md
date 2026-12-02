@@ -274,15 +274,42 @@ people:
     - role: "production stage manager"
       name: "David Pardoll"
       person_id: "22121"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "stage manager"
       name: "Guy Thomajan"
       person_id: "42386"
+    - role: "company manager"
+      name: "James Awe"
+      person_id: "51166"
+    - role: "general manager"
+      name: "Robert Rapport"
+      person_id: "94706"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Stage Manager"
       name: "Guy Edward Thomajan"
       person_id: "pbp-guyedwardthomajan"
     - role: "Stage Manager"
       name: "Bernard Pollack"
       person_id: "9666"
+    - role: "General Manager"
+      name: "Robert Rapport"
+      person_id: "94706"
+    - role: "Company Manager"
+      name: "James Awe"
+      person_id: "51166"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Stage Manager"
       name: "Edward Shelton"
       person_id: "pbp-edwardshelton"
@@ -565,22 +592,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| Company Manager | James Awe |
-| General Manager | Robert Rapport |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Cheryl Crawford |
-| advertising | Fred Golden |
-| company manager | James Awe |
-| general manager | Robert Rapport |
-| press representative | Sol Jacobson |
 | producer | Cheryl Crawford |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Company Manager | James Awe |
+| General Manager | Robert Rapport |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Stage Manager | Bernard Pollack, Edward Shelton, Guy Edward Thomajan |
+| advertising | Fred Golden |
+| company manager | James Awe |
+| general manager | Robert Rapport |
+| press representative | Sol Jacobson |
 | production stage manager | David Pardoll |
 | stage manager | Guy Thomajan |
 

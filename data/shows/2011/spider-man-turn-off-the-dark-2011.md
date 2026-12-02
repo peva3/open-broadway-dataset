@@ -1140,6 +1140,12 @@ people:
       name: "Adam Silberman"
       person_id: "827"
   crew:
+    - role: "general manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "C Randall White"
       person_id: "13826"
@@ -1167,6 +1173,57 @@ people:
     - role: "Sub Stage Manager"
       name: "Bonnie Panson"
       person_id: "12441"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "General Manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Company Manager"
+      name: "Marc Borsak"
+      person_id: "71983"
+    - role: "Associate Company Manager"
+      name: "Thom Mitchell"
+      person_id: "104311"
+    - role: "Assistant Company Manager"
+      name: "Lisa Guzman"
+      person_id: "pbp-lisaguzman"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Press Representative"
+      name: "Jaron Caldwell"
+      person_id: "pbp-jaroncaldwell"
+    - role: "Press Representative"
+      name: "Elizabeth Wagner"
+      person_id: "pbp-elizabethwagner"
+    - role: "Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Press Representative"
+      name: "Sam Corbett"
+      person_id: "pbp-samcorbett"
+    - role: "Marketing"
+      name: "Keith Hurd"
+      person_id: "62987"
+    - role: "Website Design & Internet Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Theresa Bailey"
       person_id: "104230"
@@ -1200,6 +1257,27 @@ people:
     - role: "Sub Stage Manager"
       name: "Jeffrey Rodriguez"
       person_id: "pbp-jeffreyrodriguez"
+    - role: "Company Manager"
+      name: "Doug Gaeta"
+      person_id: "25579"
+    - role: "Company Manager"
+      name: "Ryan Conway"
+      person_id: "pbp-ryanconway"
+    - role: "Assistant Company Manager"
+      name: "Tammie Ward"
+      person_id: "pbp-tammieward"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Press Representative"
+      name: "Andrew Esposito"
+      person_id: "pbp-andrewesposito"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Concertmaster"
       performer: "Antoine Silverman"
@@ -2717,26 +2795,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Lisa Guzman, Tammie Ward |
-| Associate Company Manager | Thom Mitchell |
 | Associate Producer | Anne Tanaka |
-| Casting | Telsey + Company |
-| Company Manager | Doug Gaeta, Marc Borsak, Ryan Conway |
 | Executive Producer | Adam Silberman, Glenn Orsher, Martin McCallum, Stephen Howard |
-| General Manager | Aaron Lustbader, Alan Wasser, Allan Williams |
-| General Press Representative | DKC/O&amp;M |
-| Marketing | Keith Hurd |
 | Music Producer | Paul Bogaev |
-| Press Representative | Andrew Esposito, Andy Snyder, Elizabeth Wagner, Jaron Caldwell, Michael Jorgensen, Molly Barnett, Rick Miramontez, Ryan Ratelle, Sam Corbett |
 | Producer | Billy Rovzar, Fernando Rovzar, Hello Entertainment, JAM Theatricals, James L Nederlander, Jeffrey B. Hecktman, Jeremiah J Harris, Land Line Productions, Michael Cohl, Norton Herrick &amp; Herrick Entertainment, Omneity Entertainment, Patricia Lambrecht, Paul McGuinness, Richard G Weinberg, S2BN Entertainment Corporation, Sony Pictures Entertainment, Stephen Bronfman, Terry Allen Kramer, The Mayerson/Gould/Hauser/Tysoe Group, Tony Adams |
-| Website Design & Internet Marketing | Situation Interactive |
 | associate producer | Anne Tanaka |
-| casting | Telsey + Company |
 | consulting producer | Jeffrey Auerbach |
 | executive producer | Adam Silberman |
-| general manager | Alan Wasser Associates |
 | producer | Richard G Weinberg |
 | producer (by special arrangement with) | Marvel Entertainment |
 | producer (in association with) | Patricia Lambrecht |
@@ -2745,13 +2810,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Lisa Guzman, Tammie Ward |
 | Assistant Stage Manager | Jason Brouillard, Jim Athens, Matthew Aaron Stern, Theresa Bailey |
+| Associate Company Manager | Thom Mitchell |
+| Casting | Telsey + Company |
 | Co-Production Stage Manager | Kathleen E Purvis |
+| Company Manager | Doug Gaeta, Marc Borsak, Ryan Conway |
 | First Assistant Stage Manager | Andrew Neal |
+| General Manager | Aaron Lustbader, Alan Wasser, Allan Williams |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | Keith Hurd |
+| Press Representative | Andrew Esposito, Andy Snyder, Elizabeth Wagner, Jaron Caldwell, Michael Jorgensen, Molly Barnett, Rick Miramontez, Ryan Ratelle, Sam Corbett |
 | Production Stage Manager | C Randall White, Kathleen E Purvis, Theresa Bailey |
 | Second Assistant Stage Manager | Jennifer Slattery, Michael Wilhoite, Sandra M. Franck, Valerie Lau Kee |
 | Stage Manager | Andrew Neal |
 | Sub Stage Manager | Bonnie Panson, Jason Brouillard, Jeffrey Rodriguez, Samantha Preiss, Theresa Bailey, Valerie Lau Kee |
+| Website Design & Internet Marketing | Situation Interactive |
+| casting | Telsey + Company |
+| general manager | Alan Wasser Associates |
 
 ## Orchestra
 

@@ -632,6 +632,15 @@ people:
       name: "Robert Fryer"
       person_id: "94126"
   crew:
+    - role: "general press representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "company manager"
+      name: "Arthur Klein"
+      person_id: "7114"
+    - role: "general manager"
+      name: "Ben F Stein"
+      person_id: "9173"
     - role: "stage manager"
       name: "Duane Camp"
       person_id: "25859"
@@ -653,6 +662,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Louis Kosman"
       person_id: "69155"
+    - role: "General Manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "Company Manager"
+      name: "Arthur Klein"
+      person_id: "7114"
+    - role: "General Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Company Manager"
+      name: "David Lawlor"
+      person_id: "21963"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -903,21 +924,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Arthur Klein, David Lawlor |
-| General Manager | Ben F Stein |
-| General Press Representative | Arthur Cantor |
 | Producer | Robert Fryer |
-| company manager | Arthur Klein |
-| general manager | Ben F Stein |
-| general press representative | Arthur Cantor |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Lanier Davis, Louis Kosman, Merritt Thompson |
+| Company Manager | Arthur Klein, David Lawlor |
+| General Manager | Ben F Stein |
+| General Press Representative | Arthur Cantor |
 | Production Stage Manager | Edward Padula |
 | Stage Manager | Duane Camp |
+| company manager | Arthur Klein |
+| general manager | Ben F Stein |
+| general press representative | Arthur Cantor |
 | production stage manager | Edward Padula |
 | stage manager | Duane Camp |
 

@@ -152,9 +152,21 @@ people:
     - role: "production stage manager"
       name: "Charles Maryan"
       person_id: "16701"
+    - role: "press representative"
+      name: "Saul Richman"
+      person_id: "98874"
     - role: "Production Stage Manager"
       name: "Charles Maryan"
       person_id: "16701"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "Richard Osorio"
+      person_id: "93028"
+    - role: "Press Representative"
+      name: "Saul Richman"
+      person_id: "98874"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -297,18 +309,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Richard Osorio |
-| General Manager | Marvin A Krauss |
-| Press Representative | Saul Richman |
 | Producer | Frank Ford, Lee Guber, Shelly Gross |
-| press representative | Saul Richman |
 | producer | Lee Guber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Osorio |
+| General Manager | Marvin A Krauss |
+| Press Representative | Saul Richman |
 | Production Stage Manager | Charles Maryan |
+| press representative | Saul Richman |
 | production stage manager | Charles Maryan |
 
 ## Orchestra

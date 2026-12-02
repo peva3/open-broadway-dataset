@@ -316,18 +316,54 @@ people:
       name: "Roz Goldberg"
       person_id: "96687"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "\"ii\" Alan Fox"
       person_id: "1817"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
     - role: "stage manager"
       name: "Michael Joseph Ormond"
       person_id: "78822"
+    - role: "general press representative"
+      name: "OM Co"
+      person_id: "85590"
+    - role: "company manager"
+      name: "Penny Daulton"
+      person_id: "88773"
     - role: "Production Stage Manager"
       name: "Alan Fox"
       person_id: "pbp-alanfox"
     - role: "Stage Manager"
       name: "Michael Joseph Ormond"
       person_id: "78822"
+    - role: "Additional Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "General Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "General Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -593,19 +629,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | Jim Carnahan |
-| Advertising | Eliran Murphy Group |
 | Associate Producer | Alexander Fraser, R Erin Craig, Roz Goldberg |
-| Company Manager | Penelope Daulton |
-| General Manager | Leonard Soloway |
-| General Press Representative | DKC/O&amp;M, Molly Barnett, Rick Miramontez |
-| Marketing | HHC Marketing |
 | Producer | Daryl Roth, Debra Black, Invictus Theater, James L Nederlander, Peter Fine, Power Productions/ Stan Raiff, Terry Allen Kramer, The Directors Company |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Roz Goldberg |
-| company manager | Penny Daulton |
-| general manager | Leonard Soloway |
-| general press representative | OM Co |
 | producer | Daryl Roth |
 | producer (original) | The Road Company |
 
@@ -613,8 +639,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Jim Carnahan |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Penelope Daulton |
+| General Manager | Leonard Soloway |
+| General Press Representative | DKC/O&amp;M, Molly Barnett, Rick Miramontez |
+| Marketing | HHC Marketing |
 | Production Stage Manager | Alan Fox |
 | Stage Manager | Michael Joseph Ormond |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Penny Daulton |
+| general manager | Leonard Soloway |
+| general press representative | OM Co |
 | production stage manager | "ii" Alan Fox |
 | stage manager | Michael Joseph Ormond |
 

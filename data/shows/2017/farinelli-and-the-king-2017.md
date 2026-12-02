@@ -309,9 +309,21 @@ people:
     - role: "stage manager"
       name: "James Latus"
       person_id: "51788"
+    - role: "us casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "uk casting"
+      name: "Matilda James"
+      person_id: "76538"
     - role: "UK Production Manager"
       name: "Paul Russell"
       person_id: "87959"
+    - role: "UK Casting"
+      name: "Matilda James"
+      person_id: "76538"
+    - role: "US Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - role: "Production Stage Manager"
       name: "Evangeline Rose Whitlock"
       person_id: "32744"
@@ -321,6 +333,33 @@ people:
     - role: "Production Properties"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "Assistant General Manager"
+      name: "Mattea Cogliano-Benedict"
+      person_id: "pbp-matteacoglianobenedict"
+    - role: "Company Manager"
+      name: "Deirdre Murphy"
+      person_id: "pbp-deirdremurphy"
+    - role: "General Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Press Representative"
+      name: "Miguel Mendiola"
+      person_id: "pbp-miguelmendiola"
+    - role: "Press Representative"
+      name: "Joe Trentacosta"
+      person_id: "56527"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Harpsichord"
       performer: "Robert Howarth"
@@ -788,29 +827,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant General Manager | Mattea Cogliano-Benedict |
-| Company Manager | Deirdre Murphy |
-| General Press Representative | Sam+Rudy+Media+Relations |
 | Originating Producer | Shakespeare's+Globe |
-| Press Representative | Jim Byk, Joe Trentacosta, Miguel Mendiola, Sam Rudy, Shane Marshall Brown |
 | Producer | 1001 Nights Productions, Cindy &amp; Jay Gutterman/Marc David Levine, Elizabeth Cuthrell &amp; Steven Tuttleman, Jane Bergère, Jane Dubin/Rachel Weinstein, Marguerite Hoffman/Van Kaplan, Paula Marie Black, Peter Stern, Robyn L. Paley, Rupert Gavin, SGC USA, Shakespeare Road Productions, Shakespeare's+Globe, Sonia Friedman Productions, Tom Smedes, TulchinBartner Productions |
-| UK Casting | Matilda James |
-| US Casting | Jim Carnahan |
 | producer | Rachel Weinstein |
-| uk casting | Matilda James |
-| us casting | Jim Carnahan C.S.A. |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant General Manager | Mattea Cogliano-Benedict |
+| Company Manager | Deirdre Murphy |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Press Representative | Jim Byk, Joe Trentacosta, Miguel Mendiola, Sam Rudy, Shane Marshall Brown |
 | Production Properties | Ray Wetmore |
 | Production Stage Manager | Evangeline Rose Whitlock |
 | Stage Manager | James Latus |
+| UK Casting | Matilda James |
 | UK Production Manager | Paul Russell |
+| US Casting | Jim Carnahan |
 | production stage manager | Evangeline Rose Whitlock |
 | stage manager | James Latus |
+| uk casting | Matilda James |
+| us casting | Jim Carnahan C.S.A. |
 
 ## Orchestra
 

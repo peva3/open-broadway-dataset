@@ -118,12 +118,27 @@ people:
       name: "Lassor H Grosberg"
       person_id: "64840"
   crew:
+    - role: "general manager"
+      name: "Albert H Rosen"
+      person_id: "2095"
     - role: "stage manager"
       name: "Frank S Stevens"
       person_id: "35928"
+    - role: "press representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
     - role: "Stage Manager"
       name: "Frank S Stevens"
       person_id: "35928"
+    - role: "General Manager"
+      name: "Albert H Rosen"
+      person_id: "2095"
+    - role: "Press Representative"
+      name: "Marian Byram"
+      person_id: "pbp-marianbyram"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -268,18 +283,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Albert H Rosen |
-| Press Representative | Marian Byram, Phyllis Perlman |
 | Producer | Courtney Burr, Lassor H Grosberg |
-| general manager | Albert H Rosen |
-| press representative | Phyllis Perlman |
 | producer | Lassor H Grosberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Albert H Rosen |
+| Press Representative | Marian Byram, Phyllis Perlman |
 | Stage Manager | Frank S Stevens |
+| general manager | Albert H Rosen |
+| press representative | Phyllis Perlman |
 | stage manager | Frank S Stevens |
 
 ## Orchestra

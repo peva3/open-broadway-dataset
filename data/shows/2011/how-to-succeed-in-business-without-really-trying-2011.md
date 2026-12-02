@@ -732,6 +732,51 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Athens"
       person_id: "pbp-jimathens"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "General Manager"
+      name: "Mark Shacket"
+      person_id: "pbp-markshacket"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "Assistant Company Manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Press Representative"
+      name: "Nicole Capatasto"
+      person_id: "pbp-nicolecapatasto"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Marketing"
+      name: "Anne Rippey"
+      person_id: "5904"
+    - role: "Website Design & Internet Marketing"
+      name: "Art Meets Commerce"
+      person_id: "6792"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -744,6 +789,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jeff Siebert"
       person_id: "54224"
+    - role: "Associate Company Manager"
+      name: "Cathy Kwon"
+      person_id: "15521"
+    - role: "Assistant Company Manager"
+      name: "Katrina Elliott"
+      person_id: "pbp-katrinaelliott"
   orchestra:
     - instrument: "Piano/Synth"
       performer: "Matthew Antonio Perri"
@@ -1847,19 +1898,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Cathy Kwon, Katrina Elliott |
-| Associate Company Manager | Cathy Kwon |
 | Associate Producer | Stage Ventures |
-| Casting | The TRC Company |
-| Company Manager | Penelope Daulton |
 | Executive Producer | Beth Williams |
-| General Manager | Alan Wasser, Allan Williams, Mark Shacket |
-| General Press Representative | The Hartman Group |
-| Marketing | Anne Rippey, Type A Marketing |
-| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto, Wayne Wolfe |
 | Producer | Adam Blanshay, Arlene Scanlan, Bernard Abrams, Broadway+Across+America, Candy Spelling, Craig Zadan, Dan Frishwasser, Fakston Productions, Hilary A Williams, Hop Theatricals, Jacki Barlia Florin, Jen Namoff, Michael Jackowitz, Michael McCabeJoseph Smith, Michael Speyer, Neil Meron, Paul Chau, Power Arts, TBS Services, Inc., Takonkiet Viravan, Two Left Feet Productions |
-| Website Design & Internet Marketing | Art Meets Commerce |
 | associate producer | Stageventures 2010 Limited Partnership |
 | producer | Craig Zadan |
 
@@ -1867,10 +1908,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Cathy Kwon, Katrina Elliott |
 | Assistant Stage Manager | Jeff Siebert, Jim Athens, Shannon Hammons |
+| Associate Company Manager | Cathy Kwon |
+| Casting | The TRC Company |
+| Company Manager | Penelope Daulton |
+| General Manager | Alan Wasser, Allan Williams, Mark Shacket |
+| General Press Representative | The Hartman Group |
+| Marketing | Anne Rippey, Type A Marketing |
+| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Kristen Harris, Michael J Passaro |
 | Stage Manager | Glynn David Turner, Pat Sosnow |
+| Website Design & Internet Marketing | Art Meets Commerce |
 
 ## Orchestra
 

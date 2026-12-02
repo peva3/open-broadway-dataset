@@ -199,9 +199,21 @@ people:
     - role: "production stage manager"
       name: "D W Koehler"
       person_id: "20376"
+    - role: "press representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "stage manager"
       name: "Michael Chambers"
       person_id: "78531"
+    - role: "company manager"
+      name: "Patricia Carney"
+      person_id: "86942"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
     - role: "production manager"
       name: "Ron Abbott"
       person_id: "95595"
@@ -214,6 +226,15 @@ people:
     - role: "Stage Manager"
       name: "Michael Chambers"
       person_id: "78531"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -356,23 +377,23 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard Gersten |
-| General Manager | Robert Kamlot |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Faith Geer |
 | Producer | Joseph Papp, New York Shakespeare Festival |
 | associate producer | Bernard Gersten |
-| company manager | Patricia Carney |
-| general manager | Robert Kamlot |
-| general press representative | Merle Debuskey |
-| press representative | Faith Geer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Robert Kamlot |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Faith Geer |
 | Production Manager | Ron Abbott |
 | Stage Manager | D W Koehler, Michael Chambers |
+| company manager | Patricia Carney |
+| general manager | Robert Kamlot |
+| general press representative | Merle Debuskey |
+| press representative | Faith Geer |
 | production manager | Ron Abbott |
 | production stage manager | D W Koehler |
 | stage manager | Michael Chambers |

@@ -351,6 +351,18 @@ people:
       name: "Ginger Montel"
       person_id: "40619"
   crew:
+    - role: "general manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "stage manager"
       name: "Rolt Smith"
       person_id: "95559"
@@ -363,6 +375,33 @@ people:
     - role: "Stage Manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Steven Padla"
+      person_id: "pbp-stevenpadla"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -893,27 +932,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Ginger Montel |
-| Casting | Jay Binder |
-| Company Manager | Edward J Nelson |
-| General Manager | Abbie M Strassler |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Chris Boneau, Michael Hartman, Steven Padla |
 | Producer | Allan S. Gordon, Bill Haber, Elan McAllister, Emanuel Azenberg, Ira Pittelman, Trigger Street Productions |
 | associate producer | Ginger Montel |
-| casting | Jay Binder |
-| company manager | Edward J Nelson |
-| general manager | Abbie M Strassler |
-| press representative | Boneau  Bryan Brown |
 | producer | Trigger Street Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Jay Binder |
+| Company Manager | Edward J Nelson |
+| General Manager | Abbie M Strassler |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Chris Boneau, Michael Hartman, Steven Padla |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Rolt Smith |
+| casting | Jay Binder |
+| company manager | Edward J Nelson |
+| general manager | Abbie M Strassler |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Rolt Smith |
 

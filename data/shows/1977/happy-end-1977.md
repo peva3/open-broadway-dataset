@@ -331,15 +331,27 @@ people:
       name: "Wilder Luke Burnap"
       person_id: "109856"
   crew:
+    - role: "company manager"
+      name: "Albert Poland"
+      person_id: "2197"
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
     - role: "assistant stage manager"
       name: "Christopher Cara"
       person_id: "18035"
+    - role: "advertising"
+      name: "Great Scott Advertising"
+      person_id: "41864"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "general press representative"
+      name: "Susan Bloch"
+      person_id: "102039"
     - role: "Production Stage Manager"
       name: "Mark Wright"
       person_id: "74847"
@@ -349,6 +361,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Christopher Cara"
       person_id: "18035"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "General Manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
+    - role: "Company Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "General Press Representative"
+      name: "Susan Bloch"
+      person_id: "102039"
+    - role: "Advertising"
+      name: "Great Scott Advertising"
+      person_id: "41864"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -594,27 +621,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Great Scott Advertising |
 | Associate Producer | Wilder Luke Burnap |
-| Company Manager | Albert Poland |
-| General Manager | Jack Schlissel, Jay Kingwill |
-| General Press Representative | Susan Bloch |
 | Producer | Michael Harvey, The Chelsea Theater Center |
-| advertising | Great Scott Advertising |
 | associate producer | Wilder Luke Burnap |
-| company manager | Albert Poland |
-| general manager | Jack Schlissel |
-| general press representative | Susan Bloch |
 | producer | Michael Harvey |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Great Scott Advertising |
 | Assistant Stage Manager | Christopher Cara |
+| Company Manager | Albert Poland |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| General Press Representative | Susan Bloch |
 | Production Stage Manager | Mark Wright |
 | Stage Manager | Charles Kindl |
+| advertising | Great Scott Advertising |
 | assistant stage manager | Christopher Cara |
+| company manager | Albert Poland |
+| general manager | Jack Schlissel |
+| general press representative | Susan Bloch |
 | production stage manager | Mark Wright |
 | stage manager | Charles Kindl |
 

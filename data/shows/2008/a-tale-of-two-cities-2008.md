@@ -770,6 +770,15 @@ people:
       name: "Asolo Repertory Theatre"
       person_id: "pbp-asolorepertorytheatre"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant company manager"
+      name: "Austin Nathaniel"
+      person_id: "7794"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
     - role: "production stage manager"
       name: "Kim Vernace"
       person_id: "63829"
@@ -779,6 +788,18 @@ people:
     - role: "stage manager"
       name: "Paul J Smith"
       person_id: "87714"
+    - role: "company manager"
+      name: "Robert Nolan"
+      person_id: "94600"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "marketing"
+      name: "Sharon A Fordham"
+      person_id: "99513"
+    - role: "press representative"
+      name: "The Jacksina Company"
+      person_id: "103802"
     - role: "Production Stage Manager"
       name: "Kim Vernace"
       person_id: "63829"
@@ -791,6 +812,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Megan Schneid"
       person_id: "77973"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "Casting"
+      name: "Bob Kale"
+      person_id: "pbp-bobkale"
+    - role: "General Manager"
+      name: "Donald B. Frantz"
+      person_id: "pbp-donaldbfrantz"
+    - role: "General Manager"
+      name: "Town Square Productions"
+      person_id: "pbp-townsquareproductions"
+    - role: "Company Manager"
+      name: "Robert Nolan"
+      person_id: "94600"
+    - role: "Assistant Company Manager"
+      name: "Austin Nathaniel"
+      person_id: "7794"
+    - role: "Press Representative"
+      name: "The Jacksina Company, Inc."
+      person_id: "pbp-thejacksinacompanyinc"
+    - role: "Press Representative"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "Press Representative"
+      name: "Jamie Morris"
+      person_id: "pbp-jamiemorris"
+    - role: "Press Representative"
+      name: "Kaitlyn Marie Berg"
+      person_id: "pbp-kaitlynmarieberg"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "tenor trombone/bass trombone/tuba"
       performer: "Chris Olness"
@@ -1308,24 +1362,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Austin Nathaniel |
 | Associate Producer | David Bryant, Harry Casey, Spencer S. Brody |
-| Casting | Barry Moss, Bob Kale |
-| Company Manager | Robert Nolan |
 | Executive Producer | Barbra Russell, Ron Sharpe |
-| General Manager | Donald B. Frantz, Town Square Productions |
-| Press Representative | Jamie Morris, Judy Jacksina, Kaitlyn Marie Berg, The Jacksina Company, Inc. |
 | Producer | Alex Santoriello, Barbra Russell, Bernard Brogan, Fanok Entertainment, Gasperino Entertainment, Jim Barry, Joseph J. Grano, Mary Laminack, Nancy Audet, Paul Audet, Ron Sharpe, Sharon A Fordham, The Monagle Group, Theater Associates, Vincent Russell, William Broderick |
 | World Premiere Producer | Asolo Repertory Theatre |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Austin Nathaniel |
 | assistant to lead producer | Jordan Scott Gilbert |
-| casting | Barry Moss |
-| company manager | Robert Nolan |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Sharon A Fordham |
-| press representative | The Jacksina Company |
 | producer | Ron Sharpe |
 | producer (in association with) | Harry Casey |
 
@@ -1333,10 +1374,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Austin Nathaniel |
 | Assistant Stage Manager | Jason A. Quinn, Megan Schneid |
+| Casting | Barry Moss, Bob Kale |
+| Company Manager | Robert Nolan |
+| General Manager | Donald B. Frantz, Town Square Productions |
+| Press Representative | Jamie Morris, Judy Jacksina, Kaitlyn Marie Berg, The Jacksina Company, Inc. |
 | Production Stage Manager | Kim Vernace |
 | Stage Manager | Paul J Smith |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Austin Nathaniel |
 | assistant stage manager | Megan Schneid |
+| casting | Barry Moss |
+| company manager | Robert Nolan |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Sharon A Fordham |
+| press representative | The Jacksina Company |
 | production stage manager | Kim Vernace |
 | stage manager | Paul J Smith |
 

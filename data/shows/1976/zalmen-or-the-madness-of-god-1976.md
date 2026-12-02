@@ -302,6 +302,24 @@ people:
       name: "Arena Stage"
       person_id: "pbp-arenastage"
   crew:
+    - role: "press representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "company manager"
+      name: "Donald Tirabassi"
+      person_id: "24390"
+    - role: "press assistant"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "general manager"
+      name: "Laurel Ann Wilson"
+      person_id: "65048"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "assistant stage manager"
       name: "Michael Haney"
       person_id: "78748"
@@ -320,6 +338,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Haney"
       person_id: "78748"
+    - role: "General Manager"
+      name: "Laurel Ann Wilson"
+      person_id: "65048"
+    - role: "Company Manager"
+      name: "Donald Tirabassi"
+      person_id: "24390"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "Press Assistant"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -477,20 +516,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
-| Company Manager | Donald Tirabassi |
-| General Manager | Laurel Ann Wilson |
-| General Press Representative | Max Eisen |
 | Original Producer | Arena Stage |
-| Press Assistant | Judy Jacksina |
-| Press Representative | Barbara Glenn |
 | Producer | Moe Septee |
-| advertising | Matthew Serino |
-| company manager | Donald Tirabassi |
-| general manager | Laurel Ann Wilson |
-| general press representative | Max Eisen |
-| press assistant | Judy Jacksina |
-| press representative | Barbara Glenn |
 | producer | Moe Septee |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -498,10 +525,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Michael Haney |
+| Company Manager | Donald Tirabassi |
+| General Manager | Laurel Ann Wilson |
+| General Press Representative | Max Eisen |
+| Press Assistant | Judy Jacksina |
+| Press Representative | Barbara Glenn |
 | Production Stage Manager | R Derek Swire |
 | Stage Manager | Ted Harris |
+| advertising | Matthew Serino |
 | assistant stage manager | Michael Haney |
+| company manager | Donald Tirabassi |
+| general manager | Laurel Ann Wilson |
+| general press representative | Max Eisen |
+| press assistant | Judy Jacksina |
+| press representative | Barbara Glenn |
 | production stage manager | R Derek Swire |
 | stage manager | Ted Harris |
 

@@ -209,7 +209,37 @@ people:
     - role: "Producer"
       name: "Moscow Arts Festival on Broadway under the patronage of the Mayor of Moscow, Yuri Luzhkov"
       person_id: "pbp-moscowartsfestivalonbroadwayunderthepatronageofthemayorofmos"
-  crew: []
+  crew:
+    - role: "general press representative"
+      name: "Keith Sherman"
+      person_id: "63021"
+    - role: "General Manager"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "General Press Representative"
+      name: "Keith Sherman &amp; Associates"
+      person_id: "pbp-keithshermanampassociates"
+    - role: "General Press Representative"
+      name: "Keith Sherman"
+      person_id: "63021"
+    - role: "General Press Representative"
+      name: "Kevin Rehac"
+      person_id: "pbp-kevinrehac"
+    - role: "General Press Representative"
+      name: "Anna Suslovsky"
+      person_id: "pbp-annasuslovsky"
+    - role: "General Press Representative"
+      name: "Amy Wigler"
+      person_id: "pbp-amywigler"
+    - role: "General Press Representative"
+      name: "Peter Haas"
+      person_id: "pbp-peterhaas"
+    - role: "General Press Representative"
+      name: "Jason Scott"
+      person_id: "pbp-jasonscott"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -255,7 +285,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -362,14 +391,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Elizabeth I McCann, Roy Gabay |
-| General Press Representative | Amy Wigler, Anna Suslovsky, Jason Scott, Keith Sherman, Keith Sherman &amp; Associates, Kevin Rehac, Peter Haas |
 | Producer | Marina Kovalyov, Moscow Arts Festival on Broadway under the patronage of the Mayor of Moscow, Yuri Luzhkov, Rina Kovalyov, The Russian-American Arts Foundation |
-| general press representative | Keith Sherman |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Elizabeth I McCann, Roy Gabay |
+| General Press Representative | Amy Wigler, Anna Suslovsky, Jason Scott, Keith Sherman, Keith Sherman &amp; Associates, Kevin Rehac, Peter Haas |
+| general press representative | Keith Sherman |
 
 ## Orchestra
 
@@ -416,7 +446,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

@@ -510,18 +510,72 @@ people:
       name: "The Royal Court Theatre"
       person_id: "pbp-theroyalcourttheatre"
   crew:
+    - role: "press representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
     - role: "production stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "company manager"
+      name: "Mary C Miller"
+      person_id: "75641"
     - role: "stage manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "interactive marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "Barclay Stiff"
       person_id: "8440"
     - role: "Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Associate General Manager"
+      name: "Michael Sag"
+      person_id: "pbp-michaelsag"
+    - role: "Associate General Manager"
+      name: "Jeromy Smith"
+      person_id: "pbp-jeromysmith"
+    - role: "Company Manager"
+      name: "Mary Miller"
+      person_id: "76119"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "General Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "General Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "Press Representative"
+      name: "Diana Rissetto"
+      person_id: "pbp-dianarissetto"
+    - role: "Interactive Marketing Services"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -824,25 +878,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | Jeromy Smith, Michael Sag |
 | Associate Producer | Jeremy Scott Blaustein |
-| Casting | Telsey + Company |
-| Company Manager | Mary Miller |
-| General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
-| Interactive Marketing Services | Situation Interactive |
 | Original Producer | Chichester Festival Theatre, Headlong Theatre, The Royal Court Theatre |
-| Press Representative | Diana Rissetto, Elon Rutberg |
 | Producer | ACT Productions, Anita Waxman, Barry &amp; Carole Kaye, Barry &amp; Fran Weissler, Bob Boyett, Cheryl Lachowicz, Daryl Roth, Dena Hammerstein, INFINITY Stages, Ian Flooks, JAM Theatricals, JK Productions, James Fuld Jr., James Gunderson, Jamie deRoy, Jeffrey Richards, Jerry Frankel, Joan Stein, Jon B Platt, Judith Resnick, Lee Menzies, M. Beverly Bartner, Mallory Factor, Matthew Byam Shaw, Michael Filerman, Neal Street Productions, Norman Tulchin, Ostar Productions, Parnassus Enterprise Inc, Rodger Hess, Ronald Frankel, Scott M. Delman, Sharon Karmazin, Stewart F. Lane/Bonnie Comley, The Araca Group, The Shubert Organization, Weinstein Live Entertainment |
 | Producer for Neal Street | Caro Newling |
-| advertising | Inc. Serino Coyne |
 | associate producer | Jeremy Scott Blaustein |
-| casting | Telsey + Company |
-| company manager | Mary C Miller |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| interactive marketing | Situation Interactive |
-| press representative | Alana Karpoff |
 | producer | Anita Waxman |
 | producer (original) | Headlong Theatre |
 
@@ -850,8 +890,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Jeromy Smith, Michael Sag |
+| Casting | Telsey + Company |
+| Company Manager | Mary Miller |
+| General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
+| Interactive Marketing Services | Situation Interactive |
+| Press Representative | Diana Rissetto, Elon Rutberg |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Matthew Farrell |
+| advertising | Inc. Serino Coyne |
+| casting | Telsey + Company |
+| company manager | Mary C Miller |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| interactive marketing | Situation Interactive |
+| press representative | Alana Karpoff |
 | production stage manager | Barclay Stiff |
 | stage manager | Matthew Farrell |
 

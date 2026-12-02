@@ -230,12 +230,21 @@ people:
       name: "José Ferrer"
       person_id: "60417"
   crew:
+    - role: "company manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
     - role: "production stage manager"
       name: "Buford Armitage"
       person_id: "13456"
     - role: "stage manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "general press representative"
+      name: "James Proctor"
+      person_id: "52038"
+    - role: "assistant press representative"
+      name: "Johanna Grant"
+      person_id: "56693"
     - role: "assistant stage manager"
       name: "Peter Zeisler"
       person_id: "89495"
@@ -251,6 +260,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Peter Zeisler"
       person_id: "89495"
+    - role: "General Manager"
+      name: "Milton Baron"
+      person_id: "80052"
+    - role: "Company Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "General Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Assistant Press Representative"
+      name: "Johanna Grant"
+      person_id: "56693"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -570,14 +591,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Johanna Grant |
-| Company Manager | Ben Rosenberg |
-| General Manager | Milton Baron |
-| General Press Representative | James D Proctor |
 | Producer | José Ferrer |
-| assistant press representative | Johanna Grant |
-| company manager | Ben Rosenberg |
-| general press representative | James Proctor |
 | producer | José Ferrer |
 | producer (in association with) | Milton Baron |
 
@@ -585,10 +599,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Johanna Grant |
 | Assistant Stage Manager | Peter Zeisler |
+| Company Manager | Ben Rosenberg |
+| General Manager | Milton Baron |
+| General Press Representative | James D Proctor |
 | Production Stage Manager | Buford Armitage |
 | Stage Manager | Herman Magidson, Thomas J King |
+| assistant press representative | Johanna Grant |
 | assistant stage manager | Peter Zeisler |
+| company manager | Ben Rosenberg |
+| general press representative | James Proctor |
 | production stage manager | Buford Armitage |
 | stage manager | Herman Magidson |
 

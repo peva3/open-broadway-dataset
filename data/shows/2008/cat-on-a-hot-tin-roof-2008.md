@@ -318,18 +318,90 @@ people:
       name: "Terrie Williams"
       person_id: "103510"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Charles Underhill"
       person_id: "17069"
+    - role: "general manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "assistant company manager"
+      name: "Elizabeth M Talmadge"
+      person_id: "29663"
     - role: "production stage manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
+    - role: "press representative (springer associates pr)"
+      name: "Joe Trentacosta"
+      person_id: "56527"
+    - role: "group sales/marketing"
+      name: "Marcia Pendelton"
+      person_id: "72182"
+    - role: "company manager"
+      name: "Paul Morer"
+      person_id: "87851"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "press representative"
+      name: "Inc. Springer Associates"
+      person_id: "100713"
+    - role: "marketing"
+      name: "Walk Tall Girl Productions"
+      person_id: "108793"
     - role: "Production Stage Manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
     - role: "Stage Manager"
       name: "Charles Underhill"
       person_id: "17069"
+    - role: "Casting"
+      name: "Peter Wise"
+      person_id: "pbp-peterwise"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "General Manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "Company Manager"
+      name: "Paul Morer"
+      person_id: "87851"
+    - role: "Assistant Company Manager"
+      name: "Elizabeth M Talmadge"
+      person_id: "29663"
+    - role: "General Press Representative"
+      name: "Springer Associates PR"
+      person_id: "pbp-springerassociatespr"
+    - role: "Press Representative"
+      name: "Gary Springer"
+      person_id: "pbp-garyspringer"
+    - role: "Press Representative"
+      name: "Joe Trentacosta"
+      person_id: "56527"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Press Representative"
+      name: "D'Arcy Drollinger"
+      person_id: "pbp-darcydrollinger"
+    - role: "Press Representative"
+      name: "Jennifer Blum"
+      person_id: "pbp-jenniferblum"
+    - role: "Press Representative"
+      name: "Ethnee Lea"
+      person_id: "pbp-ethneelea"
+    - role: "Group Sales/Marketing"
+      name: "Marcia Pendelton"
+      person_id: "72182"
+    - role: "Group Sales/Marketing"
+      name: "Walk Tall Girl Productions"
+      person_id: "108793"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "saxophone"
       performer: "Gerald Hayes"
@@ -629,20 +701,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Beatrice L. Rangel, Terrie Williams |
+| Co-Producer | Alia Jones-Harvey |
+| Producer | Front Row Productions, Stephen C. Byrd |
+| associate producer | Terrie Williams |
+| producer | Alia M Jones |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
 | Assistant Company Manager | Elizabeth M Talmadge |
-| Associate Producer | Beatrice L. Rangel, Terrie Williams |
 | Casting | Peter Wise |
-| Co-Producer | Alia Jones-Harvey |
 | Company Manager | Paul Morer |
 | General Manager | Devin Keudell, Nina Lannan Associates |
 | General Press Representative | Springer Associates PR |
 | Group Sales/Marketing | Marcia Pendelton, Walk Tall Girl Productions |
 | Press Representative | D'Arcy Drollinger, Ethnee Lea, Gary Springer, Jennifer Blum, Joe Trentacosta, Shane Marshall Brown |
-| Producer | Front Row Productions, Stephen C. Byrd |
+| Production Stage Manager | Gwendolyn M Gilliam |
+| Stage Manager | Charles Underhill |
 | advertising | Inc. Spotco |
 | assistant company manager | Elizabeth M Talmadge |
-| associate producer | Terrie Williams |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Paul Morer |
 | general manager | Devin Keudell |
@@ -650,14 +730,6 @@ No guest appearances recorded.
 | marketing | Walk Tall Girl Productions |
 | press representative | Inc. Springer Associates |
 | press representative (springer associates pr) | Joe Trentacosta |
-| producer | Alia M Jones |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Gwendolyn M Gilliam |
-| Stage Manager | Charles Underhill |
 | production stage manager | Gwendolyn M Gilliam |
 | stage manager | Charles Underhill |
 

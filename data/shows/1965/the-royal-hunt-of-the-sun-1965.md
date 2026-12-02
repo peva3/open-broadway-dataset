@@ -485,15 +485,30 @@ people:
       name: "Walter Fried"
       person_id: "109066"
   crew:
+    - role: "casting"
+      name: "Alan Shayne Associates"
+      person_id: "1931"
+    - role: "advertising"
+      name: "Brownstone Associates"
+      person_id: "13110"
     - role: "stage manager"
       name: "Maxine S Taylor"
       person_id: "77508"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "general manager"
+      name: "Paul Libin"
+      person_id: "87782"
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
     - role: "assistant stage manager"
       name: "Robert Bishop"
       person_id: "93773"
+    - role: "press representative"
+      name: "Violet Welles"
+      person_id: "107733"
     - role: "Production Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
@@ -503,6 +518,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Bishop"
       person_id: "93773"
+    - role: "Casting"
+      name: "Alan Shayne Associates"
+      person_id: "1931"
+    - role: "General Manager"
+      name: "Paul Libin"
+      person_id: "87782"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
+    - role: "Press Representative"
+      name: "Lawrence Belling"
+      person_id: "pbp-lawrencebelling"
+    - role: "Advertising"
+      name: "Brownstone Associates"
+      person_id: "13110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -727,20 +760,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Brownstone Associates |
 | Associate Producer | Don Herbert |
-| Casting | Alan Shayne Associates |
-| General Manager | Paul Libin |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Lawrence Belling, Violet Welles |
 | Producer | Gerald Oestreicher, The Theatre Guild, Theodore Mann |
 | Producer's Representative Theatre Guild-Oestreicher | Walter Fried |
-| advertising | Brownstone Associates |
 | associate producer | Don Herbert |
-| casting | Alan Shayne Associates |
-| general manager | Paul Libin |
-| general press representative | Merle Debuskey |
-| press representative | Violet Welles |
 | producer | Gerard Oestreicher |
 | producer (by arrangement with) | David Susskind |
 | producer (in association with) | Hope Abelson |
@@ -749,10 +772,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Brownstone Associates |
 | Assistant Stage Manager | Robert Bishop |
+| Casting | Alan Shayne Associates |
+| General Manager | Paul Libin |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Lawrence Belling, Violet Welles |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | Maxine S Taylor |
+| advertising | Brownstone Associates |
 | assistant stage manager | Robert Bishop |
+| casting | Alan Shayne Associates |
+| general manager | Paul Libin |
+| general press representative | Merle Debuskey |
+| press representative | Violet Welles |
 | production stage manager | Randall Brooks |
 | stage manager | Maxine S Taylor |
 

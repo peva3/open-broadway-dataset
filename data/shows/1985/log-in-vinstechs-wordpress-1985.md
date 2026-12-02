@@ -104,12 +104,27 @@ people:
       name: "Douglas Urbanski"
       person_id: "25757"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Howard Feuer"
+      person_id: "47405"
     - role: "stage manager"
       name: "Laura deBuys"
       person_id: "65041"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "company manager"
+      name: "Thomas P Santopietro"
+      person_id: "104692"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -239,11 +254,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Lawrence Weiner And Associates |
-| casting | Howard Feuer |
-| company manager | Thomas P Santopietro |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Douglas Urbanski |
 | producer (in association with) | CBS Productions |
 
@@ -251,6 +261,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| advertising | Lawrence Weiner And Associates |
+| casting | Howard Feuer |
+| company manager | Thomas P Santopietro |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Susie Cordon |
 | stage manager | Laura deBuys |
 

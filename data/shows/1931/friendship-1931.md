@@ -149,7 +149,19 @@ people:
     - role: "Producer"
       name: "George M Cohan"
       person_id: "39064"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Charles Washburn"
+      person_id: "17126"
+    - role: "company manager"
+      name: "George Cohan"
+      person_id: "38528"
+    - role: "Company Manager"
+      name: "George Cohan"
+      person_id: "38528"
+    - role: "Press Representative"
+      name: "Charles Washburn"
+      person_id: "17126"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -193,7 +205,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -285,16 +296,17 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | George Cohan |
-| Press Representative | Charles Washburn |
 | Producer | George M Cohan |
-| company manager | George Cohan |
-| press representative | Charles Washburn |
 | producer | George M Cohan |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | George Cohan |
+| Press Representative | Charles Washburn |
+| company manager | George Cohan |
+| press representative | Charles Washburn |
 
 ## Orchestra
 
@@ -328,7 +340,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

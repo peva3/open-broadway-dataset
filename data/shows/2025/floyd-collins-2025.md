@@ -317,6 +317,12 @@ people:
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Patrick Goodwin"
+      person_id: "87184"
     - role: "Production Manager"
       name: "Paul Smithyman"
       person_id: "87999"
@@ -332,6 +338,24 @@ people:
     - role: "Props Supervisor"
       name: "Rachel M. F. Kenner"
       person_id: "pbp-rachelmfkenner"
+    - role: "General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Associate General Manager"
+      name: "Laura Stuart"
+      person_id: "65023"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Associate Company Manager"
+      name: "Mia Rosenfeld"
+      person_id: "pbp-miarosenfeld"
+    - role: "General Press Agent"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Associate"
+      name: "Nicholas Buchholz"
+      person_id: "pbp-nicholasbuchholz"
   orchestra:
     - instrument: "Viola/Violin"
       performer: "Will Curry"
@@ -845,14 +869,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Company Manager | Mia Rosenfeld |
-| Associate General Manager | Laura Stuart |
-| Casting | Patrick Goodwin, The Telsey Office |
-| Company Manager | Matthew Markoff |
-| General Manager | Jessica Niebanck |
-| General Press Agent | Juliana Hannett |
 | Mindich Musical Theater Producer | Ira Weitzman |
-| Press Associate | Nicholas Buchholz |
 | Producer | Lincoln Center Theater |
 
 ## Stage Crew
@@ -861,6 +878,13 @@ No guest appearances recorded.
 | --- | --- |
 | 1st Assistant Stage Manager | Danielle Ranno |
 | 2nd Assistant Stage Manager | Zachry J. Bailey |
+| Associate Company Manager | Mia Rosenfeld |
+| Associate General Manager | Laura Stuart |
+| Casting | Patrick Goodwin, The Telsey Office |
+| Company Manager | Matthew Markoff |
+| General Manager | Jessica Niebanck |
+| General Press Agent | Juliana Hannett |
+| Press Associate | Nicholas Buchholz |
 | Production Manager | Paul Smithyman |
 | Props Supervisor | Rachel M. F. Kenner |
 | Stage Manager | Bonnie Panson |

@@ -160,6 +160,9 @@ people:
       name: "Walter Fried"
       person_id: "109066"
   crew:
+    - role: "press representative"
+      name: "James D Proctor"
+      person_id: "51383"
     - role: "assistant stage manager"
       name: "James Gregory"
       person_id: "51581"
@@ -172,6 +175,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Gregory"
       person_id: "51581"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -371,9 +380,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | James D Proctor, Lewis Harmon |
 | Producer | Elia Kazan, Harold Clurman, Walter Fried |
-| press representative | James D Proctor |
 | producer (in association with) | Herbert H Harris |
 
 ## Stage Crew
@@ -381,8 +388,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | James Gregory |
+| Press Representative | James D Proctor, Lewis Harmon |
 | Stage Manager | Robert F Simon |
 | assistant stage manager | James Gregory |
+| press representative | James D Proctor |
 | stage manager | Robert F Simon |
 
 ## Orchestra

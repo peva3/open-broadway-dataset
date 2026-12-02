@@ -189,6 +189,9 @@ people:
     - role: "assistant stage manager"
       name: "Margot Stevenson"
       person_id: "72895"
+    - role: "company manager"
+      name: "Max A Meyer"
+      person_id: "77287"
     - role: "Stage Manager"
       name: "Leonard Loan"
       person_id: "66410"
@@ -198,6 +201,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Margot Stevenson"
       person_id: "72895"
+    - role: "Company Manager"
+      name: "Max A Meyer"
+      person_id: "77287"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -346,9 +352,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Lee Ephraim |
-| Company Manager | Max A Meyer |
 | Producer | The Theatre Guild |
-| company manager | Max A Meyer |
 | producer | Inc. Theatre Guild |
 | producer (in association with) | Lee Ephraim |
 
@@ -357,8 +361,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Frank Downing, Margot Stevenson |
+| Company Manager | Max A Meyer |
 | Stage Manager | Leonard Loan |
 | assistant stage manager | Margot Stevenson |
+| company manager | Max A Meyer |
 | stage manager | Leonard Loan |
 
 ## Orchestra

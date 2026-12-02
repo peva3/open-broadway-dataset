@@ -230,15 +230,33 @@ people:
       name: "Max OnStage"
       person_id: "77379"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "press associate"
+      name: "Aaron Meier"
+      person_id: "491"
     - role: "production stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
     - role: "stage manager"
       name: "Mary Kathryn Flynt"
       person_id: "75948"
     - role: "production manager"
       name: "Rose Palombo"
       person_id: "96204"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "company manager"
+      name: "Thom Clay"
+      person_id: "104303"
     - role: "Production Manager"
       name: "David Benken"
       person_id: "21536"
@@ -251,6 +269,30 @@ people:
     - role: "Stage Manager"
       name: "Mary Kathryn Flynt"
       person_id: "75948"
+    - role: "Casting"
+      name: "StanczykCherpakov Casting"
+      person_id: "100818"
+    - role: "Company Manager"
+      name: "Thom Clay"
+      person_id: "104303"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -638,19 +680,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | StanczykCherpakov Casting |
-| Company Manager | Thom Clay |
-| General Press Representative | Aperture Public Relations |
-| Marketing | HHC Marketing |
-| Press Representative | Aaron Meier, Adrian Bryan Brown, Christine Olver |
 | Producer | Bill Rollnick, Bob Boyett, Donald Keough, Eric Falkenstein, JAM Theatricals, James D'Orta, Jon Avnet, Lawrence Horowitz, Max OnStage, Nancy Ellison Rollnick, National Theatre, Ostar Productions, Philip Geier, Ralph Guild, Roy Furman, Thomas S. Murphy |
-| advertising | Inc. Serino Coyne |
-| casting | Laura Stanczyk |
-| company manager | Thom Clay |
-| general manager | Ltd. 101 Productions |
-| press associate | Aaron Meier |
-| press representative | Boneau  Bryan Brown |
 | producer | JAM Theatricals |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -658,9 +688,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | StanczykCherpakov Casting |
+| Company Manager | Thom Clay |
+| General Press Representative | Aperture Public Relations |
+| Marketing | HHC Marketing |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Christine Olver |
 | Production Manager | David Benken, Rose Palombo |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Mary Kathryn Flynt |
+| advertising | Inc. Serino Coyne |
+| casting | Laura Stanczyk |
+| company manager | Thom Clay |
+| general manager | Ltd. 101 Productions |
+| press associate | Aaron Meier |
+| press representative | Boneau  Bryan Brown |
 | production manager | Rose Palombo |
 | production stage manager | Barclay Stiff |
 | stage manager | Mary Kathryn Flynt |

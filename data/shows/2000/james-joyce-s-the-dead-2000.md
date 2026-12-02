@@ -377,9 +377,24 @@ people:
     - role: "stage manager"
       name: "Daniel Da Silva"
       person_id: "20892"
+    - role: "company manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "casting"
+      name: "James Calleri"
+      person_id: "51304"
+    - role: "general manager"
+      name: "Lynn Landis"
+      person_id: "70447"
     - role: "production stage manager"
       name: "Matthew Silver"
       person_id: "76773"
+    - role: "marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
+    - role: "press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Stage Manager"
       name: "Matthew Silver"
       person_id: "76773"
@@ -389,6 +404,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Henry Meiman"
       person_id: "pbp-henrymeiman"
+    - role: "Casting"
+      name: "James Calleri"
+      person_id: "51304"
+    - role: "Casting"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - role: "General Manager"
+      name: "Lynn Landis"
+      person_id: "70447"
+    - role: "General Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Press Representative"
+      name: "Brett Oberman"
+      person_id: "pbp-brettoberman"
+    - role: "Marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
+    - role: "Advertising"
+      name: "Wilner Advertising"
+      person_id: "111871"
   orchestra:
     - instrument: "flute"
       performer: "Shinkai"
@@ -968,19 +1016,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Wilner Advertising |
-| Casting | James Calleri, Mark Bennett |
-| General Manager | Edward J Nelson, Lynn Landis |
-| General Press Representative | The Publicity Office |
-| Marketing | The Karpel Group |
 | Original Producer | Playwrights Horizons |
-| Press Representative | Bob Fennell, Brett Oberman, Marc Thibodeau, Michael S Borowski |
 | Producer | Arielle Tepper, Gregory Mosher |
-| casting | James Calleri |
-| company manager | Edward J Nelson |
-| general manager | Lynn Landis |
-| marketing | The Karpel Group |
-| press representative | The Publicity Office |
 | producer | Gregory Mosher |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -988,9 +1025,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Wilner Advertising |
 | Assistant Stage Manager | Henry Meiman |
+| Casting | James Calleri, Mark Bennett |
+| General Manager | Edward J Nelson, Lynn Landis |
+| General Press Representative | The Publicity Office |
+| Marketing | The Karpel Group |
+| Press Representative | Bob Fennell, Brett Oberman, Marc Thibodeau, Michael S Borowski |
 | Production Stage Manager | Matthew Silver |
 | Stage Manager | Daniel Da Silva |
+| casting | James Calleri |
+| company manager | Edward J Nelson |
+| general manager | Lynn Landis |
+| marketing | The Karpel Group |
+| press representative | The Publicity Office |
 | production stage manager | Matthew Silver |
 | stage manager | Daniel Da Silva |
 

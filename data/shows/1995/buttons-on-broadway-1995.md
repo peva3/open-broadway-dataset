@@ -89,18 +89,60 @@ people:
       name: "Don Gregory"
       person_id: "23978"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "company manager"
+      name: "David Auster"
+      person_id: "21510"
     - role: "production stage manager"
       name: "J P Elins"
       person_id: "49666"
     - role: "stage manager"
       name: "K Dale White"
       person_id: "61648"
+    - role: "marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "advertising"
+      name: "Linda Lehman"
+      person_id: "67783"
     - role: "Production Stage Manager"
       name: "J P Elins"
       person_id: "49666"
     - role: "Stage Manager"
       name: "K Dale White"
       person_id: "61648"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "General Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Press Representative"
+      name: "Terry M. Lilly"
+      person_id: "pbp-terrymlilly"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Linda Lehman"
+      person_id: "67783"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -259,26 +301,26 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Linda Lehman, Serino Coyne |
-| Company Manager | David Auster |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Bill Evans |
-| Marketing | Leanne Schanzer Promotions |
-| Press Representative | Jim Randolph, Terry M. Lilly, Tom D'Ambrosio |
 | Producer | Don Gregory |
-| advertising | Linda Lehman |
-| company manager | David Auster |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Leanne Schanzer Promotions |
-| press representative | Bill Evans +Associates |
 | producer | Don Gregory |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Linda Lehman, Serino Coyne |
+| Company Manager | David Auster |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Bill Evans |
+| Marketing | Leanne Schanzer Promotions |
+| Press Representative | Jim Randolph, Terry M. Lilly, Tom D'Ambrosio |
 | Production Stage Manager | J P Elins |
 | Stage Manager | K Dale White |
+| advertising | Linda Lehman |
+| company manager | David Auster |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| marketing | Leanne Schanzer Promotions |
+| press representative | Bill Evans +Associates |
 | production stage manager | J P Elins |
 | stage manager | K Dale White |
 

@@ -195,15 +195,42 @@ people:
       name: "Rubykate Inc"
       person_id: "96764"
   crew:
+    - role: "press representative"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
+    - role: "general manager"
+      name: "James Walsh"
+      person_id: "52272"
     - role: "production stage manager"
       name: "Kate Pollock"
       person_id: "62110"
+    - role: "company manager"
+      name: "Ken Meyers"
+      person_id: "63199"
     - role: "Production Stage Manager"
       name: "Kate Pollock"
       person_id: "62110"
     - role: "Production Stage Manager"
       name: "Ferne Bork"
       person_id: "33717"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Company Manager"
+      name: "Ken Meyers"
+      person_id: "63199"
+    - role: "Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "Press Representative"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -349,12 +376,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Ken Meyers |
-| General Manager | James Walsh |
-| Press Representative | Anne Obert Weinberg, Ellen Levene, Marilynn LeVine, Michael Alpert |
-| company manager | Ken Meyers |
-| general manager | James Walsh |
-| press representative | Anne Obert Weinberg |
 | producer | Rubykate Inc |
 | producer (in association with) | Phil Gillin |
 
@@ -362,7 +383,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ken Meyers |
+| General Manager | James Walsh |
+| Press Representative | Anne Obert Weinberg, Ellen Levene, Marilynn LeVine, Michael Alpert |
 | Production Stage Manager | Ferne Bork, Kate Pollock |
+| company manager | Ken Meyers |
+| general manager | James Walsh |
+| press representative | Anne Obert Weinberg |
 | production stage manager | Kate Pollock |
 
 ## Orchestra

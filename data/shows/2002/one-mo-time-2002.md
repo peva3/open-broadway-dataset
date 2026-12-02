@@ -223,6 +223,15 @@ people:
       name: "Lisa Albright"
       person_id: "67949"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "casting"
+      name: "Amy Christopher"
+      person_id: "4348"
     - role: "production stage manager"
       name: "Grayson Meritt"
       person_id: "41857"
@@ -232,6 +241,15 @@ people:
     - role: "stage manager"
       name: "Leila Knox"
       person_id: "65846"
+    - role: "company manager"
+      name: "Rick Shulman"
+      person_id: "93357"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "marketing"
+      name: "The Walton Group"
+      person_id: "103955"
     - role: "Production Stage Manager"
       name: "Grayson Meritt"
       person_id: "41857"
@@ -241,6 +259,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Ahlin"
       person_id: "56746"
+    - role: "Casting"
+      name: "Amy Christopher"
+      person_id: "4348"
+    - role: "General Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Company Manager"
+      name: "Rick Shulman"
+      person_id: "93357"
+    - role: "General Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Marketing"
+      name: "The Walton Group"
+      person_id: "103955"
+    - role: "Special Marketing"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "piano"
       performer: "Conal Fowkes"
@@ -457,24 +505,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Lisa Albright |
-| Casting | Amy Christopher |
-| Company Manager | Rick Shulman |
-| General Manager | Albert Poland |
-| General Press Representative | The Pete Sanders Group |
-| Marketing | The Walton Group |
-| Press Representative | Glenna Freedman, Pete Sanders, Rick Miramontez |
 | Producer | The Williamstown Theatre Festival |
-| Special Marketing | Irene Gandy |
 | Williamstown Theatre Festival Producer | Michael Ritchie |
-| advertising | Inc. Serino Coyne |
 | associate producer | Lisa Albright |
-| casting | Amy Christopher |
-| company manager | Rick Shulman |
-| general manager | Albert Poland |
-| marketing | The Walton Group |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Williamstown Theatre Festival |
 | producer (in association with) | Bob Boyett |
 
@@ -482,10 +516,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | John Ahlin |
+| Casting | Amy Christopher |
+| Company Manager | Rick Shulman |
+| General Manager | Albert Poland |
+| General Press Representative | The Pete Sanders Group |
+| Marketing | The Walton Group |
+| Press Representative | Glenna Freedman, Pete Sanders, Rick Miramontez |
 | Production Stage Manager | Grayson Meritt |
+| Special Marketing | Irene Gandy |
 | Stage Manager | Leila Knox |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | John Ahlin |
+| casting | Amy Christopher |
+| company manager | Rick Shulman |
+| general manager | Albert Poland |
+| marketing | The Walton Group |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Grayson Meritt |
 | stage manager | Leila Knox |
 

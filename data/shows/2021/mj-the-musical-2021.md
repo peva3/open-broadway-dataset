@@ -526,6 +526,12 @@ people:
       name: "Travis LeMont Ballenger"
       person_id: "pbp-travislemontballenger"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Rachel Hoffman"
+      person_id: "90846"
     - role: "Production Stage Manager"
       name: "Julia P Jones"
       person_id: "61008"
@@ -544,6 +550,57 @@ people:
     - role: "Production Properties"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Associate General Manager"
+      name: "Mattea Cogliano-Benedict"
+      person_id: "pbp-matteacoglianobenedict"
+    - role: "Associate General Manager"
+      name: "Michael Demniak"
+      person_id: "pbp-michaeldemniak"
+    - role: "Associate General Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "Assistant General Manager"
+      name: "Meghan Gunther"
+      person_id: "pbp-meghangunther"
+    - role: "Associate General Manager"
+      name: "Lisa Jaeger"
+      person_id: "pbp-lisajaeger"
+    - role: "Company Manager"
+      name: "Mike McLinden"
+      person_id: "pbp-mikemclinden"
+    - role: "Associate Company Manager"
+      name: "Shayla Pierce"
+      person_id: "pbp-shaylapierce"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Kendall Edwards"
+      person_id: "pbp-kendalledwards"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Multicultural Marketing/Outreach"
+      name: "Walk Tall Girl Productions"
+      person_id: "108793"
+    - role: "Multicultural Marketing/Outreach"
+      name: "REALEMN Productions"
+      person_id: "pbp-realemnproductions"
+    - role: "Casting"
+      name: "Lindsay Levine"
+      person_id: "pbp-lindsaylevine"
     - role: "Production Stage Manager"
       name: "Gregory T. Livoti"
       person_id: "pbp-gregorytlivoti"
@@ -574,6 +631,72 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ayisha Hunt"
       person_id: "pbp-ayishahunt"
+    - role: "General Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "Associate General Manager"
+      name: "AJ Orth"
+      person_id: "pbp-ajorth"
+    - role: "Assistant General Manager"
+      name: "AJ Orth"
+      person_id: "pbp-ajorth"
+    - role: "Associate General Manager"
+      name: "Taylor Courtney"
+      person_id: "pbp-taylorcourtney"
+    - role: "Assistant General Manager"
+      name: "Taylor Courtney"
+      person_id: "pbp-taylorcourtney"
+    - role: "Assistant General Manager"
+      name: "Kiana Alexander"
+      person_id: "pbp-kianaalexander"
+    - role: "Assistant General Manager"
+      name: "Liam Bierley"
+      person_id: "pbp-liambierley"
+    - role: "Assistant General Manager"
+      name: "Kerrick Dougherty"
+      person_id: "pbp-kerrickdougherty"
+    - role: "Assistant General Manager"
+      name: "Caroline Knapp"
+      person_id: "pbp-carolineknapp"
+    - role: "Company Manager"
+      name: "Carol M. Oune"
+      person_id: "pbp-carolmoune"
+    - role: "Associate Company Manager"
+      name: "Ben Otten"
+      person_id: "pbp-benotten"
+    - role: "Associate Company Manager"
+      name: "Kenya Anthony-Moore"
+      person_id: "pbp-kenyaanthonymoore"
+    - role: "Assistant Company Manager"
+      name: "Kenya Anthony-Moore"
+      person_id: "pbp-kenyaanthonymoore"
+    - role: "Assistant Company Manager"
+      name: "Kalen Sakima"
+      person_id: "pbp-kalensakima"
+    - role: "Press Representative"
+      name: "Ellie Detweiler"
+      person_id: "pbp-elliedetweiler"
+    - role: "Press Representative"
+      name: "Bailey Everett"
+      person_id: "pbp-baileyeverett"
+    - role: "Press Representative"
+      name: "Evie Freeman"
+      person_id: "pbp-eviefreeman"
+    - role: "Influencer Marketing"
+      name: "Relay Influence"
+      person_id: "pbp-relayinfluence"
+    - role: "Assistant Company Manager"
+      name: "Joshua Grace"
+      person_id: "pbp-joshuagrace"
+    - role: "Associate Company Manager"
+      name: "Joshua Grace"
+      person_id: "pbp-joshuagrace"
+    - role: "Associate Company Manager"
+      name: "Elizabeth Rublein"
+      person_id: "pbp-elizabethrublein"
+    - role: "Assistant Company Manager"
+      name: "Hector Guillen"
+      person_id: "pbp-hectorguillen"
   orchestra:
     - instrument: "Keyboards"
       performer: "Jason Michael Webb"
@@ -2866,30 +2989,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Assistant Company Manager | Hector Guillen, Joshua Grace, Kalen Sakima, Kenya Anthony-Moore |
-| Assistant General Manager | AJ Orth, Caroline Knapp, Kerrick Dougherty, Kiana Alexander, Liam Bierley, Meghan Gunther, Taylor Courtney |
-| Associate Company Manager | Ben Otten, Elizabeth Rublein, Joshua Grace, Kenya Anthony-Moore, Shayla Pierce |
-| Associate General Manager | AJ Orth, Kate Egan, Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak, Taylor Courtney |
 | Associate Producer | Travis LeMont Ballenger |
-| Casting | Lindsay Levine, Rachel Hoffman, The Telsey Office |
 | Co-Producer | Al Nocciolino, CJ ENM, Candy Spelling, Cue to Cue Productions, Doug Morris, Edward Walson, James L Nederlander, John Gore Organization, Ken Schur, Kumiko Yoshii, Latitude Link, Martin Bandier, Michael Cassel Group, Naoya Kinoshita, Peter May, Playful Productions, Sanford Robertson, Sony Music Entertainment, Sony Pictures Entertainment, Stephen C. Byrd, Willette &amp; Manny Klausner |
-| Company Manager | Carol M. Oune, Mike McLinden |
 | Consulting Producer | Roy Furman |
-| Digital Marketing | Situation Interactive |
 | Executive Producer | Michael David |
-| General Manager | Bespoke Theatricals, Kate Egan |
-| General Press Representative | DKC/O&amp;M |
-| Influencer Marketing | Relay Influence |
-| Multicultural Marketing/Outreach | REALEMN Productions, Walk Tall Girl Productions |
-| Press Representative | Bailey Everett, Ellie Detweiler, Evie Freeman, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Producer | John Branca, John McClain, Lia Vollack |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | Hector Guillen, Joshua Grace, Kalen Sakima, Kenya Anthony-Moore |
+| Assistant General Manager | AJ Orth, Caroline Knapp, Kerrick Dougherty, Kiana Alexander, Liam Bierley, Meghan Gunther, Taylor Courtney |
 | Assistant Stage Manager | Adriana Guerrero, Ayisha Hunt, Bailey Saxe, Cheyney Coles, Jereme Kyle Lewis, Liz Beatty, Sheryl Polancos, Stormy Weather Lambert, Tiffany N. Robinson |
+| Associate Company Manager | Ben Otten, Elizabeth Rublein, Joshua Grace, Kenya Anthony-Moore, Shayla Pierce |
+| Associate General Manager | AJ Orth, Kate Egan, Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak, Taylor Courtney |
+| Casting | Lindsay Levine, Rachel Hoffman, The Telsey Office |
+| Company Manager | Carol M. Oune, Mike McLinden |
+| Digital Marketing | Situation Interactive |
+| General Manager | Bespoke Theatricals, Kate Egan |
+| General Press Representative | DKC/O&amp;M |
+| Influencer Marketing | Relay Influence |
+| Multicultural Marketing/Outreach | REALEMN Productions, Walk Tall Girl Productions |
+| Press Representative | Bailey Everett, Ellie Detweiler, Evie Freeman, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Production Properties | Buist Bickley |
 | Production Stage Manager | Gregory T. Livoti, Julia P Jones, Thomas Recktenwald |
 | Stage Manager | Libby Unsworth, Mary Macleod, Matthew Lacey |

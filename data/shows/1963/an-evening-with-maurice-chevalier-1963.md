@@ -68,7 +68,19 @@ people:
     - role: "Producer"
       name: "Alexander H Cohen"
       person_id: "2633"
-  crew: []
+  crew:
+    - role: "general press representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "General Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -112,7 +124,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -193,16 +204,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Roy A Somlyo |
-| General Press Representative | David P Rothenberg |
 | Producer | Alexander H Cohen |
-| general manager | Roy A Somlyo |
-| general press representative | David P Rothenberg |
 | producer | Alexander H Cohen |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Roy A Somlyo |
+| General Press Representative | David P Rothenberg |
+| general manager | Roy A Somlyo |
+| general press representative | David P Rothenberg |
 
 ## Orchestra
 
@@ -241,7 +253,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

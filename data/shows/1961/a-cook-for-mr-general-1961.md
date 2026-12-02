@@ -286,12 +286,30 @@ people:
       name: "Leonard Ruskin"
       person_id: "pbp-leonardruskin"
   crew:
+    - role: "general manager"
+      name: "Elias Goldin"
+      person_id: "29311"
     - role: "stage manager"
       name: "Julian Barry"
       person_id: "61052"
+    - role: "press representative"
+      name: "Ronald Pace"
+      person_id: "95789"
     - role: "Stage Manager"
       name: "Julian Barry"
       person_id: "61052"
+    - role: "General Manager"
+      name: "Elias Goldin"
+      person_id: "29311"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "Press Representative"
+      name: "Randy Brett"
+      person_id: "pbp-randybrett"
+    - role: "Press Representative"
+      name: "Ronald Pace"
+      person_id: "95789"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -445,18 +463,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Elias Goldin |
-| Press Representative | Abner D Klipstein, Randy Brett, Ronald Pace |
 | Producer | Eleanore Saidenberg, Leonard Ruskin, William Darrid |
-| general manager | Elias Goldin |
-| press representative | Ronald Pace |
 | producer | Eleanore Saidenberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Elias Goldin |
+| Press Representative | Abner D Klipstein, Randy Brett, Ronald Pace |
 | Stage Manager | Julian Barry |
+| general manager | Elias Goldin |
+| press representative | Ronald Pace |
 | stage manager | Julian Barry |
 
 ## Orchestra

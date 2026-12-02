@@ -823,18 +823,33 @@ people:
       name: "Edwin Lester"
       person_id: "28526"
   crew:
+    - role: "press representative"
+      name: "CP Greneker"
+      person_id: "13932"
     - role: "stage manager"
       name: "Dan Brennan"
       person_id: "20602"
     - role: "production manager"
       name: "Peter Bronte"
       person_id: "89047"
+    - role: "company manager"
+      name: "R Victor Leighton"
+      person_id: "90757"
     - role: "Production Manager"
       name: "Peter Bronte"
       person_id: "89047"
     - role: "Stage Manager"
       name: "Dan Brennan"
       person_id: "20602"
+    - role: "Company Manager"
+      name: "R Victor Leighton"
+      person_id: "90757"
+    - role: "Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
+    - role: "Press Representative"
+      name: "Francis Robinson"
+      person_id: "35075"
   orchestra:
     - instrument: "Piano Soloist"
       performer: "Louis Teicher"
@@ -1183,18 +1198,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | R Victor Leighton |
-| Press Representative | CP Greneker, Francis Robinson |
 | Producer | Edwin Lester |
-| company manager | R Victor Leighton |
-| press representative | CP Greneker |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | R Victor Leighton |
+| Press Representative | CP Greneker, Francis Robinson |
 | Production Manager | Peter Bronte |
 | Stage Manager | Dan Brennan |
+| company manager | R Victor Leighton |
+| press representative | CP Greneker |
 | production manager | Peter Bronte |
 | stage manager | Dan Brennan |
 

@@ -273,6 +273,9 @@ people:
       name: "DJL Productions"
       person_id: "pbp-djlproductions"
   crew:
+    - role: "Casting"
+      name: "Taylor Williams"
+      person_id: "103146"
     - role: "Production Stage Manager"
       name: "Rachel Bauder"
       person_id: "pbp-rachelbauder"
@@ -282,6 +285,42 @@ people:
     - role: "Production Props"
       name: "Noah Mease"
       person_id: "pbp-noahmease"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Associate General Manager"
+      name: "Christopher Taggart"
+      person_id: "18160"
+    - role: "Company Manager"
+      name: "Rebecca F. Sherman"
+      person_id: "pbp-rebeccafsherman"
+    - role: "Assistant Company Manager"
+      name: "Aidan Butler McDermott"
+      person_id: "pbp-aidanbutlermcdermott"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Alex Seeley"
+      person_id: "pbp-alexseeley"
+    - role: "Press Representative"
+      name: "Nicolette Carcaldi"
+      person_id: "pbp-nicolettecarcaldi"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
+    - role: "General Manager, Circle in the Square"
+      name: "Cheryl Dennis"
+      person_id: "17497"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -724,6 +763,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Andrew Diamond, Atekwana Hutton, Bob Boyett, Chris and Ashlee Clarke, Cohen-Demar Productions, DJL Productions, Eric and Marsi Gardiner, GI6 Productions, James L Nederlander, John Gore Organization, Jon B Platt, Kate Cannova, Patrick Catullo, Plan B, Roth-Manella Productions, Seaview, Sony Music Masterworks, Triptyk Studios, Trunfio Ryan |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | AKA |
 | Assistant Company Manager | Aidan Butler McDermott |
 | Associate General Manager | Christopher Taggart |
@@ -734,12 +779,6 @@ No guest appearances recorded.
 | General Manager, Circle in the Square | Cheryl Dennis |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alex Seeley, Matt Polk, Nicolette Carcaldi, Wayne Wolfe |
-| Producer | Andrew Diamond, Atekwana Hutton, Bob Boyett, Chris and Ashlee Clarke, Cohen-Demar Productions, DJL Productions, Eric and Marsi Gardiner, GI6 Productions, James L Nederlander, John Gore Organization, Jon B Platt, Kate Cannova, Patrick Catullo, Plan B, Roth-Manella Productions, Seaview, Sony Music Masterworks, Triptyk Studios, Trunfio Ryan |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
 | Production Props | Noah Mease |
 | Production Stage Manager | Rachel Bauder |
 | Stage Manager | Emily Hayes |

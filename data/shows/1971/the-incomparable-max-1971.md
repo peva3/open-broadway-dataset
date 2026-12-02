@@ -316,9 +316,21 @@ people:
       name: "Donald Sheff"
       person_id: "24371"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "casting"
+      name: "Frederick Brahms"
+      person_id: "36877"
     - role: "stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
@@ -334,6 +346,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stephen Schnetzer"
       person_id: "101396"
+    - role: "Casting"
+      name: "Frederick Brahms"
+      person_id: "36877"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -505,27 +529,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
 | Associate Producer | Donald Sheff |
-| Casting | Frederick Brahms |
-| General Manager | Al Goldin |
-| Press Representative | David Powers |
 | Producer | Jerry Hammer, Michael Abbott, Rocky A. Aoki |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Donald Sheff |
-| casting | Frederick Brahms |
-| general manager | Al Goldin |
-| press representative | David Powers |
 | producer | Jerry Hammer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Stephen Schnetzer |
+| Casting | Frederick Brahms |
+| General Manager | Al Goldin |
+| Press Representative | David Powers |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Mary Porter Hall |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Stephen Schnetzer |
+| casting | Frederick Brahms |
+| general manager | Al Goldin |
+| press representative | David Powers |
 | production stage manager | Alan Hall |
 | stage manager | Mary Porter Hall |
 

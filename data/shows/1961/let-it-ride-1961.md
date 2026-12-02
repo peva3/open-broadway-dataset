@@ -474,6 +474,9 @@ people:
       name: "Joel Spector"
       person_id: "56619"
   crew:
+    - role: "press"
+      name: "Chester Pox"
+      person_id: "17560"
     - role: "stage manager"
       name: "Ralph Linn"
       person_id: "91110"
@@ -486,6 +489,12 @@ people:
     - role: "Stage Manager"
       name: "Ralph Linn"
       person_id: "91110"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Chester Fox"
+      person_id: "pbp-chesterfox"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -673,17 +682,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Chester Fox, David Lipsky |
 | Producer | Joel Spector |
-| press | Chester Pox |
 | producer | Joel Spector |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Chester Fox, David Lipsky |
 | Production Stage Manager | Terence J. Little |
 | Stage Manager | Ralph Linn |
+| press | Chester Pox |
 | production stage manager | Terence Little |
 | stage manager | Ralph Linn |
 

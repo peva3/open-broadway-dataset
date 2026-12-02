@@ -338,9 +338,27 @@ people:
       name: "Norman Main"
       person_id: "pbp-normanmain"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
+    - role: "company manager"
+      name: "Charles Willard"
+      person_id: "17160"
+    - role: "general manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "casting"
+      name: "Lynda Watson"
+      person_id: "70383"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "assistant stage manager"
       name: "Paul Myrvold"
       person_id: "87864"
@@ -356,6 +374,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Paul Myrvold"
       person_id: "87864"
+    - role: "Casting"
+      name: "Lynda Watson"
+      person_id: "70383"
+    - role: "General Manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "Company Manager"
+      name: "Charles Willard"
+      person_id: "82672"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Matthew Serino &amp; Associates"
+      person_id: "pbp-matthewserinoampassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -567,30 +603,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino &amp; Associates |
 | Associate Producer | Karen Wald, Norman Main |
-| Casting | Lynda Watson |
-| Company Manager | Charles Willard |
-| General Manager | Helen Richards |
-| General Press Representative | Merle Debuskey |
-| Press | Leo Stern |
 | Producer | Ellen Madison, Philip Rose |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Karen Wald |
-| casting | Lynda Watson |
-| company manager | Charles Willard |
-| general manager | Helen Richards |
-| general press representative | Merle Debuskey |
-| press representative | Leo Stern |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino &amp; Associates |
 | Assistant Stage Manager | Paul Myrvold |
+| Casting | Lynda Watson |
+| Company Manager | Charles Willard |
+| General Manager | Helen Richards |
+| General Press Representative | Merle Debuskey |
+| Press | Leo Stern |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Paul Myrvold |
+| casting | Lynda Watson |
+| company manager | Charles Willard |
+| general manager | Helen Richards |
+| general press representative | Merle Debuskey |
+| press representative | Leo Stern |
 | production stage manager | Steve Zweigbaum |
 | stage manager | Arturo E Porazzi |
 

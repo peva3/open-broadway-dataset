@@ -563,6 +563,12 @@ people:
       name: "Devin Keudell"
       person_id: "23202"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "Kristian Charbonier"
+      person_id: "pbp-kristiancharbonier"
     - role: "Production Stage Manager"
       name: "Adam John Hunter"
       person_id: "794"
@@ -581,6 +587,39 @@ people:
     - role: "Production Props Supervisor"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "General Manager"
+      name: "Michael Demniak"
+      person_id: "pbp-michaeldemniak"
+    - role: "Associate General Manager"
+      name: "AJ Orth"
+      person_id: "pbp-ajorth"
+    - role: "Assistant General Manager"
+      name: "Liam Bierley"
+      person_id: "pbp-liambierley"
+    - role: "Company Manager"
+      name: "Eduardo Castro"
+      person_id: "27618"
+    - role: "Assistant Company Manager"
+      name: "James Winer"
+      person_id: "pbp-jameswiner"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Nicolette Carcaldi"
+      person_id: "pbp-nicolettecarcaldi"
+    - role: "Press Representative"
+      name: "Hannah Wallace"
+      person_id: "pbp-hannahwallace"
+    - role: "Advertising & Marketing"
+      name: "RPM"
+      person_id: "pbp-rpm"
     - role: "Production Stage Manager"
       name: "Christine D'Amore"
       person_id: "pbp-christinedamore"
@@ -1619,24 +1658,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | RPM |
-| Assistant Company Manager | James Winer |
-| Assistant General Manager | Liam Bierley |
-| Associate General Manager | AJ Orth |
-| Casting | Kristian Charbonier, The Telsey Office |
 | Co-Producer | Allison Bloom &amp; Gabriel Mann, Amy &amp; Grady Burnett, An 11:11 Experience, Andy Raab/Ratelle-Eliason, Anthony &amp; Maria Diaco/D'Angora Padgett Productions, At Rise Creative, Ayesha &amp; Stephen Curry, Brandon Blaser/Davis-Carroll, Carrie &amp; Joe Staley, Creative Partners Productions, Crossroads Live/Marla McNally Phillips, DJD Productions/ZK Productions, David &amp; Megan Scacco/Jason &amp; Sarah Sobel, Decca Broadway/Federal Films, Douglas Sills, Drew Elhamalawy/Kirsten &amp; David Abdo, Eastern Standard Time, Greg &amp; Lisa Love, Grove Entertainment/K Live Entertainment, Howard-DePhillips/Jamie Stone O’Brien, Hunter Arnold/Broadway Strategic Return Fund, Independent Presenters Network, James Bolosh/Hillary Wyatt, James L Nederlander, Jason Taylor/Michael Graf, Jay Marcus/Carl Moellenberg, John Gore Organization, Jordan Silver/Kerri Mandelbaum, Kiefer Sutherland, Knudsen-Weissberger Productions/April Dovey Productions, Lauren Shuler Donner, MacPac Entertainment, Murray Entertainment, Inc., Nabatoff-Caise/Sean Nyberg, Nancy Glass/Handler-Pawliuk Family, Neil Patrick Harris, Oddly Specific Productions, Orfeh/Braedon Young, Pam Hurst-Della Pietra &amp; Stephen Della Pietra/Polly &amp; Ed Han, Slash, Stage Entertainment, Stark Sands, Steve Young, Stewart F. Lane/Bonnie Comley/Leah Lane, TOHO Co., LTD., The Shubert Organization, W Thompson Family, We R Broadway Artists Alliance, Willette Klausner/Waikit Lau |
-| Company Manager | Eduardo Castro |
 | Executive Producer | Devin Keudell |
-| General Manager | Michael Demniak |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Hannah Wallace, Matt Polk, Nicolette Carcaldi, Wayne Wolfe |
 | Producer | James Carpinello, Marcus Chait, Patrick Wilson, Warner Brothers Theatre Ventures |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | RPM |
+| Assistant Company Manager | James Winer |
+| Assistant General Manager | Liam Bierley |
 | Assistant Stage Manager | Amy Castro, Lauren Goldman, Lee Micklin, Sarah G. Harris |
+| Associate General Manager | AJ Orth |
+| Casting | Kristian Charbonier, The Telsey Office |
+| Company Manager | Eduardo Castro |
+| General Manager | Michael Demniak |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Hannah Wallace, Matt Polk, Nicolette Carcaldi, Wayne Wolfe |
 | Production Props Supervisor | JR Goodman, More Good Productions |
 | Production Stage Manager | Adam John Hunter, Christine D'Amore |
 | Stage Manager | Christine D'Amore, Lee Micklin |

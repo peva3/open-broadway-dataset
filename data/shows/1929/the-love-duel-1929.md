@@ -155,9 +155,15 @@ people:
     - role: "stage manager"
       name: "Edward McHugh"
       person_id: "28128"
+    - role: "company manager"
+      name: "William Frank"
+      person_id: "110630"
     - role: "Stage Manager"
       name: "Edward McHugh"
       person_id: "28128"
+    - role: "Company Manager"
+      name: "William Frank"
+      person_id: "110630"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -294,9 +300,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Gilbert Miller |
-| Company Manager | William Frank |
 | Producer | Lee Shubert |
-| company manager | William Frank |
 | producer | Lee Shubert |
 | producer (in association with) | Gilbert Miller |
 
@@ -304,7 +308,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William Frank |
 | Stage Manager | Edward McHugh |
+| company manager | William Frank |
 | stage manager | Edward McHugh |
 
 ## Orchestra

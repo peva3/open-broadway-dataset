@@ -424,6 +424,33 @@ people:
     - role: "Stage Manager"
       name: "Cambra Overend"
       person_id: "14031"
+    - role: "Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Website Design & Online Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -876,15 +903,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Scott Huff, SenovvA |
-| Casting | Heidi Griffiths, Jordan Thaler |
-| Company Manager | Penelope Daulton |
 | Executive Producer | 101 Productions, Ltd. |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Christine Olver, Jim Byk |
 | Producer | Arielle Tepper, Colin Callender, Daryl Roth, David Mirvish, Douglas L. Meyer, Frederick Zollo, James D Stern, Robert Cole, Roger Berlind, Roy Furman, Stacey Mindich, William Berlind, Zeilinger Productions |
-| Website Design & Online Marketing | SpotCo |
 | associate producer | Scott Huff |
 | executive producer | Ltd. 101 Productions |
 | producer | Frederick Zollo |
@@ -894,9 +915,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Penelope Daulton |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Christine Olver, Jim Byk |
 | Production Stage Manager | Jane Grey-Jones |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Cambra Overend |
+| Website Design & Online Marketing | SpotCo |
 | production manager | Peter Fulbright |
 | production stage manager | Jane Grey |
 | stage manager | Cambra Overend |

@@ -221,18 +221,39 @@ people:
       name: "Center Theatre Group"
       person_id: "pbp-centertheatregroup"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Inc. Fremont Associates"
+      person_id: "37144"
     - role: "assistant stage manager"
       name: "Jody Boese"
       person_id: "56201"
     - role: "production stage manager"
       name: "Mary Michele Miner"
       person_id: "76115"
+    - role: "press associate"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "general press representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
     - role: "Production Stage Manager"
       name: "Mary Michele Miner"
       person_id: "76115"
     - role: "Assistant Stage Manager"
       name: "Jody Boese"
       person_id: "56201"
+    - role: "General Manager"
+      name: "Fremont Associates"
+      person_id: "pbp-fremontassociates"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -745,17 +766,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Harold Reed, Maggie Lear |
-| General Manager | Fremont Associates |
-| General Press Representative | Shirley+Herz+Associates |
 | Original Producer | Center Theatre Group, The Circle Repertory Company |
 | Producer | James B Freydberg, Max Weitzenhoffer, Stephen Graham, Susan Quint Gallin |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Harold Reed |
-| general manager | Inc. Fremont Associates |
-| general press representative | Shirley+Herz+Associates |
-| press associate | Pete Sanders |
 | producer | Max Weitzenhoffer |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -763,9 +777,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Jody Boese |
+| General Manager | Fremont Associates |
+| General Press Representative | Shirley+Herz+Associates |
 | Production Stage Manager | Mary Michele Miner |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jody Boese |
+| general manager | Inc. Fremont Associates |
+| general press representative | Shirley+Herz+Associates |
+| press associate | Pete Sanders |
 | production stage manager | Mary Michele Miner |
 
 ## Orchestra

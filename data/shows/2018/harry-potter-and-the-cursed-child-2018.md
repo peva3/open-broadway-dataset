@@ -1067,6 +1067,9 @@ people:
       name: "Thomas Swayne"
       person_id: "pbp-thomasswayne"
   crew:
+    - role: "US Casting Associate"
+      name: "Alexandre Bleau"
+      person_id: "pbp-alexandrebleau"
     - role: "Assistant Stage Manager"
       name: "Derek Michael DiGregorio"
       person_id: "pbp-derekmichaeldigregorio"
@@ -1085,6 +1088,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rachel Sterner"
       person_id: "pbp-rachelsterner"
+    - role: "Company Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "Assistant Company Manager"
+      name: "Michael Rudd"
+      person_id: "pbp-michaelrudd"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising/Marketing/Digital"
+      name: "AKA"
+      person_id: "pbp-aka"
     - role: "Stage Manager"
       name: "Melissa Chacón"
       person_id: "pbp-melissachacon"
@@ -1142,6 +1169,99 @@ people:
     - role: "Assistant Stage Manager"
       name: "Vanessa M. Coakley"
       person_id: "pbp-vanessamcoakley"
+    - role: "General Manager"
+      name: "Michael Demniak"
+      person_id: "pbp-michaeldemniak"
+    - role: "Associate General Manager"
+      name: "Michael Demniak"
+      person_id: "pbp-michaeldemniak"
+    - role: "General Manager"
+      name: "Mattea Cogliano-Benedict"
+      person_id: "pbp-matteacoglianobenedict"
+    - role: "Associate General Manager"
+      name: "Mattea Cogliano-Benedict"
+      person_id: "pbp-matteacoglianobenedict"
+    - role: "Assistant General Manager"
+      name: "Mattea Cogliano-Benedict"
+      person_id: "pbp-matteacoglianobenedict"
+    - role: "General Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "Associate General Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "Associate General Manager"
+      name: "AJ Orth"
+      person_id: "pbp-ajorth"
+    - role: "Associate General Manager"
+      name: "Taylor Courtney"
+      person_id: "pbp-taylorcourtney"
+    - role: "Assistant General Manager"
+      name: "Taylor Courtney"
+      person_id: "pbp-taylorcourtney"
+    - role: "Associate General Manager"
+      name: "Lisa Jaeger"
+      person_id: "pbp-lisajaeger"
+    - role: "Assistant General Manager"
+      name: "Caroline Knapp"
+      person_id: "pbp-carolineknapp"
+    - role: "Assistant General Manager"
+      name: "Liam Bierley"
+      person_id: "pbp-liambierley"
+    - role: "Assistant General Manager"
+      name: "Kiana Alexander"
+      person_id: "pbp-kianaalexander"
+    - role: "Company Manager"
+      name: "Claire Manning"
+      person_id: "pbp-clairemanning"
+    - role: "Associate Company Manager"
+      name: "Grace Murray"
+      person_id: "pbp-gracemurray"
+    - role: "Assistant Company Manager"
+      name: "Grace Murray"
+      person_id: "pbp-gracemurray"
+    - role: "Associate Company Manager"
+      name: "Michelle Yard"
+      person_id: "pbp-michelleyard"
+    - role: "Press Representative"
+      name: "Jordan Goins"
+      person_id: "pbp-jordangoins"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Commercial Press Representative"
+      name: "LaForce"
+      person_id: "pbp-laforce"
+    - role: "Advertising/Marketing/Digital"
+      name: "Michele Groner"
+      person_id: "pbp-michelegroner"
+    - role: "Marketing Consultant"
+      name: "Michele Groner"
+      person_id: "pbp-michelegroner"
+    - role: "Influencer Marketing"
+      name: "Our Time Influence"
+      person_id: "pbp-ourtimeinfluence"
+    - role: "Company Manager"
+      name: "Deirdre Murphy"
+      person_id: "pbp-deirdremurphy"
+    - role: "Press Representative"
+      name: "Angela Yamarone"
+      person_id: "pbp-angelayamarone"
+    - role: "Assistant Company Manager"
+      name: "Jae Weit"
+      person_id: "pbp-jaeweit"
+    - role: "Assistant Company Manager"
+      name: "Kaylin Kellin"
+      person_id: "pbp-kaylinkellin"
+    - role: "Company Manager"
+      name: "Claire Trempe"
+      person_id: "18418"
+    - role: "Associate Company Manager"
+      name: "Michael Rudd"
+      person_id: "pbp-michaelrudd"
+    - role: "Company Manager"
+      name: "Adam Jackson"
+      person_id: "789"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -4336,21 +4456,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing/Digital | AKA, Michele Groner |
-| Assistant Company Manager | Grace Murray, Jae Weit, Kaylin Kellin, Michael Rudd |
-| Assistant General Manager | Caroline Knapp, Kiana Alexander, Liam Bierley, Mattea Cogliano-Benedict, Taylor Courtney |
-| Associate Company Manager | Grace Murray, Michael Rudd, Michelle Yard |
-| Associate General Manager | AJ Orth, Kate Egan, Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak, Taylor Courtney |
 | Associate Producer for Sonia Friedman Productions | Thomas Swayne |
-| Commercial Press Representative | LaForce |
-| Company Manager | Adam Jackson, Claire Manning, Claire Trempe, Deirdre Murphy, Kate Egan |
-| General Manager | Kate Egan, Mattea Cogliano-Benedict, Michael Demniak |
-| General Press Representative | Aperture Public Relations |
-| Influencer Marketing | Our Time Influence |
-| Marketing Consultant | Michele Groner |
-| Press Representative | Adrian Bryan Brown, Angela Yamarone, Chris Boneau, Heath Schwartz, Jordan Goins, Kelly Guiod, Michelle Farabaugh |
 | Producer | Colin Callender, Harry Potter Theatrical Productions, Sonia Friedman Productions |
-| US Casting Associate | Alexandre Bleau |
 | executive producer | Pam Skinner |
 | producer | Harry Potter Theatrical Productions |
 
@@ -4358,9 +4465,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing/Digital | AKA, Michele Groner |
+| Assistant Company Manager | Grace Murray, Jae Weit, Kaylin Kellin, Michael Rudd |
+| Assistant General Manager | Caroline Knapp, Kiana Alexander, Liam Bierley, Mattea Cogliano-Benedict, Taylor Courtney |
 | Assistant Stage Manager | Alexander Allen, Andrea Saraffian, Andrew Carnero, Christopher Flores, Derek Michael DiGregorio, Johnny Milani, Madison DeCoske, Maia Tivony, Matthew Kurtis Lutz, Nicholas Ibarguen, Rachel Sterner, Ryan B. Gibbs, Ryan W. Gardner, Vanessa M. Coakley |
+| Associate Company Manager | Grace Murray, Michael Rudd, Michelle Yard |
+| Associate General Manager | AJ Orth, Kate Egan, Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak, Taylor Courtney |
+| Commercial Press Representative | LaForce |
+| Company Manager | Adam Jackson, Claire Manning, Claire Trempe, Deirdre Murphy, Kate Egan |
+| General Manager | Kate Egan, Mattea Cogliano-Benedict, Michael Demniak |
+| General Press Representative | Aperture Public Relations |
+| Influencer Marketing | Our Time Influence |
+| Marketing Consultant | Michele Groner |
+| Press Representative | Adrian Bryan Brown, Angela Yamarone, Chris Boneau, Heath Schwartz, Jordan Goins, Kelly Guiod, Michelle Farabaugh |
 | Production Stage Manager | Andrea Saraffian, Julie DeVore, Rachel Sterner, Rolt Smith, Timothy R Semon |
 | Stage Manager | Andrea Saraffian, Derek Michael DiGregorio, Frank Lombardi, Madison DeCoske, Melissa Chacón, Rachel Sterner |
+| US Casting Associate | Alexandre Bleau |
 
 ## Orchestra
 

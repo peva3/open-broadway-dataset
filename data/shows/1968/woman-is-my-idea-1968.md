@@ -179,12 +179,21 @@ people:
       name: "The Magniquist Corp"
       person_id: "103827"
   crew:
+    - role: "press representative"
+      name: "Carl Samrock"
+      person_id: "14373"
     - role: "production stage manager"
       name: "Gigi Cascio"
       person_id: "40430"
     - role: "Production Stage Manager"
       name: "Gigi Cascio"
       person_id: "40430"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Carl Samrock"
+      person_id: "14373"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -323,16 +332,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Carl Samrock, Max Eisen |
 | Producer | The Magniquist Corp |
-| press representative | Carl Samrock |
 | producer | The Magniquist Corp |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Carl Samrock, Max Eisen |
 | Production Stage Manager | Gigi Cascio |
+| press representative | Carl Samrock |
 | production stage manager | Gigi Cascio |
 
 ## Orchestra

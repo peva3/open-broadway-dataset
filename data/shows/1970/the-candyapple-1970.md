@@ -136,6 +136,9 @@ people:
     - role: "Production Stage Manager"
       name: "Robert Burgos"
       person_id: "pbp-robertburgos"
+    - role: "General Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -269,7 +272,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Bill Doll |
 | Producer | William F. De Seta |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -277,6 +279,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Bill Doll |
 | Production Stage Manager | Robert Burgos |
 
 ## Orchestra

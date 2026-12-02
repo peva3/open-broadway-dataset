@@ -206,18 +206,45 @@ people:
       name: "H.M. Tennent, Ltd."
       person_id: "pbp-hmtennentltd"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "press representative"
+      name: "David Tebet"
+      person_id: "22337"
+    - role: "company manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
     - role: "assistant stage manager"
       name: "Rhoderick Walker"
       person_id: "92391"
+    - role: "general press representative"
+      name: "Willard Keefe"
+      person_id: "110103"
     - role: "stage manager"
       name: "William Chambers"
       person_id: "110378"
+    - role: "Casting Assistant"
+      name: "Byron Mitchell"
+      person_id: "13647"
     - role: "Stage Manager"
       name: "William Chambers"
       person_id: "110378"
     - role: "Assistant Stage Manager"
       name: "Rhoderick Walker"
       person_id: "92391"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
+    - role: "General Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - role: "Press Representative"
+      name: "David Tebet"
+      person_id: "22337"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -401,16 +428,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting Assistant | Byron Mitchell |
-| Company Manager | Lawrence Farrell |
-| General Manager | C Edwin Knill |
-| General Press Representative | Willard Keefe |
-| Press Representative | David Tebet |
 | Producer | H.M. Tennent, Ltd., John C Wilson |
-| company manager | Lawrence Farrell |
-| general manager | C Edwin Knill |
-| general press representative | Willard Keefe |
-| press representative | David Tebet |
 | producer | John C Wilson |
 
 ## Stage Crew
@@ -418,8 +436,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Rhoderick Walker |
+| Casting Assistant | Byron Mitchell |
+| Company Manager | Lawrence Farrell |
+| General Manager | C Edwin Knill |
+| General Press Representative | Willard Keefe |
+| Press Representative | David Tebet |
 | Stage Manager | William Chambers |
 | assistant stage manager | Rhoderick Walker |
+| company manager | Lawrence Farrell |
+| general manager | C Edwin Knill |
+| general press representative | Willard Keefe |
+| press representative | David Tebet |
 | stage manager | William Chambers |
 
 ## Orchestra

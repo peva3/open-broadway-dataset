@@ -435,12 +435,27 @@ people:
       name: "Theatrical Interests Plan, Inc."
       person_id: "pbp-theatricalinterestsplaninc"
   crew:
+    - role: "general manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "press representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "company manager"
+      name: "David Lawlor"
+      person_id: "21963"
     - role: "assistant stage manager"
       name: "Frank Roberts"
       person_id: "35903"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "production stage manager"
       name: "Ross Bowman"
       person_id: "96385"
+    - role: "assistant to general manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
     - role: "Production Stage Manager"
       name: "Ross Bowman"
       person_id: "96385"
@@ -450,6 +465,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frank Roberts"
       person_id: "35903"
+    - role: "General Manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "Company Manager"
+      name: "David Lawlor"
+      person_id: "21963"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -657,18 +684,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
 | Associate Producer | Theatrical Interests Plan, Inc. |
-| Company Manager | David Lawlor |
-| General Manager | Ben F Stein |
-| Press Representative | Betty Lee Hunt |
 | Producer | Lawrence Carr, Robert Fryer |
-| advertising | Fred Golden |
-| assistant to general manager | Sam Pagliaro |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | David Lawlor |
-| general manager | Ben F Stein |
-| press representative | Betty Lee Hunt |
 | producer | Robert Fryer |
 | producer (in association with) | John Herman |
 
@@ -676,9 +694,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Arnold Margolin, Frank Roberts |
+| Company Manager | David Lawlor |
+| General Manager | Ben F Stein |
+| Press Representative | Betty Lee Hunt |
 | Production Stage Manager | Ross Bowman |
+| advertising | Fred Golden |
 | assistant stage manager | Frank Roberts |
+| assistant to general manager | Sam Pagliaro |
+| company manager | David Lawlor |
+| general manager | Ben F Stein |
+| press representative | Betty Lee Hunt |
 | production stage manager | Ross Bowman |
 
 ## Orchestra

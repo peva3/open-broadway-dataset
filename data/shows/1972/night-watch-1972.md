@@ -182,12 +182,27 @@ people:
     - role: "stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "Production Stage Manager"
       name: "William Dodds"
       person_id: "110504"
     - role: "Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "Casting"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -332,18 +347,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Shirley Rich |
-| Press Representative | Cheryl Sue Dolby, Harvey B Sabinson, Lee Solters |
 | Producer | Barnard S Straus, George W George |
-| press representative | Lee Solters |
 | producer | Barnard S Straus |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Shirley Rich |
+| Press Representative | Cheryl Sue Dolby, Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Frank Hartenstein |
+| press representative | Lee Solters |
 | stage manager | Frank Hartenstein |
 
 ## Orchestra

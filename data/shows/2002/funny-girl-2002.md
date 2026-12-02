@@ -848,12 +848,18 @@ people:
       name: "Andrew Kato"
       person_id: "4730"
   crew:
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "stage manager"
       name: "Kimberly Russell"
       person_id: "63860"
     - role: "production stage manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
@@ -887,6 +893,18 @@ people:
     - role: "Stage Manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Bass"
       performer: "Brian Cassier"
@@ -1236,25 +1254,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Artistic Producer | Seth Rudetsky |
 | Associate Producer | Tim Pinckney |
 | Coordinating Producer | Andrew Kato |
 | Executive Producer | Catherine Cooke |
-| Press Representative | Barlow Hartman, John Barlow, Michael Hartman |
 | Producer | The Entertainment Community Fund |
-| advertising | Inc. Serino Coyne |
 | artistic producer | Seth Rudetsky |
 | coordinating producer | Andrew Kato |
 | executive producer | Catherine Cooke |
-| press representative | Barlow Hartman Public Relations |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Press Representative | Barlow Hartman, John Barlow, Michael Hartman |
 | Production Stage Manager | Lisa Iacucci |
 | Stage Manager | Karen Munkel, Kenneth J McGee, Kimberly Russell, Kristin Newhouse, Larry Baker, Marci Glotzer, Maribeth Hunter, Narda Alcorn, Nevin Hedley, Thomas Borchard |
+| advertising | Inc. Serino Coyne |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Lisa Iacucci |
 | stage manager | Kimberly Russell |
 

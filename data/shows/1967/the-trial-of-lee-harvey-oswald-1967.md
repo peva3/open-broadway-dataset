@@ -280,6 +280,9 @@ people:
       name: "Jay H Fuchs"
       person_id: "53283"
   crew:
+    - role: "press representative"
+      name: "Carl Samrock"
+      person_id: "14373"
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
@@ -292,6 +295,15 @@ people:
     - role: "Stage Manager"
       name: "Fred Reinglas"
       person_id: "36607"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Jeanne Gibson Merrick"
+      person_id: "53975"
+    - role: "Press Representative"
+      name: "Carl Samrock"
+      person_id: "14373"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -456,18 +468,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jay H Fuchs |
-| Press Representative | Carl Samrock, Jeanne Gibson Merrick, Max Eisen |
 | Producer | Gene Persson |
 | associate producer | Jay H Fuchs |
-| press representative | Carl Samrock |
 | producer | Gene Persson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Carl Samrock, Jeanne Gibson Merrick, Max Eisen |
 | Production Stage Manager | Del Hughes |
 | Stage Manager | Fred Reinglas |
+| press representative | Carl Samrock |
 | production stage manager | Del Hughes |
 | stage manager | Fred Reinglas |
 

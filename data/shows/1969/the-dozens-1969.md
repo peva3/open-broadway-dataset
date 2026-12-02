@@ -123,12 +123,18 @@ people:
     - role: "production stage manager"
       name: "Charlie Gray"
       person_id: "17214"
+    - role: "press representative"
+      name: "Frank Goodman"
+      person_id: "35496"
     - role: "Production Stage Manager"
       name: "Charles Gray"
       person_id: "16370"
     - role: "Production Stage Manager"
       name: "Joe Calvan"
       person_id: "56263"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -259,17 +265,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Terry Fay |
-| Press Representative | Frank Goodman |
 | Producer | Hale Matthews |
 | associate producer | Terry Fay |
-| press representative | Frank Goodman |
 | producer | Hale Matthews |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Frank Goodman |
 | Production Stage Manager | Charles Gray, Joe Calvan |
+| press representative | Frank Goodman |
 | production stage manager | Charlie Gray |
 
 ## Orchestra

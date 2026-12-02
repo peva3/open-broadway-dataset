@@ -260,15 +260,30 @@ people:
       name: "The Kennedy Center Xerox American Bicentennial Theatre"
       person_id: "pbp-thekennedycenterxeroxamericanbicentennialtheatre"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Bill Barrett"
       person_id: "11033"
+    - role: "company manager"
+      name: "David Wyler"
+      person_id: "22438"
     - role: "production stage manager"
       name: "Dyanne Hochman"
       person_id: "25996"
     - role: "stage manager"
       name: "Jason La Padura"
       person_id: "53147"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Stage Manager"
       name: "Dyanne Hochman"
       person_id: "25996"
@@ -278,6 +293,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bill Barrett"
       person_id: "11033"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "Company Manager"
+      name: "David Wyler"
+      person_id: "22438"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -434,18 +470,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, Michael DeLuise, The Blaine Thompson Agency |
-| Casting | Terry Fay |
-| Company Manager | David Wyler |
-| General Manager | Marvin A. Krauss Associates |
 | Original Producer | The Kennedy Center Xerox American Bicentennial Theatre |
-| Press Representative | Shirley Herz |
 | Producer | Barry M Brown, Burry Fredrik, Fritz Holt, Sally Sears |
-| advertising | Matthew Serino |
-| casting | Terry Fay |
-| company manager | David Wyler |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Shirley Herz |
 | producer | Sally Sears |
 | producer (in association with) | Robert V Straus |
 | producer (original producer) | American Bicentennial Theatre |
@@ -454,9 +480,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, Michael DeLuise, The Blaine Thompson Agency |
 | Assistant Stage Manager | Bill Barrett |
+| Casting | Terry Fay |
+| Company Manager | David Wyler |
+| General Manager | Marvin A. Krauss Associates |
+| Press Representative | Shirley Herz |
 | Stage Manager | Dyanne Hochman, Jason La Padura |
+| advertising | Matthew Serino |
 | assistant stage manager | Bill Barrett |
+| casting | Terry Fay |
+| company manager | David Wyler |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Shirley Herz |
 | production stage manager | Dyanne Hochman |
 | stage manager | Jason La Padura |
 

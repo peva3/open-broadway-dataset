@@ -143,9 +143,15 @@ people:
       name: "Irene Mayer Selznick"
       person_id: "48505"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "production stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "company manager"
+      name: "Richard E French"
+      person_id: "92682"
     - role: "stage manager"
       name: "Stuart Vaughan"
       person_id: "101876"
@@ -155,6 +161,15 @@ people:
     - role: "Stage Manager"
       name: "Stuart Vaughan"
       person_id: "101876"
+    - role: "Company Manager"
+      name: "Richard E French"
+      person_id: "92682"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -391,20 +406,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Richard E French |
-| Press Representative | Ben Kornzweig, Robert Ganshaw |
 | Producer | Irene Mayer Selznick |
 | assistant to the producer | Irving Schneider |
-| company manager | Richard E French |
-| press representative | Ben Kornzweig |
 | producer | Irene Mayer Selznick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard E French |
+| Press Representative | Ben Kornzweig, Robert Ganshaw |
 | Production Stage Manager | Jose Véga |
 | Stage Manager | Stuart Vaughan |
+| company manager | Richard E French |
+| press representative | Ben Kornzweig |
 | production stage manager | Jose Véga |
 | stage manager | Stuart Vaughan |
 

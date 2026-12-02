@@ -151,21 +151,48 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "casting"
+      name: "Bettina Cerf"
+      person_id: "10439"
     - role: "production stage manager"
       name: "David Kentish"
       person_id: "21911"
+    - role: "business manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "press representative"
+      name: "George Ross"
+      person_id: "39330"
     - role: "assistant stage manager"
       name: "Haim Winant"
       person_id: "42852"
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "press associate"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
     - role: "Production Stage Manager"
       name: "David Kentish"
       person_id: "21911"
     - role: "Stage Manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "Casting"
+      name: "Bettina Cerf"
+      person_id: "10439"
+    - role: "Business Manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Press Associate"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -379,15 +406,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Edward Choate |
-| Casting | Bettina Cerf |
-| Press Associate | Madelin Blitzstein |
-| Press Representative | Dorothy Ross, George Ross |
 | Producer | The Theatre Guild |
-| business manager | Edward Choate |
-| casting | Bettina Cerf |
-| press associate | Madelin Blitzstein |
-| press representative | George Ross |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -395,9 +414,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Edward Choate |
+| Casting | Bettina Cerf |
+| Press Associate | Madelin Blitzstein |
+| Press Representative | Dorothy Ross, George Ross |
 | Production Stage Manager | David Kentish |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Haim Winant |
+| business manager | Edward Choate |
+| casting | Bettina Cerf |
+| press associate | Madelin Blitzstein |
+| press representative | George Ross |
 | production stage manager | David Kentish |
 | stage manager | Karl Nielsen |
 

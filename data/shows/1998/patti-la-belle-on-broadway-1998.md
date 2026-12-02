@@ -81,7 +81,25 @@ people:
     - role: "Executive Producer"
       name: "L Armstead Edwards"
       person_id: "64300"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "General Manager"
+      name: "Jeffrey Chrzczon"
+      person_id: "54282"
+    - role: "Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "General Press Consultant"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "General Press Consultant"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "General Press Representative"
+      name: "W &amp; W Public Relations"
+      person_id: "pbp-wampwpublicrelations"
   orchestra:
     - instrument: "Background Vocalist / Keyboards"
       performer: "Charles Buie"
@@ -161,7 +179,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -245,18 +262,19 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Sammy Ledbetter |
 | Executive Producer | L Armstead Edwards |
-| General Manager | Jeffrey Chrzczon, Niko Companies, Ltd. |
-| General Press Consultant | Irene Gandy, Jeffrey Richards Associates |
-| General Press Representative | W &amp; W Public Relations |
 | Producer | 987 Kiss FM, Chesapeake Concerts, Inc |
 | executive producer | L Armstead Edwards |
 | producer | 987 Kiss FM |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Sammy Ledbetter |
+| General Manager | Jeffrey Chrzczon, Niko Companies, Ltd. |
+| General Press Consultant | Irene Gandy, Jeffrey Richards Associates |
+| General Press Representative | W &amp; W Public Relations |
 
 ## Orchestra
 
@@ -308,7 +326,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

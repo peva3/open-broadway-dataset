@@ -770,6 +770,9 @@ people:
     - role: "production stage manager"
       name: "John Allen"
       person_id: "56762"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "stage manager"
       name: "William Krot"
       person_id: "111014"
@@ -782,6 +785,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nicholas Gray"
       person_id: "84568"
+    - role: "General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1041,10 +1056,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Richard Horner |
-| Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
 | Producer | Jule Styne, Lester Osterman Jr. |
-| press representative | Lee Solters |
 | producer | Jule Styne |
 
 ## Stage Crew
@@ -1052,8 +1064,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Nicholas Gray |
+| General Manager | Richard Horner |
+| Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | John Allen |
 | Stage Manager | William Krot |
+| press representative | Lee Solters |
 | production stage manager | John Allen |
 | stage manager | William Krot |
 

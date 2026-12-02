@@ -937,9 +937,18 @@ people:
       name: "JJ Shubert"
       person_id: "49938"
   crew:
+    - role: "company manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "C P Greneker"
+      person_id: "13812"
     - role: "assistant stage manager"
       name: "Donald Irving Green"
       person_id: "24279"
+    - role: "assistant press representative"
+      name: "Joe Flynn"
+      person_id: "56318"
     - role: "stage manager"
       name: "Milton Stern"
       person_id: "80149"
@@ -949,6 +958,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Donald Irving Green"
       person_id: "24279"
+    - role: "Company Manager"
+      name: "Lawrence Shubert Lawrence, Jr."
+      person_id: "pbp-lawrenceshubertlawrencejr"
+    - role: "Press Representative"
+      name: "Claude Greneker"
+      person_id: "pbp-claudegreneker"
+    - role: "Assistant Press Representative"
+      name: "Joe Flynn"
+      person_id: "56318"
     - role: "Stage Manager"
       name: "Betty Arnold"
       person_id: "pbp-bettyarnold"
@@ -1234,22 +1252,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Joe Flynn |
-| Company Manager | Lawrence Shubert Lawrence, Jr. |
-| Press Representative | Claude Greneker |
 | Producer | JJ Shubert, Lee Shubert |
-| assistant press representative | Joe Flynn |
-| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | C P Greneker |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Joe Flynn |
 | Assistant Stage Manager | Donald Irving Green |
+| Company Manager | Lawrence Shubert Lawrence, Jr. |
+| Press Representative | Claude Greneker |
 | Stage Manager | Betty Arnold, Milton Stern |
+| assistant press representative | Joe Flynn |
 | assistant stage manager | Donald Irving Green |
+| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | C P Greneker |
 | stage manager | Milton Stern |
 
 ## Orchestra

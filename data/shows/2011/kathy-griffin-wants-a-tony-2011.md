@@ -54,9 +54,27 @@ people:
       name: "Eva Price"
       person_id: "32660"
   crew:
+    - role: "general press representative"
+      name: "Sachs & Associates Sunshine"
+      person_id: "102012"
     - role: "Production Manager"
       name: "Jason T. Vanderwoude"
       person_id: "pbp-jasontvanderwoude"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Associate General Manager"
+      name: "Holly Sutton"
+      person_id: "47160"
+    - role: "Press Representative"
+      name: "Sunshine Sachs &amp; Associates"
+      person_id: "pbp-sunshinesachsampassociates"
+    - role: "Press Representative"
+      name: "Whitney Tancred"
+      person_id: "pbp-whitneytancred"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -187,18 +205,18 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | Holly Sutton |
-| General Manager | Niko Companies, Ltd. |
-| Press Representative | Sunshine Sachs &amp; Associates, Whitney Tancred |
-| general press representative | Sachs & Associates Sunshine |
 | producer | Eva Price |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Holly Sutton |
+| General Manager | Niko Companies, Ltd. |
+| Press Representative | Sunshine Sachs &amp; Associates, Whitney Tancred |
 | Production Manager | Jason T. Vanderwoude |
+| general press representative | Sachs & Associates Sunshine |
 
 ## Orchestra
 

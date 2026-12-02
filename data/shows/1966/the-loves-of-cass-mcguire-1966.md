@@ -201,6 +201,9 @@ people:
       name: "Samuel Liff"
       person_id: "98381"
   crew:
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "stage manager"
       name: "Lesley Hunt"
       person_id: "66623"
@@ -213,6 +216,15 @@ people:
     - role: "Stage Manager"
       name: "Lesley Hunt"
       person_id: "66623"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Jay Russell"
+      person_id: "53347"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -371,18 +383,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Samuel Liff |
-| Press Representative | Harvey B Sabinson, Jay Russell, Lee Solters |
 | Producer | David Merrick Arts Foundation |
 | associate producer | Samuel Liff |
-| press representative | Lee Solters |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Jay Russell, Lee Solters |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | Lesley Hunt |
+| press representative | Lee Solters |
 | production stage manager | Mitchell Erickson |
 | stage manager | Lesley Hunt |
 

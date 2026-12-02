@@ -209,12 +209,48 @@ people:
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
     - role: "Stage Manager"
       name: "Chris De+Camillis"
       person_id: "17695"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Manager"
+      name: "Mark Shacket"
+      person_id: "pbp-markshacket"
+    - role: "Associate General Manager"
+      name: "Nina Greene"
+      person_id: "pbp-ninagreene"
+    - role: "Company Manager"
+      name: "Thom Clay"
+      person_id: "104303"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -487,25 +523,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | Nina Greene |
 | Associate Producer | Andrew Welch |
-| Casting | Telsey + Company, William Cantler |
-| Company Manager | Thom Clay |
-| General Manager | Foresight Theatrical, Mark Shacket |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
 | Producer | Liz Glotzer, Mark Kaufman, Martin Shafer, Raymond Wu, Warner Brothers Theatre Ventures |
 | associate producer | Andrew Welch |
-| casting | Telsey + Company |
 | producer | Raymond Wu |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Nina Greene |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Thom Clay |
+| General Manager | Foresight Theatrical, Mark Shacket |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
 | Production Stage Manager | Jane Grey-Jones |
 | Stage Manager | Chris De+Camillis |
+| casting | Telsey + Company |
 | production stage manager | Jane Grey |
 | stage manager | Chris De+Camillis |
 

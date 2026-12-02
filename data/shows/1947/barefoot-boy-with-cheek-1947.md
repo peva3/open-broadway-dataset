@@ -554,9 +554,15 @@ people:
       name: "George Abbott"
       person_id: "38274"
   crew:
+    - role: "general manager"
+      name: "Charles Harris"
+      person_id: "16448"
     - role: "stage manager"
       name: "Dan Sattler"
       person_id: "20740"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
     - role: "general stage manager"
       name: "Robert Griffith"
       person_id: "94178"
@@ -569,6 +575,15 @@ people:
     - role: "General Stage Manager"
       name: "Robert E Griffith"
       person_id: "94023"
+    - role: "General Manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Ned Armstrong"
+      person_id: "84029"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -798,20 +813,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Charles Harris |
-| Press Representative | Ned Armstrong, Richard Maney |
 | Producer | George Abbott |
-| general manager | Charles Harris |
-| press representative | Richard Maney |
 | producer | George Abbott |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Charles Harris |
 | General Stage Manager | Robert E Griffith |
+| Press Representative | Ned Armstrong, Richard Maney |
 | Stage Manager | Dan W Sattler, Fred Hearn |
+| general manager | Charles Harris |
 | general stage manager | Robert Griffith |
+| press representative | Richard Maney |
 | stage manager | Dan Sattler |
 
 ## Orchestra

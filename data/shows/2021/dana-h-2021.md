@@ -183,6 +183,9 @@ people:
       name: "Bria Woodyard"
       person_id: "pbp-briawoodyard"
   crew:
+    - role: "Broadway Casting"
+      name: "Taylor Williams"
+      person_id: "103146"
     - role: "Production Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
@@ -192,6 +195,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Shelley Miles"
       person_id: "pbp-shelleymiles"
+    - role: "Associate General Manager"
+      name: "Rachel Kaufman"
+      person_id: "pbp-rachelkaufman"
+    - role: "Company Manager"
+      name: "Jason Haft"
+      person_id: "pbp-jasonhaft"
+    - role: "General Press Representative"
+      name: "Print Shop PR"
+      person_id: "pbp-printshoppr"
+    - role: "Press Representative"
+      name: "Nicole Capatasto"
+      person_id: "pbp-nicolecapatasto"
+    - role: "Press Representative"
+      name: "Claire Wojciechowski"
+      person_id: "pbp-clairewojciechowski"
+    - role: "Press Representative"
+      name: "Liz Lombardi"
+      person_id: "pbp-lizlombardi"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital & Social Media Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "The Pekoe Group"
+      person_id: "103860"
+    - role: "Company Manager"
+      name: "Spencer Smith"
+      person_id: "pbp-spencersmith"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -461,23 +494,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | Rachel Kaufman |
 | Associate Producer | Ayanna Prescod, Bria Woodyard, Eric Emauni, Jacqueline Flores, Miranda Gohh, Naomi Horibe, Rob Laqui |
-| Broadway Casting | Taylor Williams |
-| Company Manager | Jason Haft, Spencer Smith |
-| Digital & Social Media Advertising | SpotCo |
-| General Press Representative | Print Shop PR |
-| Marketing | The Pekoe Group |
 | Original Producer | Center Theatre Group, The Goodman Theatre, Vineyard Theatre |
-| Press Representative | Claire Wojciechowski, Liz Lombardi, Nicole Capatasto |
 | Producer | Alan Seales, Bill Prady, Corinne Nevinny &amp; Victoria Nevinny, Craig Balsam, David Lyons, Diamond Dog Entertainment, Dori Berinstein, Elizabeth Armstrong, Gould Family, Horchow Family Productions, Jane Dubin, Matt Ross, Plate Spinner Productions, Randy Best, Richard Phillips, Rocco Productions, Sally Horchow, The Shubert Organization, Thomas Kail, ZKM Media |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Clarissa Marie Ligon, Shelley Miles |
+| Associate General Manager | Rachel Kaufman |
+| Broadway Casting | Taylor Williams |
+| Company Manager | Jason Haft, Spencer Smith |
+| Digital & Social Media Advertising | SpotCo |
+| General Press Representative | Print Shop PR |
+| Marketing | The Pekoe Group |
+| Press Representative | Claire Wojciechowski, Liz Lombardi, Nicole Capatasto |
 | Production Stage Manager | Lisa Iacucci |
 
 ## Orchestra

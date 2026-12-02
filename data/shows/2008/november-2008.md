@@ -259,18 +259,63 @@ people:
       name: "Noah Himmelstein"
       person_id: "85057"
   crew:
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "website design/web marketing"
+      name: "Chris Powers"
+      person_id: "17759"
+    - role: "press associate"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "production stage manager"
       name: "Jill Cordle"
       person_id: "55376"
     - role: "stage manager"
       name: "Neil Krasnow"
       person_id: "84137"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
     - role: "Stage Manager"
       name: "Neil Krasnow"
       person_id: "84137"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Website Design/Internet Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -627,34 +672,34 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Assistant Producer | Noah Himmelstein |
+| Producer | Barbara &amp; Buddy Freitag, Bat-Barry Productions, Ergo Entertainment, Harold Thau, JAM Theatricals, JK Productions, James Fuld Jr., Jamie deRoy, Jeffrey Richards, Jerry Frankel, Michael Cohl, Michael Filerman, Ronald Frankel, Roy Furman, Ted Snowdon, Wendy Federman |
+| assistant producer | Noah Himmelstein |
+| producer | Barry Weisbord |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
+| Advertising | Serino Coyne |
 | Casting | Telsey + Company |
 | Company Manager | Bruce Klinger |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing | TMG - The Marketing Group |
-| Producer | Barbara &amp; Buddy Freitag, Bat-Barry Productions, Ergo Entertainment, Harold Thau, JAM Theatricals, JK Productions, James Fuld Jr., Jamie deRoy, Jeffrey Richards, Jerry Frankel, Michael Cohl, Michael Filerman, Ronald Frankel, Roy Furman, Ted Snowdon, Wendy Federman |
+| Production Stage Manager | Jill Cordle |
+| Stage Manager | Neil Krasnow |
 | Website Design/Internet Marketing | Situation Interactive |
 | advertising | Inc. Serino Coyne |
-| assistant producer | Noah Himmelstein |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Bruce Klinger |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | press associate | Elon Rutberg |
 | press representative | Jeffrey Richards Associates |
-| producer | Barry Weisbord |
-| website design/web marketing | Chris Powers |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Jill Cordle |
-| Stage Manager | Neil Krasnow |
 | production stage manager | Jill Cordle |
 | stage manager | Neil Krasnow |
+| website design/web marketing | Chris Powers |
 
 ## Orchestra
 

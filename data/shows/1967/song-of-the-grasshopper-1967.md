@@ -128,6 +128,9 @@ people:
       name: "Eugenie Snell"
       person_id: "32510"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "stage manager"
       name: "Gene Nye"
       person_id: "38001"
@@ -140,6 +143,12 @@ people:
     - role: "Stage Manager"
       name: "Gene Nye"
       person_id: "38001"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -278,18 +287,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Eugenie Snell |
-| Press Representative | Ben Kornzweig, Reginald Denenholz |
 | Producer | Gene Dingenary, Miranda D'Ancona, Nancy Levering |
 | associate producer | Eugenie Snell |
-| press representative | Ben Kornzweig |
 | producer | Nancy Levering |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Kornzweig, Reginald Denenholz |
 | Production Stage Manager | Tom Sawyer |
 | Stage Manager | Gene Nye |
+| press representative | Ben Kornzweig |
 | production stage manager | Tom Sawyer |
 | stage manager | Gene Nye |
 

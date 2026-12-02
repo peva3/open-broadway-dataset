@@ -288,9 +288,18 @@ people:
     - role: "stage manager"
       name: "Dick Van Patten"
       person_id: "23535"
+    - role: "press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
     - role: "Stage Manager"
       name: "Dick Van Patten"
       person_id: "23535"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -446,15 +455,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Al Goldin |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Producer | Garson Kanin |
-| press representative | Nat Dorfman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Stage Manager | Dick Van Patten |
+| press representative | Nat Dorfman |
 | stage manager | Dick Van Patten |
 
 ## Orchestra

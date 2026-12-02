@@ -980,6 +980,9 @@ people:
       name: "Anne Quart"
       person_id: "5897"
   crew:
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
     - role: "Production Manager"
       name: "Myriah Bash"
       person_id: "pbp-myriahbash"
@@ -998,6 +1001,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew Kurtis Lutz"
       person_id: "pbp-matthewkurtislutz"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Eric Woodall"
+      person_id: "31289"
+    - role: "Company Manager"
+      name: "Michael Bolgar"
+      person_id: "78479"
+    - role: "Associate Company Manager"
+      name: "Christopher Taggart"
+      person_id: "18160"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Jason Trubitt"
       person_id: "53204"
@@ -1049,12 +1067,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bernadette Schoenborn"
       person_id: "pbp-bernadetteschoenborn"
+    - role: "Casting"
+      name: "Felcia Rudolph"
+      person_id: "pbp-felciarudolph"
+    - role: "Casting"
+      name: "Kevin Metzger-Timson"
+      person_id: "pbp-kevinmetzgertimson"
     - role: "Assistant Stage Manager"
       name: "Amy Steinman"
       person_id: "pbp-amysteinman"
     - role: "Production Stage Manager"
       name: "Kathleen E Purvis"
       person_id: "62470"
+    - role: "General Manager"
+      name: "Myriah Bash"
+      person_id: "pbp-myriahbash"
+    - role: "General Manager"
+      name: "Eduardo Castro"
+      person_id: "27618"
+    - role: "Associate General Manager"
+      name: "Alex Reyes"
+      person_id: "pbp-alexreyes"
+    - role: "Associate Company Manager"
+      name: "Alex Reyes"
+      person_id: "pbp-alexreyes"
+    - role: "Assistant Company Manager"
+      name: "Alex Reyes"
+      person_id: "pbp-alexreyes"
+    - role: "Company Manager"
+      name: "Andrew Hollenbeck"
+      person_id: "pbp-andrewhollenbeck"
+    - role: "Associate Company Manager"
+      name: "Alyssa Gomez"
+      person_id: "pbp-alyssagomez"
+    - role: "Associate Company Manager"
+      name: "Kristin Stewart"
+      person_id: "pbp-kristinstewart"
+    - role: "Advertising"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Associate Company Manager"
+      name: "Amy Gahm"
+      person_id: "pbp-amygahm"
   orchestra:
     - instrument: "Keyboards"
       performer: "Aron Accurso"
@@ -5322,30 +5376,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne, Situation Interactive |
-| Assistant Company Manager | Alex Reyes |
-| Associate Company Manager | Alex Reyes, Alyssa Gomez, Amy Gahm, Christopher Taggart, Kristin Stewart |
-| Associate General Manager | Alex Reyes |
 | Associate Producer | Anne Quart |
-| Casting | Eric Woodall, Felcia Rudolph, Kevin Metzger-Timson, The TRC Company |
 | Co-Producer | Anne Quart |
-| Company Manager | Andrew Hollenbeck, Michael Bolgar |
 | Disney Theatrical Productions President & Producer | Thomas Schumacher |
-| General Manager | Eduardo Castro, Myriah Bash |
 | Producer | Disney Theatrical Productions |
 | associate producer | Anne Quart |
-| casting | Tara Rubin Casting |
 | producer | Thomas Schumacher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne, Situation Interactive |
+| Assistant Company Manager | Alex Reyes |
 | Assistant Stage Manager | Alexis Shorter, Amy Steinman, Ana M Garcia, Bernadette Schoenborn, Holly R. Coombs, Jason Trubitt, Joshua Pilote, Kalen Sierra Hughes, Matthew Kurtis Lutz, Monica Cuoco, Terrence J Witter, Vanessa Dodgson-Thomas |
+| Associate Company Manager | Alex Reyes, Alyssa Gomez, Amy Gahm, Christopher Taggart, Kristin Stewart |
+| Associate General Manager | Alex Reyes |
+| Casting | Eric Woodall, Felcia Rudolph, Kevin Metzger-Timson, The TRC Company |
+| Company Manager | Andrew Hollenbeck, Michael Bolgar |
+| General Manager | Eduardo Castro, Myriah Bash |
 | Production Manager | Eduardo Castro, Myriah Bash |
 | Production Stage Manager | Alexis Shorter, Jason Trubitt, Jimmie Lee Smith, Kathleen E Purvis, Kim Vernace |
 | Resident Stage Manager | Jimmie Lee Smith |
 | Stage Manager | Alexis Shorter, Holly R. Coombs, Jason Trubitt, Jimmie Lee Smith, Monica Cuoco |
+| casting | Tara Rubin Casting |
 
 ## Orchestra
 

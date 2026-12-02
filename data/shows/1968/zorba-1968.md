@@ -551,12 +551,24 @@ people:
     - role: "assistant stage manager"
       name: "Bob Burland"
       person_id: "11950"
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "press representative"
+      name: "David Rothenberg"
+      person_id: "22220"
     - role: "stage manager"
       name: "James Bronson"
       person_id: "51256"
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "casting"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "company manager"
+      name: "Warren O'Hara"
+      person_id: "109539"
     - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -566,6 +578,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bob Burland"
       person_id: "11950"
+    - role: "Casting"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Company Manager"
+      name: "Warren O'Hara"
+      person_id: "109539"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -987,24 +1017,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Shirley Rich |
-| Company Manager | Warren O'Hara |
-| General Manager | Carl Fisher |
-| Press Representative | David P Rothenberg, Ellen Levene, Mary Bryant |
 | Producer | Harold Prince |
-| casting | Shirley Rich |
-| company manager | Warren O'Hara |
-| general manager | Carl Fisher |
-| press representative | David Rothenberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bob Burland |
+| Casting | Shirley Rich |
+| Company Manager | Warren O'Hara |
+| General Manager | Carl Fisher |
+| Press Representative | David P Rothenberg, Ellen Levene, Mary Bryant |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | James Bronson |
 | assistant stage manager | Bob Burland |
+| casting | Shirley Rich |
+| company manager | Warren O'Hara |
+| general manager | Carl Fisher |
+| press representative | David Rothenberg |
 | production stage manager | Ruth Mitchell |
 | stage manager | James Bronson |
 

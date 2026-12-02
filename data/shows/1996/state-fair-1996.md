@@ -639,6 +639,24 @@ people:
     - role: "stage manager"
       name: "Anita Ross"
       person_id: "5152"
+    - role: "marketing"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "company manager"
+      name: "Tom Domenici"
+      person_id: "105359"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -651,6 +669,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Anita Ross"
       person_id: "5152"
+    - role: "Casting"
+      name: "Caro Jones"
+      person_id: "pbp-carojones"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Company Manager"
+      name: "Tom Domenici"
+      person_id: "105359"
+    - role: "Assistant Company Manager"
+      name: "Joka Kops"
+      person_id: "58996"
+    - role: "General Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Marketing"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Keyboard"
       performer: "Robert Berman"
@@ -1137,25 +1179,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Joka Kops |
 | Associate Producer | Celia Lipton Productions, Inc., David Young, Mark N Sirangelo, Norma Langworthy, PGI Entertainment Company |
-| Casting | Caro Jones, Pat McCorkle |
-| Company Manager | Tom Domenici |
 | Executive Producer | Tom Viertel |
-| General Manager | Ralph Roseman |
-| General Press Representative | Susan L Schulman |
-| Marketing | Aperture Public Relations |
 | Original Producer | The Theatre Guild |
 | Producer | David Merrick, Gordon Smith, Jonathan C. Herzog, Meredith Blair, Natalie Lloyd, Philip Langner, Robert Franz |
 | Tour Co-Producer | Bonnie Nelson Schwartz, Matt Garfield, Ron Kumin, Sonny Everett, Stevens Center of the North Carolina School of the Arts |
-| advertising | Inc. Serino Coyne |
-| casting | Pat McCorkle |
-| company manager | Tom Domenici |
 | executive producer | Thomas Viertel |
-| general manager | Ralph Roseman |
-| general press representative | Susan L Schulman |
-| marketing | Boneau  Bryan Brown |
 | producer | Gordon Smith |
 | producer (in association with) | Mark N Sirangelo |
 | producer (original producer) | Guild |
@@ -1164,9 +1193,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Joka Kops |
 | Assistant Stage Manager | Anita Ross |
+| Casting | Caro Jones, Pat McCorkle |
+| Company Manager | Tom Domenici |
+| General Manager | Ralph Roseman |
+| General Press Representative | Susan L Schulman |
+| Marketing | Aperture Public Relations |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Donald Christy |
+| advertising | Inc. Serino Coyne |
+| casting | Pat McCorkle |
+| company manager | Tom Domenici |
+| general manager | Ralph Roseman |
+| general press representative | Susan L Schulman |
+| marketing | Boneau  Bryan Brown |
 | production stage manager | Warren Crane |
 | stage manager | Anita Ross |
 

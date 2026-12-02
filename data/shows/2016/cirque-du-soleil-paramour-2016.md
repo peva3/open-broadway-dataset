@@ -648,6 +648,27 @@ people:
     - role: "props design"
       name: "Anne Sequin Poirier"
       person_id: "5910"
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "company manager"
+      name: "Michelle H Tamagawa"
+      person_id: "79422"
+    - role: "associate general manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "casting- new york"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Acrobatic Casting"
+      name: "Cirque du Soleil Casting"
+      person_id: "pbp-cirquedusoleilcasting"
+    - role: "Casting, New York"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting, New York"
+      name: "Cesar A. Rocha"
+      person_id: "pbp-cesararocha"
     - role: "Production Stage Manager"
       name: "Claudette Waddle"
       person_id: "pbp-claudettewaddle"
@@ -663,6 +684,27 @@ people:
     - role: "Production Props Supervisor"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "Kristina Heney"
+      person_id: "pbp-kristinaheney"
   orchestra:
     - instrument: "Keyboard/Guitar/Banjo/Saxophone"
       performer: "Seth Stachowski"
@@ -1190,30 +1232,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Acrobatic Casting | Cirque du Soleil Casting |
-| Advertising & Marketing | SpotCo |
-| Casting, New York | Cesar A. Rocha, Telsey + Company |
 | Executive Producer | Jayna Neagle |
-| General Manager | Bespoke Theatricals |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Kristina Heney |
-| Press Representative | Aaron Meier, Amy Kass, Chris Boneau |
 | Producer | Cirque Du Soleil Theatrical |
-| associate general manager | Nathan Gehan |
-| casting- new york | Telsey + Company |
-| company manager | Michelle H Tamagawa |
 | executive producer | Jayna Neagle |
-| general manager | Bespoke Theatricals |
 | producer | Cirque Du Soleil Theatrical |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Acrobatic Casting | Cirque du Soleil Casting |
+| Advertising & Marketing | SpotCo |
 | Assistant Stage Manager | Cody Renard Richard, Rachel Sterner |
+| Casting, New York | Cesar A. Rocha, Telsey + Company |
+| General Manager | Bespoke Theatricals |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Kristina Heney |
+| Press Representative | Aaron Meier, Amy Kass, Chris Boneau |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | Claudette Waddle |
 | Stage Manager | Timothy R Semon |
+| associate general manager | Nathan Gehan |
+| casting- new york | Telsey + Company |
+| company manager | Michelle H Tamagawa |
+| general manager | Bespoke Theatricals |
 | props design | Anne Sequin Poirier |
 
 ## Orchestra

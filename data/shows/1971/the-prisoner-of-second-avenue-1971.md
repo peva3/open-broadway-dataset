@@ -180,6 +180,21 @@ people:
       name: "Nancy Enterprises, Inc."
       person_id: "pbp-nancyenterprisesinc"
   crew:
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "press representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "company manager"
+      name: "James Turner"
+      person_id: "52235"
+    - role: "casting"
+      name: "Linda Otto"
+      person_id: "67805"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
     - role: "stage manager"
       name: "Wisner Washam"
       person_id: "112058"
@@ -189,6 +204,24 @@ people:
     - role: "Stage Manager"
       name: "Wisner Washam"
       person_id: "112058"
+    - role: "Casting"
+      name: "Linda Otto"
+      person_id: "67805"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "James Turner"
+      person_id: "52235"
+    - role: "Press Representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
     - role: "Stage Manager"
       name: "George Rondo"
       person_id: "39327"
@@ -452,25 +485,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, Matthew Serino |
-| Casting | Linda Otto |
-| Company Manager | James Turner |
-| General Manager | C Edwin Knill |
-| Press Representative | Cheryl Sue Dolby |
 | Producer | Arnold Saint Subber, Nancy Enterprises, Inc. |
-| advertising | Matthew Serino |
-| casting | Linda Otto |
-| company manager | James Turner |
-| general manager | C Edwin Knill |
-| press representative | Cheryl Sue Dolby |
 | producer | Subber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, Matthew Serino |
+| Casting | Linda Otto |
+| Company Manager | James Turner |
+| General Manager | C Edwin Knill |
+| Press Representative | Cheryl Sue Dolby |
 | Production Stage Manager | Tom Porter |
 | Stage Manager | George Rondo, Wisner Washam |
+| advertising | Matthew Serino |
+| casting | Linda Otto |
+| company manager | James Turner |
+| general manager | C Edwin Knill |
+| press representative | Cheryl Sue Dolby |
 | stage manager | Wisner Washam |
 
 ## Orchestra

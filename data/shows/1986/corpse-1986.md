@@ -155,9 +155,24 @@ people:
       name: "Robert Fox"
       person_id: "pbp-robertfox"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Brent Peek Productions"
+      person_id: "12762"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "company manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "casting"
+      name: "Myers  Teschner"
+      person_id: "83096"
     - role: "stage manager"
       name: "R Nelson Barbee"
       person_id: "90726"
@@ -167,6 +182,21 @@ people:
     - role: "Stage Manager"
       name: "R Nelson Barbee"
       person_id: "90726"
+    - role: "Casting"
+      name: "Myers  Teschner"
+      person_id: "83096"
+    - role: "General Manager"
+      name: "Brent Peek Productions"
+      person_id: "12762"
+    - role: "Company Manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -415,24 +445,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Myers  Teschner |
-| Company Manager | Marshall B Purdy |
-| General Manager | Brent Peek Productions |
-| General Press Representative | Max Eisen |
 | Producer | Gary Leaverton, Martin Markinson, Robert Fox |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Myers  Teschner |
-| company manager | Marshall B Purdy |
-| general manager | Brent Peek Productions |
-| general press representative | Max Eisen |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Myers  Teschner |
+| Company Manager | Marshall B Purdy |
+| General Manager | Brent Peek Productions |
+| General Press Representative | Max Eisen |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | R Nelson Barbee |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Myers  Teschner |
+| company manager | Marshall B Purdy |
+| general manager | Brent Peek Productions |
+| general press representative | Max Eisen |
 | production stage manager | Franklin Keysar |
 | stage manager | R Nelson Barbee |
 

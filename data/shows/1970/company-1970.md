@@ -584,21 +584,63 @@ people:
     - role: "production stage manager"
       name: "Ben Strobach"
       person_id: "9311"
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
     - role: "stage manager"
       name: "Fritz Holt"
       person_id: "37199"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "company manager"
+      name: "John Caruso"
+      person_id: "57095"
+    - role: "press representative"
+      name: "Sadie Stein"
+      person_id: "97797"
     - role: "Production Stage Manager"
       name: "James Bronson"
       person_id: "51256"
     - role: "Stage Manager"
       name: "Fritz Holt"
       person_id: "37199"
+    - role: "Casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Company Manager"
+      name: "John Caruso"
+      person_id: "57095"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Press Representative"
+      name: "Meg Gordean"
+      person_id: "77942"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "Production Stage Manager"
       name: "Ben Strobach"
       person_id: "9311"
     - role: "Stage Manager"
       name: "Bob Burland"
       person_id: "11950"
+    - role: "Press Representative"
+      name: "Stanley F Kamkinsky"
+      person_id: "100866"
+    - role: "Press Representative"
+      name: "Sadie Stein"
+      person_id: "97797"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1188,17 +1230,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Casting | Joanna Merlin |
-| Company Manager | John Caruso |
-| General Manager | Carl Fisher |
-| Press Representative | Mary Bryant, Meg Gordean, Sadie Stein, Stanley F Kamkinsky, Susan L Schulman |
 | Producer | Harold Prince |
-| advertising | Ingram Ash |
-| casting | Joanna Merlin |
-| company manager | John Caruso |
-| general manager | Carl Fisher |
-| press representative | Sadie Stein |
 | producer | Harold Prince |
 | producer (in association with) | Ruth Mitchell |
 
@@ -1206,8 +1238,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Joanna Merlin |
+| Company Manager | John Caruso |
+| General Manager | Carl Fisher |
+| Press Representative | Mary Bryant, Meg Gordean, Sadie Stein, Stanley F Kamkinsky, Susan L Schulman |
 | Production Stage Manager | Ben Strobach, James Bronson |
 | Stage Manager | Bob Burland, Fritz Holt |
+| advertising | Ingram Ash |
+| casting | Joanna Merlin |
+| company manager | John Caruso |
+| general manager | Carl Fisher |
+| press representative | Sadie Stein |
 | production stage manager | Ben Strobach |
 | stage manager | Fritz Holt |
 

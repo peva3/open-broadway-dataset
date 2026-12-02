@@ -143,6 +143,9 @@ people:
       name: "George Kondolf"
       person_id: "38976"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
     - role: "production stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
@@ -155,6 +158,9 @@ people:
     - role: "Stage Manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -297,17 +303,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bernard Simon |
 | Producer | George Kondolf, The Theatre Guild |
-| press representative | Bernard Simon |
 | producer | George Kondolf |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bernard Simon |
 | Production Stage Manager | Karl Nielsen |
 | Stage Manager | Marnel Sumner |
+| press representative | Bernard Simon |
 | production stage manager | Karl Nielsen |
 | stage manager | Marnel Sumner |
 

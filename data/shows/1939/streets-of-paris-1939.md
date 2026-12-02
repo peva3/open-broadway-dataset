@@ -846,9 +846,18 @@ people:
     - role: "stage manager"
       name: "Archie Thomson"
       person_id: "6488"
+    - role: "general press representative"
+      name: "C P Greneker"
+      person_id: "13812"
+    - role: "company manager"
+      name: "David Finestone"
+      person_id: "21732"
     - role: "assistant stage manager"
       name: "Morry Efron"
       person_id: "81900"
+    - role: "press representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
     - role: "Stage Manager"
       name: "Archie Thomson"
       person_id: "6488"
@@ -858,6 +867,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jack Bell"
       person_id: "pbp-jackbell"
+    - role: "Company Manager"
+      name: "David Finestone"
+      person_id: "21732"
+    - role: "General Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
+    - role: "Press Representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1096,13 +1114,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | David Finestone |
-| General Press Representative | CP Greneker |
-| Press Representative | Reuben Rabinovitch |
 | Producer | Messrs Shubert |
-| company manager | David Finestone |
-| general press representative | C P Greneker |
-| press representative | Reuben Rabinovitch |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Olsen  Johnson |
 
@@ -1111,8 +1123,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jack Bell, Morry Efron |
+| Company Manager | David Finestone |
+| General Press Representative | CP Greneker |
+| Press Representative | Reuben Rabinovitch |
 | Stage Manager | Archie Thomson |
 | assistant stage manager | Morry Efron |
+| company manager | David Finestone |
+| general press representative | C P Greneker |
+| press representative | Reuben Rabinovitch |
 | stage manager | Archie Thomson |
 
 ## Orchestra

@@ -261,18 +261,72 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "company manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
     - role: "production stage manager"
       name: "Jimmie Lee Smith"
       person_id: "55618"
     - role: "stage manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "press representative"
+      name: "OM Co"
+      person_id: "85590"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "marketing"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Jimmie Lee Smith"
       person_id: "55618"
     - role: "Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Philip Carrubba"
+      person_id: "89683"
+    - role: "Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Press Representative"
+      name: "Sam Corbett"
+      person_id: "pbp-samcorbett"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Company Manager"
+      name: "Bruce Kagel"
+      person_id: "13194"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -539,22 +593,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Patrick Daly |
-| Casting | Jim Carnahan |
-| Company Manager | Brig Berney, Bruce Kagel |
-| General Manager | RichardsCliman Inc |
-| Marketing | SpotCo |
-| Press Representative | Andy Snyder, DKC/O&amp;M, Molly Barnett, Philip Carrubba, Rick Miramontez, Sam Corbett |
 | Producer | ATG Entertainment, Alhadeff Productions, B Square + 4 Productions, Blumenthal Performing Arts, Broadway+Across+America, Carl Moellenberg, Deborah Barrera, Jacki Barlia Florin, Jean Doumanian, Lauren Doll, Marla Rubin, Max Cooper, Raise the Roof 7, Ronnie Planalp, Sonia Friedman Productions, Ted Snowdon, Wendy Federman |
 | Producer, ATG | Tali Pelman |
 | associate producer | Patrick Daly |
-| casting | Jim Carnahan C.S.A. |
-| company manager | Brig Berney |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| marketing | Inc. Spotco |
-| press representative | OM Co |
 | producer | Ted Snowdon |
 | producer (in association with) | Scott Delman |
 
@@ -562,8 +604,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jim Carnahan |
+| Company Manager | Brig Berney, Bruce Kagel |
+| General Manager | RichardsCliman Inc |
+| Marketing | SpotCo |
+| Press Representative | Andy Snyder, DKC/O&amp;M, Molly Barnett, Philip Carrubba, Rick Miramontez, Sam Corbett |
 | Production Stage Manager | Jimmie Lee Smith |
 | Stage Manager | Kenneth J McGee |
+| casting | Jim Carnahan C.S.A. |
+| company manager | Brig Berney |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| marketing | Inc. Spotco |
+| press representative | OM Co |
 | production manager | Aurora Productions |
 | production stage manager | Jimmie Lee Smith |
 | stage manager | Kenneth J McGee |

@@ -643,15 +643,39 @@ people:
       name: "Harvey Weinstein"
       person_id: "44605"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "associate company manager"
+      name: "Janice Jacobson"
+      person_id: "52988"
     - role: "assistant stage manager"
       name: "Jason Trubitt"
       person_id: "53204"
     - role: "production stage manager"
       name: "Kristen Harris"
       person_id: "64135"
+    - role: "company manager"
+      name: "Leslie A Glassburn"
+      person_id: "66634"
     - role: "stage manager"
       name: "Michael John Egan"
       person_id: "78817"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -661,6 +685,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Trubitt"
       person_id: "53204"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "General Manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "Company Manager"
+      name: "LA Glassburn"
+      person_id: "64413"
+    - role: "Associate Company Manager"
+      name: "Janice Jacobson"
+      person_id: "52988"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Associate"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Keyboard"
       performer: "James Sampliner"
@@ -1160,7 +1217,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edgar Bronfman Jr., Harvey Weinstein, James Walsh, RKO Stage, Ted Hartley, Weissberger Theater Group |
+| producer | Harvey Weinstein |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
+| Assistant Stage Manager | Jason Trubitt |
 | Associate Company Manager | Janice Jacobson |
 | Casting | Bernard Telsey |
 | Company Manager | LA Glassburn |
@@ -1169,8 +1234,10 @@ No guest appearances recorded.
 | Marketing | TMG - The Marketing Group |
 | Press Associate | Amy Jacobs, Juliana Hannett |
 | Press Representative | Adrian Bryan Brown |
-| Producer | Edgar Bronfman Jr., Harvey Weinstein, James Walsh, RKO Stage, Ted Hartley, Weissberger Theater Group |
+| Production Stage Manager | Kristen Harris |
+| Stage Manager | Michael John Egan |
 | advertising | Inc. Spotco |
+| assistant stage manager | Jason Trubitt |
 | associate company manager | Janice Jacobson |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Leslie A Glassburn |
@@ -1178,16 +1245,6 @@ No guest appearances recorded.
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Amy Jacobs |
 | press representative | Boneau  Bryan Brown |
-| producer | Harvey Weinstein |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Jason Trubitt |
-| Production Stage Manager | Kristen Harris |
-| Stage Manager | Michael John Egan |
-| assistant stage manager | Jason Trubitt |
 | production stage manager | Kristen Harris |
 | stage manager | Michael John Egan |
 

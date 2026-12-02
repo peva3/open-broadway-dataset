@@ -629,6 +629,15 @@ people:
       name: "David Miller"
       person_id: "22066"
   crew:
+    - role: "Casting"
+      name: "StewartWhitley"
+      person_id: "101770"
+    - role: "Casting"
+      name: "Duncan Stewart"
+      person_id: "25939"
+    - role: "Casting"
+      name: "Benton Whitley"
+      person_id: "9517"
     - role: "Production Manager"
       name: "Tinc Productions"
       person_id: "pbp-tincproductions"
@@ -644,6 +653,30 @@ people:
     - role: "Production Props"
       name: "Shawn Riley-Rau"
       person_id: "pbp-shawnrileyrau"
+    - role: "General Manager"
+      name: "Jeffrey Chrzczon"
+      person_id: "54282"
+    - role: "General Press Representative"
+      name: "The Press Room"
+      person_id: "pbp-thepressroom"
+    - role: "Press Representative"
+      name: "Nina Ward"
+      person_id: "pbp-ninaward"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Assistant Stage Manager"
       name: "Ron Vodicka"
       person_id: "95704"
@@ -656,6 +689,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Dana Williams"
       person_id: "20823"
+    - role: "Company Manager"
+      name: "Walter Milani"
+      person_id: "pbp-waltermilani"
   orchestra:
     - instrument: "Acoustic Guitar"
       performer: "Kevin Ramessar"
@@ -1650,21 +1686,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Anne Allan |
-| Casting | Benton Whitley, Duncan Stewart, StewartWhitley |
 | Co-Producer | Amabel James, Arthur M. Kraus, Berkeley Repertory Theatre, Bernard Abrams, Brian Luborsky, Broadway &amp; Beyond Theatricals, David Miller, Dennis Mehiel, Gilbert &amp; Elisa Palter, Haffner-Wright Theatricals, Henry R. Muñoz, III &amp; Kyle Ferari Muñoz, Hunter &amp; Mariana Milborne, James Scrivanich, Jeffrey A. Sine, Jeremiah J Harris, Joe Crowley, Joseph Coffey, Len Blavatnik, Louise H. &amp; John G. Beard, Mark W. Everson, Matthew C. Blank, Peter LeDonne, RSR Finance, LLC, Richard Stursberg, Rick Chad, Robert Wolf, Sanjay Govil, Sheila C. Johnson, Terry Schnuck, The Shubert Organization, Urban One, Inc., Walter Swett, Zachary Florence |
-| Company Manager | Walter Milani |
-| General Manager | Jeffrey Chrzczon |
-| General Press Representative | The Press Room |
-| Press Representative | Jim Byk, Juliana Hannett, Kelly Guiod, Nina Ward, Shane Marshall Brown |
 | Producer | Garth Drabinsky |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Christopher Kee Anaya-Gorman, Dana Williams, Ron Vodicka |
+| Casting | Benton Whitley, Duncan Stewart, StewartWhitley |
+| Company Manager | Walter Milani |
+| General Manager | Jeffrey Chrzczon |
+| General Press Representative | The Press Room |
+| Press Representative | Jim Byk, Juliana Hannett, Kelly Guiod, Nina Ward, Shane Marshall Brown |
 | Production Manager | Tinc Productions |
 | Production Props | Shawn Riley-Rau |
 | Production Stage Manager | Karyn Meek, Ron Vodicka |

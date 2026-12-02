@@ -258,6 +258,9 @@ people:
       name: "James L Nederlander"
       person_id: "51770"
   crew:
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
     - role: "stage manager"
       name: "Bernita Robinson"
       person_id: "9805"
@@ -267,12 +270,69 @@ people:
     - role: "production stage manager"
       name: "Bruce A Hoover"
       person_id: "13111"
+    - role: "casting"
+      name: "Maggie Lunn"
+      person_id: "71638"
+    - role: "company manager"
+      name: "Mary Miller"
+      person_id: "76119"
+    - role: "general manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "casting (us)"
+      name: "Stuart Howard"
+      person_id: "101838"
     - role: "Production Stage Manager"
       name: "Bruce A Hoover"
       person_id: "13111"
     - role: "Stage Manager"
       name: "Bernita Robinson"
       person_id: "9805"
+    - role: "Casting"
+      name: "Maggie Lunn"
+      person_id: "71638"
+    - role: "American Casting"
+      name: "Stuart Howard Associates Ltd."
+      person_id: "pbp-stuarthowardassociatesltd"
+    - role: "American Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "American Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "American Casting"
+      name: "Paul Hardt"
+      person_id: "pbp-paulhardt"
+    - role: "Casting Consultant"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "General Manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "Company Manager"
+      name: "Mary Miller"
+      person_id: "76119"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "General Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "General Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "General Press Representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "General Press Representative"
+      name: "Michelle Bergmann"
+      person_id: "pbp-michellebergmann"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -568,6 +628,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ben Sprecher, Elliot Martin, Ian Osborne, James L Nederlander, Louise Forlenza, Max Cooper, Max Weitzenhoffer, Nica Burns, Spring Sirkin, The Old Vic Theatre, Thomas S. Perakos, Wendy Federman |
+| producer | Max Weitzenhoffer |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
 | American Casting | Amy Schecter, Paul Hardt, Stuart Howard, Stuart Howard Associates Ltd. |
 | Casting | Maggie Lunn |
@@ -575,21 +642,14 @@ No guest appearances recorded.
 | Company Manager | Mary Miller |
 | General Manager | Peter Bogyo |
 | General Press Representative | Barlow Hartman, Dennis Crowley, John Barlow, Michael Hartman, Michelle Bergmann |
-| Producer | Ben Sprecher, Elliot Martin, Ian Osborne, James L Nederlander, Louise Forlenza, Max Cooper, Max Weitzenhoffer, Nica Burns, Spring Sirkin, The Old Vic Theatre, Thomas S. Perakos, Wendy Federman |
+| Production Stage Manager | Bruce A Hoover |
+| Stage Manager | Bernita Robinson |
 | advertising | Inc. Spotco |
 | casting | Maggie Lunn |
 | casting (us) | Stuart Howard |
 | company manager | Mary Miller |
 | general manager | Peter Bogyo |
 | press representative | Barlow Hartman Public Relations |
-| producer | Max Weitzenhoffer |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Bruce A Hoover |
-| Stage Manager | Bernita Robinson |
 | production manager | Brian Lynch |
 | production stage manager | Bruce A Hoover |
 | stage manager | Bernita Robinson |

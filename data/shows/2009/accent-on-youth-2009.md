@@ -343,15 +343,27 @@ people:
       name: "Debbie Bisno"
       person_id: "22628"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "mtc general manager"
+      name: "Florie Seery"
+      person_id: "34349"
     - role: "production manager"
       name: "Kurt Gardner"
       person_id: "64216"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
     - role: "Production Manager"
       name: "Kurt Gardner"
       person_id: "64216"
@@ -364,6 +376,30 @@ people:
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Company Manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Assistant Production Manager"
       name: "Kelsey Martinez"
       person_id: "pbp-kelseymartinez"
@@ -613,18 +649,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | Lindsey Sag |
-| Company Manager | Seth Shepsle |
 | Executive Producer | Barry Grove |
-| General Manager | Florie Seery |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver |
 | Producer | Daryl Roth, Debbie Bisno, Manhattan+Theatre+Club, Ostar Productions, Rebecca Gold |
-| advertising | Inc. Spotco |
-| company manager | Seth Shepsle |
-| mtc general manager | Florie Seery |
-| press representative | Boneau  Bryan Brown |
 | producer | Debbie Bisno |
 | producer (by special arrangement) | Daryl Roth |
 
@@ -632,11 +658,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Production Manager | Kelsey Martinez |
+| Associate General Manager | Lindsey Sag |
 | Associate Production Manager | Philip Naudé |
+| Company Manager | Seth Shepsle |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver |
 | Production Manager | Kurt Gardner |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
+| advertising | Inc. Spotco |
+| company manager | Seth Shepsle |
+| mtc general manager | Florie Seery |
+| press representative | Boneau  Bryan Brown |
 | production manager | Kurt Gardner |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |

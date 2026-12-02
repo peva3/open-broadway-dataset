@@ -221,6 +221,21 @@ people:
       name: "Kenneth D Laub"
       person_id: "63322"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "casting"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
+    - role: "company manager"
+      name: "James G Mennen"
+      person_id: "51535"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
@@ -236,6 +251,21 @@ people:
     - role: "Stage Manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Casting"
+      name: "Feuer &amp; Ritzer"
+      person_id: "pbp-feuerampritzer"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "James Mennen"
+      person_id: "51914"
+    - role: "General Press Representative"
+      name: "Solters &amp; Roskin, Inc."
+      person_id: "pbp-soltersamproskininc"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -381,17 +411,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Feuer &amp; Ritzer |
-| Company Manager | James Mennen |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Solters &amp; Roskin, Inc. |
 | Producer | Irwin Meyer, Kenneth D Laub, Stephen R. Friedman |
-| advertising | Ash  LeDonne |
-| casting | Feuer  Ritzer |
-| company manager | James G Mennen |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Irwin Meyer |
 | producer (in association with) | Jerold H Rubenstein |
 
@@ -399,8 +419,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Feuer &amp; Ritzer |
+| Company Manager | James Mennen |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Fred Chalfy, Jim Woolley |
+| advertising | Ash  LeDonne |
+| casting | Feuer  Ritzer |
+| company manager | James G Mennen |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
 

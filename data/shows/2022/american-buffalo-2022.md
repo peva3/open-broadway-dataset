@@ -232,6 +232,15 @@ people:
       name: "Dan Radford"
       person_id: "pbp-danradford"
   crew:
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "Casting"
+      name: "Karyn Casl"
+      person_id: "pbp-karyncasl"
     - role: "Production Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
@@ -241,6 +250,39 @@ people:
     - role: "Production Properties Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "General Manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "Company Manager"
+      name: "Joel Glassman"
+      person_id: "pbp-joelglassman"
+    - role: "Assistant Company Manager"
+      name: "Justin Santory"
+      person_id: "pbp-justinsantory"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Alex Seeley"
+      person_id: "pbp-alexseeley"
+    - role: "Press Representative"
+      name: "Nicolette Carcaldi"
+      person_id: "pbp-nicolettecarcaldi"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "General Manager, Circle in the Square"
+      name: "Susan Frankel"
+      person_id: "pbp-susanfrankel"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -577,9 +619,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Dan Radford |
+| Producer | ATG Entertainment, Alexander "Sandy" Marshall, Arthur Kern, Brad Blume, Brian Anthony Moreland, Caiola Productions, Chris and Ashlee Clarke, Diego Kolankowsky, GFOUR Productions, Gemini Theatrical Investors LLC, Jacob Soroken Porter, Jeffrey Richards, Jeremiah J. Harris &amp; Darren P. Deverna, Joanna Carson, Kathleen K Johnson, Morwin Schmookler, Patrick Myles/David Luff, Patty Baker/Good Productions, Spencer B. Ross, Stephanie P McClelland, Steve Traxler, Steve and Jacob Levy, Suna Said Maslin, Ted &amp; Richard Liebowtiz/Cue to Cue Productions, The Shubert Organization, Van Kaplan, Willette Murphy Klausner |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | AKA |
 | Assistant Company Manager | Justin Santory |
-| Associate Producer | Dan Radford |
+| Assistant Stage Manager | Norman Anthony Small |
 | Casting | Karyn Casl, Telsey + Company, William Cantler |
 | Company Manager | Joel Glassman |
 | Digital Marketing | Situation Interactive |
@@ -587,13 +636,6 @@ No music credits recorded.
 | General Manager, Circle in the Square | Susan Frankel |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alana Karpoff, Alex Seeley, Matt Polk, Nicolette Carcaldi |
-| Producer | ATG Entertainment, Alexander "Sandy" Marshall, Arthur Kern, Brad Blume, Brian Anthony Moreland, Caiola Productions, Chris and Ashlee Clarke, Diego Kolankowsky, GFOUR Productions, Gemini Theatrical Investors LLC, Jacob Soroken Porter, Jeffrey Richards, Jeremiah J. Harris &amp; Darren P. Deverna, Joanna Carson, Kathleen K Johnson, Morwin Schmookler, Patrick Myles/David Luff, Patty Baker/Good Productions, Spencer B. Ross, Stephanie P McClelland, Steve Traxler, Steve and Jacob Levy, Suna Said Maslin, Ted &amp; Richard Liebowtiz/Cue to Cue Productions, The Shubert Organization, Van Kaplan, Willette Murphy Klausner |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Norman Anthony Small |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Jill Cordle |
 

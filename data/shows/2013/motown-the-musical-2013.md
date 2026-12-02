@@ -645,18 +645,42 @@ people:
       name: "Doug Morris"
       person_id: "25600"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "casting"
+      name: "Bethany Knox C.S.A."
+      person_id: "10360"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "assistant stage manager"
       name: "Cody Renard Richard"
       person_id: "19253"
     - role: "production manager"
       name: "David Benken"
       person_id: "21536"
+    - role: "associate general manager"
+      name: "\"ii\" David Roth"
+      person_id: "22219"
     - role: "production stage manager"
       name: "Julia P Jones"
       person_id: "61008"
+    - role: "marketing outreach"
+      name: "Marcia Pendelton"
+      person_id: "72182"
     - role: "stage manager"
       name: "Matthew Lacey"
       person_id: "76722"
+    - role: "associate company manager"
+      name: "Michelle H Tamagawa"
+      person_id: "79422"
+    - role: "company manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "marketing"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Julia P Jones"
       person_id: "61008"
@@ -669,6 +693,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cody Renard Richard"
       person_id: "19253"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Bethany Knox"
+      person_id: "10359"
+    - role: "Associate General Manager"
+      name: "David Roth"
+      person_id: "pbp-davidroth"
+    - role: "Company Manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "Associate Company Manager"
+      name: "Michelle Tamagawa"
+      person_id: "pbp-michelletamagawa"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Press Representative"
+      name: "Michael Strassheim"
+      person_id: "pbp-michaelstrassheim"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing Outreach"
+      name: "Walk Tall Girl Productions"
+      person_id: "108793"
+    - role: "Marketing Outreach"
+      name: "Marcia Pendelton"
+      person_id: "72182"
     - role: "Production Stage Manager"
       name: "Mary Macleod"
       person_id: "76042"
@@ -678,6 +738,18 @@ people:
     - role: "Stage Manager"
       name: "Joe Bowerman"
       person_id: "56246"
+    - role: "Associate General Manager"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "Company Manager"
+      name: "Michelle Tamagawa"
+      person_id: "pbp-michelletamagawa"
+    - role: "Company Manager"
+      name: "Megan Curren"
+      person_id: "77954"
+    - role: "Assistant Company Manager"
+      name: "Johnny Lloyd"
+      person_id: "pbp-johnnylloyd"
   orchestra:
     - instrument: "keyboard 2"
       performer: "Alvin Hough"
@@ -1882,36 +1954,36 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Assistant Company Manager | Johnny Lloyd |
-| Associate Company Manager | Michelle Tamagawa |
-| Associate General Manager | David Roth, Nathan Gehan |
-| Casting | Bethany Knox, Telsey + Company |
-| Company Manager | Megan Curren, Michelle Tamagawa, Nathan Gehan |
 | Executive Producer | Nina Lannan |
-| General Press Representative | Aperture Public Relations |
-| Marketing Outreach | Marcia Pendelton, Walk Tall Girl Productions |
-| Press Representative | Adrian Bryan Brown, Joe Perrotta, Michael Strassheim |
 | Producer | Berry Gordy, Doug Morris, Kevin McCollum |
-| associate company manager | Michelle H Tamagawa |
-| associate general manager | "ii" David Roth |
-| casting | Bethany Knox C.S.A. |
-| company manager | Nathan Gehan |
 | executive producer | Nina Lannan |
-| general manager | Bespoke Theatricals |
-| marketing | Inc. Spotco |
-| marketing outreach | Marcia Pendelton |
-| press representative | Boneau  Bryan Brown |
 | producer | Doug Morris |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | Johnny Lloyd |
 | Assistant Stage Manager | Amber Dickerson, Cody Renard Richard, Mary Macleod |
+| Associate Company Manager | Michelle Tamagawa |
+| Associate General Manager | David Roth, Nathan Gehan |
+| Casting | Bethany Knox, Telsey + Company |
+| Company Manager | Megan Curren, Michelle Tamagawa, Nathan Gehan |
+| General Press Representative | Aperture Public Relations |
+| Marketing Outreach | Marcia Pendelton, Walk Tall Girl Productions |
+| Press Representative | Adrian Bryan Brown, Joe Perrotta, Michael Strassheim |
 | Production Stage Manager | Julia P Jones, Mary Macleod |
 | Stage Manager | Joe Bowerman, Matthew Lacey |
 | assistant stage manager | Cody Renard Richard |
+| associate company manager | Michelle H Tamagawa |
+| associate general manager | "ii" David Roth |
+| casting | Bethany Knox C.S.A. |
+| company manager | Nathan Gehan |
+| general manager | Bespoke Theatricals |
+| marketing | Inc. Spotco |
+| marketing outreach | Marcia Pendelton |
+| press representative | Boneau  Bryan Brown |
 | production manager | David Benken |
 | production stage manager | Julia P Jones |
 | stage manager | Matthew Lacey |

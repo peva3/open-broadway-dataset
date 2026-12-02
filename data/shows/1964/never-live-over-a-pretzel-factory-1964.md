@@ -241,6 +241,9 @@ people:
     - role: "production stage manager"
       name: "Burry Fredrik"
       person_id: "13535"
+    - role: "press representative"
+      name: "Lawrence Witchel"
+      person_id: "65410"
     - role: "stage manager"
       name: "Robert Getz"
       person_id: "94147"
@@ -250,6 +253,15 @@ people:
     - role: "Stage Manager"
       name: "Robert Getz"
       person_id: "94147"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Lawrence Witchel"
+      person_id: "65410"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -429,17 +441,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Lipsky, Lawrence Witchel, Ted Goldsmith |
 | Producer | Albert Marre, Buff Cobb, Paul Vroom |
-| press representative | Lawrence Witchel |
 | producer | Paul Vroom |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Lipsky, Lawrence Witchel, Ted Goldsmith |
 | Production Stage Manager | Burry Fredrik |
 | Stage Manager | Robert Getz |
+| press representative | Lawrence Witchel |
 | production stage manager | Burry Fredrik |
 | stage manager | Robert Getz |
 

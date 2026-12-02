@@ -134,18 +134,42 @@ people:
       name: "Edward L Schuman"
       person_id: "28056"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Inc. Attisano Levine"
+      person_id: "7556"
     - role: "production stage manager"
       name: "Bruce Hoover"
       person_id: "13186"
+    - role: "press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
     - role: "stage manager"
       name: "Judith Binus"
       person_id: "60673"
+    - role: "associate general manager"
+      name: "Karen Leahy"
+      person_id: "61804"
     - role: "Production Stage Manager"
       name: "Bruce A Hoover"
       person_id: "13111"
     - role: "Stage Manager"
       name: "Judith Binus"
       person_id: "60673"
+    - role: "General Manager"
+      name: "Waissman and Buckley Associates"
+      person_id: "pbp-waissmanandbuckleyassociates"
+    - role: "Associate General Manager"
+      name: "Karen Leahy"
+      person_id: "61804"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Attisano Levine, Inc."
+      person_id: "pbp-attisanolevineinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -312,15 +336,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Attisano Levine, Inc. |
-| Associate General Manager | Karen Leahy |
-| General Manager | Waissman and Buckley Associates |
-| Press Representative | Jeffrey Richards Associates |
 | Producer | Edward L Schuman, Jane Harmon, Kenneth Waissman, Nina Keneally, Robert A Buckley |
-| advertising | Inc. Attisano Levine |
-| associate general manager | Karen Leahy |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Jeffrey Richards Associates |
 | producer | Kenneth Waissman |
 | producer (in association with) | Paul Simon |
 
@@ -328,8 +344,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| Associate General Manager | Karen Leahy |
+| General Manager | Waissman and Buckley Associates |
+| Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Bruce A Hoover |
 | Stage Manager | Judith Binus |
+| advertising | Inc. Attisano Levine |
+| associate general manager | Karen Leahy |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Jeffrey Richards Associates |
 | production stage manager | Bruce Hoover |
 | stage manager | Judith Binus |
 

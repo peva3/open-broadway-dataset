@@ -122,9 +122,18 @@ people:
       name: "Ethel Reiner"
       person_id: "32170"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "assistant stage manager"
       name: "Frank J Perry"
       person_id: "35602"
+    - role: "company manager"
+      name: "Joseph Moss"
+      person_id: "59869"
+    - role: "general manager"
+      name: "Thomas Hammond"
+      person_id: "104516"
     - role: "stage manager"
       name: "William Watts"
       person_id: "111685"
@@ -134,6 +143,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frank J Perry"
       person_id: "35602"
+    - role: "General Manager"
+      name: "Thomas Hammond"
+      person_id: "104516"
+    - role: "Company Manager"
+      name: "Joseph Moss"
+      person_id: "59869"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -264,13 +282,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Joseph Moss |
-| General Manager | Thomas Hammond |
-| Press Representative | Ben Washer |
 | Producer | Ethel Reiner |
-| company manager | Joseph Moss |
-| general manager | Thomas Hammond |
-| press representative | Ben Washer |
 | producer | Ethel Linder Reiner |
 | producer (in association with) | Hope Abelson |
 
@@ -279,8 +291,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Frank J Perry |
+| Company Manager | Joseph Moss |
+| General Manager | Thomas Hammond |
+| Press Representative | Ben Washer |
 | Stage Manager | William Watts |
 | assistant stage manager | Frank J Perry |
+| company manager | Joseph Moss |
+| general manager | Thomas Hammond |
+| press representative | Ben Washer |
 | stage manager | William Watts |
 
 ## Orchestra

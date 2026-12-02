@@ -103,6 +103,9 @@ people:
     - role: "production stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -112,6 +115,12 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -238,17 +247,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Ben Edwards, Elaine Perry |
-| press representative | Sol Jacobson |
 | producer | Elaine Perry |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | John Drew Devereaux |
 | Stage Manager | Wayne Carson |
+| press representative | Sol Jacobson |
 | production stage manager | John Drew Devereaux |
 | stage manager | Wayne Carson |
 

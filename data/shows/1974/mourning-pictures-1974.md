@@ -188,6 +188,15 @@ people:
     - role: "Stage Manager"
       name: "Duane F Mazey"
       person_id: "25862"
+    - role: "General Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "General Press Representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "General Press Representative"
+      name: "Elizabeth Rodman"
+      person_id: "29734"
   orchestra:
     - instrument: "Electric and acoustic piano"
       performer: "Amy Rubin"
@@ -339,7 +348,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Elizabeth Rodman, Harriett Trachtenberg, The Merlin Group, Ltd. |
 | Producer | Lenox Arts Center, Samuel H Schwartz |
 | producer | Samuel H Schwartz |
 
@@ -347,6 +355,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Elizabeth Rodman, Harriett Trachtenberg, The Merlin Group, Ltd. |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Duane F Mazey |
 | production stage manager | Frank Marino |

@@ -676,6 +676,9 @@ people:
       name: "Adrienne Arsht"
       person_id: "pbp-adriennearsht"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -688,6 +691,33 @@ people:
     - role: "Second Assistant Stage Manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "Casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
+    - role: "Company Manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "Assistant Company Manager"
+      name: "Michael Altbaum"
+      person_id: "78412"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Michael Strassheim"
+      person_id: "pbp-michaelstrassheim"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Keyboard"
       performer: "Marvin Laird"
@@ -1580,26 +1610,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Michael Altbaum |
-| Casting | Laura Stanczyk |
-| Company Manager | Kimberly Kelley |
 | Executive Producer | Allan Williams |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Type A Marketing |
-| Press Representative | Adrian Bryan Brown, Heath Schwartz, Michael Strassheim |
 | Producer | Adrienne Arsht, Nederlander Presentations Inc, The John F. Kennedy Center for the Performing Arts |
-| press representative | Boneau  Bryan Brown |
 | producer | Inc. Nederlander Presentations |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Michael Altbaum |
+| Casting | Laura Stanczyk |
+| Company Manager | Kimberly Kelley |
 | First Assistant Stage Manager | Laurie Goldfeder |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Type A Marketing |
+| Press Representative | Adrian Bryan Brown, Heath Schwartz, Michael Strassheim |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Arthur Gaffin |
 | Second Assistant Stage Manager | Jamie Greathouse |
+| press representative | Boneau  Bryan Brown |
 
 ## Orchestra
 

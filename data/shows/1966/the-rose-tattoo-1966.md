@@ -256,12 +256,21 @@ people:
       name: "New York City Center Drama Company"
       person_id: "pbp-newyorkcitycenterdramacompany"
   crew:
+    - role: "press representative"
+      name: "Artie Solomon"
+      person_id: "7427"
     - role: "stage manager"
       name: "Ray Laine"
       person_id: "91560"
     - role: "Stage Manager"
       name: "Ray Laine"
       person_id: "91560"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Arthur Solomon"
+      person_id: "7311"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -437,16 +446,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Arthur Cantor, Arthur Solomon |
 | Producer | New York City Center Drama Company |
-| press representative | Artie Solomon |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Arthur Cantor, Arthur Solomon |
 | Stage Manager | Ray Laine |
+| press representative | Artie Solomon |
 | stage manager | Ray Laine |
 
 ## Orchestra

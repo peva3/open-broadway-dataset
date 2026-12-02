@@ -763,6 +763,21 @@ people:
       name: "Alecia Parker"
       person_id: "2406"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "BJ Holt"
+      person_id: "8000"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Eduardo Castro"
+      person_id: "27618"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "production stage manager"
       name: "Thomas J Gates"
       person_id: "104552"
@@ -772,6 +787,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Becky Fleming"
       person_id: "8976"
+    - role: "Casting"
+      name: "Patrick Goodwin"
+      person_id: "87184"
+    - role: "General Manager"
+      name: "BJ Holt"
+      person_id: "8000"
+    - role: "Associate General Manager"
+      name: "Amanda Murray"
+      person_id: "pbp-amandamurray"
+    - role: "Company Manager"
+      name: "Eduardo Castro"
+      person_id: "27618"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Interactive Marketing"
+      name: "ARTHOUSE"
+      person_id: "pbp-arthouse"
     - role: "Production Stage Manager"
       name: "Becky Fleming"
       person_id: "8976"
@@ -787,6 +832,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marian DeWitt"
       person_id: "pbp-mariandewitt"
+    - role: "Company Manager"
+      name: "Marion Taylor"
+      person_id: "74219"
+    - role: "Company Manager"
+      name: "Kelly Ann Gray"
+      person_id: "pbp-kellyanngray"
+    - role: "Company Manager"
+      name: "Katie Pope"
+      person_id: "62773"
+    - role: "Company Manager"
+      name: "Dave Harris"
+      person_id: "21407"
+    - role: "Press Representative"
+      name: "Lana Picciano"
+      person_id: "pbp-lanapicciano"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
   orchestra:
     - instrument: "Piano"
       performer: "Nadia DiGiallonardo"
@@ -2559,33 +2622,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM, SpotCo |
-| Associate General Manager | Amanda Murray |
 | Associate Producer | Brett England, Daniel M Posener |
-| Casting | Patrick Goodwin |
-| Company Manager | Dave Harris, Eduardo Castro, Katie Pope, Kelly Ann Gray, Marion Taylor |
 | Executive Producer | Alecia Parker |
-| General Manager | BJ Holt |
-| General Press Representative | Aperture Public Relations |
-| Interactive Marketing | ARTHOUSE |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod, Lana Picciano |
 | Producer | 42nd.club/Square 1 Theatrics, A.C. Orange International, American Repertory Theater, Barry &amp; Fran Weissler, Benjamin Simpson &amp; Joseph Longthorne/Shira Friedman, David I. Berley, Independent Presenters Network, JAM Theatricals, Ken Schur, Marisa Sechrest, Michael Roiff, Norton and Elayne Herrick, Peter May |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Daniel M Posener |
-| casting | Telsey + Company |
-| company manager | Eduardo Castro |
 | executive producer | Alecia Parker |
-| general manager | BJ Holt |
-| press representative | Boneau  Bryan Brown |
 | producer | Fran Weissler |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM, SpotCo |
 | Assistant Stage Manager | Becky Fleming, Marian DeWitt |
+| Associate General Manager | Amanda Murray |
+| Casting | Patrick Goodwin |
+| Company Manager | Dave Harris, Eduardo Castro, Katie Pope, Kelly Ann Gray, Marion Taylor |
+| General Manager | BJ Holt |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | ARTHOUSE |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod, Lana Picciano |
 | Production Stage Manager | Becky Fleming |
 | Stage Manager | Becky Fleming, Matthew Lacey, Rebecca Azenberg, Sherry Cohen |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Telsey + Company |
+| company manager | Eduardo Castro |
+| general manager | BJ Holt |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Thomas J Gates |
 
 ## Orchestra

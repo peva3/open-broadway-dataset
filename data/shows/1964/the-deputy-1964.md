@@ -354,9 +354,21 @@ people:
     - role: "stage manager"
       name: "Howard Whitfield"
       person_id: "47567"
+    - role: "press representative"
+      name: "Lawrence Witchel"
+      person_id: "65410"
     - role: "Stage Manager"
       name: "Howard Whitfield"
       person_id: "47567"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Lawrence Witchel"
+      person_id: "65410"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -601,16 +613,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Lipsky, Lawrence Witchel, Ted Goldsmith |
 | Producer | Alfred Crown, Herman Shumlin, Zvi Kolitz |
-| press representative | Lawrence Witchel |
 | producer | Herman Shumlin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Lipsky, Lawrence Witchel, Ted Goldsmith |
 | Stage Manager | Howard Whitfield |
+| press representative | Lawrence Witchel |
 | stage manager | Howard Whitfield |
 
 ## Orchestra

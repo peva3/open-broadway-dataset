@@ -171,6 +171,12 @@ people:
       name: "Jed Harris"
       person_id: "54127"
   crew:
+    - role: "general manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "press representative"
+      name: "Dick Weaver"
+      person_id: "23542"
     - role: "stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
@@ -183,6 +189,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ruth Storm"
       person_id: "97431"
+    - role: "General Manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "Press Representative"
+      name: "Dick Weaver"
+      person_id: "23542"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -338,11 +350,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Ben F Stein |
-| Press Representative | Dick Weaver |
 | Producer | Jed Harris |
-| general manager | Ben F Stein |
-| press representative | Dick Weaver |
 | producer (in association with) | Walter Huston |
 
 ## Stage Crew
@@ -350,8 +358,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ruth Storm |
+| General Manager | Ben F Stein |
+| Press Representative | Dick Weaver |
 | Stage Manager | Herman Shapiro |
 | assistant stage manager | Ruth Storm |
+| general manager | Ben F Stein |
+| press representative | Dick Weaver |
 | stage manager | Herman Shapiro |
 
 ## Orchestra

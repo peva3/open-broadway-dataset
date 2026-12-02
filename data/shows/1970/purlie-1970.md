@@ -486,12 +486,24 @@ people:
       name: "Philip Rose"
       person_id: "89832"
   crew:
+    - role: "advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
     - role: "assistant stage manager"
       name: "Charles Briggs"
       person_id: "16006"
+    - role: "press representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "general manager"
+      name: "Helen Stern Richards"
+      person_id: "45618"
     - role: "production stage manager"
       name: "Leonard Auerbach"
       person_id: "66337"
+    - role: "casting"
+      name: "Linda Watson"
+      person_id: "67837"
     - role: "stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
@@ -504,6 +516,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Charles Briggs"
       person_id: "16006"
+    - role: "Casting [also credited as Linda Watson]"
+      name: "Lynda Watson"
+      person_id: "70383"
+    - role: "General Manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "Assistant Stage Manager"
       name: "Jerry Laws"
       person_id: "54963"
@@ -844,25 +874,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, The Blaine Thompson Agency |
-| Casting [also credited as Linda Watson] | Lynda Watson |
-| General Manager | Helen Richards |
-| Press Representative | Faith Geer, Merle Debuskey |
 | Producer | Philip Rose |
-| advertising | Blaine Thompson |
-| casting | Linda Watson |
-| general manager | Helen Stern Richards |
-| press representative | Faith Geer |
 | producer | Philip Rose |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, The Blaine Thompson Agency |
 | Assistant Stage Manager | Charles Briggs, Jerry Laws |
+| Casting [also credited as Linda Watson] | Lynda Watson |
+| General Manager | Helen Richards |
+| Press Representative | Faith Geer, Merle Debuskey |
 | Production Stage Manager | Leonard Auerbach |
 | Stage Manager | Mortimer V Halpern |
+| advertising | Blaine Thompson |
 | assistant stage manager | Charles Briggs |
+| casting | Linda Watson |
+| general manager | Helen Stern Richards |
+| press representative | Faith Geer |
 | production stage manager | Leonard Auerbach |
 | stage manager | Mortimer Halpern |
 

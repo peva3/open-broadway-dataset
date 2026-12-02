@@ -428,6 +428,15 @@ people:
       name: "Hunter Arnold"
       person_id: "pbp-hunterarnold"
   crew:
+    - role: "Casting"
+      name: "C12 Casting"
+      person_id: "pbp-c12casting"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "Casting"
+      name: "Jillian Cimini"
+      person_id: "55422"
     - role: "Production Stage Manager"
       name: "Timothy R Semon"
       person_id: "105093"
@@ -443,6 +452,42 @@ people:
     - role: "Production Props Supervisor"
       name: "Dan Brown"
       person_id: "pbp-danbrown"
+    - role: "General Manager"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "General Manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "Associate General Manager"
+      name: "Michael Demniak"
+      person_id: "pbp-michaeldemniak"
+    - role: "Associate General Manager"
+      name: "Lisa Jaeger"
+      person_id: "pbp-lisajaeger"
+    - role: "Company Manager"
+      name: "Miguel Ortiz"
+      person_id: "pbp-miguelortiz"
+    - role: "Assistant Company Manager"
+      name: "Mikayla Bump"
+      person_id: "pbp-mikaylabump"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Lauren Duffy"
+      person_id: "pbp-laurenduffy"
+    - role: "Press Representative"
+      name: "Kathryn Weakland"
+      person_id: "pbp-kathrynweakland"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Trumpet 1"
       performer: "Matt Owens"
@@ -709,23 +754,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
-| Assistant Company Manager | Mikayla Bump |
-| Associate General Manager | Lisa Jaeger, Michael Demniak |
-| Casting | C12 Casting, Carrie Gardner, Jillian Cimini |
 | Co-Producer | 101 Studios, 50 Fathoms Properties, AEG Live, Bob Boyett, Cindy Citrone/Fernanda Whitworth, Hunter Arnold, Independent Presenters Network, Iris Smith, John Gore Organization, Kors Le Pere Theatricals LLC, No Guarantees Productions, Takonkiet Viravan, The Shubert Organization, Tilted, Universal Music Group |
-| Company Manager | Miguel Ortiz |
 | Executive Producer | David Furnish, Joseph Smith |
-| General Manager | Amy Jacobs, Devin Keudell |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Kathryn Weakland, Lauren Duffy, Matt Polk, Tom D'Ambrosio |
 | Producer | Greene Light Stage, James L Nederlander, Rocket Stage |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Mikayla Bump |
 | Assistant Stage Manager | Fatimah Amill, Nic Steffes |
+| Associate General Manager | Lisa Jaeger, Michael Demniak |
+| Casting | C12 Casting, Carrie Gardner, Jillian Cimini |
+| Company Manager | Miguel Ortiz |
+| General Manager | Amy Jacobs, Devin Keudell |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Kathryn Weakland, Lauren Duffy, Matt Polk, Tom D'Ambrosio |
 | Production Props Supervisor | Dan Brown |
 | Production Stage Manager | Timothy R Semon |
 | Stage Manager | Joanne Pan |

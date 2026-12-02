@@ -235,18 +235,57 @@ people:
       name: "Ruth Bailey"
       person_id: "97047"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "David Wyler"
+      person_id: "22438"
     - role: "production stage manager"
       name: "Elizabeth Caldwell"
       person_id: "29513"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "press assistant"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
     - role: "assistant stage manager"
       name: "Preston Fischer"
       person_id: "90385"
+    - role: "press representative"
+      name: "Warren Pincus"
+      person_id: "109544"
     - role: "Production Stage Manager"
       name: "Elizabeth Caldwell"
       person_id: "29513"
     - role: "Assistant Stage Manager"
       name: "Preston Fischer"
       person_id: "90385"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "David Wyler"
+      person_id: "22438"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Company Manager"
+      name: "John Corkill"
+      person_id: "57167"
+    - role: "Press Representative"
+      name: "Warren Pincus"
+      person_id: "109544"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -505,29 +544,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
 | Associate Producer | Ruth Bailey |
-| Company Manager | David Wyler, John Corkill |
-| General Manager | Marvin A Krauss |
-| General Press Representative | Max Eisen |
-| Press Representative | Cheryl Sue Dolby, Warren Pincus |
 | Producer | Arthur Whitelaw, Byron Goldman, Max J. Brown |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Ruth Bailey |
-| company manager | David Wyler |
-| general manager | Marvin A Krauss |
-| general press representative | Max Eisen |
-| press assistant | Milly Schoenbaum |
-| press representative | Warren Pincus |
 | producer | Arthur Whitelaw |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Preston Fischer |
+| Company Manager | David Wyler, John Corkill |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Max Eisen |
+| Press Representative | Cheryl Sue Dolby, Warren Pincus |
 | Production Stage Manager | Elizabeth Caldwell |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Preston Fischer |
+| company manager | David Wyler |
+| general manager | Marvin A Krauss |
+| general press representative | Max Eisen |
+| press assistant | Milly Schoenbaum |
+| press representative | Warren Pincus |
 | production stage manager | Elizabeth Caldwell |
 
 ## Orchestra

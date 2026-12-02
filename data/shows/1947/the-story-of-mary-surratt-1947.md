@@ -318,18 +318,42 @@ people:
       name: "Howard Young"
       person_id: "47575"
   crew:
+    - role: "press representative"
+      name: "Bert Stern"
+      person_id: "9919"
     - role: "assistant stage manager"
       name: "Earl Dawson"
       person_id: "26367"
+    - role: "general manager"
+      name: "Emmett Callahan"
+      person_id: "30956"
     - role: "stage manager"
       name: "Glen Jordan"
       person_id: "40924"
+    - role: "general press representative"
+      name: "Helen Hoerle"
+      person_id: "45288"
+    - role: "company manager"
+      name: "Louis Lissner"
+      person_id: "69174"
     - role: "Stage Manager"
       name: "Glen Jordan"
       person_id: "40924"
     - role: "Assistant Stage Manager"
       name: "Earl Dawson"
       person_id: "26367"
+    - role: "General Manager"
+      name: "Emmett R Callahan"
+      person_id: "30966"
+    - role: "Company Manager"
+      name: "Louis Lissner"
+      person_id: "69174"
+    - role: "Press Representative"
+      name: "Bert Stern"
+      person_id: "9919"
+    - role: "General Press Representative"
+      name: "Helen Hoerle"
+      person_id: "45288"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -489,15 +513,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Louis Lissner |
-| General Manager | Emmett R Callahan |
-| General Press Representative | Helen Hoerle |
-| Press Representative | Bert Stern |
 | Producer | Howard Young, Russell Lewis |
-| company manager | Louis Lissner |
-| general manager | Emmett Callahan |
-| general press representative | Helen Hoerle |
-| press representative | Bert Stern |
 | producer | Howard Young |
 
 ## Stage Crew
@@ -505,8 +521,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Earl Dawson |
+| Company Manager | Louis Lissner |
+| General Manager | Emmett R Callahan |
+| General Press Representative | Helen Hoerle |
+| Press Representative | Bert Stern |
 | Stage Manager | Glen Jordan |
 | assistant stage manager | Earl Dawson |
+| company manager | Louis Lissner |
+| general manager | Emmett Callahan |
+| general press representative | Helen Hoerle |
+| press representative | Bert Stern |
 | stage manager | Glen Jordan |
 
 ## Orchestra

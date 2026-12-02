@@ -190,6 +190,12 @@ people:
       name: "Center Theatre Group"
       person_id: "pbp-centertheatregroup"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Allan Williams"
+      person_id: "3730"
     - role: "production stage manager"
       name: "Charles Means"
       person_id: "16737"
@@ -199,6 +205,15 @@ people:
     - role: "stage manager"
       name: "Marti McIntosh"
       person_id: "75194"
+    - role: "company manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -208,6 +223,39 @@ people:
     - role: "Stage Manager"
       name: "Marti McIntosh"
       person_id: "75194"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "General Manager"
+      name: "Mark Shacket"
+      person_id: "pbp-markshacket"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Press Representative"
+      name: "Matthew Fasano"
+      person_id: "pbp-matthewfasano"
+    - role: "Marketing"
+      name: "B&amp;B Marketing"
+      person_id: "pbp-bampbmarketing"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -405,27 +453,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Penelope Daulton |
-| General Manager | Alan Wasser, Allan Williams, Mark Shacket |
-| General Press Representative | The Publicity Office |
-| Marketing | B&amp;B Marketing |
-| Press Representative | Jeremy Shaffer, Marc Thibodeau, Matthew Fasano, Michael S Borowski |
 | Producer | Arlene Scanlan, Brian M. Fenty, Carla Emil, Center Theatre Group, Elie Hirschfeld, Ergo Entertainment, Harbor Entertainment, Hop Theatricals, Jed Bernstein, Jeffrey Finn, Ken Davenport, Martha H. Jones, Rachel Hirschfeld |
-| advertising | Inc. Spotco |
-| company manager | Penelope Daulton |
-| general manager | Allan Williams |
-| general press representative | The Publicity Office |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Hop Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Penelope Daulton |
+| General Manager | Alan Wasser, Allan Williams, Mark Shacket |
+| General Press Representative | The Publicity Office |
+| Marketing | B&amp;B Marketing |
+| Press Representative | Jeremy Shaffer, Marc Thibodeau, Matthew Fasano, Michael S Borowski |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Marti McIntosh |
+| advertising | Inc. Spotco |
+| company manager | Penelope Daulton |
+| general manager | Allan Williams |
+| general press representative | The Publicity Office |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Juniper Street Productions |
 | production stage manager | Charles Means |
 | stage manager | Marti McIntosh |

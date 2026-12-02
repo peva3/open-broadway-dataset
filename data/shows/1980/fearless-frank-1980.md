@@ -270,15 +270,27 @@ people:
       name: "Michael A Riddell"
       person_id: "78403"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Larry Forde"
       person_id: "64695"
+    - role: "casting"
+      name: "Mary Jo Slater"
+      person_id: "75926"
     - role: "assistant stage manager"
       name: "Ralph Bruneau"
       person_id: "91019"
     - role: "stage manager"
       name: "Steven Beckler"
       person_id: "101619"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Larry Forde"
       person_id: "64695"
@@ -288,6 +300,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ralph Bruneau"
       person_id: "91019"
+    - role: "Casting"
+      name: "Mary Jo Slater"
+      person_id: "75926"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Press Representative"
+      name: "Hunt / Pucci Associates"
+      person_id: "pbp-huntpucciassociates"
+    - role: "Advertising"
+      name: "Interart"
+      person_id: "pbp-interart"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -447,17 +471,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Interart |
 | Associate Producer | Michael A Riddell, Norma Adler |
-| Casting | Mary Jo Slater |
-| General Manager | Theatre Now, Inc. |
-| Press Representative | Hunt / Pucci Associates |
 | Producer | David Black, Robert Fabian |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Michael A Riddell |
-| casting | Mary Jo Slater |
-| general manager | Inc. Theatre Now |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Robert Fabian |
 | producer (in association with) | Oscar Lewenstein, Theodore P. Donahue Jr. |
 
@@ -465,10 +481,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart |
 | Assistant Stage Manager | Ralph Bruneau |
+| Casting | Mary Jo Slater |
+| General Manager | Theatre Now, Inc. |
+| Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Larry Forde |
 | Stage Manager | Steven Beckler |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Ralph Bruneau |
+| casting | Mary Jo Slater |
+| general manager | Inc. Theatre Now |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Larry Forde |
 | stage manager | Steven Beckler |
 

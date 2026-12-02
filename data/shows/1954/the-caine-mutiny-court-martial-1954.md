@@ -190,15 +190,36 @@ people:
       name: "Paul Gregory"
       person_id: "87649"
   crew:
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "assistant stage manager"
       name: "John Crawford"
       person_id: "57183"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - role: "stage manager"
       name: "Len Smith Jr."
       person_id: "65934"
+    - role: "company manager"
+      name: "Les Thomas"
+      person_id: "66613"
     - role: "Stage Manager"
       name: "Len Smith Jr."
       person_id: "65934"
+    - role: "Company Manager"
+      name: "Les Thomas"
+      person_id: "66613"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Company Manager"
+      name: "Helen Hoerle"
+      person_id: "45288"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -409,21 +430,21 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Helen Hoerle, Les Thomas |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Harvey B Sabinson |
 | Producer | Paul Gregory |
-| company manager | Les Thomas |
-| general press representative | Karl Bernstein |
-| press representative | Harvey B Sabinson |
 | producer | Paul Gregory |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Helen Hoerle, Les Thomas |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson |
 | Stage Manager | Len Smith Jr. |
 | assistant stage manager | John Crawford |
+| company manager | Les Thomas |
+| general press representative | Karl Bernstein |
+| press representative | Harvey B Sabinson |
 | stage manager | Len Smith Jr. |
 
 ## Orchestra

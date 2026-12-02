@@ -106,12 +106,39 @@ people:
       name: "Garry C Kief"
       person_id: "37648"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
     - role: "Production Manager"
       name: "Sacha Bambadji"
       person_id: "pbp-sachabambadji"
     - role: "Stage Manager"
       name: "Amber Jones"
       person_id: "pbp-amberjones"
+    - role: "Company Manager"
+      name: "Adam Kief"
+      person_id: "pbp-adamkief"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Press Representative"
+      name: "Philip Carrubba"
+      person_id: "89683"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "Bass"
       performer: "Stan Sargeant"
@@ -290,15 +317,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Adam Kief |
 | Executive Producer | Garry C Kief, Red Awning |
-| General Press Representative | DKC/O&amp;M |
-| Marketing | SpotCo |
-| Press Representative | Andy Snyder, Michael Jorgensen, Philip Carrubba, Rick Miramontez |
 | Producer | Jujamcyn Theaters, Stiletto Entertainment |
 | executive producer | Garry C Kief |
-| general manager | Bespoke Theatricals |
 | producer | Stiletto Entertainment |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
 | producer (president, jujamcyn theaters) | Jordan Roth |
@@ -308,8 +329,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Adam Kief |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | SpotCo |
+| Press Representative | Andy Snyder, Michael Jorgensen, Philip Carrubba, Rick Miramontez |
 | Production Manager | Sacha Bambadji |
 | Stage Manager | Amber Jones |
+| general manager | Bespoke Theatricals |
 
 ## Orchestra
 

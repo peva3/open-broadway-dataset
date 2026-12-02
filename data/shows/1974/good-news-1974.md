@@ -534,6 +534,9 @@ people:
     - role: "stage manager"
       name: "Craig Jacobs"
       person_id: "19971"
+    - role: "press representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -543,6 +546,12 @@ people:
     - role: "Stage Manager"
       name: "Craig Jacobs"
       person_id: "19971"
+    - role: "Casting"
+      name: "Howard Feuer"
+      person_id: "47405"
+    - role: "Press Representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -794,18 +803,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Frank Montalvo, Robert Anglund, Stan Hurwit |
-| Casting | Howard Feuer |
-| Press Representative | Henry Luhrman Associates |
 | Producer | Harry Rigby, Terry Allen Kramer |
 | associate producer | Frank Montalvo |
-| press representative | Henry Luhrman Associates |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Howard Feuer |
+| Press Representative | Henry Luhrman Associates |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Craig Jacobs |
+| press representative | Henry Luhrman Associates |
 | production stage manager | Phil Friedman |
 | stage manager | Craig Jacobs |
 

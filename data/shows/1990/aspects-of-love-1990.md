@@ -562,6 +562,18 @@ people:
       name: "LW Entertainment"
       person_id: "pbp-lwentertainment"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "company manager"
+      name: "Mary Miller"
+      person_id: "76119"
     - role: "stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -571,6 +583,9 @@ people:
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -583,6 +598,21 @@ people:
     - role: "Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "Mary Miller"
+      person_id: "76119"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Assistant Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
@@ -1381,27 +1411,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Johnson Liff Associates |
-| Company Manager | Mary Miller |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | LW Entertainment |
-| advertising | Inc. Serino Coyne |
-| casting | Johnson Liff  Zerman |
-| company manager | Mary Miller |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ltd. Really Useful Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Maximo Torres, Peter Wolf |
+| Casting | Johnson Liff Associates |
+| Company Manager | Mary Miller |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Perry Cline |
 | Stage Manager | Elisabeth Farwell, Michael J Passaro |
+| advertising | Inc. Serino Coyne |
+| casting | Johnson Liff  Zerman |
+| company manager | Mary Miller |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Peter Fulbright |
 | production stage manager | Perry Cline |
 | stage manager | Michael J Passaro |

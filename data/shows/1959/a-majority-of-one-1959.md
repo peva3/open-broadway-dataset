@@ -233,6 +233,18 @@ people:
     - role: "production stage manager"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "press representative"
+      name: "Jane Randall"
+      person_id: "52723"
+    - role: "company manager"
+      name: "Marshall Young"
+      person_id: "75011"
+    - role: "general press representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "general manager"
+      name: "Peter Davis"
+      person_id: "89097"
     - role: "Production Stage Manager"
       name: "Elliot Martin"
       person_id: "30057"
@@ -242,6 +254,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Arsenio Trinidad"
       person_id: "6771"
+    - role: "General Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Company Manager"
+      name: "Marshall Young"
+      person_id: "75011"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "Press Representative"
+      name: "Jane Randall"
+      person_id: "52723"
+    - role: "Press Representative"
+      name: "Anne Sloper"
+      person_id: "5916"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -489,16 +519,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Marshall Young |
-| General Manager | Peter Davis |
-| General Press Representative | Nat N Dorfman |
-| Press Representative | Anne Sloper, Irvin Dorfman, Jane Randall |
 | Producer | Dore Schary |
 | associate producer | Philip Langner |
-| company manager | Marshall Young |
-| general manager | Peter Davis |
-| general press representative | Nat Dorfman |
-| press representative | Jane Randall |
 | producer | Dore Schary |
 
 ## Stage Crew
@@ -506,9 +528,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Arsenio Trinidad |
+| Company Manager | Marshall Young |
+| General Manager | Peter Davis |
+| General Press Representative | Nat N Dorfman |
+| Press Representative | Anne Sloper, Irvin Dorfman, Jane Randall |
 | Production Stage Manager | Elliot Martin |
 | Stage Manager | David Ford |
 | assistant stage manager | Arsenio Trinidad |
+| company manager | Marshall Young |
+| general manager | Peter Davis |
+| general press representative | Nat Dorfman |
+| press representative | Jane Randall |
 | production stage manager | Elliot Martin |
 | stage manager | David Ford |
 

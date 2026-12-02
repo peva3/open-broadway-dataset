@@ -284,12 +284,27 @@ people:
       name: "Joseph Stein"
       person_id: "60043"
   crew:
+    - role: "company manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
     - role: "assistant stage manager"
       name: "David Piel"
       person_id: "22140"
+    - role: "general press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "stage manager"
       name: "Lewis Rosen"
       person_id: "67054"
+    - role: "general manager"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "press associate"
+      name: "Ruth D Smuckler"
+      person_id: "97115"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -302,6 +317,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Piel"
       person_id: "22140"
+    - role: "General Manager"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "Company Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "General Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -506,26 +533,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | Ben Rosenberg |
-| General Manager | Richard Seader |
-| General Press Representative | Dorothy Ross |
 | Producer | Harold Leventhal, Helen Bonfils, Joseph Stein, Morton Gottlieb |
-| advertising | Ingram Ash |
-| company manager | Ben Rosenberg |
-| general manager | Richard Seader |
-| general press representative | Dorothy Ross |
-| press associate | Ruth D Smuckler |
 | producer | Joseph Stein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | David Piel |
+| Company Manager | Ben Rosenberg |
+| General Manager | Richard Seader |
+| General Press Representative | Dorothy Ross |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Lewis Rosen |
+| advertising | Ingram Ash |
 | assistant stage manager | David Piel |
+| company manager | Ben Rosenberg |
+| general manager | Richard Seader |
+| general press representative | Dorothy Ross |
+| press associate | Ruth D Smuckler |
 | production stage manager | Warren Crane |
 | stage manager | Lewis Rosen |
 

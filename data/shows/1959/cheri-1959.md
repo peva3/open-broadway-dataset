@@ -271,6 +271,9 @@ people:
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Robert Downing"
       person_id: "93998"
@@ -280,6 +283,21 @@ people:
     - role: "Stage Manager"
       name: "Angelo Del Rossi"
       person_id: "5021"
+    - role: "Company Manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Representative"
+      name: "Mae Lyons"
+      person_id: "71551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -432,17 +450,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Morton Gottlieb |
-| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
 | Producer | Robert Lewis, The Playwrights' Company |
-| press representative | William Fields |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Morton Gottlieb |
+| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
 | Production Stage Manager | Robert Downing |
 | Stage Manager | Angelo Del Rossi, Charles Forsythe |
+| press representative | William Fields |
 | production stage manager | Robert Downing |
 | stage manager | Charles Forsythe |
 

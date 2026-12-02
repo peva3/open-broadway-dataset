@@ -232,12 +232,45 @@ people:
       name: "PJ Miller"
       person_id: "86525"
   crew:
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "Casting"
+      name: "Erica Daniels"
+      person_id: "31293"
     - role: "Production Stage Manager"
       name: "Malcolm Ewen"
       person_id: "71758"
     - role: "Stage Manager"
       name: "James Latus"
       person_id: "51788"
+    - role: "Company Manager"
+      name: "Andy Jones"
+      person_id: "pbp-andyjones"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
+    - role: "Press Representative"
+      name: "Christopher Pineda"
+      person_id: "pbp-christopherpineda"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Interactive Marketing Service"
+      name: "Broadway's+Best+Shows"
+      person_id: "13043"
+    - role: "Press Representative"
+      name: "Laura Kaplow-Goldman"
+      person_id: "pbp-laurakaplowgoldman"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -727,23 +760,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Assistant Producer | Michael Crea, PJ Miller |
-| Casting | Erica Daniels |
-| Company Manager | Andy Jones |
-| General Press Representative | Jeffrey Richards Associates |
-| Interactive Marketing Service | Broadway's+Best+Shows |
-| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Laura Kaplow-Goldman, Thomas Raynor |
 | Producer | Amy Danis, Angelina Fiordellisi, Caiola Productions, Cheryl Lachowicz, Dramatic Forces, GFOUR Productions, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Ken Greiner, Kirmser Ponturo Group, Kit Seidel, Mark Johannes, Mark S. Golub &amp; David S. Golub, Mary Lu Roffe, Michael Palitz, Patty Baker, Richard Gross, Susan Quint Gallin, Will Trice |
-| general manager richards / climan, inc. | Tamar Climan |
 | producer | Will Trice |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Erica Daniels |
+| Company Manager | Andy Jones |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing Service | Broadway's+Best+Shows |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Laura Kaplow-Goldman, Thomas Raynor |
 | Production Stage Manager | Malcolm Ewen |
 | Stage Manager | James Latus |
+| general manager richards / climan, inc. | Tamar Climan |
 
 ## Orchestra
 

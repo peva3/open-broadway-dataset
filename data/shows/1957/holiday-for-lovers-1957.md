@@ -161,6 +161,9 @@ people:
       name: "Shepard Traube"
       person_id: "99749"
   crew:
+    - role: "press representative"
+      name: "George Ross"
+      person_id: "39330"
     - role: "production stage manager"
       name: "Leonard Auerbach"
       person_id: "66337"
@@ -173,6 +176,15 @@ people:
     - role: "Stage Manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "General Manager"
+      name: "Joe Roth"
+      person_id: "56498"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Press Representative"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -318,17 +330,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Joe Roth |
-| Press Representative | George Ross, Madelin Blitzstein |
 | Producer | Shepard Traube |
-| press representative | George Ross |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Joe Roth |
+| Press Representative | George Ross, Madelin Blitzstein |
 | Production Stage Manager | Leonard Auerbach |
 | Stage Manager | William Dodds |
+| press representative | George Ross |
 | production stage manager | Leonard Auerbach |
 | stage manager | William Dodds |
 

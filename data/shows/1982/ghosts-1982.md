@@ -162,18 +162,51 @@ people:
       name: "James M Nederlander"
       person_id: "51839"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Alan Wasser"
+      person_id: "1953"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "general press representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "press representative"
+      name: "Meg Gordean"
+      person_id: "77942"
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "coordinator for cbs broadcasting group"
+      name: "Richard Horner"
+      person_id: "92828"
     - role: "Production Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Press Representative"
+      name: "John Springer"
+      person_id: "58588"
+    - role: "Press Representative"
+      name: "Meg Gordean"
+      person_id: "77942"
+    - role: "John F. Kennedy Center Press Representative"
+      name: "Tiki Davies"
+      person_id: "pbp-tikidavies"
+    - role: "Advertising"
+      name: "DeLuise, Hirschman &amp; Holley"
+      person_id: "pbp-deluisehirschmanampholley"
+    - role: "Coordinator for CBS Broadcasting Group"
+      name: "Richard Horner"
+      person_id: "92828"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -322,26 +355,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | DeLuise, Hirschman &amp; Holley |
-| Coordinator for CBS Broadcasting Group | Richard Horner |
-| General Manager | Alan Wasser |
-| General Press Representative | John Springer |
-| John F. Kennedy Center Press Representative | Tiki Davies |
-| Press Representative | Meg Gordean |
 | Producer | CBS, James M Nederlander, The John F. Kennedy Center for the Performing Arts |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| coordinator for cbs broadcasting group | Richard Horner |
-| general manager | Alan Wasser |
-| general press representative | John Springer Associates |
-| press representative | Meg Gordean |
 | producer | James M Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | DeLuise, Hirschman &amp; Holley |
+| Coordinator for CBS Broadcasting Group | Richard Horner |
+| General Manager | Alan Wasser |
+| General Press Representative | John Springer |
+| John F. Kennedy Center Press Representative | Tiki Davies |
+| Press Representative | Meg Gordean |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| coordinator for cbs broadcasting group | Richard Horner |
+| general manager | Alan Wasser |
+| general press representative | John Springer Associates |
+| press representative | Meg Gordean |
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
 

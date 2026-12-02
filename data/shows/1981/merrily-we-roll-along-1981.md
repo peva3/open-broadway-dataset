@@ -420,12 +420,27 @@ people:
       name: "Ruth Mitchell"
       person_id: "97326"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
     - role: "production stage manager"
       name: "Beverley Randolph"
       person_id: "10917"
     - role: "assistant stage manager"
       name: "Brenna Krupa"
       person_id: "12747"
+    - role: "assistant company manager"
+      name: "David Musselman"
+      person_id: "22092"
+    - role: "general manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
     - role: "stage manager"
       name: "Richard Evans"
       person_id: "92697"
@@ -438,6 +453,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Brenna Krupa"
       person_id: "12747"
+    - role: "Casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
+    - role: "General Manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "Assistant Company Manager"
+      name: "David Musselman"
+      person_id: "22092"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -692,29 +722,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Assistant Company Manager | David Musselman |
 | Associate Producer | Howard Haines, Ruth Mitchell |
-| Casting | Joanna Merlin |
-| General Manager | Howard Haines |
-| Press Representative | Mary Bryant |
 | Producer | Harold Prince, Lew Grade, Martin Starger, Robert Fryer |
-| advertising | Ash  LeDonne |
-| assistant company manager | David Musselman |
 | associate producer | Ruth Mitchell |
-| casting | Joanna Merlin |
-| general manager | Howard Haines |
-| press representative | Mary Bryant |
 | producer | Martin Starger |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant Company Manager | David Musselman |
 | Assistant Stage Manager | Brenna Krupa |
+| Casting | Joanna Merlin |
+| General Manager | Howard Haines |
+| Press Representative | Mary Bryant |
 | Production Stage Manager | Beverley Randolph |
 | Stage Manager | Richard Evans |
+| advertising | Ash  LeDonne |
+| assistant company manager | David Musselman |
 | assistant stage manager | Brenna Krupa |
+| casting | Joanna Merlin |
+| general manager | Howard Haines |
+| press representative | Mary Bryant |
 | production stage manager | Beverley Randolph |
 | stage manager | Richard Evans |
 

@@ -154,9 +154,15 @@ people:
       name: "Cash Baxter"
       person_id: "pbp-cashbaxter"
   crew:
+    - role: "press representative"
+      name: "Les Schecter"
+      person_id: "66609"
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "general manager"
+      name: "Sherman Gross"
+      person_id: "99789"
     - role: "stage manager"
       name: "William McLuckey"
       person_id: "111160"
@@ -166,6 +172,15 @@ people:
     - role: "Stage Manager"
       name: "William McLuckey"
       person_id: "111160"
+    - role: "General Manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Les Schecter"
+      person_id: "66609"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -309,19 +324,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Sherman Gross |
-| Press Representative | Frank Goodman, Les Schecter |
 | Producer | Cash Baxter, John Carter, Virginia Show |
-| general manager | Sherman Gross |
-| press representative | Les Schecter |
 | producer | Virginia Show |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Sherman Gross |
+| Press Representative | Frank Goodman, Les Schecter |
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | William McLuckey |
+| general manager | Sherman Gross |
+| press representative | Les Schecter |
 | production stage manager | Mary Porter Hall |
 | stage manager | William McLuckey |
 

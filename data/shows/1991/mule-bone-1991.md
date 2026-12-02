@@ -522,6 +522,12 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "lct casting"
+      name: "Billy Hopkins"
+      person_id: "11537"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
     - role: "stage manager"
       name: "Fredric H Orner"
       person_id: "37120"
@@ -531,6 +537,15 @@ people:
     - role: "production stage manager"
       name: "Maureen F Gibson"
       person_id: "77067"
+    - role: "lct general press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -540,6 +555,24 @@ people:
     - role: "Stage Manager"
       name: "Fredric H Orner"
       person_id: "37120"
+    - role: "LCT Casting"
+      name: "Billy Hopkins"
+      person_id: "11537"
+    - role: "LCT Casting"
+      name: "Risa Bramon"
+      person_id: "pbp-risabramon"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "LCT General Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
     - role: "Stage Manager"
       name: "Steven Shaw"
       person_id: "101708"
@@ -828,27 +861,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Company Manager | Bruce Klinger |
-| LCT Casting | Billy Hopkins, Risa Bramon |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Merle Debuskey |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| company manager | Bruce Klinger |
-| lct casting | Billy Hopkins |
-| lct general manager | Steven C Callahan |
-| lct general press agent | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Bruce Klinger |
+| LCT Casting | Billy Hopkins, Risa Bramon |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Maureen F Gibson |
 | Stage Manager | Fredric H Orner, Steven Shaw |
+| advertising | Russek Advertising |
+| company manager | Bruce Klinger |
+| lct casting | Billy Hopkins |
+| lct general manager | Steven C Callahan |
+| lct general press agent | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Maureen F Gibson |
 | stage manager | Fredric H Orner |

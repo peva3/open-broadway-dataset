@@ -380,6 +380,15 @@ people:
       name: "Haley McIntosh"
       person_id: "pbp-haleymcintosh"
   crew:
+    - role: "casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Original Casting"
+      name: "JC Clementz"
+      person_id: "pbp-jcclementz"
     - role: "Production Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
@@ -389,9 +398,48 @@ people:
     - role: "Production Props"
       name: "Larry Jennino"
       person_id: "pbp-larryjennino"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Assistant Company Manager"
+      name: "David Norwood"
+      person_id: "pbp-davidnorwood"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "General Press Representative"
+      name: "Chaliece Dillon"
+      person_id: "pbp-chaliecedillon"
+    - role: "General Press Representative"
+      name: "Alex Seeley"
+      person_id: "pbp-alexseeley"
+    - role: "General Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "General Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Assistant Stage Manager"
       name: "Shae Candelaria"
       person_id: "pbp-shaecandelaria"
+    - role: "Company Manager"
+      name: "J Anthony Magner"
+      person_id: "49251"
+    - role: "Assistant Company Manager"
+      name: "Annie Schroeder"
+      person_id: "pbp-annieschroeder"
+    - role: "Company Manager"
+      name: "Michael Altbaum"
+      person_id: "78412"
+    - role: "General Press Representative"
+      name: "Lauren Duffy"
+      person_id: "pbp-laurenduffy"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -795,24 +843,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Annie Schroeder, David Norwood |
 | Associate Producer | Haley McIntosh |
-| Casting | Caparelliotis Casting |
-| Company Manager | Bruce Klinger, J Anthony Magner, Michael Altbaum |
-| Digital Marketing | Situation Interactive |
-| General Press Representative | Alex Seeley, Chaliece Dillon, Jeffrey Fauver, Lauren Duffy, Matt Polk, Polk &amp; Co. |
-| Original Casting | JC Clementz |
 | Producer | Across the River Productions, Blakeman Entertainment, Carl Moellenberg, Elizabeth Armstrong, Emily Dobbs, HornosBerger, Jacob Soroken Porter, Jayne Baron Sherman, Jeffrey Richards, Kathleen K Johnson, Louise L. Gund, Rebecca Gold, Robert Flicker, Spencer B. Ross, Stewart F. Lane/Bonnie Comley/Leah Lane |
-| casting | Caparelliotis Casting |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Annie Schroeder, David Norwood |
 | Assistant Stage Manager | Carolyn Reich, Shae Candelaria |
+| Casting | Caparelliotis Casting |
+| Company Manager | Bruce Klinger, J Anthony Magner, Michael Altbaum |
+| Digital Marketing | Situation Interactive |
+| General Press Representative | Alex Seeley, Chaliece Dillon, Jeffrey Fauver, Lauren Duffy, Matt Polk, Polk &amp; Co. |
+| Original Casting | JC Clementz |
 | Production Props | Larry Jennino |
 | Production Stage Manager | Jane Grey-Jones |
+| casting | Caparelliotis Casting |
 
 ## Orchestra
 

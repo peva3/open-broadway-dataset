@@ -117,12 +117,36 @@ people:
       name: "Steven Baruch"
       person_id: "pbp-stevenbaruch"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Inc. Attisano Levine"
+      person_id: "7556"
     - role: "production manager"
       name: "Cathy B Blaser"
       person_id: "15512"
+    - role: "company manager"
+      name: "Daniel Kearns"
+      person_id: "20964"
+    - role: "general manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
     - role: "Production Manager"
       name: "Cathy B Blaser"
       person_id: "15512"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "Company Manager"
+      name: "Daniel F Kearns"
+      person_id: "20913"
+    - role: "General Press Representative"
+      name: "Cindy Valk"
+      person_id: "18271"
+    - role: "Advertising"
+      name: "Attisano Levine, Inc."
+      person_id: "pbp-attisanolevineinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -329,22 +353,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Attisano Levine, Inc. |
-| Company Manager | Daniel F Kearns |
-| General Manager | Richard Frankel Productions |
-| General Press Representative | Cindy Valk |
 | Producer | Richard Frankel, Steven Baruch, Tom Viertel |
-| advertising | Inc. Attisano Levine |
-| company manager | Daniel Kearns |
-| general manager | Richard Frankel Productions |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Thomas Viertel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| Company Manager | Daniel F Kearns |
+| General Manager | Richard Frankel Productions |
+| General Press Representative | Cindy Valk |
 | Production Manager | Cathy B Blaser |
+| advertising | Inc. Attisano Levine |
+| company manager | Daniel Kearns |
+| general manager | Richard Frankel Productions |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Cathy B Blaser |
 
 ## Orchestra

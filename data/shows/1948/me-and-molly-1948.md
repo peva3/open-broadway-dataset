@@ -237,12 +237,21 @@ people:
     - role: "assistant stage manager"
       name: "Henry Lascoe"
       person_id: "46228"
+    - role: "press representative"
+      name: "Henry Senber"
+      person_id: "46372"
+    - role: "general manager"
+      name: "Jesse Long"
+      person_id: "55119"
     - role: "general stage manager"
       name: "John E Sola"
       person_id: "57357"
     - role: "stage manager"
       name: "Mark Forbes"
       person_id: "74631"
+    - role: "company manager"
+      name: "Richard Highley"
+      person_id: "92819"
     - role: "General Stage Manager"
       name: "John E Sola"
       person_id: "57357"
@@ -252,6 +261,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Henry Lascoe"
       person_id: "46228"
+    - role: "General Manager"
+      name: "Jesse Long"
+      person_id: "55119"
+    - role: "Company Manager"
+      name: "Richard Highley"
+      person_id: "92819"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Henry Senber"
+      person_id: "46372"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -470,13 +491,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Richard Highley |
-| General Manager | Jesse Long |
-| Press Representative | Henry Senber, Karl N Bernstein |
 | Producer | Herbert Kenwith, Oliver Smith, Paul Feigay |
-| company manager | Richard Highley |
-| general manager | Jesse Long |
-| press representative | Henry Senber |
 | producer | Oliver Smith |
 | producer (in association with) | David Cummings |
 
@@ -485,10 +500,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Henry Lascoe |
+| Company Manager | Richard Highley |
+| General Manager | Jesse Long |
 | General Stage Manager | John E Sola |
+| Press Representative | Henry Senber, Karl N Bernstein |
 | Stage Manager | Mark Forbes |
 | assistant stage manager | Henry Lascoe |
+| company manager | Richard Highley |
+| general manager | Jesse Long |
 | general stage manager | John E Sola |
+| press representative | Henry Senber |
 | stage manager | Mark Forbes |
 
 ## Orchestra

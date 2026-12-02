@@ -735,6 +735,12 @@ people:
       name: "Eric Cornell"
       person_id: "31134"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
     - role: "stage manager"
       name: "Charles Underhill"
       person_id: "17069"
@@ -744,6 +750,9 @@ people:
     - role: "production stage manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "general press representative"
+      name: "The Hartman Group"
+      person_id: "103794"
     - role: "Production Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
@@ -756,6 +765,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kelly Stillwell"
       person_id: "63109"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Carrie Gardner"
+      person_id: "15107"
+    - role: "Associate General Manager"
+      name: "David Roth"
+      person_id: "pbp-davidroth"
+    - role: "Company Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "Associate Company Manager"
+      name: "Adam Jackson"
+      person_id: "789"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Frances White"
+      person_id: "34874"
+    - role: "Press Representative"
+      name: "Sasha Pensanti"
+      person_id: "pbp-sashapensanti"
+    - role: "VP Marketing & Communications"
+      name: "Michele Groner"
+      person_id: "pbp-michelegroner"
+    - role: "Advertising/Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -1573,32 +1618,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing | SpotCo |
-| Associate Company Manager | Adam Jackson |
-| Associate General Manager | David Roth |
 | Associate Producer | Barbara Darwall, Michael Hildebrandt |
-| Casting | Carrie Gardner, Jim Carnahan |
-| Company Manager | Kate Egan |
 | Executive Producer | Adam Silberman, Eric Cornell |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Frances White, Matt Polk, Sasha Pensanti, Tom D'Ambrosio |
 | Producer | Anita Waxman, Bill Taylor, Cheryl Wiesenfeld, Chunsoo Shin, James L Nederlander, Jane Bergère, Joop Van+Den+Ende, Joshua Goodman, Judith Ann Abrams, Just+For+Laughs+Theatricals, Kevin King Templeton, Latitude Link, Lauren Stevens, Lucky Champions, Metro-Goldwyn-Mayer Inc., Roy Furman, Scott M. Delman, Stage Entertainment, Sylvester Stallone, Terry Allen Kramer, The Shubert Organization, Zane Tankel |
-| VP Marketing & Communications | Michele Groner |
 | associate producer | Michael Hildebrandt |
-| casting | Carrie Gardner |
 | executive producer | Adam Silberman |
-| general manager | Bespoke Theatricals |
-| general press representative | The Hartman Group |
 | producer | Cheryl Wiesenfeld |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | SpotCo |
 | Assistant Stage Manager | Kelly Stillwell, Kevin Bertolacci |
+| Associate Company Manager | Adam Jackson |
+| Associate General Manager | David Roth |
+| Casting | Carrie Gardner, Jim Carnahan |
+| Company Manager | Kate Egan |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Frances White, Matt Polk, Sasha Pensanti, Tom D'Ambrosio |
 | Production Stage Manager | Lisa Dawn Cave |
 | Stage Manager | Charles Underhill |
+| VP Marketing & Communications | Michele Groner |
 | assistant stage manager | Kelly Stillwell |
+| casting | Carrie Gardner |
+| general manager | Bespoke Theatricals |
+| general press representative | The Hartman Group |
 | production stage manager | Lisa Dawn Cave |
 | stage manager | Charles Underhill |
 

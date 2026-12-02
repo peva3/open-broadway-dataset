@@ -440,15 +440,33 @@ people:
       name: "Rhoda Mayerson"
       person_id: "92386"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate company manager"
+      name: "Alexandra Gushin"
+      person_id: "2748"
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "company manager"
+      name: "James Lawson"
+      person_id: "51792"
     - role: "assistant stage manager"
       name: "Justin Scribner"
       person_id: "61599"
+    - role: "casting"
+      name: "Megan Larche"
+      person_id: "77962"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "general press representative"
+      name: "Shaffer Coyle Public Relations"
+      person_id: "99455"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -458,6 +476,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Justin Scribner"
       person_id: "61599"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "Casting"
+      name: "Megan Larche Dominick"
+      person_id: "pbp-meganlarchedominick"
+    - role: "General Manager"
+      name: "The Charlotte Wilcox Company"
+      person_id: "pbp-thecharlottewilcoxcompany"
+    - role: "Company Manager"
+      name: "James Lawson"
+      person_id: "51792"
+    - role: "Associate Company Manager"
+      name: "Alexandra Gushin"
+      person_id: "2748"
+    - role: "General Press Representative"
+      name: "Shaffer Coyle Public Relations"
+      person_id: "99455"
+    - role: "General Press Representative"
+      name: "Bill Coyle"
+      person_id: "pbp-billcoyle"
+    - role: "General Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "General Press Representative"
+      name: "Adriana Douzos"
+      person_id: "pbp-adrianadouzos"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "drums, percussion"
       performer: "Brian Doherty"
@@ -729,31 +780,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Alexandra Gushin |
 | Associate Producer | Ginger Montel, Jesse Huot, Rhoda Mayerson |
-| Casting | Jack Bowdan, Jay Binder, Megan Larche Dominick |
-| Company Manager | James Lawson |
-| General Manager | The Charlotte Wilcox Company |
-| General Press Representative | Adriana Douzos, Bill Coyle, Jeremy Shaffer, Shaffer Coyle Public Relations |
 | Producer | Debra Black, East of Doheny, Hal Luftig, James L Nederlander, Jon B Platt, Patrick Catullo, Rick Steiner, Roland Sturm, Terry Allen Kramer, The Mayerson Bell Staton Group, Warren Trepp |
-| advertising | Inc. Spotco |
-| associate company manager | Alexandra Gushin |
 | associate producer | Ginger Montel |
-| casting | Megan Larche |
-| company manager | James Lawson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Shaffer Coyle Public Relations |
 | producer | Warren Trepp |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Justin Scribner |
+| Associate Company Manager | Alexandra Gushin |
+| Casting | Jack Bowdan, Jay Binder, Megan Larche Dominick |
+| Company Manager | James Lawson |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Adriana Douzos, Bill Coyle, Jeremy Shaffer, Shaffer Coyle Public Relations |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | David Sugarman |
+| advertising | Inc. Spotco |
 | assistant stage manager | Justin Scribner |
+| associate company manager | Alexandra Gushin |
+| casting | Megan Larche |
+| company manager | James Lawson |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Shaffer Coyle Public Relations |
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
 

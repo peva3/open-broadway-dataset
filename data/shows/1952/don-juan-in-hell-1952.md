@@ -85,12 +85,36 @@ people:
       name: "Paul Gregory"
       person_id: "87649"
   crew:
+    - role: "business manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "company manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - role: "stage manager"
       name: "Robert Gist"
       person_id: "94156"
     - role: "Stage Manager"
       name: "Robert Gist"
       person_id: "94156"
+    - role: "Business Manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Company Manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -257,22 +281,22 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Edward Choate |
-| Company Manager | Helen Richards |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Harvey B Sabinson |
 | Producer | Paul Gregory |
-| business manager | Edward Choate |
-| company manager | Helen Richards |
-| general press representative | Karl Bernstein |
-| press representative | Harvey B Sabinson |
 | producer | Paul Gregory |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Edward Choate |
+| Company Manager | Helen Richards |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson |
 | Stage Manager | Robert Gist |
+| business manager | Edward Choate |
+| company manager | Helen Richards |
+| general press representative | Karl Bernstein |
+| press representative | Harvey B Sabinson |
 | stage manager | Robert Gist |
 
 ## Orchestra

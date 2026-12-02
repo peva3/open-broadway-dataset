@@ -109,12 +109,24 @@ people:
     - role: "nysf production manager"
       name: "Andrew Mihok"
       person_id: "4766"
+    - role: "company manager"
+      name: "Bob MacDonald"
+      person_id: "12076"
     - role: "assistant stage manager"
       name: "Colin Garrey"
       person_id: "19313"
+    - role: "nysf general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "stage manager"
       name: "Penny Gebhard"
       person_id: "88780"
+    - role: "nysf general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -124,6 +136,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Colin Garrey"
       person_id: "19313"
+    - role: "NYSF General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Bob MacDonald"
+      person_id: "12076"
+    - role: "NYSF General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -297,17 +321,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard Gersten |
-| Company Manager | Bob MacDonald |
-| NYSF General Manager | Robert Kamlot |
-| NYSF General Press Representative | Merle Debuskey |
 | Original Producer | New York Shakespeare Festival |
-| Press Representative | Sol Jacobson |
 | Producer | Joseph Papp |
 | associate producer | Bernard Gersten |
-| company manager | Bob MacDonald |
-| nysf general manager | Robert Kamlot |
-| nysf general press representative | Merle Debuskey |
-| press representative | Sol Jacobson |
 | producer | Joseph Papp |
 | producer (by arrangement with) | James Goldie |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -317,10 +333,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Colin Garrey |
+| Company Manager | Bob MacDonald |
+| NYSF General Manager | Robert Kamlot |
+| NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| Press Representative | Sol Jacobson |
 | Stage Manager | Penny Gebhard |
 | assistant stage manager | Colin Garrey |
+| company manager | Bob MacDonald |
+| nysf general manager | Robert Kamlot |
+| nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
+| press representative | Sol Jacobson |
 | stage manager | Penny Gebhard |
 
 ## Orchestra

@@ -493,18 +493,36 @@ people:
       name: "Cincinnati Playhouse in the Park"
       person_id: "pbp-cincinnatiplayhouseinthepark"
   crew:
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
     - role: "assistant stage manager"
       name: "Claudia Lynch"
       person_id: "18849"
     - role: "production stage manager"
       name: "Gary Mickelson"
       person_id: "37743"
+    - role: "associate company manager"
+      name: "Jason Pelusio"
+      person_id: "53173"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "stage manager"
       name: "Newton Cole"
       person_id: "84499"
+    - role: "general manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "company manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -517,6 +535,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Claudia Lynch"
       person_id: "18849"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "General Manager"
+      name: "Jo Porter"
+      person_id: "pbp-joporter"
+    - role: "Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "Associate Company Manager"
+      name: "Jason Pelusio"
+      person_id: "53173"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Manager"
       name: "Hillary Blanken"
       person_id: "47063"
@@ -1088,32 +1136,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Jason Pelusio |
-| Casting | Telsey + Company |
-| Company Manager | Sammy Ledbetter |
-| General Manager | Jo Porter, Richard Frankel Productions |
-| General Press Representative | Barlow Hartman |
 | Original Producer | Cincinnati Playhouse in the Park |
-| Press Representative | John Barlow, Leslie Papa, Michael Hartman |
 | Producer | ATG Entertainment, Darren Bagert, Howard Panter, Marc Routh, Richard Frankel, Steven Baruch, Tom Viertel, TulchinBartner Productions |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Jason Pelusio |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Sammy Ledbetter |
-| general manager | Richard Frankel Productions |
-| press representative | Barlow Hartman Public Relations |
 | producer | Thomas Viertel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Claudia Lynch |
+| Associate Company Manager | Jason Pelusio |
+| Casting | Telsey + Company |
+| Company Manager | Sammy Ledbetter |
+| General Manager | Jo Porter, Richard Frankel Productions |
+| General Press Representative | Barlow Hartman |
+| Press Representative | John Barlow, Leslie Papa, Michael Hartman |
 | Production Manager | Hillary Blanken, Juniper Street Productions |
 | Production Stage Manager | Gary Mickelson |
 | Stage Manager | Newton Cole |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Claudia Lynch |
+| associate company manager | Jason Pelusio |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Sammy Ledbetter |
+| general manager | Richard Frankel Productions |
+| press representative | Barlow Hartman Public Relations |
 | production manager | Juniper Street Productions |
 | production stage manager | Gary Mickelson |
 | stage manager | Newton Cole |

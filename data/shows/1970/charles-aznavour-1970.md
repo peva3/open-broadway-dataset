@@ -63,7 +63,31 @@ people:
     - role: "Producer"
       name: "Norman Twain"
       person_id: "85512"
-  crew: []
+  crew:
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general press representative"
+      name: "Les Schecter"
+      person_id: "66609"
+    - role: "general manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "General Manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "General Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "General Press Representative"
+      name: "Les Schecter"
+      person_id: "66609"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra:
     - instrument: "trumpet and fleugelhorn"
       performer: "Alan Rubin"
@@ -170,7 +194,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -248,19 +271,20 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| General Manager | Sherman Gross |
-| General Press Representative | Frank Goodman, Les Schecter |
 | Producer | Norman Twain |
-| advertising | Fred Golden |
-| general manager | Sherman Gross |
-| general press representative | Les Schecter |
 | producer | Norman Twain |
 | producer (in association with) | Albert I Fill |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| General Manager | Sherman Gross |
+| General Press Representative | Frank Goodman, Les Schecter |
+| advertising | Fred Golden |
+| general manager | Sherman Gross |
+| general press representative | Les Schecter |
 
 ## Orchestra
 
@@ -316,7 +340,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

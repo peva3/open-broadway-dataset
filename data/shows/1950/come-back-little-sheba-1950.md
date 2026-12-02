@@ -192,9 +192,15 @@ people:
       name: "Phyllis Anderson"
       person_id: "89997"
   crew:
+    - role: "company manager"
+      name: "Max A Meyer"
+      person_id: "77287"
     - role: "assistant stage manager"
       name: "Paul Krauss"
       person_id: "87761"
+    - role: "press representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
     - role: "stage manager"
       name: "Philip S Barry"
       person_id: "89836"
@@ -204,6 +210,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Paul Krauss"
       person_id: "87761"
+    - role: "Company Manager"
+      name: "Max A Meyer"
+      person_id: "77287"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -473,12 +491,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Phyllis Anderson |
-| Company Manager | Max A Meyer |
-| Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
 | Producer | The Theatre Guild |
 | associate producer | Phyllis Anderson |
-| company manager | Max A Meyer |
-| press representative | Peggy Phillips |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -486,8 +500,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Paul Krauss |
+| Company Manager | Max A Meyer |
+| Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
 | Stage Manager | Philip S Barry |
 | assistant stage manager | Paul Krauss |
+| company manager | Max A Meyer |
+| press representative | Peggy Phillips |
 | stage manager | Philip S Barry |
 
 ## Orchestra

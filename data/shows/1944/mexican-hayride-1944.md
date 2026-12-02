@@ -969,12 +969,24 @@ people:
       name: "Michael Todd"
       person_id: "79229"
   crew:
+    - role: "general press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "stage manager"
       name: "John Scott"
       person_id: "58522"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "press representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
     - role: "general stage manager"
       name: "Sammy Lambert"
       person_id: "98280"
+    - role: "company manager"
+      name: "William G Norton"
+      person_id: "110652"
     - role: "General Stage Manager"
       name: "Sammy Lambert"
       person_id: "98280"
@@ -984,6 +996,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Margaret Sande"
       person_id: "72639"
+    - role: "Company Manager"
+      name: "William G Norton"
+      person_id: "110652"
+    - role: "General Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1271,24 +1295,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Company Manager | William G Norton |
-| General Press Representative | Bill Doll |
-| Press Representative | Lewis Harmon |
 | Producer | Michael Todd |
-| advertising | Lawrence Weiner |
-| company manager | William G Norton |
-| general press representative | Bill Doll |
-| press representative | Lewis Harmon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Margaret Sande |
+| Company Manager | William G Norton |
+| General Press Representative | Bill Doll |
 | General Stage Manager | Sammy Lambert |
+| Press Representative | Lewis Harmon |
 | Stage Manager | John Scott |
+| advertising | Lawrence Weiner |
+| company manager | William G Norton |
+| general press representative | Bill Doll |
 | general stage manager | Sammy Lambert |
+| press representative | Lewis Harmon |
 | stage manager | John Scott |
 
 ## Orchestra

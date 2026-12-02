@@ -540,15 +540,24 @@ people:
       name: "Cates Brothers"
       person_id: "15297"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production manager"
       name: "George Thorn"
       person_id: "39476"
+    - role: "company manager"
+      name: "Leonard Mulhern"
+      person_id: "66424"
     - role: "assistant stage manager"
       name: "Richard Via"
       person_id: "93220"
     - role: "stage manager"
       name: "Robert Maxwell"
       person_id: "94507"
+    - role: "press representative"
+      name: "Violet Welles"
+      person_id: "107733"
     - role: "Production Manager"
       name: "George Thorn"
       person_id: "39476"
@@ -558,6 +567,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Via"
       person_id: "93220"
+    - role: "Company Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "Press Representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -849,13 +870,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Company Manager | Leonard A Mulhern |
-| Press Representative | Gertrude Kirschner, Violet Welles |
 | Producer | Cates Brothers, Joseph Cates |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Leonard Mulhern |
-| press representative | Violet Welles |
 | producer | Joseph Cates |
 | producer (in association with) | Ltd. Beresford Productions |
 
@@ -863,10 +878,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Richard Via |
+| Company Manager | Leonard A Mulhern |
+| Press Representative | Gertrude Kirschner, Violet Welles |
 | Production Manager | George Thorn |
 | Stage Manager | Robert Maxwell |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Richard Via |
+| company manager | Leonard Mulhern |
+| press representative | Violet Welles |
 | production manager | George Thorn |
 | stage manager | Robert Maxwell |
 

@@ -235,18 +235,57 @@ people:
       name: "Yentl Productions"
       person_id: "112261"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Daniel R Bauer"
       person_id: "21045"
+    - role: "casting"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "general press representative"
+      name: "Josh Ellis"
+      person_id: "60298"
     - role: "production stage manager"
       name: "Robert T Bennett"
       person_id: "94864"
+    - role: "company manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "general manager"
+      name: "Inc. Theatrepop"
+      person_id: "103996"
     - role: "Production Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
     - role: "Stage Manager"
       name: "Daniel R Bauer"
       person_id: "21045"
+    - role: "Casting"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "General Manager"
+      name: "Proscenium Services, Inc"
+      person_id: "pbp-prosceniumservicesinc"
+    - role: "General Manager"
+      name: "TheatrePop, Inc."
+      person_id: "pbp-theatrepopinc"
+    - role: "Company Manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "General Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "General Press Representative"
+      name: "Reva Cooper"
+      person_id: "pbp-revacooper"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "Advertising"
+      name: "Fisher / LeDonne / Wilner"
+      person_id: "pbp-fisherledonnewilner"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -683,20 +722,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher / LeDonne / Wilner |
 | Associate Producer | Allan Matthews, Gintare Sileika Everett, Yentl Productions |
-| Casting | Deborah Brown |
-| Company Manager | Susan Gustafson |
-| General Manager | Proscenium Services, Inc, TheatrePop, Inc. |
-| General Press Representative | Adrian Bryan Brown, Joshua Ellis, Reva Cooper |
 | Original Producer | Milwaukee Repertory Company |
 | Producer | Gail Berman, Joan Stein, Kevin Dowling, Lynn Dowling, Melvyn J. Estrin, Susan R. Rose |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Yentl Productions |
-| casting | Deborah Brown |
-| company manager | Susan Gustafson |
-| general manager | Inc. Theatrepop |
-| general press representative | Josh Ellis |
 | producer | Joan Stein |
 | producer (by arrangement with) | AndrÃ© Ptaszynski |
 | producer (in association with) | George A Schapiro |
@@ -706,8 +735,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / LeDonne / Wilner |
+| Casting | Deborah Brown |
+| Company Manager | Susan Gustafson |
+| General Manager | Proscenium Services, Inc, TheatrePop, Inc. |
+| General Press Representative | Adrian Bryan Brown, Joshua Ellis, Reva Cooper |
 | Production Stage Manager | Robert Bennett |
 | Stage Manager | Daniel R Bauer |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Deborah Brown |
+| company manager | Susan Gustafson |
+| general manager | Inc. Theatrepop |
+| general press representative | Josh Ellis |
 | production stage manager | Robert T Bennett |
 | stage manager | Daniel R Bauer |
 

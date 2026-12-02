@@ -173,9 +173,24 @@ people:
     - role: "stage manager"
       name: "Amy Patricia Stern"
       person_id: "4414"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denys Baker"
+      person_id: "23102"
     - role: "production stage manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "casting"
+      name: "Mele Nagler"
+      person_id: "78071"
+    - role: "general manager"
+      name: "Nichole Larson"
+      person_id: "84633"
+    - role: "roundabout general manager"
+      name: "Sydney Beers"
+      person_id: "102516"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -384,18 +399,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| casting | Mele Nagler |
-| company manager | Denys Baker |
-| general manager | Nichole Larson |
-| press representative | Boneau  Bryan Brown |
 | producer | Roundabout Theatre Company |
-| roundabout general manager | Sydney Beers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| casting | Mele Nagler |
+| company manager | Denys Baker |
+| general manager | Nichole Larson |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Leslie C Lyter |
+| roundabout general manager | Sydney Beers |
 | stage manager | Amy Patricia Stern |
 
 ## Orchestra

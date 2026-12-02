@@ -180,9 +180,18 @@ people:
       name: "William A Brady"
       person_id: "110147"
   crew:
+    - role: "company manager"
+      name: "Dayton Stoddart"
+      person_id: "22511"
+    - role: "general manager"
+      name: "Forrest Haring"
+      person_id: "34440"
     - role: "stage manager"
       name: "Harry Barfoot"
       person_id: "43745"
+    - role: "press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
     - role: "assistant stage manager"
       name: "Kirk Ames"
       person_id: "63920"
@@ -192,6 +201,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kirk Ames"
       person_id: "63920"
+    - role: "General Manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "Company Manager"
+      name: "Dayton Stoddart"
+      person_id: "22511"
+    - role: "Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -336,13 +354,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Dayton Stoddart |
-| General Manager | Forrest C Haring |
-| Press Representative | John Peter Toohey |
 | Producer | Dwight Deere Wiman, William A Brady |
-| company manager | Dayton Stoddart |
-| general manager | Forrest Haring |
-| press representative | John Peter Toohey |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -350,8 +362,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Kirk Ames |
+| Company Manager | Dayton Stoddart |
+| General Manager | Forrest C Haring |
+| Press Representative | John Peter Toohey |
 | Stage Manager | Harry Barfoot |
 | assistant stage manager | Kirk Ames |
+| company manager | Dayton Stoddart |
+| general manager | Forrest Haring |
+| press representative | John Peter Toohey |
 | stage manager | Harry Barfoot |
 
 ## Orchestra

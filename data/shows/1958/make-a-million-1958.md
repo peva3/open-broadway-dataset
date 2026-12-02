@@ -237,15 +237,36 @@ people:
     - role: "stage manager"
       name: "Bruce Laffey"
       person_id: "13201"
+    - role: "press representative"
+      name: "David Lipsky"
+      person_id: "21997"
     - role: "assistant stage manager"
       name: "Edgar Hess"
       person_id: "26912"
+    - role: "company manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "general manager"
+      name: "Paul Vroom"
+      person_id: "88067"
     - role: "Production Stage Manager"
       name: "Bruce Laffey"
       person_id: "13201"
     - role: "Stage Manager"
       name: "Edgar Hess"
       person_id: "26912"
+    - role: "General Manager"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "Company Manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -393,22 +414,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harry Essex |
-| General Manager | Paul Vroom |
-| Press Representative | David Lipsky, Phillip Bloom |
 | Producer | Joel Spector, Sylvia Harris |
-| company manager | Harry Essex |
-| general manager | Paul Vroom |
-| press representative | David Lipsky |
 | producer | Joel Spector |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Essex |
+| General Manager | Paul Vroom |
+| Press Representative | David Lipsky, Phillip Bloom |
 | Production Stage Manager | Bruce Laffey |
 | Stage Manager | Edgar Hess |
 | assistant stage manager | Edgar Hess |
+| company manager | Harry Essex |
+| general manager | Paul Vroom |
+| press representative | David Lipsky |
 | stage manager | Bruce Laffey |
 
 ## Orchestra

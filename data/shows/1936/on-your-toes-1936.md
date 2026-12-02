@@ -622,6 +622,15 @@ people:
     - role: "stage manager"
       name: "Edward Mendelsohn"
       person_id: "28137"
+    - role: "press representative"
+      name: "Elise Chisholm"
+      person_id: "29418"
+    - role: "general manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "business manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
     - role: "assistant stage manager"
       name: "Robert Bentzen"
       person_id: "93763"
@@ -634,6 +643,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Bentzen"
       person_id: "93763"
+    - role: "General Manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "Business Manager"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
+    - role: "Press Representative"
+      name: "Elise Chisholm"
+      person_id: "29418"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -849,13 +867,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | John H. Del Bondio |
-| General Manager | Forrest C Haring |
-| Press Representative | Elise Chisholm |
 | Producer | Dwight Deere Wiman |
-| business manager | JH Del Bondio |
-| general manager | Forrest C Haring |
-| press representative | Elise Chisholm |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -863,8 +875,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Andy Anderson, Robert Bentzen |
+| Business Manager | John H. Del Bondio |
+| General Manager | Forrest C Haring |
+| Press Representative | Elise Chisholm |
 | Stage Manager | Edward Mendelsohn |
 | assistant stage manager | Robert Bentzen |
+| business manager | JH Del Bondio |
+| general manager | Forrest C Haring |
+| press representative | Elise Chisholm |
 | stage manager | Edward Mendelsohn |
 
 ## Orchestra

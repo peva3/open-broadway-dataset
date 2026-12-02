@@ -240,18 +240,48 @@ people:
     - role: "production stage manager"
       name: "John Beven"
       person_id: "56904"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "nysf general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
     - role: "stage manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "company manager"
+      name: "Roger Alan Gindi"
+      person_id: "95340"
     - role: "Production Stage Manager"
       name: "John Beven"
       person_id: "56904"
     - role: "Assistant Stage Manager"
       name: "Fai Walker Davis"
       person_id: "33362"
+    - role: "NYSF General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Robert Frissell"
+      person_id: "94125"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "Stage Manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "Company Manager"
+      name: "Roger Alan Gindi"
+      person_id: "95340"
+    - role: "Company Manager"
+      name: "Sally Campbell Morse"
+      person_id: "97900"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -569,17 +599,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard Gersten |
-| Company Manager | Robert Frissell, Roger Alan Gindi, Sally Campbell Morse |
-| General Press Representative | Merle Debuskey |
-| NYSF General Manager | Robert Kamlot |
 | Original Producer | New York Shakespeare Festival |
-| Press Representative | Leo Stern |
 | Producer | Joseph Papp, Woodie King |
 | associate producer | Bernard Gersten |
-| company manager | Roger Alan Gindi |
-| general press representative | Merle Debuskey |
-| nysf general manager | Robert Kamlot |
-| press representative | Leo Stern |
 | producer | Joseph Papp |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -589,9 +611,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Fai Walker Davis |
+| Company Manager | Robert Frissell, Roger Alan Gindi, Sally Campbell Morse |
+| General Press Representative | Merle Debuskey |
+| NYSF General Manager | Robert Kamlot |
+| Press Representative | Leo Stern |
 | Production Stage Manager | John Beven |
 | Stage Manager | Robert Kellogg |
 | assistant stage manager | Fai Walker Davis |
+| company manager | Roger Alan Gindi |
+| general press representative | Merle Debuskey |
+| nysf general manager | Robert Kamlot |
+| press representative | Leo Stern |
 | production stage manager | John Beven |
 | stage manager | Robert Kellogg |
 

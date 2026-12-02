@@ -298,18 +298,45 @@ people:
       name: "Sherman Ewing"
       person_id: "99787"
   crew:
+    - role: "company manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "press representative"
+      name: "Dick Williams"
+      person_id: "23544"
     - role: "stage manager"
       name: "Herman Glazer"
       person_id: "46786"
     - role: "assistant stage manager"
       name: "Ralph Douglas"
       person_id: "91045"
+    - role: "general manager"
+      name: "William Herz Jr."
+      person_id: "110849"
     - role: "Stage Manager"
       name: "Herman Glazer"
       person_id: "46786"
     - role: "Assistant Stage Manager"
       name: "Ralph Douglas"
       person_id: "91045"
+    - role: "General Manager"
+      name: "William Herz"
+      person_id: "110848"
+    - role: "Company Manager"
+      name: "Warren P. Munsell, Jr."
+      person_id: "pbp-warrenpmunselljr"
+    - role: "General Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Dick Williams"
+      person_id: "23544"
+    - role: "Press Representative"
+      name: "Michael O'Shea"
+      person_id: "79027"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -611,15 +638,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Warren P. Munsell, Jr. |
-| General Manager | William Herz |
-| General Press Representative | Bill Doll |
-| Press Representative | Dick Williams, Michael O'Shea |
 | Producer | Marjorie Ewing, Sherman Ewing |
-| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | William Herz Jr. |
-| general press representative | Bill Doll |
-| press representative | Dick Williams |
 | producer | Sherman Ewing |
 
 ## Stage Crew
@@ -627,8 +646,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ralph Douglas |
+| Company Manager | Warren P. Munsell, Jr. |
+| General Manager | William Herz |
+| General Press Representative | Bill Doll |
+| Press Representative | Dick Williams, Michael O'Shea |
 | Stage Manager | Herman Glazer |
 | assistant stage manager | Ralph Douglas |
+| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | William Herz Jr. |
+| general press representative | Bill Doll |
+| press representative | Dick Williams |
 | stage manager | Herman Glazer |
 
 ## Orchestra

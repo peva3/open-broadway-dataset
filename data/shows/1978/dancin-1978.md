@@ -319,6 +319,18 @@ people:
       name: "Patty Grubman"
       person_id: "87392"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "company manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "press"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "stage manager"
       name: "Perry Cline"
       person_id: "88933"
@@ -328,6 +340,9 @@ people:
     - role: "assistant stage manager"
       name: "Richard Korthaze"
       person_id: "92889"
+    - role: "press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -337,9 +352,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Korthaze"
       person_id: "92889"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
     - role: "Stage Manager"
       name: "Peter B Mumford"
       person_id: "89005"
+    - role: "Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
   orchestra:
     - instrument: "drums"
       performer: "Allen Herman"
@@ -958,31 +994,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Don Josephson |
 | Associate Producer | Patty Grubman |
-| Company Manager | G Warren McClane |
 | Executive Producer | Jules Fisher |
-| General Manager | Marvin A Krauss |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Susan L Schulman, William Schelble |
 | Producer | Columbia Pictures, Jules Fisher, The Shubert Organization |
-| advertising | Ash  LeDonne |
 | associate producer | Patty Grubman |
-| company manager | G Warren McClane |
 | executive producer | Jules Fisher |
-| general manager | Marvin A Krauss |
-| press | Merle Debuskey |
-| press representative | Susan L Schulman |
 | producer | Columbia Pictures |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Don Josephson |
 | Assistant Stage Manager | Richard Korthaze |
+| Company Manager | G Warren McClane |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Susan L Schulman, William Schelble |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Perry Cline, Peter B Mumford |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Richard Korthaze |
+| company manager | G Warren McClane |
+| general manager | Marvin A Krauss |
+| press | Merle Debuskey |
+| press representative | Susan L Schulman |
 | production stage manager | Peter B Mumford |
 | stage manager | Perry Cline |
 

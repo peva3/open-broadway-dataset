@@ -201,18 +201,66 @@ people:
       name: "David Mirvish"
       person_id: "22070"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "J Anthony Magner"
+      person_id: "49251"
     - role: "stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
     - role: "production stage manager"
       name: "Pamela Edington"
       person_id: "86630"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "assistant company manager"
+      name: "Wendy Orshan"
+      person_id: "109704"
     - role: "Production Stage Manager"
       name: "Pamela Edington"
       person_id: "86630"
     - role: "Stage Manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Company Manager"
+      name: "J Anthony Magner"
+      person_id: "49251"
+    - role: "Assistant Company Manager"
+      name: "Wendy Orshan"
+      person_id: "109704"
+    - role: "General Press Representative"
+      name: "The Joshua Ellis Office"
+      person_id: "pbp-thejoshuaellisoffice"
+    - role: "Press Consultant"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -426,21 +474,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Wendy Orshan |
-| Casting | Fran Kumin, Meg Simon |
-| Company Manager | J Anthony Magner |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | The Joshua Ellis Office |
-| Press Consultant | Richard Kornberg |
-| Press Representative | Adrian Bryan Brown, Susanne Tighe |
 | Producer | David Mirvish, Ed Mirvish |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Wendy Orshan |
-| casting | Meg Simon |
-| company manager | J Anthony Magner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ed Mirvish |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -449,8 +483,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Wendy Orshan |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | J Anthony Magner |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | The Joshua Ellis Office |
+| Press Consultant | Richard Kornberg |
+| Press Representative | Adrian Bryan Brown, Susanne Tighe |
 | Production Stage Manager | Pamela Edington |
 | Stage Manager | James Harker |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Wendy Orshan |
+| casting | Meg Simon |
+| company manager | J Anthony Magner |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Pamela Edington |
 | stage manager | James Harker |
 

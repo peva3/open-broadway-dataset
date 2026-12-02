@@ -128,9 +128,42 @@ people:
     - role: "production stage manager"
       name: "George Darveris"
       person_id: "38575"
+    - role: "company manager"
+      name: "Mark Andrews"
+      person_id: "74564"
+    - role: "general manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
+    - role: "general press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "George Darveris"
       person_id: "38575"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "General Manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
+    - role: "Company Manager"
+      name: "Mark Andrews"
+      person_id: "74564"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "James LL Morrison"
+      person_id: "51774"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Bass"
       performer: "Bill Ellison"
@@ -342,23 +375,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Mark Andrews |
-| General Manager | Marvin A. Krauss Associates, Nina Skriloff |
-| General Press Representative | Philip+Rinaldi+Publicity |
-| Press Representative | James LL Morrison, Philip Rinaldi |
 | Producer | Jujamcyn Theaters |
-| advertising | Inc. Serino Coyne |
-| company manager | Mark Andrews |
-| general manager | Nina Skriloff |
-| general press representative | Philip+Rinaldi+Publicity |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Mark Andrews |
+| General Manager | Marvin A. Krauss Associates, Nina Skriloff |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Press Representative | James LL Morrison, Philip Rinaldi |
 | Production Stage Manager | George Darveris |
+| advertising | Inc. Serino Coyne |
+| company manager | Mark Andrews |
+| general manager | Nina Skriloff |
+| general press representative | Philip+Rinaldi+Publicity |
 | production stage manager | George Darveris |
 
 ## Orchestra

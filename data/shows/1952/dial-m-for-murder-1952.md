@@ -124,9 +124,18 @@ people:
     - role: "assistant stage manager"
       name: "Bruce Jewell"
       person_id: "13193"
+    - role: "company manager"
+      name: "James Hughes"
+      person_id: "51668"
     - role: "stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "press representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "general manager"
+      name: "Robert Rapport"
+      person_id: "94706"
     - role: "Production Stage Manager"
       name: "Billy Matthews"
       person_id: "11573"
@@ -136,6 +145,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bruce Jewell"
       person_id: "13193"
+    - role: "General Manager"
+      name: "Robert Rapport"
+      person_id: "94706"
+    - role: "Company Manager"
+      name: "James Hughes"
+      person_id: "51668"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -345,14 +366,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Emmett Rogers |
-| Company Manager | James Hughes |
-| General Manager | Robert Rapport |
-| Press Representative | Frank Goodman, Richard Maney |
 | Producer | James P Sherwood |
 | associate producer | Emmett Rogers |
-| company manager | James Hughes |
-| general manager | Robert Rapport |
-| press representative | Richard Maney |
 | producer | James P Sherwood |
 
 ## Stage Crew
@@ -360,9 +375,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bruce Jewell |
+| Company Manager | James Hughes |
+| General Manager | Robert Rapport |
+| Press Representative | Frank Goodman, Richard Maney |
 | Production Stage Manager | Billy Matthews |
 | Stage Manager | Porter Van Zandt |
 | assistant stage manager | Bruce Jewell |
+| company manager | James Hughes |
+| general manager | Robert Rapport |
+| press representative | Richard Maney |
 | production stage manager | Billy Matthews |
 | stage manager | Porter Van Zandt |
 

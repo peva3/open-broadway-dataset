@@ -118,12 +118,45 @@ people:
       name: "Paul Libin"
       person_id: "87782"
   crew:
+    - role: "company manager"
+      name: "Don Roe"
+      person_id: "24090"
     - role: "production stage manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "casting"
+      name: "Rosalie Joseph"
+      person_id: "95948"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
     - role: "Production Stage Manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "Casting"
+      name: "Rosalie Joseph"
+      person_id: "95948"
+    - role: "Casting Associate"
+      name: "Marcia Turner"
+      person_id: "pbp-marciaturner"
+    - role: "Company Manager"
+      name: "Don Roe"
+      person_id: "24090"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Roger Bean"
+      person_id: "pbp-rogerbean"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -335,18 +368,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Casting | Rosalie Joseph |
-| Casting Associate | Marcia Turner |
-| Company Manager | Don Roe |
 | Consulting Producer | Paul Libin |
-| General Press Representative | Jeffrey Richards Associates |
-| Press Representative | Irene Gandy, Roger Bean |
 | Producer | Circle in the Square |
-| advertising | Russek Advertising |
-| casting | Rosalie Joseph |
-| company manager | Don Roe |
-| press representative | Jeffrey Richards Associates |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -354,7 +377,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting | Rosalie Joseph |
+| Casting Associate | Marcia Turner |
+| Company Manager | Don Roe |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Irene Gandy, Roger Bean |
 | Production Stage Manager | Jack Gianino |
+| advertising | Russek Advertising |
+| casting | Rosalie Joseph |
+| company manager | Don Roe |
+| press representative | Jeffrey Richards Associates |
 | production stage manager | Jack Gianino |
 
 ## Orchestra

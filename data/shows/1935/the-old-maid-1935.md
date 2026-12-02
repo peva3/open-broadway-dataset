@@ -173,15 +173,30 @@ people:
     - role: "general stage manager"
       name: "Harry Hanlon"
       person_id: "44033"
+    - role: "press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
+    - role: "business manager"
+      name: "Saul Abraham"
+      person_id: "98861"
     - role: "General Stage Manager"
       name: "Harry Hanlon"
       person_id: "44033"
     - role: "Assistant Stage Manager"
       name: "Edward T Howe"
       person_id: "28329"
+    - role: "Business Manager"
+      name: "Saul Abraham"
+      person_id: "98861"
+    - role: "Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
     - role: "Assistant Stage Manager"
       name: "Sanford McCauley"
       person_id: "98575"
+    - role: "Press"
+      name: "William Fields"
+      person_id: "110608"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -405,12 +420,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Saul Abraham |
-| Press | William Fields |
-| Press Representative | John Peter Toohey |
 | Producer | Harry Moses |
-| business manager | Saul Abraham |
-| press representative | John Peter Toohey |
 | producer | Harry Moses |
 
 ## Stage Crew
@@ -418,9 +428,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edward T Howe, Sanford McCauley |
+| Business Manager | Saul Abraham |
 | General Stage Manager | Harry Hanlon |
+| Press | William Fields |
+| Press Representative | John Peter Toohey |
 | assistant stage manager | Edward T Howe |
+| business manager | Saul Abraham |
 | general stage manager | Harry Hanlon |
+| press representative | John Peter Toohey |
 
 ## Orchestra
 

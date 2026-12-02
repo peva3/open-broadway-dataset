@@ -171,6 +171,27 @@ people:
     - role: "Stage Manager"
       name: "Russell W Johnson"
       person_id: "97009"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Laurel Ann Wilson"
+      person_id: "65048"
+    - role: "Company Manager"
+      name: "Sally Campbell Morse"
+      person_id: "97900"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Marketing Consultant"
+      name: "Delphine Lester"
+      person_id: "22902"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -575,20 +596,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Stephen J Albert |
-| Casting | Fran Kumin, Meg Simon |
-| Company Manager | Sally Campbell Morse |
 | Executive Producer | Benjamin Mordecai |
-| General Manager | Laurel Ann Wilson |
-| General Press Representative | Jeffrey Richards Associates |
-| Marketing Consultant | Delphine Lester |
 | Producer | Center Theatre Group, Gordon Davidson, Jujamcyn Theaters, Lloyd Richards, Yale Repertory Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Sally Campbell Morse |
+| General Manager | Laurel Ann Wilson |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing Consultant | Delphine Lester |
 | Production Stage Manager | Karen L Carpenter |
 | Stage Manager | Russell W Johnson |
 

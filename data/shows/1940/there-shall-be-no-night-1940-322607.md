@@ -321,9 +321,18 @@ people:
     - role: "stage manager"
       name: "Charva Chester"
       person_id: "17421"
+    - role: "company manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
     - role: "assistant stage manager"
       name: "Ralph Nelson"
       person_id: "91139"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Stage Manager"
       name: "Charva Chester"
       person_id: "17421"
@@ -333,6 +342,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Lawrence Farrell"
+      person_id: "65290"
+    - role: "Press"
+      name: "William Fields"
+      person_id: "110608"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -517,13 +535,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Company Manager | Lawrence Farrell |
-| Press | William Fields |
 | Producer | The Playwrights' Company, The Theatre Guild |
-| business manager | Victor Samrock |
-| company manager | Lawrence Farrell |
-| press representative | William Fields |
 | producer | Guild |
 
 ## Stage Crew
@@ -531,8 +543,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ralph Nelson, Robert Downing |
+| Business Manager | Victor Samrock |
+| Company Manager | Lawrence Farrell |
+| Press | William Fields |
 | Stage Manager | Charva Chester |
 | assistant stage manager | Ralph Nelson |
+| business manager | Victor Samrock |
+| company manager | Lawrence Farrell |
+| press representative | William Fields |
 | stage manager | Charva Chester |
 
 ## Orchestra

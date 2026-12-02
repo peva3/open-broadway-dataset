@@ -413,12 +413,30 @@ people:
     - role: "production stage manager"
       name: "Adam John Hunter"
       person_id: "794"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
     - role: "assistant stage manager"
       name: "David Redman Scott"
       person_id: "22188"
+    - role: "associate company manager"
+      name: "Jason Pelusio"
+      person_id: "53173"
     - role: "stage manager"
       name: "Julia P Jones"
       person_id: "61008"
+    - role: "general manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "company manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "production manager"
       name: "Showman Fabricators"
       person_id: "100000"
@@ -434,6 +452,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Newton Cole"
       person_id: "84499"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "General Manager"
+      name: "Jo Porter"
+      person_id: "pbp-joporter"
+    - role: "Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "Associate Company Manager"
+      name: "Jason Pelusio"
+      person_id: "53173"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Newton Cole"
       person_id: "84499"
@@ -1226,33 +1277,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Jason Pelusio |
-| Casting | Bernard Telsey |
-| Company Manager | Sammy Ledbetter |
-| General Manager | Jo Porter, Richard Frankel Productions |
-| General Press Representative | Barlow Hartman |
 | Original Producer on Broadway | Charles Woodward, Martin Richards, Mary Lea Johnson, Richard Barr, Robert Fryer |
 | Originating Producer | The Watermill Theatre |
-| Press Representative | John Barlow, Leslie Papa, Michael Hartman, Rick Miramontez |
 | Producer | ATG Entertainment, Adam Kenwright, Darren Bagert, Marc Routh, Norman Tulchin, Richard Frankel, Robert G Bartner, Steven Baruch, Ted Tulchin, Tom Viertel |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Jason Pelusio |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Sammy Ledbetter |
-| general manager | Richard Frankel Productions |
-| press representative | Barlow Hartman Public Relations |
 | producer | Thomas Viertel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Aja Kane, Newton Cole |
+| Associate Company Manager | Jason Pelusio |
+| Casting | Bernard Telsey |
+| Company Manager | Sammy Ledbetter |
+| General Manager | Jo Porter, Richard Frankel Productions |
+| General Press Representative | Barlow Hartman |
+| Press Representative | John Barlow, Leslie Papa, Michael Hartman, Rick Miramontez |
 | Production Manager | Showman Fabricators |
 | Production Stage Manager | Adam John Hunter |
 | Stage Manager | Julia P Jones, Newton Cole |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | David Redman Scott |
+| associate company manager | Jason Pelusio |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Sammy Ledbetter |
+| general manager | Richard Frankel Productions |
+| press representative | Barlow Hartman Public Relations |
 | production manager | Showman Fabricators |
 | production stage manager | Adam John Hunter |
 | stage manager | Julia P Jones |

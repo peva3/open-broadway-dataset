@@ -369,15 +369,48 @@ people:
       name: "The Circle Repertory Company"
       person_id: "pbp-thecirclerepertorycompany"
   crew:
+    - role: "casting consultant"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Strong David Warner"
+      person_id: "22453"
+    - role: "company manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
+    - role: "press consultant"
+      name: "Gary Murphy"
+      person_id: "37750"
+    - role: "advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
     - role: "stage manager"
       name: "M A Howard"
       person_id: "70549"
+    - role: "general press representative"
+      name: "The Joshua Ellis"
+      person_id: "103806"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
     - role: "Stage Manager"
       name: "M A Howard"
       person_id: "70549"
+    - role: "Casting Consultant"
+      name: "LaPadura- Hart"
+      person_id: "pbp-lapadurahart"
+    - role: "General Manager"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Company Manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
+    - role: "General Press Representative"
+      name: "The Joshua Ellis Office"
+      person_id: "pbp-thejoshuaellisoffice"
+    - role: "Advertising"
+      name: "LeDonne &amp; Wilner"
+      person_id: "pbp-ledonneampwilner"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -946,22 +979,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
 | Associate Producer | Lawrence J Wilker |
-| Casting Consultant | LaPadura- Hart |
-| Company Manager | Douglas C Baker |
-| General Manager | David, Strong, Warner, Inc. |
-| General Press Representative | The Joshua Ellis Office |
 | Original Producer | The Circle Repertory Company |
 | Producer | Christopher Gould, Suzanne Golden, The+Dodgers |
-| advertising | LeDonne  Wilner |
 | associate producer | Lawrence J Wilker |
-| casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Douglas C Baker |
-| general manager | Strong David Warner |
-| general press representative | The Joshua Ellis |
 | original producer | South Coast Repertory |
-| press consultant | Gary Murphy |
 | producer | Dodger Theatricals |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -969,8 +991,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| Casting Consultant | LaPadura- Hart |
+| Company Manager | Douglas C Baker |
+| General Manager | David, Strong, Warner, Inc. |
+| General Press Representative | The Joshua Ellis Office |
 | Production Stage Manager | James Harker |
 | Stage Manager | M A Howard |
+| advertising | LeDonne  Wilner |
+| casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Douglas C Baker |
+| general manager | Strong David Warner |
+| general press representative | The Joshua Ellis |
+| press consultant | Gary Murphy |
 | stage manager | M A Howard |
 
 ## Orchestra

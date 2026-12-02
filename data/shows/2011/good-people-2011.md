@@ -277,18 +277,63 @@ people:
       name: "Mandy Greenfield"
       person_id: "71853"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
     - role: "stage manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "general manager"
+      name: "Florie Seery"
+      person_id: "34349"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
     - role: "Production Stage Manager"
       name: "Roy Harris"
       person_id: "96547"
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Casting"
+      name: "Melcap Casting"
+      person_id: "78067"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Company Manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -709,20 +754,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | David Caparelliotis, Melcap Casting |
-| Company Manager | Seth Shepsle |
-| General Press Representative | Aperture Public Relations |
 | MTC Artistic Producer | Mandy Greenfield |
 | MTC Executive Producer | Barry Grove |
-| MTC General Manager | Florie Seery |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
 | Producer | Manhattan+Theatre+Club |
-| advertising | Inc. Spotco |
-| casting | David Caparelliotis |
-| company manager | Seth Shepsle |
-| general manager | Florie Seery |
-| general press representative | Boneau  Bryan Brown |
 | mtc artistic producer | Mandy Greenfield |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -730,8 +764,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | David Caparelliotis, Melcap Casting |
+| Company Manager | Seth Shepsle |
+| General Press Representative | Aperture Public Relations |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
+| advertising | Inc. Spotco |
+| casting | David Caparelliotis |
+| company manager | Seth Shepsle |
+| general manager | Florie Seery |
+| general press representative | Boneau  Bryan Brown |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 

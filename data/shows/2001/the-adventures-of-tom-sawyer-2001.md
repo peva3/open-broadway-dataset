@@ -578,15 +578,36 @@ people:
       name: "WattDobie Productions"
       person_id: "109572"
   crew:
+    - role: "press associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
+    - role: "press"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "David Hyslop"
       person_id: "21874"
+    - role: "general manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "assistant stage manager"
       name: "Scott Rollison"
       person_id: "99049"
+    - role: "company manager"
+      name: "Sean Free"
+      person_id: "99131"
+    - role: "associate company manager"
+      name: "Shelley Ott"
+      person_id: "99718"
+    - role: "marketing"
+      name: "Group"
+      person_id: "103832"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -596,6 +617,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Developmental Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "Company Manager"
+      name: "Sean Free"
+      person_id: "99131"
+    - role: "Associate Company Manager"
+      name: "Shelley Ott"
+      person_id: "99718"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "percussion"
       performer: "Charles Descarfino"
@@ -1133,7 +1184,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James L Nederlander, James M Nederlander, Nederlander Presentations Inc, WattDobie Productions |
+| producer | WattDobie Productions |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
+| Assistant Stage Manager | Scott Taylor Rollison |
 | Associate Company Manager | Shelley Ott |
 | Casting | Jim Carnahan |
 | Company Manager | Sean Free |
@@ -1142,24 +1201,16 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs |
-| Producer | James L Nederlander, James M Nederlander, Nederlander Presentations Inc, WattDobie Productions |
+| Production Manager | Arthur P Siccardi |
+| Stage Manager | David Hyslop |
 | advertising | Inc. Spotco |
+| assistant stage manager | Scott Rollison |
 | associate company manager | Shelley Ott |
 | company manager | Sean Free |
 | general manager | Devin Keudell |
 | marketing | Group |
 | press | Boneau  Bryan Brown |
 | press associate | Amy Jacobs |
-| producer | WattDobie Productions |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Scott Taylor Rollison |
-| Production Manager | Arthur P Siccardi |
-| Stage Manager | David Hyslop |
-| assistant stage manager | Scott Rollison |
 | production manager | Arthur Siccardi |
 | stage manager | David Hyslop |
 

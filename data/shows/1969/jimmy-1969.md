@@ -652,9 +652,18 @@ people:
       name: "Samuel Bronstein"
       person_id: "98308"
   crew:
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
     - role: "assistant stage manager"
       name: "Ellen Wittman"
       person_id: "30026"
+    - role: "company manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "press representative"
+      name: "Marvin Kohn"
+      person_id: "75471"
     - role: "stage manager"
       name: "Michael Sinclair"
       person_id: "79182"
@@ -670,6 +679,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ellen Wittman"
       person_id: "30026"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Company Manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "Press Representative"
+      name: "Marvin Kohn"
+      person_id: "75471"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -908,13 +926,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Samuel Bronstein |
-| Company Manager | G Warren McClane |
-| General Manager | Al Goldin |
-| Press Representative | Marvin Kohn |
 | Producer | Jack L Warner |
-| company manager | G Warren McClane |
-| general manager | Al Goldin |
-| press representative | Marvin Kohn |
 | producer | Jack L Warner |
 | producer (in association with) | Don Saxon |
 
@@ -923,9 +935,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ellen Wittman, Jeanna Belkin |
+| Company Manager | G Warren McClane |
+| General Manager | Al Goldin |
+| Press Representative | Marvin Kohn |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Michael Sinclair |
 | assistant stage manager | Ellen Wittman |
+| company manager | G Warren McClane |
+| general manager | Al Goldin |
+| press representative | Marvin Kohn |
 | stage manager | Michael Sinclair |
 
 ## Orchestra

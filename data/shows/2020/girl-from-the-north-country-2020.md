@@ -514,6 +514,12 @@ people:
     - role: "stage manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
     - role: "Production Stage Manager"
       name: "Jeff Brancato"
       person_id: "54145"
@@ -526,12 +532,57 @@ people:
     - role: "Production Props"
       name: "Emiliano Pares"
       person_id: "pbp-emilianopares"
+    - role: "Company Manager"
+      name: "Ashley Berman"
+      person_id: "7467"
+    - role: "Assistant Company Manager"
+      name: "Alexandra Wolfe"
+      person_id: "pbp-alexandrawolfe"
+    - role: "General Press Representative"
+      name: "Rubenstein"
+      person_id: "pbp-rubenstein"
+    - role: "General Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "General Press Representative"
+      name: "Nicole Suder"
+      person_id: "pbp-nicolesuder"
+    - role: "General Press Representative"
+      name: "Alexis Reynolds"
+      person_id: "pbp-alexisreynolds"
+    - role: "General Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing Strategy and Direction"
+      name: "On the Rialto"
+      person_id: "86069"
+    - role: "Digital Marketing and Advertising"
+      name: "ARTHOUSE"
+      person_id: "pbp-arthouse"
+    - role: "Integrated Experience Marketing"
+      name: "Super Awesome Friends"
+      person_id: "pbp-superawesomefriends"
     - role: "Assistant Stage Manager"
       name: "David Lurie-Perret"
       person_id: "pbp-davidlurieperret"
     - role: "Stage Manager"
       name: "David Lurie-Perret"
       person_id: "pbp-davidlurieperret"
+    - role: "Associate Company Manager"
+      name: "Elizabeth Rublein"
+      person_id: "pbp-elizabethrublein"
+    - role: "Press and Marketing Reach"
+      name: "Linda J. Stewart"
+      person_id: "pbp-lindajstewart"
+    - role: "Assistant Company Manager"
+      name: "Indigo Sparks"
+      person_id: "pbp-indigosparks"
+    - role: "Company Manager"
+      name: "Alexandra Wolfe"
+      person_id: "pbp-alexandrawolfe"
   orchestra:
     - instrument: "Piano/Harmonium"
       performer: "Marco Paguia"
@@ -967,17 +1018,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Alexandra Wolfe, Indigo Sparks |
-| Associate Company Manager | Elizabeth Rublein |
-| Casting | Heidi Griffiths, Jordan Thaler |
-| Company Manager | Alexandra Wolfe, Ashley Berman |
-| Digital Marketing and Advertising | ARTHOUSE |
 | Executive Producer | Aaron Lustbader |
-| General Press Representative | Alexis Reynolds, Amy Jacobs, Juliana Hannett, Nicole Suder, Rubenstein |
-| Integrated Experience Marketing | Super Awesome Friends |
-| Marketing Strategy and Direction | On the Rialto |
-| Press and Marketing Reach | Linda J. Stewart |
 | Producer | Barbara Freitag, Charlie Parsons, David Mirvish, Diana DiMenna, Dianne Roberts, Eric and Marsi Gardiner, Independent Presenters Network, John Gore Organization, Len Blavatnik, MaryBeth O'Connor, Nederlander Presentations Inc, Patrick Catullo, Rod Kaats, Runaway Entertainment, Sony Music Entertainment, SonyATV+Music+Publishing, Steven Lappin, The Old Vic Theatre, The Public Theater, The+Dodgers, Tommy Mottola, Tristan Baker |
 | Producer, The Old Vic | Georgia Gatti |
 
@@ -985,7 +1026,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Alexandra Wolfe, Indigo Sparks |
 | Assistant Stage Manager | David Lurie-Perret, Kaelyn Kreicbergs |
+| Associate Company Manager | Elizabeth Rublein |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Alexandra Wolfe, Ashley Berman |
+| Digital Marketing and Advertising | ARTHOUSE |
+| General Press Representative | Alexis Reynolds, Amy Jacobs, Juliana Hannett, Nicole Suder, Rubenstein |
+| Integrated Experience Marketing | Super Awesome Friends |
+| Marketing Strategy and Direction | On the Rialto |
+| Press and Marketing Reach | Linda J. Stewart |
 | Production Props | Emiliano Pares |
 | Production Stage Manager | Jeff Brancato |
 | Stage Manager | David Lurie-Perret, Laurie Goldfeder |

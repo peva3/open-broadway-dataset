@@ -503,12 +503,57 @@ people:
       name: "PJ Miller"
       person_id: "86525"
   crew:
+    - role: "press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "general manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
     - role: "Stage Manager"
       name: "James Latus"
       person_id: "51788"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "Company Manager"
+      name: "Alexandra Agosta"
+      person_id: "pbp-alexandraagosta"
+    - role: "Assistant Company Manager"
+      name: "Kendall Booher"
+      person_id: "63254"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Christopher Pineda"
+      person_id: "pbp-christopherpineda"
+    - role: "Press Representative"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
+    - role: "Press Representative"
+      name: "Steven Strauss"
+      person_id: "101716"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Interactive Marketing Service"
+      name: "Broadway's+Best+Shows"
+      person_id: "13043"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1015,19 +1060,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Kendall Booher |
 | Associate Producer | Dominick LaRuffa, Jr., Michael Crea, PJ Miller, Rob Hinderliter |
-| Casting | Telsey + Company, William Cantler |
-| Company Manager | Alexandra Agosta |
-| General Press Representative | Jeffrey Richards Associates |
-| Interactive Marketing Service | Broadway's+Best+Shows |
-| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Steven Strauss, Thomas Raynor |
 | Producer | Barbara Freitag, Cathy Chernoff, Cheryl Wiesenfeld, Double Gemini Productions, Gabrielle Palitz, Gene R. Korf, Harvey Weinstein, JAM Theatricals, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Louise L. Gund, Luigi Caiola, Rebecca Gold, Scott M. Delman, Stephanie P McClelland, Will Trice, William Berlind |
 | associate producer | PJ Miller |
-| general manager | RichardsCliman Inc |
-| general manager richards / climan, inc. | Tamar Climan |
-| press representative | Jeffrey Richards Associates |
 | producer | Cheryl Wiesenfeld |
 | producer (original) | Oregon+Shakespeare+Festival |
 
@@ -1035,8 +1070,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Kendall Booher |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Alexandra Agosta |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing Service | Broadway's+Best+Shows |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Steven Strauss, Thomas Raynor |
 | Production Stage Manager | Matthew Farrell |
 | Stage Manager | James Latus |
+| general manager | RichardsCliman Inc |
+| general manager richards / climan, inc. | Tamar Climan |
+| press representative | Jeffrey Richards Associates |
 
 ## Orchestra
 

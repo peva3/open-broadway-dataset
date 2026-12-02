@@ -793,9 +793,33 @@ people:
       name: "Bonnie Comley"
       person_id: "12408"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "marketing"
+      name: "Hugh Hysell Communications"
+      person_id: "47681"
+    - role: "casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - role: "second assistant stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "company manager"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "associate company manager"
+      name: "Rachel M Tischler"
+      person_id: "90854"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Stage Manager"
       name: "Richard Hester"
       person_id: "92816"
@@ -805,6 +829,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Carrie Meconis"
       person_id: "pbp-carriemeconis"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "Company Manager"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Associate Company Manager"
+      name: "Rachel M Tischler"
+      person_id: "90854"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "bass"
       performer: "Bill Ellison"
@@ -1703,7 +1757,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Anita Waxman, Bonnie Comley, Elizabeth Williams, Harvey Weinstein, Michael Watt, Robert Fox, Roger Marino, Ron Kastner, Stewart F Lane, WWLC |
+| producer | Elizabeth Williams |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
+| Assistant Stage Manager | Carrie Meconis |
 | Associate Company Manager | Rachel M Tischler |
 | Casting | Jim Carnahan |
 | Company Manager | Ken Davenport |
@@ -1711,7 +1773,7 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations |
 | Press Associate | Aaron Meier, Jackie Green, Jim Byk |
 | Press Representative | Adrian Bryan Brown |
-| Producer | Anita Waxman, Bonnie Comley, Elizabeth Williams, Harvey Weinstein, Michael Watt, Robert Fox, Roger Marino, Ron Kastner, Stewart F Lane, WWLC |
+| Stage Manager | Jim Woolley, Richard Hester |
 | advertising | Inc. Spotco |
 | associate company manager | Rachel M Tischler |
 | casting | Jim Carnahan |
@@ -1720,14 +1782,6 @@ No guest appearances recorded.
 | marketing | Hugh Hysell Communications |
 | press associate | Aaron Meier |
 | press representative | Boneau  Bryan Brown |
-| producer | Elizabeth Williams |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Carrie Meconis |
-| Stage Manager | Jim Woolley, Richard Hester |
 | second assistant stage manager | Jim Woolley |
 
 ## Orchestra

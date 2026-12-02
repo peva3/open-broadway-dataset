@@ -141,6 +141,15 @@ people:
     - role: "production stage manager"
       name: "Audrey Koran"
       person_id: "7626"
+    - role: "press representative"
+      name: "Lenny Traube"
+      person_id: "65982"
+    - role: "general manager"
+      name: "Max Gendel"
+      person_id: "77334"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
     - role: "stage manager"
       name: "Rick Ralston"
       person_id: "93351"
@@ -150,6 +159,18 @@ people:
     - role: "Stage Manager"
       name: "Rick Ralston"
       person_id: "93351"
+    - role: "General Manager"
+      name: "Max Gendel"
+      person_id: "77334"
+    - role: "Press"
+      name: "Lenny Traube"
+      person_id: "65982"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -312,21 +333,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
-| General Manager | Max Gendel |
-| Press | Lenny Traube |
 | Producer | Shepard Traube |
-| advertising | Mike Mones |
-| general manager | Max Gendel |
-| press representative | Lenny Traube |
 | producer | Shepard Traube |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| General Manager | Max Gendel |
+| Press | Lenny Traube |
 | Production Stage Manager | Audrey Koran |
 | Stage Manager | Rick Ralston |
+| advertising | Mike Mones |
+| general manager | Max Gendel |
+| press representative | Lenny Traube |
 | production stage manager | Audrey Koran |
 | stage manager | Rick Ralston |
 

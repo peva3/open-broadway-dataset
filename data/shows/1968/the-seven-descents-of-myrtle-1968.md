@@ -139,9 +139,21 @@ people:
     - role: "production stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "Production Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Robert Larkin"
+      person_id: "94390"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -298,17 +310,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Samuel Liff |
-| Press Representative | Harvey B Sabinson, Lee Solters, Robert Larkin |
 | Producer | David Merrick |
 | associate producer | Samuel Liff |
-| press representative | Lee Solters |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters, Robert Larkin |
 | Production Stage Manager | Charles Blackwell |
+| press representative | Lee Solters |
 | production stage manager | Charles Blackwell |
 
 ## Orchestra

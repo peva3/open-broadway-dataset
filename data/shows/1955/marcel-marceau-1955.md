@@ -82,6 +82,15 @@ people:
     - role: "Production Stage Manager"
       name: "Robert Woods"
       person_id: "95014"
+    - role: "Company Manager"
+      name: "Richard Skinner"
+      person_id: "93155"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -201,8 +210,6 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Richard Skinner |
-| Press Representative | Ben Kornzweig, Robert Ganshaw |
 | Producer | Jean de Rigault, Ronald A. Wilford Associates, Inc., The Phoenix Theatre Company |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -210,6 +217,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Skinner |
+| Press Representative | Ben Kornzweig, Robert Ganshaw |
 | Production Stage Manager | Robert Woods |
 | production stage manager | Robert Woods |
 

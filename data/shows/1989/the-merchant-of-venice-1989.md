@@ -436,9 +436,21 @@ people:
       name: "Thelma Holt"
       person_id: "104036"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "casting consultant"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
     - role: "production stage manager"
       name: "Thomas A Kelly"
       person_id: "104325"
@@ -448,6 +460,18 @@ people:
     - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "Casting Consultant"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Joseph P. Harris Associates"
+      person_id: "pbp-josephpharrisassociates"
+    - role: "General Press Representative"
+      name: "The Joshua Ellis Office"
+      person_id: "pbp-thejoshuaellisoffice"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra:
     - instrument: "Violin"
       performer: "Christina Sunnerstam"
@@ -818,18 +842,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Casting Consultant | Johnson Liff Associates |
 | Executive Producer | Thelma Holt |
-| General Manager | Joseph P. Harris Associates |
-| General Press Representative | The Joshua Ellis Office |
 | Original Producer | The Peter Hall Company |
 | Producer | Duncan C Weldon, Jerome Minskoff |
-| advertising | Lawrence Weiner And Associates |
-| casting consultant | Johnson Liff  Zerman |
 | executive producer | Thelma Holt |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Duncan C Weldon |
 | producer (in association with) | Punch Productions |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -838,8 +854,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting Consultant | Johnson Liff Associates |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | The Joshua Ellis Office |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Charles Kindl |
+| advertising | Lawrence Weiner And Associates |
+| casting consultant | Johnson Liff  Zerman |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Thomas A Kelly |
 | stage manager | Charles Kindl |
 

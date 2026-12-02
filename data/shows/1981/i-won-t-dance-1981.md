@@ -105,9 +105,18 @@ people:
       name: "Neal Du Brock"
       person_id: "84008"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "casting"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
+    - role: "general press representative"
+      name: "Louise Ment"
+      person_id: "69553"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
@@ -117,6 +126,15 @@ people:
     - role: "Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "Casting"
+      name: "Feuer &amp; Ritzer"
+      person_id: "pbp-feuerampritzer"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "Advertising"
+      name: "Interart"
+      person_id: "pbp-interart"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -257,23 +275,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Interart |
 | Associate Producer | Neal Du Brock |
-| Casting | Feuer &amp; Ritzer |
-| General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Producer | David Merrick |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Neal Du Brock |
-| casting | Feuer  Ritzer |
-| general press representative | Louise Ment |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart |
+| Casting | Feuer &amp; Ritzer |
+| General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Feuer  Ritzer |
+| general press representative | Louise Ment |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 

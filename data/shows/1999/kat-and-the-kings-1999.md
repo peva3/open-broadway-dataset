@@ -247,12 +247,24 @@ people:
       name: "Patrick Molony"
       person_id: "87236"
   crew:
+    - role: "press representative"
+      name: "Helene Davis"
+      person_id: "45776"
     - role: "production stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
     - role: "stage manager"
       name: "Paul J Smith"
       person_id: "87714"
+    - role: "general manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Steven H David"
+      person_id: "101655"
     - role: "Production Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
@@ -262,6 +274,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "U.S. Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "General Manager"
+      name: "David W. Caldwell"
+      person_id: "pbp-davidwcaldwell"
+    - role: "Company Manager"
+      name: "Steven H David"
+      person_id: "101655"
+    - role: "General Press Representative"
+      name: "Helene Davis"
+      person_id: "45776"
+    - role: "Press Representative"
+      name: "Beth Stevens"
+      person_id: "10345"
+    - role: "Promotions/Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "bass"
       performer: "Francisco Centeno"
@@ -654,20 +690,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Patrick Molony |
-| Company Manager | Steven H David |
-| General Manager | David W. Caldwell, Richard Frankel Productions |
-| General Press Representative | Helene Davis |
-| Press Representative | Beth Stevens |
 | Producer | David Rosenbauer, Harriet Newman Leve, Judith Rosenbauer |
-| Promotions/Marketing | TMG - The Marketing Group |
-| U.S. Casting | Jay Binder |
-| advertising | Inc. Spotco |
 | associate producer | Patrick Molony |
-| company manager | Steven H David |
-| general manager | Richard Frankel Productions |
-| press representative | Helene Davis |
 | producer | Judith Rosenbauer |
 | producer (by special arrangement with) | Nick Salmon |
 | producer (in association with) | Marc Routh |
@@ -676,9 +701,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Laurie Goldfeder |
+| Company Manager | Steven H David |
+| General Manager | David W. Caldwell, Richard Frankel Productions |
+| General Press Representative | Helene Davis |
+| Press Representative | Beth Stevens |
 | Production Stage Manager | Pat Sosnow |
+| Promotions/Marketing | TMG - The Marketing Group |
 | Stage Manager | Paul J Smith |
+| U.S. Casting | Jay Binder |
+| advertising | Inc. Spotco |
+| company manager | Steven H David |
+| general manager | Richard Frankel Productions |
+| press representative | Helene Davis |
 | production stage manager | Pat Sosnow |
 | stage manager | Paul J Smith |
 

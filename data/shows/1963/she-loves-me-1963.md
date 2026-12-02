@@ -353,6 +353,9 @@ people:
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "stage manager"
       name: "Tom Stone"
       person_id: "105627"
@@ -365,6 +368,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jack Leigh"
       person_id: "50413"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Press Representative"
+      name: "Warren Pincus"
+      person_id: "109544"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -618,10 +636,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Carl Fisher |
-| Press Representative | Lewis Harmon, Mary Bryant, Sol Jacobson, Warren Pincus |
 | Producer | Harold Prince |
-| press representative | Sol Jacobson |
 | producer | Harold Prince |
 | producer (in association with) | Lawrence N Kasha, Philip C McKenna |
 
@@ -630,8 +645,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jack Leigh |
+| General Manager | Carl Fisher |
+| Press Representative | Lewis Harmon, Mary Bryant, Sol Jacobson, Warren Pincus |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | Tom Stone |
+| press representative | Sol Jacobson |
 | production stage manager | Ruth Mitchell |
 | stage manager | Tom Stone |
 

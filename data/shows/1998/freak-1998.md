@@ -103,18 +103,60 @@ people:
       name: "Gregory Mosher"
       person_id: "41996"
   crew:
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "marketing"
+      name: "Inc. Fourfront"
+      person_id: "34472"
+    - role: "company manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
     - role: "assistant stage manager"
       name: "Maximo Torres"
       person_id: "77462"
     - role: "production stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "general manager"
+      name: "\"i\" Robert Cole"
+      person_id: "93896"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
     - role: "Assistant Stage Manager"
       name: "Maximo Torres"
       person_id: "77462"
+    - role: "General Manager"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "Company Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Press Representative"
+      name: "Jonathan Schwartz"
+      person_id: "59193"
+    - role: "Personal Publicity for Mr. Leguizamo"
+      name: "Ina Treciokas"
+      person_id: "48218"
+    - role: "Personal Publicity for Mr. Leguizamo"
+      name: "Kelly Bush"
+      person_id: "pbp-kellybush"
+    - role: "Marketing"
+      name: "FourFront, Inc."
+      person_id: "pbp-fourfrontinc"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -429,27 +471,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Lisa M Poyer |
-| General Manager | Robert Cole |
-| Marketing | FourFront, Inc. |
-| Personal Publicity for Mr. Leguizamo | Ina Treciokas, Kelly Bush |
-| Press Representative | Bill Evans &amp; Associates, Jim Randolph, Jonathan Schwartz |
 | Producer | Arielle Tepper, Bill Haber, Gregory Mosher |
-| advertising | Inc. Spotco |
-| company manager | Lisa M Poyer |
-| general manager | "i" Robert Cole |
-| marketing | Inc. Fourfront |
-| press representative | Bill Evans +Associates |
 | producer | Gregory Mosher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Maximo Torres |
+| Company Manager | Lisa M Poyer |
+| General Manager | Robert Cole |
+| Marketing | FourFront, Inc. |
+| Personal Publicity for Mr. Leguizamo | Ina Treciokas, Kelly Bush |
+| Press Representative | Bill Evans &amp; Associates, Jim Randolph, Jonathan Schwartz |
 | Production Stage Manager | Pat Sosnow |
+| advertising | Inc. Spotco |
 | assistant stage manager | Maximo Torres |
+| company manager | Lisa M Poyer |
+| general manager | "i" Robert Cole |
+| marketing | Inc. Fourfront |
+| press representative | Bill Evans +Associates |
 | production stage manager | Pat Sosnow |
 
 ## Orchestra

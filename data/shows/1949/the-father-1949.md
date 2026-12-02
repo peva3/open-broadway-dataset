@@ -145,12 +145,30 @@ people:
     - role: "stage manager"
       name: "Elmer Brown"
       person_id: "30147"
+    - role: "press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "general manager"
+      name: "Paul Vroom"
+      person_id: "88067"
     - role: "Stage Manager"
       name: "Elmer Brown"
       person_id: "30147"
     - role: "Assistant Stage Manager"
       name: "Charles Snyder"
       person_id: "16990"
+    - role: "General Manager"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -341,13 +359,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Paul Vroom |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Harvey B Sabinson |
 | Producer | Richard W Krakauer, Robert L Joseph |
-| general manager | Paul Vroom |
-| general press representative | Karl Bernstein |
-| press representative | Harvey B Sabinson |
 | producer | Richard W Krakauer |
 | producer (in association with) | Harry Brandt |
 
@@ -356,8 +368,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Charles Snyder |
+| General Manager | Paul Vroom |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson |
 | Stage Manager | Elmer Brown |
 | assistant stage manager | Charles Snyder |
+| general manager | Paul Vroom |
+| general press representative | Karl Bernstein |
+| press representative | Harvey B Sabinson |
 | stage manager | Elmer Brown |
 
 ## Orchestra

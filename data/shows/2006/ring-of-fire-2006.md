@@ -525,15 +525,39 @@ people:
       name: "David Maltby"
       person_id: "pbp-davidmaltby"
   crew:
+    - role: "associate company manager"
+      name: "Adam Miller"
+      person_id: "807"
     - role: "stage manager"
       name: "Beverly Jenkins"
       person_id: "10941"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Brannon Wiles"
+      person_id: "12689"
+    - role: "casting"
+      name: "Dave Clemmons Casting"
+      person_id: "21396"
+    - role: "associate general manager"
+      name: "Jamie Tyrol"
+      person_id: "52366"
     - role: "production stage manager"
       name: "Mark Dobrow"
       person_id: "74617"
     - role: "assistant stage manager"
       name: "Nancy Elizabeth Vest"
       person_id: "83471"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "associate casting"
+      name: "Sarah Schatz"
+      person_id: "98796"
+    - role: "company manager"
+      name: "Susan Bell"
+      person_id: "102029"
     - role: "Production Stage Manager"
       name: "Mark Dobrow"
       person_id: "74617"
@@ -543,6 +567,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nancy Elizabeth Vest"
       person_id: "83471"
+    - role: "Casting"
+      name: "Dave Clemmons"
+      person_id: "21395"
+    - role: "Associate General Manager"
+      name: "Jamie Tyrol"
+      person_id: "52366"
+    - role: "Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "Associate Company Manager"
+      name: "Adam J Miller"
+      person_id: "788"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Shanna Marcus"
+      person_id: "pbp-shannamarcus"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Web Design and Online Marketing Strategy"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -809,36 +869,36 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate Company Manager | Adam J Miller |
-| Associate General Manager | Jamie Tyrol |
 | Associate Producer | David Maltby, IDT Entertainment, Tamlyn Freund |
-| Casting | Dave Clemmons |
-| Company Manager | Susan Bell |
 | Executive Producer | James B Freydberg |
-| Marketing | HHC Marketing |
-| Press Representative | Aperture Public Relations, Chris Boneau, Jessica Johnson, Matt Polk, Shanna Marcus |
 | Producer | Bob Cuillo, CTM Productions, GFOUR Productions, James B Freydberg, William Meade |
-| Web Design and Online Marketing Strategy | Situation Interactive |
-| advertising | Inc. Spotco |
-| associate casting | Sarah Schatz |
-| associate company manager | Adam Miller |
-| associate general manager | Jamie Tyrol |
 | associate producer | Tamlyn Freund Yerkes |
-| casting | Dave Clemmons Casting |
-| company manager | Susan Bell |
-| general manager | Brannon Wiles |
-| press representative | Boneau  Bryan Brown |
 | producer | GFOUR Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Nancy Elizabeth Vest |
+| Associate Company Manager | Adam J Miller |
+| Associate General Manager | Jamie Tyrol |
+| Casting | Dave Clemmons |
+| Company Manager | Susan Bell |
+| Marketing | HHC Marketing |
+| Press Representative | Aperture Public Relations, Chris Boneau, Jessica Johnson, Matt Polk, Shanna Marcus |
 | Production Stage Manager | Mark Dobrow |
 | Stage Manager | Beverly Jenkins |
+| Web Design and Online Marketing Strategy | Situation Interactive |
+| advertising | Inc. Spotco |
 | assistant stage manager | Nancy Elizabeth Vest |
+| associate casting | Sarah Schatz |
+| associate company manager | Adam Miller |
+| associate general manager | Jamie Tyrol |
+| casting | Dave Clemmons Casting |
+| company manager | Susan Bell |
+| general manager | Brannon Wiles |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Mark Dobrow |
 | stage manager | Beverly Jenkins |
 

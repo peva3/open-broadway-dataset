@@ -252,6 +252,15 @@ people:
     - role: "stage manager"
       name: "Bob Paschall"
       person_id: "12112"
+    - role: "company manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "press representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "business manager"
+      name: "Richard E French"
+      person_id: "92682"
     - role: "Stage Manager"
       name: "Charles Durand"
       person_id: "16204"
@@ -261,6 +270,18 @@ people:
     - role: "Stage Manager"
       name: "Bob Paschall"
       person_id: "12112"
+    - role: "Business Manager"
+      name: "Richard E French"
+      person_id: "92682"
+    - role: "Company Manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Press Representative"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -428,13 +449,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Richard E French |
-| Company Manager | Edward Choate |
-| Press Representative | George Ross, Madelin Blitzstein |
 | Producer | Courtney Burr |
-| business manager | Richard E French |
-| company manager | Edward Choate |
-| press representative | George Ross |
 | producer | Courtney Burr |
 | producer (in association with) | Sterling Productions |
 
@@ -442,7 +457,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Richard E French |
+| Company Manager | Edward Choate |
+| Press Representative | George Ross, Madelin Blitzstein |
 | Stage Manager | Bob Paschall, Charles Durand, Tom McDermott |
+| business manager | Richard E French |
+| company manager | Edward Choate |
+| press representative | George Ross |
 | stage manager | Bob Paschall |
 
 ## Orchestra

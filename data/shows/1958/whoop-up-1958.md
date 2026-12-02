@@ -518,6 +518,15 @@ people:
       name: "Ernest H Martin"
       person_id: "31506"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "general manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "general press representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - role: "stage manager"
       name: "Lawrence Kasha"
       person_id: "65327"
@@ -527,6 +536,9 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "press assistant"
+      name: "Robert E Feinberg"
+      person_id: "94021"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -539,6 +551,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Paul Michael"
       person_id: "87844"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Press Assistant"
+      name: "Robert E Feinberg"
+      person_id: "94021"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -773,24 +797,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Ira Bernstein |
-| General Press Representative | Karl N Bernstein |
-| Press Assistant | Robert E Feinberg |
-| Press Representative | Ben Kornzweig |
 | Producer | Cy Feuer, Ernest H Martin |
-| general manager | Ira Bernstein |
-| general press representative | Karl Bernstein |
-| press assistant | Robert E Feinberg |
-| press representative | Ben Kornzweig |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Michael Kasdan, Paul Michael |
+| General Manager | Ira Bernstein |
+| General Press Representative | Karl N Bernstein |
+| Press Assistant | Robert E Feinberg |
+| Press Representative | Ben Kornzweig |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Lawrence Kasha |
 | assistant stage manager | Paul Michael |
+| general manager | Ira Bernstein |
+| general press representative | Karl Bernstein |
+| press assistant | Robert E Feinberg |
+| press representative | Ben Kornzweig |
 | production stage manager | Phil Friedman |
 | stage manager | Lawrence Kasha |
 

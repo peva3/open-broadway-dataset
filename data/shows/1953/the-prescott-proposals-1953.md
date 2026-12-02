@@ -241,9 +241,18 @@ people:
       name: "Leland Hayward"
       person_id: "65886"
   crew:
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "press assistant"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
     - role: "production stage manager"
       name: "Edmund Baylies"
       person_id: "27278"
+    - role: "general manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
     - role: "stage manager"
       name: "Ross Hertz"
       person_id: "96397"
@@ -253,6 +262,18 @@ people:
     - role: "Stage Manager"
       name: "Ross Hertz"
       person_id: "96397"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "Press Assistant"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -407,21 +428,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Herman Bernstein |
-| Press Assistant | Betty Lee Hunt |
-| Press Representative | Abner D Klipstein, Leo Freedman |
 | Producer | Leland Hayward |
-| general manager | Herman Bernstein |
-| press assistant | Betty Lee Hunt |
-| press representative | Abner D Klipstein |
 | producer | Leland Hayward |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Herman Bernstein |
+| Press Assistant | Betty Lee Hunt |
+| Press Representative | Abner D Klipstein, Leo Freedman |
 | Production Stage Manager | Edmund Baylies |
 | Stage Manager | Ross Hertz |
+| general manager | Herman Bernstein |
+| press assistant | Betty Lee Hunt |
+| press representative | Abner D Klipstein |
 | production stage manager | Edmund Baylies |
 | stage manager | Ross Hertz |
 

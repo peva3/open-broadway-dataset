@@ -809,18 +809,39 @@ people:
     - role: "assistant stage manager"
       name: "Elsa Walden"
       person_id: "30278"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "production stage manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "press representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
+    - role: "general manager"
+      name: "Robert Rapport"
+      person_id: "94706"
     - role: "Production Stage Manager"
       name: "Michael Thoma"
       person_id: "79226"
     - role: "Stage Manager"
       name: "Edward Nayor"
       person_id: "28169"
+    - role: "General Manager"
+      name: "Robert Rapport"
+      person_id: "94706"
+    - role: "Press Representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "Stage Manager"
       name: "Elsa Walden"
       person_id: "30278"
+    - role: "Company Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1277,14 +1298,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | Michael Goldreyer |
-| General Manager | Robert Rapport |
-| Press Representative | Reuben Rabinovitch |
 | Producer | Edward Padula |
-| advertising | Ingram Ash |
-| general manager | Robert Rapport |
-| press representative | Reuben Rabinovitch |
 | producer | Edward Padula |
 | producer (in association with) | L Slade Brown |
 
@@ -1292,9 +1306,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Michael Goldreyer |
+| General Manager | Robert Rapport |
+| Press Representative | Reuben Rabinovitch |
 | Production Stage Manager | Michael Thoma |
 | Stage Manager | Edward Nayor, Elsa Walden |
+| advertising | Ingram Ash |
 | assistant stage manager | Elsa Walden |
+| general manager | Robert Rapport |
+| press representative | Reuben Rabinovitch |
 | production stage manager | Michael Thoma |
 
 ## Orchestra

@@ -166,6 +166,21 @@ people:
       name: "David Merrick"
       person_id: "22057"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "general press representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "company manager"
+      name: "Gene Wolsk"
+      person_id: "38058"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
@@ -181,9 +196,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Warren Lyons"
       person_id: "109525"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Manny Davis"
+      person_id: "pbp-mannydavis"
+    - role: "Company Manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "General Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Production Stage Manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "Company Manager"
+      name: "Richard Highley"
+      person_id: "92819"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -395,17 +431,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Company Manager | Eugene V Wolsk, Manny Davis, Richard Highley |
-| General Manager | Jack Schlissel |
-| General Press Representative | Frank Goodman |
-| Press Representative | Ben Washer |
 | Producer | David Merrick |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Gene Wolsk |
-| general manager | Jack Schlissel |
-| general press representative | Frank Goodman |
-| press representative | Ben Washer |
 | producer | David Merrick |
 | producer (in association with) | Warner LeRoy |
 
@@ -413,9 +439,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Warren Lyons |
+| Company Manager | Eugene V Wolsk, Manny Davis, Richard Highley |
+| General Manager | Jack Schlissel |
+| General Press Representative | Frank Goodman |
+| Press Representative | Ben Washer |
 | Production Stage Manager | Joseph Brownstone, Lucia Victor |
 | Stage Manager | Martin Gold |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Gene Wolsk |
+| general manager | Jack Schlissel |
+| general press representative | Frank Goodman |
+| press representative | Ben Washer |
 | production stage manager | Lucia Victor |
 | stage manager | Martin Gold |
 

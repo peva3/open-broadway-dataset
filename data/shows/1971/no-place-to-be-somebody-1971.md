@@ -181,6 +181,9 @@ people:
       name: "Jeanne Warner"
       person_id: "54053"
   crew:
+    - role: "press representative"
+      name: "David Roggensack"
+      person_id: "22206"
     - role: "stage manager"
       name: "Garland Lee Thompson"
       person_id: "37613"
@@ -190,6 +193,15 @@ people:
     - role: "Stage Manager"
       name: "Malcolm Hurd"
       person_id: "71766"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "Press Representative"
+      name: "Howard Attlee"
+      person_id: "pbp-howardattlee"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -337,16 +349,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Roggensack, Ellen Levene, Howard Attlee |
 | Producer | Ashton Springer, Jeanne Warner |
-| press representative | David Roggensack |
 | producer | Jeanne Warner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Roggensack, Ellen Levene, Howard Attlee |
 | Stage Manager | Garland Lee Thompson, Malcolm Hurd |
+| press representative | David Roggensack |
 | stage manager | Garland Lee Thompson |
 
 ## Orchestra

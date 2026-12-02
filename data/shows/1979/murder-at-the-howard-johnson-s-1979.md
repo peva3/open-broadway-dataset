@@ -133,18 +133,63 @@ people:
       name: "Fred Walker"
       person_id: "36696"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "assistant to the general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
     - role: "stage manager"
       name: "Conwell Worthington II"
       person_id: "19661"
+    - role: "general press representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "company manager"
+      name: "Stephen H Arnold"
+      person_id: "101284"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
     - role: "Stage Manager"
       name: "Conwell S. Worthington II"
       person_id: "19659"
+    - role: "Casting"
+      name: "TNI Casting"
+      person_id: "102898"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Stephen H Arnold"
+      person_id: "101284"
+    - role: "General Press Representative"
+      name: "Solters &amp; Roskin, Inc."
+      person_id: "pbp-soltersamproskininc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "Rima Corben"
+      person_id: "93414"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -283,28 +328,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | David S. Newman, Fred Walker |
-| Casting | Barry Moss, Julie Hughes, TNI Casting |
-| Company Manager | Stephen H Arnold |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Joshua Ellis, Rima Corben, Solters &amp; Roskin, Inc. |
 | Producer | Lee Guber, Shelly Gross |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant to the general manager | Charlotte W Wilcox |
 | associate producer | Fred Walker |
-| casting | Barry Moss |
-| company manager | Stephen H Arnold |
-| general manager | Inc. Theatre Now |
-| general press representative | Joshua Ellis |
 | producer | Lee Guber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| Company Manager | Stephen H Arnold |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Joshua Ellis, Rima Corben, Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Conwell S. Worthington II |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to the general manager | Charlotte W Wilcox |
+| casting | Barry Moss |
+| company manager | Stephen H Arnold |
+| general manager | Inc. Theatre Now |
+| general press representative | Joshua Ellis |
 | production stage manager | Mortimer Halpern |
 | stage manager | Conwell Worthington II |
 

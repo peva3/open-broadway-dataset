@@ -313,9 +313,15 @@ people:
       name: "Steven Strauss"
       person_id: "101716"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
     - role: "props supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - role: "Production Props Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
@@ -325,6 +331,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sara Cox Bradley"
       person_id: "pbp-saracoxbradley"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "Company Manager"
+      name: "Michelle Tamagawa"
+      person_id: "pbp-michelletamagawa"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Marketing/Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Marketing/Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Marketing/Press Representative"
+      name: "Christopher Pineda"
+      person_id: "pbp-christopherpineda"
+    - role: "Marketing/Press Representative"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -648,25 +678,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
 | Associate Producer | Kathy Henderson, Steven Strauss |
-| Casting | Daniel Swee |
-| Company Manager | Michelle Tamagawa |
-| General Press Representative | Jeffrey Richards Associates |
-| Marketing/Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Producer | Amy Kaissar, Eagle Productions LLC, Ed Goldstone, Gabrielle Palitz, Grimaldi &amp; WSProductions, Jamie deRoy &amp; friends, Jeffrey Richards, Jerry Frankel, Jessica Genick, Ken Greiner, LTPS Productions, Mary Lu Roffe, Rebecca Gold, Sally Horchow, Stacy Jacobs, Susan Quint Gallin, Suzanne Friedman, Will Trice |
 | associate producer | Steven Strauss |
-| casting | Daniel Swee |
-| general manager | Bespoke Theatricals |
 | producer | Will Trice |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Assistant Stage Manager | Sara Cox Bradley |
+| Casting | Daniel Swee |
+| Company Manager | Michelle Tamagawa |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing/Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Production Props Supervisor | Buist Bickley |
 | Production Stage Manager | Charles M. Turner III |
+| casting | Daniel Swee |
+| general manager | Bespoke Theatricals |
 | props supervisor | Buist Bickley |
 
 ## Orchestra

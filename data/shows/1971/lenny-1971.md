@@ -377,6 +377,15 @@ people:
     - role: "first assistant stage manager"
       name: "Frank Marino"
       person_id: "35723"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general press representative"
+      name: "Inc. Gifford / Wallace"
+      person_id: "40427"
+    - role: "general manager"
+      name: "James Walsh"
+      person_id: "52272"
     - role: "stage manager"
       name: "Marker Bloomst"
       person_id: "74856"
@@ -398,6 +407,18 @@ people:
     - role: "Stage Manager"
       name: "Marker Bloomst"
       person_id: "74856"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "General Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Production Stage Manager"
       name: "James Bernardi"
       person_id: "51218"
@@ -754,28 +775,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Executive Producer | Ivor David Balding |
-| General Manager | James Walsh |
-| General Press Representative | Gifford / Wallace, Inc. |
 | Producer | Jules Fisher, L.B. Co., Marvin Worth, Michael Butler |
-| advertising | Fred Golden |
 | executive producer | Ivor David Balding |
-| general manager | James Walsh |
-| general press representative | Inc. Gifford / Wallace |
 | producer | Marvin Worth |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Victor Lipari |
 | First Assistant Stage Manager | Frank Marino |
+| General Manager | James Walsh |
+| General Press Representative | Gifford / Wallace, Inc. |
 | Production Manager | Richard Scanga |
 | Production Stage Manager | Galen McKinley, James Bernardi, Nicholas Russiyan |
 | Stage Manager | Marker Bloomst |
+| advertising | Fred Golden |
 | assistant stage manager | Victor Lipari |
 | first assistant stage manager | Frank Marino |
+| general manager | James Walsh |
+| general press representative | Inc. Gifford / Wallace |
 | production manager | Richard Scanga |
 | production stage manager | Nicholas Russiyan |
 | stage manager | Marker Bloomst |

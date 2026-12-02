@@ -364,12 +364,24 @@ people:
     - role: "production stage manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "press representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
     - role: "Production Stage Manager"
       name: "Richard Blofson"
       person_id: "92533"
     - role: "Stage Manager"
       name: "Otis Young"
       person_id: "86329"
+    - role: "Press"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -544,18 +556,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press | Irvin Dorfman, Ted Goldsmith |
-| Press Representative | Nat N Dorfman |
 | Producer | S &amp; H Venture, Sydney S Baron |
-| press representative | Ted Goldsmith |
 | producer | Sydney S Baron |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press | Irvin Dorfman, Ted Goldsmith |
+| Press Representative | Nat N Dorfman |
 | Production Stage Manager | Richard Blofson |
 | Stage Manager | Otis Young |
+| press representative | Ted Goldsmith |
 | production stage manager | Richard Blofson |
 | stage manager | Otis Young |
 

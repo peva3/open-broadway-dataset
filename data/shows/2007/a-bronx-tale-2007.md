@@ -149,9 +149,21 @@ people:
     - role: "production manager"
       name: "Bethany Weinstein"
       person_id: "10364"
+    - role: "company manager"
+      name: "Cassidy J Briggs"
+      person_id: "15268"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "general manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "general press representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "stage manager"
       name: "Thea Bradshaw Scott"
       person_id: "103965"
@@ -167,6 +179,30 @@ people:
     - role: "Stage Manager"
       name: "Thea Bradshaw Scott"
       person_id: "103965"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "Company Manager"
+      name: "Cassidy J Briggs"
+      person_id: "15268"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -444,20 +480,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Richard Carrigan, Robert H Moretti |
-| Company Manager | Cassidy J Briggs |
 | Executive Producer | Nicole Kastrinos |
-| General Manager | James Triner, Stuart Thompson Productions |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Matt Ross |
 | Producer | Go Productions, John Gaughan, Jujamcyn Theaters, Matt Othick, Neighborhood Films, Trent Othick |
-| advertising | Inc. Spotco |
 | associate producer | Robert H Moretti |
-| company manager | Cassidy J Briggs |
 | executive producer | Nicole Kastrinos |
-| general manager | James Triner |
-| general press representative | Matt Ross |
 | producer | Go Productions |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -465,10 +492,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Cassidy J Briggs |
+| General Manager | James Triner, Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Matt Ross |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | James Harker |
 | Stage Manager | Thea Bradshaw Scott |
 | Wardrobe | ISAIA |
+| advertising | Inc. Spotco |
+| company manager | Cassidy J Briggs |
+| general manager | James Triner |
+| general press representative | Matt Ross |
 | production manager | Bethany Weinstein |
 | production stage manager | James Harker |
 | stage manager | Thea Bradshaw Scott |

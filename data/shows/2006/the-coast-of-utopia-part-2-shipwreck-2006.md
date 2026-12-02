@@ -735,12 +735,27 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "lct general manager"
+      name: "Adam Siegel"
+      person_id: "824"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "assistant stage manager"
       name: "Jennifer Rae Moore"
       person_id: "54587"
+    - role: "assistant company manager"
+      name: "Jessica Perlmeter Cochrane"
+      person_id: "55195"
+    - role: "company manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "lct general press agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -756,6 +771,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Hindelang"
       person_id: "53129"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Assistant Company Manager"
+      name: "Jessica Perlmeter Cochrane"
+      person_id: "55195"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "LCT Press Associate"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "clarinet, flute"
       performer: "Andrew Sterman"
@@ -1069,19 +1102,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Jessica Perlmeter Cochrane |
-| Company Manager | Matthew Markoff |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi |
-| LCT Press Associate | Barbara Carroll |
 | Producer | Lincoln Center Theater |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Jessica Perlmeter Cochrane |
-| company manager | Matthew Markoff |
-| lct general manager | Adam Siegel |
-| lct general press agent | Philip Rinaldi |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Bob Boyett |
 
@@ -1089,10 +1111,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jessica Perlmeter Cochrane |
 | Assistant Stage Manager | Diane DiVita, Jason Hindelang, Jennifer Rae Moore |
+| Company Manager | Matthew Markoff |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Press Associate | Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Robert Bennett |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Jessica Perlmeter Cochrane |
 | assistant stage manager | Jennifer Rae Moore |
+| company manager | Matthew Markoff |
+| lct general manager | Adam Siegel |
+| lct general press agent | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
 
 ## Orchestra

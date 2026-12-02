@@ -138,18 +138,42 @@ people:
       name: "Cheryl Crawford"
       person_id: "17495"
   crew:
+    - role: "company manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
+    - role: "general press representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "press representative"
+      name: "Howard Newman"
+      person_id: "47494"
     - role: "stage manager"
       name: "Irving Buchman"
       person_id: "48726"
     - role: "assistant stage manager"
       name: "Lou Antonio"
       person_id: "68867"
+    - role: "general manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
     - role: "Stage Manager"
       name: "Irving Buchman"
       person_id: "48726"
     - role: "Assistant Stage Manager"
       name: "Lou Antonio"
       person_id: "68867"
+    - role: "General Manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
+    - role: "Company Manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
+    - role: "General Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
   orchestra:
     - instrument: "Trumpeter"
       performer: "Bob Manso"
@@ -298,15 +322,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Arthur Waxman |
-| General Manager | Samuel H Schwartz |
-| General Press Representative | Ben Washer |
-| Press Representative | Howard Newman |
 | Producer | Cheryl Crawford |
-| company manager | Arthur Waxman |
-| general manager | Samuel H Schwartz |
-| general press representative | Ben Washer |
-| press representative | Howard Newman |
 | producer | Cheryl Crawford |
 
 ## Stage Crew
@@ -314,8 +330,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Lou Antonio |
+| Company Manager | Arthur Waxman |
+| General Manager | Samuel H Schwartz |
+| General Press Representative | Ben Washer |
+| Press Representative | Howard Newman |
 | Stage Manager | Irving Buchman |
 | assistant stage manager | Lou Antonio |
+| company manager | Arthur Waxman |
+| general manager | Samuel H Schwartz |
+| general press representative | Ben Washer |
+| press representative | Howard Newman |
 | stage manager | Irving Buchman |
 
 ## Orchestra

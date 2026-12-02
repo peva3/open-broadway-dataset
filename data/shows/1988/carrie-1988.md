@@ -524,6 +524,15 @@ people:
       name: "The Royal Shakespeare Company"
       person_id: "pbp-theroyalshakespearecompany"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Ed Fitzgerald"
       person_id: "26559"
@@ -533,6 +542,12 @@ people:
     - role: "production stage manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "company manager"
+      name: "Michael Lonergan"
+      person_id: "78910"
+    - role: "general press representative"
+      name: "PMK Public Relations"
+      person_id: "86526"
     - role: "production manager"
       name: "Simon Opie"
       person_id: "100296"
@@ -551,6 +566,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ed Fitzgerald"
       person_id: "26559"
+    - role: "Casting"
+      name: "Lyons/ Isaacson"
+      person_id: "pbp-lyonsisaacson"
+    - role: "General Manager"
+      name: "Waissman and Buckley Associates"
+      person_id: "pbp-waissmanandbuckleyassociates"
+    - role: "Company Manager"
+      name: "Michael Lonergan"
+      person_id: "78910"
+    - role: "General Press Representative"
+      name: "PMK-BNC"
+      person_id: "pbp-pmkbnc"
+    - role: "Press Representative"
+      name: "Jim Baldassare"
+      person_id: "55435"
+    - role: "Press Representative"
+      name: "Leslee Dart"
+      person_id: "pbp-lesleedart"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra:
     - instrument: "Keyboards"
       performer: "Gregory J Dlugos"
@@ -867,18 +903,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Lyons/ Isaacson |
-| Company Manager | Michael Lonergan |
-| General Manager | Waissman and Buckley Associates |
-| General Press Representative | PMK-BNC |
-| Press Representative | Jim Baldassare, Leslee Dart |
 | Producer | Friedrich Kurz, The Royal Shakespeare Company |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Michael Lonergan |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | PMK Public Relations |
 | producer | Friedrich Kurz |
 | producer (in association with) | Inc. Whitecap Productions |
 
@@ -886,11 +911,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Ed Fitzgerald |
+| Casting | Lyons/ Isaacson |
+| Company Manager | Michael Lonergan |
+| General Manager | Waissman and Buckley Associates |
+| General Press Representative | PMK-BNC |
+| Press Representative | Jim Baldassare, Leslee Dart |
 | Production Manager | Simon Opie |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino, Jeremy Sturt |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Ed Fitzgerald |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Michael Lonergan |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | PMK Public Relations |
 | production manager | Simon Opie |
 | production stage manager | Joe Lorden |
 | stage manager | Jeremy Sturt |

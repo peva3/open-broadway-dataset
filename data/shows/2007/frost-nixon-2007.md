@@ -311,18 +311,69 @@ people:
       name: "The Donmar Warehouse"
       person_id: "103741"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "company manager"
+      name: "Alexandra Gushin"
+      person_id: "2748"
+    - role: "casting (uk)"
+      name: "Anne McNulty"
+      person_id: "5872"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "marketing"
+      name: "Eric Schnall"
+      person_id: "31247"
     - role: "stage manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Rick Steiger"
       person_id: "93363"
     - role: "Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "U.K. Casting"
+      name: "Anne McNulty"
+      person_id: "5872"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Alexandra Gushin"
+      person_id: "2748"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "General Press Representative"
+      name: "Steven Padla"
+      person_id: "pbp-stevenpadla"
+    - role: "General Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Marketing"
+      name: "Eric Schnall"
+      person_id: "31247"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -817,15 +868,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Co-Producer | Annette Niemtzow, David Binder, Debra Black, Harlene Freezer, Weinstein Live Entertainment |
+| Original Producer | The Donmar Warehouse |
+| Producer | ACT Productions, Arielle Tepper, Matthew Byam Shaw, Robert Fox |
+| producer | Matthew Byam Shaw |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
 | Casting | Daniel Swee |
-| Co-Producer | Annette Niemtzow, David Binder, Debra Black, Harlene Freezer, Weinstein Live Entertainment |
 | Company Manager | Alexandra Gushin |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Adrian Bryan Brown, Aperture Public Relations, Heath Schwartz, Steven Padla |
 | Marketing | Eric Schnall |
-| Original Producer | The Donmar Warehouse |
-| Producer | ACT Productions, Arielle Tepper, Matthew Byam Shaw, Robert Fox |
+| Production Stage Manager | Rick Steiger |
+| Stage Manager | Lisa Buxbaum |
 | U.K. Casting | Anne McNulty |
 | advertising | Inc. Spotco |
 | casting | Daniel Swee |
@@ -834,14 +893,6 @@ No guest appearances recorded.
 | general manager | Ltd. 101 Productions |
 | marketing | Eric Schnall |
 | press representative | Boneau  Bryan Brown |
-| producer | Matthew Byam Shaw |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Rick Steiger |
-| Stage Manager | Lisa Buxbaum |
 | production stage manager | Rick Steiger |
 | stage manager | Lisa Buxbaum |
 

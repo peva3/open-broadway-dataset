@@ -184,18 +184,45 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
+    - role: "press assistant"
+      name: "Betty Burkhalter"
+      person_id: "10518"
+    - role: "business manager"
+      name: "Gertrude Macy"
+      person_id: "40294"
     - role: "production stage manager"
       name: "Keene Curtis"
       person_id: "62943"
+    - role: "company manager"
+      name: "Richard Horner"
+      person_id: "92828"
     - role: "stage manager"
       name: "Ross Hertz"
       person_id: "96397"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Keene Curtis"
       person_id: "62943"
     - role: "Stage Manager"
       name: "Ross Hertz"
       person_id: "96397"
+    - role: "Business Manager"
+      name: "Gertrude Macy"
+      person_id: "40294"
+    - role: "Company Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Assistant"
+      name: "Betty Burkhalter"
+      person_id: "10518"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -361,15 +388,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Gertrude Macy |
-| Company Manager | Richard Horner |
-| Press Assistant | Betty Burkhalter |
-| Press Representative | Walter Alford, William Fields |
 | Producer | Katharine Cornell, Roger L Stevens |
-| business manager | Gertrude Macy |
-| company manager | Richard Horner |
-| press assistant | Betty Burkhalter |
-| press representative | William Fields |
 | producer | Roger L Stevens |
 | producer (by arrangement with) | Ltd. H.m. Tennent |
 
@@ -377,8 +396,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Gertrude Macy |
+| Company Manager | Richard Horner |
+| Press Assistant | Betty Burkhalter |
+| Press Representative | Walter Alford, William Fields |
 | Production Stage Manager | Keene Curtis |
 | Stage Manager | Ross Hertz |
+| business manager | Gertrude Macy |
+| company manager | Richard Horner |
+| press assistant | Betty Burkhalter |
+| press representative | William Fields |
 | production stage manager | Keene Curtis |
 | stage manager | Ross Hertz |
 

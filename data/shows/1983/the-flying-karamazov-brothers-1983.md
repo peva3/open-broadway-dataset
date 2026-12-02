@@ -145,18 +145,66 @@ people:
       name: "Robert Courson"
       person_id: "93919"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Amy Richards"
       person_id: "4423"
+    - role: "general press representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
+    - role: "press representative"
+      name: "Keith Sherman"
+      person_id: "63021"
+    - role: "assistant company manager"
+      name: "Kerrin K Clark"
+      person_id: "63560"
+    - role: "company manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "advertising"
+      name: "Scott Mauro"
+      person_id: "99021"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
     - role: "Stage Manager"
       name: "Amy Richards"
       person_id: "4423"
+    - role: "General Manager"
+      name: "Richard Horner Associates, Ltd."
+      person_id: "pbp-richardhornerassociatesltd"
+    - role: "Company Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Assistant Company Manager"
+      name: "Kerrin K Clark"
+      person_id: "63560"
+    - role: "General Press Representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
+    - role: "Press Representative"
+      name: "Kevin P McAnarney"
+      person_id: "63696"
+    - role: "Press Representative"
+      name: "Terry M. Lilly"
+      person_id: "pbp-terrymlilly"
+    - role: "Press Representative"
+      name: "Keith Sherman"
+      person_id: "63021"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "Scott H. Mauro"
+      person_id: "pbp-scotthmauro"
     - role: "Assistant Stage Manager"
       name: "Glenn Neufeld"
       person_id: "pbp-glennneufeld"
@@ -300,30 +348,30 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Fred Golden, Scott H. Mauro |
-| Assistant Company Manager | Kerrin K Clark |
 | Associate Producer | Harold Thau, Robert Courson |
-| Company Manager | Leonard Soloway |
-| General Manager | Richard Horner Associates, Ltd. |
-| General Press Representative | Henry Luhrman Associates |
-| Press Representative | Keith Sherman, Kevin P McAnarney, Terry M. Lilly |
 | Producer | Mace Neufeld, Viacom International Inc. |
-| advertising | Scott Mauro |
-| assistant company manager | Kerrin K Clark |
 | associate producer | Harold Thau |
-| company manager | Leonard Soloway |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Henry Luhrman Associates |
-| press representative | Keith Sherman |
 | producer | Mace Neufeld |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Fred Golden, Scott H. Mauro |
+| Assistant Company Manager | Kerrin K Clark |
 | Assistant Stage Manager | Glenn Neufeld |
+| Company Manager | Leonard Soloway |
+| General Manager | Richard Horner Associates, Ltd. |
+| General Press Representative | Henry Luhrman Associates |
+| Press Representative | Keith Sherman, Kevin P McAnarney, Terry M. Lilly |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Amy Richards |
+| advertising | Scott Mauro |
+| assistant company manager | Kerrin K Clark |
+| company manager | Leonard Soloway |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Henry Luhrman Associates |
+| press representative | Keith Sherman |
 | production stage manager | Phil Friedman |
 | stage manager | Amy Richards |
 

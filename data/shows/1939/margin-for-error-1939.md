@@ -152,9 +152,18 @@ people:
       name: "Richard Myers"
       person_id: "92998"
   crew:
+    - role: "press representative"
+      name: "Charles Washburn"
+      person_id: "17126"
     - role: "stage manager"
       name: "Edwin Gordon"
       person_id: "28489"
+    - role: "associate press representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "company manager"
+      name: "Raymond Broeder"
+      person_id: "91678"
     - role: "assistant stage manager"
       name: "William Mendrek"
       person_id: "111171"
@@ -164,6 +173,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Mendrek"
       person_id: "111171"
+    - role: "Company Manager"
+      name: "Raymond Broeder"
+      person_id: "91678"
+    - role: "Press Representative"
+      name: "Charles Washburn"
+      person_id: "17126"
+    - role: "Associate Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -305,13 +323,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Frank Goodman |
-| Company Manager | Raymond Broeder |
-| Press Representative | Charles Washburn |
 | Producer | Richard Aldrich, Richard Myers |
-| associate press representative | Frank Goodman |
-| company manager | Raymond Broeder |
-| press representative | Charles Washburn |
 | producer | Richard Myers |
 
 ## Stage Crew
@@ -319,8 +331,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Mendrek |
+| Associate Press Representative | Frank Goodman |
+| Company Manager | Raymond Broeder |
+| Press Representative | Charles Washburn |
 | Stage Manager | Edwin Gordon |
 | assistant stage manager | William Mendrek |
+| associate press representative | Frank Goodman |
+| company manager | Raymond Broeder |
+| press representative | Charles Washburn |
 | stage manager | Edwin Gordon |
 
 ## Orchestra

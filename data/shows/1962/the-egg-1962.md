@@ -238,9 +238,15 @@ people:
       name: "Pierre Cossette"
       person_id: "pbp-pierrecossette"
   crew:
+    - role: "press representative"
+      name: "Bill Doll"
+      person_id: "11105"
     - role: "Stage Manager"
       name: "Chris Ryan"
       person_id: "17768"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -390,16 +396,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bill Doll |
 | Producer | Alexander Ince, Pierre Cossette, Zev Buffman |
-| press representative | Bill Doll |
 | producer | Alexander Ince |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll |
 | Stage Manager | Chris Ryan |
+| press representative | Bill Doll |
 
 ## Orchestra
 

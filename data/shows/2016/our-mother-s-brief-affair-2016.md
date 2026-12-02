@@ -176,6 +176,9 @@ people:
       name: "Nicki Hunter"
       person_id: "pbp-nickihunter"
   crew:
+    - role: "casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
     - role: "production stage manager"
       name: "Diane DiVita"
       person_id: "23367"
@@ -194,6 +197,24 @@ people:
     - role: "Stage Manager"
       name: "Jenna Woods"
       person_id: "54422"
+    - role: "Casting"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Company Manager"
+      name: "Erin Moeller"
+      person_id: "31384"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Melissa Cohen"
+      person_id: "pbp-melissacohen"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Jenna Woods"
       person_id: "54422"
@@ -392,16 +413,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Caparelliotis Casting |
-| Company Manager | Erin Moeller |
-| General Manager | Florie Seery |
 | MTC Associate Artistic Producer | Stephen M Kaus |
 | MTC Executive Producer | Barry Grove |
 | MTC Line Producer | Nicki Hunter |
-| Press Representative | Chris Boneau, Melissa Cohen |
 | Producer | Manhattan+Theatre+Club |
-| casting | Caparelliotis Casting |
 | producer | Manhattan+Theatre+Club |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
 
@@ -409,10 +424,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Production Manager | Sadie Alisa |
+| Casting | Caparelliotis Casting |
+| Company Manager | Erin Moeller |
+| General Manager | Florie Seery |
+| Press Representative | Chris Boneau, Melissa Cohen |
 | Production Manager | Bethany Weinstein Stewert |
 | Production Stage Manager | Diane DiVita, Jenna Woods |
 | Stage Manager | Garrett Rollins, Jenna Woods |
+| casting | Caparelliotis Casting |
 | production stage manager | Diane DiVita |
 | stage manager | Jenna Woods |
 

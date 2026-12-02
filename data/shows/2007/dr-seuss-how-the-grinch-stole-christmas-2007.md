@@ -827,15 +827,36 @@ people:
       name: "The Children's Theatre Company"
       person_id: "pbp-thechildrenstheatrecompany"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "assistant company manager"
+      name: "Bruce Perry"
+      person_id: "13232"
     - role: "production stage manager"
       name: "Daniel S Rosokoff"
       person_id: "21055"
+    - role: "general manager"
+      name: "David Waggett"
+      person_id: "22394"
+    - role: "company manager"
+      name: "Heidi Neven"
+      person_id: "44931"
     - role: "1st assistant stage manager"
       name: "James D Latus"
       person_id: "51382"
+    - role: "assistant general manager"
+      name: "Kathryn Schwarz"
+      person_id: "62688"
     - role: "2nd assistant stage manager"
       name: "Nancy Elizabeth West"
       person_id: "83472"
+    - role: "vp marketing"
+      name: "Tomm Miller"
+      person_id: "105699"
     - role: "Production Stage Manager"
       name: "Daniel S Rosokoff"
       person_id: "21055"
@@ -848,6 +869,48 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Nancy Elizabeth Vest"
       person_id: "83471"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "Running Subway"
+      person_id: "96866"
+    - role: "Marketing"
+      name: "Running Subway"
+      person_id: "96866"
+    - role: "Advertising"
+      name: "Running Subway"
+      person_id: "96866"
+    - role: "General Manager"
+      name: "David Waggett"
+      person_id: "22394"
+    - role: "Company Manager"
+      name: "Heidi Neven"
+      person_id: "44931"
+    - role: "Assistant Company Manager"
+      name: "Erica Ezold"
+      person_id: "31296"
+    - role: "Assistant Company Manager"
+      name: "Bruce Perry"
+      person_id: "13232"
+    - role: "General Press Representative"
+      name: "Alison Brod Public Relations"
+      person_id: "pbp-alisonbrodpublicrelations"
+    - role: "Press Representative"
+      name: "Alison Brod"
+      person_id: "pbp-alisonbrod"
+    - role: "Press Representative"
+      name: "Jodi Hassan"
+      person_id: "pbp-jodihassan"
+    - role: "Press Representative"
+      name: "Jen Roche"
+      person_id: "pbp-jenroche"
+    - role: "Press Representative"
+      name: "Annabelle Abouab"
+      person_id: "pbp-annabelleabouab"
+    - role: "VP Marketing"
+      name: "Tomm Miller"
+      person_id: "105699"
   orchestra:
     - instrument: "trumpet"
       performer: "Christian Jaudes"
@@ -1237,29 +1300,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Running Subway |
-| Assistant Company Manager | Bruce Perry, Erica Ezold |
 | Associate Producer | Audrey Geisel |
-| Casting | Telsey + Company |
-| Company Manager | Heidi Neven |
 | Executive Producer | James Sanna |
-| General Manager | David Waggett, Running Subway |
-| General Press Representative | Alison Brod Public Relations |
-| Marketing | Running Subway |
 | Original Producer | The Children's Theatre Company, The Old Globe Theatre |
-| Press Representative | Alison Brod, Annabelle Abouab, Jen Roche, Jodi Hassan |
 | Producer | Allen Spivak, Amy Jen Sharyn, Aubrey Dan, Bernard Abrams, EMI Music Publishing, Janet Pailet, Joshua Rosenblum, MEP, Michael Speyer, P2 Creations, Running Subway, Spark Productions |
-| VP Marketing | Tomm Miller |
-| assistant company manager | Bruce Perry |
-| assistant general manager | Kathryn Schwarz |
-| casting | Bernard Telsey |
-| company manager | Heidi Neven |
 | executive producer | James Sanna |
-| general manager | David Waggett |
 | original producer | The Children's Theatre |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Running Subway |
-| vp marketing | Tomm Miller |
 
 ## Stage Crew
 
@@ -1269,8 +1316,24 @@ No guest appearances recorded.
 | 1st assistant stage manager | James D Latus |
 | 2nd Assistant Stage Manager | Nancy Elizabeth Vest, Pamela Edington |
 | 2nd assistant stage manager | Nancy Elizabeth West |
+| Advertising | Running Subway |
+| Assistant Company Manager | Bruce Perry, Erica Ezold |
+| Casting | Telsey + Company |
+| Company Manager | Heidi Neven |
+| General Manager | David Waggett, Running Subway |
+| General Press Representative | Alison Brod Public Relations |
+| Marketing | Running Subway |
+| Press Representative | Alison Brod, Annabelle Abouab, Jen Roche, Jodi Hassan |
 | Production Stage Manager | Daniel S Rosokoff |
+| VP Marketing | Tomm Miller |
+| assistant company manager | Bruce Perry |
+| assistant general manager | Kathryn Schwarz |
+| casting | Bernard Telsey |
+| company manager | Heidi Neven |
+| general manager | David Waggett |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Daniel S Rosokoff |
+| vp marketing | Tomm Miller |
 
 ## Orchestra
 

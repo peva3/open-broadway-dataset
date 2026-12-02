@@ -289,9 +289,24 @@ people:
     - role: "nysf production manager"
       name: "Andrew Mihok"
       person_id: "4766"
+    - role: "nysf general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Michael Chambers"
       person_id: "78531"
+    - role: "company manager"
+      name: "Rheba Flegelman"
+      person_id: "92363"
+    - role: "press representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "nysf casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -301,6 +316,21 @@ people:
     - role: "Stage Manager"
       name: "Anne King"
       person_id: "pbp-anneking"
+    - role: "NYSF Casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Rheba Flegelman"
+      person_id: "92363"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "NYSF General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -546,18 +576,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Rheba Flegelman |
-| General Manager | Robert Kamlot |
-| NYSF Casting | Rosemarie Tichler |
-| NYSF General Press Representative | Merle Debuskey |
 | Original Producer | New York Shakespeare Festival |
-| Press Representative | Richard Kornberg |
 | Producer | Joseph Papp |
-| company manager | Rheba Flegelman |
-| general manager | Robert Kamlot |
-| nysf casting | Rosemarie Tichler |
-| nysf general press representative | Merle Debuskey |
-| press representative | Richard Kornberg |
 | producer | Joseph Papp |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -565,10 +585,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Rheba Flegelman |
+| General Manager | Robert Kamlot |
+| NYSF Casting | Rosemarie Tichler |
+| NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| Press Representative | Richard Kornberg |
 | Production Stage Manager | Michael Chambers |
 | Stage Manager | Anne King |
+| company manager | Rheba Flegelman |
+| general manager | Robert Kamlot |
+| nysf casting | Rosemarie Tichler |
+| nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
+| press representative | Richard Kornberg |
 | production stage manager | Michael Chambers |
 
 ## Orchestra

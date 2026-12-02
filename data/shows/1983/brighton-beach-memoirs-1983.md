@@ -407,18 +407,84 @@ people:
       name: "Radio City Music Hall Productions"
       person_id: "pbp-radiocitymusichallproductions"
   crew:
+    - role: "general press representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "company manager"
+      name: "Bruce Birkenhead"
+      person_id: "13127"
     - role: "stage manager"
       name: "David Rubenstein"
       person_id: "22224"
+    - role: "assistant company manager"
+      name: "Jane Robinson"
+      person_id: "52733"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "advertising"
+      name: "Mark Schoenfeld"
+      person_id: "74793"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "press associate"
+      name: "Sandra Manley"
+      person_id: "98497"
     - role: "Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
     - role: "Stage Manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
+    - role: "New York Casting"
+      name: "Marilyn Szatmary"
+      person_id: "73884"
+    - role: "New York Casting"
+      name: "Jane E Cooper"
+      person_id: "52546"
+    - role: "California Casting"
+      name: "Hank McCann"
+      person_id: "pbp-hankmccann"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Company Manager"
+      name: "Maria Anderson"
+      person_id: "pbp-mariaanderson"
+    - role: "Assistant Company Manager"
+      name: "Jane Robinson"
+      person_id: "52733"
+    - role: "General Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Press Associate"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Mark Schoenfeld"
+      person_id: "74793"
     - role: "Stage Manager"
       name: "David Rubenstein"
       person_id: "22224"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Bruce Birkenhead"
+      person_id: "13127"
+    - role: "Press Associate"
+      name: "Jim Baldassare"
+      person_id: "55435"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -859,6 +925,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Emanuel Azenberg, Radio City Music Hall Productions, Wayne M Rogers |
+| assistant to the producer | Leslie Butler |
+| producer | Wayne M Rogers |
+| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Mark Schoenfeld, Serino, Coyne &amp; Nappi |
 | Assistant Company Manager | Jane Robinson |
 | California Casting | Hank McCann |
@@ -868,23 +943,14 @@ No music credits recorded.
 | General Press Representative | Bill Evans |
 | New York Casting | Jane E Cooper, Marilyn Szatmary |
 | Press Associate | Jim Baldassare, Sandra Manley |
-| Producer | Emanuel Azenberg, Radio City Music Hall Productions, Wayne M Rogers |
+| Stage Manager | Barbara Mae Phillips, David Rubenstein, Martin Herzer |
 | advertising | Mark Schoenfeld |
 | assistant company manager | Jane Robinson |
-| assistant to the producer | Leslie Butler |
 | casting | Meg Simon |
 | company manager | Bruce Birkenhead |
 | general manager | Jose Véga |
 | general press representative | Bill Evans |
 | press associate | Sandra Manley |
-| producer | Wayne M Rogers |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Stage Manager | Barbara Mae Phillips, David Rubenstein, Martin Herzer |
 | stage manager | David Rubenstein |
 
 ## Orchestra

@@ -227,12 +227,51 @@ people:
       name: "Jeffrey M Wilson"
       person_id: "54328"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "James Calleri"
+      person_id: "51304"
+    - role: "Casting"
+      name: "Erica Jensen"
+      person_id: "pbp-ericajensen"
     - role: "Production Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
     - role: "Stage Manager"
       name: "Howard Tilkin"
       person_id: "pbp-howardtilkin"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Katie Pope"
+      person_id: "62773"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Lauren Duffy"
+      person_id: "pbp-laurenduffy"
+    - role: "Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Assistant Company Manager"
+      name: "Emily Cates"
+      person_id: "pbp-emilycates"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -577,25 +616,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
-| Assistant Company Manager | Emily Cates |
-| Casting | Erica Jensen, James Calleri, Jim Carnahan |
-| Company Manager | Katie Pope |
 | Executive Producer | Eric Schnall, Jeffrey M Wilson, Wendy Orshan |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Matt Polk |
 | Producer | ATG Entertainment, Adam Zotovich, Barbara Whitman, Big Beach, Cynthia Stroum, David Binder, Jayne Baron Sherman, Ken Schur, OHenryGS Productions, Richard Willis, Ruth Hendel, Sharon Karmazin, The Shubert Organization |
 | executive producer | Jeffrey M Wilson |
-| general manager | Ltd. 101 Productions |
 | producer | Adam Zotovich |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Assistant Company Manager | Emily Cates |
+| Casting | Erica Jensen, James Calleri, Jim Carnahan |
+| Company Manager | Katie Pope |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Matt Polk |
 | Production Stage Manager | Lisa Iacucci |
 | Stage Manager | Howard Tilkin |
+| general manager | Ltd. 101 Productions |
 
 ## Orchestra
 

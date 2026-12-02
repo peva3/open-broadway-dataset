@@ -389,6 +389,18 @@ people:
     - role: "stage manager"
       name: "John Wayne"
       person_id: "58799"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "general press representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
+    - role: "press representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
+    - role: "company manager"
+      name: "Roy Jones"
+      person_id: "96558"
     - role: "Production Stage Manager"
       name: "John Murphy"
       person_id: "58214"
@@ -401,6 +413,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joe Scott Parkinson"
       person_id: "56504"
+    - role: "Company Manager"
+      name: "Roy Jones"
+      person_id: "96558"
+    - role: "General Press Representative"
+      name: "Patrick Ide"
+      person_id: "pbp-patrickide"
+    - role: "General Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
+    - role: "Press Representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -580,16 +607,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Company Manager | Roy Jones |
-| General Press Representative | Martin Feinstein, Patrick Ide |
 | Original Producer | The Old Vic Theatre |
-| Press Representative | Michael Sweeley |
 | Producer | Arts Council of Great Britain, Old Vic Trust, Ltd. |
-| advertising | Lawrence Weiner |
-| company manager | Roy Jones |
-| general press representative | Martin Feinstein |
-| press representative | Michael Sweeley |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Old Vic |
 
@@ -597,10 +616,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Joe Scott Parkinson |
+| Company Manager | Roy Jones |
+| General Press Representative | Martin Feinstein, Patrick Ide |
+| Press Representative | Michael Sweeley |
 | Production Stage Manager | John Murphy |
 | Stage Manager | Elizabeth Butterfield, John Wayne |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Joe Scott Parkinson |
+| company manager | Roy Jones |
+| general press representative | Martin Feinstein |
+| press representative | Michael Sweeley |
 | production stage manager | John Murphy |
 | stage manager | John Wayne |
 

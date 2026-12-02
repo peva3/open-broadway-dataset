@@ -493,6 +493,9 @@ people:
       name: "Richard Rodgers"
       person_id: "93093"
   crew:
+    - role: "General Manager"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - role: "Superintendent"
       name: "Frank Quinn"
       person_id: "35872"
@@ -505,6 +508,12 @@ people:
     - role: "Master Carpenter"
       name: "Connie Evans"
       person_id: "pbp-connieevans"
+    - role: "Associate Press Representative"
+      name: "Jack Charash"
+      person_id: "50134"
+    - role: "Advertising Representative"
+      name: "Ken Gray"
+      person_id: "pbp-kengray"
     - role: "General Stage Manager"
       name: "Franklin Heller"
       person_id: "36174"
@@ -709,15 +718,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising Representative | Ken Gray |
-| Associate Press Representative | Jack Charash |
-| General Manager | Louis A Lotito |
 | Producer | Richard Rodgers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Ken Gray |
+| Associate Press Representative | Jack Charash |
+| General Manager | Louis A Lotito |
 | General Stage Manager | Franklin Heller |
 | Master Carpenter | Connie Evans, Oscar Liebetrau |
 | Master Electrician | Joseph Devlin |

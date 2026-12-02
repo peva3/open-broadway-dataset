@@ -188,6 +188,24 @@ people:
     - role: "Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -485,17 +503,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Bernard Telsey |
-| Company Manager | Bruce Klinger |
-| General Manager | Albert Poland |
-| Press Representative | Irene Gandy, Jeffrey Richards Associates |
 | Producer | Barry Weisbord, Bob Boyett, JAM Theatricals, Jane Bergère, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Morton Swinsky, Ostar Productions, Philip Lacerte, Ronald Frankel, Stephanie P McClelland, ZenDog Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Bernard Telsey |
+| Company Manager | Bruce Klinger |
+| General Manager | Albert Poland |
+| Press Representative | Irene Gandy, Jeffrey Richards Associates |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Jill Cordle |
 

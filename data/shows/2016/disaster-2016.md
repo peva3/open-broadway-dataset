@@ -399,6 +399,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Samantha Preiss"
       person_id: "pbp-samanthapreiss"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Eric Woodall"
+      person_id: "31289"
+    - role: "Casting"
+      name: "Kaitlin Shaw"
+      person_id: "pbp-kaitlinshaw"
+    - role: "General Manager"
+      name: "Chris Aniello"
+      person_id: "17670"
+    - role: "General Manager"
+      name: "Robert Ahrens"
+      person_id: "93677"
+    - role: "Company Manager"
+      name: "Jim Brady"
+      person_id: "pbp-jimbrady"
+    - role: "Assistant Company Manager"
+      name: "Jasmin Jakobsen"
+      person_id: "pbp-jasminjakobsen"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Press Representative"
+      name: "Adriana Douzos"
+      person_id: "pbp-adrianadouzos"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Steve Marzullo"
@@ -775,14 +811,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Jasmin Jakobsen |
 | Associate Producer | Adam S. Gordon, Gary &amp; Jaime Rubenstein/Sherry Wehner, Katherine Ann McGregor, Mary J. Davis, William Megevick/In Fine Company |
-| Casting | Eric Woodall, Kaitlin Shaw, The TRC Company |
-| Company Manager | Jim Brady |
-| General Manager | Chris Aniello, Robert Ahrens |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Adriana Douzos, Colgan McNeil, Matt Polk |
 | Producer | Burba Hayes, Carl Daikeler, Hunter Arnold, James Wesley, Mickey Liddell/LD Entertainment, Robert Ahrens |
 | associate producer | Sherry Wehner |
 | producer | James Wesley |
@@ -792,7 +821,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jasmin Jakobsen |
 | Assistant Stage Manager | Samantha Preiss |
+| Casting | Eric Woodall, Kaitlin Shaw, The TRC Company |
+| Company Manager | Jim Brady |
+| General Manager | Chris Aniello, Robert Ahrens |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Adriana Douzos, Colgan McNeil, Matt Polk |
 | Production Stage Manager | Paul J Smith |
 | Stage Manager | Megan Schneid |
 

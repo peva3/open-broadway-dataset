@@ -196,6 +196,12 @@ people:
       name: "Second Stage Theater"
       person_id: "99201"
   crew:
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -205,6 +211,33 @@ people:
     - role: "Stage Manager"
       name: "Rachel Gross"
       person_id: "pbp-rachelgross"
+    - role: "General Manager, Second Stage Theater"
+      name: "Sara Danielsen"
+      person_id: "pbp-saradanielsen"
+    - role: "Associate General Manager, Second Stage Theater"
+      name: "Reed Wilkerson"
+      person_id: "pbp-reedwilkerson"
+    - role: "Company Manager"
+      name: "Lee Poulin"
+      person_id: "65707"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "General Press Representative"
+      name: "Lauren Murphy"
+      person_id: "pbp-laurenmurphy"
+    - role: "General Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "General Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "General Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -481,22 +514,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Second Stage Theater |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | RPM |
 | Associate General Manager, Second Stage Theater | Reed Wilkerson |
 | Casting | Telsey + Company |
 | Company Manager | Lee Poulin |
 | General Manager, Second Stage Theater | Sara Danielsen |
 | General Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk &amp; Co., Tom D'Ambrosio |
-| Producer | Second Stage Theater |
-| casting | Telsey + Company |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Melanie J. Lisby |
 | Stage Manager | Rachel Gross |
+| casting | Telsey + Company |
 
 ## Orchestra
 

@@ -71,6 +71,9 @@ people:
       name: "Armand Deutsch"
       person_id: "6639"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "production stage manager"
       name: "Irving Sudrow"
       person_id: "48811"
@@ -83,6 +86,12 @@ people:
     - role: "Stage Manager"
       name: "Raymond Parker"
       person_id: "91778"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -214,17 +223,17 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ben Washer, Frank Goodman |
 | Producer | Armand Deutsch |
-| press representative | Ben Washer |
 | producer | Armand Deutsch |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Washer, Frank Goodman |
 | Production Stage Manager | Irving Sudrow |
 | Stage Manager | Raymond Parker |
+| press representative | Ben Washer |
 | production stage manager | Irving Sudrow |
 | stage manager | Raymond Parker |
 

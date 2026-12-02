@@ -198,9 +198,30 @@ people:
     - role: "stage manager"
       name: "Elaine Perry"
       person_id: "28916"
+    - role: "general manager"
+      name: "Gertrude Macy"
+      person_id: "40294"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "company manager"
+      name: "William Tisdale"
+      person_id: "111605"
     - role: "Stage Manager"
       name: "Elaine Perry"
       person_id: "28916"
+    - role: "General Manager"
+      name: "Gertrude Macy"
+      person_id: "40294"
+    - role: "Company Manager"
+      name: "William G Tisdale"
+      person_id: "110655"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Regina Crewe"
+      person_id: "pbp-reginacrewe"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -350,20 +371,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William G Tisdale |
-| General Manager | Gertrude Macy |
-| Press Representative | Regina Crewe, William Fields |
 | Producer | Katharine Cornell |
-| company manager | William Tisdale |
-| general manager | Gertrude Macy |
-| press representative | William Fields |
 | producer | Katharine Cornell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William G Tisdale |
+| General Manager | Gertrude Macy |
+| Press Representative | Regina Crewe, William Fields |
 | Stage Manager | Elaine Perry |
+| company manager | William Tisdale |
+| general manager | Gertrude Macy |
+| press representative | William Fields |
 | stage manager | Elaine Perry |
 
 ## Orchestra

@@ -415,12 +415,21 @@ people:
       name: "Bruce Schwartz"
       person_id: "pbp-bruceschwartz"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "general manager"
+      name: "David Lawlor"
+      person_id: "21963"
     - role: "stage manager"
       name: "Jim R Sprague"
       person_id: "55540"
     - role: "production stage manager"
       name: "M R Jacobs"
       person_id: "70784"
+    - role: "general press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "Production Stage Manager"
       name: "M R Jacobs"
       person_id: "70784"
@@ -430,6 +439,21 @@ people:
     - role: "Stage Manager"
       name: "David Asher"
       person_id: "21505"
+    - role: "General Manager"
+      name: "David Lawlor"
+      person_id: "21963"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "General Press Representative"
+      name: "Jan Greenberg"
+      person_id: "pbp-jangreenberg"
+    - role: "General Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra:
     - instrument: "Keyboard"
       performer: "John Kroner"
@@ -642,20 +666,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| General Manager | David Lawlor |
-| General Press Representative | Jan Greenberg, Sam Rudy, Shirley Herz |
 | Producer | Bruce Schwartz, Burry Fredrik |
-| advertising | Ash  LeDonne |
-| general manager | David Lawlor |
-| general press representative | Shirley Herz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| General Manager | David Lawlor |
+| General Press Representative | Jan Greenberg, Sam Rudy, Shirley Herz |
 | Production Stage Manager | M R Jacobs |
 | Stage Manager | David Asher, Jim R Sprague |
+| advertising | Ash  LeDonne |
+| general manager | David Lawlor |
+| general press representative | Shirley Herz |
 | production stage manager | M R Jacobs |
 | stage manager | Jim R Sprague |
 

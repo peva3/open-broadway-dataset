@@ -557,15 +557,33 @@ people:
       name: "David Merrick"
       person_id: "22057"
   crew:
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
     - role: "production stage manager"
       name: "Howard Whitfield"
       person_id: "47567"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
     - role: "stage manager"
       name: "Joe Calvan"
       person_id: "56263"
     - role: "assistant stage manager"
       name: "Lawrence Pool"
       person_id: "65367"
+    - role: "press representative"
+      name: "Lila Glaser"
+      person_id: "67196"
+    - role: "casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "company manager"
+      name: "Vince McKnight"
+      person_id: "107382"
     - role: "Production Stage Manager"
       name: "Howard Whitfield"
       person_id: "47567"
@@ -575,6 +593,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lawrence Pool"
       person_id: "65367"
+    - role: "Casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Vince McKnight"
+      person_id: "107382"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Production Stage Manager"
       name: "Joe Calvan"
       person_id: "56263"
@@ -851,29 +890,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Casting | Michael Shurtleff |
-| Company Manager | Vince McKnight |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson |
-| Press Representative | Lila Glaser King |
 | Producer | David Merrick |
-| advertising | Fred Golden |
-| casting | Michael Shurtleff |
-| company manager | Vince McKnight |
-| general manager | Jack Schlissel |
-| general press representative | Harvey B Sabinson |
-| press representative | Lila Glaser |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Lawrence Pool |
+| Casting | Michael Shurtleff |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Lila Glaser King |
 | Production Stage Manager | Howard Whitfield, Joe Calvan |
 | Stage Manager | Joe Calvan, Warren Brown |
+| advertising | Fred Golden |
 | assistant stage manager | Lawrence Pool |
+| casting | Michael Shurtleff |
+| company manager | Vince McKnight |
+| general manager | Jack Schlissel |
+| general press representative | Harvey B Sabinson |
+| press representative | Lila Glaser |
 | production stage manager | Howard Whitfield |
 | stage manager | Joe Calvan |
 

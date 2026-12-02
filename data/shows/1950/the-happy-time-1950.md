@@ -167,15 +167,51 @@ people:
       name: "Oscar Hammerstein II"
       person_id: "86224"
   crew:
+    - role: "press representative"
+      name: "Helen Hoerle"
+      person_id: "45288"
+    - role: "casting"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "general press representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "general manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
     - role: "assistant stage manager"
       name: "Philip Mathias"
       person_id: "89789"
+    - role: "company manager"
+      name: "Rube Bernstein"
+      person_id: "96694"
     - role: "stage manager"
       name: "Tom Turner"
       person_id: "105654"
     - role: "Stage Manager"
       name: "Tom Turner"
       person_id: "105654"
+    - role: "Casting"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "General Manager"
+      name: "Morris Jacobs"
+      person_id: "81864"
+    - role: "Company Manager"
+      name: "Rube Bernstein"
+      person_id: "96694"
+    - role: "General Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Press Representative"
+      name: "Helen Hoerle"
+      person_id: "45288"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "Stage Manager"
       name: "Jules Racine"
       person_id: "60884"
@@ -558,28 +594,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Casting | John Fearnley |
-| Company Manager | Rube Bernstein |
-| General Manager | Morris Jacobs |
-| General Press Representative | Michel Mok |
-| Press Representative | Helen Hoerle |
 | Producer | Oscar Hammerstein II, Richard Rodgers |
-| advertising | Lawrence Weiner |
-| casting | John Fearnley |
-| company manager | Rube Bernstein |
-| general manager | Morris Jacobs |
-| general press representative | Michel Mok |
-| press representative | Helen Hoerle |
 | producer | Richard Rodgers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Philip Mathias |
+| Casting | John Fearnley |
+| Company Manager | Rube Bernstein |
+| General Manager | Morris Jacobs |
+| General Press Representative | Michel Mok |
+| Press Representative | Helen Hoerle |
 | Stage Manager | Jules Racine, Tom Turner |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Philip Mathias |
+| casting | John Fearnley |
+| company manager | Rube Bernstein |
+| general manager | Morris Jacobs |
+| general press representative | Michel Mok |
+| press representative | Helen Hoerle |
 | stage manager | Tom Turner |
 
 ## Orchestra

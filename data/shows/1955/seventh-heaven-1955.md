@@ -637,9 +637,18 @@ people:
       name: "William Bacher"
       person_id: "pbp-williambacher"
   crew:
+    - role: "casting"
+      name: "David Graham"
+      person_id: "21786"
     - role: "stage manager"
       name: "Ernestine Perrie"
       person_id: "31622"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "general manager"
+      name: "Robert Willey"
+      person_id: "95002"
     - role: "production stage manager"
       name: "Ward Bishop"
       person_id: "109429"
@@ -652,6 +661,15 @@ people:
     - role: "Stage Manager"
       name: "Ernestine Perrie"
       person_id: "31622"
+    - role: "Casting"
+      name: "David Graham"
+      person_id: "21787"
+    - role: "General Manager"
+      name: "Robert Willey"
+      person_id: "99440"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -862,21 +880,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Casting | David Graham |
-| General Manager | Robert Willey |
 | Producer | Gant Gaither, William Bacher |
-| advertising | Lawrence Weiner |
 | assistant to the producers | John Foreman |
-| casting | David Graham |
-| general manager | Robert Willey |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Casting | David Graham |
+| General Manager | Robert Willey |
 | Production Stage Manager | Ward Bishop |
 | Stage Manager | Earl J Brisgal, Ernestine Perrie |
+| advertising | Lawrence Weiner |
+| casting | David Graham |
+| general manager | Robert Willey |
 | production stage manager | Ward Bishop |
 | stage manager | Ernestine Perrie |
 

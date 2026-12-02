@@ -255,12 +255,45 @@ people:
       name: "PJ Miller"
       person_id: "86525"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - role: "Production Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
     - role: "Stage Manager"
       name: "Morgan R Holbrook"
       person_id: "81807"
+    - role: "Associate General Manager"
+      name: "Steve Dow"
+      person_id: "101508"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Marketing/Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Marketing/Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Marketing/Press Representative"
+      name: "Christopher Pineda"
+      person_id: "pbp-christopherpineda"
+    - role: "Marketing/Press Representative"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Interactive Marketing"
+      name: "Broadway's+Best+Shows"
+      person_id: "13043"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -588,17 +621,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | Steve Dow |
 | Associate Producer | Michael Crea, PJ Miller |
-| Company Manager | Lizbeth Cone |
-| General Press Representative | Jeffrey Richards Associates |
-| Interactive Marketing | Broadway's+Best+Shows |
-| Marketing/Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Producer | Amy Danis, Andy Sandberg, Angelina Fiordellisi, Bellanca Smigel Rutter, Caiola Productions, CandyWendyJamie Productions, Daniel Wallace, Dennis Grimaldi, Dominick LaRuffa, Jr., Finn Moellenberg Productions, Hello Entertainment, JAM Theatricals, Jay Franke, Jeffrey Richards, Jerry Frankel, John Mara, Jr., Ken Mahoney, Margot Astrachan, Mark Johannes, Mary Lu Roffe, Meg Herman, Rob Hinderliter, Scott M. Delman, Stacey Mindich, Susan Quint Gallin, Trish Whitehurst, Will Trice, William Berlind |
 | associate producer | PJ Miller |
-| casting | Daniel Swee |
-| general manager | Bespoke Theatricals |
 | producer | Will Trice |
 | producer (in association with) | Yale Repertory Theatre |
 
@@ -606,8 +631,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Steve Dow |
+| Company Manager | Lizbeth Cone |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing | Broadway's+Best+Shows |
+| Marketing/Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |
+| casting | Daniel Swee |
+| general manager | Bespoke Theatricals |
 
 ## Orchestra
 

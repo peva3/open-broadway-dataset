@@ -211,6 +211,9 @@ people:
       name: "Harry Belafonte"
       person_id: "43752"
   crew:
+    - role: "press representative"
+      name: "Barry Hyams"
+      person_id: "8543"
     - role: "production stage manager"
       name: "Joseph Olney"
       person_id: "59894"
@@ -223,6 +226,15 @@ people:
     - role: "Stage Manager"
       name: "Sam Locante"
       person_id: "98147"
+    - role: "General Manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -365,18 +377,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Irving Cooper |
-| Press Representative | Barry Hyams, Lila Glaser King |
 | Producer | George Justin, Harry Belafonte, Leo Kerz |
-| press representative | Barry Hyams |
 | producer | Leo Kerz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Irving Cooper |
+| Press Representative | Barry Hyams, Lila Glaser King |
 | Production Stage Manager | Joseph Olney |
 | Stage Manager | Sam Locante |
+| press representative | Barry Hyams |
 | production stage manager | Joseph Olney |
 | stage manager | Sam Locante |
 

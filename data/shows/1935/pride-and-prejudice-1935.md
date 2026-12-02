@@ -266,18 +266,39 @@ people:
       name: "Max Gordon"
       person_id: "77337"
   crew:
+    - role: "company manager"
+      name: "AL Rheinstrom"
+      person_id: "418"
+    - role: "general manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
     - role: "stage manager"
       name: "Eddie Sobol"
       person_id: "26822"
     - role: "assistant stage manager"
       name: "Jock Munro"
       person_id: "56179"
+    - role: "press representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
     - role: "Stage Manager"
       name: "Edward Sobol"
       person_id: "28304"
     - role: "Assistant Stage Manager"
       name: "Jock Munro"
       person_id: "56179"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Company Manager"
+      name: "AL Rheinstrom"
+      person_id: "418"
+    - role: "Press Representative"
+      name: "Max Gendel"
+      person_id: "77334"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -431,13 +452,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | AL Rheinstrom |
-| General Manager | Ben A Boyar |
-| Press Representative | Max Gendel, Ted Goldsmith |
 | Producer | Max Gordon |
-| company manager | AL Rheinstrom |
-| general manager | Ben A Boyar |
-| press representative | Ted Goldsmith |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -445,8 +460,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jock Munro |
+| Company Manager | AL Rheinstrom |
+| General Manager | Ben A Boyar |
+| Press Representative | Max Gendel, Ted Goldsmith |
 | Stage Manager | Edward Sobol |
 | assistant stage manager | Jock Munro |
+| company manager | AL Rheinstrom |
+| general manager | Ben A Boyar |
+| press representative | Ted Goldsmith |
 | stage manager | Eddie Sobol |
 
 ## Orchestra

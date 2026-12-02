@@ -232,9 +232,24 @@ people:
       name: "LW Entertainment"
       person_id: "pbp-lwentertainment"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Clifford Schwartz"
       person_id: "19112"
+    - role: "casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "company manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "production stage manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -244,6 +259,24 @@ people:
     - role: "Stage Manager"
       name: "Clifford Schwartz"
       person_id: "19112"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Company Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "General Press Representative"
+      name: "The Joshua Ellis Office"
+      person_id: "pbp-thejoshuaellisoffice"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -975,26 +1008,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Johnson Liff Associates |
-| Company Manager | Lisa M Poyer |
-| General Manager | Robert Kamlot |
-| General Press Representative | The Joshua Ellis Office |
-| Press Representative | Adrian Bryan Brown |
 | Producer | LW Entertainment, Martin Starger, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| casting | Johnson Liff  Zerman |
-| company manager | Lisa M Poyer |
-| general manager | Robert Kamlot |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Martin Starger |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Johnson Liff Associates |
+| Company Manager | Lisa M Poyer |
+| General Manager | Robert Kamlot |
+| General Press Representative | The Joshua Ellis Office |
+| Press Representative | Adrian Bryan Brown |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Clifford Schwartz |
+| advertising | Inc. Serino Coyne |
+| casting | Johnson Liff  Zerman |
+| company manager | Lisa M Poyer |
+| general manager | Robert Kamlot |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Steven Beckler |
 | stage manager | Clifford Schwartz |
 

@@ -134,9 +134,21 @@ people:
       name: "Palladium Productions"
       person_id: "pbp-palladiumproductions"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Kate Pollock"
       person_id: "62110"
+    - role: "company manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -146,6 +158,24 @@ people:
     - role: "Stage Manager"
       name: "Kate Pollock"
       person_id: "62110"
+    - role: "General Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Company Manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "General Press Representative"
+      name: "Solters &amp; Roskin, Inc."
+      person_id: "pbp-soltersamproskininc"
+    - role: "Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -470,25 +500,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
-| Company Manager | Martin Cohen |
-| General Manager | Ben Rosenberg |
-| General Press Representative | Solters &amp; Roskin, Inc. |
-| Press Representative | Milly Schoenbaum |
 | Producer | Dasha Epstein, Edward L Schuman, Morton Gottlieb, Palladium Productions |
-| advertising | Matthew Serino |
 | associate producer | Ben Rosenberg |
-| company manager | Martin Cohen |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Milly Schoenbaum |
 | producer | Edward L Schuman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Company Manager | Martin Cohen |
+| General Manager | Ben Rosenberg |
+| General Press Representative | Solters &amp; Roskin, Inc. |
+| Press Representative | Milly Schoenbaum |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Kate Pollock |
+| advertising | Matthew Serino |
+| company manager | Martin Cohen |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Milly Schoenbaum |
 | production stage manager | Warren Crane |
 | stage manager | Kate Pollock |
 

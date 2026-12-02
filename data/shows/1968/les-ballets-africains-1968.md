@@ -50,7 +50,10 @@ people:
     - role: "Original Producer"
       name: "National Ensemble of the Republic of Guinea"
       person_id: "pbp-nationalensembleoftherepublicofguinea"
-  crew: []
+  crew:
+    - role: "Impressario for the American tour"
+      name: "Bill Levine"
+      person_id: "11188"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -96,7 +99,6 @@ gaps:
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -166,7 +168,6 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Impressario for the American tour | Bill Levine |
 | Original Producer | National Ensemble of the Republic of Guinea |
 | Producer | Henry Fownes, Joseph Cates |
 | producer | Henry Fownes |
@@ -174,7 +175,9 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Impressario for the American tour | Bill Levine |
 
 ## Orchestra
 
@@ -206,7 +209,6 @@ No plot summary recorded.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

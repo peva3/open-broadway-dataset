@@ -314,9 +314,24 @@ people:
     - role: "stage manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
     - role: "assistant stage manager"
       name: "James Leggi"
       person_id: "51800"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "press representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -326,6 +341,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Leggi"
       person_id: "51800"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -541,29 +574,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs |
 | Associate Producer | Nobuko Morris |
-| Casting | Terry Fay |
-| General Manager | Victor Samrock |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Ted Goldsmith |
 | Producer | Donald Albery, Roger L Stevens |
-| advertising | Hy Jacobs |
 | associate producer | Nobuko Morris |
-| casting | Terry Fay |
-| general manager | Victor Samrock |
-| general press representative | Lee Solters |
-| press representative | Ted Goldsmith |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs |
 | Assistant Stage Manager | James Leggi |
+| Casting | Terry Fay |
+| General Manager | Victor Samrock |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Ted Goldsmith |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Howard Fischer |
+| advertising | Hy Jacobs |
 | assistant stage manager | James Leggi |
+| casting | Terry Fay |
+| general manager | Victor Samrock |
+| general press representative | Lee Solters |
+| press representative | Ted Goldsmith |
 | production stage manager | Frederic de Wilde |
 | stage manager | Howard Fischer |
 

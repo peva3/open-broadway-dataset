@@ -478,12 +478,42 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
     - role: "stage manager"
       name: "Dennis Murray"
       person_id: "23058"
+    - role: "casting"
+      name: "Mary Wharton"
+      person_id: "76332"
+    - role: "press representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
+    - role: "company manager"
+      name: "Richard Horner"
+      person_id: "92828"
     - role: "Stage Manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "Casting"
+      name: "Judith Abbott"
+      person_id: "60666"
+    - role: "Casting"
+      name: "Mary Wharton"
+      person_id: "76332"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Company Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Press Representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
+    - role: "Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
     - role: "Stage Manager"
       name: "Fred Hebert"
       person_id: "36442"
@@ -910,22 +940,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Judith Abbott, Mary Wharton |
-| Company Manager | Richard Horner |
-| General Manager | Carl Fisher |
-| Press Representative | Howard Newman, Reuben Rabinovitch |
 | Producer | Frederick Brisson, Harold Prince, Robert E Griffith |
-| casting | Mary Wharton |
-| company manager | Richard Horner |
-| general manager | Carl Fisher |
-| press representative | Reuben Rabinovitch |
 | producer | Harold S Prince |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Judith Abbott, Mary Wharton |
+| Company Manager | Richard Horner |
+| General Manager | Carl Fisher |
+| Press Representative | Howard Newman, Reuben Rabinovitch |
 | Stage Manager | Dennis Murray, Fred Hebert, Jean Barrere |
+| casting | Mary Wharton |
+| company manager | Richard Horner |
+| general manager | Carl Fisher |
+| press representative | Reuben Rabinovitch |
 | stage manager | Dennis Murray |
 
 ## Orchestra

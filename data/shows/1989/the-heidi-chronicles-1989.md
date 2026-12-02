@@ -343,12 +343,24 @@ people:
       name: "Playwrights Horizons"
       person_id: "90253"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "company manager"
+      name: "Florie Seery"
+      person_id: "34349"
     - role: "stage manager"
       name: "Peter B Mumford"
       person_id: "89005"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Roy Harris"
       person_id: "96547"
@@ -358,6 +370,27 @@ people:
     - role: "Stage Manager"
       name: "Peter B Mumford"
       person_id: "89005"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Company Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Press Representative for Playwrights Horizons"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -770,19 +803,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Daniel Swee |
-| Company Manager | Florie Seery |
 | First Producer | Playwrights Horizons |
-| General Manager | James Walsh |
-| General Press Representative | Fred Nathan &amp; Associates |
-| Press Representative | Marc Thibodeau |
-| Press Representative for Playwrights Horizons | Philip Rinaldi |
 | Producer | James Walsh, Suntory International Corporation, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| casting | Daniel Swee |
-| company manager | Florie Seery |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | James Walsh |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -790,8 +812,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Daniel Swee |
+| Company Manager | Florie Seery |
+| General Manager | James Walsh |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Press Representative | Marc Thibodeau |
+| Press Representative for Playwrights Horizons | Philip Rinaldi |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Mary Fran Loftus, Peter B Mumford |
+| advertising | Inc. Serino Coyne |
+| casting | Daniel Swee |
+| company manager | Florie Seery |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Roy Harris |
 | stage manager | Peter B Mumford |
 

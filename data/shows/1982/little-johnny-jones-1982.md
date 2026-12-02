@@ -377,7 +377,13 @@ people:
     - role: "Producer"
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -417,7 +423,6 @@ flags:
   - "no-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -556,14 +561,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Marvin A Krauss |
 | Producer | David Krebs, James M Nederlander, Steven E Leber, The John F. Kennedy Center for the Performing Arts |
-| general manager | Marvin A Krauss |
 | producer | James M Nederlander |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Marvin A Krauss |
+| general manager | Marvin A Krauss |
 
 ## Orchestra
 
@@ -606,7 +612,6 @@ A brash, patriotic American jockey, Johnny Jones, goes to England to ride his ho
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

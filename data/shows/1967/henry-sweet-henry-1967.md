@@ -538,12 +538,27 @@ people:
       name: "Joseph H Shoctor"
       person_id: "59640"
   crew:
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "stage manager"
       name: "\"i\" Harry Clark"
       person_id: "43840"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "assistant stage manager"
       name: "Neil Jones"
       person_id: "84135"
+    - role: "general manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "company manager"
+      name: "Virginia Snow"
+      person_id: "108031"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
@@ -556,6 +571,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Neil Jones"
       person_id: "84135"
+    - role: "General Manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "Company Manager"
+      name: "Virginia Snow"
+      person_id: "108031"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -809,29 +842,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
 | Associate Producer | Joseph H Shoctor |
-| Company Manager | Virginia Snow |
-| General Manager | Sherman Gross |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | David Powers |
 | Producer | Edward Specter Productions, Inc., Norman Twain |
-| advertising | Ingram Ash |
 | associate producer | Joseph H Shoctor |
-| company manager | Virginia Snow |
-| general manager | Sherman Gross |
-| general press representative | Lee Solters |
-| press representative | David Powers |
 | producer | Norman Twain |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Neil Jones |
+| Company Manager | Virginia Snow |
+| General Manager | Sherman Gross |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Harry Clark |
+| advertising | Ingram Ash |
 | assistant stage manager | Neil Jones |
+| company manager | Virginia Snow |
+| general manager | Sherman Gross |
+| general press representative | Lee Solters |
+| press representative | David Powers |
 | production stage manager | William Dodds |
 | stage manager | "i" Harry Clark |
 

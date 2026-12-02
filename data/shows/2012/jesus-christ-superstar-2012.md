@@ -611,6 +611,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kelly A Martindale"
       person_id: "63068"
+    - role: "New York Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Stratford Casting"
+      name: "Beth Russell"
+      person_id: "10340"
+    - role: "Senior Associate General Manager"
+      name: "Jennifer F Vaughan"
+      person_id: "54520"
+    - role: "Associate General Manager"
+      name: "Flora Johnstone"
+      person_id: "pbp-florajohnstone"
+    - role: "Company Manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "Assistant Company Manager"
+      name: "Michael Altbaum"
+      person_id: "78412"
+    - role: "National Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Piano/Organ"
       performer: "Rick Fox"
@@ -1069,19 +1102,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Michael Altbaum |
-| Associate General Manager | Flora Johnstone |
 | Associate Producer | Lauren Mitchell, Nederlander Presentations Inc |
-| Company Manager | Kimberly Kelley |
 | Executive Producer | Sally Campbell Morse |
-| National Press Representative | Aperture Public Relations |
-| New York Casting | The TRC Company |
 | Original Producer | The+Stratford+Shakespeare+Festival |
-| Press Representative | Adrian Bryan Brown, Emily Meagher, Susanne Tighe |
 | Producer | Adam Blanshay, Allan Detsky, Anita Waxman, Broadway+Across+America, Chunsoo Shin, David Kassie, Howard Sokolowski, Jacki Barlia Florin, Joe &amp; Dan Corcoran, Kevin and Tamara Kinsella, LW Entertainment, Latitude Link, Lily Fan, Rich/Caudwell, Roger Coleman, The Pelican Group, The+Dodgers, TheatreDreams, Inc. |
-| Senior Associate General Manager | Jennifer F Vaughan |
-| Stratford Casting | Beth Russell |
 | associate producer | Lauren Mitchell |
 | producer | Dodger Properties |
 | producer (original) | The+Stratford+Shakespeare+Festival |
@@ -1090,10 +1114,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Michael Altbaum |
 | Assistant Stage Manager | Kelly A Martindale |
+| Associate General Manager | Flora Johnstone |
+| Company Manager | Kimberly Kelley |
+| National Press Representative | Aperture Public Relations |
+| New York Casting | The TRC Company |
+| Press Representative | Adrian Bryan Brown, Emily Meagher, Susanne Tighe |
 | Production Manager | Jeff Parvin |
 | Production Stage Manager | Frank Hartenstein |
+| Senior Associate General Manager | Jennifer F Vaughan |
 | Stage Manager | Brian Scott |
+| Stratford Casting | Beth Russell |
 
 ## Orchestra
 

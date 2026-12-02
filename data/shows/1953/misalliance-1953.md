@@ -151,15 +151,33 @@ people:
     - role: "production stage manager"
       name: "Burry Fredrik"
       person_id: "13535"
+    - role: "company manager"
+      name: "Gilman Haskell"
+      person_id: "40570"
     - role: "stage manager"
       name: "MacGregor Gibb"
       person_id: "71170"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "press representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
     - role: "Production Stage Manager"
       name: "Burry Fredrik"
       person_id: "13535"
     - role: "Stage Manager"
       name: "MacGregor Gibb"
       person_id: "71170"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Company Manager"
+      name: "Gilman Haskell"
+      person_id: "40570"
+    - role: "Press Representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
     - role: "Assistant Stage Manager"
       name: "Robert Fletcher"
       person_id: "94108"
@@ -331,14 +349,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Gilman Haskell |
-| General Manager | Max Allentuck |
 | Original Producer | City Center |
-| Press Representative | Phillip Bloom |
 | Producer | New York City Drama Company |
-| company manager | Gilman Haskell |
-| general manager | Max Allentuck |
-| press representative | Phillip Bloom |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -346,8 +358,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Robert Fletcher |
+| Company Manager | Gilman Haskell |
+| General Manager | Max Allentuck |
+| Press Representative | Phillip Bloom |
 | Production Stage Manager | Burry Fredrik |
 | Stage Manager | MacGregor Gibb |
+| company manager | Gilman Haskell |
+| general manager | Max Allentuck |
+| press representative | Phillip Bloom |
 | production stage manager | Burry Fredrik |
 | stage manager | MacGregor Gibb |
 

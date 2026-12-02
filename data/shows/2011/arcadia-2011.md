@@ -347,9 +347,18 @@ people:
       name: "Janine Safer Whitney"
       person_id: "53025"
   crew:
+    - role: "general manager (us)"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
     - role: "stage manager"
       name: "Matthew Lacey"
       person_id: "76722"
@@ -359,6 +368,27 @@ people:
     - role: "Stage Manager"
       name: "Matthew Lacey"
       person_id: "76722"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Company Manager"
+      name: "David Van+Zyll+de+Jong"
+      person_id: "22376"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Emily Meagher"
+      person_id: "pbp-emilymeagher"
+    - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -698,16 +728,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | AKA |
 | Associate Producer | Janine Safer Whitney |
-| Casting | Jim Carnahan |
-| Company Manager | David Van+Zyll+de+Jong |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Aaron Meier, Adrian Bryan Brown, Emily Meagher |
 | Producer | Disney Theatrical Productions, Douglas Smith, Nicholas Quinn Rosenkranz, Olympus Theatricals, Robert G Bartner, Roger Berlind, Scott M. Delman, Sonia Friedman Productions, Stephanie P McClelland |
-| casting | Jim Carnahan C.S.A. |
-| general manager (us) | Ltd. 101 Productions |
-| general press representative | Boneau  Bryan Brown |
 | producer | Olympus Theatricals |
 | producer (in association with) | Janine Safer Whitney |
 
@@ -715,8 +737,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Casting | Jim Carnahan |
+| Company Manager | David Van+Zyll+de+Jong |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Emily Meagher |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Matthew Lacey |
+| casting | Jim Carnahan C.S.A. |
+| general manager (us) | Ltd. 101 Productions |
+| general press representative | Boneau  Bryan Brown |
 | production stage manager | Ira Mont |
 | stage manager | Matthew Lacey |
 

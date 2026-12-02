@@ -450,15 +450,30 @@ people:
       name: "New York Shakespeare Festival"
       person_id: "pbp-newyorkshakespearefestival"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "\"ii\" Alan Fox"
       person_id: "1817"
     - role: "nysf production manager"
       name: "Andrew Mihok"
       person_id: "4766"
+    - role: "company manager"
+      name: "David Conte"
+      person_id: "21637"
     - role: "stage manager"
       name: "K Siobhan Phelan"
       person_id: "61660"
+    - role: "general manager"
+      name: "Laurel Ann Wilson"
+      person_id: "65048"
+    - role: "nysf general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "press representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -468,6 +483,21 @@ people:
     - role: "Stage Manager"
       name: "K Siobhan Phelan"
       person_id: "61660"
+    - role: "General Manager"
+      name: "Laurel Ann Wilson"
+      person_id: "65048"
+    - role: "Company Manager"
+      name: "David Conte"
+      person_id: "21637"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "NYSF General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -742,19 +772,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer for the NYSF | Jason Steven Cohen |
-| Company Manager | David Conte |
-| General Manager | Laurel Ann Wilson |
-| NYSF General Press Representative | Merle Debuskey |
 | Original Producer | New York Shakespeare Festival |
-| Press Representative | Richard Kornberg |
 | Producer | Joseph Papp, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | David Conte |
-| general manager | Laurel Ann Wilson |
-| nysf general press representative | Merle Debuskey |
-| press representative | Richard Kornberg |
 | producer | Joseph Papp |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -762,10 +782,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | David Conte |
+| General Manager | Laurel Ann Wilson |
+| NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| Press Representative | Richard Kornberg |
 | Production Stage Manager | Alan Fox |
 | Stage Manager | K Siobhan Phelan |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | David Conte |
+| general manager | Laurel Ann Wilson |
+| nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
+| press representative | Richard Kornberg |
 | production stage manager | "ii" Alan Fox |
 | stage manager | K Siobhan Phelan |
 

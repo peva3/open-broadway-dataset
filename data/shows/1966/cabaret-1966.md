@@ -707,12 +707,30 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "press representative"
+      name: "David Rothenberg"
+      person_id: "22220"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "stage manager"
       name: "James Bronson"
       person_id: "51256"
+    - role: "assistant press representative"
+      name: "Leslie Coven"
+      person_id: "66670"
+    - role: "casting"
+      name: "Shirley Rich"
+      person_id: "99948"
     - role: "assistant stage manager"
       name: "Tom Stone"
       person_id: "105627"
+    - role: "company manager"
+      name: "Warren O'Hara"
+      person_id: "109539"
     - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -728,6 +746,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tom Stone"
       person_id: "105627"
+    - role: "Casting"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Company Manager"
+      name: "Warren O'Hara"
+      person_id: "109539"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "Assistant Stage Manager"
       name: "Edwin Aldridge"
       person_id: "28422"
@@ -1221,18 +1257,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Casting | Shirley Rich |
-| Company Manager | Warren O'Hara |
-| General Manager | Carl Fisher |
-| Press Representative | Ellen Levene, Mary Bryant |
 | Producer | Harold Prince |
-| advertising | Ingram Ash |
-| assistant press representative | Leslie Coven |
-| casting | Shirley Rich |
-| company manager | Warren O'Hara |
-| general manager | Carl Fisher |
-| press representative | David Rothenberg |
 | producer | Harold Prince |
 | producer (in association with) | Ruth Mitchell |
 
@@ -1240,10 +1265,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Edwin Aldridge, Nicholas Rinaldi, Tom Stone |
+| Casting | Shirley Rich |
+| Company Manager | Warren O'Hara |
+| General Manager | Carl Fisher |
+| Press Representative | Ellen Levene, Mary Bryant |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | Edwin Aldridge, James Bronson |
+| advertising | Ingram Ash |
+| assistant press representative | Leslie Coven |
 | assistant stage manager | Tom Stone |
+| casting | Shirley Rich |
+| company manager | Warren O'Hara |
+| general manager | Carl Fisher |
+| press representative | David Rothenberg |
 | stage manager | James Bronson |
 
 ## Orchestra

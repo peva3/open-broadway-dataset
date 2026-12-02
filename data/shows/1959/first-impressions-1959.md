@@ -563,15 +563,33 @@ people:
     - role: "assistant stage manager"
       name: "Jim Cavanaugh"
       person_id: "55458"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "business manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "general manager"
+      name: "Sylvia Herscher"
+      person_id: "102660"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
     - role: "Stage Manager"
       name: "Fred Smith"
       person_id: "36639"
+    - role: "General Manager"
+      name: "Sylvia Herscher"
+      person_id: "102660"
+    - role: "Business Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -778,13 +796,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Michael Goldreyer |
-| General Manager | Sylvia Herscher |
-| Press Representative | John L Toohey |
 | Producer | George Gilbert |
-| business manager | Michael Goldreyer |
-| general manager | Sylvia Herscher |
-| press representative | John L Toohey |
 | producer | George Gilbert |
 | producer (in association with) | The+Jule+Styne+Organization |
 
@@ -792,9 +804,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Michael Goldreyer |
+| General Manager | Sylvia Herscher |
+| Press Representative | John L Toohey |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Fred Smith |
 | assistant stage manager | Jim Cavanaugh |
+| business manager | Michael Goldreyer |
+| general manager | Sylvia Herscher |
+| press representative | John L Toohey |
 | production stage manager | Phil Friedman |
 | stage manager | Fred Smith |
 

@@ -266,9 +266,21 @@ people:
     - role: "stage manager"
       name: "Bigelow Green"
       person_id: "11015"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "company manager"
+      name: "Mary Ellyn Devery"
+      person_id: "75748"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "production stage manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
+    - role: "press representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -423,16 +435,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | associate producer | Porter Van Zandt |
-| company manager | Mary Ellyn Devery |
-| general manager | Marvin A Krauss |
-| general press representative | Max Eisen |
-| press representative | Robert Ganshaw |
 | producer | Moe Septee |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| company manager | Mary Ellyn Devery |
+| general manager | Marvin A Krauss |
+| general press representative | Max Eisen |
+| press representative | Robert Ganshaw |
 | production stage manager | Nicholas Russiyan |
 | stage manager | Bigelow Green |
 

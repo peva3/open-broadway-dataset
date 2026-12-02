@@ -195,6 +195,15 @@ people:
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "nysf general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "nysf general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "nysf casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -204,6 +213,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Beven"
       person_id: "56904"
+    - role: "NYSF Casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "NYSF General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "NYSF General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -402,14 +420,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard Gersten |
-| NYSF Casting | Rosemarie Tichler |
-| NYSF General Manager | Robert Kamlot |
-| NYSF General Press Representative | Merle Debuskey |
 | Producer | New York Shakespeare Festival |
 | associate producer | Bernard Gersten |
-| nysf casting | Rosemarie Tichler |
-| nysf general manager | Robert Kamlot |
-| nysf general press representative | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -417,9 +429,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Beven |
+| NYSF Casting | Rosemarie Tichler |
+| NYSF General Manager | Robert Kamlot |
+| NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
 | Production Stage Manager | Mary Porter Hall |
 | assistant stage manager | John Beven |
+| nysf casting | Rosemarie Tichler |
+| nysf general manager | Robert Kamlot |
+| nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
 | production stage manager | Mary Porter Hall |
 

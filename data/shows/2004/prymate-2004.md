@@ -218,15 +218,48 @@ people:
       name: "Florida State University School of Theatre"
       person_id: "pbp-floridastateuniversityschooloftheatre"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
+    - role: "company manager"
+      name: "Rob Wallner"
+      person_id: "93631"
     - role: "Production Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
     - role: "Stage Manager"
       name: "Andrea Saraffian"
       person_id: "4600"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Company Manager"
+      name: "Rob Wallner"
+      person_id: "93631"
+    - role: "General Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Jim Mannino"
+      person_id: "55511"
+    - role: "Press Representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -412,18 +445,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
 | Associate Producer | Steven W Wallace |
-| Company Manager | Rob Wallner |
-| General Manager | Leonard Soloway |
-| General Press Representative | The Pete Sanders Group |
 | Original Producer | Florida State University School of Theatre |
-| Press Representative | Dennis Crowley, Glenna Freedman, Jim Mannino, Pete Sanders |
 | Producer | Chase Mishkin, Leonard Soloway, Michael Parva |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Steven W Wallace |
-| company manager | Rob Wallner |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Leonard Soloway |
 | producer (in association with) | Debra Black |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -432,8 +457,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Rob Wallner |
+| General Manager | Leonard Soloway |
+| General Press Representative | The Pete Sanders Group |
+| Press Representative | Dennis Crowley, Glenna Freedman, Jim Mannino, Pete Sanders |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Andrea Saraffian |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Rob Wallner |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Andrea O Saraffian |
 
 ## Orchestra

@@ -423,18 +423,30 @@ people:
       name: "Billy Rose"
       person_id: "pbp-billyrose"
   crew:
+    - role: "general manager"
+      name: "Al Spink Jr."
+      person_id: "1684"
     - role: "assistant stage manager"
       name: "Charles Williams"
       person_id: "17161"
     - role: "stage manager"
       name: "Edward Saulspaugh"
       person_id: "28272"
+    - role: "press representative"
+      name: "John Harkins"
+      person_id: "57659"
     - role: "Stage Manager"
       name: "Edward Saulspaugh"
       person_id: "28272"
     - role: "Assistant Stage Manager"
       name: "Charles Williams"
       person_id: "17161"
+    - role: "General Manager"
+      name: "Al Spink Jr."
+      person_id: "1684"
+    - role: "Press Representative"
+      name: "John Harkins"
+      person_id: "57659"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -629,19 +641,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Al Spink Jr. |
-| Press Representative | John Harkins |
 | Producer | Billy Rose |
-| general manager | Al Spink Jr. |
-| press representative | John Harkins |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Charles Williams |
+| General Manager | Al Spink Jr. |
+| Press Representative | John Harkins |
 | Stage Manager | Edward Saulspaugh |
 | assistant stage manager | Charles Williams |
+| general manager | Al Spink Jr. |
+| press representative | John Harkins |
 | stage manager | Edward Saulspaugh |
 
 ## Orchestra

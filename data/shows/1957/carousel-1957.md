@@ -591,12 +591,21 @@ people:
     - role: "stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "press assistant"
+      name: "Shelly Secunda"
+      person_id: "99738"
     - role: "Production Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
     - role: "Stage Manager"
       name: "Kermit Kegley"
       person_id: "63554"
+    - role: "General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Press Assistant"
+      name: "Shelly Secunda"
+      person_id: "99738"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -833,19 +842,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Steven C Callahan |
-| Press Assistant | Shelly Secunda |
 | Producer | New York City Center Light Opera Company |
 | assistant to the producer | Alan Green |
-| press assistant | Shelly Secunda |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Steven C Callahan |
+| Press Assistant | Shelly Secunda |
 | Production Stage Manager | Herman Shapiro |
 | Stage Manager | Kermit Kegley |
+| press assistant | Shelly Secunda |
 | stage manager | Herman Shapiro |
 
 ## Orchestra

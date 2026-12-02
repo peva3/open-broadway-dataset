@@ -150,18 +150,51 @@ people:
       name: "Ashton Springer"
       person_id: "7500"
   crew:
+    - role: "company manager"
+      name: "Charles Willard"
+      person_id: "17160"
     - role: "production stage manager"
       name: "Clint Jakeman"
       person_id: "19144"
     - role: "stage manager"
       name: "Ginny Freedman"
       person_id: "40632"
+    - role: "press representative"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "general manager"
+      name: "Inc. Theatre Management Associates"
+      person_id: "103986"
     - role: "Production Stage Manager"
       name: "Clint Jakeman"
       person_id: "19144"
     - role: "Stage Manager"
       name: "Ginny Freedman"
       person_id: "40632"
+    - role: "General Manager"
+      name: "Theatre Management Associates, Inc."
+      person_id: "pbp-theatremanagementassociatesinc"
+    - role: "Company Manager"
+      name: "Charles Willard"
+      person_id: "82672"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "Press Representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -329,17 +362,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Company Manager | Charles Willard |
-| General Manager | Theatre Management Associates, Inc. |
-| General Press Representative | Max Eisen |
-| Press Representative | Barbara Glenn, Judy Jacksina |
 | Producer | Ashton Springer, Claire Nichtern |
-| advertising | Lawrence Weiner And Associates |
-| company manager | Charles Willard |
-| general manager | Inc. Theatre Management Associates |
-| general press representative | Max Eisen |
-| press representative | Judy Jacksina |
 | producer | Ashton Springer |
 | producer (in association with) | Irene Miller |
 
@@ -347,8 +370,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Company Manager | Charles Willard |
+| General Manager | Theatre Management Associates, Inc. |
+| General Press Representative | Max Eisen |
+| Press Representative | Barbara Glenn, Judy Jacksina |
 | Production Stage Manager | Clint Jakeman |
 | Stage Manager | Ginny Freedman |
+| advertising | Lawrence Weiner And Associates |
+| company manager | Charles Willard |
+| general manager | Inc. Theatre Management Associates |
+| general press representative | Max Eisen |
+| press representative | Judy Jacksina |
 | production stage manager | Clint Jakeman |
 | stage manager | Ginny Freedman |
 

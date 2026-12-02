@@ -170,12 +170,24 @@ people:
     - role: "assistant stage manager"
       name: "James Noble"
       person_id: "51975"
+    - role: "press representative"
+      name: "Tom Weatherly"
+      person_id: "105669"
     - role: "Stage Manager"
       name: "Ambrose Costello"
       person_id: "4234"
     - role: "Assistant Stage Manager"
       name: "James Noble"
       person_id: "51975"
+    - role: "Business Manager"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "Business Manager"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
+    - role: "Press Representative"
+      name: "Tom Weatherly"
+      person_id: "105669"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -386,10 +398,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Forrest C Haring, John H. Del Bondio |
-| Press Representative | Tom Weatherly |
 | Producer | Dwight Deere Wiman |
-| press representative | Tom Weatherly |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -397,8 +406,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | James Noble |
+| Business Manager | Forrest C Haring, John H. Del Bondio |
+| Press Representative | Tom Weatherly |
 | Stage Manager | Ambrose Costello |
 | assistant stage manager | James Noble |
+| press representative | Tom Weatherly |
 | stage manager | Amby Costello |
 
 ## Orchestra

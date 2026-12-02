@@ -154,18 +154,57 @@ people:
       name: "Carol Cogan"
       person_id: "pbp-carolcogan"
   crew:
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "casting"
+      name: "Mary Colquhoun"
+      person_id: "75677"
+    - role: "press representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "general manager"
+      name: "Robert S Fishko"
+      person_id: "94768"
     - role: "stage manager"
       name: "Scott Glenn"
       person_id: "98979"
+    - role: "general press representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "production stage manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
+    - role: "company manager"
+      name: "Susan Bell"
+      person_id: "102029"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
     - role: "Stage Manager"
       name: "Scott Glenn"
       person_id: "98979"
+    - role: "Casting"
+      name: "Mary Colquhoun"
+      person_id: "75677"
+    - role: "General Manager"
+      name: "Robert S Fishko"
+      person_id: "94768"
+    - role: "Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -377,19 +416,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner |
-| Casting | Mary Colquhoun |
-| Company Manager | Susan Bell |
-| General Manager | Robert S Fishko |
-| General Press Representative | Seymour Krawitz |
-| Press Representative | Patricia Krawitz |
 | Producer | Carol Cogan, Eugene V Wolsk, Robert S Fishko, Ronald S Lee, Sheila Tronn Cooper |
-| advertising | Jon Wilner |
-| casting | Mary Colquhoun |
-| company manager | Susan Bell |
-| general manager | Robert S Fishko |
-| general press representative | Seymour Krawitz |
-| press representative | Patricia Krawitz |
 | producer | Gene Wolsk |
 | producer (by arrangement with) | John Wallbank |
 
@@ -397,8 +424,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Casting | Mary Colquhoun |
+| Company Manager | Susan Bell |
+| General Manager | Robert S Fishko |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Patricia Krawitz |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Scott Glenn |
+| advertising | Jon Wilner |
+| casting | Mary Colquhoun |
+| company manager | Susan Bell |
+| general manager | Robert S Fishko |
+| general press representative | Seymour Krawitz |
+| press representative | Patricia Krawitz |
 | production stage manager | Steve Zweigbaum |
 | stage manager | Scott Glenn |
 

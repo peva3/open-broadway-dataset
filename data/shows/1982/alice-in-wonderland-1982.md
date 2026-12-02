@@ -605,15 +605,30 @@ people:
       name: "Anthony D Marshall"
       person_id: "6155"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "general press representative"
+      name: "David LeShay"
+      person_id: "21971"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
     - role: "assistant stage manager"
       name: "Skip Harris"
       person_id: "100382"
+    - role: "company manager"
+      name: "Steven Suskin"
+      person_id: "101717"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -623,6 +638,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Skip Harris"
       person_id: "100382"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "Special Casting Consultant"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Company Manager"
+      name: "Steven Suskin"
+      person_id: "101717"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "David LeShay"
+      person_id: "21971"
+    - role: "Marketing Assistant"
+      name: "James C. Ezzes"
+      person_id: "pbp-jamescezzes"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -883,19 +925,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Johnson Liff Associates |
-| Company Manager | Steven Suskin |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
-| Marketing Assistant | James C. Ezzes |
 | Producer | Anthony D Marshall, Sabra Jones |
-| Special Casting Consultant | Shirley Rich |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Johnson Liff Associates |
-| company manager | Steven Suskin |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | David LeShay |
 | producer | Anthony D Marshall |
 | producer (in association with) | WNET 13 |
 
@@ -903,10 +933,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Skip Harris |
+| Casting | Johnson Liff Associates |
+| Company Manager | Steven Suskin |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
+| Marketing Assistant | James C. Ezzes |
 | Production Stage Manager | Alan Hall |
+| Special Casting Consultant | Shirley Rich |
 | Stage Manager | Ruth E Rinklin |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Skip Harris |
+| casting | Johnson Liff Associates |
+| company manager | Steven Suskin |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | David LeShay |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 

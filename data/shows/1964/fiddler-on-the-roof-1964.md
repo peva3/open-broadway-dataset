@@ -1360,15 +1360,30 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
     - role: "assistant stage manager"
       name: "David Wolf"
       person_id: "22431"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "stage manager"
       name: "Paul Waigner"
       person_id: "88071"
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "casting"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "company manager"
+      name: "Warren O'Hara"
+      person_id: "109539"
     - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -1390,12 +1405,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Steve Bohm"
       person_id: "101485"
+    - role: "Casting"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "Casting"
+      name: "Jack Leigh"
+      person_id: "50413"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Company Manager"
+      name: "Clarence Jacobson"
+      person_id: "18624"
+    - role: "Company Manager"
+      name: "Warren O'Hara"
+      person_id: "109539"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
     - role: "Stage Manager"
       name: "Edmund Baylies"
       person_id: "27278"
     - role: "Assistant Stage Manager"
       name: "Edward Preston"
       person_id: "28222"
+    - role: "Casting"
+      name: "Joanna Merlin"
+      person_id: "56093"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -2127,27 +2169,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Casting | Jack Leigh, Joanna Merlin, Shirley Rich |
-| Company Manager | Clarence Jacobson, Warren O'Hara |
-| General Manager | Carl Fisher |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Harold Prince |
-| advertising | Ingram Ash |
-| casting | Shirley Rich |
-| company manager | Warren O'Hara |
-| general manager | Carl Fisher |
-| press representative | Sol Jacobson |
 | producer | Harold Prince |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | David Wolf, Edward Preston, Robert D Currie, Steve Bohm |
+| Casting | Jack Leigh, Joanna Merlin, Shirley Rich |
+| Company Manager | Clarence Jacobson, Warren O'Hara |
+| General Manager | Carl Fisher |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | Edmund Baylies, James Bronson, Jay B Jacobson, Paul Waigner |
+| advertising | Ingram Ash |
 | assistant stage manager | David Wolf |
+| casting | Shirley Rich |
+| company manager | Warren O'Hara |
+| general manager | Carl Fisher |
+| press representative | Sol Jacobson |
 | production stage manager | Ruth Mitchell |
 | stage manager | Paul Waigner |
 

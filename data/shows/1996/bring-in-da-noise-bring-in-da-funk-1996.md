@@ -468,9 +468,27 @@ people:
     - role: "production stage manager"
       name: "Bonnie Panson"
       person_id: "12441"
+    - role: "nysf general press representative"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "nysf marketing"
+      name: "Evan Shapiro"
+      person_id: "32726"
+    - role: "nysf casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "company manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "assistant company manager"
+      name: "Percy Gibson"
+      person_id: "88855"
     - role: "stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "NYSF Production Manager"
       name: "Bonnie Metzgar"
       person_id: "12436"
@@ -483,6 +501,27 @@ people:
     - role: "Stage Manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "NYSF Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "NYSF Casting"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - role: "Company Manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "Assistant Company Manager"
+      name: "James King"
+      person_id: "pbp-jamesking"
+    - role: "NYSF General Press Representative"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "NYSF Marketing"
+      name: "Evan Shapiro"
+      person_id: "32726"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
@@ -492,6 +531,9 @@ people:
     - role: "Stage Manager"
       name: "Morris Beasley"
       person_id: "pbp-morrisbeasley"
+    - role: "Company Manager"
+      name: "Judith Drasner"
+      person_id: "60687"
   orchestra:
     - instrument: "Keyboards"
       performer: "Zane Mark"
@@ -1741,23 +1783,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | James King |
 | Associate Producer | Wiley Hausam |
-| Company Manager | Judith Drasner, Kim Sellon |
 | NYSF Artistic Producer | Rosemarie Tichler |
-| NYSF Casting | Heidi Griffiths, Jordan Thaler |
 | NYSF Executive Producer | Joey Parnes |
-| NYSF General Press Representative | Carol R Fineman |
-| NYSF Marketing | Evan Shapiro |
 | Producer | George C Wolfe, The Joseph Papp Public Theater / New York Shakespeare Festival |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Percy Gibson |
-| company manager | Kim Sellon |
 | nysf associate producer | Wiley Hausam |
-| nysf casting | Jordan Thaler |
-| nysf general press representative | Carol R Fineman |
-| nysf marketing | Evan Shapiro |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement) | The Shubert Organization |
 
@@ -1765,9 +1795,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | James King |
+| Company Manager | Judith Drasner, Kim Sellon |
+| NYSF Casting | Heidi Griffiths, Jordan Thaler |
+| NYSF General Press Representative | Carol R Fineman |
+| NYSF Marketing | Evan Shapiro |
 | NYSF Production Manager | Bonnie Metzgar |
 | Production Stage Manager | Beverly Jenkins, Bonnie Panson |
 | Stage Manager | Gwendolyn M Gilliam, Kenneth J McGee, Morris Beasley, Rick Steiger |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Percy Gibson |
+| company manager | Kim Sellon |
+| nysf casting | Jordan Thaler |
+| nysf general press representative | Carol R Fineman |
+| nysf marketing | Evan Shapiro |
 | nysf production manager | Bonnie Metzgar |
 | production stage manager | Bonnie Panson |
 | stage manager | Rick Steiger |

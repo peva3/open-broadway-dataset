@@ -217,6 +217,21 @@ people:
     - role: "production stage manager"
       name: "Howard Whitfield"
       person_id: "47567"
+    - role: "press associate"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "company manager"
+      name: "Leonard Field"
+      person_id: "66369"
+    - role: "press assistant"
+      name: "Mae Lyons"
+      person_id: "71551"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "Howard Whitfield"
       person_id: "47567"
@@ -226,6 +241,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bill Penn"
       person_id: "11238"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Leonard Field"
+      person_id: "66369"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Associate"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Associate"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Assistant"
+      name: "Mae Lyons"
+      person_id: "71551"
+    - role: "Press Associate"
+      name: "John L Toohey"
+      person_id: "57932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -424,18 +460,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Don LaSusa |
-| Company Manager | Leonard Field |
-| General Manager | Victor Samrock |
-| Press Assistant | Mae Lyons |
-| Press Associate | John L Toohey, Reginald Denenholz, Walter Alford |
-| Press Representative | William Fields |
 | Producer | Daniel Blum, Malcolm Wells, The Playwrights' Company |
 | associate producer | Don LaSusa |
-| company manager | Leonard Field |
-| general manager | Victor Samrock |
-| press assistant | Mae Lyons |
-| press associate | John L Toohey |
-| press representative | William Fields |
 | producer | Malcolm Wells |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -444,9 +470,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bill Penn |
+| Company Manager | Leonard Field |
+| General Manager | Victor Samrock |
+| Press Assistant | Mae Lyons |
+| Press Associate | John L Toohey, Reginald Denenholz, Walter Alford |
+| Press Representative | William Fields |
 | Production Stage Manager | Howard Whitfield |
 | Stage Manager | Fred Baker |
 | assistant stage manager | Bill Penn |
+| company manager | Leonard Field |
+| general manager | Victor Samrock |
+| press assistant | Mae Lyons |
+| press associate | John L Toohey |
+| press representative | William Fields |
 | production stage manager | Howard Whitfield |
 | stage manager | Fred Baker |
 

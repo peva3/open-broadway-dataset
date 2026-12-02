@@ -137,9 +137,24 @@ people:
       name: "The Long Wharf Theatre"
       person_id: "pbp-thelongwharftheatre"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "general press representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "general manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
     - role: "stage manager"
       name: "Michael Urban"
       person_id: "79247"
+    - role: "company manager"
+      name: "Paul Matwiow"
+      person_id: "87822"
     - role: "production stage manager"
       name: "Wally Peterson"
       person_id: "108881"
@@ -149,6 +164,24 @@ people:
     - role: "Stage Manager"
       name: "Michael Urban"
       person_id: "79247"
+    - role: "Casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "General Manager"
+      name: "Leonard A Mulhern"
+      person_id: "66332"
+    - role: "Company Manager"
+      name: "Paul Matwiow"
+      person_id: "87822"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -337,18 +370,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Don Josephson |
-| Casting | Marjorie Martin |
-| Company Manager | Paul Matwiow |
-| General Manager | Leonard A Mulhern |
-| General Press Representative | Jeffrey Richards Associates |
 | Original Producer | The Long Wharf Theatre |
 | Producer | Arnold Bernhard, Elliot Martin |
-| advertising | Ash  LeDonne |
-| casting | Marjorie Martin |
-| company manager | Paul Matwiow |
-| general manager | Leonard A Mulhern |
-| general press representative | Jeffrey Richards Associates |
 | producer | Elliot Martin |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -356,8 +379,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Don Josephson |
+| Casting | Marjorie Martin |
+| Company Manager | Paul Matwiow |
+| General Manager | Leonard A Mulhern |
+| General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Wally Peterson |
 | Stage Manager | Michael Urban |
+| advertising | Ash  LeDonne |
+| casting | Marjorie Martin |
+| company manager | Paul Matwiow |
+| general manager | Leonard A Mulhern |
+| general press representative | Jeffrey Richards Associates |
 | production stage manager | Wally Peterson |
 | stage manager | Michael Urban |
 

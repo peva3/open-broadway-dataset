@@ -154,6 +154,12 @@ people:
       name: "Louis J Singer"
       person_id: "69132"
   crew:
+    - role: "general manager"
+      name: "Alex Yokel"
+      person_id: "2562"
+    - role: "company manager"
+      name: "James Hughes"
+      person_id: "51668"
     - role: "Stage Manager"
       name: "Randolph Echols"
       person_id: "91323"
@@ -163,6 +169,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mary Jean Copeland"
       person_id: "75916"
+    - role: "General Manager"
+      name: "Alexander Yokel"
+      person_id: "2729"
+    - role: "Company Manager"
+      name: "Al Lee"
+      person_id: "pbp-allee"
+    - role: "Press Representative"
+      name: "Harry Davies"
+      person_id: "43892"
     - role: "Stage Manager"
       name: "Tom Ward"
       person_id: "105663"
@@ -172,6 +187,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Jones"
       person_id: "92858"
+    - role: "Company Manager"
+      name: "James Hughes"
+      person_id: "51668"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -333,12 +351,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Al Lee, James Hughes |
-| General Manager | Alexander Yokel |
-| Press Representative | Harry Davies |
 | Producer | Eddie Dowling, Louis J Singer |
-| company manager | James Hughes |
-| general manager | Alex Yokel |
 | producer | Louis J Singer |
 
 ## Stage Crew
@@ -346,7 +359,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Harry Davis, Mary Jean Copeland, Richard Jones |
+| Company Manager | Al Lee, James Hughes |
+| General Manager | Alexander Yokel |
+| Press Representative | Harry Davies |
 | Stage Manager | Randolph Echols, Tom Ward, Will Gould |
+| company manager | James Hughes |
+| general manager | Alex Yokel |
 
 ## Orchestra
 

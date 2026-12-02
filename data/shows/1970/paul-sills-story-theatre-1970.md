@@ -229,9 +229,30 @@ people:
     - role: "production stage manager"
       name: "David Barber"
       person_id: "21519"
+    - role: "advertising"
+      name: "Jeff Ash"
+      person_id: "54137"
+    - role: "general manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "press representative"
+      name: "Inc. Springer Associates"
+      person_id: "100713"
     - role: "Production Stage Manager"
       name: "David Barber"
       person_id: "21519"
+    - role: "General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Press Representative"
+      name: "Springer Associates PR"
+      person_id: "pbp-springerassociatespr"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Jeffrey Ash"
+      person_id: "pbp-jeffreyash"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -535,14 +556,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Jeffrey Ash, The Blaine Thompson Agency |
-| General Manager | Robert Kamlot |
-| Press Representative | Springer Associates PR |
 | Producer | Viola Spolin, Zev Buffman |
-| advertising | Jeff Ash |
 | assistant to the producer | Lesly Horn |
-| general manager | Robert Kamlot |
-| press representative | Inc. Springer Associates |
 | producer | Zev Bufman |
 | producer (in association with) | The Shubert Organization |
 
@@ -550,7 +565,13 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jeffrey Ash, The Blaine Thompson Agency |
+| General Manager | Robert Kamlot |
+| Press Representative | Springer Associates PR |
 | Production Stage Manager | David Barber |
+| advertising | Jeff Ash |
+| general manager | Robert Kamlot |
+| press representative | Inc. Springer Associates |
 | production stage manager | David Barber |
 
 ## Orchestra

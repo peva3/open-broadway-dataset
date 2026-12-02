@@ -1050,6 +1050,12 @@ people:
     - role: "production stage manager"
       name: "Jennifer Rae Moore"
       person_id: "54587"
+    - role: "general manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -1074,6 +1080,36 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Katie Stevens"
       person_id: "pbp-katiestevens"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Abbie Brady-Dalton"
+      person_id: "pbp-abbiebradydalton"
+    - role: "General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Associate General Manager"
+      name: "Meghan Lantzy"
+      person_id: "77983"
+    - role: "Company Manager"
+      name: "Matthew Markoff"
+      person_id: "76734"
+    - role: "Assistant Company Manager"
+      name: "Jessica Fried"
+      person_id: "55162"
+    - role: "General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Associate"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Press Assistant"
+      name: "Alex Hawkins"
+      person_id: "pbp-alexhawkins"
+    - role: "Advertising, Marketing, Digital"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "2nd Assistant Stage Manager"
       name: "Howard Tilkin"
       person_id: "pbp-howardtilkin"
@@ -2339,18 +2375,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising, Marketing, Digital | SpotCo |
-| Assistant Company Manager | Jessica Fried |
-| Associate General Manager | Meghan Lantzy |
-| Casting | Abbie Brady-Dalton, Telsey + Company |
-| Company Manager | Matthew Markoff |
-| General Manager | Jessica Niebanck |
-| General Press Agent | Philip Rinaldi |
-| Press Assistant | Alex Hawkins |
-| Press Associate | Amanda Kaus |
 | Producer | Lincoln Center Theater |
-| casting | Telsey + Company |
-| general manager | Jessica Niebanck |
 | producer (produced in association with) | Group |
 
 ## Stage Crew
@@ -2359,11 +2384,22 @@ No guest appearances recorded.
 | --- | --- |
 | 1st Assistant Stage Manager | Lisa Ann Chernoff |
 | 2nd Assistant Stage Manager | B. Bales Karlin, Howard Tilkin, Katie Stevens |
+| Advertising, Marketing, Digital | SpotCo |
+| Assistant Company Manager | Jessica Fried |
 | Assistant Props Supervisor | Eric Reynolds |
+| Associate General Manager | Meghan Lantzy |
 | Associate Props Supervisor | John Estep |
+| Casting | Abbie Brady-Dalton, Telsey + Company |
+| Company Manager | Matthew Markoff |
+| General Manager | Jessica Niebanck |
+| General Press Agent | Philip Rinaldi |
+| Press Assistant | Alex Hawkins |
+| Press Associate | Amanda Kaus |
 | Production Manager | Paul Smithyman |
 | Production Stage Manager | Jennifer Rae Moore |
 | Props Supervisor | Kathy FabianPropstar |
+| casting | Telsey + Company |
+| general manager | Jessica Niebanck |
 | production stage manager | Jennifer Rae Moore |
 
 ## Orchestra

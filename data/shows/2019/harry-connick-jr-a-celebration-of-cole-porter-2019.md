@@ -139,6 +139,30 @@ people:
     - role: "Stage Manager"
       name: "Shannon Hammons"
       person_id: "99492"
+    - role: "Company Manager"
+      name: "Alexandra Wolfe"
+      person_id: "pbp-alexandrawolfe"
+    - role: "National Press Representation"
+      name: "Full Coverage Communications"
+      person_id: "pbp-fullcoveragecommunications"
+    - role: "National Press Representation"
+      name: "Kristen Foster"
+      person_id: "pbp-kristenfoster"
+    - role: "Broadway Press Representation"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Broadway Press Representation"
+      name: "Caroline Weber"
+      person_id: "pbp-carolineweber"
+    - role: "Broadway Press Representation"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing Direction & Tour Booking"
+      name: "Bond Theatrical Group"
+      person_id: "pbp-bondtheatricalgroup"
   orchestra:
     - instrument: "Conductor/Keyboards"
       performer: "Andrew Fisher"
@@ -392,17 +416,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Broadway Press Representation | Caroline Weber, DKC/O&amp;M, Rick Miramontez |
-| Company Manager | Alexandra Wolfe |
-| Marketing Direction & Tour Booking | Bond Theatrical Group |
-| National Press Representation | Full Coverage Communications, Kristen Foster |
 | Producer | Connick Performances, Inc., Grove Entertainment, James L Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Broadway Press Representation | Caroline Weber, DKC/O&amp;M, Rick Miramontez |
+| Company Manager | Alexandra Wolfe |
+| Marketing Direction & Tour Booking | Bond Theatrical Group |
+| National Press Representation | Full Coverage Communications, Kristen Foster |
 | Production Manager | Ted Jonas |
 | Production Stage Manager | Thomas Recktenwald |
 | Stage Manager | Shannon Hammons |

@@ -518,6 +518,15 @@ people:
       name: "Valerie Novakoff"
       person_id: "106619"
   crew:
+    - role: "Casting"
+      name: "Eisenberg/Beans Casting"
+      person_id: "pbp-eisenbergbeanscasting"
+    - role: "Casting"
+      name: "Daryl Eisenberg"
+      person_id: "pbp-daryleisenberg"
+    - role: "Casting"
+      name: "Ally Beans"
+      person_id: "pbp-allybeans"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -530,6 +539,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kelly A Martindale"
       person_id: "63068"
+    - role: "General Manager"
+      name: "DTE Management"
+      person_id: "20407"
+    - role: "General Manager"
+      name: "Ryan Conway"
+      person_id: "pbp-ryanconway"
+    - role: "Associate General Manager"
+      name: "Robert E. Schneider"
+      person_id: "pbp-roberteschneider"
+    - role: "Company Manager"
+      name: "Margaret Skoglund"
+      person_id: "pbp-margaretskoglund"
+    - role: "Assistant Company Manager"
+      name: "Andrew Lieberman"
+      person_id: "4748"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Imani Punch"
+      person_id: "pbp-imanipunch"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising/Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Advertising & Interactive"
+      name: "ARTHOUSE"
+      person_id: "pbp-arthouse"
+    - role: "Additional Marketing"
+      name: "DTE Agency"
+      person_id: "pbp-dteagency"
   orchestra:
     - instrument: "Keyboard"
       performer: "Sonny Paladino"
@@ -799,17 +844,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Marketing | DTE Agency |
-| Advertising/Marketing | AKA |
-| Assistant Company Manager | Andrew Lieberman |
-| Associate General Manager | Robert E. Schneider |
 | Associate Producer | Kayla Greenspan, Valerie Novakoff |
-| Casting | Ally Beans, Daryl Eisenberg, Eisenberg/Beans Casting |
-| Company Manager | Margaret Skoglund |
-| Digital Advertising & Interactive | ARTHOUSE |
-| General Manager | DTE Management, Ryan Conway |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Imani Punch, Jackie Green |
 | Producer | Brian Cromwell Smith, Broadway Strategic Return Fund, Carl Daikeler, Darrell Hankey/Trevor Coates/Ladybug Productions, Diego Kolankowsky, Douglas K. Atamian/Rich Battista/Gitta Jacobs, Dr. Mojgan Fajiram/Pourrat Monahemi/Grossman-Palamara Productions, Frederic J. Siegel/BF Investments/Sean Attebury, Gary Nelson, H. Richard Hopper, Hunter Arnold, Jim Wagstaffe/Laura Z. Barket/Tamar Tolchin, Judith Manocherian/John McGrain/Steve Reynolds, Ken Davenport, Marguerite Steed Hoffman, Marie Barton Stevenson, Networks Presentations, Radical Ars Productions, Richard Roth, Rob Kolson, Roy Putrino, Sandi Moran, Scott Abrams, The Harbert Family/Keith Cromwell/Red Mountain Theatre Company, The Town of Sayreville, New Jersey, Witzend Productions/David Bryant/Drowos Sunshine |
 | associate producer | Brian Cromwell Smith |
 | producer | Jim Wagstaffe |
@@ -818,7 +853,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Marketing | DTE Agency |
+| Advertising/Marketing | AKA |
+| Assistant Company Manager | Andrew Lieberman |
 | Assistant Stage Manager | Kelly A Martindale |
+| Associate General Manager | Robert E. Schneider |
+| Casting | Ally Beans, Daryl Eisenberg, Eisenberg/Beans Casting |
+| Company Manager | Margaret Skoglund |
+| Digital Advertising & Interactive | ARTHOUSE |
+| General Manager | DTE Management, Ryan Conway |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Imani Punch, Jackie Green |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | James Harker |
 | Stage Manager | Cherie B. Tay |

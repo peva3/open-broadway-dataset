@@ -175,15 +175,42 @@ people:
       name: "Henry Adrian"
       person_id: "45981"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "general manager"
+      name: "Emanuel Epstein"
+      person_id: "30528"
+    - role: "assistant press representative"
+      name: "Michael O'Shea"
+      person_id: "79027"
     - role: "stage manager"
       name: "Richard Baldwin"
       person_id: "92489"
+    - role: "company manager"
+      name: "Roy Jones"
+      person_id: "96558"
     - role: "production manager"
       name: "William MacFadden"
       person_id: "111110"
     - role: "Stage Manager"
       name: "Richard Baldwin"
       person_id: "92489"
+    - role: "General Manager"
+      name: "Emanuel Epstein"
+      person_id: "30528"
+    - role: "Company Manager"
+      name: "Roy Jones"
+      person_id: "96558"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Assistant Press Representative"
+      name: "Michael O'Shea"
+      person_id: "79027"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -339,22 +366,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Michael O'Shea |
-| Company Manager | Roy Jones |
-| General Manager | Emanuel Epstein |
-| Press Representative | Bernard Simon, Frank Goodman |
 | Producer | Henry Adrian |
-| assistant press representative | Michael O'Shea |
-| company manager | Roy Jones |
-| general manager | Emanuel Epstein |
-| press representative | Bernard Simon |
 | producer | Henry Adrian |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Michael O'Shea |
+| Company Manager | Roy Jones |
+| General Manager | Emanuel Epstein |
+| Press Representative | Bernard Simon, Frank Goodman |
 | Stage Manager | Richard Baldwin |
+| assistant press representative | Michael O'Shea |
+| company manager | Roy Jones |
+| general manager | Emanuel Epstein |
+| press representative | Bernard Simon |
 | production manager | William MacFadden |
 | stage manager | Richard Baldwin |
 

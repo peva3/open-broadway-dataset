@@ -257,6 +257,9 @@ people:
     - role: "stage manager"
       name: "Beverly Jenkins"
       person_id: "10941"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "Mahlon Kruse"
       person_id: "71668"
@@ -269,6 +272,9 @@ people:
     - role: "Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -436,19 +442,19 @@ No design credits recorded.
 | --- | --- |
 | Coordinating Producer | Lauren Class Schneider |
 | Executive Producer | Bert Fink, Michael A Kerker |
-| Press Representative | Aperture Public Relations |
 | Producer | American Society of Composers, Authors and Publishers, The Rodgers &amp; Hammerstein Organization |
 | coordinating producer | Lauren Class Schneider |
 | executive producer | Michael A Kerker |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Aperture Public Relations |
 | Production Stage Manager | Mahlon Kruse |
 | Stage Manager | Beverly Jenkins, Stephen R Gruse |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Mahlon Kruse |
 | stage manager | Beverly Jenkins |
 

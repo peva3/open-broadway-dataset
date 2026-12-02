@@ -151,12 +151,21 @@ people:
     - role: "stage manager"
       name: "Henry Levin"
       person_id: "46242"
+    - role: "company manager"
+      name: "Tom Kilpatrick"
+      person_id: "105469"
     - role: "Stage Manager"
       name: "Henry Levin"
       person_id: "46242"
     - role: "Assistant Stage Manager"
       name: "Arthur Hughes"
       person_id: "7078"
+    - role: "Company Manager"
+      name: "Thomas Kilpatrick"
+      person_id: "104588"
+    - role: "Press Agent"
+      name: "Bill Doll"
+      person_id: "11105"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -290,10 +299,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Thomas Kilpatrick |
-| Press Agent | Bill Doll |
 | Producer | Brock Pemberton |
-| company manager | Tom Kilpatrick |
 | producer | Brock Pemberton |
 
 ## Stage Crew
@@ -301,8 +307,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Arthur Hughes |
+| Company Manager | Thomas Kilpatrick |
+| Press Agent | Bill Doll |
 | Stage Manager | Henry Levin |
 | assistant stage manager | Arthur Hughes |
+| company manager | Tom Kilpatrick |
 | stage manager | Henry Levin |
 
 ## Orchestra

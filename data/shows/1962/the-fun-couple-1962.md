@@ -196,6 +196,12 @@ people:
     - role: "Stage Manager"
       name: "George Morfogen"
       person_id: "39150"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "General Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -336,7 +342,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Ben Kornzweig, Karl N Bernstein |
 | Producer | Jay Julien |
 | producer | Jay Julien |
 
@@ -344,6 +349,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Ben Kornzweig, Karl N Bernstein |
 | Production Stage Manager | Edward Julien |
 | Stage Manager | George Morfogen |
 | production stage manager | Edward Julien |

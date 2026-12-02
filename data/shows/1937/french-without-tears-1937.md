@@ -138,12 +138,30 @@ people:
     - role: "stage manager"
       name: "Basil Langton"
       person_id: "8668"
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
+    - role: "company manager"
+      name: "Frederic McKay"
+      person_id: "36819"
+    - role: "general manager"
+      name: "Harry Fleischman"
+      person_id: "43965"
     - role: "Stage Manager"
       name: "Knox Laing"
       person_id: "pbp-knoxlaing"
     - role: "Stage Manager"
       name: "Basil Langton"
       person_id: "8668"
+    - role: "General Manager"
+      name: "Harry Fleischman"
+      person_id: "43965"
+    - role: "Company Manager"
+      name: "Frederic McKay"
+      person_id: "36819"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -285,13 +303,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Frederic McKay |
-| General Manager | Harry Fleischman |
-| Press Representative | Bernard Simon |
 | Producer | Gilbert Miller |
-| company manager | Frederic McKay |
-| general manager | Harry Fleischman |
-| press representative | Bernard Simon |
 | producer | Gilbert Miller |
 | producer (in association with) | Howard Wyndham |
 
@@ -299,7 +311,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Frederic McKay |
+| General Manager | Harry Fleischman |
+| Press Representative | Bernard Simon |
 | Stage Manager | Basil Langton, Knox Laing |
+| company manager | Frederic McKay |
+| general manager | Harry Fleischman |
+| press representative | Bernard Simon |
 | stage manager | Basil Langton |
 
 ## Orchestra

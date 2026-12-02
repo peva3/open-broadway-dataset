@@ -188,9 +188,18 @@ people:
       name: "Willard Morgan"
       person_id: "110115"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "David Lile"
       person_id: "21993"
+    - role: "general press representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "advertising"
+      name: "Inc. Krone-Olim Advertising"
+      person_id: "64194"
     - role: "production stage manager"
       name: "Peggy Peterson"
       person_id: "88659"
@@ -200,6 +209,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Lile"
       person_id: "21993"
+    - role: "General Manager"
+      name: "Dorothy Olim"
+      person_id: "25311"
+    - role: "Press"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Advertising"
+      name: "Krone-Olim Advertising, Inc"
+      person_id: "pbp-kroneolimadvertisinginc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -346,13 +364,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Krone-Olim Advertising, Inc |
-| General Manager | Dorothy Olim |
-| Press | Howard Atlee |
 | Producer | Wayne Adams, Willard Morgan |
-| advertising | Inc. Krone-Olim Advertising |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Howard Atlee |
 | producer | Willard Morgan |
 | producer (by arrangement with) | Hartman Theatre Company |
 
@@ -360,9 +372,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Krone-Olim Advertising, Inc |
 | Assistant Stage Manager | David Lile |
+| General Manager | Dorothy Olim |
+| Press | Howard Atlee |
 | Production Stage Manager | Peggy Peterson |
+| advertising | Inc. Krone-Olim Advertising |
 | assistant stage manager | David Lile |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Howard Atlee |
 | production stage manager | Peggy Peterson |
 
 ## Orchestra

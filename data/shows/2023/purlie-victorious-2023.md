@@ -294,6 +294,15 @@ people:
       name: "Glenn Davis"
       person_id: "40961"
   crew:
+    - role: "Casting"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - role: "Casting"
+      name: "William Cantler"
+      person_id: "110356"
+    - role: "Casting"
+      name: "Destiny Lilly"
+      person_id: "pbp-destinylilly"
     - role: "Production Stage Manager"
       name: "Kamra A. Jacobs"
       person_id: "pbp-kamraajacobs"
@@ -303,9 +312,39 @@ people:
     - role: "Production Properties Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Company Manager"
+      name: "Steven Lukens"
+      person_id: "101676"
+    - role: "Assistant Company Manager"
+      name: "Jayla Pollock"
+      person_id: "pbp-jaylapollock"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Lilly Claar"
+      person_id: "pbp-lillyclaar"
+    - role: "Press Representative"
+      name: "Chaliece Dillon"
+      person_id: "pbp-chaliecedillon"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Advertising"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Stage Manager"
       name: "Giselle Raphaela"
       person_id: "pbp-giselleraphaela"
+    - role: "Assistant Company Manager"
+      name: "Zhiwei Ma"
+      person_id: "pbp-zhiweima"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -853,20 +892,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Jayla Pollock, Zhiwei Ma |
 | Associate Producer | Brandon J. Schwartz, Maia Kayla Glasman |
-| Casting | Destiny Lilly, The Telsey Office, William Cantler |
-| Company Manager | Steven Lukens |
-| Digital Advertising | Situation Interactive |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alana Karpoff, Chaliece Dillon, Lilly Claar, Matt Polk |
 | Producer | Alan Alda, Bob Boyett, Brenda Boone, Creative Partners Productions, Curt Cronin, Glenn Davis, Hunter Arnold, Irene Gandy, Jeffrey Richards, John Gore Organization, John Joseph, Kayla Greenspan, Ken Greiner, Kenny Leon, Kerry Washington, LaTanya Richardson+Jackson, Leslie Odom Jr., Louise L. Gund, Mark S. Golub &amp; David S. Golub, Morwin Schmookler, National Black Theatre, Nicolette Robinson, Nnamdi Asomugha, Patrick W. Jones, Phylicia Rashad, Salman and Moudhy Al-Rashid, Samuel L Jackson, The Shubert Organization, Van Kaplan, W3 Productions, Willette &amp; Manny Klausner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Jayla Pollock, Zhiwei Ma |
+| Casting | Destiny Lilly, The Telsey Office, William Cantler |
+| Company Manager | Steven Lukens |
+| Digital Advertising | Situation Interactive |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alana Karpoff, Chaliece Dillon, Lilly Claar, Matt Polk |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Kamra A. Jacobs |
 | Stage Manager | Benjamin E.C. Pfister, Giselle Raphaela |

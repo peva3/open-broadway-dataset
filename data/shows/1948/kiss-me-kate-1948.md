@@ -611,9 +611,18 @@ people:
     - role: "assistant stage manager"
       name: "Bill Lilling"
       person_id: "11192"
+    - role: "general manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
     - role: "stage manager"
       name: "Don Mayo"
       person_id: "24034"
+    - role: "press representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "press assistant"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
     - role: "production stage manager"
       name: "Ward Bishop"
       person_id: "109429"
@@ -626,6 +635,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Lilling"
       person_id: "111077"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Press Representative"
+      name: "George Ross"
+      person_id: "39330"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Press Assistant"
+      name: "Madelin Blitzstein"
+      person_id: "71285"
     - role: "Assistant Stage Manager"
       name: "Dan Brennan"
       person_id: "20602"
@@ -1336,22 +1357,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | C Edwin Knill |
-| Press Assistant | Madelin Blitzstein |
-| Press Representative | Dorothy Ross, George Ross |
 | Producer | Arnold Saint Subber, Lemuel Ayers |
-| general manager | C Edwin Knill |
-| press assistant | Madelin Blitzstein |
-| press representative | George Ross |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Dan Brennan, William Lilling |
+| General Manager | C Edwin Knill |
+| Press Assistant | Madelin Blitzstein |
+| Press Representative | Dorothy Ross, George Ross |
 | Production Stage Manager | Ward Bishop |
 | Stage Manager | Don Mayo |
 | assistant stage manager | Bill Lilling |
+| general manager | C Edwin Knill |
+| press assistant | Madelin Blitzstein |
+| press representative | George Ross |
 | production stage manager | Ward Bishop |
 | stage manager | Don Mayo |
 

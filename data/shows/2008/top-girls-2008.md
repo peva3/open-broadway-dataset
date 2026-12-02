@@ -283,6 +283,18 @@ people:
       name: "Barry Grove"
       person_id: "8536"
   crew:
+    - role: "press associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "mtc general manager"
+      name: "Florie Seery"
+      person_id: "34349"
     - role: "stage manager"
       name: "Kasey Ostopchuck"
       person_id: "61965"
@@ -292,6 +304,12 @@ people:
     - role: "production stage manager"
       name: "Martha Donaldson"
       person_id: "75062"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
     - role: "Production Manager"
       name: "Kurt Gardner"
       person_id: "64216"
@@ -307,6 +325,33 @@ people:
     - role: "Stage Manager"
       name: "Amy McCraney"
       person_id: "pbp-amymccraney"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Company Manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -572,20 +617,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | Lindsey Sag |
-| Company Manager | Seth Shepsle |
-| General Press Representative | Aperture Public Relations |
 | MTC Executive Producer | Barry Grove |
-| MTC General Manager | Florie Seery |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Heath Schwartz |
 | Producer | Manhattan+Theatre+Club |
-| advertising | Inc. Spotco |
-| casting | David Caparelliotis |
-| company manager | Seth Shepsle |
-| mtc general manager | Florie Seery |
-| press associate | Aaron Meier |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -593,11 +626,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Production Manager | Kelsey Martinez |
+| Associate General Manager | Lindsey Sag |
 | Associate Production Manager | Philip Naudé |
+| Company Manager | Seth Shepsle |
+| General Press Representative | Aperture Public Relations |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Heath Schwartz |
 | Production Manager | Kurt Gardner |
 | Production Stage Manager | Martha Donaldson |
 | Stage Manager | Amy McCraney |
+| advertising | Inc. Spotco |
+| casting | David Caparelliotis |
+| company manager | Seth Shepsle |
+| mtc general manager | Florie Seery |
+| press associate | Aaron Meier |
+| press representative | Boneau  Bryan Brown |
 | production manager | Kurt Gardner |
 | production stage manager | Martha Donaldson |
 | stage manager | Kasey Ostopchuck |

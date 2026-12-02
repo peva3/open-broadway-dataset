@@ -667,21 +667,66 @@ people:
       name: "John Domo"
       person_id: "pbp-johndomo"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "company manager"
+      name: "David Van+Zyll+de+Jong"
+      person_id: "22376"
     - role: "stage manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "assistant company manager"
+      name: "Katie Pope"
+      person_id: "62773"
     - role: "assistant stage manager"
       name: "Rachel Miller Davis"
       person_id: "90859"
+    - role: "marketing"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "casting"
+      name: "Tara Rubin Casting C.S.A."
+      person_id: "103090"
+    - role: "press representative"
+      name: "The Hartman Group"
+      person_id: "103794"
     - role: "Stage Manager"
       name: "Jason Brouillard"
       person_id: "53109"
     - role: "Assistant Stage Manager"
       name: "Rachel Miller Davis"
       person_id: "90859"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "David Van+Zyll+de+Jong"
+      person_id: "22376"
+    - role: "Assistant Company Manager"
+      name: "Katie Pope"
+      person_id: "62773"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Colgan McNeil"
+      person_id: "pbp-colganmcneil"
+    - role: "Advertising & Interactive Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "percussion"
       performer: "Billy Miller"
@@ -1180,20 +1225,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Interactive Marketing | SpotCo |
-| Assistant Company Manager | Katie Pope |
-| Casting | The TRC Company |
-| Company Manager | David Van+Zyll+de+Jong |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | The Hartman Group |
-| Press Representative | Colgan McNeil, Michael Hartman, Wayne Wolfe |
 | Producer | Broadway+Across+America, Bruce Cohen, Dan Jinks, Edward Walson, James L Nederlander, John Domo, Rich Entertainment Group, Roy Furman, Stage Entertainment |
-| assistant company manager | Katie Pope |
-| casting | Tara Rubin Casting C.S.A. |
-| company manager | David Van+Zyll+de+Jong |
-| general manager | Ltd. 101 Productions |
-| marketing | Inc. Spotco |
-| press representative | The Hartman Group |
 | producer | Harvey Weinstein |
 | producer (in association with) | Columbia Pictures |
 
@@ -1201,9 +1233,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Interactive Marketing | SpotCo |
+| Assistant Company Manager | Katie Pope |
 | Assistant Stage Manager | Rachel Miller Davis |
+| Casting | The TRC Company |
+| Company Manager | David Van+Zyll+de+Jong |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | The Hartman Group |
+| Press Representative | Colgan McNeil, Michael Hartman, Wayne Wolfe |
 | Stage Manager | Jason Brouillard |
+| assistant company manager | Katie Pope |
 | assistant stage manager | Rachel Miller Davis |
+| casting | Tara Rubin Casting C.S.A. |
+| company manager | David Van+Zyll+de+Jong |
+| general manager | Ltd. 101 Productions |
+| marketing | Inc. Spotco |
+| press representative | The Hartman Group |
 | production manager | Aurora Productions |
 | stage manager | Jason Brouillard |
 

@@ -145,9 +145,36 @@ people:
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "company manager"
+      name: "Ken Silverman"
+      person_id: "63232"
+    - role: "marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "Ken Silverman"
+      person_id: "63232"
+    - role: "General Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra:
     - instrument: "bass"
       performer: "Bruce Samuels"
@@ -326,25 +353,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
 | Associate Producer | Hildy Parks |
-| Company Manager | Ken Silverman |
-| General Manager | Marvin A Krauss |
-| General Press Agent | Merle Debuskey |
-| Marketing | Leanne Schanzer Promotions |
 | Producer | Alexander H Cohen, Max Cooper |
-| advertising | Grey Entertainment & Media |
 | associate producer | Hildy Parks |
-| company manager | Ken Silverman |
-| general manager | Marvin A Krauss |
-| marketing | Leanne Schanzer Promotions |
 | producer | Max Cooper |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Company Manager | Ken Silverman |
+| General Manager | Marvin A Krauss |
+| General Press Agent | Merle Debuskey |
+| Marketing | Leanne Schanzer Promotions |
 | Production Stage Manager | Robert L Borod |
+| advertising | Grey Entertainment & Media |
+| company manager | Ken Silverman |
+| general manager | Marvin A Krauss |
+| marketing | Leanne Schanzer Promotions |
 | production stage manager | Bob Borod |
 
 ## Orchestra

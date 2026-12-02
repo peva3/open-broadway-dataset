@@ -279,12 +279,27 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denise Cooper"
+      person_id: "22954"
     - role: "stage manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "roundabout casting associate"
+      name: "Kate Boka"
+      person_id: "61994"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "roundabout general manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -294,6 +309,36 @@ people:
     - role: "Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "Roundabout Casting Associate"
+      name: "Kate Boka"
+      person_id: "61994"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "General Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "General Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "General Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -698,29 +743,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Denise Cooper |
-| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
-| Interactive Marketing | Situation Interactive |
 | Producer | Roundabout Theatre Company |
-| Roundabout Casting Associate | Kate Boka |
-| Roundabout General Manager | Sydney Beers |
-| advertising | Inc. Spotco |
-| company manager | Denise Cooper |
-| general press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Elizabeth McCann |
-| roundabout casting associate | Kate Boka |
-| roundabout general manager | Sydney Beers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Denise Cooper |
+| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Interactive Marketing | Situation Interactive |
 | Production Stage Manager | Peter Hanson |
 | Properties Coordinator | Kathy FabianPropstar |
+| Roundabout Casting Associate | Kate Boka |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Jon Krause |
+| advertising | Inc. Spotco |
+| company manager | Denise Cooper |
+| general press representative | Boneau  Bryan Brown |
 | production stage manager | Peter Hanson |
+| roundabout casting associate | Kate Boka |
+| roundabout general manager | Sydney Beers |
 | stage manager | Jon Krause |
 
 ## Orchestra

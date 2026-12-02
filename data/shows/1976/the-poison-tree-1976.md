@@ -238,9 +238,21 @@ people:
       name: "Irving Siders"
       person_id: "48805"
   crew:
+    - role: "assistant general manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
     - role: "production manager"
       name: "Henry Velez"
       person_id: "46426"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "stage manager"
       name: "Steven Shaw"
       person_id: "101708"
@@ -256,6 +268,21 @@ people:
     - role: "Stage Manager"
       name: "Gene O'Neill"
       person_id: "38004"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Associate General Manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -419,23 +446,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate General Manager | Douglas C Baker |
-| General Manager | Jose Véga |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Leo Stern, Susan L Schulman |
 | Producer | Emanuel Azenberg, Irving Siders, Marvin A Krauss, William W. Bradley |
-| assistant general manager | Douglas C Baker |
-| general manager | Jose Véga |
-| general press representative | Merle Debuskey |
-| press representative | Leo Stern |
 | producer | Irving Siders |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Associate General Manager | Douglas C Baker |
+| General Manager | Jose Véga |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern, Susan L Schulman |
 | Production Manager | Henry Velez |
 | Stage Manager | Gene O'Neill, Robert St Clair, Steven Shaw |
+| assistant general manager | Douglas C Baker |
+| general manager | Jose Véga |
+| general press representative | Merle Debuskey |
+| press representative | Leo Stern |
 | production manager | Henry Velez |
 | stage manager | Steven Shaw |
 

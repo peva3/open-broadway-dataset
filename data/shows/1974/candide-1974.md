@@ -465,18 +465,45 @@ people:
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Errol Selsby"
       person_id: "31680"
     - role: "production stage manager"
       name: "George Martin"
       person_id: "39096"
+    - role: "general manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "assistant company manager"
+      name: "Terry Grossman"
+      person_id: "103542"
     - role: "Production Stage Manager"
       name: "James Doolan"
       person_id: "pbp-jamesdoolan"
     - role: "Assistant Stage Manager"
       name: "Carlos Gorbea"
       person_id: "14511"
+    - role: "General Manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "Company Manager"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "Assistant Company Manager"
+      name: "Terry Grossman"
+      person_id: "103542"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Production Stage Manager"
       name: "George Martin"
       person_id: "39096"
@@ -1018,24 +1045,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Assistant Company Manager | Terry Grossman |
-| Company Manager | Howard Haines |
-| General Manager | Howard Haines |
-| Press Representative | Betty Lee Hunt Associates, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | Terry Grossman |
-| general manager | Howard Haines |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant Company Manager | Terry Grossman |
 | Assistant Stage Manager | Carlos Gorbea |
+| Company Manager | Howard Haines |
+| General Manager | Howard Haines |
+| Press Representative | Betty Lee Hunt Associates, Inc. |
 | Production Stage Manager | George Martin, James Doolan |
 | Stage Manager | Errol Selsby |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | Terry Grossman |
+| general manager | Howard Haines |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | George Martin |
 | stage manager | Errol Selsby |
 

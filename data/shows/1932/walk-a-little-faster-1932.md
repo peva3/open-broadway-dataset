@@ -584,6 +584,12 @@ people:
     - role: "assistant stage manager"
       name: "Irving Gordon"
       person_id: "48750"
+    - role: "general manager"
+      name: "Leon Spachner"
+      person_id: "66276"
+    - role: "press representative"
+      name: "Marc Lachmann"
+      person_id: "72021"
     - role: "stage manager"
       name: "Murray Jay Queen"
       person_id: "83041"
@@ -596,6 +602,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Irving Gordon"
       person_id: "48750"
+    - role: "General Manager"
+      name: "Leon Spachner"
+      person_id: "66276"
+    - role: "Press Representative"
+      name: "Marc Lachmann"
+      person_id: "72021"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -804,11 +816,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Leon Spachner |
-| Press Representative | Marc Lachmann |
 | Producer | Courtney Burr |
-| general manager | Leon Spachner |
-| press representative | Marc Lachmann |
 | producer | Courtney Burr |
 
 ## Stage Crew
@@ -816,8 +824,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Irving Gordon, William Culloo |
+| General Manager | Leon Spachner |
+| Press Representative | Marc Lachmann |
 | Stage Manager | Murray Jay Queen |
 | assistant stage manager | Irving Gordon |
+| general manager | Leon Spachner |
+| press representative | Marc Lachmann |
 | stage manager | Murray Jay Queen |
 
 ## Orchestra

@@ -379,15 +379,30 @@ people:
       name: "Bowman Productions"
       person_id: "12529"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant to the general manager"
+      name: "Audrey Koran"
+      person_id: "7626"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "production stage manager"
       name: "Jack Timmers"
       person_id: "50707"
     - role: "stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "press assistant"
+      name: "Michael Ewell"
+      person_id: "78644"
     - role: "assistant stage manager"
       name: "Terry Nicholson"
       person_id: "103575"
+    - role: "general manager"
+      name: "Virigina Snow"
+      person_id: "108088"
     - role: "Production Stage Manager"
       name: "Jack Timmers"
       person_id: "50707"
@@ -397,6 +412,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Terry Nicholson"
       person_id: "103575"
+    - role: "General Manager"
+      name: "Virigina Snow"
+      person_id: "108088"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Assistant"
+      name: "Michael Ewell"
+      person_id: "78644"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -576,16 +603,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| General Manager | Virigina Snow |
-| Press Assistant | Michael Ewell |
-| Press Representative | David Powers |
 | Producer | Bowman Productions |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant to the general manager | Audrey Koran |
-| general manager | Virigina Snow |
-| press assistant | Michael Ewell |
-| press representative | David Powers |
 | producer | Bowman Productions |
 | producer (in association with) | William L Witt |
 
@@ -593,10 +611,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Terry Nicholson |
+| General Manager | Virigina Snow |
+| Press Assistant | Michael Ewell |
+| Press Representative | David Powers |
 | Production Stage Manager | Jack Timmers |
 | Stage Manager | Mary Porter Hall |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Terry Nicholson |
+| assistant to the general manager | Audrey Koran |
+| general manager | Virigina Snow |
+| press assistant | Michael Ewell |
+| press representative | David Powers |
 | production stage manager | Jack Timmers |
 | stage manager | Mary Porter Hall |
 

@@ -398,12 +398,27 @@ people:
       name: "Billy Rose"
       person_id: "pbp-billyrose"
   crew:
+    - role: "general press representative"
+      name: "Dick Weaver"
+      person_id: "23542"
     - role: "stage manager"
       name: "Don Doherty"
       person_id: "23946"
     - role: "production stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
+    - role: "casting"
+      name: "Lillian Stein"
+      person_id: "67556"
+    - role: "general manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "company manager"
+      name: "Richard Seader"
+      person_id: "93132"
     - role: "assistant stage manager"
       name: "Robert Burr"
       person_id: "93825"
@@ -419,6 +434,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joseph Bernard"
       person_id: "59422"
+    - role: "Casting"
+      name: "Lillian Stein"
+      person_id: "67556"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "Company Manager"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "General Press Representative"
+      name: "Dick Weaver"
+      person_id: "23542"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -591,17 +621,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Lillian Stein |
-| Company Manager | Richard Seader |
-| General Manager | Max Allentuck |
-| General Press Representative | Dick Weaver |
-| Press Representative | Merle Debuskey |
 | Producer | Billy Rose, Kermit Bloomgarden |
-| casting | Lillian Stein |
-| company manager | Richard Seader |
-| general manager | Max Allentuck |
-| general press representative | Dick Weaver |
-| press representative | Merle Debuskey |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
@@ -609,9 +629,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Joseph Bernard, Robert Burr |
+| Casting | Lillian Stein |
+| Company Manager | Richard Seader |
+| General Manager | Max Allentuck |
+| General Press Representative | Dick Weaver |
+| Press Representative | Merle Debuskey |
 | Production Stage Manager | Kermit Kegley |
 | Stage Manager | Don Doherty |
 | assistant stage manager | Robert Burr |
+| casting | Lillian Stein |
+| company manager | Richard Seader |
+| general manager | Max Allentuck |
+| general press representative | Dick Weaver |
+| press representative | Merle Debuskey |
 | production stage manager | Kermit Kegley |
 | stage manager | Don Doherty |
 

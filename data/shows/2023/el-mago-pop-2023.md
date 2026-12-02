@@ -113,6 +113,21 @@ people:
     - role: "Stage Manager"
       name: "Carlos Fernandez"
       person_id: "pbp-carlosfernandez"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Kendall Edwards"
+      person_id: "pbp-kendalledwards"
+    - role: "Press Representative"
+      name: "Bailey Everett"
+      person_id: "pbp-baileyeverett"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -251,17 +266,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
 | Executive Producer | Eric Paris |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Bailey Everett, Kendall Edwards, Rick Miramontez |
 | Producer | Antonio Díaz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Consulting Production Manager | Mary Duffe |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Bailey Everett, Kendall Edwards, Rick Miramontez |
 | Stage Manager | Carlos Fernandez |
 
 ## Orchestra

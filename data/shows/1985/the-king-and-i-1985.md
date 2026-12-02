@@ -715,12 +715,30 @@ people:
       name: "The Mitch Leigh Company"
       person_id: "pbp-themitchleighcompany"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
     - role: "stage manager"
       name: "Charles Reif"
       person_id: "16889"
+    - role: "press representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
     - role: "production stage manager"
       name: "Kenneth L Peck"
       person_id: "63380"
+    - role: "general manager"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "casting"
+      name: "Mark Reiner"
+      person_id: "74772"
     - role: "Production Stage Manager"
       name: "Kenneth L Peck"
       person_id: "63380"
@@ -730,6 +748,24 @@ people:
     - role: "Stage Manager"
       name: "Charles Reif"
       person_id: "16889"
+    - role: "Casting"
+      name: "Mark Reiner"
+      person_id: "74772"
+    - role: "General Manager"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Company Manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "Advertising"
+      name: "SHOBIZADS"
+      person_id: "pbp-shobizads"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1021,29 +1057,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SHOBIZADS |
 | Associate Producer | Manny Kladitis |
-| Casting | Mark Reiner |
-| Company Manager | Abbie M Strassler |
 | Executive Producer | Milton Herson |
-| General Manager | Manny Kladitis |
-| General Press Representative | Solters / Roskin / Friedman, Inc. |
-| Press Representative | Joshua Ellis |
 | Producer | The Mitch Leigh Company |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Mark Reiner |
-| company manager | Abbie M Strassler |
 | executive producer | Milton Herson |
-| general manager | Manny Kladitis |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Joshua Ellis |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SHOBIZADS |
+| Casting | Mark Reiner |
+| Company Manager | Abbie M Strassler |
+| General Manager | Manny Kladitis |
+| General Press Representative | Solters / Roskin / Friedman, Inc. |
+| Press Representative | Joshua Ellis |
 | Production Stage Manager | Kenneth L Peck |
 | Stage Manager | Charles Reif, John M Galo |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Mark Reiner |
+| company manager | Abbie M Strassler |
+| general manager | Manny Kladitis |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Joshua Ellis |
 | production stage manager | Kenneth L Peck |
 | stage manager | Charles Reif |
 

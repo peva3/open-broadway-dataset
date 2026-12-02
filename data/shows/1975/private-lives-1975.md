@@ -161,6 +161,9 @@ people:
       name: "Arthur Cantor"
       person_id: "6901"
   crew:
+    - role: "press representative"
+      name: "C George Willard"
+      person_id: "13742"
     - role: "production manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -173,6 +176,12 @@ people:
     - role: "Stage Manager"
       name: "Robert Crawley"
       person_id: "93930"
+    - role: "Press Representative"
+      name: "Carl Samrock"
+      person_id: "14373"
+    - role: "Press Representative"
+      name: "C George Willard"
+      person_id: "13742"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -366,9 +375,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | C George Willard, Carl Samrock |
 | Producer | Arthur Cantor |
-| press representative | C George Willard |
 | producer | Arthur Cantor |
 | producer (by arrangement with) | Ltd. H.m. Tennent |
 
@@ -376,8 +383,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | C George Willard, Carl Samrock |
 | Production Manager | Mitchell Erickson |
 | Stage Manager | Robert Crawley |
+| press representative | C George Willard |
 | production manager | Mitchell Erickson |
 | stage manager | Robert Crawley |
 

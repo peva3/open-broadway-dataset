@@ -537,12 +537,27 @@ people:
       name: "Jane C Nussbaum"
       person_id: "52500"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "press representative"
+      name: "Bob Ullman"
+      person_id: "12171"
     - role: "stage manager"
       name: "Ernest Austin"
       person_id: "31444"
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "assistant stage manager"
       name: "William Larsen"
       person_id: "111041"
@@ -555,6 +570,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Larsen"
       person_id: "111041"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "General Press Representative"
+      name: "Bill Doll &amp; Company, Inc."
+      person_id: "pbp-billdollampcompanyinc"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Press Representative"
+      name: "Midori Tsuji"
+      person_id: "79523"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Press Representative"
+      name: "Richard Spittel"
+      person_id: "pbp-richardspittel"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1149,18 +1188,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jane C Nussbaum |
-| Casting | Terry Fay |
-| Company Manager | Ben Rosenberg |
-| General Manager | Victor Samrock |
-| General Press Representative | Bill Doll &amp; Company, Inc. |
-| Press Representative | Bob Ullman, Midori Tsuji, Richard Spittel, Robert Ganshaw |
 | Producer | Allen-Hodgdon, Inc., Harold Fielding, Stevens Productions, Inc. |
 | associate producer | Jane C Nussbaum |
-| casting | Terry Fay |
-| company manager | Ben Rosenberg |
-| general manager | Victor Samrock |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Bob Ullman |
 | producer | Inc. Stevens Productions |
 
 ## Stage Crew
@@ -1168,9 +1197,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Larsen |
+| Casting | Terry Fay |
+| Company Manager | Ben Rosenberg |
+| General Manager | Victor Samrock |
+| General Press Representative | Bill Doll &amp; Company, Inc. |
+| Press Representative | Bob Ullman, Midori Tsuji, Richard Spittel, Robert Ganshaw |
 | Production Stage Manager | Terence J. Little |
 | Stage Manager | Ernest Austin |
 | assistant stage manager | William Larsen |
+| casting | Terry Fay |
+| company manager | Ben Rosenberg |
+| general manager | Victor Samrock |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Bob Ullman |
 | production stage manager | Terence Little |
 | stage manager | Ernest Austin |
 

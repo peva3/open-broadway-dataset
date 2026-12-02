@@ -133,18 +133,48 @@ people:
       name: "Theater 1967"
       person_id: "pbp-theater1967"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press assistant"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "general press representative"
+      name: "Howard Atlee"
+      person_id: "47351"
     - role: "stage manager"
       name: "Joseph Cali"
       person_id: "59462"
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "general manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "business manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
     - role: "Production Stage Manager"
       name: "Mark Wright"
       person_id: "74847"
     - role: "Stage Manager"
       name: "Joseph Cali"
       person_id: "59462"
+    - role: "General Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "Business Manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "General Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Press Assistant"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -395,25 +425,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Business Manager | Michael Kasdan |
-| General Manager | Michael Goldreyer |
-| General Press Representative | Howard Atlee |
-| Press Assistant | David Roggensack |
 | Producer | Theater 1967 |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| business manager | Michael Kasdan |
-| general manager | Michael Goldreyer |
-| general press representative | Howard Atlee |
-| press assistant | David Roggensack |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Business Manager | Michael Kasdan |
+| General Manager | Michael Goldreyer |
+| General Press Representative | Howard Atlee |
+| Press Assistant | David Roggensack |
 | Production Stage Manager | Mark Wright |
 | Stage Manager | Joseph Cali |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| business manager | Michael Kasdan |
+| general manager | Michael Goldreyer |
+| general press representative | Howard Atlee |
+| press assistant | David Roggensack |
 | production stage manager | Mark Wright |
 | stage manager | Joseph Cali |
 

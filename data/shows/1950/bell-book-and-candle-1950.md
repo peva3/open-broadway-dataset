@@ -103,18 +103,30 @@ people:
       name: "Irene Mayer Selznick"
       person_id: "48505"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "production stage manager"
       name: "Jose Véga"
       person_id: "59334"
     - role: "stage manager"
       name: "Joseph Leon"
       person_id: "59762"
+    - role: "company manager"
+      name: "Max Siegel"
+      person_id: "77412"
     - role: "Production Stage Manager"
       name: "Jose Véga"
       person_id: "59334"
     - role: "Stage Manager"
       name: "Joseph Leon"
       person_id: "59762"
+    - role: "Company Manager"
+      name: "Max Siegel"
+      person_id: "77412"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -324,20 +336,20 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Producer | Irving Schneider |
-| Company Manager | Max Siegel |
-| Press Representative | Ben Kornzweig |
 | Producer | Irene Mayer Selznick |
 | assistant to the producer | Irving Schneider |
-| company manager | Max Siegel |
-| press representative | Ben Kornzweig |
 | producer | Irene Mayer Selznick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Max Siegel |
+| Press Representative | Ben Kornzweig |
 | Production Stage Manager | Jose Véga |
 | Stage Manager | Joseph Leon |
+| company manager | Max Siegel |
+| press representative | Ben Kornzweig |
 | production stage manager | Jose Véga |
 | stage manager | Joseph Leon |
 

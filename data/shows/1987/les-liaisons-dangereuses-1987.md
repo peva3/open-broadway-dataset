@@ -259,6 +259,21 @@ people:
       name: "Sylvia Brennick"
       person_id: "102613"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Jane Tamlyn"
+      person_id: "52773"
+    - role: "press representative"
+      name: "Jim Sapp"
+      person_id: "55552"
+    - role: "casting consultant"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "general manager"
+      name: "Next Wave Management"
+      person_id: "84507"
     - role: "stage manager"
       name: "Paul Mills Holmes"
       person_id: "87848"
@@ -271,6 +286,30 @@ people:
     - role: "Stage Manager"
       name: "Paul Mills Holmes"
       person_id: "87848"
+    - role: "General Manager"
+      name: "Next Wave Management"
+      person_id: "84507"
+    - role: "Company Manager"
+      name: "Jane Tamlyn"
+      person_id: "52773"
+    - role: "Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jim Sapp"
+      person_id: "55552"
+    - role: "Press Representative"
+      name: "Reva Cooper"
+      person_id: "pbp-revacooper"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -816,18 +855,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Sylvia Brennick |
-| Company Manager | Jane Tamlyn |
-| General Manager | Next Wave Management |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Jim Sapp, Joshua Ellis, Reva Cooper |
 | Producer | Elizabeth I McCann, James M Nederlander, Jerome Minskoff, Stephen Graham, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Sylvia Brennick |
-| casting consultant | Johnson Liff Associates |
-| company manager | Jane Tamlyn |
-| general manager | Next Wave Management |
-| press representative | Jim Sapp |
 | producer | James M Nederlander |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Jonathan Farkas |
@@ -836,8 +866,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Jane Tamlyn |
+| General Manager | Next Wave Management |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Jim Sapp, Joshua Ellis, Reva Cooper |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Paul Mills Holmes |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting consultant | Johnson Liff Associates |
+| company manager | Jane Tamlyn |
+| general manager | Next Wave Management |
+| press representative | Jim Sapp |
 | production stage manager | Susie Cordon |
 | stage manager | Paul Mills Holmes |
 

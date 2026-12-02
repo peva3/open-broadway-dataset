@@ -176,15 +176,27 @@ people:
       name: "Richard Martini"
       person_id: "92962"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
     - role: "production stage manager"
       name: "James W Gibbs"
       person_id: "52258"
+    - role: "press representative"
+      name: "Kevin P McAnarney"
+      person_id: "63696"
     - role: "stage manager"
       name: "Michele M Trimble"
       person_id: "79386"
+    - role: "general manager"
+      name: "Soloway  Levy"
+      person_id: "100505"
+    - role: "marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -194,6 +206,21 @@ people:
     - role: "Stage Manager"
       name: "Michele M Trimble"
       person_id: "79386"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Manager"
+      name: "Steven M Levy"
+      person_id: "101681"
+    - role: "Press Representative"
+      name: "Kevin P McAnarney"
+      person_id: "63696"
+    - role: "Marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
+    - role: "Advertising"
+      name: "Nappi / Eliran / Murphy, Ltd."
+      person_id: "pbp-nappieliranmurphyltd"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -579,26 +606,26 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran / Murphy, Ltd. |
 | Associate Producer | Adam Friedson, Allen Spivak, David Friedson, Larry Magid, Richard Martini, Skylight Productions |
-| General Manager | Leonard Soloway, Steven M Levy |
-| Marketing | The Karpel Group |
-| Press Representative | Kevin P McAnarney |
 | Producer | Chase Mishkin, Jonathan Reinis, Leonard Soloway, Steven M Levy |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Allen Spivak |
-| general manager | Soloway  Levy |
-| marketing | The Karpel Group |
-| press representative | Kevin P McAnarney |
 | producer | Leonard Soloway |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| General Manager | Leonard Soloway, Steven M Levy |
+| Marketing | The Karpel Group |
+| Press Representative | Kevin P McAnarney |
 | Production Manager | Arthur P Siccardi |
 | Production Stage Manager | James W Gibbs |
 | Stage Manager | Michele M Trimble |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Soloway  Levy |
+| marketing | The Karpel Group |
+| press representative | Kevin P McAnarney |
 | production manager | Arthur Siccardi |
 | production stage manager | James W Gibbs |
 | stage manager | Michele M Trimble |

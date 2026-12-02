@@ -73,7 +73,16 @@ people:
     - role: "Producer"
       name: "Arthur Rubin"
       person_id: "7274"
-  crew: []
+  crew:
+    - role: "Press Representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Press Representative"
+      name: "David Gersten"
+      person_id: "21766"
+    - role: "Press Representative"
+      name: "Jim Baldassare"
+      person_id: "55435"
   orchestra:
     - instrument: "Bass"
       performer: "Cornelius Mims"
@@ -136,7 +145,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -215,13 +223,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Gersten, Jim Baldassare, Peter Cromarty |
 | Producer | Arthur Rubin, James L Nederlander, James M Nederlander |
 | producer | Arthur Rubin |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | David Gersten, Jim Baldassare, Peter Cromarty |
 
 ## Orchestra
 
@@ -257,7 +266,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

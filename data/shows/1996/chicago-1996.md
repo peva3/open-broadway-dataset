@@ -2238,9 +2238,30 @@ people:
       name: "Alecia Parker"
       person_id: "2406"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Dana Sherman"
+      person_id: "20810"
+    - role: "casting"
+      name: "Duncan Stewart"
+      person_id: "25939"
+    - role: "casting (original)"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "second assistant stage manager"
       name: "Jenny Dewar"
       person_id: "54645"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Scott Moore"
+      person_id: "99028"
+    - role: "associate general manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
     - role: "assistant stage manager"
       name: "Tamlyn Freund"
       person_id: "103013"
@@ -2256,6 +2277,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mindy Farbrother"
       person_id: "pbp-mindyfarbrother"
+    - role: "General Manager"
+      name: "Darwall Associates"
+      person_id: "21355"
+    - role: "General Manager"
+      name: "Maria Di Dia"
+      person_id: "73078"
+    - role: "Company Manager"
+      name: "Scott A Moore"
+      person_id: "98924"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Helene Davis"
+      person_id: "45776"
+    - role: "Press Representative"
+      name: "Bridget Klapinski"
+      person_id: "pbp-bridgetklapinski"
+    - role: "Press Representative"
+      name: "Clint Bond Jr."
+      person_id: "19141"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
     - role: "Production Stage Manager"
       name: "Evan Ensign"
       person_id: "32703"
@@ -2334,6 +2385,156 @@ people:
     - role: "Second Assistant Stage Manager"
       name: "Jenny Dewar"
       person_id: "54645"
+    - role: "Casting"
+      name: "ARC"
+      person_id: "pbp-arc"
+    - role: "Casting"
+      name: "Define"
+      person_id: "pbp-define"
+    - role: "Casting"
+      name: "Benton Whitley"
+      person_id: "9517"
+    - role: "Casting"
+      name: "Duncan Stewart"
+      person_id: "25939"
+    - role: "Casting"
+      name: "James Calleri"
+      person_id: "51304"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Howie Cherpakov"
+      person_id: "47579"
+    - role: "Casting"
+      name: "Howard Meltzer"
+      person_id: "pbp-howardmeltzer"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "Casting"
+      name: "StewartWhitley"
+      person_id: "101770"
+    - role: "General Manager"
+      name: "Dana Sherman"
+      person_id: "20810"
+    - role: "General Manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "General Manager"
+      name: "BJ Holt"
+      person_id: "8000"
+    - role: "Associate General Manager"
+      name: "Mickey Lee Nelson"
+      person_id: "pbp-mickeyleenelson"
+    - role: "Associate General Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Associate General Manager"
+      name: "Hilary Hamilton"
+      person_id: "46955"
+    - role: "Company Manager"
+      name: "Hilary Hamilton"
+      person_id: "46955"
+    - role: "Associate General Manager"
+      name: "Matthew Rimmer"
+      person_id: "pbp-matthewrimmer"
+    - role: "Company Manager"
+      name: "Bill Schaeffer"
+      person_id: "pbp-billschaeffer"
+    - role: "Company Manager"
+      name: "Susan Keappock"
+      person_id: "102116"
+    - role: "Company Manager"
+      name: "Eduardo Castro"
+      person_id: "27618"
+    - role: "Company Manager"
+      name: "Dave Harris"
+      person_id: "21407"
+    - role: "Company Manager"
+      name: "Amanda Murray"
+      person_id: "pbp-amandamurray"
+    - role: "Company Manager"
+      name: "Rina L Saltzman"
+      person_id: "93420"
+    - role: "Company Manager"
+      name: "Beverly Edwards"
+      person_id: "10930"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "Company Manager"
+      name: "Laura Janik Cronin"
+      person_id: "64938"
+    - role: "Company Manager"
+      name: "Jolie Gabler"
+      person_id: "59002"
+    - role: "Company Manager"
+      name: "Jean Haring"
+      person_id: "53582"
+    - role: "Company Manager"
+      name: "Alexandra Agosta"
+      person_id: "pbp-alexandraagosta"
+    - role: "Company Manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "Assistant Company Manager"
+      name: "Kiana Alexander"
+      person_id: "pbp-kianaalexander"
+    - role: "Assistant Company Manager"
+      name: "Jessica Sandler"
+      person_id: "pbp-jessicasandler"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Press Representative"
+      name: "Adriana Douzos"
+      person_id: "pbp-adrianadouzos"
+    - role: "Press Representative"
+      name: "Blue Current Public Relations"
+      person_id: "pbp-bluecurrentpublicrelations"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Faith Maciolek"
+      person_id: "pbp-faithmaciolek"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Marketing/Promotions"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Press Representative"
+      name: "Angela Yamarone"
+      person_id: "pbp-angelayamarone"
+    - role: "Assistant Company Manager"
+      name: "Arysbells Figueredo"
+      person_id: "pbp-arysbellsfigueredo"
   orchestra:
     - instrument: "trombone"
       performer: "Bruce Bonuissuto"
@@ -11626,26 +11827,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc., RPM, SpotCo |
-| Assistant Company Manager | Arysbells Figueredo, Jessica Sandler, Kiana Alexander |
-| Associate General Manager | Hilary Hamilton, Matthew Rimmer, Mickey Lee Nelson, Susan Sampliner |
 | Associate Producer | Alecia Parker |
-| Casting | ARC, Amy Schecter, Benton Whitley, Define, Duncan Stewart, Howard Meltzer, Howie Cherpakov, James Calleri, StewartWhitley, Stuart Howard |
-| Company Manager | Alexandra Agosta, Amanda Murray, Beverly Edwards, Bill Schaeffer, Dave Harris, Eduardo Castro, Hilary Hamilton, Jean Haring, Jim Brandeberry, Jolie Gabler, Laura Janik Cronin, Lizbeth Cone, Rina L Saltzman, Scott A Moore, Susan Keappock |
 | Executive Producer | Alecia Parker |
-| General Manager | BJ Holt, Dana Sherman, Darwall Associates, Devin Keudell, Maria Di Dia |
-| General Press Representative | Aperture Public Relations |
-| Marketing/Promotions | HHC Marketing |
-| Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Kass, Angela Yamarone, Blue Current Public Relations, Bridget Klapinski, Clint Bond Jr., Faith Maciolek, Glenna Freedman, Heath Schwartz, Helene Davis, Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, Michelle Farabaugh, Pete Sanders, The Pete Sanders Group, The Publicity Office |
 | Producer | Barry &amp; Fran Weissler |
-| advertising | Inc. Spotco |
-| associate general manager | Susan Sampliner |
 | associate producer | Alecia Parker |
-| casting | Duncan Stewart |
-| casting (original) | Jay Binder |
-| company manager | Scott Moore |
-| general manager | Dana Sherman |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Fran Weissler |
 | producer (in association with) | Kardana Productions |
 | producer (original revival production) | City Center's Encores! |
@@ -11654,11 +11839,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc., RPM, SpotCo |
+| Assistant Company Manager | Arysbells Figueredo, Jessica Sandler, Kiana Alexander |
 | Assistant Stage Manager | Mindy Farbrother, Scott Faris, Tamlyn Freund |
+| Associate General Manager | Hilary Hamilton, Matthew Rimmer, Mickey Lee Nelson, Susan Sampliner |
+| Casting | ARC, Amy Schecter, Benton Whitley, Define, Duncan Stewart, Howard Meltzer, Howie Cherpakov, James Calleri, StewartWhitley, Stuart Howard |
+| Company Manager | Alexandra Agosta, Amanda Murray, Beverly Edwards, Bill Schaeffer, Dave Harris, Eduardo Castro, Hilary Hamilton, Jean Haring, Jim Brandeberry, Jolie Gabler, Laura Janik Cronin, Lizbeth Cone, Rina L Saltzman, Scott A Moore, Susan Keappock |
+| General Manager | BJ Holt, Dana Sherman, Darwall Associates, Devin Keudell, Maria Di Dia |
+| General Press Representative | Aperture Public Relations |
+| Marketing/Promotions | HHC Marketing |
+| Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Kass, Angela Yamarone, Blue Current Public Relations, Bridget Klapinski, Clint Bond Jr., Faith Maciolek, Glenna Freedman, Heath Schwartz, Helene Davis, Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, Michelle Farabaugh, Pete Sanders, The Pete Sanders Group, The Publicity Office |
 | Production Stage Manager | Clifford Schwartz, David Hyslop, Evan Ensign, Kristen Harris, Mahlon Kruse, Mindy Farbrother, Rolt Smith, Scott Faris, Terrence J Witter, Tripp Phillips |
 | Second Assistant Stage Manager | Jenny Dewar |
 | Stage Manager | Anne McPherson, Bethany Sortman, Howard Tilkin, Jessica R. Aguilar, Joshua Halperin, Mahlon Kruse, Marian DeWitt, Michael Danek, Mindy Farbrother, Rebecca Azenberg, Scott Faris, Sherry Cohen, Stephen R Gruse, Tamlyn Freund, Terrence J Witter |
+| advertising | Inc. Spotco |
 | assistant stage manager | Tamlyn Freund |
+| associate general manager | Susan Sampliner |
+| casting | Duncan Stewart |
+| casting (original) | Jay Binder |
+| company manager | Scott Moore |
+| general manager | Dana Sherman |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | second assistant stage manager | Jenny Dewar |
 | stage manager | Terrence J Witter |
 

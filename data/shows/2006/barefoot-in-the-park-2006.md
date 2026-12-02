@@ -258,12 +258,27 @@ people:
       name: "Stephen Kocis"
       person_id: "101314"
   crew:
+    - role: "company manager"
+      name: "Cheryl Dennis"
+      person_id: "17497"
+    - role: "casting"
+      name: "Judy Henderson"
+      person_id: "60791"
     - role: "props coordinator"
       name: "Kathy Fabian"
       person_id: "62715"
+    - role: "marketing"
+      name: "Margery Singer"
+      person_id: "72795"
     - role: "stage manager"
       name: "Neil Krasnow"
       person_id: "84137"
+    - role: "general manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "production manager"
       name: "Showman Fabricators"
       person_id: "100000"
@@ -282,6 +297,36 @@ people:
     - role: "Stage Manager"
       name: "Neil Krasnow"
       person_id: "84137"
+    - role: "Casting"
+      name: "Judy Henderson"
+      person_id: "60791"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Company Manager"
+      name: "Cheryl Dennis"
+      person_id: "17497"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Carrie Friedman"
+      person_id: "pbp-carriefriedman"
+    - role: "Press Representative"
+      name: "Laura Kaplow-Goldman"
+      person_id: "pbp-laurakaplowgoldman"
+    - role: "Marketing"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -524,22 +569,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | CJ Entertainment/ URL Productions, Leah and Ed Frankel, Oliver Dow, Stephen Kocis |
-| Casting | Judy Henderson |
-| Company Manager | Cheryl Dennis |
-| General Manager | Roy Gabay |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Marketing | Margery Singer |
-| Press Representative | Carrie Friedman, Don Summa, Laura Kaplow-Goldman, Tom D'Ambrosio |
 | Producer | Danzansky Partners, Ergo Entertainment, Geoff Rich, Robyn Goodman, Roy Gabay, Ruth Hendel, Walter Grossman |
-| advertising | Inc. Spotco |
 | associate producer | Stephen Kocis |
 | associate producer (co-associate producer) | URL Productions |
-| casting | Judy Henderson |
-| company manager | Cheryl Dennis |
-| general manager | Roy Gabay |
-| marketing | Margery Singer |
 | producer | Geoff Rich |
 | producer (in association with) | Paramount Pictures Corporation |
 
@@ -547,10 +580,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Judy Henderson |
+| Company Manager | Cheryl Dennis |
+| General Manager | Roy Gabay |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | Margery Singer |
+| Press Representative | Carrie Friedman, Don Summa, Laura Kaplow-Goldman, Tom D'Ambrosio |
 | Production Manager | Showman Fabricators |
 | Production Stage Manager | Valerie A Peterson |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Neil Krasnow |
+| advertising | Inc. Spotco |
+| casting | Judy Henderson |
+| company manager | Cheryl Dennis |
+| general manager | Roy Gabay |
+| marketing | Margery Singer |
 | production manager | Showman Fabricators |
 | production stage manager | Valerie A Peterson |
 | props coordinator | Kathy Fabian |

@@ -308,6 +308,24 @@ people:
       name: "Frank Granat"
       person_id: "35501"
   crew:
+    - role: "company manager"
+      name: "Abe Cohen"
+      person_id: "555"
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "press representative"
+      name: "Mel Kopp"
+      person_id: "78015"
+    - role: "casting consultant"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - role: "stage manager"
       name: "Roger Johnson Jr."
       person_id: "95402"
@@ -320,6 +338,30 @@ people:
     - role: "Stage Manager"
       name: "Roger Johnson Jr."
       person_id: "95402"
+    - role: "Casting Consultant"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "Casting Consultant"
+      name: "Alan Shayne"
+      person_id: "1930"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Company Manager"
+      name: "Abe Cohen"
+      person_id: "555"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Mel Kopp"
+      person_id: "78015"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -549,28 +591,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Casting Consultant | Alan Shayne, Michael Shurtleff |
-| Company Manager | Abe Cohen |
-| General Manager | Carl Fisher |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Mel Kopp |
 | Producer | Frank Granat, George W George |
-| advertising | Ingram Ash |
 | assistant to the producer | Gloria Banta |
-| casting consultant | Michael Shurtleff |
-| company manager | Abe Cohen |
-| general manager | Carl Fisher |
-| general press representative | Lee Solters |
-| press representative | Mel Kopp |
 | producer | Frank Granat |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting Consultant | Alan Shayne, Michael Shurtleff |
+| Company Manager | Abe Cohen |
+| General Manager | Carl Fisher |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Mel Kopp |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Roger Johnson Jr. |
+| advertising | Ingram Ash |
+| casting consultant | Michael Shurtleff |
+| company manager | Abe Cohen |
+| general manager | Carl Fisher |
+| general press representative | Lee Solters |
+| press representative | Mel Kopp |
 | production stage manager | William Dodds |
 | stage manager | Roger Johnson Jr. |
 

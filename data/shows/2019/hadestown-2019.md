@@ -969,6 +969,18 @@ people:
       name: "JAS Theatricals Limited"
       person_id: "pbp-jastheatricalslimited"
   crew:
+    - role: "casting"
+      name: "StewartWhitley"
+      person_id: "101770"
+    - role: "Casting"
+      name: "StewartWhitley"
+      person_id: "101770"
+    - role: "Casting"
+      name: "Duncan Stewart"
+      person_id: "25939"
+    - role: "Casting"
+      name: "Benton Whitley"
+      person_id: "9517"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
@@ -978,6 +990,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cherie B. Tay"
       person_id: "pbp-cheriebtay"
+    - role: "Company Manager"
+      name: "Kimberly Kelley"
+      person_id: "63855"
+    - role: "Assistant Company Manager"
+      name: "Andrew Hartman"
+      person_id: "pbp-andrewhartman"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Sammy Wolfin"
+      person_id: "pbp-sammywolfin"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising, Digital, & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Casting"
+      name: "Whitley Theatrical"
+      person_id: "pbp-whitleytheatrical"
     - role: "Assistant Stage Manager"
       name: "Edmond O'Neal"
       person_id: "pbp-edmondoneal"
@@ -1002,6 +1038,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "Aldora Neal"
       person_id: "pbp-aldoraneal"
+    - role: "Associate General Manager"
+      name: "Justin Black"
+      person_id: "pbp-justinblack"
+    - role: "Assistant General Manager"
+      name: "Justin Black"
+      person_id: "pbp-justinblack"
+    - role: "Company Manager"
+      name: "Andrew Hartman"
+      person_id: "pbp-andrewhartman"
+    - role: "Associate Company Manager"
+      name: "Andrew Hartman"
+      person_id: "pbp-andrewhartman"
+    - role: "Associate Company Manager"
+      name: "Lindsay Kaplan"
+      person_id: "pbp-lindsaykaplan"
+    - role: "Press Representative"
+      name: "Michael Jorgensen"
+      person_id: "pbp-michaeljorgensen"
+    - role: "Press Representative"
+      name: "Kendall Edwards"
+      person_id: "pbp-kendalledwards"
+    - role: "Press Representative"
+      name: "Morgan Zysman"
+      person_id: "pbp-morganzysman"
+    - role: "Press Representative"
+      name: "Ellie Detweiler"
+      person_id: "pbp-elliedetweiler"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Bailey Everett"
+      person_id: "pbp-baileyeverett"
+    - role: "Company Manager"
+      name: "J Anthony Magner"
+      person_id: "49251"
+    - role: "Press Representative"
+      name: "Timmy Boyko"
+      person_id: "pbp-timmyboyko"
+    - role: "Press Representative"
+      name: "Briana Sanchez"
+      person_id: "pbp-brianasanchez"
   orchestra:
     - instrument: "Piano/Accordian"
       performer: "Liam Robinson"
@@ -3724,26 +3802,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising, Digital, & Marketing | SpotCo |
-| Assistant Company Manager | Andrew Hartman |
-| Assistant General Manager | Justin Black |
-| Associate Company Manager | Andrew Hartman, Lindsay Kaplan |
-| Associate General Manager | Justin Black |
-| Casting | Benton Whitley, Duncan Stewart, StewartWhitley, Whitley Theatrical |
-| Company Manager | Andrew Hartman, J Anthony Magner, Kimberly Kelley |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Bailey Everett, Briana Sanchez, Ellie Detweiler, Kendall Edwards, Marie Bshara, Michael Jorgensen, Morgan Zysman, Rick Miramontez, Sammy Wolfin, Timmy Boyko |
 | Producer | 42nd.Club, Benjamin Lowy &amp; Adrian Salpeter, Broadway Strategic Return Fund, Carl Daikeler, Concord Theatricals, Craig Balsam, Dale Franzen, Deborah Green, Demar Moritz Gang, Five Fates, Getter Entertainment, Harris Rubin Productions, Hornos • Moellenberg, Hunter Arnold, Independent Presenters Network, JAM Theatricals, JAS Theatricals Limited, Jujamcyn Theaters, Kalin Levine Dohr Productions, Kaylavlex Theatricals, Kenneth &amp; Rosemary Willman, Kilimanjaro Theatricals, LD Entertainment, Lady Capital, Laurie David, Madison Wells Live, Mara Isaacs, Marguerite Steed Hoffman, Meredith Lynsey Schade, Mike Karns, National Theatre, New York Theatre Workshop, No Guarantees Productions, Patti Sanford Roberts &amp; Michael Roberts, Phil &amp; Claire Kenny, Sally Cade Holmes, Sandi Moran, Schroeder Shapiro Productions, Seriff Productions LLC, Sing Out, Louise! Productions, Stage Entertainment, Stone Arch Theatricals, Thomas M. Neff, Tom Kirdahy, Tyler Mount, Willette &amp; Manny Klausner |
-| casting | StewartWhitley |
 | producer | Kenneth Willman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising, Digital, & Marketing | SpotCo |
+| Assistant Company Manager | Andrew Hartman |
+| Assistant General Manager | Justin Black |
 | Assistant Stage Manager | Aldora Neal, Cherie B. Tay, Christopher Kee Anaya-Gorman, Edmond O'Neal, Kamra A. Jacobs, Stacey Zaloga |
+| Associate Company Manager | Andrew Hartman, Lindsay Kaplan |
+| Associate General Manager | Justin Black |
+| Casting | Benton Whitley, Duncan Stewart, StewartWhitley, Whitley Theatrical |
+| Company Manager | Andrew Hartman, J Anthony Magner, Kimberly Kelley |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Bailey Everett, Briana Sanchez, Ellie Detweiler, Kendall Edwards, Marie Bshara, Michael Jorgensen, Morgan Zysman, Rick Miramontez, Sammy Wolfin, Timmy Boyko |
 | Production Stage Manager | Beverly Jenkins, Kevin Bertolacci, Paul J Smith |
 | Stage Manager | Paul J Smith, Stacey Zaloga |
+| casting | StewartWhitley |
 
 ## Orchestra
 

@@ -69,7 +69,10 @@ people:
     - role: "Producer"
       name: "George Fluellen"
       person_id: "pbp-georgefluellen"
-  crew: []
+  crew:
+    - role: "press"
+      name: "Carl Samrock"
+      person_id: "14373"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -113,7 +116,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -192,12 +194,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Fluellen Prods, George Fluellen, Reginald Fluellen |
-| press | Carl Samrock |
 | producer | Fluellen Prods |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| press | Carl Samrock |
 
 ## Orchestra
 
@@ -232,7 +235,6 @@ Soul singer Al Green and the Motown singer/songwriter duo Ashford & Simpson perf
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

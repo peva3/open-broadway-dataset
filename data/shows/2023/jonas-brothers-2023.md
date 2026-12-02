@@ -97,6 +97,12 @@ people:
     - role: "Production Manager"
       name: "Justin “Boot” DeMeulenaere"
       person_id: "pbp-justinbootdemeulenaere"
+    - role: "Company Manager"
+      name: "Mary Duffe"
+      person_id: "pbp-maryduffe"
+    - role: "Publicity"
+      name: "Rogers &amp; Cowan PMK"
+      person_id: "pbp-rogersampcowanpmk"
   orchestra:
     - instrument: "Drums"
       performer: "Jack Lawless"
@@ -251,16 +257,15 @@ No design credits recorded.
 
 ## Producing and Management
 
-| Role | Person |
-| --- | --- |
-| Company Manager | Mary Duffe |
-| Publicity | Rogers &amp; Cowan PMK |
+No producing and management credits recorded.
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Mary Duffe |
 | Production Manager | Justin “Boot” DeMeulenaere |
+| Publicity | Rogers &amp; Cowan PMK |
 | Wardrobe | Katrina Doy |
 
 ## Orchestra

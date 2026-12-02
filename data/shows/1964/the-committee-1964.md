@@ -129,6 +129,15 @@ people:
       name: "Arthur Cantor"
       person_id: "6901"
   crew:
+    - role: "press assistant"
+      name: "Angela Nardelli"
+      person_id: "4977"
+    - role: "press representative"
+      name: "Artie Solomon"
+      person_id: "7427"
+    - role: "general manager"
+      name: "Harold Kusell"
+      person_id: "43339"
     - role: "assistant stage manager"
       name: "Irene Riordan"
       person_id: "48540"
@@ -141,6 +150,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Irene Riordan"
       person_id: "48540"
+    - role: "General Manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "Press Representative"
+      name: "Tony Geiss"
+      person_id: "105893"
+    - role: "Press Representative"
+      name: "Arthur Solomon"
+      person_id: "7311"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -273,12 +291,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Harold Kusell |
-| Press Representative | Arthur Solomon, Tony Geiss |
 | Producer | Arthur Cantor |
-| general manager | Harold Kusell |
-| press assistant | Angela Nardelli |
-| press representative | Artie Solomon |
 | producer | Arthur Cantor |
 | producer (in association with) | Committee Productions |
 
@@ -287,8 +300,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Irene Riordan |
+| General Manager | Harold Kusell |
+| Press Representative | Arthur Solomon, Tony Geiss |
 | Production Stage Manager | Kip Cohen |
 | assistant stage manager | Irene Riordan |
+| general manager | Harold Kusell |
+| press assistant | Angela Nardelli |
+| press representative | Artie Solomon |
 | production stage manager | Kip Cohen |
 
 ## Orchestra

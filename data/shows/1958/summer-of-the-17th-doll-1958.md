@@ -115,12 +115,42 @@ people:
     - role: "production stage manager"
       name: "John Cornell"
       person_id: "57168"
+    - role: "general manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "press associate"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "company manager"
+      name: "Robert Alex Baron"
+      person_id: "93681"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "John Cornell"
       person_id: "57168"
     - role: "Stage Manager"
       name: "Alan North"
       person_id: "1900"
+    - role: "General Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Company Manager"
+      name: "Robert Alex Baron"
+      person_id: "93681"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Associate"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Associate"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Associate"
+      name: "Mae Lyons"
+      person_id: "71551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -248,15 +278,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Robert Alex Baron |
-| General Manager | Peter Davis |
-| Press Associate | Mae Lyons, Reginald Denenholz, Walter Alford |
-| Press Representative | William Fields |
 | Producer | The Playwrights' Company, The Theatre Guild |
-| company manager | Robert Alex Baron |
-| general manager | Peter Davis |
-| press associate | Reginald Denenholz |
-| press representative | William Fields |
 | producer | Guild |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -264,8 +286,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Robert Alex Baron |
+| General Manager | Peter Davis |
+| Press Associate | Mae Lyons, Reginald Denenholz, Walter Alford |
+| Press Representative | William Fields |
 | Production Stage Manager | John Cornell |
 | Stage Manager | Alan North |
+| company manager | Robert Alex Baron |
+| general manager | Peter Davis |
+| press associate | Reginald Denenholz |
+| press representative | William Fields |
 | production stage manager | John Cornell |
 | stage manager | Alan North |
 

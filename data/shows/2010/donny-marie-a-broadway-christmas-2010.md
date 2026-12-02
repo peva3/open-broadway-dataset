@@ -168,7 +168,25 @@ people:
     - role: "Producer"
       name: "Atanas Ilitch"
       person_id: "pbp-atanasilitch"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Erik Birkeland"
+      person_id: "pbp-erikbirkeland"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Bass"
       performer: "Rochon Westmoreland"
@@ -254,7 +272,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -351,17 +368,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Erik Birkeland |
-| General Press Representative | The Hartman Group |
-| Press Representative | Matt Ross, Michael Hartman, Wayne Wolfe |
 | Producer | Atanas Ilitch, Gregory Young, Jon B Platt, Magic Arts &amp; Entertainment, NewSpace Entertainment |
 | producer | Gregory Young |
 | producer (in association with) | Greg Sperry |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Erik Birkeland |
+| General Press Representative | The Hartman Group |
+| Press Representative | Matt Ross, Michael Hartman, Wayne Wolfe |
 
 ## Orchestra
 
@@ -423,7 +441,6 @@ No plot summary recorded.
 
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

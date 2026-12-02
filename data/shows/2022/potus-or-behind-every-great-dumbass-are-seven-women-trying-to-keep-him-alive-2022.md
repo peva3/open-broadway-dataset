@@ -314,6 +314,33 @@ people:
     - role: "Props Supervision"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Associate General Manager"
+      name: "Jalaina Ross"
+      person_id: "pbp-jalainaross"
+    - role: "Company Manager"
+      name: "Rebecca F. Sherman"
+      person_id: "pbp-rebeccafsherman"
+    - role: "Assistant Company Manager"
+      name: "Reanne Barrett"
+      person_id: "pbp-reannebarrett"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "Macy Sullivan"
+      person_id: "pbp-macysullivan"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Company Manager"
+      name: "Elizabeth M Talmadge"
+      person_id: "29663"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -652,21 +679,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Reanne Barrett |
-| Associate General Manager | Jalaina Ross |
 | Associate Producer | Lawryn Lacroix |
 | Co-Producer | Abigail Disney, David J. Lynch, Imagine Equal Entertainment, Jay Alix &amp; Una Jackman, Jonathan Demar, Leonid Makaron, Liz Slager, Lucas Katler, Mark Gordon Pictures, Natalie Gorman/Tish Brennan Throop, One Community, Runyonland Productions, Salman Al-Rashid, Sony Music Masterworks, Ted Snowdon, The Shubert Organization |
-| Company Manager | Elizabeth M Talmadge, Rebecca F. Sherman |
 | Executive Producer | Mark Shacket |
-| General Press Representative | Vivacity Media Group |
-| Press Representative | Leslie Papa, Macy Sullivan, Whitney Holden Gore |
 | Producer | 51 Entertainment, Glass Half Full Productions, Level Forward, Seaview |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Reanne Barrett |
+| Associate General Manager | Jalaina Ross |
+| Company Manager | Elizabeth M Talmadge, Rebecca F. Sherman |
+| General Press Representative | Vivacity Media Group |
+| Press Representative | Leslie Papa, Macy Sullivan, Whitney Holden Gore |
 | Production Stage Manager | Johnny Milani |
 | Props Supervision | Kathy FabianPropstar |
 | Stage Manager | J E Nash |

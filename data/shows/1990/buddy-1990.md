@@ -527,18 +527,36 @@ people:
       name: "Brian Sewell"
       person_id: "12949"
   crew:
+    - role: "general press representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "assistant company manager"
+      name: "David Auster"
+      person_id: "21510"
     - role: "assistant stage manager"
       name: "David Callander"
       person_id: "21594"
+    - role: "general manager"
+      name: "Dowling Entertainment Corporation"
+      person_id: "25785"
     - role: "stage manager"
       name: "Gary M Zabinski"
       person_id: "37736"
+    - role: "company manager"
+      name: "Mark Johnson"
+      person_id: "74677"
     - role: "production manager"
       name: "Patrick Molony"
       person_id: "87236"
     - role: "production stage manager"
       name: "Peter B Mumford"
       person_id: "89005"
+    - role: "casting"
+      name: "Inc. Pierce Casting"
+      person_id: "90140"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Patrick Molony"
       person_id: "87236"
@@ -554,6 +572,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Callander"
       person_id: "21594"
+    - role: "Casting"
+      name: "Pierce Casting, Inc."
+      person_id: "pbp-piercecastinginc"
+    - role: "General Manager"
+      name: "Dowling Entertainment Corporation"
+      person_id: "25785"
+    - role: "Company Manager"
+      name: "Mark Johnson"
+      person_id: "74677"
+    - role: "Assistant Company Manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "General Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "guitars and basses provided from their reissue collection by"
       performer: "Fender Musical Instruments"
@@ -834,34 +870,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | David Auster |
 | Associate Producer | Contracts International Ltd |
-| Casting | Pierce Casting, Inc. |
-| Company Manager | Mark Johnson |
 | Executive Producer | Brian Sewell |
-| General Manager | Dowling Entertainment Corporation |
-| General Press Representative | Adrian Bryan Brown |
 | Producer | David Mirvish, Greg Smith, International Artists, Laurie Mansfield, Paul Elliott |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | David Auster |
 | associate producer | Contracts International Ltd |
-| casting | Inc. Pierce Casting |
-| company manager | Mark Johnson |
 | executive producer | Brian Sewell |
-| general manager | Dowling Entertainment Corporation |
-| general press representative | Adrian Bryan Brown |
 | producer | Greg Smith |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | David Auster |
 | Assistant Stage Manager | David Callander |
+| Casting | Pierce Casting, Inc. |
+| Company Manager | Mark Johnson |
+| General Manager | Dowling Entertainment Corporation |
+| General Press Representative | Adrian Bryan Brown |
 | Production Manager | Patrick Molony |
 | Production Stage Manager | Peter B Mumford |
 | Stage Manager | Gary M Zabinski, Shirley Third |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | David Auster |
 | assistant stage manager | David Callander |
+| casting | Inc. Pierce Casting |
+| company manager | Mark Johnson |
+| general manager | Dowling Entertainment Corporation |
+| general press representative | Adrian Bryan Brown |
 | production manager | Patrick Molony |
 | production stage manager | Peter B Mumford |
 | stage manager | Gary M Zabinski |

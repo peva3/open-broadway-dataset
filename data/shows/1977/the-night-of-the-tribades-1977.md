@@ -175,9 +175,21 @@ people:
       name: "Marilyn Strauss"
       person_id: "73883"
   crew:
+    - role: "company manager"
+      name: "David Lawlor"
+      person_id: "21963"
+    - role: "general manager"
+      name: "Helen L Nickerson"
+      person_id: "45340"
+    - role: "press representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
     - role: "stage manager"
       name: "Richard Humphrey"
       person_id: "92837"
+    - role: "general press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "production stage manager"
       name: "Suzanne Egan"
       person_id: "102331"
@@ -187,6 +199,21 @@ people:
     - role: "Stage Manager"
       name: "Richard Humphrey"
       person_id: "92837"
+    - role: "General Manager"
+      name: "David Lawlor"
+      person_id: "21963"
+    - role: "Company Manager"
+      name: "David Lawlor"
+      person_id: "21963"
+    - role: "General Manager"
+      name: "Helen L Nickerson"
+      person_id: "45340"
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Press"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -342,16 +369,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Marilyn Strauss, Sally Sears |
-| Company Manager | David Lawlor |
-| General Manager | David Lawlor, Helen L Nickerson |
-| General Press Representative | Shirley Herz |
-| Press | Louise Weiner Ment |
 | Producer | Burry Fredrik, Irwin Meyer, Stephen R. Friedman |
 | associate producer | Marilyn Strauss |
-| company manager | David Lawlor |
-| general manager | Helen L Nickerson |
-| general press representative | Shirley Herz |
-| press representative | Louise Weiner Ment |
 | producer | Irwin Meyer |
 | producer (in association with) | William Donnell |
 
@@ -359,8 +378,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | David Lawlor |
+| General Manager | David Lawlor, Helen L Nickerson |
+| General Press Representative | Shirley Herz |
+| Press | Louise Weiner Ment |
 | Production Stage Manager | Suzanne Egan |
 | Stage Manager | Richard Humphrey |
+| company manager | David Lawlor |
+| general manager | Helen L Nickerson |
+| general press representative | Shirley Herz |
+| press representative | Louise Weiner Ment |
 | production stage manager | Suzanne Egan |
 | stage manager | Richard Humphrey |
 

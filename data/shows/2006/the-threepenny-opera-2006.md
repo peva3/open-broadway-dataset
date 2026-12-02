@@ -278,12 +278,27 @@ people:
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant company manager"
+      name: "Allyn Bard Rathus"
+      person_id: "3895"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "company manager"
+      name: "Nichole Larson"
+      person_id: "84633"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "roundabout general manager"
+      name: "Sydney Beers"
+      person_id: "102516"
   orchestra:
     - instrument: "percussion/drums"
       performer: "Charles Descarfino"
@@ -585,18 +600,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | Allyn Bard Rathus |
-| company manager | Nichole Larson |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| roundabout general manager | Sydney Beers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | Allyn Bard Rathus |
+| company manager | Nichole Larson |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Peter Hanson |
+| roundabout general manager | Sydney Beers |
 | stage manager | Jon Krause |
 
 ## Orchestra

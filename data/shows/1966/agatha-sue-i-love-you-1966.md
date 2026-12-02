@@ -161,6 +161,12 @@ people:
     - role: "Stage Manager"
       name: "Robert Kasparian"
       person_id: "pbp-robertkasparian"
+    - role: "General Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "General Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -295,7 +301,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Lila Glaser King, Mary Bryant |
 | Producer | Edwin Wilson, Judith Abbott |
 | producer | Edwin Wilson |
 | producer (in association with) | Tommy Valando |
@@ -304,6 +309,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Lila Glaser King, Mary Bryant |
 | Stage Manager | Robert Kasparian |
 
 ## Orchestra

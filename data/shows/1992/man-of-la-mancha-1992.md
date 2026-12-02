@@ -370,15 +370,30 @@ people:
       name: "Manny Kladitis"
       person_id: "71881"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Betsy Nicholson"
       person_id: "10400"
+    - role: "general press representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
     - role: "assistant stage manager"
       name: "Larry Bussard"
       person_id: "64660"
+    - role: "company manager"
+      name: "Lynn Landis"
+      person_id: "70447"
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "casting"
+      name: "Richard Shulman"
+      person_id: "93146"
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
@@ -388,6 +403,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Larry Bussard"
       person_id: "64660"
+    - role: "Casting"
+      name: "Rick Shulman"
+      person_id: "93357"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "Lynn Landis"
+      person_id: "70447"
+    - role: "General Press Representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
   orchestra:
     - instrument: "guitarist"
       performer: "David Serva"
@@ -686,29 +716,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Casting | Rick Shulman |
-| Company Manager | Lynn Landis |
 | Executive Producer | Manny Kladitis |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Dennis Crowley |
 | Producer | The Mitch Leigh Company |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Richard Shulman |
-| company manager | Lynn Landis |
 | executive producer | Manny Kladitis |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Dennis Crowley |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant Stage Manager | Larry Bussard |
+| Casting | Rick Shulman |
+| Company Manager | Lynn Landis |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Dennis Crowley |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Betsy Nicholson |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Larry Bussard |
+| casting | Richard Shulman |
+| company manager | Lynn Landis |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Dennis Crowley |
 | production stage manager | Patrick Horrigan |
 | stage manager | Betsy Nicholson |
 

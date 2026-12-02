@@ -242,18 +242,54 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "stage manager"
       name: "Greta Minsky"
       person_id: "42049"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "production stage manager"
       name: "John Brigleb"
       person_id: "56967"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "company manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "John Brigleb"
       person_id: "56967"
     - role: "Stage Manager"
       name: "Greta Minsky"
       person_id: "42049"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Assistant General Manager"
+      name: "Laura Green"
+      person_id: "64914"
+    - role: "Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Neil Turton"
+      person_id: "84172"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -642,26 +678,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Neil Turton, Serino Coyne |
-| Assistant General Manager | Laura Green |
-| Casting | Jay Binder |
-| Company Manager | Sammy Ledbetter |
-| General Manager | Leonard Soloway |
-| Press Representative | Bill Evans &amp; Associates |
 | Producer | Emanuel Azenberg |
-| advertising | Inc. Serino Coyne |
-| casting | Jay Binder |
-| company manager | Sammy Ledbetter |
-| general manager | Leonard Soloway |
-| press representative | Bill Evans +Associates |
 | producer | Emanuel Azenberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Neil Turton, Serino Coyne |
+| Assistant General Manager | Laura Green |
+| Casting | Jay Binder |
+| Company Manager | Sammy Ledbetter |
+| General Manager | Leonard Soloway |
+| Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | John Brigleb |
 | Stage Manager | Greta Minsky |
+| advertising | Inc. Serino Coyne |
+| casting | Jay Binder |
+| company manager | Sammy Ledbetter |
+| general manager | Leonard Soloway |
+| press representative | Bill Evans +Associates |
 | production stage manager | John Brigleb |
 | stage manager | Greta Minsky |
 

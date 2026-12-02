@@ -255,6 +255,18 @@ people:
     - role: "Stage Manager"
       name: "Norman Shelly"
       person_id: "85494"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
+    - role: "Press Representative"
+      name: "Mae S. Hong"
+      person_id: "pbp-maeshong"
+    - role: "Press Representative"
+      name: "Lawrence Belling"
+      person_id: "pbp-lawrencebelling"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -404,7 +416,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lawrence Belling, Mae S. Hong, Merle Debuskey, Violet Welles |
 | Producer | Herschel Bernardi, Jeanne Otto, Philip Rose |
 | producer | Philip Rose |
 
@@ -412,6 +423,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lawrence Belling, Mae S. Hong, Merle Debuskey, Violet Welles |
 | Production Stage Manager | Leonard Auerbach |
 | Stage Manager | Norman Shelly |
 | production stage manager | Leonard Auerbach |

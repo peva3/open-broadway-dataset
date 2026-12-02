@@ -101,12 +101,30 @@ people:
       name: "Cheryl Crawford"
       person_id: "17495"
   crew:
+    - role: "company manager"
+      name: "Ben A Boyer"
+      person_id: "9126"
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "assistant stage manager"
       name: "Douglas McLean"
       person_id: "25713"
     - role: "stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "general manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
+    - role: "General Manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
+    - role: "Company Manager"
+      name: "Ben A Boyer"
+      person_id: "9126"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -264,20 +282,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Ben A Boyer |
-| General Manager | Samuel H Schwartz |
-| Press Representative | Ben Washer |
 | Producer | Cheryl Crawford |
-| company manager | Ben A Boyer |
-| general manager | Samuel H Schwartz |
-| press representative | Ben Washer |
 | producer | Cheryl Crawford |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ben A Boyer |
+| General Manager | Samuel H Schwartz |
+| Press Representative | Ben Washer |
 | assistant stage manager | Douglas McLean |
+| company manager | Ben A Boyer |
+| general manager | Samuel H Schwartz |
+| press representative | Ben Washer |
 | stage manager | Paul A Foley |
 
 ## Orchestra

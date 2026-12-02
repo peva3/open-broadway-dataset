@@ -148,6 +148,12 @@ people:
     - role: "stage manager"
       name: "Frank Coletti"
       person_id: "35308"
+    - role: "company manager"
+      name: "Irving Schneider"
+      person_id: "48802"
+    - role: "press representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
     - role: "Stage Manager"
       name: "Frank Coletti"
       person_id: "35308"
@@ -157,6 +163,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ed Andrews"
       person_id: "pbp-edandrews"
+    - role: "Company Manager"
+      name: "Irving Schneider"
+      person_id: "48802"
+    - role: "Press Representative"
+      name: "John Peter Toohey"
+      person_id: "58333"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -314,11 +326,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Irving Schneider |
-| Press Representative | John Peter Toohey |
 | Producer | Sam H Harris |
-| company manager | Irving Schneider |
-| press representative | John Peter Toohey |
 | producer | Sam H Harris |
 
 ## Stage Crew
@@ -326,8 +334,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Dane Clark, Ed Andrews |
+| Company Manager | Irving Schneider |
+| Press Representative | John Peter Toohey |
 | Stage Manager | Frank Coletti |
 | assistant stage manager | Bernard Zanville |
+| company manager | Irving Schneider |
+| press representative | John Peter Toohey |
 | stage manager | Frank Coletti |
 
 ## Orchestra

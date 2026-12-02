@@ -532,12 +532,30 @@ people:
       name: "Lee Shubert"
       person_id: "65730"
   crew:
+    - role: "press representative"
+      name: "C P Greneker"
+      person_id: "13812"
+    - role: "company manager"
+      name: "Edward J Scanlon"
+      person_id: "28012"
+    - role: "associate press representative"
+      name: "Howard Newman"
+      person_id: "47494"
     - role: "stage manager"
       name: "Walter Johnson"
       person_id: "109141"
     - role: "Stage Manager"
       name: "Walter Johnson"
       person_id: "109141"
+    - role: "Company Manager"
+      name: "Edward Scanlon"
+      person_id: "28274"
+    - role: "Press Representative"
+      name: "Claude Greneker"
+      person_id: "pbp-claudegreneker"
+    - role: "Associate Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -738,20 +756,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Howard Newman |
-| Company Manager | Edward Scanlon |
-| Press Representative | Claude Greneker |
 | Producer | JJ Shubert, Lee Shubert |
-| associate press representative | Howard Newman |
-| company manager | Edward J Scanlon |
-| press representative | C P Greneker |
 | producer | Messrs Shubert |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Howard Newman |
+| Company Manager | Edward Scanlon |
+| Press Representative | Claude Greneker |
 | Stage Manager | Walter Johnson |
+| associate press representative | Howard Newman |
+| company manager | Edward J Scanlon |
+| press representative | C P Greneker |
 | stage manager | Walter Johnson |
 
 ## Orchestra

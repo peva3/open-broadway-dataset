@@ -546,15 +546,30 @@ people:
       name: "Richard Chwatt"
       person_id: "92598"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
     - role: "assistant stage manager"
       name: "Ed Fitzgerald"
       person_id: "26559"
     - role: "stage manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "general press representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
     - role: "production stage manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "company manager"
+      name: "Mark A Schweppe"
+      person_id: "74551"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Joe Lorden"
       person_id: "56387"
@@ -564,6 +579,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ed Fitzgerald"
       person_id: "26559"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Mark A Schweppe"
+      person_id: "74551"
+    - role: "General Press Representative"
+      name: "Jacksina and Freedman"
+      person_id: "50842"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -965,19 +998,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Mark Beigelman, Richard Chwatt |
-| Casting | Barry Moss, Julie Hughes |
-| Company Manager | Mark A Schweppe |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Jacksina and Freedman |
 | Producer | Evelyn Barron, Harvey J. Klaris, Michel Stuart, Stanley White |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Richard Chwatt |
-| casting | Barry Moss |
-| company manager | Mark A Schweppe |
-| general manager | Inc. Theatre Now |
-| general press representative | Jacksina and Freedman |
 | producer | Stanley White |
 | producer (in association with) | Michael Kleinman Productions |
 
@@ -985,10 +1008,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Ed Fitzgerald |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Mark A Schweppe |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Jacksina and Freedman |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Ed Fitzgerald |
+| casting | Barry Moss |
+| company manager | Mark A Schweppe |
+| general manager | Inc. Theatre Now |
+| general press representative | Jacksina and Freedman |
 | production stage manager | Joe Lorden |
 | stage manager | Jack Gianino |
 

@@ -76,6 +76,15 @@ people:
       name: "Roy A Somlyo"
       person_id: "96474"
   crew:
+    - role: "press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Jodi Moss"
+      person_id: "56193"
     - role: "stage manager"
       name: "Keith Waggoner"
       person_id: "63032"
@@ -88,6 +97,15 @@ people:
     - role: "Stage Manager"
       name: "Keith Waggoner"
       person_id: "63032"
+    - role: "Company Manager"
+      name: "Jodi Moss"
+      person_id: "56193"
+    - role: "Press Representative"
+      name: "Michael Alpert Public Relations"
+      person_id: "pbp-michaelalpertpublicrelations"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -228,13 +246,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Company Manager | Jodi Moss |
-| Press Representative | Michael Alpert Public Relations |
 | Producer | Roy A Somlyo |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Jodi Moss |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Roy A Somlyo |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -242,8 +254,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Jodi Moss |
+| Press Representative | Michael Alpert Public Relations |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Keith Waggoner |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Jodi Moss |
+| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Thomas A Kelly |
 | stage manager | Keith Waggoner |
 

@@ -465,12 +465,27 @@ people:
       name: "Bruce W Stark"
       person_id: "13259"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "production stage manager"
       name: "Frank Rembach"
       person_id: "35891"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "assistant stage manager"
       name: "Pascual Vaquer"
       person_id: "86756"
+    - role: "company manager"
+      name: "Peter Neufeld"
+      person_id: "89354"
     - role: "stage manager"
       name: "Tom Porter"
       person_id: "105566"
@@ -486,6 +501,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Pascual Vaquer"
       person_id: "86756"
+    - role: "General Manager"
+      name: "Allentuck Azenberg, and Wolsk"
+      person_id: "pbp-allentuckazenbergandwolsk"
+    - role: "Company Manager"
+      name: "Peter Neufeld"
+      person_id: "89354"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -747,17 +780,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Company Manager | Peter Neufeld |
-| General Manager | Allentuck Azenberg, and Wolsk |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | David Powers |
 | Producer | Bruce W Stark |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Peter Neufeld |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Lee Solters |
-| press representative | David Powers |
 | producer | Bruce W Stark |
 | producer (in association with) | Joseph H Shoctor |
 
@@ -765,10 +788,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Pascual Vaquer, Simm Landres |
+| Company Manager | Peter Neufeld |
+| General Manager | Allentuck Azenberg, and Wolsk |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
 | Production Stage Manager | Frank Rembach |
 | Stage Manager | Tom Porter |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Pascual Vaquer |
+| company manager | Peter Neufeld |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Lee Solters |
+| press representative | David Powers |
 | production stage manager | Frank Rembach |
 | stage manager | Tom Porter |
 

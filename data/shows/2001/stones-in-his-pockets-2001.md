@@ -154,12 +154,24 @@ people:
       name: "Michael Fuchs"
       person_id: "78679"
   crew:
+    - role: "general manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "David O'Brien"
       person_id: "22110"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "production manager"
       name: "Patrick Molony"
       person_id: "87236"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "assistant stage manager"
       name: "Tom Taylor"
       person_id: "105634"
@@ -172,6 +184,39 @@ people:
     - role: "Stage Manager"
       name: "Tom Taylor"
       person_id: "105634"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "Assistant Company Manager"
+      name: "Bryan A. Giansanti"
+      person_id: "pbp-bryanagiansanti"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Martine Sainvil"
+      person_id: "75400"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Bob Reilly"
+      person_id: "12125"
+    - role: "Company Manager"
+      name: "Sean Free"
+      person_id: "99131"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -572,32 +617,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Bryan A. Giansanti |
 | Associate Producer | Michael Fuchs |
-| Casting | Jay Binder |
-| Company Manager | Bob Reilly, Sean Free |
 | Executive Producer | David Bownes, Ginger Montel |
-| General Manager | Abbie M Strassler |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Jim Byk, Martine Sainvil |
 | Producer | Adam Kenwright, David Mirvish, Ed Mirvish, Emanuel Azenberg, Ira Pittelman, Pat Moylan, Paul Elliott, Triumph Entertainment Ltd. |
-| advertising | Inc. Serino Coyne |
 | associate producer | Michael Fuchs |
-| casting | Jay Binder |
 | executive producer | Ginger Montel |
-| general manager | Abbie M Strassler |
-| press representative | Boneau  Bryan Brown |
 | producer | Ira Pittelman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Bryan A. Giansanti |
+| Casting | Jay Binder |
+| Company Manager | Bob Reilly, Sean Free |
+| General Manager | Abbie M Strassler |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Jim Byk, Martine Sainvil |
 | Production Manager | Patrick Molony |
 | Production Stage Manager | David O'Brien |
 | Stage Manager | Tom Taylor |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Tom Taylor |
+| casting | Jay Binder |
+| general manager | Abbie M Strassler |
+| press representative | Boneau  Bryan Brown |
 | production manager | Patrick Molony |
 | production stage manager | David O'Brien |
 

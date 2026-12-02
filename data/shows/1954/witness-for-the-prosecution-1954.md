@@ -282,15 +282,39 @@ people:
     - role: "assistant stage manager"
       name: "Eugene Stuckmann"
       person_id: "32454"
+    - role: "general manager"
+      name: "George Banyai"
+      person_id: "38339"
     - role: "production stage manager"
       name: "John Effrat"
       person_id: "57372"
+    - role: "press representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
+    - role: "company manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
     - role: "Production Stage Manager"
       name: "John Effrat"
       person_id: "57372"
     - role: "Assistant Stage Manager"
       name: "Eugene Stuckmann"
       person_id: "32454"
+    - role: "General Manager"
+      name: "George Banyai"
+      person_id: "38339"
+    - role: "Company Manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -502,13 +526,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Samuel H Schwartz |
-| General Manager | George Banyai |
-| Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
 | Producer | Gilbert Miller, Peter Saunders |
-| company manager | Samuel H Schwartz |
-| general manager | George Banyai |
-| press representative | Peggy Phillips |
 | producer | Peter Saunders |
 
 ## Stage Crew
@@ -516,8 +534,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Eugene Stuckmann |
+| Company Manager | Samuel H Schwartz |
+| General Manager | George Banyai |
+| Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
 | Production Stage Manager | John Effrat |
 | assistant stage manager | Eugene Stuckmann |
+| company manager | Samuel H Schwartz |
+| general manager | George Banyai |
+| press representative | Peggy Phillips |
 | production stage manager | John Effrat |
 
 ## Orchestra

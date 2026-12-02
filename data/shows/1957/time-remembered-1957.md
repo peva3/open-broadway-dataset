@@ -263,9 +263,24 @@ people:
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "press assistant"
+      name: "Mae Lyons"
+      person_id: "71551"
+    - role: "company manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "press associate"
+      name: "Reginald Denenholz"
+      person_id: "92034"
     - role: "stage manager"
       name: "Robert Fitzsimmons"
       person_id: "94104"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "George Hamlin"
       person_id: "38860"
@@ -275,9 +290,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "E W Swackhamer"
       person_id: "26248"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Associate"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Associate"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Assistant"
+      name: "Mae Lyons"
+      person_id: "71551"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
+    - role: "Company Manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -573,17 +609,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Ben Rosenberg, Morton Gottlieb |
-| General Manager | Victor Samrock |
-| Press Assistant | Mae Lyons |
-| Press Associate | Reginald Denenholz, Walter Alford |
-| Press Representative | William Fields |
 | Producer | The Playwrights' Company |
-| company manager | Morton Gottlieb |
-| general manager | Victor Samrock |
-| press assistant | Mae Lyons |
-| press associate | Reginald Denenholz |
-| press representative | William Fields |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Milton Sperling |
 
@@ -592,9 +618,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | E W Swackhamer |
+| Company Manager | Ben Rosenberg, Morton Gottlieb |
+| General Manager | Victor Samrock |
+| Press Assistant | Mae Lyons |
+| Press Associate | Reginald Denenholz, Walter Alford |
+| Press Representative | William Fields |
 | Production Stage Manager | George Hamlin, James S Gelb |
 | Stage Manager | Robert Fitzsimmons |
 | assistant stage manager | E W Swackhamer |
+| company manager | Morton Gottlieb |
+| general manager | Victor Samrock |
+| press assistant | Mae Lyons |
+| press associate | Reginald Denenholz |
+| press representative | William Fields |
 | production stage manager | James Gelb |
 | stage manager | Robert Fitzsimmons |
 

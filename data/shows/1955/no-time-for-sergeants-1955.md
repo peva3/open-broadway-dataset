@@ -374,12 +374,21 @@ people:
     - role: "production stage manager"
       name: "Edward Padula"
       person_id: "28192"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "press representative"
+      name: "Jay Russell"
+      person_id: "53347"
     - role: "stage manager"
       name: "Jules Racine"
       person_id: "60884"
     - role: "assistant stage manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "general manager"
+      name: "Robert Rapport"
+      person_id: "94706"
     - role: "Production Stage Manager"
       name: "Edward Padula"
       person_id: "28192"
@@ -395,6 +404,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "General Manager"
+      name: "Robert Rapport"
+      person_id: "94706"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "Jay Russell"
+      person_id: "53347"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Assistant Stage Manager"
       name: "Elwood Smith"
       person_id: "30506"
@@ -625,13 +649,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
-| General Manager | Robert Rapport |
-| Press Representative | Jay Russell, Lewis Harmon, Sol Jacobson |
 | Producer | Maurice Evans |
-| advertising | Fred Golden |
-| general manager | Robert Rapport |
-| press representative | Jay Russell |
 | producer | Maurice Evans |
 | producer (in association with) | Emmett Rogers |
 
@@ -639,10 +657,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Cecil Rutherford, Elwood Smith, Michael Thoma, Rex Everhart |
+| General Manager | Robert Rapport |
+| Press Representative | Jay Russell, Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Edward Padula |
 | Stage Manager | Jules Racine |
+| advertising | Fred Golden |
 | assistant stage manager | Michael Thoma |
+| general manager | Robert Rapport |
+| press representative | Jay Russell |
 | production stage manager | Edward Padula |
 | stage manager | Jules Racine |
 

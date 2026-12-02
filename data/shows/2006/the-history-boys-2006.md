@@ -385,15 +385,36 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
     - role: "associate production manager (uk)"
       name: "Andy Ward"
       person_id: "4916"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Charlie Underhill"
       person_id: "17244"
+    - role: "company manager"
+      name: "Gregg Arst"
+      person_id: "41927"
+    - role: "press associate"
+      name: "Juliana Hannett"
+      person_id: "61120"
     - role: "production stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "casting (us)"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "casting (uk)"
+      name: "Toby Whale"
+      person_id: "105202"
     - role: "U.K. Associate Production Manager"
       name: "Andy Ward"
       person_id: "4916"
@@ -403,6 +424,36 @@ people:
     - role: "Stage Manager"
       name: "Charles Underhill"
       person_id: "17069"
+    - role: "U.K. Casting"
+      name: "Toby Whale"
+      person_id: "105202"
+    - role: "U.S. Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Company Manager"
+      name: "Gregg Arst"
+      person_id: "41927"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Assistant"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Stage Manager"
       name: "David M Beris"
       person_id: "22014"
@@ -1073,23 +1124,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Gregg Arst |
-| General Press Representative | Aperture Public Relations |
-| Marketing | HHC Marketing |
 | Original Producer | National Theatre |
-| Press Assistant | Matt Ross |
-| Press Representative | Adrian Bryan Brown, Jim Byk, Juliana Hannett |
 | Producer | Bob Boyett, Debra Black, Dede Harris, Eric Falkenstein, JAM Theatricals, Jon Avnet, Judith Resnick, Morton Swinsky, Ostar Productions, Ralph Guild, Roger Berlind, Roy Furman, Scott Rudin, Stephanie P McClelland |
-| U.K. Casting | Toby Whale |
-| U.S. Casting | The TRC Company |
-| advertising | Inc. Spotco |
-| casting (uk) | Toby Whale |
-| casting (us) | Tara Rubin Casting |
-| company manager | Gregg Arst |
-| general manager | Ltd. 101 Productions |
-| press associate | Juliana Hannett |
-| press representative | Boneau  Bryan Brown |
 | producer | JAM Theatricals |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1097,10 +1133,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Gregg Arst |
+| General Press Representative | Aperture Public Relations |
+| Marketing | HHC Marketing |
+| Press Assistant | Matt Ross |
+| Press Representative | Adrian Bryan Brown, Jim Byk, Juliana Hannett |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Charles Underhill, David M Beris |
 | U.K. Associate Production Manager | Andy Ward |
+| U.K. Casting | Toby Whale |
+| U.S. Casting | The TRC Company |
+| advertising | Inc. Spotco |
 | associate production manager (uk) | Andy Ward |
+| casting (uk) | Toby Whale |
+| casting (us) | Tara Rubin Casting |
+| company manager | Gregg Arst |
+| general manager | Ltd. 101 Productions |
+| press associate | Juliana Hannett |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Michael J Passaro |
 | stage manager | Charlie Underhill |
 

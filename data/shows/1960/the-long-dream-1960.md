@@ -293,6 +293,9 @@ people:
       name: "Joel Schenker"
       person_id: "56611"
   crew:
+    - role: "press representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
     - role: "stage manager"
       name: "James E Wall"
       person_id: "51458"
@@ -308,6 +311,18 @@ people:
     - role: "Stage Manager"
       name: "Walter Mason"
       person_id: "109194"
+    - role: "General Manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Tony Geiss"
+      person_id: "105893"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -482,10 +497,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Arthur Waxman |
-| Press Representative | Arthur Cantor, Tony Geiss, Violet Welles |
 | Producer | Cheryl Crawford, Joel Schenker |
-| press representative | Arthur Cantor |
 | producer | Joel W Schenker |
 | producer (in association with) | Inc. October Productions |
 
@@ -493,8 +505,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Arthur Waxman |
+| Press Representative | Arthur Cantor, Tony Geiss, Violet Welles |
 | Production Stage Manager | Robert Downing |
 | Stage Manager | James E Wall, Walter Mason |
+| press representative | Arthur Cantor |
 | production stage manager | Robert Downing |
 | stage manager | James E Wall |
 

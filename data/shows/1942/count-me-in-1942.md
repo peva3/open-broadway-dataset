@@ -867,9 +867,18 @@ people:
       name: "W Horace Schmidlapp"
       person_id: "108480"
   crew:
+    - role: "general press representative"
+      name: "C P Greneker"
+      person_id: "13812"
     - role: "assistant stage manager"
       name: "Dave Weinstein"
       person_id: "21458"
+    - role: "company manager"
+      name: "Frank L Smith"
+      person_id: "35652"
+    - role: "associate press representative"
+      name: "Howard Newman"
+      person_id: "47494"
     - role: "Stage Manager"
       name: "Archie Thomson"
       person_id: "6488"
@@ -879,6 +888,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Arnold Saint Subber"
       person_id: "6740"
+    - role: "Company Manager"
+      name: "Frank L Smith"
+      person_id: "35652"
+    - role: "General Press Representative"
+      name: "Claude Greneker"
+      person_id: "pbp-claudegreneker"
+    - role: "Associate Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1120,13 +1138,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Howard Newman |
-| Company Manager | Frank L Smith |
-| General Press Representative | Claude Greneker |
 | Producer | Chic Johnson, Messrs Shubert, Ole Olsen, Richard W Krakauer, W Horace Schmidlapp |
-| associate press representative | Howard Newman |
-| company manager | Frank L Smith |
-| general press representative | C P Greneker |
 | producer | W Horace Schmidlapp |
 
 ## Stage Crew
@@ -1134,8 +1146,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Arnold Saint Subber, Dave Weinstein |
+| Associate Press Representative | Howard Newman |
+| Company Manager | Frank L Smith |
+| General Press Representative | Claude Greneker |
 | Stage Manager | Archie Thomson |
 | assistant stage manager | Dave Weinstein |
+| associate press representative | Howard Newman |
+| company manager | Frank L Smith |
+| general press representative | C P Greneker |
 
 ## Orchestra
 

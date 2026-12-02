@@ -147,6 +147,9 @@ people:
       name: "John C Wilson"
       person_id: "57054"
   crew:
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "stage manager"
       name: "Peter Pell"
       person_id: "89377"
@@ -156,6 +159,18 @@ people:
     - role: "Stage Manager"
       name: "Madison Myers"
       person_id: "pbp-madisonmyers"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -318,10 +333,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | C Edwin Knill |
-| Press Representative | Lila Glaser King, Martin Shwartz, Richard Maney |
 | Producer | John C Wilson |
-| press representative | Martin Shwartz |
 | producer | John C Wilson |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -329,7 +341,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | C Edwin Knill |
+| Press Representative | Lila Glaser King, Martin Shwartz, Richard Maney |
 | Stage Manager | Madison Myers, Peter Pell |
+| press representative | Martin Shwartz |
 | stage manager | Peter Pell |
 
 ## Orchestra

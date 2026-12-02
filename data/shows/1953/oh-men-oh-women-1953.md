@@ -125,15 +125,27 @@ people:
       name: "Cheryl Crawford"
       person_id: "17495"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "assistant stage manager"
       name: "Joseph Sullivan"
       person_id: "60047"
+    - role: "general manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
     - role: "Stage Manager"
       name: "Al West"
       person_id: "pbp-alwest"
     - role: "Assistant Stage Manager"
       name: "Joseph Sullivan"
       person_id: "60047"
+    - role: "General Manager"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -272,11 +284,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Samuel H Schwartz |
-| Press Representative | Ben Washer |
 | Producer | Cheryl Crawford |
-| general manager | Samuel H Schwartz |
-| press representative | Ben Washer |
 | producer | Cheryl Crawford |
 | producer (in association with) | Anderson Lawler |
 
@@ -285,8 +293,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Joseph Sullivan |
+| General Manager | Samuel H Schwartz |
+| Press Representative | Ben Washer |
 | Stage Manager | Al West |
 | assistant stage manager | Joseph Sullivan |
+| general manager | Samuel H Schwartz |
+| press representative | Ben Washer |
 
 ## Orchestra
 

@@ -1675,15 +1675,42 @@ people:
       name: "Martin McCallum"
       person_id: "75315"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "associate general manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "associate company manager"
+      name: "Beth Riedmann"
+      person_id: "10337"
     - role: "stage manager"
       name: "Brent Peterson"
       person_id: "12763"
     - role: "1st assistant stage manager"
       name: "Bryan Landrine"
       person_id: "13303"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "press associate"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "press representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "company manager"
+      name: "Robert Nolan"
+      person_id: "94600"
     - role: "production stage manager"
       name: "Sam Stickler"
       person_id: "98209"
+    - role: "general press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Technical Production Manager"
       name: "John H. Paull, III"
       person_id: "pbp-johnhpaulliii"
@@ -1696,6 +1723,54 @@ people:
     - role: "Stage Manager"
       name: "Fred Hanson"
       person_id: "36433"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "Casting Associate"
+      name: "Andrew M. Zerman"
+      person_id: "pbp-andrewmzerman"
+    - role: "Casting Assistant"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "Associate General Manager"
+      name: "Barbara Seinfeld"
+      person_id: "8384"
+    - role: "Assistant to the General Manager"
+      name: "Thom Mitchell"
+      person_id: "104311"
+    - role: "Company Manager"
+      name: "Gordon G Forbes"
+      person_id: "41279"
+    - role: "Assistant Company Manager"
+      name: "Beth Riedmann"
+      person_id: "10337"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "General Press Representative"
+      name: "Anne S. Abrams"
+      person_id: "pbp-annesabrams"
+    - role: "Press Associate"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Press Associate"
+      name: "Bert Fink"
+      person_id: "9850"
+    - role: "Press Associate"
+      name: "Merle Frimark"
+      person_id: "pbp-merlefrimark"
+    - role: "Press Associate"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Advertising and Logo Design"
+      name: "Dewynters, Limited"
+      person_id: "pbp-dewynterslimited"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
     - role: "Production Stage Manager"
       name: "Marybeth Abel"
       person_id: "76381"
@@ -1711,6 +1786,21 @@ people:
     - role: "1st Assistant Stage Manager"
       name: "Bryan Landrine"
       person_id: "13303"
+    - role: "Associate General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Company Manager"
+      name: "Robert Nolan"
+      person_id: "94600"
+    - role: "Press Assistant"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
   orchestra:
     - instrument: "bass"
       performer: "Brian Hamm"
@@ -8494,33 +8584,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Advertising and Logo Design | Dewynters, Limited |
-| Assistant Company Manager | Beth Riedmann |
-| Assistant to the General Manager | Thom Mitchell |
-| Associate General Manager | Allan Williams, Barbara Seinfeld |
 | Associate Producer | Martin McCallum |
-| Casting | Johnson Liff Associates |
-| Casting Assistant | The TRC Company |
-| Casting Associate | Andrew M. Zerman |
-| Company Manager | Gordon G Forbes, Robert Nolan |
 | Executive Producer | Martin McCallum, Richard Jay Alexander |
-| General Manager | Alan Wasser |
-| General Press Representative | Anne S. Abrams, Fred Nathan &amp; Associates, The Publicity Office |
-| Press Assistant | Dennis Crowley |
-| Press Associate | Bert Fink, Dennis Crowley, Marc Thibodeau, Merle Frimark |
-| Press Representative | Michael S Borowski |
 | Producer | Cameron Mackintosh |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| associate company manager | Beth Riedmann |
-| associate general manager | Allan Williams |
-| casting | Johnson Liff Associates |
-| company manager | Robert Nolan |
 | executive producer | Martin McCallum |
-| general manager | Alan Wasser |
-| general press representative | The Publicity Office |
-| press associate | Marc Thibodeau |
-| press representative | Michael S Borowski |
 | producer | Cameron Mackintosh |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -8530,9 +8597,32 @@ No guest appearances recorded.
 | --- | --- |
 | 1st Assistant Stage Manager | Bryan Landrine |
 | 1st assistant stage manager | Bryan Landrine |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising and Logo Design | Dewynters, Limited |
+| Assistant Company Manager | Beth Riedmann |
+| Assistant to the General Manager | Thom Mitchell |
+| Associate General Manager | Allan Williams, Barbara Seinfeld |
+| Casting | Johnson Liff Associates |
+| Casting Assistant | The TRC Company |
+| Casting Associate | Andrew M. Zerman |
+| Company Manager | Gordon G Forbes, Robert Nolan |
+| General Manager | Alan Wasser |
+| General Press Representative | Anne S. Abrams, Fred Nathan &amp; Associates, The Publicity Office |
+| Press Assistant | Dennis Crowley |
+| Press Associate | Bert Fink, Dennis Crowley, Marc Thibodeau, Merle Frimark |
+| Press Representative | Michael S Borowski |
 | Production Stage Manager | Gregg N Kirsopp, Marybeth Abel, Sam Stickler |
 | Stage Manager | Brent Peterson, Fred Hanson, Jim Athens, Mitchell Lemsky |
 | Technical Production Manager | John H. Paull, III |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| associate company manager | Beth Riedmann |
+| associate general manager | Allan Williams |
+| casting | Johnson Liff Associates |
+| company manager | Robert Nolan |
+| general manager | Alan Wasser |
+| general press representative | The Publicity Office |
+| press associate | Marc Thibodeau |
+| press representative | Michael S Borowski |
 | production stage manager | Sam Stickler |
 | stage manager | Brent Peterson |
 

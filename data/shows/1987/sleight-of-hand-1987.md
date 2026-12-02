@@ -152,18 +152,48 @@ people:
       name: "Douglas B Leeds"
       person_id: "25629"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Brent Peek Productions"
+      person_id: "12762"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "company manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
     - role: "stage manager"
       name: "R Nelson Barbee"
       person_id: "90726"
+    - role: "general press representative"
+      name: "Inc. Zarem"
+      person_id: "112526"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "Stage Manager"
       name: "R Nelson Barbee"
       person_id: "90726"
+    - role: "Casting"
+      name: "Simon &amp; Kumin Casting, Inc."
+      person_id: "pbp-simonampkumincastinginc"
+    - role: "General Manager"
+      name: "Brent Peek Productions"
+      person_id: "12762"
+    - role: "Company Manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
+    - role: "General Press Representative"
+      name: "Zarem Inc."
+      person_id: "pbp-zareminc"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -326,19 +356,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | Alison Clarkson, Douglas B Leeds |
-| Casting | Simon &amp; Kumin Casting, Inc. |
-| Company Manager | Marshall B Purdy |
-| General Manager | Brent Peek Productions |
-| General Press Representative | Zarem Inc. |
 | Producer | Suzanne J Schwartz |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Douglas B Leeds |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Marshall B Purdy |
-| general manager | Brent Peek Productions |
-| general press representative | Inc. Zarem |
 | producer | Suzanne J Schwartz |
 | producer (in association with) | Jennifer Manocherian |
 
@@ -346,8 +366,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | Marshall B Purdy |
+| General Manager | Brent Peek Productions |
+| General Press Representative | Zarem Inc. |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | R Nelson Barbee |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Marshall B Purdy |
+| general manager | Brent Peek Productions |
+| general press representative | Inc. Zarem |
 | production stage manager | Franklin Keysar |
 | stage manager | R Nelson Barbee |
 

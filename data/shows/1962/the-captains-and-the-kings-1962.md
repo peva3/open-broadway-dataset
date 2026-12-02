@@ -230,6 +230,9 @@ people:
       name: "Joel Schenker"
       person_id: "56611"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "production stage manager"
       name: "Bill Ross"
       person_id: "11259"
@@ -239,6 +242,12 @@ people:
     - role: "Stage Manager"
       name: "Loy Nilson"
       person_id: "69703"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -385,17 +394,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ben Kornzweig, Karl N Bernstein |
 | Producer | Joel Schenker, The Theatre Guild |
-| press representative | Ben Kornzweig |
 | producer (by arrangement with) | Joel W Schenker |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Kornzweig, Karl N Bernstein |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Loy Nilson |
+| press representative | Ben Kornzweig |
 | production stage manager | Bill Ross |
 
 ## Orchestra

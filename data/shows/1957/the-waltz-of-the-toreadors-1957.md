@@ -163,15 +163,30 @@ people:
       name: "Robert Whitehead"
       person_id: "94992"
   crew:
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "stage manager"
       name: "Chester Doherty"
       person_id: "17537"
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "company manager"
+      name: "Harold Kussell"
+      person_id: "43340"
     - role: "assistant stage manager"
       name: "Jonathan Anderson"
       person_id: "59090"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "general manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -181,6 +196,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Chester Doherty"
       person_id: "17537"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Company Manager"
+      name: "Harold Kusell"
+      person_id: "43339"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -435,27 +465,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Casting | Terry Fay |
-| Company Manager | Harold Kusell |
-| General Manager | Oscar E Olesen |
 | General Press Representative for The Producers Theatre | Barry Hyams |
-| Press Representative | Abner D Klipstein |
 | Producer | Robert Whitehead, The Producers Theatre |
-| advertising | Lawrence Weiner |
-| casting | Terry Fay |
-| company manager | Harold Kussell |
-| general manager | Oscar Olesen |
-| press representative | Abner D Klipstein |
 | producer | Robert Whitehead |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Chester Doherty, Jonathan Anderson |
+| Casting | Terry Fay |
+| Company Manager | Harold Kusell |
+| General Manager | Oscar E Olesen |
+| Press Representative | Abner D Klipstein |
 | Production Stage Manager | Frederic de Wilde |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Jonathan Anderson |
+| casting | Terry Fay |
+| company manager | Harold Kussell |
+| general manager | Oscar Olesen |
+| press representative | Abner D Klipstein |
 | production stage manager | Frederic de Wilde |
 | stage manager | Chester Doherty |
 

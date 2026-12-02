@@ -90,12 +90,30 @@ people:
       name: "Gustav Blum"
       person_id: "42246"
   crew:
+    - role: "press representative"
+      name: "Clarence Taylor"
+      person_id: "18657"
+    - role: "general manager"
+      name: "Henry B Forbes"
+      person_id: "45995"
+    - role: "business manager"
+      name: "Leon F Jensen"
+      person_id: "66203"
     - role: "stage manager"
       name: "Madeleine Galbraith"
       person_id: "71254"
     - role: "Stage Manager"
       name: "Madeleine Galbraith"
       person_id: "71254"
+    - role: "General Manager"
+      name: "Henry B Forbes"
+      person_id: "45995"
+    - role: "Business Manager"
+      name: "Leon F Jensen"
+      person_id: "66203"
+    - role: "Press Representative"
+      name: "Clarence Taylor"
+      person_id: "18657"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -236,19 +254,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Leon F Jensen |
-| General Manager | Henry B Forbes |
-| Press Representative | Clarence Taylor |
 | Producer | Gustav Blum |
-| business manager | Leon F Jensen |
-| general manager | Henry B Forbes |
-| press representative | Clarence Taylor |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Leon F Jensen |
+| General Manager | Henry B Forbes |
+| Press Representative | Clarence Taylor |
 | Stage Manager | Madeleine Galbraith |
+| business manager | Leon F Jensen |
+| general manager | Henry B Forbes |
+| press representative | Clarence Taylor |
 | stage manager | Madeleine Galbraith |
 
 ## Orchestra

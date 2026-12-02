@@ -66,9 +66,33 @@ people:
       name: "Creation Entertainment"
       person_id: "20023"
   crew:
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "associate company manager"
+      name: "Joanne Heyman"
+      person_id: "56126"
+    - role: "general manager"
+      name: "Nina Lannan"
+      person_id: "84947"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Kate Elliott"
       person_id: "62027"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "General Manager"
+      name: "Nina Lannan"
+      person_id: "84947"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -214,23 +238,23 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Creation Entertainment, Kate Elliott |
-| General Manager | Gatchell &amp; Neufeld, Ltd., Nina Lannan |
-| General Press Representative | Aperture Public Relations |
 | Producer | Timothy Childs |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Joanne Heyman |
 | associate producer | Creation Entertainment |
-| general manager | Nina Lannan |
-| general press representative | Boneau  Bryan Brown |
 | producer | Terri+and+Timothy Childs |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| General Manager | Gatchell &amp; Neufeld, Ltd., Nina Lannan |
+| General Press Representative | Aperture Public Relations |
 | Production Stage Manager | Kate Elliott |
+| advertising | Inc. Serino Coyne |
+| associate company manager | Joanne Heyman |
+| general manager | Nina Lannan |
+| general press representative | Boneau  Bryan Brown |
 
 ## Orchestra
 

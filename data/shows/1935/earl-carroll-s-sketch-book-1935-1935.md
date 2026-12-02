@@ -926,15 +926,27 @@ people:
       name: "Earl Carroll"
       person_id: "26358"
   crew:
+    - role: "press representative"
+      name: "Charles Bochert"
+      person_id: "15989"
     - role: "stage manager"
       name: "JH Welsh"
       person_id: "49922"
+    - role: "general manager"
+      name: "\"v\" John Carroll"
+      person_id: "57092"
     - role: "Stage Manager"
       name: "Jack Kelly"
       person_id: "50376"
     - role: "Stage Manager"
       name: "JH Welsh"
       person_id: "49922"
+    - role: "General Manager"
+      name: "John Carroll"
+      person_id: "57089"
+    - role: "Press Representative"
+      name: "Charles Bochert"
+      person_id: "15989"
   orchestra:
     - instrument: "Piano Player"
       performer: "Johnny Broderick"
@@ -1194,17 +1206,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | John Carroll |
-| Press Representative | Charles Bochert |
 | Producer | Earl Carroll |
-| general manager | "v" John Carroll |
-| press representative | Charles Bochert |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | John Carroll |
+| Press Representative | Charles Bochert |
 | Stage Manager | JH Welsh, Jack Kelly |
+| general manager | "v" John Carroll |
+| press representative | Charles Bochert |
 | stage manager | JH Welsh |
 
 ## Orchestra

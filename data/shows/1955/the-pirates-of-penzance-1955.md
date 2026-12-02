@@ -148,9 +148,18 @@ people:
       name: "D'Oyly Carte Opera Company"
       person_id: "pbp-doylycarteoperacompany"
   crew:
+    - role: "general manager"
+      name: "Frederic Lloyd"
+      person_id: "36814"
+    - role: "press representative"
+      name: "Gerald Goode"
+      person_id: "39879"
     - role: "stage manager"
       name: "Jerome Stephens"
       person_id: "54847"
+    - role: "company manager"
+      name: "Les Appleby"
+      person_id: "66594"
     - role: "Stage Manager"
       name: "Jerome Stephens"
       person_id: "54847"
@@ -160,6 +169,15 @@ people:
     - role: "Stage Manager"
       name: "Harry Haste"
       person_id: "pbp-harryhaste"
+    - role: "General Manager"
+      name: "Frederic Lloyd"
+      person_id: "36814"
+    - role: "Company Manager"
+      name: "Les Appleby"
+      person_id: "66594"
+    - role: "Press Representative"
+      name: "Gerald Goode"
+      person_id: "39879"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -305,19 +323,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Les Appleby |
-| General Manager | Frederic Lloyd |
-| Press Representative | Gerald Goode |
 | Producer | D'Oyly Carte Opera Company |
-| company manager | Les Appleby |
-| general manager | Frederic Lloyd |
-| press representative | Gerald Goode |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Les Appleby |
+| General Manager | Frederic Lloyd |
+| Press Representative | Gerald Goode |
 | Stage Manager | Harry Haste, Herbert Newby, Jerome Stephens |
+| company manager | Les Appleby |
+| general manager | Frederic Lloyd |
+| press representative | Gerald Goode |
 | stage manager | Jerome Stephens |
 
 ## Orchestra

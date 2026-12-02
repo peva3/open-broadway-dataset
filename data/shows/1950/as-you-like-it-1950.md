@@ -324,6 +324,9 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "company manager"
+      name: "Irving Cooper"
+      person_id: "48733"
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
@@ -336,6 +339,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Allen Collins"
       person_id: "3750"
+    - role: "Company Manager"
+      name: "Irving Cooper"
+      person_id: "48733"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -575,9 +581,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Irving Cooper |
 | Producer | The Theatre Guild |
-| company manager | Irving Cooper |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -585,8 +589,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Allen Collins |
+| Company Manager | Irving Cooper |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Richard Hepburn |
+| company manager | Irving Cooper |
 | stage manager | Karl Nielsen |
 
 ## Orchestra

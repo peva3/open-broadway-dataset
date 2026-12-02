@@ -412,18 +412,54 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "casting consultant"
+      name: "Lynn Kressel"
+      person_id: "70446"
+    - role: "circle in the square general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Production Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
     - role: "Stage Manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "Casting Consultant"
+      name: "Deborah Brown"
+      person_id: "22665"
+    - role: "Casting Consultant"
+      name: "Lynn Kressel"
+      person_id: "70446"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Circle In The Square Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra:
     - instrument: "Drums"
       performer: "Ted Sommer"
@@ -614,25 +650,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Casting Consultant | Deborah Brown, Lynn Kressel |
-| Circle In The Square Press Representative | Merle Debuskey |
-| Company Manager | William Conn |
-| Press Representative | David Roggensack, Susan L Schulman |
 | Producer | Circle in the Square |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting consultant | Lynn Kressel |
-| circle in the square general press representative | Merle Debuskey |
-| company manager | William Conn |
-| press representative | Susan L Schulman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Casting Consultant | Deborah Brown, Lynn Kressel |
+| Circle In The Square Press Representative | Merle Debuskey |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack, Susan L Schulman |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | James Bernardi |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting consultant | Lynn Kressel |
+| circle in the square general press representative | Merle Debuskey |
+| company manager | William Conn |
+| press representative | Susan L Schulman |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 

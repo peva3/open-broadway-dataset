@@ -216,9 +216,27 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "casting (uk consultant)"
+      name: "Anne McNulty"
+      person_id: "5872"
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "company manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "general manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "stage manager"
       name: "Thea Bradshaw Gillies"
       person_id: "103964"
@@ -231,6 +249,39 @@ people:
     - role: "Stage Manager"
       name: "Thea Bradshaw Scott"
       person_id: "103965"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "UK Casting Consultant"
+      name: "Anne McNulty"
+      person_id: "5872"
+    - role: "General Manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "Company Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -492,12 +543,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Debra Black, Neal Street Productions, Robert Fox, Roger Berlind, Scott Rudin, The Shubert Organization |
+| producer | Scott Rudin |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | SpotCo |
 | Casting | Daniel Swee |
 | Company Manager | Chris Morey |
 | General Manager | James Triner, Stuart Thompson |
 | Press Representative | Barlow Hartman, Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
-| Producer | Debra Black, Neal Street Productions, Robert Fox, Roger Berlind, Scott Rudin, The Shubert Organization |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | James Harker |
+| Stage Manager | Thea Bradshaw Scott |
 | UK Casting Consultant | Anne McNulty |
 | advertising | Inc. Spotco |
 | casting | Daniel Swee |
@@ -505,15 +565,6 @@ No music credits recorded.
 | company manager | Chris Morey |
 | general manager | James Triner |
 | press representative | Barlow Hartman Public Relations |
-| producer | Scott Rudin |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Manager | Aurora Productions |
-| Production Stage Manager | James Harker |
-| Stage Manager | Thea Bradshaw Scott |
 | production manager | Aurora Productions |
 | stage manager | Thea Bradshaw Gillies |
 

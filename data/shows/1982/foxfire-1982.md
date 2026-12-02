@@ -181,18 +181,51 @@ people:
       name: "Sam Crothers"
       person_id: "98065"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "general manager"
+      name: "Belbrook Management"
+      person_id: "9021"
+    - role: "general press representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "stage manager"
       name: "James M Arnemann"
       person_id: "51832"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "production stage manager"
       name: "Martha Knight"
       person_id: "75109"
+    - role: "company manager"
+      name: "Thomas Shovestull"
+      person_id: "104754"
     - role: "Production Stage Manager"
       name: "Martha Knight"
       person_id: "75109"
     - role: "Stage Manager"
       name: "James M Arnemann"
       person_id: "51832"
+    - role: "General Manager"
+      name: "Belbrook Management"
+      person_id: "9021"
+    - role: "Company Manager"
+      name: "Thomas Shovestull"
+      person_id: "104754"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
   orchestra:
     - instrument: "banjo"
       performer: "Marc Horowitz"
@@ -459,25 +492,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Don Josephson |
-| Company Manager | Thomas Shovestull |
-| General Manager | Belbrook Management |
-| General Press Representative | David Powers |
-| Press Representative | Leo Stern |
 | Producer | Mary Lea Johnson, Robert Lussier, Sam Crothers, Warner Theatre Productions, Inc. |
-| advertising | Ash  LeDonne |
-| company manager | Thomas Shovestull |
-| general manager | Belbrook Management |
-| general press representative | David Powers |
-| press representative | Leo Stern |
 | producer | Robert Lussier |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Don Josephson |
+| Company Manager | Thomas Shovestull |
+| General Manager | Belbrook Management |
+| General Press Representative | David Powers |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Martha Knight |
 | Stage Manager | James M Arnemann |
+| advertising | Ash  LeDonne |
+| company manager | Thomas Shovestull |
+| general manager | Belbrook Management |
+| general press representative | David Powers |
+| press representative | Leo Stern |
 | production stage manager | Martha Knight |
 | stage manager | James M Arnemann |
 

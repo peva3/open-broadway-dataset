@@ -260,12 +260,42 @@ people:
       name: "The Moscow Sovremennik Theatre Company"
       person_id: "pbp-themoscowsovremenniktheatrecompany"
   crew:
+    - role: "general manager"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "press representative"
+      name: "Keith Sherman +Associates"
+      person_id: "63022"
     - role: "production stage manager"
       name: "Olga Sultanova"
       person_id: "85803"
     - role: "Production Stage Manager"
       name: "Olga Sultanova"
       person_id: "85803"
+    - role: "General Manager"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "General Press Representative"
+      name: "Keith Sherman &amp; Associates"
+      person_id: "pbp-keithshermanampassociates"
+    - role: "Press Representative"
+      name: "Keith Sherman"
+      person_id: "63021"
+    - role: "Press Representative"
+      name: "Kevin Rehac"
+      person_id: "pbp-kevinrehac"
+    - role: "Press Representative"
+      name: "Anna Suslovsky"
+      person_id: "pbp-annasuslovsky"
+    - role: "Press Representative"
+      name: "Amy Wigler"
+      person_id: "pbp-amywigler"
+    - role: "Press Representative"
+      name: "Jason Scott"
+      person_id: "pbp-jasonscott"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -437,13 +467,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Elizabeth I McCann, Roy Gabay |
-| General Press Representative | Keith Sherman &amp; Associates |
 | Original Producer | The Moscow Sovremennik Theatre Company |
-| Press Representative | Amy Wigler, Anna Suslovsky, Jason Scott, Keith Sherman, Kevin Rehac |
 | Producer | Moscow Arts Festival on Broadway under the patronage of the Mayor of Moscow, Yuri Luzhkov, The Russian-American Arts Foundation |
-| general manager | Elizabeth I McCann |
-| press representative | Keith Sherman +Associates |
 | producer | Rina Kovalyov |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -451,7 +476,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Elizabeth I McCann, Roy Gabay |
+| General Press Representative | Keith Sherman &amp; Associates |
+| Press Representative | Amy Wigler, Anna Suslovsky, Jason Scott, Keith Sherman, Kevin Rehac |
 | Production Stage Manager | Olga Sultanova |
+| general manager | Elizabeth I McCann |
+| press representative | Keith Sherman +Associates |
 | production stage manager | Olga Sultanova |
 
 ## Orchestra

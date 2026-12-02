@@ -720,15 +720,39 @@ people:
       name: "Larry Hirschhorn"
       person_id: "pbp-larryhirschhorn"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
     - role: "assistant stage manager"
       name: "Allison A Lee"
       person_id: "3856"
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "associate company manager"
+      name: "Chris D'Angelo"
+      person_id: "17691"
+    - role: "general press representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
     - role: "stage manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "interactive marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "company manager"
+      name: "Tracy Geltman"
+      person_id: "106071"
+    - role: "marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -738,6 +762,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Allison A Lee"
       person_id: "3856"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Company Manager"
+      name: "Sean Free"
+      person_id: "99131"
+    - role: "Associate Company Manager"
+      name: "Christopher D'Angelo"
+      person_id: "18053"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
+    - role: "Press Representative"
+      name: "Michael S Borowski"
+      person_id: "79137"
+    - role: "Press Representative"
+      name: "Matthew Fasano"
+      person_id: "pbp-matthewfasano"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
@@ -747,6 +807,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Zac Chandler"
       person_id: "pbp-zacchandler"
+    - role: "Company Manager"
+      name: "Tracy Geltman"
+      person_id: "106071"
+    - role: "Associate Company Manager"
+      name: "Christopher A. Recker"
+      person_id: "pbp-christopherarecker"
+    - role: "Associate Company Manager"
+      name: "Aaron Quintana"
+      person_id: "pbp-aaronquintana"
+    - role: "Associate Company Manager"
+      name: "Ashley Berman"
+      person_id: "7467"
   orchestra:
     - instrument: "cello"
       performer: "Allison Seidner"
@@ -1957,7 +2029,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Adam Zotovich, Decca Theatricals, Eva Price, Five Cent Productions, Gary Kaplan, JAM Theatricals, James L Nederlander, Jay and Cindy Gutterman, MEP, Mary Lu Roffe, Michael Leavitt, Morton Swinsky, Pittsburgh CLO, Roy Furman, Scott M. Delman, Stephanie P McClelland, Stephen and Mary Jo Schuler, Stuart Ditsky, Stuart Oken, Terry Allen Kramer, Tribe Theatricals, Vivek J. Tiwary, Weinstein Live Entertainment |
+| Producer, Tribe Theatricals | Carl Moellenberg, Jamie deRoy, Larry Hirschhorn, Wendy Federman |
+| producer | Decca Theatricals |
+| producer (by special arrangement with) | Elephant Eye Theatrical |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Serino Coyne |
+| Assistant Stage Manager | Allison A Lee, Zac Chandler |
 | Associate Company Manager | Aaron Quintana, Ashley Berman, Christopher A. Recker, Christopher D'Angelo |
 | Casting | Telsey + Company |
 | Company Manager | Sean Free, Tracy Geltman |
@@ -1966,9 +2048,11 @@ No guest appearances recorded.
 | Interactive Marketing | Situation Interactive |
 | Marketing | Type A Marketing |
 | Press Representative | Jeremy Shaffer, Marc Thibodeau, Matthew Fasano, Michael S Borowski |
-| Producer | Adam Zotovich, Decca Theatricals, Eva Price, Five Cent Productions, Gary Kaplan, JAM Theatricals, James L Nederlander, Jay and Cindy Gutterman, MEP, Mary Lu Roffe, Michael Leavitt, Morton Swinsky, Pittsburgh CLO, Roy Furman, Scott M. Delman, Stephanie P McClelland, Stephen and Mary Jo Schuler, Stuart Ditsky, Stuart Oken, Terry Allen Kramer, Tribe Theatricals, Vivek J. Tiwary, Weinstein Live Entertainment |
-| Producer, Tribe Theatricals | Carl Moellenberg, Jamie deRoy, Larry Hirschhorn, Wendy Federman |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Scott Taylor Rollison |
+| Stage Manager | Allison A Lee, Scott Taylor Rollison |
 | advertising | Inc. Serino Coyne |
+| assistant stage manager | Allison A Lee |
 | associate company manager | Chris D'Angelo |
 | casting | Telsey + Company |
 | company manager | Tracy Geltman |
@@ -1976,18 +2060,6 @@ No guest appearances recorded.
 | general press representative | Marc Thibodeau |
 | interactive marketing | Situation Interactive |
 | marketing | Type A Marketing |
-| producer | Decca Theatricals |
-| producer (by special arrangement with) | Elephant Eye Theatrical |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Allison A Lee, Zac Chandler |
-| Production Manager | Aurora Productions |
-| Production Stage Manager | Scott Taylor Rollison |
-| Stage Manager | Allison A Lee, Scott Taylor Rollison |
-| assistant stage manager | Allison A Lee |
 | production manager | Aurora Productions |
 | stage manager | Scott Taylor Rollison |
 

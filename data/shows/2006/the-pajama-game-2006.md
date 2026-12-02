@@ -503,12 +503,24 @@ people:
       name: "Scott Landis"
       person_id: "99011"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "David John O'Brien"
       person_id: "21889"
+    - role: "company manager"
+      name: "Denys Baker"
+      person_id: "23102"
     - role: "assistant stage manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "roundabout general manager"
+      name: "Sydney Beers"
+      person_id: "102516"
     - role: "Production Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
@@ -518,6 +530,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Shanna Marcus"
+      person_id: "pbp-shannamarcus"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra:
     - instrument: "cello"
       performer: "Beth Sturdevant"
@@ -1340,27 +1376,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Company Manager | Denys Baker |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jessica Johnson, Matt Polk, Shanna Marcus |
 | Producer | James Fuld Jr., Jeffrey Richards, Roundabout Theatre Company, Scott Landis |
-| Roundabout General Manager | Sydney Beers |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Denys Baker |
-| press representative | Boneau  Bryan Brown |
 | producer | James Fuld Jr. |
 | producer (by special arrangement with) | Jeffrey Richards |
-| roundabout general manager | Sydney Beers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
 | Assistant Stage Manager | Leslie C Lyter, Stephen R Gruse |
+| Company Manager | Denys Baker |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jessica Johnson, Matt Polk, Shanna Marcus |
 | Production Stage Manager | David O'Brien |
+| Roundabout General Manager | Sydney Beers |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Leslie C Lyter |
+| company manager | Denys Baker |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | David John O'Brien |
+| roundabout general manager | Sydney Beers |
 
 ## Orchestra
 

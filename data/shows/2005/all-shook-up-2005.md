@@ -706,15 +706,39 @@ people:
       name: "Phil Ciasullo Conard"
       person_id: "pbp-philciasulloconard"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "press representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
     - role: "assistant stage manager"
       name: "Chris Zaccardi"
       person_id: "17787"
+    - role: "press representation"
+      name: "Media"
+      person_id: "41223"
     - role: "production stage manager"
       name: "Lois Griffing"
       person_id: "68329"
+    - role: "associate company manager"
+      name: "Maria Mazza"
+      person_id: "73119"
+    - role: "company manager"
+      name: "Mark D Shacket"
+      person_id: "74606"
     - role: "stage manager"
       name: "Paul J Smith"
       person_id: "87714"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -730,6 +754,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Chris Zaccardi"
       person_id: "17787"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "Company Manager"
+      name: "Mark Shacket"
+      person_id: "pbp-markshacket"
+    - role: "General Press Representative"
+      name: "Barlow Hartman"
+      person_id: "pbp-barlowhartman"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Press Representative"
+      name: "Goodman Media"
+      person_id: "pbp-goodmanmedia"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "reeds"
       performer: "Andy Snitzer"
@@ -1331,24 +1388,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Greg Schaffert, Marcia Goldberg, Phil Ciasullo Conard |
-| Casting | Bernard Telsey |
-| Company Manager | Mark Shacket |
-| General Manager | Alan Wasser |
-| General Press Representative | Barlow Hartman |
-| Marketing | TMG - The Marketing Group |
-| Press Representative | Andy Snyder, Goodman Media, John Barlow, Michael Hartman, Wayne Wolfe |
 | Producer | Barney Rosenzweig, Bernie Kukoff, Bob Weinstein, Clear Channel Entertainment, Eric Falkenstein, FGRW Investments, Harbor Entertainment, Harvey Weinstein, Jean Cheever, Jonathan Pollard, Karen Jason, Margaret Cotter, Meri Krassner, Miramax Films, Nancy Nagel Gibbs, Nina Essman, Stanley F. Buchthal |
-| advertising | Inc. Spotco |
-| associate company manager | Maria Mazza |
 | associate producer | Greg Schaffert |
-| casting | Bernard Telsey |
-| company manager | Mark D Shacket |
-| general manager | Allan Williams |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representation | Media |
-| press representative | Barlow Hartman Public Relations |
 | producer | Harvey Weinstein |
 | producer (in association with) | Barney Rosenzweig |
 
@@ -1356,11 +1398,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Chris Zaccardi, Megan Schneid |
+| Casting | Bernard Telsey |
+| Company Manager | Mark Shacket |
+| General Manager | Alan Wasser |
+| General Press Representative | Barlow Hartman |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Andy Snyder, Goodman Media, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Lois Griffing |
 | Stage Manager | Paul J Smith |
+| advertising | Inc. Spotco |
 | assistant stage manager | Chris Zaccardi |
+| associate company manager | Maria Mazza |
+| casting | Bernard Telsey |
+| company manager | Mark D Shacket |
+| general manager | Allan Williams |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representation | Media |
+| press representative | Barlow Hartman Public Relations |
 | production stage manager | Lois Griffing |
 | stage manager | Paul J Smith |
 

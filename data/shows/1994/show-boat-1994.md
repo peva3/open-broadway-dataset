@@ -1173,12 +1173,33 @@ people:
       name: "Livent, Inc."
       person_id: "pbp-liventinc"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Andrew Fenton"
       person_id: "4696"
     - role: "stage manager"
       name: "Betsy Nicholson"
       person_id: "10400"
+    - role: "associate company manager"
+      name: "\"ii\" David Turner"
+      person_id: "22367"
+    - role: "general manager"
+      name: "Frank P Scardino"
+      person_id: "35829"
+    - role: "company manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "associate general manager"
+      name: "Judith Richardson"
+      person_id: "60726"
+    - role: "marketing consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "general press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
     - role: "production manager"
       name: "Peter W Lamb"
       person_id: "89463"
@@ -1200,6 +1221,45 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "Livent VP, Casting and Creative Development"
+      name: "Beth Russell"
+      person_id: "10340"
+    - role: "General Manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "Livent VP & General Manager of Production"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "Associate General Manager"
+      name: "Judith Richardson"
+      person_id: "60726"
+    - role: "Company Manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "Associate Company Manager"
+      name: "David Turner"
+      person_id: "22366"
+    - role: "Associate Company Manager"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "General Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Livent Press Representatives (Canada)"
+      name: "Norman Zagier"
+      person_id: "85530"
+    - role: "Livent Press Representatives (Canada)"
+      name: "Dennis Kucherawy"
+      person_id: "pbp-denniskucherawy"
+    - role: "Press Associate"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "LeDonne, Wilner &amp; Weiner, Inc."
+      person_id: "pbp-ledonnewilnerampweinerinc"
     - role: "Production Stage Manager"
       name: "Craig Jacobs"
       person_id: "19971"
@@ -2826,7 +2886,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Livent, Inc. |
+| producer | Inc. Livent |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Assistant Stage Manager | Andrew Fenton, Lisa Dawn Cave |
 | Associate Company Manager | David Turner, Ken Davenport |
 | Associate General Manager | Judith Richardson |
 | Company Manager | Jim Brandeberry |
@@ -2837,25 +2905,17 @@ No guest appearances recorded.
 | Livent VP, Casting and Creative Development | Beth Russell |
 | Marketing Consultant | Margery Singer |
 | Press Associate | Wayne Wolfe |
-| Producer | Livent, Inc. |
+| Production Manager | Peter W Lamb |
+| Production Stage Manager | Craig Jacobs, Randall Buck |
+| Stage Manager | Betsy Nicholson, Peter Wolf |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant stage manager | Andrew Fenton |
 | associate company manager | "ii" David Turner |
 | associate general manager | Judith Richardson |
 | company manager | Jim Brandeberry |
 | general manager | Frank P Scardino |
 | general press representative | Mary Bryant |
 | marketing consultant | Margery Singer |
-| producer | Inc. Livent |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Assistant Stage Manager | Andrew Fenton, Lisa Dawn Cave |
-| Production Manager | Peter W Lamb |
-| Production Stage Manager | Craig Jacobs, Randall Buck |
-| Stage Manager | Betsy Nicholson, Peter Wolf |
-| assistant stage manager | Andrew Fenton |
 | production manager | Peter W Lamb |
 | production stage manager | Randall Buck |
 | stage manager | Betsy Nicholson |

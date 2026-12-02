@@ -153,6 +153,9 @@ people:
     - role: "Stage Manager"
       name: "David Eliscu"
       person_id: "pbp-davideliscu"
+    - role: "General Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -286,7 +289,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | David Lipsky |
 | Producer | Delancey Prods |
 | producer | Delancey Prods |
 
@@ -294,6 +296,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | David Lipsky |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | David Eliscu |
 | production stage manager | Ben Janney |

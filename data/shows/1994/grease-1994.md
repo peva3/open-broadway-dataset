@@ -969,12 +969,30 @@ people:
       name: "Alecia Parker"
       person_id: "2406"
   crew:
+    - role: "national press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
     - role: "production stage manager"
       name: "Paul J Smith"
       person_id: "87714"
     - role: "stage manager"
       name: "Peter Wolf"
       person_id: "89484"
+    - role: "company manager"
+      name: "Scott A Moore"
+      person_id: "98924"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "associate general manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
     - role: "assistant stage manager"
       name: "Terrence J Witter"
       person_id: "103490"
@@ -987,6 +1005,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Scott Mohon"
       person_id: "pbp-scottmohon"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "Associate General Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Company Manager"
+      name: "Scott A Moore"
+      person_id: "98924"
+    - role: "National Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
     - role: "Production Stage Manager"
       name: "Paul J Smith"
       person_id: "87714"
@@ -1014,6 +1059,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "Company Manager"
+      name: "Diana L Fairbanks"
+      person_id: "23290"
   orchestra:
     - instrument: "guitar"
       performer: "Alan Cohen"
@@ -2524,24 +2572,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | Susan Sampliner |
 | Associate Producer | Alecia Parker |
-| Casting | Amy Schecter, Stuart Howard |
-| Company Manager | Diana L Fairbanks, Scott A Moore |
-| General Manager | Charlotte W Wilcox |
-| National Press Representative | The Pete Sanders Group |
 | Original Producer | Tommy Tune |
-| Press Associate | Glenna Freedman |
-| Press Representative | Pete Sanders |
 | Producer | Barry &amp; Fran Weissler, Jujamcyn Theaters |
-| advertising | Inc. Serino Coyne |
-| associate general manager | Susan Sampliner |
 | associate producer | Alecia Parker |
-| casting | Amy Schecter |
-| company manager | Scott A Moore |
-| general manager | Charlotte W Wilcox |
-| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Fran Weissler |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, TV Asahi |
 
@@ -2549,10 +2583,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Matthew Aaron Stern, Scott Mohon, Terrence J Witter |
+| Associate General Manager | Susan Sampliner |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Diana L Fairbanks, Scott A Moore |
+| General Manager | Charlotte W Wilcox |
+| National Press Representative | The Pete Sanders Group |
+| Press Associate | Glenna Freedman |
+| Press Representative | Pete Sanders |
 | Production Stage Manager | Craig Jacobs, Paul J Smith |
 | Stage Manager | Clifford Schwartz, Dale Kaufman, David Hyslop, Peter Wolf, Rick Steiger, Thomas A Bartlett, Valerie Lau Kee |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Terrence J Witter |
+| associate general manager | Susan Sampliner |
+| casting | Amy Schecter |
+| company manager | Scott A Moore |
+| general manager | Charlotte W Wilcox |
+| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Paul J Smith |
 | stage manager | Peter Wolf |
 

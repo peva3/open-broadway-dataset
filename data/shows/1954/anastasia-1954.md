@@ -181,12 +181,45 @@ people:
       name: "Elaine Perry"
       person_id: "28916"
   crew:
+    - role: "company manager"
+      name: "Albert H Rosen"
+      person_id: "2095"
+    - role: "national press representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "business manager"
+      name: "Edward Choate"
+      person_id: "27764"
     - role: "stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "associate press representative"
+      name: "Robert Ullman"
+      person_id: "94916"
+    - role: "press assistant"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Costumes for \"Anna\" and \"Dowager Empress\""
+      name: "Helene Pons"
+      person_id: "45824"
     - role: "Stage Manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "Business Manager"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Company Manager"
+      name: "Albert H Rosen"
+      person_id: "2095"
+    - role: "National Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Associate Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Press Assistant"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "Assistant Stage Manager"
       name: "George Cotton"
       person_id: "38545"
@@ -377,18 +410,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Press Representative | Bob Ullman |
-| Business Manager | Edward Choate |
-| Company Manager | Albert H Rosen |
-| Costumes for "Anna" and "Dowager Empress" | Helene Pons |
-| National Press Representative | Bill Doll |
-| Press Assistant | Seymour Krawitz |
 | Producer | Elaine Perry |
-| associate press representative | Robert Ullman |
-| business manager | Edward Choate |
-| company manager | Albert H Rosen |
-| national press representative | Bill Doll |
-| press assistant | Seymour Krawitz |
 | producer | Elaine Perry |
 
 ## Stage Crew
@@ -396,7 +418,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | George Cotton |
+| Associate Press Representative | Bob Ullman |
+| Business Manager | Edward Choate |
+| Company Manager | Albert H Rosen |
+| Costumes for "Anna" and "Dowager Empress" | Helene Pons |
+| National Press Representative | Bill Doll |
+| Press Assistant | Seymour Krawitz |
 | Stage Manager | John Drew Devereaux |
+| associate press representative | Robert Ullman |
+| business manager | Edward Choate |
+| company manager | Albert H Rosen |
+| national press representative | Bill Doll |
+| press assistant | Seymour Krawitz |
 | stage manager | John Drew Devereaux |
 
 ## Orchestra

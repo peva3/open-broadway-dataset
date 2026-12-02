@@ -659,15 +659,30 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "stage manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
     - role: "assistant stage manager"
       name: "Matthew Mundinger"
       person_id: "76742"
+    - role: "general manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
+    - role: "company manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -677,6 +692,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Company Manager"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Assistant Stage Manager"
       name: "John J Bonanni"
       person_id: "57788"
@@ -2163,27 +2193,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Johnson Liff Associates |
-| Company Manager | Susan Gustafson |
-| General Manager | Ralph Roseman |
-| General Press Representative | Bill Evans &amp; Associates |
 | Producer | Jujamcyn Theaters, Nick Vanoff, Roger Berlind, Suntory International Corporation, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| casting | Johnson Liff  Zerman |
-| company manager | Susan Gustafson |
-| general manager | Ralph Roseman |
-| general press representative | Bill Evans +Associates |
 | producer | Nick Vanoff |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Bruce A Hoover, John J Bonanni, Matthew T Mundinger |
+| Casting | Johnson Liff Associates |
+| Company Manager | Susan Gustafson |
+| General Manager | Ralph Roseman |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Brian Meister |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Matthew Mundinger |
+| casting | Johnson Liff  Zerman |
+| company manager | Susan Gustafson |
+| general manager | Ralph Roseman |
+| general press representative | Bill Evans +Associates |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Brian Meister |
 

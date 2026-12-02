@@ -356,12 +356,24 @@ people:
       name: "Arthur Cantor"
       person_id: "6901"
   crew:
+    - role: "company manager"
+      name: "Al Jones"
+      person_id: "1610"
     - role: "stage manager"
       name: "George Thorn"
       person_id: "39476"
+    - role: "press representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
     - role: "production stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "press assistant"
+      name: "Violet Welles"
+      person_id: "107733"
     - role: "Production Stage Manager"
       name: "Porter Van Zandt"
       person_id: "90351"
@@ -371,9 +383,27 @@ people:
     - role: "Stage Manager"
       name: "Ken Costigan"
       person_id: "63150"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Al Jones"
+      person_id: "1610"
+    - role: "Press Representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
+    - role: "Press Representative"
+      name: "Tony Geiss"
+      person_id: "105893"
+    - role: "Press Assistant"
+      name: "Violet Welles"
+      person_id: "107733"
     - role: "Stage Manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "Company Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -647,15 +677,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Al Jones, Ira Bernstein |
-| General Manager | Joseph Harris |
-| Press Assistant | Violet Welles |
-| Press Representative | Gertrude Kirschner, Tony Geiss |
 | Producer | Arthur Cantor, Fred Coe |
-| company manager | Al Jones |
-| general manager | Joseph Harris |
-| press assistant | Violet Welles |
-| press representative | Gertrude Kirschner |
 | producer | Fred Coe |
 | producer (in association with) | Inc. Carnegie Productions |
 
@@ -663,8 +685,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Al Jones, Ira Bernstein |
+| General Manager | Joseph Harris |
+| Press Assistant | Violet Welles |
+| Press Representative | Gertrude Kirschner, Tony Geiss |
 | Production Stage Manager | Porter Van Zandt |
 | Stage Manager | George Thorn, Ken Costigan, Tom Porter |
+| company manager | Al Jones |
+| general manager | Joseph Harris |
+| press assistant | Violet Welles |
+| press representative | Gertrude Kirschner |
 | production stage manager | Porter Van Zandt |
 | stage manager | George Thorn |
 

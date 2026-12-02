@@ -160,18 +160,51 @@ people:
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Carl Samrock"
+      person_id: "14373"
     - role: "production stage manager"
       name: "David Clive"
       person_id: "21622"
+    - role: "general manager"
+      name: "James Walsh"
+      person_id: "52272"
     - role: "stage manager"
       name: "Janyce Ann Wagner"
       person_id: "53047"
+    - role: "company manager"
+      name: "Ronald Bruguiere"
+      person_id: "95730"
     - role: "Production Stage Manager"
       name: "David Clive"
       person_id: "21622"
     - role: "Stage Manager"
       name: "Janyce Ann Wagner"
       person_id: "53047"
+    - role: "East Coast Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "West Coast Casting"
+      name: "Julie Von Zerneck"
+      person_id: "pbp-julievonzerneck"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Company Manager"
+      name: "Ronald Bruguiere"
+      person_id: "95730"
+    - role: "Press Representative"
+      name: "Michael Alpert Public Relations"
+      person_id: "pbp-michaelalpertpublicrelations"
+    - role: "Press Representative"
+      name: "Carl Samrock"
+      person_id: "14373"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -308,19 +341,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
 | Associate Producer | Pat Lang, Theatre Now, Inc. |
-| Company Manager | Ronald Bruguiere |
-| East Coast Casting | Johnson Liff Associates |
-| General Manager | James Walsh |
-| Press Representative | Carl Samrock, Michael Alpert Public Relations |
 | Producer | Frank Von Zerneck, Mike Wise |
-| West Coast Casting | Julie Von Zerneck |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Pat Lang |
-| company manager | Ronald Bruguiere |
-| general manager | James Walsh |
-| press representative | Carl Samrock |
 | producer | Frank Von Zerneck |
 | producer (by arrangement with) | Coretta Scott King |
 | producer (in association with) | Frankie Hewitt |
@@ -329,8 +352,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Ronald Bruguiere |
+| East Coast Casting | Johnson Liff Associates |
+| General Manager | James Walsh |
+| Press Representative | Carl Samrock, Michael Alpert Public Relations |
 | Production Stage Manager | David Clive |
 | Stage Manager | Janyce Ann Wagner |
+| West Coast Casting | Julie Von Zerneck |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Ronald Bruguiere |
+| general manager | James Walsh |
+| press representative | Carl Samrock |
 | production stage manager | David Clive |
 | stage manager | Janyce Ann Wagner |
 

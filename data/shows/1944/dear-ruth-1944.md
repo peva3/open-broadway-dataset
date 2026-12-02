@@ -174,6 +174,15 @@ people:
       name: "Bernard Hart"
       person_id: "9612"
   crew:
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "press representative"
+      name: "Mary Ward"
+      person_id: "76325"
     - role: "stage manager"
       name: "Paul Roberts"
       person_id: "87946"
@@ -186,6 +195,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sterling Mace"
       person_id: "101455"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Press Representative"
+      name: "Michel Mok"
+      person_id: "79358"
+    - role: "Press Representative"
+      name: "Mary Ward"
+      person_id: "76325"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -333,22 +354,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| General Manager | Al Goldin |
-| Press Representative | Mary Ward, Michel Mok |
 | Producer | Bernard Hart, Joseph M Hyman |
-| advertising | Lawrence Weiner |
-| general manager | Al Goldin |
-| press representative | Mary Ward |
 | producer | Joseph M Hyman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Sterling Mace |
+| General Manager | Al Goldin |
+| Press Representative | Mary Ward, Michel Mok |
 | Stage Manager | Paul Roberts |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Sterling Mace |
+| general manager | Al Goldin |
+| press representative | Mary Ward |
 | stage manager | Paul Roberts |
 
 ## Orchestra

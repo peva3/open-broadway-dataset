@@ -298,15 +298,33 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "advertising"
+      name: "Cathy Perry"
+      person_id: "15525"
+    - role: "general manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
     - role: "production stage manager"
       name: "Henry Velez"
       person_id: "46426"
     - role: "assistant stage manager"
       name: "Joel Simon"
       person_id: "56618"
+    - role: "company manager"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "casting consultant"
+      name: "Shirley Rich"
+      person_id: "99948"
     - role: "stage manager"
       name: "Steven Shaw"
       person_id: "101708"
+    - role: "press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
     - role: "Production Stage Manager"
       name: "Henry Velez"
       person_id: "46426"
@@ -316,6 +334,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joel Simon"
       person_id: "56618"
+    - role: "Casting Consultant"
+      name: "Shirley Rich"
+      person_id: "99948"
+    - role: "General Manager"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "Company Manager"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "Advertising"
+      name: "Cathy Perry"
+      person_id: "15525"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -593,29 +635,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Cathy Perry, Mike Mones, The Blaine Thompson Agency |
-| Casting Consultant | Shirley Rich |
-| Company Manager | Manny Kladitis |
-| General Manager | Eugene V Wolsk |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Susan L Schulman |
 | Producer | Lew Grade, Martin Starger, The Shubert Organization |
-| advertising | Cathy Perry |
-| casting consultant | Shirley Rich |
-| company manager | Manny Kladitis |
-| general manager | Eugene V Wolsk |
-| general press representative | Merle Debuskey |
-| press representative | Susan L Schulman |
 | producer | Martin Starger |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Cathy Perry, Mike Mones, The Blaine Thompson Agency |
 | Assistant Stage Manager | Joel Simon |
+| Casting Consultant | Shirley Rich |
+| Company Manager | Manny Kladitis |
+| General Manager | Eugene V Wolsk |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Susan L Schulman |
 | Production Stage Manager | Henry Velez |
 | Stage Manager | Steven Shaw |
+| advertising | Cathy Perry |
 | assistant stage manager | Joel Simon |
+| casting consultant | Shirley Rich |
+| company manager | Manny Kladitis |
+| general manager | Eugene V Wolsk |
+| general press representative | Merle Debuskey |
+| press representative | Susan L Schulman |
 | production stage manager | Henry Velez |
 | stage manager | Steven Shaw |
 

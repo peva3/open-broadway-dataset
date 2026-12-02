@@ -341,9 +341,24 @@ people:
     - role: "production stage manager"
       name: "Don Judge"
       person_id: "24002"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "company manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "general manager"
+      name: "Helen L Nickerson"
+      person_id: "45340"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "stage manager"
       name: "Pat Trott"
       person_id: "86876"
+    - role: "press representative"
+      name: "Warren Pincus"
+      person_id: "109544"
     - role: "Production Stage Manager"
       name: "Don Judge"
       person_id: "24002"
@@ -353,6 +368,24 @@ people:
     - role: "Stage Manager"
       name: "Pat Trott"
       person_id: "86876"
+    - role: "General Manager"
+      name: "Helen L Nickerson"
+      person_id: "45340"
+    - role: "Company Manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Warren Pincus"
+      person_id: "109544"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -671,18 +704,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Company Manager | G Warren McClane |
-| General Manager | Helen L Nickerson |
-| General Press Representative | Max Eisen |
 | Original Producer | The Goodspeed Opera House |
-| Press Representative | Warren Pincus |
 | Producer | Byron Goldman, David Merrick, Max J. Brown |
-| advertising | Fred Golden |
-| company manager | G Warren McClane |
-| general manager | Helen L Nickerson |
-| general press representative | Max Eisen |
-| press representative | Warren Pincus |
 | producer | David Merrick |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -691,8 +714,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Company Manager | G Warren McClane |
+| General Manager | Helen L Nickerson |
+| General Press Representative | Max Eisen |
+| Press Representative | Warren Pincus |
 | Production Stage Manager | Don Judge |
 | Stage Manager | Mark Potter, Pat Trott |
+| advertising | Fred Golden |
+| company manager | G Warren McClane |
+| general manager | Helen L Nickerson |
+| general press representative | Max Eisen |
+| press representative | Warren Pincus |
 | production stage manager | Don Judge |
 | stage manager | Pat Trott |
 

@@ -85,18 +85,51 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "lct general manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "company manager"
+      name: "Gillian Roth"
+      person_id: "40563"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "assistant company manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
     - role: "stage manager"
       name: "Mahlon Kruse"
       person_id: "71668"
+    - role: "general press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "Stage Manager"
       name: "Mahlon Kruse"
       person_id: "71668"
+    - role: "LCT General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "LCT Assistant General Manager"
+      name: "Melanie Weinraub"
+      person_id: "78052"
+    - role: "Company Manager"
+      name: "Gillian Roth"
+      person_id: "40563"
+    - role: "Assistant Company Manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "bass"
       performer: "Richard Sarpola"
@@ -268,26 +301,26 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Josh Lowenthal |
-| Company Manager | Gillian Roth |
-| LCT Assistant General Manager | Melanie Weinraub |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi |
 | Producer | Lincoln Center Theater |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Josh Lowenthal |
-| company manager | Gillian Roth |
-| general press representative | Philip Rinaldi |
-| lct general manager | Adam Siegel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Josh Lowenthal |
+| Company Manager | Gillian Roth |
+| LCT Assistant General Manager | Melanie Weinraub |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Mahlon Kruse |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Josh Lowenthal |
+| company manager | Gillian Roth |
+| general press representative | Philip Rinaldi |
+| lct general manager | Adam Siegel |
 | lct production manager | Jeff Hamlin |
 | stage manager | Mahlon Kruse |
 

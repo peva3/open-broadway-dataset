@@ -271,12 +271,39 @@ people:
     - role: "production stage manager"
       name: "Anne Keefe"
       person_id: "5847"
+    - role: "advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Production Stage Manager"
       name: "Anne Keefe"
       person_id: "5847"
     - role: "Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -527,23 +554,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
-| Company Manager | William Conn |
-| General Press Representative | Merle Debuskey |
-| Press | Leo Stern |
 | Producer | Circle in the Square |
-| advertising | Blaine Thompson |
-| company manager | William Conn |
-| general press representative | Merle Debuskey |
-| press representative | Leo Stern |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Company Manager | William Conn |
+| General Press Representative | Merle Debuskey |
+| Press | Leo Stern |
 | Production Stage Manager | Anne Keefe |
 | Stage Manager | Randall Brooks |
+| advertising | Blaine Thompson |
+| company manager | William Conn |
+| general press representative | Merle Debuskey |
+| press representative | Leo Stern |
 | production stage manager | Anne Keefe |
 
 ## Orchestra

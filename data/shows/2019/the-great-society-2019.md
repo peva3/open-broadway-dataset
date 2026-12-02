@@ -452,12 +452,45 @@ people:
       name: "Haley McIntosh"
       person_id: "pbp-haleymcintosh"
   crew:
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "Casting Associate"
+      name: "Camille Hickman"
+      person_id: "14083"
     - role: "Production Stage Manager"
       name: "Jennifer Rae Moore"
       person_id: "54587"
     - role: "Assistant Stage Manager"
       name: "Lisa Ann Chernoff"
       person_id: "pbp-lisaannchernoff"
+    - role: "Company Manager"
+      name: "Michael Altbaum"
+      person_id: "78412"
+    - role: "Assistant Company Manager"
+      name: "Annie Schroeder"
+      person_id: "pbp-annieschroeder"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Lauren Duffy"
+      person_id: "pbp-laurenduffy"
+    - role: "Press Representative"
+      name: "Lauren Murphy"
+      person_id: "pbp-laurenmurphy"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -729,22 +762,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Annie Schroeder |
 | Associate Producer | Haley McIntosh |
-| Casting | Daniel Swee |
-| Casting Associate | Camille Hickman |
-| Company Manager | Michael Altbaum |
-| Digital Marketing | AKA |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Jeffrey Fauver, Lauren Duffy, Lauren Murphy, Matt Polk |
 | Producer | Cynthia Stroum, DeRoy-Schmookler Productions, Franklin Theatrical, Jacob Soroken Porter, Jayne Baron Sherman, Jeffrey Richards, Jennifer Manocherian/Judith Manocherian, Lincoln Center Theater, Louise L. Gund, Marianne Mills, Mark Pigott KBE. KStJ, Palitz Wiesenfeld Productions, Rebecca Gold, ShadowCatcher Entertainment, Stephanie P McClelland, Ted Snowdon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Annie Schroeder |
 | Assistant Stage Manager | Lisa Ann Chernoff |
+| Casting | Daniel Swee |
+| Casting Associate | Camille Hickman |
+| Company Manager | Michael Altbaum |
+| Digital Marketing | AKA |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Jeffrey Fauver, Lauren Duffy, Lauren Murphy, Matt Polk |
 | Production Stage Manager | Jennifer Rae Moore |
 
 ## Orchestra

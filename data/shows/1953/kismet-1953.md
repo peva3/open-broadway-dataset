@@ -842,9 +842,18 @@ people:
       name: "Edwin Lester"
       person_id: "28526"
   crew:
+    - role: "company manager"
+      name: "Harry Essex"
+      person_id: "43945"
     - role: "stage manager"
       name: "James Wicker"
       person_id: "52299"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "production manager"
       name: "Peter Bronte"
       person_id: "89047"
@@ -860,6 +869,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Vine"
       person_id: "93223"
+    - role: "Company Manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "Press Representative"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "Stage Manager"
       name: "James Wicker"
       person_id: "52299"
@@ -1345,14 +1366,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Company Manager | Harry Essex |
 | Original producer | Edwin Lester |
-| Press Representative | Barry Hyams, Martin Shwartz |
 | Producer | Charles Lederer |
-| advertising | Lawrence Weiner |
-| company manager | Harry Essex |
-| press representative | Martin Shwartz |
 | producer | Charles Lederer |
 | producer (original producer) | Edwin Lester |
 
@@ -1360,10 +1375,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Richard Vine |
+| Company Manager | Harry Essex |
+| Press Representative | Barry Hyams, Martin Shwartz |
 | Production Manager | Peter Bronte |
 | Stage Manager | James Wicker, Phil Friedman |
+| advertising | Lawrence Weiner |
 | assistant stage manager | Richard Vine |
+| company manager | Harry Essex |
+| press representative | Martin Shwartz |
 | production manager | Peter Bronte |
 | stage manager | James Wicker |
 

@@ -186,9 +186,18 @@ people:
       name: "Jay Julien"
       person_id: "53297"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "production stage manager"
       name: "Edward Julien"
       person_id: "28029"
+    - role: "general manager"
+      name: "Norman Maibaum"
+      person_id: "85446"
+    - role: "company manager"
+      name: "Paul Groll"
+      person_id: "87651"
     - role: "stage manager"
       name: "Robert Hacha"
       person_id: "94196"
@@ -201,6 +210,21 @@ people:
     - role: "Stage Manager"
       name: "Peter Collins"
       person_id: "89073"
+    - role: "General Manager"
+      name: "Norman Maibaum"
+      person_id: "85446"
+    - role: "Company Manager"
+      name: "Paul Groll"
+      person_id: "87651"
+    - role: "Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Press Representative"
+      name: "Robert E Feinberg"
+      person_id: "94021"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -342,21 +366,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Paul Groll |
-| General Manager | Norman Maibaum |
-| Press Representative | Ben Kornzweig, Karl N Bernstein, Robert E Feinberg |
 | Producer | Jay Julien |
-| company manager | Paul Groll |
-| general manager | Norman Maibaum |
-| press representative | Ben Kornzweig |
 | producer | Jay Julien |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Paul Groll |
+| General Manager | Norman Maibaum |
+| Press Representative | Ben Kornzweig, Karl N Bernstein, Robert E Feinberg |
 | Production Stage Manager | Edward Julien |
 | Stage Manager | Peter Collins, Robert Hacha |
+| company manager | Paul Groll |
+| general manager | Norman Maibaum |
+| press representative | Ben Kornzweig |
 | production stage manager | Edward Julien |
 | stage manager | Robert Hacha |
 

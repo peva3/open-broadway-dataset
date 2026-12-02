@@ -196,9 +196,21 @@ people:
     - role: "stage manager"
       name: "Rex Williams"
       person_id: "92339"
+    - role: "press representative"
+      name: "Robert Ullman"
+      person_id: "94916"
     - role: "Stage Manager"
       name: "Rex Williams"
       person_id: "92339"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -340,17 +352,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Samuel Liff |
-| Press Representative | Bob Ullman, Harvey B Sabinson, Lee Solters |
 | Producer | David Merrick |
 | associate producer | Samuel Liff |
-| press representative | Robert Ullman |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bob Ullman, Harvey B Sabinson, Lee Solters |
 | Stage Manager | Rex Williams |
+| press representative | Robert Ullman |
 | stage manager | Rex Williams |
 
 ## Orchestra

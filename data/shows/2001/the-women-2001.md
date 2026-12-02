@@ -508,9 +508,18 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Jean Haring"
+      person_id: "53582"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "roundabout general manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
     - role: "stage manager"
       name: "Valerie A Peterson"
       person_id: "106574"
@@ -520,6 +529,30 @@ people:
     - role: "Stage Manager"
       name: "Valerie A Peterson"
       person_id: "106574"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Jean Haring"
+      person_id: "53582"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Karalee Dawn"
+      person_id: "pbp-karaleedawn"
+    - role: "Press Representative"
+      name: "Cindy Valk"
+      person_id: "18271"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -853,23 +886,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Company Manager | Jean Haring |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Cindy Valk, Karalee Dawn, Matt Polk |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
-| company manager | Jean Haring |
-| press representative | Boneau  Bryan Brown |
-| roundabout general manager | Sydney Davolos |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Jean Haring |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Cindy Valk, Karalee Dawn, Matt Polk |
 | Production Stage Manager | Peter Hanson |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Valerie A Peterson |
+| company manager | Jean Haring |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Peter Hanson |
+| roundabout general manager | Sydney Davolos |
 | stage manager | Valerie A Peterson |
 
 ## Orchestra

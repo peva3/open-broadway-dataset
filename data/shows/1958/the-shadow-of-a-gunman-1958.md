@@ -185,15 +185,30 @@ people:
       name: "Joel Schenker"
       person_id: "56611"
   crew:
+    - role: "general manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
     - role: "stage manager"
       name: "\"i\" Gene Jones"
       person_id: "37968"
+    - role: "press representative"
+      name: "Tony Geiss"
+      person_id: "105893"
     - role: "Stage Manager"
       name: "Irving Buchman"
       person_id: "48726"
     - role: "Stage Manager"
       name: "Gene Jones"
       person_id: "pbp-genejones"
+    - role: "General Manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Tony Geiss"
+      person_id: "105893"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -342,11 +357,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Arthur Waxman |
-| Press Representative | Arthur Cantor, Tony Geiss |
 | Producer | Cheryl Crawford, Joel Schenker |
-| general manager | Arthur Waxman |
-| press representative | Tony Geiss |
 | producer | Joel W Schenker |
 | producer (by arrangement with) | The Actors Studio |
 
@@ -354,7 +365,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Arthur Waxman |
+| Press Representative | Arthur Cantor, Tony Geiss |
 | Stage Manager | Gene Jones, Irving Buchman |
+| general manager | Arthur Waxman |
+| press representative | Tony Geiss |
 | stage manager | "i" Gene Jones |
 
 ## Orchestra

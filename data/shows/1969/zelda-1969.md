@@ -228,12 +228,42 @@ people:
       name: "Charles Isenberg"
       person_id: "16506"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Alan Eichler"
+      person_id: "1808"
+    - role: "company manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "general press representative"
+      name: "Frank Goodman"
+      person_id: "35496"
     - role: "stage manager"
       name: "Stanley Greene"
       person_id: "100881"
+    - role: "general manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Stage Manager"
       name: "Stanley Greene"
       person_id: "100881"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "General Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Alan Eichler"
+      person_id: "1808"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -380,17 +410,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Company Manager | Ben Rosenberg |
-| General Manager | Victor Samrock |
-| General Press Representative | Frank Goodman |
-| Press Representative | Alan Eichler |
 | Producer | Arthur Hoffe, Charles Isenberg |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Ben Rosenberg |
-| general manager | Victor Samrock |
-| general press representative | Frank Goodman |
-| press representative | Alan Eichler |
 | producer | Charles Isenberg |
 | producer (in association with) | Gerald B Seiff |
 
@@ -398,7 +418,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Ben Rosenberg |
+| General Manager | Victor Samrock |
+| General Press Representative | Frank Goodman |
+| Press Representative | Alan Eichler |
 | Stage Manager | Stanley Greene |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Ben Rosenberg |
+| general manager | Victor Samrock |
+| general press representative | Frank Goodman |
+| press representative | Alan Eichler |
 | stage manager | Stanley Greene |
 
 ## Orchestra

@@ -216,6 +216,18 @@ people:
       name: "Norman Twain"
       person_id: "85512"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Eugene Wolsk"
+      person_id: "32479"
+    - role: "general press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "general manager"
+      name: "Irving Cooper"
+      person_id: "48733"
     - role: "stage manager"
       name: "Martin Fried"
       person_id: "75252"
@@ -370,17 +382,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Eugene Wolsk |
-| general manager | Irving Cooper |
-| general press representative | Irvin Dorfman |
 | producer | Norman Twain |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Mitchell Erickson |
+| company manager | Eugene Wolsk |
+| general manager | Irving Cooper |
+| general press representative | Irvin Dorfman |
 | production stage manager | Samuel Liff |
 | stage manager | Martin Fried |
 

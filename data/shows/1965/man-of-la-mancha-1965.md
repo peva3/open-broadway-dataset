@@ -720,12 +720,24 @@ people:
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
   crew:
+    - role: "company manager"
+      name: "Gino Giglio"
+      person_id: "40644"
     - role: "production stage manager"
       name: "Michael Turque"
       person_id: "79245"
     - role: "assistant stage manager"
       name: "Phill Lipman"
       person_id: "89894"
+    - role: "press representative"
+      name: "Violet Welles"
+      person_id: "107733"
+    - role: "general manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "casting"
+      name: "Wendy Mackenzie"
+      person_id: "109700"
     - role: "Production Stage Manager"
       name: "Marnel Sumner"
       person_id: "74908"
@@ -738,6 +750,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Phill Lipman"
       person_id: "89894"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Company Manager"
+      name: "Gino Giglio"
+      person_id: "40644"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Arthur Solomon"
+      person_id: "7311"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Faith Geer"
+      person_id: "33381"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
@@ -750,6 +780,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alfred Leberfeld"
       person_id: "3001"
+    - role: "Casting"
+      name: "Wendy Mackenzie"
+      person_id: "109700"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
   orchestra:
     - instrument: "guitarist"
       performer: "David Serva"
@@ -1355,16 +1391,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Wendy Mackenzie |
-| Company Manager | Gino Giglio |
-| General Manager | Walter Fried |
 | Original Producer | The Goodspeed Opera House |
-| Press Representative | Arthur Cantor, Arthur Solomon, Faith Geer, Merle Debuskey, Violet Welles |
 | Producer | Albert Selden, Hal James |
-| casting | Wendy Mackenzie |
-| company manager | Gino Giglio |
-| general manager | Walter Fried |
-| press representative | Violet Welles |
 | producer | Albert W Selden |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1373,9 +1401,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Alfred Leberfeld, Phill Lipman, Renato Cibelli |
+| Casting | Wendy Mackenzie |
+| Company Manager | Gino Giglio |
+| General Manager | Walter Fried |
+| Press Representative | Arthur Cantor, Arthur Solomon, Faith Geer, Merle Debuskey, Violet Welles |
 | Production Stage Manager | James S Gelb, Marnel Sumner, Michael Turque |
 | Stage Manager | Martin Newman, Michael Turque |
 | assistant stage manager | Phill Lipman |
+| casting | Wendy Mackenzie |
+| company manager | Gino Giglio |
+| general manager | Walter Fried |
+| press representative | Violet Welles |
 | production stage manager | Michael Turque |
 
 ## Orchestra

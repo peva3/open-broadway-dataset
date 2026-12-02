@@ -245,12 +245,21 @@ people:
       name: "May Kirshner"
       person_id: "77696"
   crew:
+    - role: "company manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "David Gray Jr."
       person_id: "21791"
     - role: "assistant stage manager"
       name: "Norman Roland"
       person_id: "85482"
+    - role: "general manager"
+      name: "Warren P Munsell"
+      person_id: "109542"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "stage manager"
       name: "William McFadden"
       person_id: "111148"
@@ -263,6 +272,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Norman Roland"
       person_id: "85482"
+    - role: "General Manager"
+      name: "Warren P Munsell"
+      person_id: "109542"
+    - role: "Company Manager"
+      name: "Warren P. Munsell, Jr."
+      person_id: "pbp-warrenpmunselljr"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -505,14 +529,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | May Kirshner |
-| Company Manager | Warren P. Munsell, Jr. |
-| General Manager | Warren P Munsell |
-| Press Representative | Arthur Cantor, Walter Alford, William Fields |
 | Producer | The Playwrights' Company |
 | associate producer | May Kirshner |
-| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Warren P Munsell |
-| press representative | William Fields |
 | producer | The Playwrights' Company |
 
 ## Stage Crew
@@ -520,8 +538,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Norman Roland |
+| Company Manager | Warren P. Munsell, Jr. |
+| General Manager | Warren P Munsell |
+| Press Representative | Arthur Cantor, Walter Alford, William Fields |
 | Stage Manager | David Gray Jr., William McFadden |
 | assistant stage manager | Norman Roland |
+| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Warren P Munsell |
+| press representative | William Fields |
 | production stage manager | David Gray Jr. |
 | stage manager | William McFadden |
 

@@ -151,6 +151,12 @@ people:
       name: "Joshua Logan"
       person_id: "60363"
   crew:
+    - role: "casting consultant"
+      name: "Abe Newborn"
+      person_id: "568"
+    - role: "press representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
     - role: "stage manager"
       name: "David Ford"
       person_id: "21736"
@@ -160,12 +166,30 @@ people:
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Casting Consultant"
+      name: "Martin Baum"
+      person_id: "pbp-martinbaum"
+    - role: "Casting Consultant"
+      name: "Abe Newborn"
+      person_id: "568"
     - role: "Production Stage Manager"
       name: "Neil C Hartley"
       person_id: "84107"
     - role: "Stage Manager"
       name: "David Ford"
       person_id: "21736"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -425,21 +449,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting Consultant | Abe Newborn, Martin Baum |
-| General Manager | Walter Fried |
-| Press Representative | Abner D Klipstein, Frank Goodman, Leo Freedman |
 | Producer | Joshua Logan |
-| casting consultant | Abe Newborn |
-| press representative | Abner D Klipstein |
 | producer | Joshua Logan |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting Consultant | Abe Newborn, Martin Baum |
+| General Manager | Walter Fried |
+| Press Representative | Abner D Klipstein, Frank Goodman, Leo Freedman |
 | Production Stage Manager | Neil C Hartley |
 | Stage Manager | David Ford |
+| casting consultant | Abe Newborn |
 | master carpenter | Larry Bland |
+| press representative | Abner D Klipstein |
 | production stage manager | Neil Hartley |
 | stage manager | David Ford |
 

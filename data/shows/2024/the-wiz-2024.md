@@ -612,6 +612,12 @@ people:
       name: "Alan Seales/Gonzalez-Leiba Jr."
       person_id: "pbp-alansealesgonzalezleibajr"
   crew:
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Olivia Paige West"
+      person_id: "pbp-oliviapaigewest"
     - role: "Production Stage Manager"
       name: "Ralph Stan Lee"
       person_id: "pbp-ralphstanlee"
@@ -624,6 +630,33 @@ people:
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Associate General Manager"
+      name: "Alexandra Wolfe"
+      person_id: "pbp-alexandrawolfe"
+    - role: "Company Manager"
+      name: "Eric Armstrong"
+      person_id: "pbp-ericarmstrong"
+    - role: "Company Manager"
+      name: "Joy Sims"
+      person_id: "pbp-joysims"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Amanda Meyer"
+      person_id: "pbp-amandameyer"
+    - role: "Press Representative"
+      name: "Ellie Detweiler"
+      person_id: "pbp-elliedetweiler"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
     - role: "Assistant Stage Manager"
       name: "Kayla McConnell"
       person_id: "pbp-kaylamcconnell"
@@ -636,6 +669,12 @@ people:
     - role: "Stage Manager"
       name: "David S. Cohen"
       person_id: "pbp-davidscohen"
+    - role: "Assistant Company Manager"
+      name: "Aidan Butler McDermott"
+      person_id: "pbp-aidanbutlermcdermott"
+    - role: "Press Representative"
+      name: "Shea McGovern"
+      person_id: "pbp-sheamcgovern"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Paul Byssainthe Jr."
@@ -1122,22 +1161,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Aidan Butler McDermott |
-| Associate General Manager | Alexandra Wolfe |
-| Casting | Olivia Paige West, The TRC Company |
 | Co-Producer | Alan Seales/Gonzalez-Leiba Jr., Amanda DuBois/The Seed Group, Best Yet Entertainment/Branden Grimmett, Blakeman-Robinson Entm’t/Ricardo Marques, Brian &amp; Nick Ginsberg, Cody Lassen/Matthew D’Arrigo, Common, Concord Theatricals, Creative Partners Productions, DECO Entertainment, DKIM Caldwell/Mickalene Thomas, DMQR Productions/Jason Turchin, Dori Berinstein, Elizabeth Armstrong, Epic Theatricals/Jeffrey Grove, Erica Lynn Schwartz, Fakston Productions, Gabrielle Glore, Gary &amp; Marlene Cohen, Gina Vernaci, Grove Entertainment, Haffner-Wright Theatricals, House Woods Productions, HudsonMann, Independent Presenters Network, Interscope &amp; Immersive Records, James L Nederlander, Jamrock Productions/Sonya Houston Productions, Joel Glassman/Westin Hicks, John Gore Organization, Judith Manocherian/Theatre Nerd Productions, Lamar Richardson, Lana Williams-Woods, Lu-Shawn Thompson, MC Lyte, MMC Productions, Patty Baker, Pippa Lambert/Alissa Norby, Robert Tichio/Score 3 Partners, Runyonland Productions, Sally Johnston/Ann Scott, Spencer Ross/Stephanie Cowan, Terry Schnuck/Gabrielle Palitz, The Araca Group, The Fabulous Invalid, The JaQuel Knight Foundation, The Shubert Organization, Willette &amp; Manny Klausner, Yasuhiro Kawana |
-| Company Manager | Eric Armstrong, Joy Sims |
-| General Press Representative | DKC/O&amp;M |
-| Marketing | AKA |
-| Press Representative | Amanda Meyer, Ellie Detweiler, Rick Miramontez, Shea McGovern |
 | Producer | ATG Entertainment, Brian Anthony Moreland, Kandi Burruss &amp; Todd Tucker, Kristin Caskey, Mike Isaacson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Aidan Butler McDermott |
 | Assistant Stage Manager | David S. Cohen, Kayla McConnell |
+| Associate General Manager | Alexandra Wolfe |
+| Casting | Olivia Paige West, The TRC Company |
+| Company Manager | Eric Armstrong, Joy Sims |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | AKA |
+| Press Representative | Amanda Meyer, Ellie Detweiler, Rick Miramontez, Shea McGovern |
 | Production Stage Manager | Becky Fleming, Ralph Stan Lee |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Becky Fleming, David S. Cohen, Heather Hogan |

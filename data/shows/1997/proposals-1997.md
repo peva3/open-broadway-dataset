@@ -289,9 +289,24 @@ people:
       name: "Center Theatre Group"
       person_id: "pbp-centertheatregroup"
   crew:
+    - role: "general manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "assistant stage manager"
       name: "Brendan Smith"
       person_id: "12744"
+    - role: "company manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
@@ -301,6 +316,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Brendan Smith"
       person_id: "12744"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Abbie M Strassler"
+      person_id: "521"
+    - role: "General Manager"
+      name: "John S Corker"
+      person_id: "58481"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Press Representative"
+      name: "Terry M. Lilly"
+      person_id: "pbp-terrymlilly"
+    - role: "Press Representative"
+      name: "Jonathan Schwartz"
+      person_id: "59193"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -523,30 +565,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Ginger Montel |
-| Casting | Jay Binder |
-| Company Manager | Edward J Nelson |
-| General Manager | Abbie M Strassler, John S Corker |
-| General Press Representative | Bill Evans &amp; Associates |
 | Original Producer | Center Theatre Group |
-| Press Representative | Jim Randolph, Jonathan Schwartz, Terry M. Lilly |
 | Producer | Emanuel Azenberg |
-| advertising | Inc. Serino Coyne |
 | associate producer | Ginger Montel |
-| casting | Jay Binder |
-| company manager | Edward J Nelson |
-| general manager | Abbie M Strassler |
-| press representative | Bill Evans +Associates |
 | producer | Emanuel Azenberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Brendan Smith |
+| Casting | Jay Binder |
+| Company Manager | Edward J Nelson |
+| General Manager | Abbie M Strassler, John S Corker |
+| General Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Jim Randolph, Jonathan Schwartz, Terry M. Lilly |
 | Production Stage Manager | William Joseph Barnes |
+| advertising | Inc. Serino Coyne |
 | assistant stage manager | Brendan Smith |
+| casting | Jay Binder |
+| company manager | Edward J Nelson |
+| general manager | Abbie M Strassler |
+| press representative | Bill Evans +Associates |
 | production stage manager | William Joseph Barnes |
 
 ## Orchestra

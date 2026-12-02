@@ -397,9 +397,27 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Beverley Randolph"
       person_id: "10917"
+    - role: "associate company manager"
+      name: "Elizabeth M Blitzer"
+      person_id: "29662"
+    - role: "company manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
+    - role: "press representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Wendy Ettinger"
+      person_id: "109691"
     - role: "Production Stage Manager"
       name: "Beverley Randolph"
       person_id: "10917"
@@ -409,6 +427,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frank Lombardi"
       person_id: "35687"
+    - role: "Casting"
+      name: "Wendy Ettinger"
+      person_id: "109691"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "General Manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Company Manager"
+      name: "Nina Skriloff"
+      person_id: "84980"
+    - role: "Associate Company Manager"
+      name: "Elizabeth M Blitzer"
+      person_id: "29662"
+    - role: "Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "James LL Morrison"
+      person_id: "51774"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "bass"
       performer: "Judith Sugarman"
@@ -1291,20 +1336,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Elizabeth M Blitzer |
-| Casting | Wendy Ettinger |
-| Company Manager | Nina Skriloff |
-| General Manager | Joey Parnes, Marvin A. Krauss Associates |
 | LCT Executive Producer | Bernard Gersten |
-| Press Representative | James LL Morrison, Philip Rinaldi, Philip+Rinaldi+Publicity |
 | Producer | Capital Cities / ABC Inc., Roger Berlind, Scott Rudin, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Elizabeth M Blitzer |
-| casting | Wendy Ettinger |
-| company manager | Nina Skriloff |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Philip+Rinaldi+Publicity |
 | producer | Scott Rudin |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1312,9 +1345,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Frank Lombardi |
+| Associate Company Manager | Elizabeth M Blitzer |
+| Casting | Wendy Ettinger |
+| Company Manager | Nina Skriloff |
+| General Manager | Joey Parnes, Marvin A. Krauss Associates |
+| Press Representative | James LL Morrison, Philip Rinaldi, Philip+Rinaldi+Publicity |
 | Production Stage Manager | Beverley Randolph |
 | Stage Manager | Mireya Hepner |
+| advertising | Inc. Serino Coyne |
+| associate company manager | Elizabeth M Blitzer |
+| casting | Wendy Ettinger |
+| company manager | Nina Skriloff |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Beverley Randolph |
 
 ## Orchestra

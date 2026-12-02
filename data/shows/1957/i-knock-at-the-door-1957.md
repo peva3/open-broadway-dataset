@@ -113,9 +113,24 @@ people:
     - role: "stage manager"
       name: "Robert Paschall"
       person_id: "94640"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Stage Manager"
       name: "Robert Paschall"
       person_id: "94640"
+    - role: "Company Manager"
+      name: "Joe Roth"
+      person_id: "56498"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "Helen Hoerle"
+      person_id: "45288"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -244,17 +259,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Joe Roth |
-| Press Representative | Helen Hoerle, Lewis Harmon, Sol Jacobson |
 | Producer | Howard Gottfried, Lucille Lortel, Paul Shyre |
-| press representative | Sol Jacobson |
 | producer | Paul Shyre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joe Roth |
+| Press Representative | Helen Hoerle, Lewis Harmon, Sol Jacobson |
 | Stage Manager | Robert Paschall |
+| press representative | Sol Jacobson |
 | stage manager | Robert Paschall |
 
 ## Orchestra

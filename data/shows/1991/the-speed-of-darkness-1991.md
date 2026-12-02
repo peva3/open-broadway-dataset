@@ -203,9 +203,24 @@ people:
       name: "The Goodman Theatre"
       person_id: "pbp-thegoodmantheatre"
   crew:
+    - role: "general press representative"
+      name: "David Powers"
+      person_id: "22154"
     - role: "stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "company manager"
+      name: "Nancy Nagel Gibbs"
+      person_id: "83548"
+    - role: "general manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
@@ -215,6 +230,21 @@ people:
     - role: "Stage Manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "General Manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Company Manager"
+      name: "Nancy Nagel Gibbs"
+      person_id: "83548"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -479,20 +509,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Golden Group |
 | Associate Producer | Constance Towers, Howard Platt, Michael Cullen, Sheila Henaghan |
-| Casting | Terry Fay |
-| Company Manager | Nancy Nagel Gibbs |
-| General Manager | Stuart Thompson |
-| General Press Representative | David Powers |
 | Original Producer | The Goodman Theatre |
 | Producer | Robert L. Sachter, Robert Whitehead, Roger L Stevens, The American National Theatre and Academy |
-| advertising | The Golden Group |
 | associate producer | Constance Towers |
-| casting | Terry Fay |
-| company manager | Nancy Nagel Gibbs |
-| general manager | Stuart Thompson |
-| general press representative | David Powers |
 | producer | Robert Whitehead |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -500,8 +520,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Terry Fay |
+| Company Manager | Nancy Nagel Gibbs |
+| General Manager | Stuart Thompson |
+| General Press Representative | David Powers |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Jay Adler |
+| advertising | The Golden Group |
+| casting | Terry Fay |
+| company manager | Nancy Nagel Gibbs |
+| general manager | Stuart Thompson |
+| general press representative | David Powers |
 | production stage manager | William Dodds |
 | stage manager | Jay Adler |
 

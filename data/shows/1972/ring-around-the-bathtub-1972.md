@@ -172,6 +172,9 @@ people:
     - role: "stage manager"
       name: "Joel Wolfe"
       person_id: "56633"
+    - role: "press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
     - role: "production stage manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
@@ -181,6 +184,9 @@ people:
     - role: "Stage Manager"
       name: "Joel Wolfe"
       person_id: "56633"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -320,17 +326,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Shirley Herz |
 | Producer | Jacqueline Babbin, Jay Wolf |
-| press representative | Shirley Herz |
 | producer | Jay Wolf |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Shirley Herz |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Joel Wolfe |
+| press representative | Shirley Herz |
 | production stage manager | Steve Zweigbaum |
 | stage manager | Joel Wolfe |
 

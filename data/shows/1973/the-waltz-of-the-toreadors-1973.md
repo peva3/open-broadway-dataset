@@ -179,9 +179,18 @@ people:
     - role: "production stage manager"
       name: "Gerald Nobles"
       person_id: "39918"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
     - role: "Production Stage Manager"
       name: "Gerald Nobles"
       person_id: "39918"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -329,16 +338,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Leo Stern, Merle Debuskey |
 | Producer | Circle in the Square |
-| press representative | Leo Stern |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Leo Stern, Merle Debuskey |
 | Production Stage Manager | Gerald Nobles |
+| press representative | Leo Stern |
 | production stage manager | Gerald Nobles |
 
 ## Orchestra

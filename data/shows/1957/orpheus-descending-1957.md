@@ -233,6 +233,9 @@ people:
       name: "Robert Whitehead"
       person_id: "94992"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
@@ -248,6 +251,15 @@ people:
     - role: "Stage Manager"
       name: "Beau Tilden"
       person_id: "8943"
+    - role: "Company Manager"
+      name: "Leonard Field"
+      person_id: "66369"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -460,18 +472,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Leonard Field |
-| Press Representative | Ben Kornzweig, Robert Ganshaw |
 | Producer | Robert Whitehead, The Producers Theatre |
-| press representative | Ben Kornzweig |
 | producer | Robert Whitehead |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Leonard Field |
+| Press Representative | Ben Kornzweig, Robert Ganshaw |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Beau Tilden, Norman Kean |
+| press representative | Ben Kornzweig |
 | production stage manager | James Gelb |
 | stage manager | Norman Kean |
 

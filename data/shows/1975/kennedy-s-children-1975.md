@@ -145,9 +145,21 @@ people:
       name: "Ramon Getzov"
       person_id: "91246"
   crew:
+    - role: "general press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "advertising"
+      name: "Great Scott Advertising"
+      person_id: "41864"
+    - role: "general manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "company manager"
+      name: "Robert Frissell"
+      person_id: "94125"
     - role: "assistant stage manager"
       name: "Robert T O'Rourke"
       person_id: "94869"
@@ -157,6 +169,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert T O'Rourke"
       person_id: "94869"
+    - role: "General Manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
+    - role: "Company Manager"
+      name: "Robert Frissell"
+      person_id: "94125"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "Great Scott Advertising"
+      person_id: "41864"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -360,17 +384,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Great Scott Advertising |
 | Associate Producer | Ramon Getzov |
-| Company Manager | Robert Frissell |
-| General Manager | Jay Kingwill |
-| General Press Representative | David Powers |
 | Producer | Michael Harvey |
-| advertising | Great Scott Advertising |
 | associate producer | Ramon Getzov |
-| company manager | Robert Frissell |
-| general manager | Jay Kingwill |
-| general press representative | David Powers |
 | producer | Michael Harvey |
 | producer (in association with) | Robert Colby |
 
@@ -378,9 +394,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Great Scott Advertising |
 | Assistant Stage Manager | Robert T O'Rourke |
+| Company Manager | Robert Frissell |
+| General Manager | Jay Kingwill |
+| General Press Representative | David Powers |
 | Production Stage Manager | Mark Wright |
+| advertising | Great Scott Advertising |
 | assistant stage manager | Robert T O'Rourke |
+| company manager | Robert Frissell |
+| general manager | Jay Kingwill |
+| general press representative | David Powers |
 | production stage manager | Mark Wright |
 
 ## Orchestra

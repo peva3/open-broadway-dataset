@@ -494,6 +494,18 @@ people:
       name: "Sara Bottfeld"
       person_id: "98607"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Craig Burns"
+      person_id: "pbp-craigburns"
     - role: "Production Stage Manager"
       name: "Thomas Recktenwald"
       person_id: "104724"
@@ -509,9 +521,54 @@ people:
     - role: "Associate Props Supervisor"
       name: "John Estep"
       person_id: "pbp-johnestep"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Associate General Manager"
+      name: "Rina L Saltzman"
+      person_id: "93420"
+    - role: "Assistant General Manager"
+      name: "Kathy Kim"
+      person_id: "pbp-kathykim"
+    - role: "Company Manager"
+      name: "Michael Altbaum"
+      person_id: "78412"
+    - role: "Associate Company Manager"
+      name: "Jenny Peek"
+      person_id: "pbp-jennypeek"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Alexander Kaufman"
+      person_id: "pbp-alexanderkaufman"
+    - role: "Press Representative"
+      name: "Molly Wyatt"
+      person_id: "pbp-mollywyatt"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
     - role: "Assistant Stage Manager"
       name: "Haley Wilson"
       person_id: "pbp-haleywilson"
+    - role: "Company Manager"
+      name: "Jenny Peek"
+      person_id: "pbp-jennypeek"
+    - role: "Assistant Company Manager"
+      name: "James Robert Collins"
+      person_id: "pbp-jamesrobertcollins"
+    - role: "Press Representative"
+      name: "Alex Seeley"
+      person_id: "pbp-alexseeley"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Will Van+Dyke"
@@ -798,35 +855,35 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Assistant Company Manager | James Robert Collins |
-| Assistant General Manager | Kathy Kim |
-| Associate Company Manager | Jenny Peek |
-| Associate General Manager | Rina L Saltzman |
 | Associate Producer | Sara Bottfeld |
-| Casting | Craig Burns, Telsey + Company |
-| Company Manager | Jenny Peek, Michael Altbaum |
-| Digital Marketing | Situation Interactive |
 | Executive Producer | 101 Productions, Ltd., Jeffrey M Wilson, Wendy Orshan |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Polk &amp; Co. |
-| Press Representative | Alex Seeley, Alexander Kaufman, Matt Polk, Molly Wyatt, Wayne Wolfe |
 | Producer | ATG Entertainment, Caiola Productions &amp; Co., Edward Walson, Graham Burke, Hunter Arnold, James L Nederlander, John Gore Organization, LPO, Michael Cassel Group, New Regency Productions, Nice Productions, Paula Wagner, Roy Furman, Stage Entertainment, deRoy Kierstead |
 | associate producer | Sara Bottfeld |
-| casting | Telsey + Company |
 | executive producer | Jeffrey M Wilson |
-| general manager | Ltd. 101 Productions |
 | producer | Edward Walson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | James Robert Collins |
+| Assistant General Manager | Kathy Kim |
 | Assistant Stage Manager | Andrew Morton, Haley Wilson |
+| Associate Company Manager | Jenny Peek |
+| Associate General Manager | Rina L Saltzman |
 | Associate Props Supervisor | John Estep |
+| Casting | Craig Burns, Telsey + Company |
+| Company Manager | Jenny Peek, Michael Altbaum |
+| Digital Marketing | Situation Interactive |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alex Seeley, Alexander Kaufman, Matt Polk, Molly Wyatt, Wayne Wolfe |
 | Production Stage Manager | Thomas Recktenwald |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Shannon Hammons |
+| casting | Telsey + Company |
+| general manager | Ltd. 101 Productions |
 
 ## Orchestra
 

@@ -287,18 +287,54 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "company manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
     - role: "stage manager"
       name: "Sally J Jacobs"
       person_id: "97938"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "casting"
+      name: "Suzanne Smith"
+      person_id: "102386"
     - role: "Production Stage Manager"
       name: "Michael Ritchie"
       person_id: "79112"
     - role: "Stage Manager"
       name: "Sally Jacobs"
       person_id: "97939"
+    - role: "Casting"
+      name: "Billy Hopkins"
+      person_id: "11537"
+    - role: "Casting"
+      name: "Suzanne Smith"
+      person_id: "102386"
+    - role: "Casting"
+      name: "Ann Goulder"
+      person_id: "pbp-anngoulder"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Company Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -649,23 +685,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Ann Goulder, Billy Hopkins, Suzanne Smith |
-| Company Manager | Lisa M Poyer |
-| General Manager | James Walsh |
-| Press Representative | Bill Evans &amp; Associates, Susan L Schulman |
 | Producer | Capital Cities / ABC Inc., Gregory Mosher, James Walsh, Suntory International Corporation, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| casting | Suzanne Smith |
-| company manager | Lisa M Poyer |
-| press representative | Susan L Schulman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Ann Goulder, Billy Hopkins, Suzanne Smith |
+| Company Manager | Lisa M Poyer |
+| General Manager | James Walsh |
+| Press Representative | Bill Evans &amp; Associates, Susan L Schulman |
 | Production Stage Manager | Michael Ritchie |
 | Stage Manager | Sally Jacobs |
+| advertising | Inc. Serino Coyne |
+| casting | Suzanne Smith |
+| company manager | Lisa M Poyer |
+| press representative | Susan L Schulman |
 | production stage manager | Michael F Ritchie |
 | stage manager | Sally J Jacobs |
 

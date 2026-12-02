@@ -235,9 +235,21 @@ people:
       name: "New Phoenix Repertory Co."
       person_id: "pbp-newphoenixrepertoryco"
   crew:
+    - role: "assistant press representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "casting"
+      name: "Donna Sontheimer"
+      person_id: "24482"
     - role: "stage manager"
       name: "Elisabeth Seley"
       person_id: "29400"
+    - role: "general manager"
+      name: "Marilyn S Miller"
+      person_id: "73876"
+    - role: "press representative"
+      name: "Mary Bryant"
+      person_id: "75633"
     - role: "production stage manager"
       name: "Robert Beard"
       person_id: "93751"
@@ -250,6 +262,18 @@ people:
     - role: "Stage Manager"
       name: "Elisabeth Seley"
       person_id: "29400"
+    - role: "Casting"
+      name: "Donna Sontheimer"
+      person_id: "24482"
+    - role: "General Manager"
+      name: "Marilyn S Miller"
+      person_id: "73876"
+    - role: "Press"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Assistant Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -422,23 +446,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Press Representative | Bill Evans |
-| Casting | Donna Sontheimer |
-| General Manager | Marilyn S Miller |
-| Press | Mary Bryant |
 | Producer | New Phoenix Repertory Co. |
-| assistant press representative | Bill Evans |
-| casting | Donna Sontheimer |
-| general manager | Marilyn S Miller |
-| press representative | Mary Bryant |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Bill Evans |
+| Casting | Donna Sontheimer |
+| General Manager | Marilyn S Miller |
+| Press | Mary Bryant |
 | Production Stage Manager | Robert Beard |
 | Stage Manager | Elisabeth Seley, Jonathan Penzner |
+| assistant press representative | Bill Evans |
+| casting | Donna Sontheimer |
+| general manager | Marilyn S Miller |
+| press representative | Mary Bryant |
 | production stage manager | Robert Beard |
 | stage manager | Elisabeth Seley |
 

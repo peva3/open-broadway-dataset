@@ -299,6 +299,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Aneesa Folds"
       person_id: "pbp-aneesafolds"
+    - role: "Company Manager"
+      name: "Holli Campbell"
+      person_id: "pbp-hollicampbell"
+    - role: "Assistant Company Manager"
+      name: "Andrew Fick"
+      person_id: "pbp-andrewfick"
+    - role: "General Press Representative"
+      name: "Candi Adams"
+      person_id: "14126"
+    - role: "Press Representative"
+      name: "Maggie Montalto"
+      person_id: "pbp-maggiemontalto"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
     - role: "Production Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
@@ -628,19 +643,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM |
-| Assistant Company Manager | Andrew Fick |
-| Company Manager | Holli Campbell |
 | Executive Producer | Andy Jones, James Hickey |
-| General Press Representative | Candi Adams |
-| Press Representative | Maggie Montalto |
 | Producer | Jenny &amp; Jon Steingart, Jill Furman, Lin Manuel Miranda, Thomas Kail |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Assistant Company Manager | Andrew Fick |
 | Assistant Stage Manager | Aneesa Folds |
+| Company Manager | Holli Campbell |
+| General Press Representative | Candi Adams |
+| Press Representative | Maggie Montalto |
 | Production Stage Manager | Cody Renard Richard, J Philip Bassett |
 | Stage Manager | McKenzie Murphy |
 

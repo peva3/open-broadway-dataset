@@ -247,12 +247,21 @@ people:
       name: "Robert Stigwood"
       person_id: "94850"
   crew:
+    - role: "press representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
     - role: "production stage manager"
       name: "William Schill"
       person_id: "111460"
     - role: "Stage Manager"
       name: "William Schill"
       person_id: "111460"
+    - role: "Press"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -407,18 +416,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press | Harriett Trachtenberg |
-| Press Representative | Betty Lee Hunt |
 | Producer | Ahmet Ertegun, Robert Stigwood |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Harriett Trachtenberg |
 | producer | Robert Stigwood |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press | Harriett Trachtenberg |
+| Press Representative | Betty Lee Hunt |
 | Stage Manager | William Schill |
+| press representative | Harriett Trachtenberg |
 | production stage manager | William Schill |
 
 ## Orchestra

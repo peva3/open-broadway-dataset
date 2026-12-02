@@ -144,12 +144,30 @@ people:
     - role: "production stage manager"
       name: "Gigi Cascio"
       person_id: "40430"
+    - role: "press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "Production Stage Manager"
       name: "Gigi Cascio"
       person_id: "40430"
     - role: "Stage Manager"
       name: "Sam Waterston"
       person_id: "98226"
+    - role: "General Manager"
+      name: "Joseph Beruh"
+      person_id: "59423"
+    - role: "Company Manager"
+      name: "M. Weinberg"
+      person_id: "pbp-mweinberg"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Robert Larkin"
+      person_id: "94390"
+    - role: "Press Representative"
+      name: "Jeannie Gibson Merrick"
+      person_id: "54106"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -282,19 +300,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | M. Weinberg |
-| General Manager | Joseph Beruh |
-| Press Representative | Jeannie Gibson Merrick, Max Eisen, Robert Larkin |
 | Producer | Bruce Lansbury, Edgar Lansbury |
-| press representative | Max Eisen |
 | producer | Bruce Lansbury |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | M. Weinberg |
+| General Manager | Joseph Beruh |
+| Press Representative | Jeannie Gibson Merrick, Max Eisen, Robert Larkin |
 | Production Stage Manager | Gigi Cascio |
 | Stage Manager | Sam Waterston |
+| press representative | Max Eisen |
 | production stage manager | Gigi Cascio |
 
 ## Orchestra

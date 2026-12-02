@@ -556,15 +556,33 @@ people:
       name: "Clear Channel Entertainment"
       person_id: "18943"
   crew:
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
     - role: "assistant stage manager"
       name: "Andrew Neal"
       person_id: "4769"
+    - role: "assistant to general manager"
+      name: "Bill Klemm"
+      person_id: "11179"
     - role: "1st assistant stage manager"
       name: "Bryan Landrine"
       person_id: "13303"
+    - role: "marketing"
+      name: "Inc. Fourfront"
+      person_id: "34472"
+    - role: "general manager"
+      name: "Frank P Scardino"
+      person_id: "35829"
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "company manager"
+      name: "Steve Quinn"
+      person_id: "101571"
+    - role: "press representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
     - role: "Production Stage Manager"
       name: "Mary Porter Hall"
       person_id: "76188"
@@ -574,6 +592,27 @@ people:
     - role: "Stage Manager"
       name: "Mary Harwell"
       person_id: "pbp-maryharwell"
+    - role: "Vice President, Casting and Creative Development, Livent"
+      name: "Arnold J. Mungioli"
+      person_id: "pbp-arnoldjmungioli"
+    - role: "General Manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "Company Manager"
+      name: "Steve Quinn"
+      person_id: "101571"
+    - role: "Assistant Company Manager"
+      name: "Suzanne Prueter"
+      person_id: "102372"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Press Representative"
+      name: "Wayne Wolfe"
+      person_id: "109632"
+    - role: "Marketing"
+      name: "FourFront, Inc."
+      person_id: "pbp-fourfrontinc"
     - role: "Production Stage Manager"
       name: "Marybeth Abel"
       person_id: "76381"
@@ -586,6 +625,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andrew Neal"
       person_id: "4769"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "Casting"
+      name: "Howard Meltzer"
+      person_id: "pbp-howardmeltzer"
+    - role: "Assistant to General Manager"
+      name: "Bill Klemm"
+      person_id: "11179"
   orchestra:
     - instrument: "Bass"
       performer: "Mike Hall"
@@ -2099,23 +2150,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Company Manager | Suzanne Prueter |
-| Assistant to General Manager | Bill Klemm |
-| Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
-| Company Manager | Steve Quinn |
 | Executive Producer | Beth Williams |
-| General Manager | Frank Scardino |
-| Marketing | FourFront, Inc. |
-| Press Representative | Mary Bryant, Wayne Wolfe |
 | Producer | Clear Channel Entertainment, Livent, Inc. |
-| Vice President, Casting and Creative Development, Livent | Arnold J. Mungioli |
-| assistant to general manager | Bill Klemm |
-| casting | Amy Schecter |
-| company manager | Steve Quinn |
 | executive producer | Beth Williams |
-| general manager | Frank P Scardino |
-| marketing | Inc. Fourfront |
-| press representative | Wayne Wolfe |
 | producer | "U.S." Livent Inc. |
 
 ## Stage Crew
@@ -2124,10 +2161,24 @@ No guest appearances recorded.
 | --- | --- |
 | 1st Assistant Stage Manager | Bryan Landrine |
 | 1st assistant stage manager | Bryan Landrine |
+| Assistant Company Manager | Suzanne Prueter |
 | Assistant Stage Manager | Andrew Neal, Chris Jamros |
+| Assistant to General Manager | Bill Klemm |
+| Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
+| Company Manager | Steve Quinn |
+| General Manager | Frank Scardino |
+| Marketing | FourFront, Inc. |
+| Press Representative | Mary Bryant, Wayne Wolfe |
 | Production Stage Manager | Mary Porter Hall, Marybeth Abel |
 | Stage Manager | Lori Lundquist, Mary Harwell |
+| Vice President, Casting and Creative Development, Livent | Arnold J. Mungioli |
 | assistant stage manager | Andrew Neal |
+| assistant to general manager | Bill Klemm |
+| casting | Amy Schecter |
+| company manager | Steve Quinn |
+| general manager | Frank P Scardino |
+| marketing | Inc. Fourfront |
+| press representative | Wayne Wolfe |
 | production stage manager | Mary Porter Hall |
 
 ## Orchestra

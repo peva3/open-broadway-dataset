@@ -406,12 +406,24 @@ people:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
     - role: "stage manager"
       name: "Jack Craig"
       person_id: "50163"
     - role: "assistant stage manager"
       name: "Karen Kristin"
       person_id: "61799"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "general manager"
+      name: "Sherman Gross"
+      person_id: "99789"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -421,6 +433,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Karen Kristin"
       person_id: "61799"
+    - role: "General Manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "Advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -599,15 +626,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs, Lawrence Weiner |
-| General Manager | Sherman Gross |
-| General Press Representative | Max Eisen |
-| Press Representative | Milly Schoenbaum |
 | Producer | Ken Gaston, Leonard J Goldberg |
-| advertising | Hy Jacobs |
-| general manager | Sherman Gross |
-| general press representative | Max Eisen |
-| press representative | Milly Schoenbaum |
 | producer | Leonard J Goldberg |
 | producer (in association with) | R Paul Woodville |
 
@@ -615,10 +634,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner |
 | Assistant Stage Manager | Karen Kristin |
+| General Manager | Sherman Gross |
+| General Press Representative | Max Eisen |
+| Press Representative | Milly Schoenbaum |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Jack Craig |
+| advertising | Hy Jacobs |
 | assistant stage manager | Karen Kristin |
+| general manager | Sherman Gross |
+| general press representative | Max Eisen |
+| press representative | Milly Schoenbaum |
 | production stage manager | Alan Hall |
 | stage manager | Jack Craig |
 

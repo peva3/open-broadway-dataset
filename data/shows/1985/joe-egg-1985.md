@@ -205,18 +205,60 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Bruce Birkenhead"
+      person_id: "13127"
+    - role: "casting"
+      name: "David Tochterman"
+      person_id: "22348"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "stage manager"
       name: "Kathy J Faul"
       person_id: "62721"
+    - role: "company manager"
+      name: "Lilli Afan"
+      person_id: "67259"
+    - role: "press representative"
+      name: "Sandra Manley"
+      person_id: "98497"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "Stage Manager"
       name: "Kathy J Faul"
       person_id: "62721"
+    - role: "Casting"
+      name: "David Tochterman"
+      person_id: "22348"
+    - role: "General Manager"
+      name: "Richard Berg"
+      person_id: "92520"
+    - role: "General Manager"
+      name: "Bruce Birkenhead"
+      person_id: "13127"
+    - role: "Company Manager"
+      name: "Lilli Afan"
+      person_id: "67259"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "Press Representative"
+      name: "Jim Baldassare"
+      person_id: "55435"
+    - role: "Press Representative"
+      name: "Leslie Anderson"
+      person_id: "66641"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra:
     - instrument: "Chairman of the Shubert Organization"
       performer: "Gerald Schoenfeld"
@@ -519,21 +561,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
 | Associate Producer | MTM Enterprises, Inc. |
-| Casting | David Tochterman |
-| Company Manager | Lilli Afan |
-| General Manager | Bruce Birkenhead, Richard Berg |
-| General Press Representative | Bill Evans &amp; Associates |
 | Original Producer | Roundabout Theatre Company |
-| Press Representative | Jim Baldassare, Leslie Anderson, Sandra Manley |
 | Producer | Emanuel Azenberg, Ivan Bloch, Roger Berlind, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Inc. Mtm Enterprises |
-| casting | David Tochterman |
-| company manager | Lilli Afan |
-| general manager | Bruce Birkenhead |
-| press representative | Sandra Manley |
 | producer | The Shubert Organization |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -541,8 +572,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | David Tochterman |
+| Company Manager | Lilli Afan |
+| General Manager | Bruce Birkenhead, Richard Berg |
+| General Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Jim Baldassare, Leslie Anderson, Sandra Manley |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Kathy J Faul |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | David Tochterman |
+| company manager | Lilli Afan |
+| general manager | Bruce Birkenhead |
+| press representative | Sandra Manley |
 | production stage manager | Franklin Keysar |
 | stage manager | Kathy J Faul |
 

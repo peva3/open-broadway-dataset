@@ -826,15 +826,36 @@ people:
       name: "Stephen Eich"
       person_id: "101253"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate company manager"
+      name: "Amy Beth Jacobs"
+      person_id: "4337"
+    - role: "press associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Devin M Keudell"
+      person_id: "23203"
     - role: "stage manager"
       name: "Fredric H Orner"
       person_id: "37120"
     - role: "production stage manager"
       name: "Malcolm Ewen"
       person_id: "71758"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -850,6 +871,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frankie Ocasio"
       person_id: "pbp-frankieocasio"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "Company Manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "Associate Company Manager"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "acoustic and upright bass"
       performer: "Bernie Minoso"
@@ -1461,22 +1509,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Amy Jacobs |
-| Casting | Bernard Telsey |
 | Co-Producer | Stephen Eich |
-| Company Manager | Devin Keudell |
-| General Manager | Nina Lannan Associates |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, John Barlow |
 | Producer | Brad Grey, Dan Klores, Edgar Dobie, James L Nederlander, Plenaro Productions |
-| advertising | Inc. Serino Coyne |
-| associate company manager | Amy Beth Jacobs |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Devin M Keudell |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press associate | Amy Jacobs |
-| press representative | Boneau  Bryan Brown |
 | producer | Plenaro Productions |
 | producer (co-producer) | Stephen Eich |
 | producer (in association with) | DreamWorks Records, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1485,10 +1519,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Assistant Stage Manager | Frankie Ocasio |
+| Associate Company Manager | Amy Jacobs |
+| Casting | Bernard Telsey |
+| Company Manager | Devin Keudell |
+| General Manager | Nina Lannan Associates |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, John Barlow |
 | Production Manager | Arthur P Siccardi |
 | Production Stage Manager | Malcolm Ewen |
 | Stage Manager | Fredric H Orner, Valerie Lau Kee |
+| advertising | Inc. Serino Coyne |
+| associate company manager | Amy Beth Jacobs |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Devin M Keudell |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press associate | Amy Jacobs |
+| press representative | Boneau  Bryan Brown |
 | production manager | Arthur Siccardi |
 | production stage manager | Malcolm Ewen |
 | stage manager | Fredric H Orner |

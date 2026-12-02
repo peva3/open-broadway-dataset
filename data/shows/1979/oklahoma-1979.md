@@ -690,15 +690,33 @@ people:
       name: "James M Nederlander"
       person_id: "51839"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "casting"
+      name: "Barry Moss"
+      person_id: "8577"
     - role: "production stage manager"
       name: "Bob D Bernard"
       person_id: "11969"
+    - role: "associate general manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
     - role: "stage manager"
       name: "Elise Warner"
       person_id: "29447"
+    - role: "general press representative"
+      name: "Fred Nathan"
+      person_id: "36567"
+    - role: "company manager"
+      name: "James Awe"
+      person_id: "51166"
     - role: "assistant stage manager"
       name: "Philip Rash"
       person_id: "89822"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Bob D Bernard"
       person_id: "11969"
@@ -708,6 +726,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Philip Rash"
       person_id: "89822"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Associate General Manager"
+      name: "Charlotte W Wilcox"
+      person_id: "17391"
+    - role: "Company Manager"
+      name: "James Awe"
+      person_id: "51166"
+    - role: "General Press Representative"
+      name: "Fred Nathan"
+      person_id: "36567"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1037,19 +1076,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Associate General Manager | Charlotte W Wilcox |
-| Casting | Barry Moss, Julie Hughes |
-| Company Manager | James Awe |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Fred Nathan |
 | Producer | James M Nederlander, Zev Buffman |
-| advertising | Ash  LeDonne |
-| associate general manager | Charlotte W Wilcox |
-| casting | Barry Moss |
-| company manager | James Awe |
-| general manager | Inc. Theatre Now |
-| general press representative | Fred Nathan |
 | producer | James M Nederlander |
 | producer (in association with) | Donald C Carter |
 
@@ -1057,10 +1084,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Philip Rash |
+| Associate General Manager | Charlotte W Wilcox |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | James Awe |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Fred Nathan |
 | Production Stage Manager | Bob D Bernard |
 | Stage Manager | Elise Warner |
+| advertising | Ash  LeDonne |
 | assistant stage manager | Philip Rash |
+| associate general manager | Charlotte W Wilcox |
+| casting | Barry Moss |
+| company manager | James Awe |
+| general manager | Inc. Theatre Now |
+| general press representative | Fred Nathan |
 | production stage manager | Bob D Bernard |
 | stage manager | Elise Warner |
 

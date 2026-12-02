@@ -532,15 +532,30 @@ people:
       name: "The Rose"
       person_id: "pbp-therose"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Helen V Meier"
+      person_id: "45663"
     - role: "stage manager"
       name: "John Fennessy"
       person_id: "57440"
     - role: "assistant stage manager"
       name: "John Ganzer"
       person_id: "57523"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
     - role: "production stage manager"
       name: "Michael Martorella"
       person_id: "78941"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Michael Martorella"
       person_id: "78941"
@@ -550,6 +565,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Ganzer"
       person_id: "57523"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Helen V Meier"
+      person_id: "45663"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -975,19 +1011,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner |
 | Associate Producer | Jean Luskin, Jerome Edson, The Rose, Thomas Pennini |
-| Casting | Fran Kumin, Meg Simon |
-| Company Manager | Helen V Meier |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | Gail Berman, Melvyn J. Estrin, Sidney Shlenker, Susan R. Rose, Zev Buffman |
-| advertising | Jon Wilner |
 | associate producer | "i" The Rose |
-| casting | Meg Simon |
-| company manager | Helen V Meier |
-| general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Sidney Shlenker |
 | producer (by arrangement with) | David Land, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -995,10 +1021,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
 | Assistant Stage Manager | John Ganzer |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Helen V Meier |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Michael Martorella |
 | Stage Manager | John Fennessy |
+| advertising | Jon Wilner |
 | assistant stage manager | John Ganzer |
+| casting | Meg Simon |
+| company manager | Helen V Meier |
+| general manager | Inc. Theatre Now |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Michael Martorella |
 | stage manager | John Fennessy |
 

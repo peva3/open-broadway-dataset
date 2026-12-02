@@ -192,9 +192,24 @@ people:
       name: "The Almeida Theatre"
       person_id: "pbp-thealmeidatheatre"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "company manager"
+      name: "James Triner"
+      person_id: "52228"
     - role: "stage manager"
       name: "Laura deBuys"
       person_id: "65041"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
@@ -204,6 +219,36 @@ people:
     - role: "Stage Manager"
       name: "Laura deBuys"
       person_id: "65041"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "Casting"
+      name: "Patsy Pollock"
+      person_id: "pbp-patsypollock"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Company Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Representative"
+      name: "Ellen Levine"
+      person_id: "pbp-ellenlevine"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Tom Santopietro"
       person_id: "105598"
@@ -430,19 +475,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Daniel Swee, Patsy Pollock |
-| Company Manager | James Triner |
-| General Manager | Stuart Thompson Productions |
-| General Press Representative | Aperture Public Relations |
 | Original Producer | The Almeida Theatre |
-| Press Representative | Adrian Bryan Brown, Ellen Levine, John Barlow, Susanne Tighe |
 | Producer | Joan Cullman, Robert Fox, Roger Berlind, Scott Rudin, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| casting | Daniel Swee |
-| company manager | James Triner |
-| general manager | Stuart Thompson Productions |
-| press representative | Boneau  Bryan Brown |
 | producer | Scott Rudin |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -450,8 +484,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Daniel Swee, Patsy Pollock |
+| Company Manager | James Triner |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Ellen Levine, John Barlow, Susanne Tighe |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Laura deBuys, Tom Santopietro |
+| advertising | Inc. Serino Coyne |
+| casting | Daniel Swee |
+| company manager | James Triner |
+| general manager | Stuart Thompson Productions |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Susie Cordon |
 | stage manager | Laura deBuys |
 

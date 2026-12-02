@@ -282,6 +282,15 @@ people:
       name: "Quentin H. McDonald"
       person_id: "pbp-quentinhmcdonald"
   crew:
+    - role: "general press representative"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "casting"
+      name: "David Tochterman"
+      person_id: "22348"
+    - role: "general manager"
+      name: "George Elmer"
+      person_id: "38675"
     - role: "assistant stage manager"
       name: "Jay Adler"
       person_id: "53230"
@@ -291,6 +300,9 @@ people:
     - role: "production stage manager"
       name: "Robert I Cohen"
       person_id: "94278"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "Production Stage Manager"
       name: "Robert I Cohen"
       person_id: "94278"
@@ -300,6 +312,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "Casting"
+      name: "David Tochterman"
+      person_id: "22348"
+    - role: "General Manager"
+      name: "Dorothy Olim Associates, Inc."
+      person_id: "pbp-dorothyolimassociatesinc"
+    - role: "General Manager"
+      name: "George Elmer"
+      person_id: "38675"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "General Press Representative"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "General Press Representative"
+      name: "Ben Morse"
+      person_id: "9261"
+    - role: "General Press Representative"
+      name: "Susan E. Lee"
+      person_id: "pbp-susanelee"
+    - role: "General Press Representative"
+      name: "Bill Shuttleworth"
+      person_id: "pbp-billshuttleworth"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -477,17 +516,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Golden Group |
 | Associate Producer | Annette R McDonald, Patricia Bayer, Quentin H. McDonald |
-| Casting | David Tochterman |
-| General Manager | Dorothy Olim Associates, Inc., George Elmer |
-| General Press Representative | Ben Morse, Bill Shuttleworth, C George Willard, Jeffrey Richards Associates, Susan E. Lee |
 | Producer | Kathleen Lindsey, Nicholas Neubauer, R Vincent Park, Zev Buffman |
-| advertising | The Golden Group |
 | associate producer | Annette R McDonald |
-| casting | David Tochterman |
-| general manager | George Elmer |
-| general press representative | C George Willard |
 | producer | R Vincent Park |
 | producer (in association with) | Martin Barandes |
 
@@ -495,10 +526,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
 | Assistant Stage Manager | Jay Adler |
+| Casting | David Tochterman |
+| General Manager | Dorothy Olim Associates, Inc., George Elmer |
+| General Press Representative | Ben Morse, Bill Shuttleworth, C George Willard, Jeffrey Richards Associates, Susan E. Lee |
 | Production Stage Manager | Robert I Cohen |
 | Stage Manager | K R Williams |
+| advertising | The Golden Group |
 | assistant stage manager | Jay Adler |
+| casting | David Tochterman |
+| general manager | George Elmer |
+| general press representative | C George Willard |
 | production stage manager | Robert I Cohen |
 | stage manager | K R Williams |
 

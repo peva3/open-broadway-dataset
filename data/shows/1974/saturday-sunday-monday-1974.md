@@ -198,6 +198,12 @@ people:
       name: "S. Spencer Davids"
       person_id: "pbp-sspencerdavids"
   crew:
+    - role: "press representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "company manager"
+      name: "David Wyler"
+      person_id: "22438"
     - role: "stage manager"
       name: "John Grigas"
       person_id: "57594"
@@ -210,6 +216,15 @@ people:
     - role: "Stage Manager"
       name: "John Grigas"
       person_id: "57594"
+    - role: "Company Manager"
+      name: "David Wyler"
+      person_id: "22438"
+    - role: "Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Press Representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -397,11 +412,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | David Wyler |
-| Press Representative | Cheryl Sue Dolby, The Merlin Group, Ltd. |
 | Producer | Barry M Brown, Fritz Holt, S. Spencer Davids |
-| company manager | David Wyler |
-| press representative | Cheryl Sue Dolby |
 | producer | Fritz Holt |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -409,7 +420,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | David Wyler |
+| Press Representative | Cheryl Sue Dolby, The Merlin Group, Ltd. |
 | Stage Manager | John Grigas, William Dodds |
+| company manager | David Wyler |
+| press representative | Cheryl Sue Dolby |
 | production stage manager | William Dodds |
 | stage manager | John Grigas |
 

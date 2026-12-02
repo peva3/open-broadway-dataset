@@ -432,6 +432,9 @@ people:
       name: "Moe Septee"
       person_id: "81460"
   crew:
+    - role: "press representative"
+      name: "Ellen Levene"
+      person_id: "29959"
     - role: "production stage manager"
       name: "Lee Murray"
       person_id: "65687"
@@ -444,6 +447,12 @@ people:
     - role: "Stage Manager"
       name: "Patricia Drylie"
       person_id: "86970"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -629,9 +638,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Betty Lee Hunt Associates, Inc., Ellen Levene |
 | Producer | Moe Septee |
-| press representative | Ellen Levene |
 | producer | Moe Septee |
 | producer (in association with) | Jack L Wolgin |
 
@@ -639,8 +646,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Betty Lee Hunt Associates, Inc., Ellen Levene |
 | Production Stage Manager | Lee Murray |
 | Stage Manager | Patricia Drylie |
+| press representative | Ellen Levene |
 | production stage manager | Lee Murray |
 | stage manager | Patricia Drylie |
 

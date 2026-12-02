@@ -101,9 +101,15 @@ people:
     - role: "production stage manager"
       name: "Elizabeth Stearns"
       person_id: "29759"
+    - role: "press representative"
+      name: "Saul Richman"
+      person_id: "98874"
     - role: "Production Stage Manager"
       name: "Elizabeth Stearns"
       person_id: "29759"
+    - role: "Press Representative"
+      name: "Saul Richman"
+      person_id: "98874"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -231,16 +237,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Saul Richman |
 | Producer | Lee Schumer, Morton Wolkowitz |
-| press representative | Saul Richman |
 | producer | Morton Wolkowitz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Saul Richman |
 | Production Stage Manager | Elizabeth Stearns |
+| press representative | Saul Richman |
 | production stage manager | Elizabeth Stearns |
 
 ## Orchestra

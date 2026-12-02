@@ -156,18 +156,57 @@ people:
       name: "Ashton Springer"
       person_id: "7500"
   crew:
+    - role: "press representative"
+      name: "Irene Gandy"
+      person_id: "48451"
     - role: "production stage manager"
       name: "Laurence Rothenberg"
       person_id: "65141"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "general press representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "casting"
+      name: "Meg Simon"
+      person_id: "77948"
     - role: "stage manager"
       name: "Neal Ann Stephens"
       person_id: "84000"
+    - role: "company manager"
+      name: "Stephanie S Hughley"
+      person_id: "101169"
+    - role: "general manager"
+      name: "Inc. Theatre Management Associates"
+      person_id: "103986"
     - role: "Production Stage Manager"
       name: "Laurence Rothenberg"
       person_id: "65141"
     - role: "Stage Manager"
       name: "Neal Ann Stephens"
       person_id: "84000"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
+    - role: "General Manager"
+      name: "Theatre Management Associates, Inc."
+      person_id: "pbp-theatremanagementassociatesinc"
+    - role: "Company Manager"
+      name: "Stephanie S Hughley"
+      person_id: "101169"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -345,21 +384,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Casting | Fran Kumin, Meg Simon |
-| Company Manager | Stephanie S Hughley |
 | Executive Producer | Ashton Springer |
-| General Manager | Theatre Management Associates, Inc. |
-| General Press Representative | Max Eisen |
-| Press Representative | Irene Gandy |
 | Producer | Jay J. Cohen, Louis Busch Hager Associates, Inc., Richard Press |
-| advertising | Lawrence Weiner And Associates |
-| casting | Meg Simon |
-| company manager | Stephanie S Hughley |
 | executive producer | Ashton Springer |
-| general manager | Inc. Theatre Management Associates |
-| general press representative | Max Eisen |
-| press representative | Irene Gandy |
 | producer | Richard Press |
 | producer (in association with) | Yale Repertory Theatre |
 
@@ -367,8 +394,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Stephanie S Hughley |
+| General Manager | Theatre Management Associates, Inc. |
+| General Press Representative | Max Eisen |
+| Press Representative | Irene Gandy |
 | Production Stage Manager | Laurence Rothenberg |
 | Stage Manager | Neal Ann Stephens |
+| advertising | Lawrence Weiner And Associates |
+| casting | Meg Simon |
+| company manager | Stephanie S Hughley |
+| general manager | Inc. Theatre Management Associates |
+| general press representative | Max Eisen |
+| press representative | Irene Gandy |
 | production stage manager | Laurence Rothenberg |
 | stage manager | Neal Ann Stephens |
 

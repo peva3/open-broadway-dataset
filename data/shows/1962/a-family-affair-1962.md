@@ -570,9 +570,24 @@ people:
     - role: "assistant stage manager"
       name: "Geoffry Brown"
       person_id: "38232"
+    - role: "press"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "company manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
     - role: "stage manager"
       name: "James Bronson"
       person_id: "51256"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "press representative"
+      name: "Lila Glaser"
+      person_id: "67196"
     - role: "production stage manager"
       name: "Richard Evans"
       person_id: "92697"
@@ -585,6 +600,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Geoffry Brown"
       person_id: "38232"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Company Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -792,28 +822,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Company Manager | Ira Bernstein |
-| General Manager | Joseph Harris |
-| General Press Representative | Harvey B Sabinson |
-| Press Representative | Lila Glaser King |
 | Producer | Andrew Siff |
-| advertising | Ingram Ash |
 | assistant to the producer | Gordon Bogdan |
-| company manager | Ira Bernstein |
-| general manager | Joseph Harris |
-| press | Harvey B Sabinson |
-| press representative | Lila Glaser |
 | producer | Andrew Siff |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Geoffry Brown |
+| Company Manager | Ira Bernstein |
+| General Manager | Joseph Harris |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Lila Glaser King |
 | Production Stage Manager | Richard Evans |
 | Stage Manager | James Bronson |
+| advertising | Ingram Ash |
 | assistant stage manager | Geoffry Brown |
+| company manager | Ira Bernstein |
+| general manager | Joseph Harris |
+| press | Harvey B Sabinson |
+| press representative | Lila Glaser |
 | production stage manager | Richard Evans |
 | stage manager | James Bronson |
 

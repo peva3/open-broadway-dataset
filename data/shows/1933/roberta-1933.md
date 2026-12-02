@@ -659,9 +659,15 @@ people:
       name: "Max Gordon"
       person_id: "77337"
   crew:
+    - role: "general manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
     - role: "stage manager"
       name: "Frank Hall"
       person_id: "35527"
+    - role: "press representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
     - role: "assistant stage manager"
       name: "William Torpey"
       person_id: "111612"
@@ -674,6 +680,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Torpey"
       person_id: "111612"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Press Representative"
+      name: "Howard S Benedict"
+      person_id: "47526"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -910,19 +922,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Ben A Boyar |
-| Press Representative | Howard S Benedict |
 | Producer | Max Gordon |
-| general manager | Ben A Boyar |
-| press representative | Howard S Benedict |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | George Djimos, William Torpey |
+| General Manager | Ben A Boyar |
+| Press Representative | Howard S Benedict |
 | Stage Manager | Frank Hall |
 | assistant stage manager | William Torpey |
+| general manager | Ben A Boyar |
+| press representative | Howard S Benedict |
 | stage manager | Frank Hall |
 
 ## Orchestra

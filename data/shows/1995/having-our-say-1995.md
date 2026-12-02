@@ -162,18 +162,45 @@ people:
       name: "McCarter Theatre"
       person_id: "pbp-mccartertheatre"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Ed DeShae"
       person_id: "26547"
+    - role: "company manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
     - role: "Stage Manager"
       name: "Ed DeShae"
       person_id: "26547"
+    - role: "General Manager"
+      name: "Robert Cole Productions, Inc."
+      person_id: "pbp-robertcoleproductionsinc"
+    - role: "Company Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Marketing Manager"
+      name: "Karen Zornow"
+      person_id: "pbp-karenzornow"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
@@ -590,17 +617,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Lisa M Poyer |
-| General Manager | Robert Cole Productions, Inc. |
-| Marketing Manager | Karen Zornow |
 | Original Producer | McCarter Theatre |
-| Press Representative | Aperture Public Relations |
 | Producer | Camille O. Cosby, Judith Rutherford James |
-| advertising | Inc. Serino Coyne |
-| company manager | Lisa M Poyer |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Boneau  Bryan Brown |
 | producer | Judith Rutherford James |
 | producer (in association with) | Inc. Dreyfuss/james Productions |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -609,8 +627,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Lisa M Poyer |
+| General Manager | Robert Cole Productions, Inc. |
+| Marketing Manager | Karen Zornow |
+| Press Representative | Aperture Public Relations |
 | Production Stage Manager | Karen Armstrong, Martin Gold |
 | Stage Manager | Ed DeShae |
+| advertising | Inc. Serino Coyne |
+| company manager | Lisa M Poyer |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Martin Gold |
 | stage manager | Ed DeShae |
 

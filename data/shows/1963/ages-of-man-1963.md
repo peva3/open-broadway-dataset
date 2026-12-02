@@ -60,7 +60,22 @@ people:
     - role: "Producer"
       name: "Alexander H Cohen"
       person_id: "2633"
-  crew: []
+  crew:
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
+    - role: "Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "Press Representative"
+      name: "Robin Rudd"
+      person_id: "95174"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -103,7 +118,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -193,15 +207,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Roy A Somlyo |
-| Press Representative | David P Rothenberg, Michael Alpert, Robin Rudd |
 | Producer | Alexander H Cohen |
-| general manager | Roy A Somlyo |
 | producer | Alexander H Cohen |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Roy A Somlyo |
+| Press Representative | David P Rothenberg, Michael Alpert, Robin Rudd |
+| general manager | Roy A Somlyo |
 
 ## Orchestra
 
@@ -236,7 +251,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

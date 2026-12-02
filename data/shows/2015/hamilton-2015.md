@@ -1119,6 +1119,9 @@ people:
       name: "Maggie Brohn"
       person_id: "71617"
   crew:
+    - role: "casting"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
@@ -1128,6 +1131,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Deanna Weiner"
       person_id: "pbp-deannaweiner"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Bethany Knox"
+      person_id: "10359"
+    - role: "Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "Assistant Company Manager"
+      name: "Kaitlin Fine"
+      person_id: "pbp-kaitlinfine"
+    - role: "General Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Press Representative"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Amber White"
       person_id: "pbp-amberwhite"
@@ -1179,6 +1206,75 @@ people:
     - role: "Production Manager"
       name: "Bridget Van Dyke"
       person_id: "pbp-bridgetvandyke"
+    - role: "Associate General Manager"
+      name: "Beth Renoni"
+      person_id: "pbp-bethrenoni"
+    - role: "Associate General Manager"
+      name: "Dana Li"
+      person_id: "pbp-danali"
+    - role: "Assistant General Manager"
+      name: "Dana Li"
+      person_id: "pbp-danali"
+    - role: "Associate Company Manager"
+      name: "Joshua Grace"
+      person_id: "pbp-joshuagrace"
+    - role: "Associate Company Manager"
+      name: "Anna Cortabitarte"
+      person_id: "pbp-annacortabitarte"
+    - role: "Associate Company Manager"
+      name: "Justin Gleiberman"
+      person_id: "pbp-justingleiberman"
+    - role: "General Press Representative"
+      name: "The Press Room"
+      person_id: "pbp-thepressroom"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Press Representative"
+      name: "Joe Trentacosta"
+      person_id: "56527"
+    - role: "Press Representative"
+      name: "Miguel Mendiola"
+      person_id: "pbp-miguelmendiola"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Diane Vadnal"
+      person_id: "pbp-dianevadnal"
+    - role: "Press Representative"
+      name: "Gerilyn Shur"
+      person_id: "pbp-gerilynshur"
+    - role: "Press Representative"
+      name: "Maddie Greenberg"
+      person_id: "pbp-maddiegreenberg"
+    - role: "Press Representative"
+      name: "Nathan Souza"
+      person_id: "pbp-nathansouza"
+    - role: "Press Representative"
+      name: "Louisa Pancoast"
+      person_id: "pbp-louisapancoast"
+    - role: "Press Representative"
+      name: "Christian Heino"
+      person_id: "pbp-christianheino"
+    - role: "Advertising"
+      name: "RPM"
+      person_id: "pbp-rpm"
+    - role: "Press Representative"
+      name: "Nina Ward"
+      person_id: "pbp-ninaward"
+    - role: "Associate Company Manager"
+      name: "Nicole Parlamas"
+      person_id: "pbp-nicoleparlamas"
+    - role: "Assistant Company Manager"
+      name: "Nicole Parlamas"
+      person_id: "pbp-nicoleparlamas"
+    - role: "Associate Company Manager"
+      name: "Celina Lam"
+      person_id: "pbp-celinalam"
+    - role: "Associate Company Manager"
+      name: "Holli Campbell"
+      person_id: "pbp-hollicampbell"
   orchestra:
     - instrument: "Keyboard"
       performer: "Alex Lacamoire"
@@ -5530,28 +5626,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM, SpotCo |
-| Assistant Company Manager | Kaitlin Fine, Nicole Parlamas |
-| Assistant General Manager | Dana Li |
-| Associate Company Manager | Anna Cortabitarte, Celina Lam, Holli Campbell, Joshua Grace, Justin Gleiberman, Nicole Parlamas |
-| Associate General Manager | Beth Renoni, Dana Li |
-| Casting | Bethany Knox, Telsey + Company |
-| Company Manager | Brig Berney |
 | Executive Producer | Maggie Brohn |
-| General Press Representative | Sam+Rudy+Media+Relations, The Press Room |
-| Press Representative | Christian Heino, Diane Vadnal, Gerilyn Shur, Jim Byk, Joe Trentacosta, Kelly Guiod, Louisa Pancoast, Maddie Greenberg, Miguel Mendiola, Nathan Souza, Nina Ward, Sam Rudy, Shane Marshall Brown |
 | Producer | Jeffrey Seller, Jill Furman, Sander Jacobs, The Public Theater |
-| casting | Telsey + Company |
 | producer | The Public Theater |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM, SpotCo |
+| Assistant Company Manager | Kaitlin Fine, Nicole Parlamas |
+| Assistant General Manager | Dana Li |
 | Assistant Stage Manager | Amber White, Charlene Speyerer, Cody Renard Richard, Deanna Weiner, Janette Braggs, Josh Blye, Raynelle Wright, Tesia Childs, Trisha Henson |
+| Associate Company Manager | Anna Cortabitarte, Celina Lam, Holli Campbell, Joshua Grace, Justin Gleiberman, Nicole Parlamas |
+| Associate General Manager | Beth Renoni, Dana Li |
+| Casting | Bethany Knox, Telsey + Company |
+| Company Manager | Brig Berney |
+| General Press Representative | Sam+Rudy+Media+Relations, The Press Room |
+| Press Representative | Christian Heino, Diane Vadnal, Gerilyn Shur, Jim Byk, Joe Trentacosta, Kelly Guiod, Louisa Pancoast, Maddie Greenberg, Miguel Mendiola, Nathan Souza, Nina Ward, Sam Rudy, Shane Marshall Brown |
 | Production Manager | Bridget Van Dyke |
 | Production Stage Manager | Amber White, E. Cameron Holsinger, J Philip Bassett, Saori Yokoo |
 | Stage Manager | Deanna Weiner, E. Cameron Holsinger, Raynelle Wright, Sara Gammage, Scott Rowen, Tesia Childs |
+| casting | Telsey + Company |
 
 ## Orchestra
 

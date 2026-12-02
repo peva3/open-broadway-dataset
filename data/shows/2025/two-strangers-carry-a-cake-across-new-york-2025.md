@@ -238,6 +238,15 @@ people:
       name: "Leila Sykes"
       person_id: "pbp-leilasykes"
   crew:
+    - role: "Original UK Casting"
+      name: "Julia Horan"
+      person_id: "pbp-juliahoran"
+    - role: "US Casting"
+      name: "C12 Casting"
+      person_id: "pbp-c12casting"
+    - role: "US Casting"
+      name: "Stephen Kopel"
+      person_id: "101315"
     - role: "Production Stage Manager"
       name: "Judith Schoenfeld"
       person_id: "60736"
@@ -253,6 +262,36 @@ people:
     - role: "Production Props"
       name: "Emiliano Pares"
       person_id: "pbp-emilianopares"
+    - role: "Company Manager"
+      name: "Eric Rothstein"
+      person_id: "pbp-ericrothstein"
+    - role: "Assistant Company Manager"
+      name: "Michelle Yard"
+      person_id: "pbp-michelleyard"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Caitlin Brightman"
+      person_id: "pbp-caitlinbrightman"
+    - role: "Press Representative"
+      name: "Shea McGovern"
+      person_id: "pbp-sheamcgovern"
+    - role: "Advertising"
+      name: "The Pekoe Group"
+      person_id: "103860"
+    - role: "Marketing"
+      name: "The Pekoe Group"
+      person_id: "103860"
+    - role: "Assistant Company Manager"
+      name: "Bella Cordova"
+      person_id: "pbp-bellacordova"
   orchestra:
     - instrument: "Keyboard"
       performer: "Ted Arthur"
@@ -1047,26 +1086,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Pekoe Group |
-| Assistant Company Manager | Bella Cordova, Michelle Yard |
 | Associate Producer | Amy Hetherington, Evan Shalat, Harrison Rose, Jack Eidson, Jonny Godbold, Leila Sykes |
 | Co-Producer | Abrams Corr Riemer Productions, Agrawal &amp; PBT/JKDNV Productions, Aleff &amp; Nothing Ventured/Flatto Turchin, Cecilia Lin/Wanyue Jie, Dennis Trunfio, Evan McGill, James L Nederlander, Kevin Shen/We Believe, Laura Lonergan, Liddell Shilaimon/John Voege, Marc David Levine &amp; Stephen S. Miller, Merrie L. Davis/Tony Spinosa &amp; Barbara Gallay, Michael Patrick &amp; Paul Gavriani, Nicole Eisenberg/Willette &amp; Manny Klausner, Oki Wallace-Phoebe/Laurie Tisch &amp; Greg Field, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, The Transatlantic Alliance/IPN, Walport Productions |
-| Company Manager | Eric Rothstein |
-| General Press Representative | Vivacity Media Group |
-| Marketing | The Pekoe Group |
-| Original UK Casting | Julia Horan |
-| Press Representative | Caitlin Brightman, Leslie Papa, Shea McGovern, Whitney Holden Gore |
 | Producer | Clemmie Forfar, Glass Half Full Productions, Jamie Wilson Productions, Kevin McCollum, Lucas McMahon, Oliver Mackwood, Tim Johanson, Victoria Weinberg |
-| US Casting | C12 Casting, Stephen Kopel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Pekoe Group |
+| Assistant Company Manager | Bella Cordova, Michelle Yard |
 | Assistant Stage Manager | Thea McRae |
+| Company Manager | Eric Rothstein |
+| General Press Representative | Vivacity Media Group |
+| Marketing | The Pekoe Group |
+| Original UK Casting | Julia Horan |
+| Press Representative | Caitlin Brightman, Leslie Papa, Shea McGovern, Whitney Holden Gore |
 | Production Props | BB Prop Services, Emiliano Pares |
 | Production Stage Manager | Judith Schoenfeld |
 | Stage Manager | Alfredo Macias |
+| US Casting | C12 Casting, Stephen Kopel |
 
 ## Orchestra
 

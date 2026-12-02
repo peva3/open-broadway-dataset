@@ -453,6 +453,9 @@ people:
     - role: "stage manager"
       name: "Bob Paschall"
       person_id: "12112"
+    - role: "press representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
     - role: "Stage Manager"
       name: "Bob Paschall"
       person_id: "12112"
@@ -462,6 +465,18 @@ people:
     - role: "Stage Manager"
       name: "Bruce Blaine"
       person_id: "13128"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Company Manager"
+      name: "Jack Potter"
+      person_id: "50568"
+    - role: "Press Representative"
+      name: "Harry Davies"
+      person_id: "43892"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -642,18 +657,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Jack Potter |
-| General Manager | Al Goldin |
-| Press Representative | Harry Davies, Irvin Dorfman |
 | Producer | Carroll Masterson, Eddie Bracken, Harris Masterson |
-| press representative | Irvin Dorfman |
 | producer | Carroll Masterson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jack Potter |
+| General Manager | Al Goldin |
+| Press Representative | Harry Davies, Irvin Dorfman |
 | Stage Manager | Bob Paschall, Bruce Blaine, Joseph Dooley |
+| press representative | Irvin Dorfman |
 | stage manager | Bob Paschall |
 
 ## Orchestra

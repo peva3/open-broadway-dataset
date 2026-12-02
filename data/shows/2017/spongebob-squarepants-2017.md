@@ -439,6 +439,21 @@ people:
       name: "Susan Vargo"
       person_id: "102215"
   crew:
+    - role: "general manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "casting"
+      name: "Patrick Goodwin"
+      person_id: "87184"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Patrick Goodwin"
+      person_id: "87184"
+    - role: "Initial Development Casting"
+      name: "Calleri Casting"
+      person_id: "14007"
     - role: "Production Stage Manager"
       name: "Julia P Jones"
       person_id: "61008"
@@ -451,6 +466,30 @@ people:
     - role: "Production Properties Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "Assistant Company Manager"
+      name: "Justin Gleiberman"
+      person_id: "pbp-justingleiberman"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Amy Kass"
+      person_id: "pbp-amykass"
+    - role: "Press Representative"
+      name: "Melissa Cohen"
+      person_id: "pbp-melissacohen"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Advertising, Marketing & Insights"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "On the Rialto"
+      person_id: "86069"
     - role: "Stage Manager"
       name: "Lizzy Lee"
       person_id: "pbp-lizzylee"
@@ -469,6 +508,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "Associate Company Manager"
+      name: "Justin Gleiberman"
+      person_id: "pbp-justingleiberman"
+    - role: "Press Representative"
+      name: "Adriana Douzos"
+      person_id: "pbp-adrianadouzos"
   orchestra:
     - instrument: "Keyboard"
       performer: "Julie McBride"
@@ -1979,30 +2024,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising, Marketing & Insights | Serino Coyne |
-| Assistant Company Manager | Justin Gleiberman |
-| Associate Company Manager | Justin Gleiberman |
-| Casting | Patrick Goodwin, Telsey + Company |
-| Company Manager | Penelope Daulton |
 | Executive Producer | Susan Vargo |
-| General Press Representative | Aperture Public Relations |
-| Initial Development Casting | Calleri Casting |
-| Marketing | On the Rialto |
-| Press Representative | Adriana Douzos, Amy Kass, Chris Boneau, Melissa Cohen |
 | Producer | Kelp On The Road, Nickelodeon, SonyATV+Music+Publishing, The Araca Group |
-| casting | Patrick Goodwin |
 | executive producer | Susan Vargo |
-| general manager | 321 Theatrical Management |
 | producer | Kelp On The Road |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising, Marketing & Insights | Serino Coyne |
+| Assistant Company Manager | Justin Gleiberman |
 | Assistant Stage Manager | David Sugarman, Joe Bowerman, Lizzy Lee, Lou Castro, Mary Macleod |
+| Associate Company Manager | Justin Gleiberman |
+| Casting | Patrick Goodwin, Telsey + Company |
+| Company Manager | Penelope Daulton |
+| General Press Representative | Aperture Public Relations |
+| Initial Development Casting | Calleri Casting |
+| Marketing | On the Rialto |
+| Press Representative | Adriana Douzos, Amy Kass, Chris Boneau, Melissa Cohen |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Julia P Jones |
 | Stage Manager | Lizzy Lee, Mary Macleod, Matthew Lacey |
+| casting | Patrick Goodwin |
+| general manager | 321 Theatrical Management |
 
 ## Orchestra
 

@@ -481,15 +481,30 @@ people:
       name: "Jerome Minskoff"
       person_id: "54828"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Barry Kearsley"
       person_id: "8549"
+    - role: "casting"
+      name: "Howard Feuer"
+      person_id: "47405"
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
     - role: "assistant stage manager"
       name: "Randall Whitescarver"
       person_id: "91308"
+    - role: "company manager"
+      name: "Steven H David"
+      person_id: "101655"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -505,6 +520,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Randall Whitescarver"
       person_id: "91308"
+    - role: "Casting"
+      name: "Howard Feuer"
+      person_id: "47405"
+    - role: "General Manager"
+      name: "Joseph P. Harris Associates"
+      person_id: "pbp-josephpharrisassociates"
+    - role: "Company Manager"
+      name: "Steven H David"
+      person_id: "101655"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra:
     - instrument: "keyboard 3"
       performer: "Myles Chase"
@@ -957,18 +987,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Howard Feuer |
-| Company Manager | Steven H David |
 | Executive Producer | Jules Fisher |
-| General Manager | Joseph P. Harris Associates |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | Jerome Minskoff, Roger Berlind, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Howard Feuer |
-| company manager | Steven H David |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | The Shubert Organization |
 | producer (in association with) | Jonathan Farkas |
 
@@ -976,10 +996,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Kenneth Hanson, Randall Whitescarver |
+| Casting | Howard Feuer |
+| Company Manager | Steven H David |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Barry Kearsley, Perry Cline |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Randall Whitescarver |
+| casting | Howard Feuer |
+| company manager | Steven H David |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Phil Friedman |
 | stage manager | Barry Kearsley |
 

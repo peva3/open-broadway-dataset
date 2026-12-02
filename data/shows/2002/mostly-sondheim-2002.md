@@ -91,15 +91,45 @@ people:
     - role: "stage manager"
       name: "Evan Ensign"
       person_id: "32703"
+    - role: "company manager"
+      name: "Gillian Roth"
+      person_id: "40563"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "assistant company manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "lct general press representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "Stage Manager"
       name: "Evan Ensign"
       person_id: "32703"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "LCT Associate General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "Company Manager"
+      name: "Gillian Roth"
+      person_id: "40563"
+    - role: "Assistant Company Manager"
+      name: "Josh Lowenthal"
+      person_id: "60313"
+    - role: "LCT General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Rave Advertising"
+      person_id: "pbp-raveadvertising"
   orchestra:
     - instrument: "bass"
       performer: "Jon Burr"
@@ -344,26 +374,26 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
-| Assistant Company Manager | Josh Lowenthal |
-| Company Manager | Gillian Roth |
-| LCT Associate General Manager | Adam Siegel |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Philip Rinaldi |
 | Producer | Lincoln Center Theater |
-| assistant company manager | Josh Lowenthal |
-| company manager | Gillian Roth |
-| lct general manager | Steven C Callahan |
-| lct general press representative | Philip Rinaldi |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Rave Advertising |
+| Assistant Company Manager | Josh Lowenthal |
+| Company Manager | Gillian Roth |
+| LCT Associate General Manager | Adam Siegel |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Evan Ensign |
+| assistant company manager | Josh Lowenthal |
+| company manager | Gillian Roth |
+| lct general manager | Steven C Callahan |
+| lct general press representative | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
 | stage manager | Evan Ensign |
 

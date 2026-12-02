@@ -308,15 +308,33 @@ people:
       name: "Jim Loeks"
       person_id: "pbp-jimloeks"
   crew:
+    - role: "marketing"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "press representative"
+      name: "Irene Gandy"
+      person_id: "48451"
     - role: "production stage manager"
       name: "Katherine Lee Boyer"
       person_id: "62313"
+    - role: "general manager"
+      name: "Laura Heller"
+      person_id: "64926"
     - role: "stage manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
+    - role: "company manager"
+      name: "Michael Lonergan"
+      person_id: "78910"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -329,6 +347,33 @@ people:
     - role: "Stage Manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Laura Heller"
+      person_id: "64926"
+    - role: "Company Manager"
+      name: "Michael Lonergan"
+      person_id: "78910"
+    - role: "General Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Michelle Patrick"
+      person_id: "pbp-michellepatrick"
+    - role: "Press Representative"
+      name: "Michael Dressel"
+      person_id: "pbp-michaeldressel"
+    - role: "Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "A Scott Falk"
+      person_id: "335"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -817,33 +862,33 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Jack W. Batman, Lionel Goldfrank III, Tonja Walker Davidson |
-| Casting | Bernard Telsey |
-| Company Manager | A Scott Falk, Michael Lonergan |
-| General Manager | Laura Heller |
-| General Press Representative | Irene Gandy |
-| Marketing | The Nancy Richards Group |
 | Original Producer | Hartford Stage |
-| Press Representative | Michael Dressel, Michelle Patrick |
 | Producer | Barrie Loeks, Dori Berinstein, Ellen Berman, Frederic B. Vogel, Howard R. Berlin, Irving Welzer, Jeffrey Richards, Jerry Frankel, Jim Loeks, Les Goldman, Libby Adler Mages, Mari Glick, Pearl Berman Greenwald, Raymond J Greenwald, Richard Gross, Terry Schnuck |
-| advertising | Inc. Serino Coyne |
 | assistant to the producer | Eric Sanders |
 | associate producer | Lionel Goldfrank III |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Michael Lonergan |
-| general manager | Laura Heller |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Irene Gandy |
 | producer | Irving Welzer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Bernard Telsey |
+| Company Manager | A Scott Falk, Michael Lonergan |
+| General Manager | Laura Heller |
+| General Press Representative | Irene Gandy |
+| Marketing | The Nancy Richards Group |
+| Press Representative | Michael Dressel, Michelle Patrick |
 | Production Manager | Peter Fulbright, Tech Production Services, Inc. |
 | Production Stage Manager | Katherine Lee Boyer |
 | Stage Manager | Matthew Aaron Stern |
+| advertising | Inc. Serino Coyne |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Michael Lonergan |
+| general manager | Laura Heller |
+| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Irene Gandy |
 | production manager | Peter Fulbright |
 | production stage manager | Katherine Lee Boyer |
 | stage manager | Matthew Aaron Stern |

@@ -561,12 +561,24 @@ people:
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "general manager"
+      name: "Albert Poland"
+      person_id: "2197"
     - role: "production stage manager"
       name: "Malcolm Ewen"
       person_id: "71758"
+    - role: "company manager"
+      name: "Mitchell A Weiss"
+      person_id: "81183"
     - role: "stage manager"
       name: "Robyn Karen Taylor"
       person_id: "95216"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Stage Manager"
       name: "Malcolm Ewen"
       person_id: "71758"
@@ -576,6 +588,18 @@ people:
     - role: "Stage Manager"
       name: "Robyn Karen Taylor"
       person_id: "95216"
+    - role: "General Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Company Manager"
+      name: "Mitchell Weiss"
+      person_id: "81215"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "harmonica, saw, jaw harp, banjo"
       performer: "LJ Slavin"
@@ -1092,23 +1116,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Mitchell Weiss |
-| General Manager | Albert Poland |
-| General Press Representative | Fred Nathan &amp; Associates |
 | Producer | Jujamcyn Theaters, Steppenwolf Theatre Company, Suntory International Corporation, The Shubert Organization |
-| advertising | Inc. Serino Coyne |
-| company manager | Mitchell A Weiss |
-| general manager | Albert Poland |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Suntory International Corporation |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Mitchell Weiss |
+| General Manager | Albert Poland |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Malcolm Ewen |
 | Stage Manager | Janet Friedman, Robyn Karen Taylor |
+| advertising | Inc. Serino Coyne |
+| company manager | Mitchell A Weiss |
+| general manager | Albert Poland |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Malcolm Ewen |
 | stage manager | Robyn Karen Taylor |
 

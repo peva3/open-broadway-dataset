@@ -73,15 +73,63 @@ people:
       name: "Tate Entertainment Group"
       person_id: "103110"
   crew:
+    - role: "general manager"
+      name: "Entertainment Production Group"
+      person_id: "31070"
+    - role: "personal publicity for mr. leguizamo"
+      name: "Ina Treciokas"
+      person_id: "48218"
+    - role: "advertising"
+      name: "Jim Weiner"
+      person_id: "55588"
+    - role: "company manager"
+      name: "Jonathan Shulman"
+      person_id: "59199"
     - role: "stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "associate general manager"
+      name: "Paul Morer Productions"
+      person_id: "87852"
+    - role: "marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
     - role: "production stage manager"
       name: "Todd Grove"
       person_id: "105228"
     - role: "Production Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "General Manager"
+      name: "Entertainment Production Group"
+      person_id: "31070"
+    - role: "Associate General Manager"
+      name: "Paul Morer"
+      person_id: "87851"
+    - role: "Company Manager"
+      name: "Jonathan Shulman"
+      person_id: "59199"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Press Representative"
+      name: "Terry M. Lilly"
+      person_id: "pbp-terrymlilly"
+    - role: "Personal Publicity for Mr. Leguizamo"
+      name: "Ina Treciokas"
+      person_id: "48218"
+    - role: "Personal Publicity for Mr. Leguizamo"
+      name: "Lisa Kussell"
+      person_id: "pbp-lisakussell"
+    - role: "Marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -312,6 +360,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Tate Entertainment Group |
+| producer | Tate Entertainment Group |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising | Lawrence Weiner And Associates |
 | Associate General Manager | Paul Morer |
 | Company Manager | Jonathan Shulman |
@@ -320,20 +375,13 @@ No music credits recorded.
 | Marketing | The Karpel Group |
 | Personal Publicity for Mr. Leguizamo | Ina Treciokas, Lisa Kussell |
 | Press Representative | Jim Randolph, Terry M. Lilly |
-| Producer | Tate Entertainment Group |
+| Production Stage Manager | Pat Sosnow |
 | advertising | Jim Weiner |
 | associate general manager | Paul Morer Productions |
 | company manager | Jonathan Shulman |
 | general manager | Entertainment Production Group |
 | marketing | The Karpel Group |
 | personal publicity for mr. leguizamo | Ina Treciokas |
-| producer | Tate Entertainment Group |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Pat Sosnow |
 | production stage manager | Todd Grove |
 | stage manager | Pat Sosnow |
 

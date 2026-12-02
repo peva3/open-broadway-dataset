@@ -398,6 +398,12 @@ people:
       name: "Allen M Shore"
       person_id: "3792"
   crew:
+    - role: "general press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Clifford Schwartz"
       person_id: "19112"
@@ -407,6 +413,9 @@ people:
     - role: "stage manager"
       name: "Mark Rubinsky"
       person_id: "74779"
+    - role: "casting"
+      name: "Stuart Howard Associates"
+      person_id: "101839"
     - role: "Production Stage Manager"
       name: "Larry Forde"
       person_id: "64695"
@@ -416,6 +425,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Clifford Schwartz"
       person_id: "19112"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "General Press Representative"
+      name: "Mark Goldstaub"
+      person_id: "74639"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -607,13 +625,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Stuart Howard |
-| General Press Representative | Mark Goldstaub |
 | Producer | Allen M Shore, Edward H Davis |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Stuart Howard Associates |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Allen M Shore |
 | producer (in association with) | Marty Feinberg |
 
@@ -621,10 +633,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Clifford Schwartz |
+| Casting | Stuart Howard |
+| General Press Representative | Mark Goldstaub |
 | Production Stage Manager | Larry Forde |
 | Stage Manager | Mark Rubinsky |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Clifford Schwartz |
+| casting | Stuart Howard Associates |
+| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Larry Forde |
 | stage manager | Mark Rubinsky |
 

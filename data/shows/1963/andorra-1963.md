@@ -343,6 +343,9 @@ people:
     - role: "Stage Manager"
       name: "Jack Merigold"
       person_id: "50499"
+    - role: "General Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -513,7 +516,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Howard Atlee |
 | Producer | Cheryl Crawford, Roger L Stevens |
 | producer | Roger L Stevens |
 
@@ -521,6 +523,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Howard Atlee |
 | Production Stage Manager | Charles Forsythe |
 | Stage Manager | Jack Merigold |
 | production stage manager | Charles Forsythe |

@@ -567,6 +567,9 @@ people:
     - role: "stage manager"
       name: "D W Koehler"
       person_id: "20376"
+    - role: "press representative"
+      name: "Martin Schwartz"
+      person_id: "75354"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
@@ -576,6 +579,12 @@ people:
     - role: "Stage Manager"
       name: "D W Koehler"
       person_id: "20376"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Martin Schwartz"
+      person_id: "75354"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -782,17 +791,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Frank Goodman, Martin Schwartz |
 | Producer | Mitch Miller |
-| press representative | Martin Schwartz |
 | producer | Mitch Miller |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Frank Goodman, Martin Schwartz |
 | Production Stage Manager | William Dodds |
 | Stage Manager | D W Koehler |
+| press representative | Martin Schwartz |
 | production stage manager | William Dodds |
 | stage manager | D W Koehler |
 

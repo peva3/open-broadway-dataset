@@ -354,6 +354,12 @@ people:
       name: "Theatre Calgary"
       person_id: "pbp-theatrecalgary"
   crew:
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "Casting"
+      name: "Peter Van Dam"
+      person_id: "pbp-petervandam"
     - role: "Production Stage Manager"
       name: "Mary Macleod"
       person_id: "76042"
@@ -366,6 +372,39 @@ people:
     - role: "Production Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "General Manager"
+      name: "Alchemy Production Group LLC"
+      person_id: "pbp-alchemyproductiongroupllc"
+    - role: "Company Manager"
+      name: "Dave Ehle"
+      person_id: "21401"
+    - role: "Assistant Company Manager"
+      name: "Lily Miller"
+      person_id: "pbp-lilymiller"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Shea McGovern"
+      person_id: "pbp-sheamcgovern"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Creative Marketing, Digital Strategy & Social"
+      name: "Super Awesome Friends"
+      person_id: "pbp-superawesomefriends"
   orchestra:
     - instrument: "Keyboard"
       performer: "Paul Staroba"
@@ -722,23 +761,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Assistant Company Manager | Lily Miller |
-| Casting | Peter Van Dam, The TRC Company |
 | Co-Producer | Craig Senyk, Crossroads Live, D'Angora Padgett Productions/Willette Klausner-Awesome Daughters, Jean Taylor/David Stillman, Jeffrey Simno &amp; Molly Mahoney, John Gore Organization, Joyce &amp; Wally Senney, Leisa Creo/Candace Matthews, Marcy Syms/Jennifer Spiegel Berman, Michelle Soutier/Noah Lands, Next Table Entertainment, Patty Baker, Stephen Mitchell Brown, Tamara Tunie/Maxine Lapiduss, Theatre Calgary, Wes Hall/Didi Wong |
-| Company Manager | Dave Ehle |
-| Creative Marketing, Digital Strategy & Social | Super Awesome Friends |
-| General Manager | Alchemy Production Group LLC |
-| General Press Representative | Vivacity Media Group |
-| Marketing | AKA |
-| Press Representative | Juliana Hannett, Leslie Papa, Shea McGovern, Whitney Holden Gore |
 | Producer | Alison Spiriti &amp; Justin Sudds, Arden Entertainment, Broadway &amp; Beyond Theatricals, Douglas McJannet, Jennifer Maloney-Prezioso, Right Angle Entertainment, Ryan Bogner &amp; Tracey McFarland |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Lily Miller |
 | Assistant Stage Manager | Angela Dogani |
+| Casting | Peter Van Dam, The TRC Company |
+| Company Manager | Dave Ehle |
+| Creative Marketing, Digital Strategy & Social | Super Awesome Friends |
+| General Manager | Alchemy Production Group LLC |
+| General Press Representative | Vivacity Media Group |
+| Marketing | AKA |
+| Press Representative | Juliana Hannett, Leslie Papa, Shea McGovern, Whitney Holden Gore |
 | Production Props Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Mary Macleod |
 | Stage Manager | Derek Michael DiGregorio |

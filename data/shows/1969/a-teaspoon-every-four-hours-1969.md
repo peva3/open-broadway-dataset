@@ -145,6 +145,9 @@ people:
       name: "Bernard M Weber"
       person_id: "9642"
   crew:
+    - role: "press representative"
+      name: "Ellen Levene"
+      person_id: "29959"
     - role: "stage manager"
       name: "Leonard Auerbach"
       person_id: "66337"
@@ -157,6 +160,12 @@ people:
     - role: "Stage Manager"
       name: "Leonard Auerbach"
       person_id: "66337"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -301,17 +310,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ellen Levene, Seymour Krawitz |
 | Producer | Bernard M Weber |
-| press representative | Ellen Levene |
 | producer | Bernard M Weber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ellen Levene, Seymour Krawitz |
 | Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Leonard Auerbach |
+| press representative | Ellen Levene |
 | production stage manager | Mortimer Halpern |
 | stage manager | Leonard Auerbach |
 

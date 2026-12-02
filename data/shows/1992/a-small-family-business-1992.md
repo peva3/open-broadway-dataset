@@ -321,6 +321,18 @@ people:
       name: "Roger Alan Gindi"
       person_id: "95340"
   crew:
+    - role: "casting"
+      name: "Donna Isaacson"
+      person_id: "24451"
+    - role: "general manager"
+      name: "Gindi Theatrical Management"
+      person_id: "40609"
+    - role: "advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "general press representative"
+      name: "Helene Davis"
+      person_id: "45776"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
@@ -330,6 +342,12 @@ people:
     - role: "production manager"
       name: "Michael R Moody"
       person_id: "79086"
+    - role: "company manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "mtc general manager"
+      name: "Victoria Bailey"
+      person_id: "107273"
     - role: "Production Manager"
       name: "Michael R Moody"
       person_id: "79086"
@@ -339,6 +357,27 @@ people:
     - role: "Stage Manager"
       name: "John M Atherlay"
       person_id: "58015"
+    - role: "Casting"
+      name: "Donna Isaacson"
+      person_id: "24451"
+    - role: "Casting"
+      name: "Randy Carrig"
+      person_id: "91353"
+    - role: "General Manager"
+      name: "Victoria Bailey"
+      person_id: "107273"
+    - role: "General Manager"
+      name: "Gindi Theatrical Management"
+      person_id: "40609"
+    - role: "Company Manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "General Press Representative"
+      name: "Helene Davis"
+      person_id: "45776"
+    - role: "Advertising"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -611,31 +650,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
 | Associate Producer | Roger Alan Gindi |
-| Casting | Donna Isaacson, Randy Carrig |
-| Company Manager | Peter Bogyo |
 | Executive Producer | Barry Grove |
-| General Manager | Gindi Theatrical Management, Victoria Bailey |
-| General Press Representative | Helene Davis |
 | Producer | Manhattan+Theatre+Club, Weissman Productions, Inc. |
-| advertising | Grey Entertainment & Media |
 | associate producer | Roger Alan Gindi |
-| casting | Donna Isaacson |
-| company manager | Peter Bogyo |
 | executive producer | Barry Grove |
-| general manager | Gindi Theatrical Management |
-| general press representative | Helene Davis |
-| mtc general manager | Victoria Bailey |
 | producer | Inc. Weissman Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Casting | Donna Isaacson, Randy Carrig |
+| Company Manager | Peter Bogyo |
+| General Manager | Gindi Theatrical Management, Victoria Bailey |
+| General Press Representative | Helene Davis |
 | Production Manager | Michael R Moody |
 | Production Stage Manager | James Harker |
 | Stage Manager | John M Atherlay |
+| advertising | Grey Entertainment & Media |
+| casting | Donna Isaacson |
+| company manager | Peter Bogyo |
+| general manager | Gindi Theatrical Management |
+| general press representative | Helene Davis |
+| mtc general manager | Victoria Bailey |
 | production manager | Michael R Moody |
 | production stage manager | James Harker |
 | stage manager | John M Atherlay |

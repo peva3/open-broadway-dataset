@@ -128,18 +128,48 @@ people:
       name: "Gilbert Miller"
       person_id: "40491"
   crew:
+    - role: "general manager"
+      name: "George Banyai"
+      person_id: "38339"
+    - role: "press assistant"
+      name: "Lila Glaser"
+      person_id: "67196"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "assistant stage manager"
       name: "Rhoderick Walker"
       person_id: "92391"
     - role: "stage manager"
       name: "Richard Bender"
       person_id: "92513"
+    - role: "company manager"
+      name: "Robert Hector"
+      person_id: "94233"
     - role: "Stage Manager"
       name: "Richard Bender"
       person_id: "92513"
     - role: "Assistant Stage Manager"
       name: "Rhoderick Walker"
       person_id: "92391"
+    - role: "General Manager"
+      name: "George Banyai"
+      person_id: "38339"
+    - role: "Company Manager"
+      name: "Robert Hector"
+      person_id: "94233"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
+    - role: "Press Assistant"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -313,15 +343,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Robert Hector |
-| General Manager | George Banyai |
-| Press Assistant | Lila Glaser King |
-| Press Representative | Lila Glaser King, Martin Shwartz, Richard Maney |
 | Producer | Gilbert Miller |
-| company manager | Robert Hector |
-| general manager | George Banyai |
-| press assistant | Lila Glaser |
-| press representative | Martin Shwartz |
 | producer | Gilbert Miller |
 | producer (by arrangement with) | EP Clift |
 | producer (in association with) | Inc Loew'S |
@@ -331,8 +353,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Rhoderick Walker |
+| Company Manager | Robert Hector |
+| General Manager | George Banyai |
+| Press Assistant | Lila Glaser King |
+| Press Representative | Lila Glaser King, Martin Shwartz, Richard Maney |
 | Stage Manager | Richard Bender |
 | assistant stage manager | Rhoderick Walker |
+| company manager | Robert Hector |
+| general manager | George Banyai |
+| press assistant | Lila Glaser |
+| press representative | Martin Shwartz |
 | stage manager | Richard Bender |
 
 ## Orchestra

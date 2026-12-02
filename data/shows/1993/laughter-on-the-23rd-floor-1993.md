@@ -234,9 +234,21 @@ people:
       name: "Ginger Montel"
       person_id: "40619"
   crew:
+    - role: "casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
     - role: "stage manager"
       name: "Fredric H Orner"
       person_id: "37120"
+    - role: "company manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "production stage manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -246,6 +258,27 @@ people:
     - role: "Stage Manager"
       name: "Fredric H Orner"
       person_id: "37120"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
@@ -630,26 +663,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Ginger Montel |
-| Casting | Amy Schecter, Jay Binder, Stuart Howard |
-| Company Manager | Sammy Ledbetter |
-| General Manager | Leonard Soloway |
-| Press Representative | Bill Evans &amp; Associates |
 | Producer | Emanuel Azenberg, Leonard Soloway |
-| advertising | Inc. Serino Coyne |
 | associate producer | Ginger Montel |
-| casting | Amy Schecter |
-| company manager | Sammy Ledbetter |
-| press representative | Bill Evans +Associates |
 | producer | Leonard Soloway |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Amy Schecter, Jay Binder, Stuart Howard |
+| Company Manager | Sammy Ledbetter |
+| General Manager | Leonard Soloway |
+| Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Frank Marino, Fredric H Orner |
+| advertising | Inc. Serino Coyne |
+| casting | Amy Schecter |
+| company manager | Sammy Ledbetter |
+| press representative | Bill Evans +Associates |
 | production stage manager | Steven Beckler |
 | stage manager | Fredric H Orner |
 

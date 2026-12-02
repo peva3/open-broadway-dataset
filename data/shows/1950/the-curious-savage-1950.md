@@ -226,6 +226,15 @@ people:
       name: "Howard Young"
       person_id: "47575"
   crew:
+    - role: "general manager"
+      name: "Emmett Callahan"
+      person_id: "30956"
+    - role: "press representative"
+      name: "Helen Hoerle"
+      person_id: "45288"
+    - role: "company manager"
+      name: "Peter Davis"
+      person_id: "89097"
     - role: "stage manager"
       name: "Richard Horner"
       person_id: "92828"
@@ -238,6 +247,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Taylor Graves"
       person_id: "103137"
+    - role: "General Manager"
+      name: "Emmett R Callahan"
+      person_id: "30966"
+    - role: "Company Manager"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Press Representative"
+      name: "Helen Hoerle"
+      person_id: "45288"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -390,13 +408,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Peter Davis |
-| General Manager | Emmett R Callahan |
-| Press Representative | Helen Hoerle |
 | Producer | Howard Young, Russell Lewis, The Theatre Guild |
-| company manager | Peter Davis |
-| general manager | Emmett Callahan |
-| press representative | Helen Hoerle |
 | producer | Howard Young |
 
 ## Stage Crew
@@ -404,8 +416,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Taylor Graves |
+| Company Manager | Peter Davis |
+| General Manager | Emmett R Callahan |
+| Press Representative | Helen Hoerle |
 | Stage Manager | Richard Horner |
 | assistant stage manager | Taylor Graves |
+| company manager | Peter Davis |
+| general manager | Emmett Callahan |
+| press representative | Helen Hoerle |
 | stage manager | Richard Horner |
 
 ## Orchestra

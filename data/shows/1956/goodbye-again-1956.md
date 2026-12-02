@@ -174,6 +174,9 @@ people:
     - role: "Stage Manager"
       name: "Fred Eisley"
       person_id: "36390"
+    - role: "General Press Representative"
+      name: "George Ross"
+      person_id: "39330"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -310,13 +313,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | George Ross |
 | Producer | John H. Del Bondio, Shepard Traube |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | George Ross |
 | Stage Manager | Carl Judd, Fred Eisley |
 | stage manager | Carl Judd |
 

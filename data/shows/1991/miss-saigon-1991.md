@@ -1315,12 +1315,33 @@ people:
       name: "Fred Hanson"
       person_id: "36433"
   crew:
+    - role: "general manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "associate general manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "assistant to general manager"
+      name: "Bill Klemm"
+      person_id: "11179"
     - role: "production stage manager"
       name: "Fred Hanson"
       person_id: "36433"
+    - role: "casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "company manager"
+      name: "Martin Cohen"
+      person_id: "75233"
     - role: "stage manager"
       name: "Peter Wolf"
       person_id: "89484"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general press representative"
+      name: "The Publicity Office"
+      person_id: "103886"
     - role: "Production Stage Manager"
       name: "Fred Hanson"
       person_id: "36433"
@@ -1336,6 +1357,33 @@ people:
     - role: "Technical Production Managers"
       name: "Jake Bell"
       person_id: "51083"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "Associate General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Company Manager"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "General Press Representative"
+      name: "Fred Nathan &amp; Associates"
+      person_id: "pbp-frednathanampassociates"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
+    - role: "Press Associate"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Press Associate"
+      name: "Merle Frimark"
+      person_id: "pbp-merlefrimark"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
@@ -1348,6 +1396,21 @@ people:
     - role: "Stage Manager"
       name: "Mark Dobrow"
       person_id: "74617"
+    - role: "Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "Associate Company Manager"
+      name: "Thomas Schlenk"
+      person_id: "104743"
+    - role: "Assistant Company Manager"
+      name: "Dave Ehle"
+      person_id: "21401"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Assistant to General Manager"
+      name: "Bill Klemm"
+      person_id: "11179"
   orchestra:
     - instrument: "oboe/english horn"
       performer: "Blair Tindall"
@@ -5210,38 +5273,38 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Dave Ehle |
-| Assistant to General Manager | Bill Klemm |
-| Associate Company Manager | Thomas Schlenk |
-| Associate General Manager | Allan Williams |
 | Associate Producer | Martin McCallum |
-| Casting | Johnson Liff Associates |
-| Company Manager | Martin Cohen, Susan Bell |
 | Executive Producer | Fred Hanson, Mitchell Lemsky, Peter Lawrence, Richard Jay Alexander |
-| General Manager | Alan Wasser |
-| General Press Representative | Fred Nathan &amp; Associates, The Publicity Office |
-| Press Associate | Dennis Crowley, Merle Frimark |
-| Press Representative | Marc Thibodeau |
 | Producer | Cameron Mackintosh |
-| advertising | Inc. Serino Coyne |
-| assistant to general manager | Bill Klemm |
-| associate general manager | Allan Williams |
 | associate producer | Martin McCallum |
-| casting | Johnson Liff  Zerman |
-| company manager | Martin Cohen |
-| general manager | Alan Wasser |
-| general press representative | The Publicity Office |
 | producer | Cameron Mackintosh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Dave Ehle |
+| Assistant to General Manager | Bill Klemm |
+| Associate Company Manager | Thomas Schlenk |
+| Associate General Manager | Allan Williams |
+| Casting | Johnson Liff Associates |
+| Company Manager | Martin Cohen, Susan Bell |
+| General Manager | Alan Wasser |
+| General Press Representative | Fred Nathan &amp; Associates, The Publicity Office |
+| Press Associate | Dennis Crowley, Merle Frimark |
+| Press Representative | Marc Thibodeau |
 | Production Stage Manager | Fred Hanson, Sherry Cohen |
 | Stage Manager | Beverly Jenkins, Mark Dobrow, Peter Wolf, Sherry Cohen, Tom Capps |
 | Technical Production Manager | John H. Paull, III |
 | Technical Production Managers | Jake Bell |
+| advertising | Inc. Serino Coyne |
+| assistant to general manager | Bill Klemm |
+| associate general manager | Allan Williams |
+| casting | Johnson Liff  Zerman |
+| company manager | Martin Cohen |
+| general manager | Alan Wasser |
+| general press representative | The Publicity Office |
 | production stage manager | Fred Hanson |
 | stage manager | Peter Wolf |
 

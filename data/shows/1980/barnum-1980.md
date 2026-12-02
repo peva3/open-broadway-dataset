@@ -471,18 +471,57 @@ people:
       name: "Lois F Rosenfield"
       person_id: "68320"
   crew:
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "general manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "casting"
+      name: "Jeremy Ritzer"
+      person_id: "54749"
     - role: "stage manager"
       name: "Marc Schlackman"
       person_id: "72054"
     - role: "assistant stage manager"
       name: "Michael Mann"
       person_id: "78934"
+    - role: "advertising"
+      name: "Scott Mauro"
+      person_id: "99021"
+    - role: "company manager"
+      name: "Susan Bell"
+      person_id: "102029"
     - role: "Stage Manager"
       name: "Marc Schlackman"
       person_id: "72054"
     - role: "Assistant Stage Manager"
       name: "Michael Mann"
       person_id: "78934"
+    - role: "Casting"
+      name: "Howard Feuer"
+      person_id: "47405"
+    - role: "Casting"
+      name: "Jeremy Ritzer"
+      person_id: "54749"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Company Manager"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Advertising"
+      name: "Scott H. Mauro"
+      person_id: "pbp-scotthmauro"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1034,17 +1073,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Scott H. Mauro |
-| Casting | Howard Feuer, Jeremy Ritzer |
-| Company Manager | Susan Bell |
-| General Manager | James Walsh |
-| Press Representative | Barbara Carroll, David Powers |
 | Producer | Cy Coleman, Judy Gordon, Lois F Rosenfield, Maurice Rosenfield |
-| advertising | Scott Mauro |
-| casting | Jeremy Ritzer |
-| company manager | Susan Bell |
-| general manager | James Walsh |
-| press representative | David Powers |
 | producer | Lois F Rosenfield |
 | producer (in association with) | Irvin Feld |
 
@@ -1052,9 +1081,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Scott H. Mauro |
 | Assistant Stage Manager | Michael Mann |
+| Casting | Howard Feuer, Jeremy Ritzer |
+| Company Manager | Susan Bell |
+| General Manager | James Walsh |
+| Press Representative | Barbara Carroll, David Powers |
 | Stage Manager | Marc Schlackman |
+| advertising | Scott Mauro |
 | assistant stage manager | Michael Mann |
+| casting | Jeremy Ritzer |
+| company manager | Susan Bell |
+| general manager | James Walsh |
+| press representative | David Powers |
 | stage manager | Marc Schlackman |
 
 ## Orchestra

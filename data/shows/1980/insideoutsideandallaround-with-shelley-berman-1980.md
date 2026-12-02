@@ -48,7 +48,28 @@ people:
     - role: "Producer"
       name: "Arthur Shafman International, Ltd."
       person_id: "pbp-arthurshafmaninternationalltd"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Press Representative"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "Press Representative"
+      name: "Ben Morse"
+      person_id: "9261"
+    - role: "Press Representative"
+      name: "Ted Killmer"
+      person_id: "103230"
+    - role: "Press Representative"
+      name: "Helen Stern"
+      person_id: "45617"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -91,7 +112,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -165,14 +185,15 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ben Morse, C George Willard, Helen Stern, Jeffrey Richards Associates, Robert Ganshaw, Ted Killmer |
 | Producer | Arthur Shafman International, Ltd. |
-| press representative | C George Willard |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Ben Morse, C George Willard, Helen Stern, Jeffrey Richards Associates, Robert Ganshaw, Ted Killmer |
+| press representative | C George Willard |
 
 ## Orchestra
 
@@ -207,7 +228,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

@@ -114,12 +114,36 @@ people:
       name: "Cronyn Company"
       person_id: "pbp-cronyncompany"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "David A Powers"
+      person_id: "21469"
+    - role: "company manager"
+      name: "James Mennen"
+      person_id: "51914"
     - role: "assistant stage manager"
       name: "William Chance"
       person_id: "110379"
     - role: "Assistant Stage Manager"
       name: "William Chance"
       person_id: "110379"
+    - role: "General Manager"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Company Manager"
+      name: "James Mennen"
+      person_id: "51914"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -425,24 +449,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
 | Co-Producer | Cronyn Company, Icarus Productions |
-| Company Manager | James Mennen |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| Press Representative | David Powers |
 | Producer | Hume Cronyn, Mike Nichols, The Shubert Organization |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | James Mennen |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | David A Powers |
 | producer (co-producer) | Icarus Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | William Chance |
+| Company Manager | James Mennen |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| Press Representative | David Powers |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | William Chance |
+| company manager | James Mennen |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | David A Powers |
 
 ## Orchestra
 

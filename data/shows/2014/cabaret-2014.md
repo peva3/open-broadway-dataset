@@ -586,6 +586,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jeff Siebert"
       person_id: "54224"
+    - role: "Casting"
+      name: "Jillian Cimini"
+      person_id: "55422"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Roseanna Sharrow"
+      person_id: "pbp-roseannasharrow"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Jessica Johnson"
+      person_id: "pbp-jessicajohnson"
+    - role: "Press Representative"
+      name: "Michelle Bergmann"
+      person_id: "pbp-michellebergmann"
+    - role: "Press Representative"
+      name: "Layne McNish"
+      person_id: "pbp-laynemcnish"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Press Representative"
+      name: "Jeffrey Fauver"
+      person_id: "pbp-jeffreyfauver"
+    - role: "Press Representative"
+      name: "Alexandra Cutler"
+      person_id: "pbp-alexandracutler"
   orchestra:
     - instrument: "Piano"
       performer: "Patrick Vaccariello"
@@ -1302,15 +1338,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Jillian Cimini |
-| Company Manager | Roseanna Sharrow |
 | Executive Producer | Sydney Beers |
-| General Press Representative | Polk &amp; Co. |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann |
 | Producer | Roundabout Theatre Company |
-| Roundabout General Manager | Sydney Beers |
 | executive producer | Sydney Beers |
 | producer | Roundabout Theatre Company |
 
@@ -1318,8 +1347,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
 | Assistant Stage Manager | Jeff Siebert |
+| Casting | Jillian Cimini |
+| Company Manager | Roseanna Sharrow |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann |
 | Production Stage Manager | Arthur Gaffin |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Lee Micklin |
 
 ## Orchestra

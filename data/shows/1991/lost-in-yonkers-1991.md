@@ -372,12 +372,42 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
+    - role: "general press representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "company manager"
+      name: "Brian Dunbar"
+      person_id: "12843"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Stage Manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Company Manager"
+      name: "Brian Dunbar"
+      person_id: "12843"
+    - role: "General Press Representative"
+      name: "Bill Evans &amp; Associates"
+      person_id: "pbp-billevansampassociates"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1261,24 +1291,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Jay Binder |
-| Company Manager | Brian Dunbar |
-| General Manager | Leonard Soloway |
-| General Press Representative | Bill Evans &amp; Associates |
 | Producer | Emanuel Azenberg |
-| advertising | Inc. Serino Coyne |
-| casting | Jay Binder |
-| company manager | Brian Dunbar |
-| general manager | Leonard Soloway |
-| general press representative | Bill Evans +Associates |
 | producer | Emanuel Azenberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Jay Binder |
+| Company Manager | Brian Dunbar |
+| General Manager | Leonard Soloway |
+| General Press Representative | Bill Evans &amp; Associates |
 | Stage Manager | Jim Woolley |
+| advertising | Inc. Serino Coyne |
+| casting | Jay Binder |
+| company manager | Brian Dunbar |
+| general manager | Leonard Soloway |
+| general press representative | Bill Evans +Associates |
 | stage manager | Jim Woolley |
 
 ## Orchestra

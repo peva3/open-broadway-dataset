@@ -582,6 +582,9 @@ people:
     - role: "production stage manager"
       name: "Bonnie L Becker"
       person_id: "12426"
+    - role: "casting"
+      name: "Tara Rubin Casting C.S.A."
+      person_id: "103090"
     - role: "Production Props Supervisor"
       name: "Peter Sarafin"
       person_id: "pbp-petersarafin"
@@ -591,6 +594,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Julie DeVore"
       person_id: "pbp-juliedevore"
+    - role: "Company Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "Assistant Company Manager"
+      name: "Kaitlin Boland"
+      person_id: "pbp-kaitlinboland"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Andy Snyder"
+      person_id: "pbp-andysnyder"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Press Representative"
+      name: "Molly Barnett"
+      person_id: "pbp-mollybarnett"
+    - role: "Press Representative"
+      name: "Matthew Troillett"
+      person_id: "pbp-matthewtroillett"
     - role: "Assistant Stage Manager"
       name: "Jason DePinto"
       person_id: "53115"
@@ -609,6 +636,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "Charlene Speyerer"
       person_id: "15846"
+    - role: "Company Manager"
+      name: "J Anthony Magner"
+      person_id: "49251"
+    - role: "Assistant Company Manager"
+      name: "Rosa Taylor"
+      person_id: "pbp-rosataylor"
+    - role: "Associate Company Manager"
+      name: "Rosa Taylor"
+      person_id: "pbp-rosataylor"
+    - role: "Associate Company Manager"
+      name: "Lisa Jaeger"
+      person_id: "pbp-lisajaeger"
+    - role: "Press Representative"
+      name: "Haley DeLuca"
+      person_id: "pbp-haleydeluca"
+    - role: "Press Representative"
+      name: "Brendan Charles"
+      person_id: "pbp-brendancharles"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Emily McGill"
+      person_id: "pbp-emilymcgill"
+    - role: "Digital Marketing"
+      name: "ABM"
+      person_id: "pbp-abm"
   orchestra:
     - instrument: "Keyboards"
       performer: "Brandon Ethridge"
@@ -1915,15 +1969,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Company Manager | Kaitlin Boland, Rosa Taylor |
-| Associate Company Manager | Lisa Jaeger, Rosa Taylor |
-| Company Manager | J Anthony Magner, Kate Egan |
-| Digital Marketing | ABM |
 | Executive Producer | Nina Lannan |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Alana Karpoff, Andy Snyder, Brendan Charles, Emily McGill, Haley DeLuca, Matthew Troillett, Molly Barnett, Rick Miramontez, Ryan Ratelle |
 | Producer | LW Entertainment, The Nederlander Organization, The Shubert Organization, Warner Music Group &amp; Access Industries |
-| casting | Tara Rubin Casting C.S.A. |
 | executive producer | Madeleine Lloyd Webber |
 | producer | The Shubert Organization |
 
@@ -1931,10 +1978,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Company Manager | Kaitlin Boland, Rosa Taylor |
 | Assistant Stage Manager | Charlene Speyerer, Jason DePinto, Julie DeVore, Stephen Milosevich |
+| Associate Company Manager | Lisa Jaeger, Rosa Taylor |
+| Company Manager | J Anthony Magner, Kate Egan |
+| Digital Marketing | ABM |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Alana Karpoff, Andy Snyder, Brendan Charles, Emily McGill, Haley DeLuca, Matthew Troillett, Molly Barnett, Rick Miramontez, Ryan Ratelle |
 | Production Props Supervisor | Peter Sarafin |
 | Production Stage Manager | Matthew Leiner |
 | Stage Manager | Charles Underhill, Julie DeVore, Matthew Leiner |
+| casting | Tara Rubin Casting C.S.A. |
 | production stage manager | Bonnie L Becker |
 
 ## Orchestra

@@ -316,9 +316,15 @@ people:
       name: "Richard Chandler"
       person_id: "pbp-richardchandler"
   crew:
+    - role: "general manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
     - role: "assistant stage manager"
       name: "John Boni"
       person_id: "56927"
+    - role: "press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "production stage manager"
       name: "May Muth"
       person_id: "77741"
@@ -334,6 +340,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Boni"
       person_id: "56927"
+    - role: "General Manager"
+      name: "Arthur Waxman"
+      person_id: "7382"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra:
     - instrument: "percussion"
       performer: "Cholli Simons"
@@ -568,11 +586,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Arthur Waxman |
-| Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
 | Producer | Cheryl Crawford, Richard Chandler |
-| general manager | Arthur Waxman |
-| press representative | Lee Solters |
 | producer | Cheryl Crawford |
 
 ## Stage Crew
@@ -580,9 +594,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Boni |
+| General Manager | Arthur Waxman |
+| Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | May Muth |
 | Stage Manager | Robert Schear |
 | assistant stage manager | John Boni |
+| general manager | Arthur Waxman |
+| press representative | Lee Solters |
 | production stage manager | May Muth |
 | stage manager | Robert Schear |
 

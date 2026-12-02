@@ -367,6 +367,12 @@ people:
       name: "The Royal Shakespeare Company"
       person_id: "pbp-theroyalshakespearecompany"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "company manager"
+      name: "Diana L Fairbanks"
+      person_id: "23290"
     - role: "production stage manager"
       name: "Eric Lumsden"
       person_id: "31197"
@@ -376,6 +382,9 @@ people:
     - role: "stage manager"
       name: "Kate Vinnicombe"
       person_id: "62137"
+    - role: "general manager"
+      name: "Roy Gabay"
+      person_id: "96533"
     - role: "RSC Production Manager"
       name: "Geoff Locker"
       person_id: "38173"
@@ -388,6 +397,33 @@ people:
     - role: "Assistant Stage Manager"
       name: "CA Clark"
       person_id: "13882"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Company Manager"
+      name: "Diana L Fairbanks"
+      person_id: "23290"
+    - role: "Assistant Company Manager"
+      name: "Kirsten Durbrow"
+      person_id: "pbp-kirstendurbrow"
+    - role: "U.S. Tour General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "U.S. Tour Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "U.S. Tour Press Representative"
+      name: "Bob Fennell"
+      person_id: "pbp-bobfennell"
+    - role: "U.S. Tour Press Representative"
+      name: "Cindy Valk"
+      person_id: "18271"
+    - role: "RSC Marketing (Development)"
+      name: "Michael Simmons"
+      person_id: "pbp-michaelsimmons"
+    - role: "Advertising"
+      name: "Nappi / Eliran / Murphy, Ltd."
+      person_id: "pbp-nappieliranmurphyltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -709,18 +745,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran / Murphy, Ltd. |
-| Assistant Company Manager | Kirsten Durbrow |
-| Company Manager | Diana L Fairbanks |
-| General Manager | Roy Gabay |
 | Original Producer | The Royal Shakespeare Company |
 | Producer | Carole Shorenstein Hays, Elizabeth I McCann, James L Nederlander, Terry Allen Kramer, The John F. Kennedy Center for the Performing Arts |
-| RSC Marketing (Development) | Michael Simmons |
-| U.S. Tour General Press Representative | Aperture Public Relations |
-| U.S. Tour Press Representative | Adrian Bryan Brown, Bob Fennell, Cindy Valk |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | Diana L Fairbanks |
-| general manager | Roy Gabay |
 | producer | James L Nederlander |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -728,10 +754,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Assistant Company Manager | Kirsten Durbrow |
 | Assistant Stage Manager | CA Clark |
+| Company Manager | Diana L Fairbanks |
+| General Manager | Roy Gabay |
+| RSC Marketing (Development) | Michael Simmons |
 | RSC Production Manager | Geoff Locker |
 | RSC Production Stage Manager | Eric Lumsden |
 | Stage Manager | Kate Vinnicombe |
+| U.S. Tour General Press Representative | Aperture Public Relations |
+| U.S. Tour Press Representative | Adrian Bryan Brown, Bob Fennell, Cindy Valk |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Diana L Fairbanks |
+| general manager | Roy Gabay |
 | production manager | Geoff Locker |
 | production stage manager | Eric Lumsden |
 | stage manager | Kate Vinnicombe |

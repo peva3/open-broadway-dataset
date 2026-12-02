@@ -199,12 +199,21 @@ people:
       name: "David Black"
       person_id: "21551"
   crew:
+    - role: "company manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alvarez Kelly"
       person_id: "4077"
     - role: "stage manager"
       name: "Errol Courtney"
       person_id: "31677"
+    - role: "press representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "general manager"
+      name: "Jose Véga"
+      person_id: "59334"
     - role: "production manager"
       name: "Martin Herzer"
       person_id: "75273"
@@ -217,6 +226,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Errol Courtney"
       person_id: "31677"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Company Manager"
+      name: "R. Tyler Gatchell, Jr."
+      person_id: "pbp-rtylergatchelljr"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "Press Representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Mike Monas"
+      person_id: "pbp-mikemonas"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -359,23 +392,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Monas, The Blaine Thompson Agency |
-| Company Manager | R. Tyler Gatchell, Jr. |
-| General Manager | Jose Véga |
-| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
 | Producer | David Black |
-| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Jose Véga |
-| press representative | Harriett Trachtenberg |
 | producer | David Black |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Monas, The Blaine Thompson Agency |
 | Assistant Stage Manager | Errol Courtney |
+| Company Manager | R. Tyler Gatchell, Jr. |
+| General Manager | Jose Véga |
+| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
 | Production Manager | Martin Herzer |
 | Production Stage Manager | Alvarez Kelly |
+| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Jose Véga |
+| press representative | Harriett Trachtenberg |
 | production manager | Martin Herzer |
 | production stage manager | Alvarez Kelly |
 | stage manager | Errol Courtney |

@@ -244,9 +244,21 @@ people:
       name: "Richard Jay Smith"
       person_id: "92856"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Inc. Attisano Levine"
+      person_id: "7556"
+    - role: "general press representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
     - role: "stage manager"
       name: "Rachel S Levine"
       person_id: "90872"
+    - role: "casting"
+      name: "Warren Pincus"
+      person_id: "109544"
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
@@ -256,6 +268,18 @@ people:
     - role: "Stage Manager"
       name: "Rachel S Levine"
       person_id: "90872"
+    - role: "Casting"
+      name: "Warren Pincus"
+      person_id: "109544"
+    - role: "General Manager"
+      name: "Weiler / Miller Associates"
+      person_id: "pbp-weilermillerassociates"
+    - role: "General Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "Advertising"
+      name: "Attisano Levine, Inc."
+      person_id: "pbp-attisanolevineinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -500,18 +524,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Attisano Levine, Inc. |
 | Associate Producer | Richard Jay Smith |
-| Casting | Warren Pincus |
-| General Manager | Weiler / Miller Associates |
-| General Press Representative | Henry Luhrman |
 | Original Producer | Theatre Off Park |
 | Producer | Burton L. Litwin, Howard Rose, Louise Westergaard, Martin I. Rein |
-| advertising | Inc. Attisano Levine |
 | associate producer | Richard Jay Smith |
-| casting | Warren Pincus |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Henry Luhrman Associates |
 | producer | Louise Westergaard |
 | producer (in association with) | Paula Hutter Gilliam |
 | producer (original producer) | Off Park |
@@ -520,8 +536,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| Casting | Warren Pincus |
+| General Manager | Weiler / Miller Associates |
+| General Press Representative | Henry Luhrman |
 | Production Stage Manager | Wm. Hare |
 | Stage Manager | Rachel S Levine |
+| advertising | Inc. Attisano Levine |
+| casting | Warren Pincus |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Henry Luhrman Associates |
 | production stage manager | Hare |
 | stage manager | Rachel S Levine |
 

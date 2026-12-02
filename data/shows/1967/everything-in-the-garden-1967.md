@@ -197,6 +197,12 @@ people:
       name: "Theater 1968"
       person_id: "pbp-theater1968"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
     - role: "production stage manager"
       name: "Gerald O'Brien"
       person_id: "39920"
@@ -209,6 +215,15 @@ people:
     - role: "Stage Manager"
       name: "Joseph Cali"
       person_id: "59462"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -358,19 +373,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Press Representative | David P Rothenberg, Dorothy Ross |
 | Producer | Theater 1968 |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Dorothy Ross |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Press Representative | David P Rothenberg, Dorothy Ross |
 | Production Stage Manager | Gerald O'Brien |
 | Stage Manager | Joseph Cali |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Dorothy Ross |
 | production stage manager | Gerald O'Brien |
 | stage manager | Joseph Cali |
 

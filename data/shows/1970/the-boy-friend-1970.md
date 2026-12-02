@@ -341,12 +341,21 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "press representative"
+      name: "Sy Sandler"
+      person_id: "102451"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
     - role: "Stage Manager"
       name: "Larry Ziegler"
       person_id: "64831"
+    - role: "Press Representative"
+      name: "Saul Richman"
+      person_id: "98874"
+    - role: "Press Representative"
+      name: "Sy Sandler"
+      person_id: "102451"
     - role: "Production Stage Manager"
       name: "Paul Phillips"
       person_id: "87907"
@@ -573,17 +582,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Robert Saxon |
-| Press Representative | Saul Richman, Sy Sandler |
 | Producer | Don Saxon, John Yorke, Michael Hellerman |
 | associate producer | Robert Saxon |
-| press representative | Sy Sandler |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Saul Richman, Sy Sandler |
 | Production Stage Manager | Paul Phillips, Phil Friedman |
 | Stage Manager | Larry Ziegler |
+| press representative | Sy Sandler |
 | production stage manager | Phil Friedman |
 | stage manager | Larry Ziegler |
 

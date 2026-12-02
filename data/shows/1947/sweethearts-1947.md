@@ -657,18 +657,42 @@ people:
       name: "Michael Sloane"
       person_id: "pbp-michaelsloane"
   crew:
+    - role: "general manager"
+      name: "Ben F Stein"
+      person_id: "9173"
     - role: "stage manager"
       name: "Fred Hebert"
       person_id: "36442"
+    - role: "company manager"
+      name: "James S Miller"
+      person_id: "52119"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
     - role: "production stage manager"
       name: "Milton Stern"
       person_id: "80149"
+    - role: "press representative"
+      name: "Zac Freedman"
+      person_id: "112456"
     - role: "Production Stage Manager"
       name: "Milton Stern"
       person_id: "80149"
     - role: "Stage Manager"
       name: "Fred Hebert"
       person_id: "36442"
+    - role: "General Manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "Company Manager"
+      name: "James S Miller"
+      person_id: "52119"
+    - role: "Press Representative"
+      name: "Zac Freedman"
+      person_id: "112456"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -907,15 +931,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
-| Company Manager | James S Miller |
-| General Manager | Ben F Stein |
-| Press Representative | Zac Freedman |
 | Producer | Michael Sloane, Paula Stone |
-| advertising | Lawrence Weiner |
-| company manager | James S Miller |
-| general manager | Ben F Stein |
-| press representative | Zac Freedman |
 | producer | Paula Stone |
 | producer (by special arrangement) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -923,8 +939,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Manager | James S Miller |
+| General Manager | Ben F Stein |
+| Press Representative | Zac Freedman |
 | Production Stage Manager | Milton Stern |
 | Stage Manager | Fred Hebert |
+| advertising | Lawrence Weiner |
+| company manager | James S Miller |
+| general manager | Ben F Stein |
+| press representative | Zac Freedman |
 | production stage manager | Milton Stern |
 | stage manager | Fred Hebert |
 

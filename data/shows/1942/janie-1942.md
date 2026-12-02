@@ -307,18 +307,39 @@ people:
       name: "Brock Pemberton"
       person_id: "13045"
   crew:
+    - role: "company manager"
+      name: "Clarence Taylor"
+      person_id: "18657"
     - role: "assistant stage manager"
       name: "J Franklin Jones"
       person_id: "49432"
+    - role: "press representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
     - role: "stage manager"
       name: "Paul Foley"
       person_id: "87606"
+    - role: "general manager"
+      name: "Thomas Kilpatrick"
+      person_id: "104588"
     - role: "Stage Manager"
       name: "Paul Foley"
       person_id: "87606"
     - role: "Assistant Stage Manager"
       name: "J Franklin Jones"
       person_id: "49432"
+    - role: "General Manager"
+      name: "Thomas Kilpatrick"
+      person_id: "104588"
+    - role: "Company Manager"
+      name: "Clarence Taylor"
+      person_id: "18657"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -488,13 +509,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Clarence Taylor |
-| General Manager | Thomas Kilpatrick |
-| Press Representative | Bill Doll, Lewis Harmon |
 | Producer | Brock Pemberton |
-| company manager | Clarence Taylor |
-| general manager | Thomas Kilpatrick |
-| press representative | Lewis Harmon |
 | producer | Brock Pemberton |
 
 ## Stage Crew
@@ -502,8 +517,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | J Franklin Jones |
+| Company Manager | Clarence Taylor |
+| General Manager | Thomas Kilpatrick |
+| Press Representative | Bill Doll, Lewis Harmon |
 | Stage Manager | Paul Foley |
 | assistant stage manager | J Franklin Jones |
+| company manager | Clarence Taylor |
+| general manager | Thomas Kilpatrick |
+| press representative | Lewis Harmon |
 | stage manager | Paul Foley |
 
 ## Orchestra

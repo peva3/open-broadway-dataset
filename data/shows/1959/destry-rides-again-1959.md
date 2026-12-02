@@ -614,6 +614,21 @@ people:
     - role: "stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "press representative"
+      name: "Bud Westman"
+      person_id: "13392"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "company manager"
+      name: "Joe Roth"
+      person_id: "56498"
     - role: "general stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
@@ -632,6 +647,27 @@ people:
     - role: "Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Joe Roth"
+      person_id: "56498"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Representative"
+      name: "Bud Westman"
+      person_id: "13392"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -948,17 +984,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Company Manager | Joe Roth |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson |
-| Press Representative | Bud Westman, David Powers |
 | Producer | David Merrick |
-| advertising | Fred Golden |
-| company manager | Joe Roth |
-| general manager | Jack Schlissel |
-| general press representative | Harvey B Sabinson |
-| press representative | Bud Westman |
 | producer | David Merrick |
 | producer (by arrangement with) | Universal Pictures |
 | producer (in association with) | Max Brown |
@@ -967,11 +993,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Company Manager | Joe Roth |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson |
 | General Stage Manager | Leonard Patrick |
+| Press Representative | Bud Westman, David Powers |
 | Production Stage Manager | Neil C Hartley |
 | Stage Manager | Ben Janney |
+| advertising | Fred Golden |
 | assistant stage manager | Neil Laurence |
+| company manager | Joe Roth |
+| general manager | Jack Schlissel |
+| general press representative | Harvey B Sabinson |
 | general stage manager | Leonard Patrick |
+| press representative | Bud Westman |
 | production stage manager | Neil Hartley |
 | stage manager | Ben Janney |
 

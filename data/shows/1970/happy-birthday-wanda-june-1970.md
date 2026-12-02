@@ -216,12 +216,24 @@ people:
       name: "Walter Rosen Scholz"
       person_id: "109289"
   crew:
+    - role: "press representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
     - role: "production stage manager"
       name: "Paul John Austin"
       person_id: "87727"
     - role: "Production Stage Manager"
       name: "Paul John Austin"
       person_id: "87727"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "Press Representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -392,17 +404,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Walter Rosen Scholz |
-| Press Representative | Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman |
 | Producer | Lester M Goldsmith |
 | associate producer | Walter Rosen Scholz |
-| press representative | Harriett Trachtenberg |
 | producer | Lester M Goldsmith |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman |
 | Production Stage Manager | Paul John Austin |
+| press representative | Harriett Trachtenberg |
 | production stage manager | Paul John Austin |
 
 ## Orchestra

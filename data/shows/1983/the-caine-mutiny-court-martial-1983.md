@@ -303,18 +303,42 @@ people:
       name: "The Hartman Theatre"
       person_id: "pbp-thehartmantheatre"
   crew:
+    - role: "advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "circle in the square press representative"
+      name: "David Roggensack"
+      person_id: "22206"
     - role: "stage manager"
       name: "Jace Alexander"
       person_id: "50033"
+    - role: "casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
     - role: "Production Stage Manager"
       name: "Michael Ritchie"
       person_id: "79112"
     - role: "Stage Manager"
       name: "Jace Alexander"
       person_id: "50033"
+    - role: "Casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -602,16 +626,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Lynn Kressel |
-| Company Manager | William Conn |
 | Original Producer | The Hartman Theatre |
-| Press Representative | David Roggensack |
 | Producer | Circle in the Square, The John F. Kennedy Center for the Performing Arts |
-| advertising | Ash  LeDonne |
-| casting | Lynn Kressel |
-| circle in the square press representative | David Roggensack |
-| company manager | William Conn |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -619,8 +635,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
 | Production Stage Manager | Michael Ritchie |
 | Stage Manager | Jace Alexander |
+| advertising | Ash  LeDonne |
+| casting | Lynn Kressel |
+| circle in the square press representative | David Roggensack |
+| company manager | William Conn |
 | production stage manager | Michael F Ritchie |
 | stage manager | Jace Alexander |
 

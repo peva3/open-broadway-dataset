@@ -329,9 +329,24 @@ people:
     - role: "assistant stage manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "company manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "general manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "stage manager"
       name: "Pat DeRousie"
       person_id: "86784"
+    - role: "press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
     - role: "Production Stage Manager"
       name: "Brent Peek"
       person_id: "12761"
@@ -344,6 +359,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mark Blum"
       person_id: "74587"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -532,17 +565,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
-| Company Manager | G Warren McClane |
-| General Manager | Marvin A Krauss |
-| General Press Representative | Merle Debuskey |
-| Press | Susan L Schulman |
 | Producer | Eddie Kulukundis, Roger Berlind, The John F. Kennedy Center for the Performing Arts, The Shubert Organization |
-| advertising | Matthew Serino |
-| company manager | G Warren McClane |
-| general manager | Marvin A Krauss |
-| general press representative | Merle Debuskey |
-| press representative | Susan L Schulman |
 | producer | Eddie Kulukundis |
 | producer (in association with) | Ltd. Sro Productions |
 
@@ -550,10 +573,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Brian Meister, Mark Blum |
+| Company Manager | G Warren McClane |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Merle Debuskey |
+| Press | Susan L Schulman |
 | Production Stage Manager | Brent Peek |
 | Stage Manager | Pat DeRousie |
+| advertising | Matthew Serino |
 | assistant stage manager | Brian Meister |
+| company manager | G Warren McClane |
+| general manager | Marvin A Krauss |
+| general press representative | Merle Debuskey |
+| press representative | Susan L Schulman |
 | production stage manager | Brent Peek |
 | stage manager | Pat DeRousie |
 

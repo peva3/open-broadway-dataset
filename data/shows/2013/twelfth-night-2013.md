@@ -342,12 +342,33 @@ people:
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
+    - role: "general manager (us)"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Bryan Paterson"
       person_id: "13309"
+    - role: "casting (uk)"
+      name: "Charlotte Bevan"
+      person_id: "17265"
+    - role: "general manager (uk)"
+      name: "Fiona Stewart"
+      person_id: "33778"
+    - role: "casting (us)"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "company manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
     - role: "production manager (uk)"
       name: "Paul Russell"
       person_id: "87959"
+    - role: "marketing"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -357,6 +378,27 @@ people:
     - role: "Stage Manager"
       name: "Lee Micklin"
       person_id: "65673"
+    - role: "US Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
@@ -829,12 +871,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Originating Producer | Shakespeare's+Globe |
+| Producer | 1001 Nights Productions, Glass Half Full Productions, Jane Bergère, Just+For+Laughs+Theatricals, Max Cooper, Norman Tulchin, Paula Marie Black, Robert G Bartner, Roger Berlind, Rupert Gavin, Scott Landis, Shakespeare Globe Centre USA, Shakespeare Road Productions, Sonia Friedman Productions, Stephanie P McClelland, Tanya Link |
+| producer | TulchinBartner Productions |
+| producer (original) | Shakespeare's+Globe |
+
+## Stage Crew
+
+| Role | Person |
+| --- | --- |
 | Advertising & Marketing | SpotCo |
 | Company Manager | Lizbeth Cone |
 | General Press Representative | Aperture Public Relations |
-| Originating Producer | Shakespeare's+Globe |
 | Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
-| Producer | 1001 Nights Productions, Glass Half Full Productions, Jane Bergère, Just+For+Laughs+Theatricals, Max Cooper, Norman Tulchin, Paula Marie Black, Robert G Bartner, Roger Berlind, Rupert Gavin, Scott Landis, Shakespeare Globe Centre USA, Shakespeare Road Productions, Sonia Friedman Productions, Stephanie P McClelland, Tanya Link |
+| Production Stage Manager | Arthur Gaffin, Jill Cordle |
+| Stage Manager | Bryan Paterson, Lee Micklin |
 | US Casting | Jim Carnahan |
 | casting (uk) | Charlotte Bevan |
 | casting (us) | Jim Carnahan C.S.A. |
@@ -843,15 +894,6 @@ No guest appearances recorded.
 | general manager (us) | Bespoke Theatricals |
 | marketing | Inc. Spotco |
 | press representative | Boneau  Bryan Brown |
-| producer | TulchinBartner Productions |
-| producer (original) | Shakespeare's+Globe |
-
-## Stage Crew
-
-| Role | Person |
-| --- | --- |
-| Production Stage Manager | Arthur Gaffin, Jill Cordle |
-| Stage Manager | Bryan Paterson, Lee Micklin |
 | production manager (uk) | Paul Russell |
 | production stage manager | Arthur Gaffin |
 | stage manager | Bryan Paterson |

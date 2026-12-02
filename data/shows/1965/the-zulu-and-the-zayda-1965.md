@@ -306,12 +306,27 @@ people:
     - role: "production stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "press representative"
+      name: "Violet Welles"
+      person_id: "107733"
     - role: "Production Stage Manager"
       name: "Jeb Schary"
       person_id: "54119"
     - role: "Production Stage Manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "Press Representative"
+      name: "Lawrence Belling"
+      person_id: "pbp-lawrencebelling"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -495,16 +510,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lawrence Belling, Merle Debuskey, Reuben Rabinovitch, Violet Welles |
 | Producer | Dore Schary, Theodore Mann |
-| press representative | Violet Welles |
 | producer | Dore Schary |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lawrence Belling, Merle Debuskey, Reuben Rabinovitch, Violet Welles |
 | Production Stage Manager | Harry Young, Jeb Schary |
+| press representative | Violet Welles |
 | production stage manager | Harry Young |
 
 ## Orchestra

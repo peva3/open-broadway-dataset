@@ -118,12 +118,21 @@ people:
     - role: "stage manager"
       name: "Charles Forsythe"
       person_id: "16294"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
     - role: "Production Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
     - role: "Stage Manager"
       name: "Charles Forsythe"
       person_id: "16294"
+    - role: "Press Representative"
+      name: "Abner D Klipstein"
+      person_id: "598"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -261,17 +270,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Abner D Klipstein, John L Toohey |
 | Producer | Frederick Brisson, Roger L Stevens |
-| press representative | John L Toohey |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Abner D Klipstein, John L Toohey |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Charles Forsythe |
+| press representative | John L Toohey |
 | production stage manager | Bill Ross |
 | stage manager | Charles Forsythe |
 

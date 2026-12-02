@@ -153,6 +153,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Giles T. Horne"
       person_id: "pbp-gilesthorne"
+    - role: "Company Manager"
+      name: "Heidi Neven"
+      person_id: "44931"
+    - role: "General Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "Leslie Papa"
+      person_id: "pbp-lesliepapa"
+    - role: "Press Representative"
+      name: "Whitney Holden Gore"
+      person_id: "pbp-whitneyholdengore"
+    - role: "Press Representative"
+      name: "Caroline Meredith"
+      person_id: "pbp-carolinemeredith"
+    - role: "Digital Marketing"
+      name: "Super Awesome Friends"
+      person_id: "pbp-superawesomefriends"
+    - role: "Press Representative"
+      name: "Caitlin Brightman"
+      person_id: "pbp-caitlinbrightman"
+    - role: "Press Representative"
+      name: "Macy Sullivan"
+      person_id: "pbp-macysullivan"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -368,11 +392,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Heidi Neven |
-| Digital Marketing | Super Awesome Friends |
 | Executive Producer | Glenn Orsher |
-| General Press Representative | Vivacity Media Group |
-| Press Representative | Caitlin Brightman, Caroline Meredith, Leslie Papa, Macy Sullivan, Whitney Holden Gore |
 | Producer | Deborah Klein, EMC Presents, Larry Mestel, Michael Cohl, Primary Wave Music, Steven Greener |
 
 ## Stage Crew
@@ -380,6 +400,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Giles T. Horne |
+| Company Manager | Heidi Neven |
+| Digital Marketing | Super Awesome Friends |
+| General Press Representative | Vivacity Media Group |
+| Press Representative | Caitlin Brightman, Caroline Meredith, Leslie Papa, Macy Sullivan, Whitney Holden Gore |
 | Production Manager | Mary Duffe |
 | Production Stage Manager | McBee |
 | Stage Manager | Cherie B. Tay |

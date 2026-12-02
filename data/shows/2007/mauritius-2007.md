@@ -278,15 +278,30 @@ people:
       name: "Barry Grove"
       person_id: "8536"
   crew:
+    - role: "press associate"
+      name: "Aaron Meier"
+      person_id: "491"
     - role: "production stage manager"
       name: "Charles Means"
       person_id: "16737"
+    - role: "casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
     - role: "stage manager"
       name: "Elizabeth Moloney"
       person_id: "29683"
+    - role: "mtc general manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "press representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
     - role: "production manager"
       name: "Kurt Gardner"
       person_id: "64216"
+    - role: "company manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
     - role: "Production Manager"
       name: "Kurt Gardner"
       person_id: "64216"
@@ -296,6 +311,36 @@ people:
     - role: "Stage Manager"
       name: "Elizabeth Moloney"
       person_id: "29683"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Company Manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Representative"
+      name: "Steven Padla"
+      person_id: "pbp-stevenpadla"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -541,28 +586,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | David Caparelliotis |
-| Company Manager | Seth Shepsle |
-| General Manager | Florie Seery |
-| General Press Representative | Aperture Public Relations |
 | MTC Executive Producer | Barry Grove |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Heath Schwartz, Steven Padla |
 | Producer | Huntington Theatre Company, Manhattan+Theatre+Club |
-| casting | David Caparelliotis |
-| company manager | Seth Shepsle |
-| mtc general manager | Florie Seery |
-| press associate | Aaron Meier |
-| press representative | Heath Schwartz |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | David Caparelliotis |
+| Company Manager | Seth Shepsle |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Heath Schwartz, Steven Padla |
 | Production Manager | Kurt Gardner |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Elizabeth Moloney |
+| casting | David Caparelliotis |
+| company manager | Seth Shepsle |
+| mtc general manager | Florie Seery |
+| press associate | Aaron Meier |
+| press representative | Heath Schwartz |
 | production manager | Kurt Gardner |
 | production stage manager | Charles Means |
 | stage manager | Elizabeth Moloney |

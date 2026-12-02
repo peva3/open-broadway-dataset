@@ -684,12 +684,24 @@ people:
       name: "Lawrence Kasha"
       person_id: "65327"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Dick Williams"
+      person_id: "23544"
     - role: "assistant stage manager"
       name: "Howard Kahl"
       person_id: "47450"
     - role: "stage manager"
       name: "Lanier Davis"
       person_id: "64599"
+    - role: "general manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "company manager"
+      name: "SM Handelsman"
+      person_id: "97709"
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
@@ -705,6 +717,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Howard Kahl"
       person_id: "47450"
+    - role: "General Manager"
+      name: "Philip Adler"
+      person_id: "89649"
+    - role: "Company Manager"
+      name: "Sam Handelsman"
+      person_id: "98100"
+    - role: "Press Representative"
+      name: "Bill Doll &amp; Company, Inc."
+      person_id: "pbp-billdollampcompanyinc"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Press Representative"
+      name: "Midori Lederer"
+      person_id: "79521"
+    - role: "Press Representative"
+      name: "Dick Williams"
+      person_id: "23544"
+    - role: "Press Representative"
+      name: "Virginia Holden"
+      person_id: "107902"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Production Stage Manager"
       name: "Donald Christy"
       person_id: "24202"
@@ -717,6 +753,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Herbert"
       person_id: "57707"
+    - role: "Company Manager"
+      name: "Milton Pollack"
+      person_id: "80119"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1285,15 +1324,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Company Manager | Milton Pollack, Sam Handelsman |
-| General Manager | Philip Adler |
-| Press Representative | Bill Doll &amp; Company, Inc., Dick Williams, Midori Lederer, Susan L Schulman, Virginia Holden |
 | Producer | Joseph Kipness, Lawrence Kasha |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| company manager | SM Handelsman |
-| general manager | Philip Adler |
-| press representative | Dick Williams |
 | producer | Joseph Kipness |
 | producer (in association with) | George M. Steinbrenner III |
 
@@ -1301,10 +1332,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Howard Kahl, John Herbert, Lanier Davis |
+| Company Manager | Milton Pollack, Sam Handelsman |
+| General Manager | Philip Adler |
+| Press Representative | Bill Doll &amp; Company, Inc., Dick Williams, Midori Lederer, Susan L Schulman, Virginia Holden |
 | Production Stage Manager | Donald Christy, Robert L Borod, Terence J. Little |
 | Stage Manager | Donald Christy, Lanier Davis |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Howard Kahl |
+| company manager | SM Handelsman |
+| general manager | Philip Adler |
+| press representative | Dick Williams |
 | production stage manager | Terence Little |
 | stage manager | Lanier Davis |
 

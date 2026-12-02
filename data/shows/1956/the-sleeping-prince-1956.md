@@ -167,6 +167,9 @@ people:
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "press representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
     - role: "stage manager"
       name: "Michael Chase"
       person_id: "78534"
@@ -176,6 +179,18 @@ people:
     - role: "Stage Manager"
       name: "Michael Chase"
       person_id: "78534"
+    - role: "Company Manager"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -340,18 +355,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Morton Gottlieb |
-| Press Representative | Lila Glaser King, Martin Shwartz, Richard Maney |
 | Producer | Gilbert Miller, The Producers Theatre |
-| press representative | Martin Shwartz |
 | producer | The Producers Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Morton Gottlieb |
+| Press Representative | Lila Glaser King, Martin Shwartz, Richard Maney |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Michael Chase |
+| press representative | Martin Shwartz |
 | production stage manager | James Gelb |
 | stage manager | Michael Chase |
 

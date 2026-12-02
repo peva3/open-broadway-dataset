@@ -104,15 +104,60 @@ people:
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
+    - role: "advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
+    - role: "press representative"
+      name: "Keith Sherman +Associates"
+      person_id: "63022"
     - role: "assistant stage manager"
       name: "Lena Losey"
       person_id: "65947"
+    - role: "associate company manager"
+      name: "Robert Brinkerhoff"
+      person_id: "93800"
+    - role: "general manager"
+      name: "Snug Harbor Productions"
+      person_id: "100443"
+    - role: "marketing"
+      name: "The Walton Group"
+      person_id: "103955"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "Assistant Stage Manager"
       name: "Lena Losey"
       person_id: "65947"
+    - role: "General Manager"
+      name: "Steven Chaikelson"
+      person_id: "101637"
+    - role: "General Manager"
+      name: "Snug Harbor Productions"
+      person_id: "100443"
+    - role: "Associate Company Manager"
+      name: "Robert Brinkerhoff"
+      person_id: "93800"
+    - role: "General Press Representative"
+      name: "Keith Sherman &amp; Associates"
+      person_id: "pbp-keithshermanampassociates"
+    - role: "Press Representative"
+      name: "Brett Oberman"
+      person_id: "pbp-brettoberman"
+    - role: "Press Representative"
+      name: "Miller Wright"
+      person_id: "pbp-millerwright"
+    - role: "Press Representative"
+      name: "Dan Fortune"
+      person_id: "pbp-danfortune"
+    - role: "Press Representative"
+      name: "Peter Kindlon"
+      person_id: "pbp-peterkindlon"
+    - role: "Marketing"
+      name: "The Walton Group"
+      person_id: "103955"
+    - role: "Advertising"
+      name: "Eliran Murphy Group"
+      person_id: "pbp-eliranmurphygroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -312,27 +357,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Associate Company Manager | Robert Brinkerhoff |
-| General Manager | Snug Harbor Productions, Steven Chaikelson |
-| General Press Representative | Keith Sherman &amp; Associates |
-| Marketing | The Walton Group |
-| Press Representative | Brett Oberman, Dan Fortune, Miller Wright, Peter Kindlon |
 | Producer | HTG Productions, Inc., Martin Markinson, Richard Willis |
-| advertising | Jon Bierman |
-| associate company manager | Robert Brinkerhoff |
-| general manager | Snug Harbor Productions |
-| marketing | The Walton Group |
-| press representative | Keith Sherman +Associates |
 | producer | Richard Willis |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
 | Assistant Stage Manager | Lena Losey |
+| Associate Company Manager | Robert Brinkerhoff |
+| General Manager | Snug Harbor Productions, Steven Chaikelson |
+| General Press Representative | Keith Sherman &amp; Associates |
+| Marketing | The Walton Group |
+| Press Representative | Brett Oberman, Dan Fortune, Miller Wright, Peter Kindlon |
 | Production Stage Manager | Arthur Gaffin |
+| advertising | Jon Bierman |
 | assistant stage manager | Lena Losey |
+| associate company manager | Robert Brinkerhoff |
+| general manager | Snug Harbor Productions |
+| marketing | The Walton Group |
+| press representative | Keith Sherman +Associates |
 | production stage manager | Arthur Gaffin |
 
 ## Orchestra

@@ -500,9 +500,24 @@ people:
       name: "Marilynn LeVine"
       person_id: "73889"
   crew:
+    - role: "casting"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "associate general manager"
+      name: "Julie Crosby"
+      person_id: "61159"
+    - role: "general manager"
+      name: "Norman E Rothstein"
+      person_id: "85396"
+    - role: "press representative"
+      name: "PR Partners"
+      person_id: "86519"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
@@ -524,6 +539,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Badrak"
       person_id: "pbp-jimbadrak"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "General Manager"
+      name: "Norman E Rothstein"
+      person_id: "85396"
+    - role: "General Manager"
+      name: "Robert A Buckley"
+      person_id: "93662"
+    - role: "Associate General Manager"
+      name: "Julie Crosby"
+      person_id: "61159"
+    - role: "Press Representative"
+      name: "PR Partners"
+      person_id: "86519"
+    - role: "Advertising"
+      name: "Nappi / Eliran Advertising, Ltd."
+      person_id: "pbp-nappieliranadvertisingltd"
   orchestra:
     - instrument: "bass"
       performer: "Al McKibbon"
@@ -1303,29 +1336,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran Advertising, Ltd. |
-| Associate General Manager | Julie Crosby |
 | Associate Producer | Marilynn LeVine |
-| Casting | Hughes / Moss Casting |
-| General Manager | Norman E Rothstein, Robert A Buckley |
-| Press Representative | PR Partners |
 | Producer | Donald K Donald, Mel Howard |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| associate general manager | Julie Crosby |
 | associate producer | Marilynn LeVine |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Norman E Rothstein |
-| press representative | PR Partners |
 | producer | Mel Howard |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
 | Assistant Stage Manager | Jack Gianino, Jim Badrak, Tamara K Heeschen |
+| Associate General Manager | Julie Crosby |
+| Casting | Hughes / Moss Casting |
+| General Manager | Norman E Rothstein, Robert A Buckley |
+| Press Representative | PR Partners |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Tamara K Heeschen |
+| associate general manager | Julie Crosby |
+| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Norman E Rothstein |
+| press representative | PR Partners |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 

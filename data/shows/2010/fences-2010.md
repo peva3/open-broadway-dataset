@@ -295,18 +295,60 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "general manager"
+      name: "\"ii\" David Turner"
+      person_id: "22367"
+    - role: "casting"
+      name: "Melcap Casting"
+      person_id: "78067"
     - role: "stage manager"
       name: "Michael P Zaleski"
       person_id: "79040"
     - role: "production stage manager"
       name: "Narda E Alcorn"
       person_id: "83700"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "marketing"
+      name: "Walk Tall Girl Productions"
+      person_id: "108793"
     - role: "Production Stage Manager"
       name: "Narda Alcorn"
       person_id: "83699"
     - role: "Stage Manager"
       name: "Michael P Zaleski"
       person_id: "79040"
+    - role: "Casting"
+      name: "Melcap Casting"
+      person_id: "78067"
+    - role: "Company Manager"
+      name: "Chris Morey"
+      person_id: "17745"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Marketing"
+      name: "Walk Tall Girl Productions"
+      person_id: "108793"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -847,28 +889,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Constanza Romero |
-| Casting | Melcap Casting |
-| Company Manager | Chris Morey |
-| Marketing | Walk Tall Girl Productions |
-| Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Kelly Guiod |
 | Producer | Carole Shorenstein Hays, Scott Rudin |
-| advertising | Inc. Spotco |
 | associate producer | Constanza Romero |
-| casting | Melcap Casting |
-| company manager | Chris Morey |
-| general manager | "ii" David Turner |
-| general press representative | Boneau  Bryan Brown |
-| marketing | Walk Tall Girl Productions |
 | producer | Scott Rudin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Melcap Casting |
+| Company Manager | Chris Morey |
+| Marketing | Walk Tall Girl Productions |
+| Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Kelly Guiod |
 | Production Stage Manager | Narda Alcorn |
 | Stage Manager | Michael P Zaleski |
+| advertising | Inc. Spotco |
+| casting | Melcap Casting |
+| company manager | Chris Morey |
+| general manager | "ii" David Turner |
+| general press representative | Boneau  Bryan Brown |
+| marketing | Walk Tall Girl Productions |
 | production manager | Aurora Productions |
 | production stage manager | Narda E Alcorn |
 | stage manager | Michael P Zaleski |

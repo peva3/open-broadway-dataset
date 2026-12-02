@@ -433,9 +433,21 @@ people:
     - role: "stage manager"
       name: "Bryan Young"
       person_id: "13320"
+    - role: "casting"
+      name: "Elizabeth R Woodman"
+      person_id: "29720"
     - role: "assistant stage manager"
       name: "Gail Pearson"
       person_id: "37531"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
+    - role: "general press representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
     - role: "production stage manager"
       name: "Mark S Krause"
       person_id: "74785"
@@ -448,6 +460,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gail Pearson"
       person_id: "37531"
+    - role: "Casting"
+      name: "Elizabeth R Woodman"
+      person_id: "29720"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "General Manager"
+      name: "Jay Kingwill"
+      person_id: "53299"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "General Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -632,18 +662,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
 | Associate Producer | Sandy Stern |
-| Casting | Elizabeth R Woodman |
-| General Manager | Jack Schlissel, Jay Kingwill |
-| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Original Producer | McCarter Theatre |
 | Producer | Albert Selden, Arthur Whitelaw, H. Ridgely Bullock |
-| advertising | Jon Wilner |
 | associate producer | Sandy Stern |
-| casting | Elizabeth R Woodman |
-| general manager | Jack Schlissel |
-| general press representative | Maria Cristina Pucci |
 | producer | Arthur Whitelaw |
 | producer (in association with) | Marc Howard |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -652,10 +674,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Gail Pearson |
+| Casting | Elizabeth R Woodman |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Production Stage Manager | Mark S Krause |
 | Stage Manager | Bryan Young |
+| advertising | Jon Wilner |
 | assistant stage manager | Gail Pearson |
+| casting | Elizabeth R Woodman |
+| general manager | Jack Schlissel |
+| general press representative | Maria Cristina Pucci |
 | production stage manager | Mark S Krause |
 | stage manager | Bryan Young |
 

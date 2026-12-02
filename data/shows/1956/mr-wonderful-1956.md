@@ -574,9 +574,15 @@ people:
     - role: "production stage manager"
       name: "John Barry Ryan"
       person_id: "56855"
+    - role: "press representative"
+      name: "John L Toohey"
+      person_id: "57932"
     - role: "stage manager"
       name: "Leon Gersten"
       person_id: "66210"
+    - role: "business manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
     - role: "assistant stage manager"
       name: "Michael Wettach"
       person_id: "79287"
@@ -589,6 +595,15 @@ people:
     - role: "Stage Manager"
       name: "Michael Wettach"
       person_id: "79287"
+    - role: "Press Representative"
+      name: "John L Toohey"
+      person_id: "57932"
+    - role: "Press Representative"
+      name: "Max Gendel"
+      person_id: "77334"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -872,10 +887,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ben Kornzweig, John L Toohey, Max Gendel |
 | Producer | George Gilbert, Jule Styne |
-| business manager | Michael Goldreyer |
-| press representative | John L Toohey |
 | producer | Jule Styne |
 | producer (in association with) | Lester Osterman Jr. |
 
@@ -883,9 +895,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Kornzweig, John L Toohey, Max Gendel |
 | Production Stage Manager | John Barry Ryan |
 | Stage Manager | Bernard Gersten, Michael Wettach |
 | assistant stage manager | Michael Wettach |
+| business manager | Michael Goldreyer |
+| press representative | John L Toohey |
 | production stage manager | John Barry Ryan |
 | stage manager | Leon Gersten |
 

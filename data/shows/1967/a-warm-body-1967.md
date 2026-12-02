@@ -170,6 +170,12 @@ people:
     - role: "Stage Manager"
       name: "Mark Healy"
       person_id: "74659"
+    - role: "General Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "General Press Representative"
+      name: "Marian Graham"
+      person_id: "73202"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -306,7 +312,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | David Lipsky, Marian Graham |
 | Producer | Jeff Britton |
 | producer | Jeff Britton |
 
@@ -314,6 +319,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | David Lipsky, Marian Graham |
 | Production Stage Manager | Tom Sawyer |
 | Stage Manager | Mark Healy |
 | production stage manager | Tom Sawyer |

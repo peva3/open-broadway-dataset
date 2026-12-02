@@ -541,6 +541,15 @@ people:
       name: "Nicole Kastrinos"
       person_id: "84782"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Charlotte Bevan"
+      person_id: "17265"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -550,6 +559,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Emily Hayes"
       person_id: "pbp-emilyhayes"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Company Manager"
+      name: "Carol M. Oune"
+      person_id: "pbp-carolmoune"
+    - role: "Assistant Company Manager"
+      name: "Katie Titley"
+      person_id: "pbp-katietitley"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Marie Bshara"
+      person_id: "pbp-mariebshara"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "producer (president, the nederlander organization)"
       performer: "James L Nederlander"
@@ -916,18 +949,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Serino Coyne |
-| Assistant Company Manager | Katie Titley |
 | Associate Producer | Franki De La Vega, Nicole Kastrinos, Red Awning |
-| Casting | Charlotte Bevan, Jim Carnahan |
-| Company Manager | Carol M. Oune |
-| General Manager | Bespoke Theatricals |
-| General Press Representative | DKC/O&amp;M |
 | Originating Producer | National Theatre |
-| Press Representative | Alana Karpoff, Marie Bshara, Rick Miramontez |
 | Producer | Adam Blanshay, Aged in Wood, Barbara Whitman, Benjamin Lowy, Brian &amp; Dayna Lee, Catherine Schreiber, Catwenjam Productions, Daryl Roth, David Mirvish, Dominion Ventures, E. Price-LD Ent., Elliott &amp; Harper Productions, Gold-Ross Productions, Grove Entertainment, Harris Rubin Productions, Jane Bergère, Jean Doumanian, John Gore Organization, Jon B Platt, Jordan Roth, Jujamcyn Theaters, Kash Bennett, Lisa Burger, Mark Pigott KBE. KStJ, NT America, NT Productions, National Theatre, Rufus Norris, Stephanie P McClelland, Sue Gilad &amp; Larry Rogowsky, The Nederlander Organization, The RFBV Group, The Shubert Organization, Tim Levy |
 | associate producer | Franki De La Vega |
-| general manager | Bespoke Theatricals |
 | producer | Aged In Wood Productions |
 | producer (executive vice president emeritus, jujamcyn theaters) | Paul Libin |
 | producer (president emeritus, jujamcyn theaters) | Rocco Landesman |
@@ -937,9 +962,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Assistant Company Manager | Katie Titley |
 | Assistant Stage Manager | Emily Hayes |
+| Casting | Charlotte Bevan, Jim Carnahan |
+| Company Manager | Carol M. Oune |
+| General Manager | Bespoke Theatricals |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Alana Karpoff, Marie Bshara, Rick Miramontez |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Timothy R Semon |
+| general manager | Bespoke Theatricals |
 
 ## Orchestra
 

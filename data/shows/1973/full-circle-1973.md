@@ -213,12 +213,30 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
+    - role: "press representative"
+      name: "Arlene Wolf"
+      person_id: "6589"
+    - role: "general manager"
+      name: "James Walsh"
+      person_id: "52272"
     - role: "stage manager"
       name: "William Dodds"
       person_id: "110504"
     - role: "Stage Manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "General Manager"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Arlene Wolf"
+      person_id: "6589"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -363,17 +381,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | James Walsh |
-| Press Representative | Arlene Wolf, Frank Goodman, Susan L Schulman |
 | Producer | Otto Preminger, The John F. Kennedy Center for the Performing Arts |
-| general manager | James Walsh |
-| press representative | Arlene Wolf |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | James Walsh |
+| Press Representative | Arlene Wolf, Frank Goodman, Susan L Schulman |
 | Stage Manager | William Dodds |
+| general manager | James Walsh |
+| press representative | Arlene Wolf |
 | stage manager | William Dodds |
 
 ## Orchestra

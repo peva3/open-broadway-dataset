@@ -158,12 +158,51 @@ people:
       name: "The Public Theater"
       person_id: "103884"
   crew:
+    - role: "general manager"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
     - role: "Production Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
     - role: "Assistant Stage Manager"
       name: "Aaron Gonzalez"
       person_id: "475"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Associate General Manager"
+      name: "Jeff Klein"
+      person_id: "54190"
+    - role: "Company Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "General Press Representative"
+      name: "Polk &amp; Co."
+      person_id: "pbp-polkampco"
+    - role: "Press Representative"
+      name: "Carly Berkenblit"
+      person_id: "pbp-carlyberkenblit"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Kelly Stotmeister"
+      person_id: "pbp-kellystotmeister"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Publicity"
+      name: "Blanca Lasalle"
+      person_id: "11722"
+    - role: "Publicity"
+      name: "Creative Link"
+      person_id: "pbp-creativelink"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -407,17 +446,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA |
-| Associate General Manager | Jeff Klein |
-| Company Manager | Lizbeth Cone |
-| Digital Marketing | Situation Interactive |
-| General Manager | 101 Productions, Ltd. |
-| General Press Representative | Polk &amp; Co. |
 | Originating Producer | Berkeley Repertory Theatre, The Public Theater |
-| Press Representative | Carly Berkenblit, Kelly Stotmeister, Matt Polk, Tom D'Ambrosio |
 | Producer | Audible, Avex International Inc., Denoff Salmira Amigos — Jeremy Handelman / Ben DeJesus, Jamie deRoy, Jon B Platt, Kenneth Teaton, Nelle Nugent, Peter Fine |
-| Publicity | Blanca Lasalle, Creative Link |
-| general manager | Ltd. 101 Productions |
 | producer | The Public Theater |
 | producer (in association with) | Morwin Schmookler |
 
@@ -425,8 +455,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Assistant Stage Manager | Aaron Gonzalez |
+| Associate General Manager | Jeff Klein |
+| Company Manager | Lizbeth Cone |
+| Digital Marketing | Situation Interactive |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Carly Berkenblit, Kelly Stotmeister, Matt Polk, Tom D'Ambrosio |
 | Production Stage Manager | Lisa Iacucci |
+| Publicity | Blanca Lasalle, Creative Link |
+| general manager | Ltd. 101 Productions |
 
 ## Orchestra
 

@@ -628,6 +628,9 @@ people:
     - role: "production stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "press representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
     - role: "Production Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
@@ -637,6 +640,9 @@ people:
     - role: "Stage Manager"
       name: "Bert Wood"
       person_id: "9941"
+    - role: "Press Representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -870,17 +876,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Tom Trenkle |
 | Producer | New York City Center Light Opera Company |
-| press representative | Tom Trenkle |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Tom Trenkle |
 | Production Stage Manager | Herman Shapiro |
 | Stage Manager | Bert Wood, Paul Phillips |
+| press representative | Tom Trenkle |
 | production stage manager | Herman Shapiro |
 | stage manager | Bert Wood |
 

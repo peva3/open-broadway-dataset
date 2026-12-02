@@ -202,9 +202,39 @@ people:
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
   crew:
+    - role: "general manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
+    - role: "Associate General Manager"
+      name: "Steve Dow"
+      person_id: "101508"
+    - role: "Associate General Manager"
+      name: "David Roth"
+      person_id: "pbp-davidroth"
+    - role: "Associate General Manager"
+      name: "Danielle Saks"
+      person_id: "pbp-daniellesaks"
+    - role: "Company Manager"
+      name: "Carol M. Oune"
+      person_id: "pbp-carolmoune"
+    - role: "General Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Press Representative"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Press Representative"
+      name: "Nicole Capatasto"
+      person_id: "pbp-nicolecapatasto"
+    - role: "Advertising and Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -379,13 +409,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising and Marketing | AKA |
-| Associate General Manager | Danielle Saks, David Roth, Steve Dow |
-| Company Manager | Carol M. Oune |
-| General Press Representative | The Hartman Group |
-| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto |
 | Producer | Annerin Productions, BB Promotion, Jeff Parry, Jujamcyn Theaters, Rubin Fogel, Yasuhiro Kawana |
-| general manager | Bespoke Theatricals |
 | producer | BB Promotion |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
 | producer (president emeritus, jujamcyn theaters) | Rocco Landesman |
@@ -396,7 +420,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | AKA |
+| Associate General Manager | Danielle Saks, David Roth, Steve Dow |
+| Company Manager | Carol M. Oune |
+| General Press Representative | The Hartman Group |
+| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto |
 | Production Stage Manager | Bonnie L Becker |
+| general manager | Bespoke Theatricals |
 
 ## Orchestra
 

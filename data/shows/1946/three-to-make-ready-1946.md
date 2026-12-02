@@ -426,15 +426,27 @@ people:
       name: "Barbara Payne"
       person_id: "8349"
   crew:
+    - role: "company manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production manager"
       name: "Francis Spencer"
       person_id: "35084"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Production Manager"
       name: "Francis Spencer"
       person_id: "35084"
     - role: "General Stage Manager"
       name: "Francis Spencer"
       person_id: "35084"
+    - role: "Company Manager"
+      name: "Warren P. Munsell, Jr."
+      person_id: "pbp-warrenpmunselljr"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -630,19 +642,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Warren P. Munsell, Jr. |
-| Press Representative | Sol Jacobson |
 | Producer | Barbara Payne, Stanley Gilkey |
-| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Sol Jacobson |
 | producer | Barbara Payne |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Warren P. Munsell, Jr. |
 | General Stage Manager | Francis Spencer |
+| Press Representative | Sol Jacobson |
 | Production Manager | Francis Spencer |
+| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Sol Jacobson |
 | production manager | Francis Spencer |
 
 ## Orchestra

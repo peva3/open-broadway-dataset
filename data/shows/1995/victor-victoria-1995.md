@@ -800,12 +800,30 @@ people:
       name: "Ogden Entertainment"
       person_id: "pbp-ogdenentertainment"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "national press representative"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
     - role: "stage manager"
       name: "Bonnie L Becker"
       person_id: "12426"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "assistant company manager"
+      name: "Carl Pasbjerg"
+      person_id: "14356"
+    - role: "casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "assistant stage manager"
       name: "Terrence J Witter"
       person_id: "103490"
@@ -818,12 +836,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "Casting"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Company Manager"
+      name: "Erich Hamner"
+      person_id: "31318"
+    - role: "Assistant Company Manager"
+      name: "Carl Pasbjerg"
+      person_id: "14356"
+    - role: "National Press Representative"
+      name: "Cromarty and Company"
+      person_id: "20059"
+    - role: "Press Representative"
+      name: "Bill Klemm"
+      person_id: "11179"
+    - role: "Press Representative"
+      name: "Hugh Hayes"
+      person_id: "pbp-hughhayes"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Assistant Stage Manager"
       name: "Mireya Hepner"
       person_id: "80367"
     - role: "Assistant Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "Production Company Manager"
+      name: "Alexander Holt"
+      person_id: "2640"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
   orchestra:
     - instrument: "Keyboards"
       performer: "Joseph Thalken"
@@ -1863,26 +1911,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Carl Pasbjerg |
 | Associate Producer | Joop Van+Den+Ende, Ogden Entertainment, TDI Inc, Tina Vanderheyden |
-| Casting | Johnson Liff Associates |
 | Co-Producer | Jeff Rowland |
-| Company Manager | Bruce Klinger, Erich Hamner |
 | Executive Producer | Robin De Levita |
-| General Manager | Niko Companies, Ltd. |
-| National Press Representative | Cromarty and Company |
-| Press Representative | Bill Klemm, Hugh Hayes |
 | Producer | Blake Edwards, Edwards-Adams Theatrical Inc., Endemol Theatre Productions, John Scher, Metropolitan Entertainment Group, PolyGram Diversified Entertainment, Tony Adams |
-| Production Company Manager | Alexander Holt |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Carl Pasbjerg |
 | associate producer | Tina Vanderheyden |
-| casting | Johnson Liff Associates |
-| company manager | Bruce Klinger |
 | executive producer | Robin De Levita |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Polygram Broadway Ventures |
 | producer (co-producer) | Jeff Rowland |
 
@@ -1890,10 +1924,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Carl Pasbjerg |
 | Assistant Stage Manager | Kimberly Russell, Mireya Hepner, Terrence J Witter |
+| Casting | Johnson Liff Associates |
+| Company Manager | Bruce Klinger, Erich Hamner |
+| General Manager | Niko Companies, Ltd. |
+| National Press Representative | Cromarty and Company |
+| Press Representative | Bill Klemm, Hugh Hayes |
+| Production Company Manager | Alexander Holt |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Bonnie L Becker |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Carl Pasbjerg |
 | assistant stage manager | Terrence J Witter |
+| casting | Johnson Liff Associates |
+| company manager | Bruce Klinger |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Bonnie L Becker |
 

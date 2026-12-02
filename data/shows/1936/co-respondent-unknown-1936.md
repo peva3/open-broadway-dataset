@@ -139,12 +139,24 @@ people:
       name: "Mackenna, Mayer and Mielziner"
       person_id: "pbp-mackennamayerandmielziner"
   crew:
+    - role: "press representative"
+      name: "Bernard Simon"
+      person_id: "9686"
     - role: "stage manager"
       name: "Tom Bate"
       person_id: "105290"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Stage Manager"
       name: "Tom Bate"
       person_id: "105290"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -278,17 +290,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Press Representative | Bernard Simon |
 | Producer | Mackenna, Mayer and Mielziner |
-| business manager | Victor Samrock |
-| press representative | Bernard Simon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Press Representative | Bernard Simon |
 | Stage Manager | Tom Bate |
+| business manager | Victor Samrock |
+| press representative | Bernard Simon |
 | stage manager | Tom Bate |
 
 ## Orchestra

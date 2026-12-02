@@ -300,18 +300,51 @@ people:
       name: "George M. Steinbrenner III"
       person_id: "39070"
   crew:
+    - role: "general manager"
+      name: "Al Goldin"
+      person_id: "1585"
     - role: "stage manager"
       name: "Dom Salinaro"
       person_id: "23856"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "casting"
+      name: "Michael Montel"
+      person_id: "78997"
     - role: "production stage manager"
       name: "Norman Grogan"
       person_id: "85413"
+    - role: "press representative"
+      name: "Sadie Stein"
+      person_id: "97797"
     - role: "Production Stage Manager"
       name: "Norman Grogan"
       person_id: "85413"
     - role: "Stage Manager"
       name: "Dom Salinaro"
       person_id: "23856"
+    - role: "Casting"
+      name: "Michael Montel"
+      person_id: "78997"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "General Manager for Brooks Atkinson Theatre"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Press Representative"
+      name: "Stanley F Kamkinsky"
+      person_id: "100866"
+    - role: "Press Representative"
+      name: "Sadie Stein"
+      person_id: "97797"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -513,16 +546,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| Casting | Michael Montel |
-| General Manager | Al Goldin |
-| General Manager for Brooks Atkinson Theatre | Elizabeth I McCann |
-| Press Representative | Mary Bryant, Sadie Stein, Stanley F Kamkinsky |
 | Producer | Elliot Martin, George M. Steinbrenner III, James M Nederlander |
-| advertising | Ingram Ash |
-| casting | Michael Montel |
-| general manager | Al Goldin |
-| press representative | Sadie Stein |
 | producer | James M Nederlander |
 | producer (by arrangement with) | John Gale |
 
@@ -530,8 +554,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Michael Montel |
+| General Manager | Al Goldin |
+| General Manager for Brooks Atkinson Theatre | Elizabeth I McCann |
+| Press Representative | Mary Bryant, Sadie Stein, Stanley F Kamkinsky |
 | Production Stage Manager | Norman Grogan |
 | Stage Manager | Dom Salinaro |
+| advertising | Ingram Ash |
+| casting | Michael Montel |
+| general manager | Al Goldin |
+| press representative | Sadie Stein |
 | production stage manager | Norman Grogan |
 | stage manager | Dom Salinaro |
 

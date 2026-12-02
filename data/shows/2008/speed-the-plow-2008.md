@@ -274,18 +274,72 @@ people:
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
   crew:
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
     - role: "stage manager"
       name: "David H Lurie"
       person_id: "21810"
+    - role: "press representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "associate general manager"
+      name: "John E Gendron"
+      person_id: "57344"
     - role: "production stage manager"
       name: "Matthew Silver"
       person_id: "76773"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Matthew Silver"
       person_id: "76773"
     - role: "Stage Manager"
       name: "David H Lurie"
       person_id: "21810"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Associate General Manager"
+      name: "John E Gendron"
+      person_id: "57344"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "General Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "General Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "General Press Representative"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "General Press Representative"
+      name: "Diana Rissetto"
+      person_id: "pbp-dianarissetto"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -601,32 +655,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate General Manager | John E Gendron |
 | Associate Producer | Debbie Bisno, Rebecca Gold |
-| Casting | Telsey + Company |
-| Company Manager | Bruce Klinger |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg, Irene Gandy, Jeffrey Richards Associates |
-| Interactive Marketing | Situation Interactive |
 | Original Producer | Lincoln Center Theater |
 | Producer | Adam Sansiveri, Alan D. Marks, Bat-Barry Productions, Blue Spruce Productions, Carl Moellenberg, Dede Harris, Ergo Entertainment, JAM Theatricals, JK Productions, Jamie deRoy, Jeffrey Richards, Jerry Frankel, Ken Davenport, Nicholas Quinn Rosenkranz, Ostar Productions, Patty Ann McKinnon, Peggy Hill, Ronald Frankel, Scott M. Delman |
-| advertising | Inc. Serino Coyne |
-| associate general manager | John E Gendron |
 | associate producer | Rebecca Gold |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Bruce Klinger |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| press representative | Irene Gandy |
 | producer | JAM Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | John E Gendron |
+| Casting | Telsey + Company |
+| Company Manager | Bruce Klinger |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg, Irene Gandy, Jeffrey Richards Associates |
+| Interactive Marketing | Situation Interactive |
 | Production Stage Manager | Matthew Silver |
 | Stage Manager | David H Lurie |
+| advertising | Inc. Serino Coyne |
+| associate general manager | John E Gendron |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Bruce Klinger |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| press representative | Irene Gandy |
 | production stage manager | Matthew Silver |
 | stage manager | David H Lurie |
 

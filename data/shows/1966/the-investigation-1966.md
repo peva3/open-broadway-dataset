@@ -289,12 +289,27 @@ people:
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "press representative"
+      name: "Violet Welles"
+      person_id: "107733"
     - role: "Production Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
     - role: "Stage Manager"
       name: "Curt Dempster"
       person_id: "20107"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
+    - role: "Press Representative"
+      name: "Lawrence Belling"
+      person_id: "pbp-lawrencebelling"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -455,19 +470,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Lawrence Belling, Violet Welles |
 | Producer | Alan King, Emanuel Azenberg, Eugene V Wolsk, Walter A. Hyman, Ltd. |
-| general press representative | Merle Debuskey |
-| press representative | Violet Welles |
 | producer | Eugene V Wolsk |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Lawrence Belling, Violet Welles |
 | Production Stage Manager | Del Hughes |
 | Stage Manager | Curt Dempster |
+| general press representative | Merle Debuskey |
+| press representative | Violet Welles |
 | production stage manager | Del Hughes |
 | stage manager | Curt Dempster |
 

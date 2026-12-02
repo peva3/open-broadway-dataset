@@ -157,9 +157,18 @@ people:
       name: "Katharine Cornell"
       person_id: "62156"
   crew:
+    - role: "company manager"
+      name: "Alan Attwater"
+      person_id: "1752"
     - role: "assistant stage manager"
       name: "David Orrick"
       person_id: "22116"
+    - role: "press representative"
+      name: "Francis Robinson"
+      person_id: "35075"
+    - role: "general manager"
+      name: "Gertrude Macy"
+      person_id: "40294"
     - role: "stage manager"
       name: "James Neilson"
       person_id: "51964"
@@ -169,6 +178,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Orrick"
       person_id: "22116"
+    - role: "General Manager"
+      name: "Gertrude Macy"
+      person_id: "40294"
+    - role: "Company Manager"
+      name: "Alan Attwater"
+      person_id: "1752"
+    - role: "Press Representative"
+      name: "Francis Robinson"
+      person_id: "35075"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -313,13 +331,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Alan Attwater |
-| General Manager | Gertrude Macy |
-| Press Representative | Francis Robinson |
 | Producer | Katharine Cornell |
-| company manager | Alan Attwater |
-| general manager | Gertrude Macy |
-| press representative | Francis Robinson |
 | producer | Katharine Cornell |
 
 ## Stage Crew
@@ -327,8 +339,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Orrick |
+| Company Manager | Alan Attwater |
+| General Manager | Gertrude Macy |
+| Press Representative | Francis Robinson |
 | Stage Manager | James Neilson |
 | assistant stage manager | David Orrick |
+| company manager | Alan Attwater |
+| general manager | Gertrude Macy |
+| press representative | Francis Robinson |
 | stage manager | James Neilson |
 
 ## Orchestra

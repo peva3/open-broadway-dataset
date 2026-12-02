@@ -417,18 +417,51 @@ people:
       name: "The Almeida Theatre"
       person_id: "pbp-thealmeidatheatre"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Anne Keefe"
       person_id: "5847"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Frank Lombardi"
       person_id: "35687"
+    - role: "associate general manager"
+      name: "Robert C Strickstein"
+      person_id: "93838"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "company manager"
+      name: "Steven H David"
+      person_id: "101655"
     - role: "Production Stage Manager"
       name: "Anne Keefe"
       person_id: "5847"
     - role: "Stage Manager"
       name: "Frank Lombardi"
       person_id: "35687"
+    - role: "UK Casting"
+      name: "Joyce Nettles"
+      person_id: "pbp-joycenettles"
+    - role: "US Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Company Manager"
+      name: "Steven H David"
+      person_id: "101655"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -782,22 +815,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | The Durst Organization, Whistlin' Dixie |
-| Company Manager | Steven H David |
-| General Manager | David, Strong, Warner, Inc. |
-| General Press Representative | Aperture Public Relations |
 | Original Producer | The Almeida Theatre |
 | Producer | Endemol Theatre Productions, Jujamcyn Theaters, Kardana Productions, Roger Berlind, Scott Rudin, The+Dodgers |
 | Producer, Kardana Productions | John N. Hart Jr. |
-| UK Casting | Joyce Nettles |
-| US Casting | Jay Binder |
-| advertising | Inc. Serino Coyne |
-| associate general manager | Robert C Strickstein |
 | associate producer | The Durst Organization |
-| company manager | Steven H David |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Boneau  Bryan Brown |
 | producer | Scott Rudin |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -805,8 +827,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Steven H David |
+| General Manager | David, Strong, Warner, Inc. |
+| General Press Representative | Aperture Public Relations |
 | Production Stage Manager | Anne Keefe |
 | Stage Manager | Frank Lombardi |
+| UK Casting | Joyce Nettles |
+| US Casting | Jay Binder |
+| advertising | Inc. Serino Coyne |
+| associate general manager | Robert C Strickstein |
+| company manager | Steven H David |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Anne Keefe |
 | stage manager | Frank Lombardi |
 

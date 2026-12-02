@@ -666,6 +666,12 @@ people:
     - role: "Stage Manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "Company Manager"
+      name: "Gilman Haskell"
+      person_id: "40570"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -883,8 +889,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Gilman Haskell |
-| Press Representative | Reginald Denenholz |
 | Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -892,6 +896,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Gilman Haskell |
+| Press Representative | Reginald Denenholz |
 | Production Stage Manager | Buford Armitage |
 | Stage Manager | Jess Kimmel, Lucia Victor |
 | production stage manager | Buford Armitage |

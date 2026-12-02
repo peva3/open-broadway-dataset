@@ -544,15 +544,42 @@ people:
       name: "Steve Beckler"
       person_id: "101480"
   crew:
+    - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant stage manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Buster Davis"
+      person_id: "13598"
+    - role: "press associate"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "assistant company manager"
+      name: "James Mennen"
+      person_id: "51914"
+    - role: "press representative"
+      name: "MJ Boyer"
+      person_id: "70875"
     - role: "production manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "stage manager"
       name: "Robert Schear"
       person_id: "94783"
+    - role: "Assistant Company Manager"
+      name: "James Mennen"
+      person_id: "51914"
+    - role: "Casting"
+      name: "Buster Davis"
+      person_id: "13598"
     - role: "Production Manager"
       name: "May Muth"
       person_id: "77741"
@@ -562,6 +589,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "John H. Lowe III"
       person_id: "pbp-johnhloweiii"
+    - role: "General Manager"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "MJ Boyer"
+      person_id: "70875"
+    - role: "Press Associate"
+      name: "Faith Geer"
+      person_id: "33381"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
     - role: "Stage Manager"
       name: "John H. Lowe III"
       person_id: "pbp-johnhloweiii"
@@ -1040,31 +1082,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Assistant Company Manager | James Mennen |
-| Casting | Buster Davis |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Merle Debuskey |
-| Press Associate | Faith Geer |
-| Press Representative | MJ Boyer |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | James Mennen |
 | assistant to the producer | Steve Beckler |
-| casting | Buster Davis |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Merle Debuskey |
-| press associate | Faith Geer |
-| press representative | MJ Boyer |
 | producer | Ltd. Pyxidium |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant Company Manager | James Mennen |
 | Assistant Stage Manager | John H. Lowe III |
+| Casting | Buster Davis |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Merle Debuskey |
+| Press Associate | Faith Geer |
+| Press Representative | MJ Boyer |
 | Production Manager | May Muth |
 | Stage Manager | John H. Lowe III, Robert Schear |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant company manager | James Mennen |
 | assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Buster Davis |
+| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general press representative | Merle Debuskey |
+| press associate | Faith Geer |
+| press representative | MJ Boyer |
 | production manager | May Muth |
 | stage manager | Robert Schear |
 

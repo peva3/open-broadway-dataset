@@ -339,6 +339,21 @@ people:
       name: "Michael Ritchie"
       person_id: "79112"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "casting"
+      name: "Amy Christopher"
+      person_id: "4348"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "general manager"
+      name: "Ellen Richard"
+      person_id: "29995"
     - role: "production stage manager"
       name: "Lori M Doyle"
       person_id: "68648"
@@ -354,6 +369,33 @@ people:
     - role: "Stage Manager"
       name: "Michael Sisolak"
       person_id: "79184"
+    - role: "Casting"
+      name: "Amy Christopher"
+      person_id: "4348"
+    - role: "General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "Business Manager"
+      name: "Laurie F Stone"
+      person_id: "65182"
+    - role: "Company Manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Erin Dunn"
+      person_id: "pbp-erindunn"
+    - role: "Press Representative"
+      name: "Johnny Woodnal"
+      person_id: "pbp-johnnywoodnal"
+    - role: "Advertising"
+      name: "Nappi / Eliran / Murphy, Ltd."
+      person_id: "pbp-nappieliranmurphyltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -612,29 +654,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran / Murphy, Ltd. |
-| Business Manager | Laurie F Stone |
-| Casting | Amy Christopher |
-| Company Manager | Denys Baker |
-| General Manager | Ellen Richard |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Erin Dunn, Johnny Woodnal |
 | Producer | Roundabout Theatre Company |
 | Williamstown Theatre Festival Producer | Michael Ritchie |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Amy Christopher |
-| company manager | Denys Baker |
-| general manager | Ellen Richard |
-| press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
 | Associate Production Manager | Christine Dotterweich Bial |
+| Business Manager | Laurie F Stone |
+| Casting | Amy Christopher |
+| Company Manager | Denys Baker |
+| General Manager | Ellen Richard |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Erin Dunn, Johnny Woodnal |
 | Production Stage Manager | Lori M Doyle |
 | Stage Manager | Michael Sisolak |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| casting | Amy Christopher |
+| company manager | Denys Baker |
+| general manager | Ellen Richard |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | Lori M Doyle |
 | stage manager | Michael Sisolak |
 

@@ -219,6 +219,33 @@ people:
     - role: "Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Company Manager"
+      name: "David Van+Zyll+de+Jong"
+      person_id: "22376"
+    - role: "Assistant Company Manager"
+      name: "Mike McLinden"
+      person_id: "pbp-mikemclinden"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Amanda Kaus"
+      person_id: "pbp-amandakaus"
+    - role: "Press Representative"
+      name: "Alex Hawkins"
+      person_id: "pbp-alexhawkins"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -626,13 +653,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Mike McLinden |
-| Casting | Jim Carnahan |
-| Company Manager | David Van+Zyll+de+Jong |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| General Press Representative | Philip+Rinaldi+Publicity |
-| Press Representative | Alex Hawkins, Amanda Kaus, Juliana Hannett, Philip Rinaldi |
 | Producer | Carlos Arana, Catherine Adler, David Mirvish, Eli Bush, Heni Koenigsberg, Jay Alix &amp; Una Jackman, Jon B Platt, Robert Fox, Roger Berlind, Roy Furman, Scott M. Delman, Scott Rudin, Spring Sirkin, Stephanie P McClelland, Stuart Thompson, The Araca Group, The Shubert Organization, True Love Productions, William Berlind |
 | executive producer | Sue Wagner |
 | producer | Stuart Thompson |
@@ -641,6 +662,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Mike McLinden |
+| Casting | Jim Carnahan |
+| Company Manager | David Van+Zyll+de+Jong |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Press Representative | Alex Hawkins, Amanda Kaus, Juliana Hannett, Philip Rinaldi |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Laurie Goldfeder |

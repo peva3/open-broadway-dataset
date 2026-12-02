@@ -193,18 +193,36 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
+    - role: "company manager"
+      name: "Charles Mooney"
+      person_id: "16758"
     - role: "production stage manager"
       name: "Gerald O'Brien"
       person_id: "39920"
     - role: "stage manager"
       name: "Robert Gothie"
       person_id: "94166"
+    - role: "press representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
     - role: "Production Stage Manager"
       name: "Gerald O'Brien"
       person_id: "39920"
     - role: "Stage Manager"
       name: "Bob Gothie"
       person_id: "12008"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "Company Manager"
+      name: "Charles Mooney"
+      person_id: "16758"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -364,13 +382,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Terry Fay |
-| Company Manager | Charles Mooney |
-| Press Representative | Shirley Herz |
 | Producer | Roger L Stevens |
-| casting | Terry Fay |
-| company manager | Charles Mooney |
-| press representative | Shirley Herz |
 | producer | Roger L Stevens |
 | producer (in association with) | Seven Arts Productions |
 
@@ -378,8 +390,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | Charles Mooney |
+| Press Representative | Shirley Herz |
 | Production Stage Manager | Gerald O'Brien |
 | Stage Manager | Bob Gothie |
+| casting | Terry Fay |
+| company manager | Charles Mooney |
+| press representative | Shirley Herz |
 | production stage manager | Gerald O'Brien |
 | stage manager | Robert Gothie |
 

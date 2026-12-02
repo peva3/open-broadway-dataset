@@ -567,15 +567,54 @@ people:
     - role: "stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
+    - role: "press representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "general press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - role: "assistant stage manager"
       name: "Pat Tolson"
       person_id: "86875"
+    - role: "company manager"
+      name: "Richard Grayson"
+      person_id: "92775"
     - role: "Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
     - role: "Assistant Stage Manager"
       name: "Pat Tolson"
       person_id: "86875"
+    - role: "Casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Richard Grayson"
+      person_id: "92775"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
     - role: "Assistant Stage Manager"
       name: "C K Alexander"
       person_id: "13772"
@@ -973,28 +1012,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Casting | Michael Shurtleff |
-| Company Manager | Richard Grayson |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson |
-| Press Representative | David Powers |
 | Producer | David Merrick |
-| advertising | Fred Golden |
-| casting | Michael Shurtleff |
-| company manager | Richard Grayson |
-| general manager | Jack Schlissel |
-| general press representative | Harvey B Sabinson |
-| press representative | David Powers |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | C K Alexander, Pat Tolson |
+| Casting | Michael Shurtleff |
+| Company Manager | Richard Grayson |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | David Powers |
 | Stage Manager | Charles Blackwell |
+| advertising | Fred Golden |
 | assistant stage manager | Pat Tolson |
+| casting | Michael Shurtleff |
+| company manager | Richard Grayson |
+| general manager | Jack Schlissel |
+| general press representative | Harvey B Sabinson |
+| press representative | David Powers |
 | stage manager | Charles Blackwell |
 
 ## Orchestra

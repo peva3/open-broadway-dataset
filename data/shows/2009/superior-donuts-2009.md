@@ -379,15 +379,75 @@ people:
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
+    - role: "casting (original)"
+      name: "Erica Daniels"
+      person_id: "31293"
+    - role: "general press representative"
+      name: "Irene Gandy"
+      person_id: "48451"
     - role: "stage manager"
       name: "Lauren Hickman"
       person_id: "65074"
+    - role: "company manager"
+      name: "Mary Miller"
+      person_id: "76119"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "interactive marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "casting (new york)"
+      name: "Telsey + Company"
+      person_id: "103384"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "Stage Manager"
       name: "Lauren Hickman"
       person_id: "65074"
+    - role: "New York Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Original Casting"
+      name: "Erica Daniels"
+      person_id: "31293"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Associate General Manager"
+      name: "Michael Sag"
+      person_id: "pbp-michaelsag"
+    - role: "Company Manager"
+      name: "Mary Miller"
+      person_id: "76119"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "General Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "Press Representative"
+      name: "Diana Rissetto"
+      person_id: "pbp-dianarissetto"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -702,26 +762,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Associate General Manager | Michael Sag |
 | Associate Producer | Donna Roehn Ward, Jeremy Scott Blaustein, Patrick Daly, Susan Jean Steiger |
-| Company Manager | Mary Miller |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | Irene Gandy, Jeffrey Richards Associates |
-| Interactive Marketing | Situation Interactive |
-| New York Casting | Telsey + Company |
-| Original Casting | Erica Daniels |
-| Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg |
 | Producer | Andrew Asnes, Awaken Entertainment, Barry &amp; Carole Kaye, Charles McAteer, Chase Mishkin, Dasha Epstein, David Jaroslawicz, Debra Black, Dena Hammerstein/Pam Pariseau, George Kaufman, Irving Welzer, Jean Doumanian, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Michael Gardner, Michelle Schneider, Raise the Roof Two, Rebecca Gold, Robert G Bartner, Roy Gottlieb, Sharon Karmazin, Stewart F. Lane/Bonnie Comley, Terry Schnuck |
-| advertising | Inc. Spotco |
 | associate producer | Donna Roehn Ward |
-| casting (new york) | Telsey + Company |
-| casting (original) | Erica Daniels |
-| company manager | Mary Miller |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| general press representative | Irene Gandy |
-| interactive marketing | Situation Interactive |
 | producer | Terry Schnuck |
 | producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -729,8 +772,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Michael Sag |
+| Company Manager | Mary Miller |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Irene Gandy, Jeffrey Richards Associates |
+| Interactive Marketing | Situation Interactive |
+| New York Casting | Telsey + Company |
+| Original Casting | Erica Daniels |
+| Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Lauren Hickman |
+| advertising | Inc. Spotco |
+| casting (new york) | Telsey + Company |
+| casting (original) | Erica Daniels |
+| company manager | Mary Miller |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| general press representative | Irene Gandy |
+| interactive marketing | Situation Interactive |
 | production stage manager | Arthur Gaffin |
 | stage manager | Lauren Hickman |
 

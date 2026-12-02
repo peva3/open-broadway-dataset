@@ -279,12 +279,30 @@ people:
     - role: "stage manager"
       name: "Jonathan Anderson"
       person_id: "59090"
+    - role: "company manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
     - role: "Production Stage Manager"
       name: "John Maxtone Graham"
       person_id: "58082"
     - role: "Stage Manager"
       name: "Jonathan Anderson"
       person_id: "59090"
+    - role: "Casting"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "Company Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Press"
+      name: "William Fields"
+      person_id: "110608"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -462,21 +480,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Terry Fay |
-| Company Manager | Oscar E Olesen |
-| Press | William Fields |
 | Producer | Roger L Stevens, S Hurok |
-| casting | Terry Fay |
-| company manager | Oscar Olesen |
-| press representative | William Fields |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | Oscar E Olesen |
+| Press | William Fields |
 | Production Stage Manager | John Maxtone Graham |
 | Stage Manager | Jonathan Anderson |
+| casting | Terry Fay |
+| company manager | Oscar Olesen |
+| press representative | William Fields |
 | production stage manager | John Maxtone Graham |
 | stage manager | Jonathan Anderson |
 

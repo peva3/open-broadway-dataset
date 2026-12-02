@@ -222,6 +222,12 @@ people:
       name: "Harry Moses"
       person_id: "44258"
   crew:
+    - role: "general manager"
+      name: "George Haight"
+      person_id: "38855"
+    - role: "company manager"
+      name: "Joseph B Glick"
+      person_id: "59398"
     - role: "general stage manager"
       name: "Joseph Spurin Calleia"
       person_id: "60037"
@@ -234,6 +240,12 @@ people:
     - role: "Stage Manager"
       name: "Walter Baldwin"
       person_id: "108928"
+    - role: "General Manager"
+      name: "George Haight"
+      person_id: "38855"
+    - role: "Company Manager"
+      name: "Joseph B Glick"
+      person_id: "59398"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -389,11 +401,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Harry Moses |
-| Company Manager | Joseph B Glick |
-| General Manager | George Haight |
 | Producer | Herman Shumlin |
-| company manager | Joseph B Glick |
-| general manager | George Haight |
 | producer | Herman Shumlin |
 | producer (in association with) | Harry Moses |
 
@@ -401,8 +409,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph B Glick |
+| General Manager | George Haight |
 | General Stage Manager | Joseph Spurin Calleia |
 | Stage Manager | Walter Baldwin |
+| company manager | Joseph B Glick |
+| general manager | George Haight |
 | general stage manager | Joseph Spurin Calleia |
 | stage manager | Walter Baldwin |
 

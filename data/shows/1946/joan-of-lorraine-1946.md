@@ -240,12 +240,33 @@ people:
     - role: "assistant stage manager"
       name: "Gilmore Bush"
       person_id: "40572"
+    - role: "business manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "press representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "company manager"
+      name: "William T Blair"
+      person_id: "111567"
     - role: "Stage Manager"
       name: "Alan Anderson"
       person_id: "1747"
     - role: "Assistant Stage Manager"
       name: "Gilmore Bush"
       person_id: "40572"
+    - role: "Business Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "William T Blair"
+      person_id: "111567"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -428,13 +449,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Victor Samrock |
-| Company Manager | William T Blair |
-| Press Representative | Walter Alford, William Fields |
 | Producer | The Playwrights' Company |
-| business manager | Victor Samrock |
-| company manager | William T Blair |
-| press representative | William Fields |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -442,8 +457,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Gilmore Bush |
+| Business Manager | Victor Samrock |
+| Company Manager | William T Blair |
+| Press Representative | Walter Alford, William Fields |
 | Stage Manager | Alan Anderson |
 | assistant stage manager | Gilmore Bush |
+| business manager | Victor Samrock |
+| company manager | William T Blair |
+| press representative | William Fields |
 | stage manager | Alan Anderson |
 
 ## Orchestra

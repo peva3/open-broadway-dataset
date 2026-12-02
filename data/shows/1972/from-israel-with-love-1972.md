@@ -209,7 +209,16 @@ people:
     - role: "Producer"
       name: "Col. Saul Biber"
       person_id: "pbp-colsaulbiber"
-  crew: []
+  crew:
+    - role: "press representative"
+      name: "Inc. Gifford / Wallace"
+      person_id: "40427"
+    - role: "International Press Representative"
+      name: "Marlene Carter"
+      person_id: "pbp-marlenecarter"
+    - role: "Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -253,7 +262,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -355,15 +363,16 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| International Press Representative | Marlene Carter |
-| Press Representative | Gifford / Wallace, Inc. |
 | Producer | Col. Saul Biber, Pageant Productions P.T.Y. Ltd. |
-| press representative | Inc. Gifford / Wallace |
 | producer | Saul Biber |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| International Press Representative | Marlene Carter |
+| Press Representative | Gifford / Wallace, Inc. |
+| press representative | Inc. Gifford / Wallace |
 
 ## Orchestra
 
@@ -397,7 +406,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

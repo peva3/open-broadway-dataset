@@ -324,18 +324,66 @@ people:
       name: "Joe Watson"
       person_id: "56537"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Jorge González"
       person_id: "59284"
+    - role: "marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
     - role: "production manager"
       name: "Mark Gilmore"
       person_id: "74637"
+    - role: "company manager"
+      name: "Miguel Barreiro"
+      person_id: "79545"
+    - role: "general manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
     - role: "Production Manager"
       name: "Mark Gilmore"
       person_id: "74637"
     - role: "Stage Manager"
       name: "Jorge González"
       person_id: "59284"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "Company Manager"
+      name: "Miguel Barreiro"
+      person_id: "79545"
+    - role: "New York Company Manager"
+      name: "Richard Biederman"
+      person_id: "92525"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Representative"
+      name: "Stephen Pitalo"
+      person_id: "101370"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "John Wimbs"
+      person_id: "58846"
+    - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "cello"
       performer: "Dino Quarleri"
@@ -904,29 +952,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
 | Associate Producer | Joe Watson |
-| Company Manager | Miguel Barreiro |
-| General Manager | Richard Frankel Productions |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Leanne Schanzer Promotions |
-| New York Company Manager | Richard Biederman |
-| Press Representative | Adrian Bryan Brown, Chris Boneau, Jackie Green, John Wimbs, Stephen Pitalo |
 | Producer | Interamerica, Inc., Jujamcyn Theaters, Marc Routh, Richard Frankel, Steven Baruch, Tom Viertel |
-| advertising | Inc. Serino Coyne |
 | associate producer | Joe Watson |
-| company manager | Miguel Barreiro |
-| general manager | Richard Frankel Productions |
-| marketing | Leanne Schanzer Promotions |
-| press representative | Boneau  Bryan Brown |
 | producer | Thomas Viertel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Miguel Barreiro |
+| General Manager | Richard Frankel Productions |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Leanne Schanzer Promotions |
+| New York Company Manager | Richard Biederman |
+| Press Representative | Adrian Bryan Brown, Chris Boneau, Jackie Green, John Wimbs, Stephen Pitalo |
 | Production Manager | Mark Gilmore |
 | Stage Manager | Jorge González |
+| advertising | Inc. Serino Coyne |
+| company manager | Miguel Barreiro |
+| general manager | Richard Frankel Productions |
+| marketing | Leanne Schanzer Promotions |
+| press representative | Boneau  Bryan Brown |
 | production manager | Mark Gilmore |
 | stage manager | Jorge González |
 

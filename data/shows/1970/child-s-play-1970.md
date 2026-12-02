@@ -223,15 +223,33 @@ people:
       name: "Samuel Liff"
       person_id: "98381"
   crew:
+    - role: "advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "company manager"
+      name: "Hugh McGauley"
+      person_id: "47708"
+    - role: "general manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "casting"
+      name: "Joel Thurm"
+      person_id: "56624"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
     - role: "assistant stage manager"
       name: "Joseph Hill"
       person_id: "59672"
+    - role: "general press representative"
+      name: "Lee Solters"
+      person_id: "65735"
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "press assistant"
+      name: "Sandra Manley"
+      person_id: "98497"
     - role: "Production Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -241,6 +259,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joseph Hill"
       person_id: "59672"
+    - role: "Casting"
+      name: "Joel Thurm"
+      person_id: "56624"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "Hugh McGauley"
+      person_id: "47708"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -566,30 +602,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden |
 | Associate Producer | Samuel Liff |
-| Casting | Joel Thurm |
-| Company Manager | Hugh McGauley |
-| General Manager | Jack Schlissel |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
 | Producer | David Merrick |
-| advertising | Fred Golden |
 | associate producer | Samuel Liff |
-| casting | Joel Thurm |
-| company manager | Hugh McGauley |
-| general manager | Jack Schlissel |
-| general press representative | Lee Solters |
-| press assistant | Sandra Manley |
 | producer | David Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
 | Assistant Stage Manager | Joseph Hill |
+| Casting | Joel Thurm |
+| Company Manager | Hugh McGauley |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
+| advertising | Fred Golden |
 | assistant stage manager | Joseph Hill |
+| casting | Joel Thurm |
+| company manager | Hugh McGauley |
+| general manager | Jack Schlissel |
+| general press representative | Lee Solters |
+| press assistant | Sandra Manley |
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
 

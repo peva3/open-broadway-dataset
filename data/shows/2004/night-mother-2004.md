@@ -189,12 +189,30 @@ people:
       name: "Jerry Meyer"
       person_id: "54990"
   crew:
+    - role: "press associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "company manager"
+      name: "Cheryl Dennis"
+      person_id: "17497"
     - role: "stage manager"
       name: "Heather Cousens"
       person_id: "44851"
     - role: "production manager"
       name: "Kai Brothers"
       person_id: "61690"
+    - role: "general manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "marketing"
+      name: "The Araca Group"
+      person_id: "103674"
     - role: "Production Manager"
       name: "Kai Brothers"
       person_id: "61690"
@@ -204,6 +222,33 @@ people:
     - role: "Stage Manager"
       name: "Heather Cousens"
       person_id: "44851"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "General Manager"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Company Manager"
+      name: "Cheryl Dennis"
+      person_id: "17497"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Marketing"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -413,28 +458,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Jim Carnahan |
-| Company Manager | Cheryl Dennis |
-| General Manager | Roy Gabay |
-| Marketing | The Araca Group |
-| Press Representative | Amy Jacobs, Aperture Public Relations, Chris Boneau, Juliana Hannett |
 | Producer | Amanda Dubois, Cheryl Wiesenfeld, East of Doheny, Fox Theatricals, Hal Goldberg, Harbor Entertainment, Jerry Meyer, Ruth Hendel, Terry Schnuck, The Araca Group |
-| advertising | Inc. Spotco |
-| company manager | Cheryl Dennis |
-| general manager | Roy Gabay |
-| marketing | The Araca Group |
-| press associate | Amy Jacobs |
-| press representative | Boneau  Bryan Brown |
 | producer | Cheryl Wiesenfeld |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jim Carnahan |
+| Company Manager | Cheryl Dennis |
+| General Manager | Roy Gabay |
+| Marketing | The Araca Group |
+| Press Representative | Amy Jacobs, Aperture Public Relations, Chris Boneau, Juliana Hannett |
 | Production Manager | Kai Brothers |
 | Production Stage Manager | James Harker |
 | Stage Manager | Heather Cousens |
+| advertising | Inc. Spotco |
+| company manager | Cheryl Dennis |
+| general manager | Roy Gabay |
+| marketing | The Araca Group |
+| press associate | Amy Jacobs |
+| press representative | Boneau  Bryan Brown |
 | production manager | Kai Brothers |
 | stage manager | Heather Cousens |
 

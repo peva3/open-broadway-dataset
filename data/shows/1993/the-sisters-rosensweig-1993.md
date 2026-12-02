@@ -334,15 +334,30 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "lct casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - role: "stage manager"
       name: "Elise Ann Konstantin"
       person_id: "29448"
+    - role: "company manager"
+      name: "Florie Seery"
+      person_id: "34349"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "lct general press agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "lct general manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -352,9 +367,27 @@ people:
     - role: "Stage Manager"
       name: "Elise Ann Konstantin"
       person_id: "29448"
+    - role: "LCT Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "LCT General Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
     - role: "Stage Manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "Company Manager"
+      name: "Florie Seery"
+      person_id: "34349"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1125,27 +1158,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Company Manager | Edward J Nelson, Florie Seery |
-| LCT Casting | Daniel Swee |
 | LCT Executive Producer | Bernard Gersten |
-| LCT General Manager | Steven C Callahan |
-| LCT General Press Agent | Merle Debuskey |
 | Producer | Lincoln Center Theater |
-| advertising | Russek Advertising |
-| company manager | Florie Seery |
-| lct casting | Daniel Swee |
-| lct general manager | Steven C Callahan |
-| lct general press agent | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Edward J Nelson, Florie Seery |
+| LCT Casting | Daniel Swee |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Elise Ann Konstantin, Rick Steiger |
+| advertising | Russek Advertising |
+| company manager | Florie Seery |
+| lct casting | Daniel Swee |
+| lct general manager | Steven C Callahan |
+| lct general press agent | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Roy Harris |
 | stage manager | Elise Ann Konstantin |

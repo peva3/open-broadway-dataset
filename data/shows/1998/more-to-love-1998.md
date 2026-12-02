@@ -171,18 +171,60 @@ people:
       name: "Karen Moss"
       person_id: "pbp-karenmoss"
   crew:
+    - role: "press representative"
+      name: "Cromarty and Company"
+      person_id: "20059"
     - role: "stage manager"
       name: "Dana Williams"
       person_id: "20823"
+    - role: "casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "company manager"
+      name: "Nick Kaledin"
+      person_id: "84676"
+    - role: "general manager"
+      name: "Inc. Richards / Climan"
+      person_id: "93288"
     - role: "production stage manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
+    - role: "general manager richards / climan, inc."
+      name: "Tamar Climan"
+      person_id: "102973"
     - role: "Production Stage Manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
     - role: "Stage Manager"
       name: "Dana Williams"
       person_id: "20823"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Assistant General Manager"
+      name: "Melanie Weiner"
+      person_id: "pbp-melanieweiner"
+    - role: "Company Manager"
+      name: "Nick Kaledin"
+      person_id: "84676"
+    - role: "General Press Representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Press Representative"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Press Representative"
+      name: "Alice Cromarty"
+      person_id: "pbp-alicecromarty"
+    - role: "Press Representative"
+      name: "Philip Thurston"
+      person_id: "pbp-philipthurston"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -335,29 +377,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
-| Assistant General Manager | Melanie Weiner |
 | Associate Producer | Bob Cuillo |
-| Casting | Jay Binder |
 | Co-Producer | Alvin Moss, Dede Harris, Fred H. Krones, Karen Moss |
-| Company Manager | Nick Kaledin |
-| General Manager | RichardsCliman Inc |
-| General Press Representative | Peter Cromarty |
-| Press Representative | Alice Cromarty, Peter Cromarty, Philip Thurston |
 | Producer | Gary Grant, James Russek, Mark Balsam, Mitchell Maxwell, Victoria Maxwell |
-| casting | Jay Binder |
-| company manager | Nick Kaledin |
-| general manager | Inc. Richards / Climan |
-| general manager richards / climan, inc. | Tamar Climan |
-| press representative | Cromarty and Company |
 | producer | Jim Russek |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant General Manager | Melanie Weiner |
+| Casting | Jay Binder |
+| Company Manager | Nick Kaledin |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Peter Cromarty |
+| Press Representative | Alice Cromarty, Peter Cromarty, Philip Thurston |
 | Production Stage Manager | Robert Mark Kalfin |
 | Stage Manager | Dana Williams |
+| casting | Jay Binder |
+| company manager | Nick Kaledin |
+| general manager | Inc. Richards / Climan |
+| general manager richards / climan, inc. | Tamar Climan |
+| press representative | Cromarty and Company |
 | production stage manager | Robert Mark Kalfin |
 | stage manager | Dana Williams |
 

@@ -1170,6 +1170,9 @@ people:
       name: "Kevin Stites"
       person_id: "63724"
   crew:
+    - role: "press representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
     - role: "production stage manager"
       name: "Mark Dobrow"
       person_id: "74617"
@@ -1230,6 +1233,12 @@ people:
     - role: "Stage Manager"
       name: "Rachel Wolff"
       person_id: "90886"
+    - role: "Associate General Manager"
+      name: "Kim Sellon"
+      person_id: "63820"
+    - role: "Press Representative"
+      name: "Jeremy Shaffer"
+      person_id: "54753"
   orchestra:
     - instrument: "harp"
       performer: "Barbara Biggers"
@@ -1683,20 +1692,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Producer | Young Playwrights Inc |
-| Associate General Manager | Kim Sellon |
 | Executive Producer | Joey Parnes |
-| Press Representative | Jeremy Shaffer |
 | Producer | Kevin Stites, Richard Maltby Jr., Sheri M. Goldhirsch |
 | artistic producer | Young Playwrights Inc |
 | executive producer | Joey Parnes |
-| press representative | Jeremy Shaffer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Associate General Manager | Kim Sellon |
+| Press Representative | Jeremy Shaffer |
 | Production Stage Manager | Mark Dobrow |
 | Stage Manager | Angelique Villegas, Bart Kahn, Chad Lewis, Charlene Speyerer, James Valletti, Kenneth J McGee, Kerry B. Riffle, Larry Baker, Mary Kathryn Flynt, Matthew Aaron Stern, Michael Wilhoite, Rachel Wolff, Renee Rimland, Samuel-Moses Jones, Sherry Cohen, Susan Davison, Valerie Lau Kee |
+| press representative | Jeremy Shaffer |
 | production stage manager | Mark Dobrow |
 | stage manager | Rachel Wolff |
 

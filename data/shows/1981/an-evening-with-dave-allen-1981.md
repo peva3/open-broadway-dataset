@@ -60,12 +60,51 @@ people:
       name: "Chartwell Communications Inc"
       person_id: "17420"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press representative"
+      name: "Barbara Schwei"
+      person_id: "8382"
+    - role: "assistant to the general manager"
+      name: "Dorothy Finn"
+      person_id: "25072"
     - role: "production stage manager"
       name: "Lynne Guerra"
       person_id: "70499"
+    - role: "general manager"
+      name: "Norman E Rothstein"
+      person_id: "85396"
+    - role: "press assistant"
+      name: "Timothy Fisher"
+      person_id: "105054"
     - role: "Production Stage Manager"
       name: "Lynne Guerra"
       person_id: "70499"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "General Manager"
+      name: "William C. Cohen"
+      person_id: "pbp-williamccohen"
+    - role: "General Manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "General Manager"
+      name: "Norman E Rothstein"
+      person_id: "85396"
+    - role: "General Manager"
+      name: "Ralph Roseman"
+      person_id: "91170"
+    - role: "Press Representative"
+      name: "Les Schecter"
+      person_id: "66609"
+    - role: "Press Representative"
+      name: "Barbara Schwei"
+      person_id: "8382"
+    - role: "Advertising"
+      name: "Serino, Coyne &amp; Nappi"
+      person_id: "pbp-serinocoyneampnappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -184,15 +223,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
-| Press Representative | Barbara Schwei, Les Schecter |
 | Producer | Chartwell Communications Inc |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant to the general manager | Dorothy Finn |
-| general manager | Norman E Rothstein |
-| press assistant | Timothy Fisher |
-| press representative | Barbara Schwei |
 | producer | Chartwell Communications Inc |
 | producer (in association with) | Inc. Theatre Now |
 
@@ -200,7 +231,15 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
+| Press Representative | Barbara Schwei, Les Schecter |
 | Production Stage Manager | Lynne Guerra |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to the general manager | Dorothy Finn |
+| general manager | Norman E Rothstein |
+| press assistant | Timothy Fisher |
+| press representative | Barbara Schwei |
 | production stage manager | Lynne Guerra |
 
 ## Orchestra

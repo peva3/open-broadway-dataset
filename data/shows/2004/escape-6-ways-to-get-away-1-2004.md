@@ -81,7 +81,13 @@ people:
     - role: "Producer"
       name: "MCC Theater"
       person_id: "70890"
-  crew: []
+  crew:
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -127,7 +133,6 @@ gaps:
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -209,14 +214,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Telsey + Company |
 | Producer | MCC Theater |
-| casting | Inc. Bernard Telsey Casting |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Casting | Telsey + Company |
+| casting | Inc. Bernard Telsey Casting |
 
 ## Orchestra
 
@@ -258,7 +264,6 @@ No plot summary recorded.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

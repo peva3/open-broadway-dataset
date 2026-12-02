@@ -391,21 +391,75 @@ people:
       name: "Goode Productions"
       person_id: "pbp-goodeproductions"
   crew:
+    - role: "general manager"
+      name: "Allan Williams"
+      person_id: "3730"
     - role: "stage manager"
       name: "Amber Wedin"
       person_id: "4228"
+    - role: "web design & internet marketing"
+      name: "Art Meets Commerce"
+      person_id: "6792"
+    - role: "general press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "production stage manager"
       name: "J Philip Bassett"
       person_id: "49691"
+    - role: "casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "company manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
     - role: "Production Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
     - role: "Stage Manager"
       name: "Amber White"
       person_id: "pbp-amberwhite"
+    - role: "Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Casting"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "Company Manager"
+      name: "Penelope Daulton"
+      person_id: "88750"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Press Representative"
+      name: "Kelly Guiod"
+      person_id: "pbp-kellyguiod"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Website Design & Internet Marketing"
+      name: "Art Meets Commerce"
+      person_id: "6792"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -624,37 +678,37 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Anna Czekaj, Goode Productions, Patty Baker, Rosalind Productions, Inc. |
-| Casting | Jack Bowdan, Jay Binder |
-| Company Manager | Penelope Daulton |
 | Executive Producer | Red Awning |
-| General Press Representative | Aperture Public Relations |
-| Marketing | Type A Marketing |
-| Press Representative | Adrian Bryan Brown, Chris Boneau, Joe Perrotta, Kelly Guiod |
 | Producer | Barbara &amp; Buddy Freitag, Bruce J. Carusi, Cheryl Lachowicz, Dan Frishwasser, David &amp; Sheila Lehrer, David Richenthal, Eric Falkenstein, Joe &amp; Kathy Grano, Lynn Shaw, Mallory Factor, Martha Falkenberg, Randall L Wreghitt, Susan Carusi |
-| Website Design & Internet Marketing | Art Meets Commerce |
-| advertising | Inc. Spotco |
 | associate producer | Inc. Rosalind Productions |
-| casting | Jack Bowdan |
-| company manager | Penelope Daulton |
 | executive producer | Red Awning |
-| general manager | Allan Williams |
-| general press representative | Boneau  Bryan Brown |
-| marketing | Type A Marketing |
 | producer | Randall L Wreghitt |
 | producer (in association with) | Connie Bartlow Kristan |
-| web design & internet marketing | Art Meets Commerce |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Penelope Daulton |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Type A Marketing |
+| Press Representative | Adrian Bryan Brown, Chris Boneau, Joe Perrotta, Kelly Guiod |
 | Production Stage Manager | J Philip Bassett |
 | Stage Manager | Amber White |
+| Website Design & Internet Marketing | Art Meets Commerce |
+| advertising | Inc. Spotco |
+| casting | Jack Bowdan |
+| company manager | Penelope Daulton |
+| general manager | Allan Williams |
+| general press representative | Boneau  Bryan Brown |
+| marketing | Type A Marketing |
 | production manager | Juniper Street Productions |
 | production stage manager | J Philip Bassett |
 | stage manager | Amber Wedin |
+| web design & internet marketing | Art Meets Commerce |
 
 ## Orchestra
 

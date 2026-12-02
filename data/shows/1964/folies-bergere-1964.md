@@ -584,6 +584,24 @@ people:
       name: "Alvin Bojar"
       person_id: "pbp-alvinbojar"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "press assistant"
+      name: "Angela Nardelli"
+      person_id: "4977"
+    - role: "general press representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "general manager"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "press representative"
+      name: "Artie Solomon"
+      person_id: "7427"
+    - role: "company manager"
+      name: "Bill Levine"
+      person_id: "11188"
     - role: "stage manager"
       name: "Peter Stern"
       person_id: "89438"
@@ -596,6 +614,27 @@ people:
     - role: "Stage Manager"
       name: "Peter Stern"
       person_id: "89438"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "Company Manager"
+      name: "Bill Levine"
+      person_id: "11188"
+    - role: "General Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Tony Geiss"
+      person_id: "105893"
+    - role: "Press Representative"
+      name: "Arthur Solomon"
+      person_id: "7311"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -794,20 +833,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
 | Associate Producer | Alvin Bojar, Nicholas A Strater |
-| Company Manager | Bill Levine |
-| General Manager | Arthur Rubin, Joseph Harris |
-| General Press Representative | Arthur Cantor |
-| Press Representative | Arthur Solomon, Tony Geiss |
 | Producer | Arthur Lesser Productions, Inc., Stephen W Sharmat |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Nicholas A Strater |
-| company manager | Bill Levine |
-| general manager | Arthur Rubin |
-| general press representative | Arthur Cantor |
-| press assistant | Angela Nardelli |
-| press representative | Artie Solomon |
 | producer | Stephen W Sharmat |
 | producer (by arrangement with) | J Robert Purdom |
 
@@ -815,8 +843,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Bill Levine |
+| General Manager | Arthur Rubin, Joseph Harris |
+| General Press Representative | Arthur Cantor |
+| Press Representative | Arthur Solomon, Tony Geiss |
 | Production Stage Manager | Terence J. Little |
 | Stage Manager | Peter Stern |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| company manager | Bill Levine |
+| general manager | Arthur Rubin |
+| general press representative | Arthur Cantor |
+| press assistant | Angela Nardelli |
+| press representative | Artie Solomon |
 | production stage manager | Terence Little |
 | stage manager | Peter Stern |
 

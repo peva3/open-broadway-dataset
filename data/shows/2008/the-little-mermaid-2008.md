@@ -853,9 +853,27 @@ people:
       name: "Todd Lacy"
       person_id: "105238"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "general manager"
+      name: "Disney Theatrical Productions"
+      person_id: "23644"
+    - role: "assistant company manager"
+      name: "Margie Freeswick"
+      person_id: "72817"
+    - role: "company manager"
+      name: "Randy Meyer"
+      person_id: "91383"
     - role: "assistant stage manager"
       name: "Sarah Tschirpke"
       person_id: "98818"
+    - role: "advertising"
+      name: "Inc. Serino Coyne"
+      person_id: "99323"
+    - role: "casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
     - role: "stage manager"
       name: "Theresa Bailey"
       person_id: "104230"
@@ -874,6 +892,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sarah Tschirpke"
       person_id: "98818"
+    - role: "Casting"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - role: "General Manager"
+      name: "Disney Theatrical Productions"
+      person_id: "23644"
+    - role: "Company Manager"
+      name: "Randy Meyer"
+      person_id: "91383"
+    - role: "Assistant Company Manager"
+      name: "Margie Freeswick"
+      person_id: "72817"
+    - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
+    - role: "Press Representative"
+      name: "Matt Polk"
+      person_id: "76618"
+    - role: "Press Representative"
+      name: "Adriana Douzos"
+      person_id: "pbp-adrianadouzos"
+    - role: "Press Representative"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Representative"
+      name: "Danielle Crinnion"
+      person_id: "21113"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
     - role: "Production Manager"
       name: "Jane Abramson"
       person_id: "52447"
@@ -883,6 +934,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alexis Shorter"
       person_id: "2820"
+    - role: "Company Manager"
+      name: "Eduardo Castro"
+      person_id: "27618"
   orchestra:
     - instrument: "keyboard 3"
       performer: "Andrew Grobengieser"
@@ -1926,32 +1980,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Company Manager | Margie Freeswick |
 | Associate Producer | Todd Lacy |
-| Casting | The TRC Company |
-| Company Manager | Eduardo Castro, Randy Meyer |
-| General Manager | Disney Theatrical Productions |
-| Press Representative | Adriana Douzos, Aperture Public Relations, Chris Boneau, Danielle Crinnion, Juliana Hannett, Matt Polk |
 | Producer | Disney Theatrical Productions |
-| advertising | Inc. Serino Coyne |
-| assistant company manager | Margie Freeswick |
 | associate producer | Todd Lacy |
-| casting | Tara Rubin Casting |
-| company manager | Randy Meyer |
-| general manager | Disney Theatrical Productions |
-| press representative | Boneau  Bryan Brown |
 | producer and president, disney theatrical group | Thomas Schumacher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Margie Freeswick |
 | Assistant Stage Manager | Alexis Shorter, Kenneth J McGee, Matthew Aaron Stern, Robert M Armitage, Sarah Tschirpke |
+| Casting | The TRC Company |
+| Company Manager | Eduardo Castro, Randy Meyer |
+| General Manager | Disney Theatrical Productions |
+| Press Representative | Adriana Douzos, Aperture Public Relations, Chris Boneau, Danielle Crinnion, Juliana Hannett, Matt Polk |
 | Production Manager | Jane Abramson |
 | Production Stage Manager | Clifford Schwartz |
 | Stage Manager | Theresa Bailey |
+| advertising | Inc. Serino Coyne |
+| assistant company manager | Margie Freeswick |
 | assistant stage manager | Sarah Tschirpke |
+| casting | Tara Rubin Casting |
+| company manager | Randy Meyer |
+| general manager | Disney Theatrical Productions |
+| press representative | Boneau  Bryan Brown |
 | stage manager | Theresa Bailey |
 
 ## Orchestra

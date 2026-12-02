@@ -145,9 +145,36 @@ people:
     - role: "production stage manager"
       name: "Dale Wasserman"
       person_id: "20547"
+    - role: "company manager"
+      name: "Edward Haas"
+      person_id: "27946"
+    - role: "advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "press representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
+    - role: "general manager"
+      name: "Walter Prude"
+      person_id: "109267"
     - role: "Production Stage Manager"
       name: "Dale Wasserman"
       person_id: "20547"
+    - role: "General Manager"
+      name: "Mae Frohman"
+      person_id: "pbp-maefrohman"
+    - role: "General Manager"
+      name: "Walter Prude"
+      person_id: "109267"
+    - role: "Company Manager"
+      name: "Edward A Haas"
+      person_id: "27641"
+    - role: "Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra:
     - instrument: "bass samisen, big bass drum, 17 reed pipe"
       performer: "Koshu Tosha"
@@ -361,15 +388,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Company Manager | Edward A Haas |
-| General Manager | Mae Frohman, Walter Prude |
-| Press Representative | Martin Feinstein |
 | Producer | S Hurok |
-| advertising | Lawrence Weiner And Associates |
-| company manager | Edward Haas |
-| general manager | Walter Prude |
-| press representative | Martin Feinstein |
 | producer | S Hurok |
 | producer (by arrangement with) | HIH Prince Takamatsu |
 
@@ -377,7 +396,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Company Manager | Edward A Haas |
+| General Manager | Mae Frohman, Walter Prude |
+| Press Representative | Martin Feinstein |
 | Production Stage Manager | Dale Wasserman |
+| advertising | Lawrence Weiner And Associates |
+| company manager | Edward Haas |
+| general manager | Walter Prude |
+| press representative | Martin Feinstein |
 | production stage manager | Dale Wasserman |
 
 ## Orchestra

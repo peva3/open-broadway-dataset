@@ -388,12 +388,24 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "circle in the square press representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
     - role: "stage manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
     - role: "assistant stage manager"
       name: "Robert O'Rourke"
       person_id: "94616"
+    - role: "company manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Featuring \"What Am I to Do\" (Written expressly for this play as a gift to the authors)"
+      name: "Cole Porter"
+      person_id: "19271"
     - role: "Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
@@ -403,6 +415,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert O'Rourke"
       person_id: "94616"
+    - role: "Casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -615,14 +636,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Lynn Kressel |
-| Company Manager | William Conn |
-| Featuring "What Am I to Do" (Written expressly for this play as a gift to the authors) | Cole Porter |
-| Press Representative | David Roggensack |
 | Producer | Circle in the Square |
-| casting | Lynn Kressel |
-| circle in the square press representative | David Roggensack |
-| company manager | William Conn |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -630,8 +644,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Robert O'Rourke |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Featuring "What Am I to Do" (Written expressly for this play as a gift to the authors) | Cole Porter |
+| Press Representative | David Roggensack |
 | Stage Manager | Nicholas Russiyan, Randall Brooks |
 | assistant stage manager | Robert O'Rourke |
+| casting | Lynn Kressel |
+| circle in the square press representative | David Roggensack |
+| company manager | William Conn |
 | stage manager | Nicholas Russiyan |
 
 ## Orchestra

@@ -128,9 +128,21 @@ people:
       name: "S Hurok"
       person_id: "97617"
   crew:
+    - role: "company manager"
+      name: "James S Miller"
+      person_id: "52119"
+    - role: "advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "general press representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
     - role: "production stage manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "associate press representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -263,10 +275,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Lawrence Weiner |
-| associate press representative | Michael Sweeley |
-| company manager | James S Miller |
-| general press representative | Martin Feinstein |
 | producer | S Hurok |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -274,6 +282,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| advertising | Lawrence Weiner |
+| associate press representative | Michael Sweeley |
+| company manager | James S Miller |
+| general press representative | Martin Feinstein |
 | production stage manager | Marvin A Krauss |
 
 ## Orchestra

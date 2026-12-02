@@ -127,12 +127,24 @@ people:
       name: "John Golden"
       person_id: "57569"
   crew:
+    - role: "company manager"
+      name: "Edward G Cooke"
+      person_id: "27899"
     - role: "general stage manager"
       name: "Robert Burton"
       person_id: "93826"
+    - role: "press representative"
+      name: "Rowland Field"
+      person_id: "96452"
     - role: "General Stage Manager"
       name: "Robert Burton"
       person_id: "93826"
+    - role: "Company Manager"
+      name: "Edward G Cooke"
+      person_id: "27899"
+    - role: "Press Representative"
+      name: "Rowland Field"
+      person_id: "96452"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -270,19 +282,19 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Edward G Cooke |
-| Press Representative | Rowland Field |
 | Producer | John Golden |
-| company manager | Edward G Cooke |
-| press representative | Rowland Field |
 | producer | John Golden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward G Cooke |
 | General Stage Manager | Robert Burton |
+| Press Representative | Rowland Field |
+| company manager | Edward G Cooke |
 | general stage manager | Robert Burton |
+| press representative | Rowland Field |
 
 ## Orchestra
 

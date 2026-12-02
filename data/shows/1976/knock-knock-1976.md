@@ -169,9 +169,27 @@ people:
       name: "Harry Rigby"
       person_id: "44342"
   crew:
+    - role: "casting consultant"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
     - role: "stage manager"
       name: "Greg Taylor"
       person_id: "41917"
+    - role: "press representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
+    - role: "company manager"
+      name: "John Corkill"
+      person_id: "57167"
+    - role: "general manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "casting"
+      name: "Rob Thirkield"
+      person_id: "93629"
     - role: "production stage manager"
       name: "Robert Vandergriff"
       person_id: "94924"
@@ -181,6 +199,24 @@ people:
     - role: "Stage Manager"
       name: "Greg Taylor"
       person_id: "41917"
+    - role: "Casting"
+      name: "Rob Thirkield"
+      person_id: "93629"
+    - role: "Casting Consultant"
+      name: "Feuer &amp; Ritzer"
+      person_id: "pbp-feuerampritzer"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Press"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
     - role: "Stage Manager"
       name: "Robert Vandergriff"
       person_id: "94924"
@@ -445,18 +481,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
-| Casting | Rob Thirkield |
-| Casting Consultant | Feuer &amp; Ritzer |
-| General Manager | Leonard Soloway |
-| Press | Henry Luhrman Associates |
 | Producer | Harry Rigby, Terry Allen Kramer |
-| advertising | Mike Mones |
-| casting | Rob Thirkield |
-| casting consultant | Feuer  Ritzer |
-| company manager | John Corkill |
-| general manager | Leonard Soloway |
-| press representative | Henry Luhrman Associates |
 | producer | Harry Rigby |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -464,7 +489,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Casting | Rob Thirkield |
+| Casting Consultant | Feuer &amp; Ritzer |
+| General Manager | Leonard Soloway |
+| Press | Henry Luhrman Associates |
 | Stage Manager | Dan Hild, Greg Taylor, Robert Vandergriff |
+| advertising | Mike Mones |
+| casting | Rob Thirkield |
+| casting consultant | Feuer  Ritzer |
+| company manager | John Corkill |
+| general manager | Leonard Soloway |
+| press representative | Henry Luhrman Associates |
 | production stage manager | Robert Vandergriff |
 | stage manager | Greg Taylor |
 

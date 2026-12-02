@@ -180,7 +180,10 @@ people:
     - role: "producer"
       name: "Elizabeth Williams"
       person_id: "29807"
-  crew: []
+  crew:
+    - role: "casting"
+      name: "Bethany Knox"
+      person_id: "10359"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -230,7 +233,6 @@ gaps:
   - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -332,12 +334,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| casting | Bethany Knox |
 | producer | Elizabeth Williams |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| casting | Bethany Knox |
 
 ## Orchestra
 
@@ -373,7 +376,6 @@ No plot summary recorded.
 - No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

@@ -101,6 +101,9 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "press representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
     - role: "stage manager"
       name: "Philip Cusack"
       person_id: "89695"
@@ -110,6 +113,18 @@ people:
     - role: "Stage Manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "Press Representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "Press Representative: Betty Lee Hunt Associates, Inc.; <br> Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -237,18 +252,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman |
-| Press Representative: Betty Lee Hunt Associates, Inc.; <br> Press Representative | Maria Cristina Pucci |
 | Producer | Barclay Macrae, Michael Macrae |
-| press representative | Harriett Trachtenberg |
 | producer | Barclay Macrae |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman |
+| Press Representative: Betty Lee Hunt Associates, Inc.; <br> Press Representative | Maria Cristina Pucci |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Philip Cusack |
+| press representative | Harriett Trachtenberg |
 | production stage manager | Ben Janney |
 | stage manager | Philip Cusack |
 

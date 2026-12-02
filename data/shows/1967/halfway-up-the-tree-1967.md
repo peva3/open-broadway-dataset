@@ -214,12 +214,30 @@ people:
       name: "Hildy Parks"
       person_id: "47057"
   crew:
+    - role: "press representative"
+      name: "David Roggensack"
+      person_id: "22206"
     - role: "production stage manager"
       name: "Jake Hamilton"
       person_id: "51093"
+    - role: "general manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "Production Stage Manager"
       name: "Jake Hamilton"
       person_id: "51093"
+    - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Press Representative"
+      name: "Ruth Cage"
+      person_id: "97082"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -371,19 +389,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Roy A Somlyo |
-| Press Representative | David Roggensack, James D Proctor, Ruth Cage |
 | Producer | Alexander H Cohen, Hildy Parks |
 | associate producer | Hildy Parks |
-| general manager | Roy A Somlyo |
-| press representative | David Roggensack |
 | producer | Alexander H Cohen |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Roy A Somlyo |
+| Press Representative | David Roggensack, James D Proctor, Ruth Cage |
 | Production Stage Manager | Jake Hamilton |
+| general manager | Roy A Somlyo |
+| press representative | David Roggensack |
 | production stage manager | Jake Hamilton |
 
 ## Orchestra

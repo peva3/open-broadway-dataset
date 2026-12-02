@@ -209,18 +209,63 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "press representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
     - role: "stage manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "casting"
+      name: "Ilene Starger"
+      person_id: "48133"
     - role: "production stage manager"
       name: "R Wade Jackson"
       person_id: "90763"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
+    - role: "company manager"
+      name: "Sean Free"
+      person_id: "99131"
+    - role: "general manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
     - role: "Production Stage Manager"
       name: "R Wade Jackson"
       person_id: "90763"
     - role: "Stage Manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "Casting"
+      name: "Ilene Starger"
+      person_id: "48133"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Company Manager"
+      name: "Sean Free"
+      person_id: "99131"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Representative"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -738,22 +783,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Ilene Starger |
-| Company Manager | Sean Free |
-| General Manager | Stuart Thompson Productions |
-| General Press Representative | Aperture Public Relations |
-| Marketing | The Karpel Group |
 | Original Producer | National Theatre |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, John Barlow |
 | Producer | ABC, Inc., Carole Shorenstein Hays, Robert Fox, Roger Berlind, Scott Rudin, The Shubert Organization |
 | West End Producer | Warehouse Productions Ltd. |
-| advertising | Inc. Spotco |
-| casting | Ilene Starger |
-| company manager | Sean Free |
-| general manager | Stuart Thompson |
-| marketing | The Karpel Group |
-| press representative | Boneau  Bryan Brown |
 | producer | Scott Rudin |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -761,8 +793,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Ilene Starger |
+| Company Manager | Sean Free |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Marketing | The Karpel Group |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, John Barlow |
 | Production Stage Manager | R Wade Jackson |
 | Stage Manager | Deirdre McCrane |
+| advertising | Inc. Spotco |
+| casting | Ilene Starger |
+| company manager | Sean Free |
+| general manager | Stuart Thompson |
+| marketing | The Karpel Group |
+| press representative | Boneau  Bryan Brown |
 | production stage manager | R Wade Jackson |
 | stage manager | Deirdre McCrane |
 

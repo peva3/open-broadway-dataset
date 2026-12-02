@@ -415,6 +415,39 @@ people:
     - role: "Production Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Associate General Manager"
+      name: "Jessie Douglas"
+      person_id: "pbp-jessiedouglas"
+    - role: "Assistant General Manager"
+      name: "Carrli C. Cooper"
+      person_id: "pbp-carrliccooper"
+    - role: "Company Manager"
+      name: "Brittany Weber"
+      person_id: "pbp-brittanyweber"
+    - role: "Associate Company Manager"
+      name: "Tameka Sadler"
+      person_id: "pbp-tamekasadler"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Michelle Farabaugh"
+      person_id: "pbp-michellefarabaugh"
+    - role: "Press Representative"
+      name: "Angela Yamarone"
+      person_id: "pbp-angelayamarone"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital Marketing"
+      name: "SINE Digital"
+      person_id: "pbp-sinedigital"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -891,23 +924,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant General Manager | Carrli C. Cooper |
-| Associate Company Manager | Tameka Sadler |
-| Associate General Manager | Jessie Douglas |
 | Co-Producer | Andrew Paradis/We R Broadway Artists Alliance, Barry Diller, Bob Boyett, Butcher Brothers, Caitlin Clements, City Cowboy Productions/Jamie deRoy, JKVL Productions/Padgett Ross Productions, Kallish Weinstein Creative, Koenigsberg Riley/Tulchin Bartner Productions, Manhattan+Theatre+Club, Michael Scott, Michael Wolk/Cali e Amici, Patty Baker, Reade St. Productions, Silly Bears Productions/Omara Productions, Steven Toll &amp; Randy Jones Toll, Todd B. Rubin/Carlos Medina, Van Dean, Wendy Bingham Cox |
-| Company Manager | Brittany Weber |
-| Digital Marketing | SINE Digital |
-| General Press Representative | Aperture Public Relations |
-| Marketing | SpotCo |
-| Press Representative | Adrian Bryan Brown, Angela Yamarone, Michelle Farabaugh |
 | Producer | Brian Spector, Neal Street Productions, No Guarantees Productions, Sand &amp; Snow Entertainment, Sonia Friedman Productions, Stephanie P McClelland |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant General Manager | Carrli C. Cooper |
 | Assistant Stage Manager | Zoe Collins |
+| Associate Company Manager | Tameka Sadler |
+| Associate General Manager | Jessie Douglas |
+| Company Manager | Brittany Weber |
+| Digital Marketing | SINE Digital |
+| General Press Representative | Aperture Public Relations |
+| Marketing | SpotCo |
+| Press Representative | Adrian Bryan Brown, Angela Yamarone, Michelle Farabaugh |
 | Production Props Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Charles M. Turner III |
 | Stage Manager | Ashley-Rose Galligan |

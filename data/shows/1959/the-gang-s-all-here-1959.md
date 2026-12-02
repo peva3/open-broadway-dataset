@@ -220,6 +220,9 @@ people:
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
+    - role: "general press representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
     - role: "stage manager"
       name: "Clifford Cothren"
       person_id: "19065"
@@ -235,6 +238,15 @@ people:
     - role: "Stage Manager"
       name: "Clay Hall"
       person_id: "18900"
+    - role: "General Manager"
+      name: "Max Allentuck"
+      person_id: "77291"
+    - role: "General Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "General Press Representative"
+      name: "Violet Welles"
+      person_id: "107733"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -380,10 +392,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Max Allentuck |
-| General Press Representative | Arthur Cantor, Violet Welles |
 | Producer | Kermit Bloomgarden |
-| general press representative | Arthur Cantor |
 | producer | Kermit Bloomgarden |
 | producer (in association with) | Sylvia Drulie |
 
@@ -391,8 +400,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Max Allentuck |
+| General Press Representative | Arthur Cantor, Violet Welles |
 | Production Stage Manager | Kermit Kegley |
 | Stage Manager | Clay Hall, Clifford Cothren |
+| general press representative | Arthur Cantor |
 | production stage manager | Kermit Kegley |
 | stage manager | Clifford Cothren |
 

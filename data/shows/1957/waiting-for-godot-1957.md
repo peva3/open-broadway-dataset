@@ -121,9 +121,27 @@ people:
     - role: "assistant stage manager"
       name: "Philip Dean"
       person_id: "89699"
+    - role: "press representative"
+      name: "Robert Ullman"
+      person_id: "94916"
     - role: "Stage Manager"
       name: "Philip Hayes Dean"
       person_id: "89740"
+    - role: "Company Manager"
+      name: "Milton Pollack"
+      person_id: "80119"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -262,10 +280,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Milton Pollack |
-| Press Representative | Bill Doll, Bob Ullman, Robert Ganshaw, Seymour Krawitz |
 | Producer | Michael Myerberg |
-| press representative | Robert Ullman |
 | producer | Michael Myerberg |
 | producer (by arrangement with) | Independent Plays Limited |
 
@@ -273,8 +288,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Milton Pollack |
+| Press Representative | Bill Doll, Bob Ullman, Robert Ganshaw, Seymour Krawitz |
 | Stage Manager | Philip Hayes Dean |
 | assistant stage manager | Philip Dean |
+| press representative | Robert Ullman |
 
 ## Orchestra
 

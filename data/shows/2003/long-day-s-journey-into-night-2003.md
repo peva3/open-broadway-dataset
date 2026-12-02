@@ -266,18 +266,63 @@ people:
       name: "Toby Simkin"
       person_id: "105198"
   crew:
+    - role: "general manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "casting"
+      name: "Inc. Bernard Telsey Casting"
+      person_id: "9698"
+    - role: "company manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "press representative"
+      name: "Don Summa"
+      person_id: "24116"
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
     - role: "stage manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "advertising"
+      name: "Inc. Spotco"
+      person_id: "97728"
     - role: "Production Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
     - role: "Stage Manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "General Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "General Press Representative"
+      name: "Richard Kornberg &amp; Associates"
+      person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Press Representative"
+      name: "Carrie Friedman"
+      person_id: "pbp-carriefriedman"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -733,20 +778,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
 | Associate Producer | Anna Ryan Hansen, Entitled Entertainment, Ergo Entertainment, Gene R. Korf, Kara Medoff, Lisa Vioni, Toby Simkin |
-| Casting | Bernard Telsey |
-| Company Manager | Bruce Klinger |
-| General Manager | Albert Poland |
-| General Press Representative | Richard Kornberg &amp; Associates |
-| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg, Rick Miramontez, Tom D'Ambrosio |
 | Producer | Anthony D Marshall, Charlene Marshall, Darren Bagert, David Richenthal, Eric Falkenstein, Max Cooper |
-| advertising | Inc. Spotco |
 | associate producer | Toby Simkin |
-| casting | Inc. Bernard Telsey Casting |
-| company manager | Bruce Klinger |
-| general manager | Albert Poland |
-| press representative | Don Summa |
 | producer | David Richenthal |
 | producer (in association with) | Lisa Vioni |
 
@@ -754,8 +788,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Bernard Telsey |
+| Company Manager | Bruce Klinger |
+| General Manager | Albert Poland |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg, Rick Miramontez, Tom D'Ambrosio |
 | Production Stage Manager | Jane Grey-Jones |
 | Stage Manager | Philip Cusack |
+| advertising | Inc. Spotco |
+| casting | Inc. Bernard Telsey Casting |
+| company manager | Bruce Klinger |
+| general manager | Albert Poland |
+| press representative | Don Summa |
 | production stage manager | Jane Grey |
 | stage manager | Philip Cusack |
 

@@ -581,12 +581,18 @@ people:
     - role: "production stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "press representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
     - role: "Production Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
     - role: "Stage Manager"
       name: "Chet O'Brien"
       person_id: "17575"
+    - role: "Press"
+      name: "Tom Trenkle"
+      person_id: "105650"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -795,17 +801,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press | Tom Trenkle |
 | Producer | New York City Center Light Opera Company |
-| press representative | Tom Trenkle |
 | producer | John F Herman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press | Tom Trenkle |
 | Production Stage Manager | Herman Shapiro |
 | Stage Manager | Chet O'Brien |
+| press representative | Tom Trenkle |
 | production stage manager | Herman Shapiro |
 | stage manager | Chet O'Brien |
 

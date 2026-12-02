@@ -385,15 +385,33 @@ people:
     - role: "stage manager"
       name: "Hugh Rennie"
       person_id: "47727"
+    - role: "company manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "press representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
     - role: "Stage Manager"
       name: "Ralph Edington"
       person_id: "91051"
+    - role: "Company Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
     - role: "Stage Manager"
       name: "Hugh Rennie"
       person_id: "47727"
     - role: "Stage Manager"
       name: "Billy Matthews"
       person_id: "11573"
+    - role: "Company Manager"
+      name: "Richard Skinner"
+      person_id: "93155"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -615,18 +633,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Jack Schlissel, Richard Skinner |
-| Press Representative | Lewis Harmon, Sol Jacobson |
 | Producer | Julius Fleischmann, Richard Aldrich, Richard Myers |
-| company manager | Jack Schlissel |
-| press representative | Sol Jacobson |
 | producer | Richard Myers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jack Schlissel, Richard Skinner |
+| Press Representative | Lewis Harmon, Sol Jacobson |
 | Stage Manager | Billy Matthews, Hugh Rennie, Ralph Edington |
+| company manager | Jack Schlissel |
+| press representative | Sol Jacobson |
 | stage manager | Hugh Rennie |
 
 ## Orchestra

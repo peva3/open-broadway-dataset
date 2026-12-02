@@ -167,12 +167,36 @@ people:
       name: "Raymax Productions"
       person_id: "91660"
   crew:
+    - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "general press representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "press representative"
+      name: "Louis Sica"
+      person_id: "69266"
+    - role: "general manager"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
     - role: "Production Stage Manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "General Press Representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "Press Representative"
+      name: "Louis Sica"
+      person_id: "69266"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -323,22 +347,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| General Manager | Theatre Now, Inc. |
-| General Press Representative | John Springer Associates |
-| Press Representative | Louis Sica |
 | Producer | Raymax Productions |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Inc. Theatre Now |
-| general press representative | John Springer Associates |
-| press representative | Louis Sica |
 | producer | Raymax Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | John Springer Associates |
+| Press Representative | Louis Sica |
 | Production Stage Manager | Joe Lorden |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| general manager | Inc. Theatre Now |
+| general press representative | John Springer Associates |
+| press representative | Louis Sica |
 | production stage manager | Joe Lorden |
 
 ## Orchestra

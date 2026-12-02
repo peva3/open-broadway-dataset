@@ -183,6 +183,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kermit Kegley"
       person_id: "63554"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Publicity Assistant"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -345,11 +360,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Harry Essex |
-| General Manager | Herman Bernstein |
-| Press Representative | Leo Freedman, Merle Debuskey |
 | Producer | Howard Lindsay, Russel Crouse |
-| Publicity Assistant | Betty Lee Hunt |
 | producer | Howard Lindsay |
 
 ## Stage Crew
@@ -357,7 +368,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Kermit Kegley |
+| Company Manager | Harry Essex |
+| General Manager | Herman Bernstein |
+| Press Representative | Leo Freedman, Merle Debuskey |
 | Production Stage Manager | Del Hughes |
+| Publicity Assistant | Betty Lee Hunt |
 | stage manager | Del Hughes |
 
 ## Orchestra

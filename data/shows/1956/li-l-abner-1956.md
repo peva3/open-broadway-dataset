@@ -719,12 +719,27 @@ people:
       name: "Michael Kidd"
       person_id: "78848"
   crew:
+    - role: "press assistant"
+      name: "BJ Westman"
+      person_id: "8005"
+    - role: "general press representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
     - role: "assistant stage manager"
       name: "Lanier Davis"
       person_id: "64599"
     - role: "stage manager"
       name: "Lawrence Kasha"
       person_id: "65327"
+    - role: "press representative"
+      name: "Max Eisen"
+      person_id: "77319"
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
@@ -737,6 +752,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lanier Davis"
       person_id: "64599"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Assistant"
+      name: "BJ Westman"
+      person_id: "8005"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Press Representative"
+      name: "Thomas Barrows"
+      person_id: "104351"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1093,27 +1126,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
-| General Manager | Joseph Harris |
-| General Press Representative | Harvey B Sabinson |
-| Press Assistant | BJ Westman |
-| Press Representative | Max Eisen, Thomas Barrows |
 | Producer | Melvin Frank, Michael Kidd, Norman Panama |
-| advertising | Ingram Ash |
-| general manager | Joseph Harris |
-| general press representative | Harvey B Sabinson |
-| press assistant | BJ Westman |
-| press representative | Max Eisen |
 | producer | Norman Panama |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Assistant Stage Manager | Lanier Davis |
+| General Manager | Joseph Harris |
+| General Press Representative | Harvey B Sabinson |
+| Press Assistant | BJ Westman |
+| Press Representative | Max Eisen, Thomas Barrows |
 | Production Stage Manager | Terence J. Little |
 | Stage Manager | Lawrence Kasha |
+| advertising | Ingram Ash |
 | assistant stage manager | Lanier Davis |
+| general manager | Joseph Harris |
+| general press representative | Harvey B Sabinson |
+| press assistant | BJ Westman |
+| press representative | Max Eisen |
 | production stage manager | Terence Little |
 | stage manager | Lawrence Kasha |
 

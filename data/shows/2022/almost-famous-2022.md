@@ -484,6 +484,15 @@ people:
       name: "Devin Keudell"
       person_id: "23202"
   crew:
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Casting"
+      name: "Jillian Cimini"
+      person_id: "55422"
+    - role: "Casting"
+      name: "Jason Thinger"
+      person_id: "pbp-jasonthinger"
     - role: "Production Stage Manager"
       name: "Rachel Sterner"
       person_id: "pbp-rachelsterner"
@@ -499,6 +508,48 @@ people:
     - role: "Production Properties Supervisor"
       name: "Matthew Frew"
       person_id: "pbp-matthewfrew"
+    - role: "General Manager"
+      name: "Kate Egan"
+      person_id: "pbp-kateegan"
+    - role: "Associate General Manager"
+      name: "Michael Demniak"
+      person_id: "pbp-michaeldemniak"
+    - role: "Associate General Manager"
+      name: "Mattea Cogliano-Benedict"
+      person_id: "pbp-matteacoglianobenedict"
+    - role: "Associate General Manager"
+      name: "Lisa Jaeger"
+      person_id: "pbp-lisajaeger"
+    - role: "Assistant General Manager"
+      name: "Kerrick Dougherty"
+      person_id: "pbp-kerrickdougherty"
+    - role: "Company Manager"
+      name: "Roseanna Sharrow"
+      person_id: "pbp-roseannasharrow"
+    - role: "Assistant Company Manager"
+      name: "Kristopher Thompson-Bolden"
+      person_id: "pbp-kristopherthompsonbolden"
+    - role: "General Press Representative"
+      name: "DKC/O&amp;M"
+      person_id: "pbp-dkcoampm"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Amanda Meyer"
+      person_id: "pbp-amandameyer"
+    - role: "Press Representative"
+      name: "Ellie Detweiler"
+      person_id: "pbp-elliedetweiler"
+    - role: "Advertising & Marketing"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Press Representative"
+      name: "Christopher Reyes"
+      person_id: "pbp-christopherreyes"
   orchestra:
     - instrument: "Drums"
       performer: "Damien Bassman"
@@ -887,25 +938,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Assistant Company Manager | Kristopher Thompson-Bolden |
-| Assistant General Manager | Kerrick Dougherty |
-| Associate General Manager | Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak |
-| Casting | Jason Thinger, Jillian Cimini, Jim Carnahan |
 | Co-Producer | Balboa Park Productions, Benjamin Lowy, Columbia Live Stage, Concord Theatricals, Crossroads Live, Cue to Cue Productions, Ellise Coit, Giocoso Pty Limited, Invisible Wall Productions, James L Nederlander, John Gore Organization, Joydeep Hor, Karen Tanz, Ken and Janet Schur, Laszlo Bock, MCEV, Michael Cassel Group, NAAM US LLC, Networks Presentations, Paramount Pictures Corporation, Playful Productions, Power Arts, Ray and Bernadette Wilson, Rob Harris, Roy Furman, Sanford Robertson, Seensee Company, Sony Music Masterworks, Stella La Rue, Stephen C. Byrd, TEG Live, The Old Globe Theatre, The Shubert Organization, Universal Music Publishing Group, Universal Theatrical Group, Willette Murphy Klausner |
-| Company Manager | Roseanna Sharrow |
-| Digital Marketing | Situation Interactive |
 | Executive Producer | Devin Keudell, Jillian Robbins, John Johnson, Sue Wagner |
-| General Manager | Kate Egan |
-| General Press Representative | DKC/O&amp;M |
-| Press Representative | Amanda Meyer, Christopher Reyes, Ellie Detweiler, Rick Miramontez |
 | Producer | Joey Parnes, Lia Vollack, Michael Cassel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | Kristopher Thompson-Bolden |
+| Assistant General Manager | Kerrick Dougherty |
 | Assistant Stage Manager | Imani Champion, Willie Porter |
+| Associate General Manager | Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak |
+| Casting | Jason Thinger, Jillian Cimini, Jim Carnahan |
+| Company Manager | Roseanna Sharrow |
+| Digital Marketing | Situation Interactive |
+| General Manager | Kate Egan |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Amanda Meyer, Christopher Reyes, Ellie Detweiler, Rick Miramontez |
 | Production Properties Supervisor | Matthew Frew |
 | Production Stage Manager | Rachel Sterner |
 | Stage Manager | Danny Maly |

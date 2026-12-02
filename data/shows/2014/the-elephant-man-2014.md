@@ -413,12 +413,36 @@ people:
     - role: "Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "Company Manager"
+      name: "Bobby Driggers"
+      person_id: "12271"
+    - role: "Assistant Company Manager"
+      name: "Andrew J. White"
+      person_id: "pbp-andrewjwhite"
+    - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Representative"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "SpotCo"
+      person_id: "pbp-spotco"
     - role: "Production Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
     - role: "Stage Manager"
       name: "Stephen Ravet"
       person_id: "101380"
+    - role: "Casting"
+      name: "Calleri Casting"
+      person_id: "14007"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -895,12 +919,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Company Manager | Andrew J. White |
-| Casting | Calleri Casting |
-| Company Manager | Bobby Driggers |
-| General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Christine Olver, Heath Schwartz |
 | Producer | Arielle Tepper, Caiola Productions, Catherine Adler, Douglas Smith, Edward M. Kaufmann, Hal Luftig, James L Nederlander, Jeffrey Finn Productions, Jonathan M Tisch, Larry Hirschhorn, MSG WLE, LLC, Patrick Catullo, Peter May, Roger Berlind, Roy Furman, Stephanie P McClelland, Terry Allen Kramer, The Shubert Organization, The Williamstown Theatre Festival, Van Kaplan, Zeilinger Productions |
 | producer | Scott Zeilinger |
 
@@ -908,6 +926,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Andrew J. White |
+| Casting | Calleri Casting |
+| Company Manager | Bobby Driggers |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Christine Olver, Heath Schwartz |
 | Production Stage Manager | Davin De Santis, Diane DiVita |
 | Stage Manager | Diane DiVita, Stephen Ravet |
 

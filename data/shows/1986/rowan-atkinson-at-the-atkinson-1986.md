@@ -107,12 +107,36 @@ people:
       name: "Arthur Cantor"
       person_id: "6901"
   crew:
+    - role: "general manager"
+      name: "Alexander Fraser"
+      person_id: "2620"
+    - role: "press representative"
+      name: "Arthur Cantor Associates"
+      person_id: "6902"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "advertising"
+      name: "The Golden Group"
+      person_id: "103779"
     - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "General Manager"
+      name: "Alexander Fraser"
+      person_id: "2620"
+    - role: "Company Manager"
+      name: "Alexander Fraser"
+      person_id: "2620"
+    - role: "Press Representative"
+      name: "Arthur Cantor Associates"
+      person_id: "6902"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra:
     - instrument: "keyboards"
       performer: "Myles Chase"
@@ -270,14 +294,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Golden Group |
-| Company Manager | Alexander Fraser |
-| General Manager | Alexander Fraser |
-| Press Representative | Arthur Cantor Associates |
 | Producer | Arthur Cantor |
-| advertising | The Golden Group |
-| general manager | Alexander Fraser |
-| press representative | Arthur Cantor Associates |
 | producer | Arthur Cantor |
 | producer (in association with) | Peter Wilson |
 
@@ -285,7 +302,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Golden Group |
+| Company Manager | Alexander Fraser |
+| General Manager | Alexander Fraser |
+| Press Representative | Arthur Cantor Associates |
 | Stage Manager | John Handy |
+| advertising | The Golden Group |
+| general manager | Alexander Fraser |
+| press representative | Arthur Cantor Associates |
 | stage manager | John Handy |
 
 ## Orchestra

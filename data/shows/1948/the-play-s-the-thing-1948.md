@@ -144,12 +144,21 @@ people:
       name: "Gilbert Miller"
       person_id: "40491"
   crew:
+    - role: "company manager"
+      name: "D'Arcy Miller"
+      person_id: "20298"
+    - role: "press representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
     - role: "assistant stage manager"
       name: "Nick Reichardt"
       person_id: "84704"
     - role: "production stage manager"
       name: "Richard Bender"
       person_id: "92513"
+    - role: "general press representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
     - role: "Production Stage Manager"
       name: "Richard Bender"
       person_id: "92513"
@@ -159,6 +168,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nick Reichardt"
       person_id: "84704"
+    - role: "Company Manager"
+      name: "D'Arcy Miller"
+      person_id: "20298"
+    - role: "General Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Publicity Assistant"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -352,14 +373,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | D'Arcy Miller |
-| General Press Representative | Samuel J Friedman |
-| Press Representative | Lewis Harmon |
 | Producer | Gilbert Miller |
-| Publicity Assistant | Harvey B Sabinson |
-| company manager | D'Arcy Miller |
-| general press representative | Samuel J Friedman |
-| press representative | Lewis Harmon |
 | producer | Gilbert Miller |
 | producer (in association with) | James Russo |
 
@@ -368,9 +382,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Nick Reichardt |
+| Company Manager | D'Arcy Miller |
+| General Press Representative | Samuel J Friedman |
+| Press Representative | Lewis Harmon |
 | Production Stage Manager | Richard Bender |
+| Publicity Assistant | Harvey B Sabinson |
 | Stage Manager | Edward McHugh |
 | assistant stage manager | Nick Reichardt |
+| company manager | D'Arcy Miller |
+| general press representative | Samuel J Friedman |
+| press representative | Lewis Harmon |
 | production stage manager | Richard Bender |
 
 ## Orchestra

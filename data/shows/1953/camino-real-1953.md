@@ -438,9 +438,15 @@ people:
       name: "Ethel Reiner"
       person_id: "32170"
   crew:
+    - role: "press representative"
+      name: "Ben Washer"
+      person_id: "9332"
     - role: "stage manager"
       name: "Guy Thomajan"
       person_id: "42386"
+    - role: "company manager"
+      name: "Robert C Schnitzer"
+      person_id: "93837"
     - role: "production stage manager"
       name: "Seymour Milbert"
       person_id: "99384"
@@ -450,6 +456,12 @@ people:
     - role: "Stage Manager"
       name: "Guy Edward Thomajan"
       person_id: "pbp-guyedwardthomajan"
+    - role: "Company Manager"
+      name: "Robert C Schnitzer"
+      person_id: "93837"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -635,11 +647,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Robert C Schnitzer |
-| Press Representative | Ben Washer |
 | Producer | Ethel Reiner |
-| company manager | Robert C Schnitzer |
-| press representative | Ben Washer |
 | producer | Ethel Reiner |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -647,7 +655,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Robert C Schnitzer |
+| Press Representative | Ben Washer |
 | Stage Manager | Guy Edward Thomajan, Seymour Milbert |
+| company manager | Robert C Schnitzer |
+| press representative | Ben Washer |
 | production stage manager | Seymour Milbert |
 | stage manager | Guy Thomajan |
 

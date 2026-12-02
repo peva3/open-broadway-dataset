@@ -289,9 +289,15 @@ people:
       name: "Russel Crouse"
       person_id: "96912"
   crew:
+    - role: "general manager"
+      name: "Carl Fisher"
+      person_id: "14270"
     - role: "assistant stage manager"
       name: "Gordon Peters"
       person_id: "41337"
+    - role: "press representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
     - role: "stage manager"
       name: "Walter Wagner"
       person_id: "109352"
@@ -301,12 +307,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Margaret Joyce"
       person_id: "72485"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Press Representative"
+      name: "Peggy Phillips"
+      person_id: "88661"
     - role: "Stage Manager"
       name: "Jean Sincere"
       person_id: "53752"
     - role: "Assistant Stage Manager"
       name: "Gordon Peters"
       person_id: "41337"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -470,11 +491,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Carl Fisher, Herman Bernstein |
-| Press Representative | Peggy Phillips, Richard Maney, Ted Goldsmith |
 | Producer | Howard Lindsay, Russel Crouse |
-| general manager | Carl Fisher |
-| press representative | Peggy Phillips |
 | producer | Howard Lindsay |
 
 ## Stage Crew
@@ -482,8 +499,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Gordon Peters, Margaret Joyce |
+| General Manager | Carl Fisher, Herman Bernstein |
+| Press Representative | Peggy Phillips, Richard Maney, Ted Goldsmith |
 | Stage Manager | Jean Sincere, Walter Wagner |
 | assistant stage manager | Gordon Peters |
+| general manager | Carl Fisher |
+| press representative | Peggy Phillips |
 | stage manager | Walter Wagner |
 
 ## Orchestra

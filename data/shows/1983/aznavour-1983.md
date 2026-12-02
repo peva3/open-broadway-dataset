@@ -104,7 +104,40 @@ people:
     - role: "Producer"
       name: "Lévon Sayan"
       person_id: "70544"
-  crew: []
+  crew:
+    - role: "advertising"
+      name: "Concerts on the Green Advertising"
+      person_id: "19419"
+    - role: "general manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "general press representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates"
+      person_id: "pbp-marvinakraussassociates"
+    - role: "General Manager"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "General Manager"
+      name: "Eric M. Angelson"
+      person_id: "pbp-ericmangelson"
+    - role: "General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "General Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "General Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "General Press Representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
+    - role: "Advertising"
+      name: "Concerts on the Green Advertising"
+      person_id: "19419"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -148,7 +181,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -235,18 +267,19 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Concerts on the Green Advertising |
-| General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
-| General Press Representative | Milly Schoenbaum, Solters / Roskin / Friedman, Inc., Warren Knowlton |
 | Producer | Lévon Sayan, Ron Delsener |
-| advertising | Concerts on the Green Advertising |
-| general manager | Gary Gunas |
-| general press representative | Milly Schoenbaum |
 | producer | Lévon Sayan |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Concerts on the Green Advertising |
+| General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
+| General Press Representative | Milly Schoenbaum, Solters / Roskin / Friedman, Inc., Warren Knowlton |
+| advertising | Concerts on the Green Advertising |
+| general manager | Gary Gunas |
+| general press representative | Milly Schoenbaum |
 
 ## Orchestra
 
@@ -283,7 +316,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

@@ -164,6 +164,9 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
+    - role: "press representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - role: "production stage manager"
       name: "Charles Forsythe"
       person_id: "16294"
@@ -308,7 +311,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| press representative | Ben Kornzweig |
 | producer | Roger L Stevens |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -316,6 +318,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| press representative | Ben Kornzweig |
 | production stage manager | Charles Forsythe |
 | stage manager | Donald Wesley |
 

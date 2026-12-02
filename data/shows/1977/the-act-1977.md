@@ -272,6 +272,18 @@ people:
       name: "Feuer &amp; Martin"
       person_id: "pbp-feuerampmartin"
   crew:
+    - role: "advertising representative"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "general manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "press representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "general press representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -290,6 +302,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Lombard"
       person_id: "92927"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising Representative"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising Representative"
+      name: "Don Josephson"
+      person_id: "24001"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -556,25 +586,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising Representative | Don Josephson, The Blaine Thompson Agency |
-| General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | Merle Debuskey |
-| Press Representative | Leo Stern |
 | Producer | Feuer &amp; Martin |
-| advertising representative | Don Josephson |
-| general manager | Joseph Harris |
-| general press representative | Merle Debuskey |
-| press representative | Leo Stern |
 | producer | The Shubert Organization |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Don Josephson, The Blaine Thompson Agency |
 | Assistant Stage Manager | Richard Lombard |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Robert Corpora |
+| advertising representative | Don Josephson |
 | assistant stage manager | Richard Lombard |
+| general manager | Joseph Harris |
+| general press representative | Merle Debuskey |
+| press representative | Leo Stern |
 | production stage manager | Phil Friedman |
 | stage manager | Robert Corpora |
 
