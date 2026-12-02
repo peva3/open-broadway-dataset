@@ -910,7 +910,7 @@ awards:
     result: "nominated"
     recipient: "Patrick Cummings"
     recipient_type: "person"
-    person_id: "87165"
+    person_id: "87164"
     productions:
       - "Bright Star"
     production_ids:
@@ -1214,10 +1214,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

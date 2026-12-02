@@ -65,6 +65,7 @@ def render_show(
     awards: list[Award] | None = None,
     synopsis: Synopsis | None = None,
     variety: tuple[str, str] | None = None,
+    bestplays: str | None = None,
 ) -> str:
     awards = awards or []
     theatre = theatres.get(show.theatre_id)
@@ -116,7 +117,9 @@ def render_show(
     lines.extend(_adaptations_section())
     lines.extend(_plot_section(wiki, synopsis))
     lines.extend(_gaps_section(gaps, flags))
-    lines.extend(_sources_section(show, wiki, box_office, awards, synopsis, variety))
+    lines.extend(
+        _sources_section(show, wiki, box_office, awards, synopsis, variety, bestplays)
+    )
     return "\n".join(lines).rstrip() + "\n"
 
 
@@ -715,6 +718,7 @@ def _sources_section(
     awards: list[Award],
     synopsis: Synopsis | None = None,
     variety: tuple[str, str] | None = None,
+    bestplays: str | None = None,
 ) -> list[str]:
     lines = ["## Sources", ""]
     if show.discovered:
@@ -733,6 +737,12 @@ def _sources_section(
         lines.append(
             f"- `playbill` — [Playbill production page]({synopsis.url or 'https://playbill.com/'}): "
             "production synopsis."
+        )
+    if bestplays:
+        lines.append(
+            f"- `bestplays` — [The Best Plays yearbook]"
+            f"(https://archive.org/details/{bestplays}): director from the "
+            "season's play list."
         )
     if variety:
         stamp = variety[0].removeprefix("sim_variety_").split("_")[0]

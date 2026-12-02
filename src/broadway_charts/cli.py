@@ -15,6 +15,11 @@ from .broadwayworld import fetch_many as fetch_broadwayworld
 from .discover import build as build_discovered, merge_cancelled
 from .dramanerds import apply as apply_dramanerds
 from .dramanerds import bucket as bucket_dramanerds
+from .bestplays import choose as choose_bestplays
+from .bestplays import fill as fill_bestplays
+from .bestplays import index as index_bestplays
+from .bestplays import load_volumes
+from .bestplays import norm as bp_norm
 from .dramanerds import choose as choose_dramanerds
 from .dramanerds import load as load_dramanerds
 from .grosses import BoxOffice, load_corgis, load_playbill, match, merge
@@ -99,6 +104,10 @@ def main(argv: list[str] | None = None) -> int:
     gen.add_argument(
         "--variety", type=Path, default=Path("data/cache/variety"),
         help="Variety review cache written by the variety command",
+    )
+    gen.add_argument(
+        "--bestplays", type=Path, default=Path("data/cache/bestplays"),
+        help="Best Plays yearbook scans from scripts/fetch_bestplays.py",
     )
 
     bww = sub.add_parser("bww", help="fetch BroadwayWorld cast and production-team pages for gaps")
@@ -269,6 +278,14 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
     person_by_name = person_index(dataset.people)
     synopsis_ids: dict[str, str] = {}
     variety_sources: dict[str, tuple[str, str]] = {}
+    bestplays_sources: dict[str, str] = {}
+    given = {
+        person.name.split()[0].lower()
+        for person in dataset.people.values()
+        if person.name and person.name.split()
+    }
+    volumes = load_volumes(args.bestplays, given) if args.bestplays.is_dir() else []
+    yearbook = index_bestplays(volumes) if volumes else {}
     for show in shows:
         playbill = entries.get(show.id)
         credit_id = show.id
@@ -289,6 +306,18 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
                 new_credits, new_people = fill_playbill(show, credits, dataset.people, person_by_name)
                 show.credits = show.credits + tuple(new_credits)
                 dataset.people.update({person.id: person for person in new_people})
+        matches = yearbook.get(bp_norm(show.title), [])
+        entry = choose_bestplays([row[0] for row in matches], show.opening_date) if matches else None
+        if entry is not None:
+            new_credits, new_people = fill_bestplays(
+                show, entry, dataset.people, person_by_name
+            )
+            if new_credits:
+                show.credits = show.credits + tuple(new_credits)
+                dataset.people.update({person.id: person for person in new_people})
+                bestplays_sources[show.id] = next(
+                    identifier for row, identifier in matches if row is entry
+                )
         if not any(department(credit.role) == "cast" for credit in show.credits):
             # The fetch command keys its cache by the rendered public id, while
             # the seed keys shows by the bare OBD numeric id.
@@ -330,6 +359,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
     written = 0
     matched_wiki = matched_box = matched_awards = matched_synopsis = 0
     matched_variety = 0
+    matched_bestplays = 0
     for show in shows:
         wiki = wiki_index.get(show.id)
         if wiki and not wiki.pageid:
@@ -343,6 +373,8 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
         matched_synopsis += bool(synopsis)
         variety = variety_sources.get(show.id)
         matched_variety += bool(variety)
+        bestplays = bestplays_sources.get(show.id)
+        matched_bestplays += bool(bestplays)
         directory = args.out / _folder(show, box_office)
         slug = file_slug(show)
         if (str(directory), slug) in used:
@@ -359,6 +391,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
                 awards=awards,
                 synopsis=synopsis,
                 variety=variety,
+                bestplays=bestplays,
             ),
             encoding="utf-8",
         )
@@ -366,7 +399,8 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
     print(
         f"wrote {written} files under {args.out} "
         f"(wikipedia {matched_wiki}, box office {matched_box}, awards {matched_awards}, "
-        f"synopsis {matched_synopsis}, variety {matched_variety})"
+        f"synopsis {matched_synopsis}, variety {matched_variety}, "
+        f"bestplays {matched_bestplays})"
     )
     return 0
 

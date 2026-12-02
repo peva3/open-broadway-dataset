@@ -75,7 +75,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "John Drinkwater"
+      person_id: "57312"
   producers:
     - role: "producer"
       name: "Superb Plays Corporation"
@@ -197,7 +201,9 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | John Drinkwater |
 
 ## Design
 
@@ -259,3 +265,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bwb_T4-AQP-683): director from the season's play list.

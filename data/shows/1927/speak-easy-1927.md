@@ -124,7 +124,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Myron Fagan"
+      person_id: "pbp-myronfagan"
   producers:
     - role: "producer"
       name: "William B Friedlander"
@@ -252,7 +256,9 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Myron Fagan |
 
 ## Design
 
@@ -313,3 +319,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysof192710000burn): director from the season's play list.

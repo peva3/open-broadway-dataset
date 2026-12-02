@@ -209,6 +209,21 @@ generate step looks up both forms; before that fix the counter read `variety 0`
 even though the cache was populated. Each filled production gets a `variety`
 Sources line pointing at the scanned issue.
 
+### 2026-12-02 — Best Plays supplies directors, not crew
+
+The Mantle yearbooks are the only free source that lists an entire Broadway
+season with a printed opening date and a `Staged by` line, but the 1930s
+volumes that would matter most are either rights-restricted or scanned without
+the season list, so only 1926-27 through 1929-30 are usable. Even there the
+yearbook prints no settings, costume, stage-management or orchestra credits —
+one to five `Stage manager` lines per volume — so it cannot move the crew,
+understudy or orchestra gaps at all. Cast columns OCR into unreadable garbles
+and measured 0.864 precision on Playbill-covered shows, below the 0.9 bar, so
+cast was dropped after measurement. What ships is director-only: 5 productions
+whose entry matched by title *and* a printed date within 120 days. Entries whose
+date failed to OCR are rejected rather than guessed, which is why a 1930
+*Taming of the Shrew* did not inherit the 1927 production's director.
+
 ### 2026-12-01 — Drama Nerds is a CC0 gap-filler, not a rival index
 
 The Drama Nerds export (CC0) covers 6,961 Broadway productions from 1927 with

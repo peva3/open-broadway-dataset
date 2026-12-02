@@ -220,6 +220,31 @@ carries one open licence.
   rows are unrecoverable; ~20% of search hits are dark items that 404. Creative
   credits and weekly grosses are not extracted (see the rejected table).
 
+### Best Plays yearbooks (Internet Archive) — directors
+
+- **What:** Burns Mantle's annual *The Best Plays of …*, whose "Plays Produced
+  in New York" section lists every Broadway production of the season with
+  performance count, house, opening date, cast and a `Staged by …` line.
+- **Where:** Internet Archive scans. Only four seasons are both downloadable and
+  complete: 1926-27 (`bwb_S0-CNC-473`), 1927-28 (`bestplaysof192710000burn`),
+  1928-29 (`bwb_T4-AQP-683`), 1929-30 (`bestplaysof192930000burn`), cached under
+  `data/cache/bestplays/` by `scripts/fetch_bestplays.py`. Later volumes are
+  401/403-restricted or were scanned without the season list.
+- **Use here:** directors only. An entry is matched by normalized title **and** a
+  printed opening date within 120 days; entries whose date did not OCR are
+  rejected rather than guessed. The director name must be 2–3 capitalised
+  tokens whose first token is a known given name in the corpus. Productions
+  that already print any direction credit (`Director`, `Staging`, …) are left
+  alone.
+- **Result:** 5 productions gained a director (Sam Abramovitch, Speak Easy, He
+  Walked in Her Sleep, Subway Express, Diana), each verified against the
+  `Staged by` line in its own entry.
+- **Limits:** the yearbook prints no crew, understudies or orchestra (0
+  `Settings by`, 0 `Costumes by`, 1–5 `Stage manager` per volume), and the cast
+  columns OCR into garbage. Cast extraction measured 0.864 precision on
+  Playbill-covered shows — below the 0.9 ingestion bar — and would have added
+  **zero** cast credits to the gap productions, so cast is not ingested.
+
 ## Evaluated and rejected
 
 | Source | Why not |
@@ -228,6 +253,13 @@ carries one open licence.
 | Kaggle "Broadway Datasets" | Requires an account/API token; mostly Tony winners and weekly grosses already covered elsewhere. |
 | Kaggle "Broadway Shows data" | Playbill-scraped grosses 1985–2022, licence "Unknown"; Playbill asks that content not be used to train models. |
 | Apify Playbill scraper | Paid third-party service. Out of scope (Section 36.4). |
+| Google Books full text | The GData feed (`books.google.com/books/feeds/volumes`) returns Atom XML, but the EPUB/TXT download links answer with a captcha page, so no text can be fetched; the JSON API stays at 429 and the HTML book search finds 1 of 4 exact titles. |
+| HathiTrust full text | `babel.hathitrust.org/cgi/ls` returns 403 behind Cloudflare for every query; no keyless route. |
+| Smithsonian, MCNY, UMich, UW digital collections | `collections.si.edu`, `collections.mcny.org`, `quod.lib.umich.edu` and `digitalcollections.lib.washington.edu` all return 403 to scripted requests; the Iowa collection (`digital.lib.uiowa.edu`) answers 202 with an empty body. |
+| Library of Congress search API | `loc.gov/search/?fo=json` returned 503/timeout on every retry; not usable as a bulk source. |
+| Digital Commonwealth | API answers 200 but returns no relevant theatre-program documents (0 hits for programme and cast queries, 1 of 4 exact titles). |
+| DPLA and Europeana | Both require registered API keys; not tested for content. |
+| `Theatre World` magazine on Internet Archive | The 1944–1960 issues are the **London** weekly of that name — British listings, no Broadway casts. The New York *Theatre World* **annuals** are 401-restricted. |
 | IBDB via the Wayback Machine | `wayback/available` and CDX were probed for IBDB production URLs and prefixes; no snapshots were found for the tested patterns and the OBD numeric id cannot be confirmed as the IBDB production id. No recovery path. |
 | BroadwayWorld via the Wayback Machine | No archived snapshots exist for the tested missing-credit show and cast pages, so Wayback cannot fill BroadwayWorld's gaps. |
 | Wikipedia cast and infobox mining | Only 3 of 51 missing-cast articles had a usable bullet cast list (20 entries), and only 12 of 81 missing-creative articles had book/music/lyrics/director fields, several of them film rather than stage records. Too noisy to ingest broadly. |
@@ -253,7 +285,7 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 | Field | Have | Missing | Why the remainder is not obtainable |
 | --- | ---: | ---: | --- |
 | cast | 7,068 | 292 | 4 of the 292 were filled from Variety opening reviews; 193 gaps have a matched Playbill page that contains no person list at all (verified by refetching *The Coast of Utopia*, *Decordoba and His Ballet* and *Marriage / I Forgot*); 103 have no Playbill index entry. The rest are undated, concert or variety bills. |
-| creative | 7,001 | 359 | 233 of the gaps are 1920s–40s productions whose programs printed no writing or design credits; modern gaps are concert and dance bills with no book or designers. |
+| creative | 7,005 | 355 | 4 of the 355 were filled with a director from the Best Plays yearbooks; 233 of the gaps are 1920s–40s productions whose programs printed no writing or design credits; modern gaps are concert and dance bills with no book or designers. |
 | producers | 7,096 | 264 | 126 of the gaps are pre-1950; the seed and Playbill both lack a producer line for them. |
 | crew | 3,888 | 3,472 | 2,985 of the 3,452 shows with an explicit empty list opened 1920–1949. Stage management, press and company management were not printed before the 1950s, so no public source holds them. |
 | understudies | 2,421 | 4,939 | 3,392 of 4,900 explicit gaps opened 1920–1949. Understudies were rarely credited before the 1950s, and Playbill's list is empty for shows that had no formal covers. |

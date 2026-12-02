@@ -1,0 +1,103 @@
+from datetime import date
+
+import pytest
+
+from broadway_charts import bestplays
+from broadway_charts.obd import Credit, Person, Show
+
+VOLUME = """PLAYS PRODUCED IN NEW YORK
+
+
+June 15, 1928—June 15, 1929
+(Plays marked with asterisk were still playing June 15, 1929)
+
+
+THE DEEP ROAD
+
+
+(12 performances)
+A play in three acts by J. B. Priestley. Produced by Gilbert Miller
+at the Lyceum Theatre, New York, September 27, 1928.
+
+
+Cast of characters—
+
+
+John ........... John Cross
+Staged by Sam Forrest.
+
+
+A NIGHT IN PARIS
+
+
+(9 performances)
+A revue. Produced at the Booth Theatre, New York, February 1, 1929.
+
+
+Cast of characters—
+
+
+Ensemble ........... Various
+"""
+
+
+def make_show(**overrides) -> Show:
+    defaults = dict(
+        id="bway-400000",
+        title="The Deep Road",
+        opening_date=date(1928, 9, 27),
+        closing_date=None,
+        preview_date=None,
+        theatre_id="1",
+        theatre_name="Lyceum Theatre",
+        show_type="play",
+        production_type="original",
+        revival=False,
+        performances=12,
+        intermissions=0,
+        run_minutes=0,
+        never_opened=False,
+        pre_broadway=False,
+        other_titles=(),
+    )
+    defaults.update(overrides)
+    return Show(**defaults)
+
+
+def test_parse_volume_reads_title_date_and_director():
+    volume = bestplays.parse_volume(VOLUME, "scan", {"sam"})
+
+    assert volume.season == "1928-29"
+    assert [entry.title for entry in volume.entries] == ["The Deep Road", "A Night In Paris"]
+    first = volume.entries[0]
+    assert first.opening == date(1928, 9, 27)
+    assert first.director == "Sam Forrest"
+    assert volume.entries[1].director is None
+
+
+def test_director_needs_a_known_given_name():
+    volume = bestplays.parse_volume(VOLUME, "scan", set())
+
+    assert volume.entries[0].director is None
+
+
+def test_choose_rejects_a_title_match_outside_the_window():
+    volume = bestplays.parse_volume(VOLUME, "scan", {"sam"})
+
+    assert bestplays.choose(volume.entries[:1], date(1928, 9, 27)) is not None
+    assert bestplays.choose(volume.entries[:1], date(1930, 9, 27)) is None
+    assert bestplays.choose(volume.entries[:1], None) is None
+
+
+def test_fill_adds_a_director_only_when_none_is_credited():
+    volume = bestplays.parse_volume(VOLUME, "scan", {"sam"})
+    entry = volume.entries[0]
+    people = {"7": Person(id="7", name="Sam Forrest", url="")}
+
+    credits, new_people = bestplays.fill(make_show(), entry, people)
+
+    assert [(credit.role, credit.person_id) for credit in credits] == [("Director", "7")]
+    assert new_people == []
+
+    directed = make_show(credits=(Credit(person_id="9", role="Staging", character=None),))
+    assert bestplays.fill(directed, entry, people) == ([], [])
